@@ -129,8 +129,51 @@ for (const [k, v] of heroes) {
 }
 for (const info of Object.values(heroInfo)) if (info.tags) info.tags = info.tags.filter(Boolean);
 
+// ----- Từ điển Anh → Việt học từ dữ liệu deadlock-api -----
+// Nhiều thông số không có key <TênThôngSố>_label trong bản Việt hoá, nhưng cùng nhãn tiếng Anh
+// đã có bản dịch ở thông số khác. Tiêu đề nhóm ("On Hero Collide:") dịch qua key <class>_<slug>_header.
+const API = "https://api.deadlock-api.com/v1/assets";
+const labelsEn = {};
+const headersEn = {};
+const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_|_$/g, "");
+try {
+  const lists = await Promise.all(
+    ["upgrade", "ability"].map((t) => fetch(`${API}/items/by-type/${t}`).then((r) => r.json())),
+  );
+  for (const item of lists.flat()) {
+    for (const [key, p] of Object.entries(item.properties ?? {})) {
+      const en = (p?.label ?? "").trim();
+      const vn = labels[key] ?? (lookup(`${key}_postvalue_label`) ? clean(lookup(`${key}_postvalue_label`)) : null);
+      if (en && vn) (labelsEn[en] ??= {})[vn] = (labelsEn[en]?.[vn] ?? 0) + 1;
+    }
+    // Tiêu đề nhóm: khớp theo slug, không được thì ghép theo thứ tự với các key <class>_*_header
+    const blocksEn = (item.tooltip_details?.info_sections ?? [])
+      .flatMap((s) => s.properties_block ?? [])
+      .map((b) => (b.loc_string ?? "").trim())
+      .filter(Boolean);
+    const vnHeaders = [];
+    for (const t of all)
+      for (const [k, v] of t)
+        if (k.startsWith(`${item.class_name}_`) && k.endsWith("_header") && v.trim()) vnHeaders.push(clean(v));
+    blocksEn.forEach((en, i) => {
+      if (headersEn[en]) return;
+      const s = slug(en);
+      const bySlug = lookup(`${item.class_name}_${s}_header`) ?? lookup(`${item.class_name}_${s}`);
+      if (bySlug) headersEn[en] = clean(bySlug);
+      else if (vnHeaders.length === blocksEn.length) headersEn[en] = vnHeaders[i];
+    });
+  }
+  // Với mỗi nhãn tiếng Anh, chọn bản dịch xuất hiện nhiều nhất
+  for (const [en, counts] of Object.entries(labelsEn))
+    labelsEn[en] = Object.entries(counts).sort((a, b) => b[1] - a[1])[0][0];
+} catch (err) {
+  console.warn("Không tải được dữ liệu deadlock-api để dựng từ điển nhãn:", err.message);
+}
+
 const out = {
   source: path.basename(path.resolve(root, packDir)),
+  labelsEn,
+  headersEn,
   names,
   quips,
   roles,

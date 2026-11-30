@@ -36,6 +36,12 @@ export function ItemCard({
         }`}
       >
         <span className={`absolute inset-x-0 top-0 h-1 ${STRIP[slot]}`} />
+        {item.tooltip?.imbue && (
+          // Ruy băng "PHÙ PHÉP" như trong shop của game
+          <span className="absolute left-1/2 top-[42%] z-10 -translate-x-1/2 -rotate-6 whitespace-nowrap rounded-sm bg-[#3b2a5c] px-1.5 py-px text-[9px] font-black uppercase tracking-wide text-white shadow">
+            Phù phép
+          </span>
+        )}
         {item.image ? (
           <img src={item.image} alt="" loading="lazy" className={`${img} object-contain drop-shadow`} />
         ) : (

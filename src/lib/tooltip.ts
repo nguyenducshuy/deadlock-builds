@@ -14,6 +14,9 @@ const VI_DESCS = vi.descs as Descs;
 const VI_LABELS = vi.labels as Record<string, string>;
 const VI_INLINE = vi.inline as Record<string, string>;
 const VI_FILTERS = vi.filters as Record<string, string>;
+/** Nhãn tiếng Anh của API → tiếng Việt (học từ dữ liệu, xem scripts/build-vi.mjs) */
+const VI_LABELS_EN = vi.labelsEn as Record<string, string>;
+const VI_HEADERS_EN = vi.headersEn as Record<string, string>;
 
 const str = (v: unknown) => (typeof v === "string" ? v : typeof v === "number" ? String(v) : "");
 const obj = (v: unknown): Raw => (v && typeof v === "object" && !Array.isArray(v) ? (v as Raw) : {});
@@ -33,6 +36,125 @@ const ACTIVATION: Record<string, string> = {
   press: "Kích Hoạt",
   instant_cast: "Dùng Ngay",
   instant_cast_toggle: "Bật / Tắt",
+};
+
+/** Tiêu đề nhóm thông số chưa có trong gói Việt hoá (dịch tay) */
+const HEADER_VI: Record<string, string> = {
+  "Passive:": "Nội Tại:",
+  "On Hit:": "Khi Trúng Đòn:",
+  "On hit": "Khi Trúng Đòn",
+  "On Hero Hit:": "Khi Trúng Tướng:",
+  "On Landing:": "Khi Tiếp Đất:",
+  "On Attach:": "Khi Bám Vào:",
+  "On Hero Kill:": "Khi Hạ Gục Tướng:",
+  "On Kill:": "Khi Hạ Gục:",
+  "Effect Per Stack:": "Hiệu Ứng Mỗi Cộng Dồn:",
+  "Napalm Effects:": "Hiệu Ứng Napalm:",
+  "On Activate": "Khi Kích Hoạt",
+  "Barrier:": "Lá Chắn:",
+  Spade: "Bích",
+  Diamond: "Rô",
+  Club: "Chuồn",
+  Heart: "Cơ",
+  "Upon reaching target:": "Khi Tới Mục Tiêu:",
+  "On Slide:": "Khi Trượt:",
+  "On Stack:": "Khi Cộng Dồn:",
+  "On Cast:": "Khi Thi Triển:",
+  "On Proc:": "Khi Kích Phát:",
+  "#ability_header_on_channel_complete": "Khi Vận Xong:",
+  "On Buff:": "Khi Tăng Cường:",
+  "On Enemy Hit:": "Khi Trúng Địch:",
+  "On Revive:": "Khi Hồi Sinh:",
+  "On Friendly Hit:": "Khi Trúng Đồng Minh:",
+  "On Hit Friendly:": "Khi Trúng Đồng Minh:",
+  "On Wall Hit": "Khi Đập Vào Tường",
+  "On Impact": "Khi Va Chạm",
+  Explosion: "Vụ Nổ",
+  "Cost of Stay": "Phí Lưu Trú",
+  "Failure to Check-Out": "Không Trả Phòng",
+  "While a Guest": "Khi Là Khách",
+  "While Blasted:": "Khi Bị Thổi Bay:",
+  "On Close Range": "Ở Tầm Gần",
+  "After ambushing:": "Sau Khi Phục Kích:",
+  "On Isolated Hero Death:": "Khi Tướng Bị Cô Lập Chết:",
+  "While Blessed:": "Khi Được Ban Phước:",
+  "On Debuff:": "Khi Gây Hiệu Ứng Bất Lợi:",
+  "Following Hero:": "Khi Theo Tướng:",
+  "Following Trooper:": "Khi Theo Lính:",
+  "On Pommel Hit:": "Khi Trúng Chuôi Kiếm:",
+  "On Perfect Hold:": "Khi Giữ Hoàn Hảo:",
+  "On Bullet Hit": "Khi Đạn Trúng",
+  "On Explode": "Khi Phát Nổ",
+  "Soothing Brew:": "Thuốc Xoa Dịu:",
+  "Silencing Brew:": "Thuốc Câm Lặng:",
+  "Scalding Brew:": "Thuốc Bỏng Rát:",
+  "On Square:": "Ô Vuông:",
+  "Banner Aura": "Hào Quang Cờ Hiệu",
+  "Banner Slam": "Cắm Cờ Hiệu",
+};
+
+/** Tên hiệu ứng trạng thái không có trong InlineAttribute_* */
+const STATUS_VI: Record<string, string> = {
+  Displacement: "Hất Văng",
+  Knockdown: "Hạ Gục",
+  Stun: "Choáng",
+  Silence: "Câm Lặng",
+  Immobilize: "Bất Động",
+  Sleep: "Ngủ",
+  Disarm: "Tước Vũ Khí",
+  Curse: "Nguyền Rủa",
+  Slow: "Làm Chậm",
+  Root: "Trói Chân",
+  Unstoppable: "Không Thể Cản Phá",
+  EMP: "Vô Hiệu Trang Bị",
+  Silenced: "Câm Lặng",
+  Invulnerable: "Bất Tử",
+  Invisible: "Tàng Hình",
+  Tethered: "Bị Trói",
+};
+
+/** Phím mặc định cho {g:citadel_binding:'…'} (hiện thành ô phím như trong game) */
+const KEYS_VI: Record<string, string> = {
+  Attack: "Chuột Trái",
+  ADS: "Chuột Phải",
+  AltCast: "Chuột Giữa",
+  Reload: "R",
+  Crouch: "Ctrl",
+  Roll: "Shift",
+  Mantle: "Space",
+  "Default.Mantle": "Space",
+  MoveForward: "W",
+  Ability1: "1",
+  Ability2: "2",
+  Ability3: "3",
+  Ability4: "4",
+  "Default.Scoreboard": "Tab",
+  OpenHeroSheet: "Bảng Tướng",
+};
+
+/** Nhãn thông số không có trong gói Việt hoá (dịch tay) */
+const LABEL_VI: Record<string, string> = {
+  "Buildup Per Shot": "Tích Tụ Mỗi Phát",
+  "Buildup Decay Time": "Thời Gian Tích Tụ Phai",
+  "Buildup Duration": "Thời Gian Tích Tụ",
+  "Bonus Radius": "Bán Kính Cộng Thêm",
+  "Secondary Fire Weapon Damage": "Sát Thương Vũ Khí (Bắn Phụ)",
+  "Spirit Power Steal": "Cướp Sức Mạnh Phép",
+  "Bonus Fly Speed": "Tốc Độ Bay Cộng Thêm",
+  EMP: "EMP",
+  "Death Required": "Số Lần Chết Cần",
+  "Collection Range": "Tầm Thu Thập",
+  "Ghouls Raised": "Xác Sống Được Gọi Dậy",
+  "Dance Movespeed": "Tốc Độ Khi Nhảy Múa",
+  "Base Burn Duration": "Thời Gian Cháy Gốc",
+  "Extend Per Bullet": "Kéo Dài Mỗi Viên Đạn",
+  Silenced: "Câm Lặng",
+  "Fear Buildup Time": "Thời Gian Tích Tụ Sợ Hãi",
+  "Fear Buildup Decay Time": "Thời Gian Sợ Hãi Phai",
+  "Look Angle": "Góc Nhìn",
+  "Bell Lifetime": "Thời Gian Tồn Tại Của Chuông",
+  Petrify: "Hoá Đá",
+  DPS: "Sát Thương Mỗi Giây",
 };
 
 const ABILITY_KIND: Record<string, string> = { signature: "Kỹ năng", ultimate: "Tuyệt chiêu", melee: "Cận chiến" };
@@ -81,8 +203,12 @@ function scaleOf(p: Raw): Stat["scale"] {
 }
 
 function labelOf(props: Raw, key: string) {
-  return VI_LABELS[key] ?? str(obj(props[key]).label);
+  const en = str(obj(props[key]).label).trim();
+  return VI_LABELS[key] ?? VI_LABELS_EN[en] ?? LABEL_VI[en] ?? en;
 }
+
+/** Tiêu đề nhóm thông số ("On Wall Hit:") → tiếng Việt */
+const headerVi = (en: string) => VI_HEADERS_EN[en] ?? HEADER_VI[en] ?? (en.startsWith("#") ? "" : en);
 
 function stat(props: Raw, key: string, override?: { value: unknown; forceSign?: boolean }): Stat | null {
   const p = obj(props[key]);
@@ -103,6 +229,33 @@ function stat(props: Raw, key: string, override?: { value: unknown; forceSign?: 
 
 const stats = (props: Raw, keys: unknown[]) =>
   keys.map((k) => stat(props, str(k))).filter((s): s is Stat => s !== null);
+
+/**
+ * Ô thông số quan trọng của kỹ năng. Ngoài thông số thường còn có "hiệu ứng trạng thái"
+ * (StatusEffectStun…) không nằm trong properties: hiện tên hiệu ứng + thời gian nếu có.
+ */
+function importantStat(props: Raw, p: Raw): Stat | null {
+  const key = str(p.important_property);
+  const iconOverride = str(p.important_property_icon);
+  const normal = stat(props, key);
+  if (normal) return iconOverride.startsWith("http") ? { ...normal, icon: iconOverride } : normal;
+  // Thông số thường có giá trị 0 ở bậc gốc (chỉ có khi nâng cấp) → ẩn như trong game
+  if (!key.startsWith("StatusEffect") && !str(p.status_effect_name)) return null;
+  const name = str(p.status_effect_name) || key.replace(/^StatusEffect/, "");
+  if (!name) return null;
+  const label = VI_INLINE[name] ? VI_INLINE[name].replace(/^./, (c) => c.toUpperCase()) : (STATUS_VI[name] ?? name);
+  const valueKey = str(p.status_effect_value);
+  const value = valueKey ? formatProp(obj(props[valueKey])) : null;
+  return {
+    // Dùng key của thông số thời gian để không lặp lại ở "Thông số khác"
+    key: value ? valueKey : key,
+    value: value ?? "",
+    label,
+    icon: iconOverride.startsWith("http") ? iconOverride : null,
+    tone: "default",
+    scale: null,
+  };
+}
 
 /** Chỉ số cộng thêm dạng [{name, bonus}] */
 const bonusStats = (props: Raw, list: unknown[]) =>
@@ -137,14 +290,31 @@ function sanitize(html: string): string {
     .trim();
 }
 
-/** Điền {s:Prop} và {g:citadel_inline_attribute:'X'} trong chuỗi bản địa hoá */
-function fill(template: string, value: (key: string) => string | null): string {
+/** Các con số trong bản tiếng Anh (API đã điền sẵn số), theo thứ tự xuất hiện */
+function numbersIn(english: string): string[] {
+  const text = english.replace(/<svg[\s\S]*?<\/svg>/gi, "").replace(/<[^>]+>/g, " ");
+  return [...text.matchAll(/\d+(?:\.\d+)?/g)].map((m) => fmt(parseFloat(m[0])));
+}
+
+/**
+ * Điền {s:Prop} và {g:citadel_inline_attribute:'X'} trong chuỗi bản địa hoá.
+ * Bản Việt hoá đôi khi đặt tên biến khác API (vd ImmobilizeTrap_CurseDuration ↔ TetherDuration):
+ * khi không tìm được, lấy con số cùng vị trí trong bản tiếng Anh.
+ */
+function fill(template: string, value: (key: string) => string | null, english = ""): string {
+  const fallback = numbersIn(english);
+  let index = 0;
   return template
     .replace(
       /\{g:citadel_inline_attribute:'([^']+)'\}/g,
       (_, a: string) => `<span class="inline-attribute-label ${a}">${VI_INLINE[a] ?? a}</span>`,
     )
-    .replace(/\{s:([A-Za-z0-9_]+)\}/g, (_, k: string) => value(k) ?? "?");
+    .replace(/\{g:citadel_binding:'([^']+)'\}/g, (_, k: string) => `<span class="keycap">${KEYS_VI[k] ?? k}</span>`)
+    .replace(/\{i:[A-Za-z0-9_]+\}/g, "N")
+    .replace(/\{s:([A-Za-z0-9_]+)\}/g, (_, k: string) => {
+      const i = index++;
+      return value(k) ?? fallback[i] ?? "?";
+    });
 }
 
 const rawNumber = (v: unknown) => {
@@ -172,7 +342,7 @@ export function buildItemTooltip(r: Raw): ItemTooltip {
       const a = obj(attr);
       const loc = str(a.loc_string);
       if (loc) {
-        const text = !usedViDesc && viDesc ? fill(viDesc, propValue) : loc;
+        const text = !usedViDesc && viDesc ? fill(viDesc, propValue, loc) : loc;
         usedViDesc ||= Boolean(viDesc);
         block.html += (block.html ? "<br>" : "") + sanitize(text);
       }
@@ -192,7 +362,8 @@ export function buildItemTooltip(r: Raw): ItemTooltip {
 
   // Trang bị không có tooltip_sections: dùng mô tả chung
   if (!blocks.length) {
-    const text = viDesc ? fill(viDesc, propValue) : str(obj(r.description).desc);
+    const en = str(obj(r.description).desc);
+    const text = viDesc ? fill(viDesc, propValue, en) : en;
     if (text) blocks.push({ kind: "passive", cooldown: null, html: sanitize(text), important: [], basic: [] });
   }
   // Hồi chiêu của trang bị nội tại không nằm trong section "active"
@@ -216,6 +387,8 @@ export function buildItemTooltip(r: Raw): ItemTooltip {
     enhanced: arr(r.upgrades).flatMap((u) => bonusStats(props, arr(obj(u).property_upgrades))),
     corrupted: bonusStats(props, arr(obj(r.corrupted_info).property_upgrades)),
     grounded: arr(r.shop_filters).includes("status_grounded"),
+    imbue: Boolean(r.imbue),
+    filters: arr(r.shop_filters).map(str).filter(Boolean),
     disables: [],
   };
 }
@@ -233,20 +406,25 @@ export function buildAbilityTooltip(r: Raw): AbilityTooltip {
   const sections: AbilityTooltip["sections"] = [];
   arr(obj(r.tooltip_details).info_sections).forEach((section, i) => {
     const s = obj(section);
-    const important = arr(s.properties_block).flatMap((b) =>
-      stats(
-        props,
-        arr(obj(b).properties).map((p) => obj(p).important_property),
-      ),
-    );
+    // Mỗi properties_block là một nhóm, có thể có tiêu đề ("Khi Đập Vào Tường:")
+    const groups = arr(s.properties_block)
+      .map((b) => ({
+        title: headerVi(str(obj(b).loc_string).trim()) || null,
+        stats: arr(obj(b).properties)
+          .map((p) => importantStat(props, obj(p)))
+          .filter((st): st is Stat => st !== null),
+      }))
+      .filter((g) => g.stats.length || g.title);
     const basic = stats(props, arr(s.basic_properties));
-    [...important, ...basic].forEach((st) => shown.add(st.key));
-    const loc = i === 0 && viDesc.desc ? fill(viDesc.desc, propValue) : str(s.loc_string);
-    sections.push({ html: sanitize(loc), important, basic });
+    [...groups.flatMap((g) => g.stats), ...basic].forEach((st) => shown.add(st.key));
+    const en = str(s.loc_string);
+    const loc = i === 0 && viDesc.desc ? fill(viDesc.desc, propValue, en) : en;
+    sections.push({ html: sanitize(loc), groups, basic });
   });
   if (!sections.length) {
-    const loc = viDesc.desc ? fill(viDesc.desc, propValue) : str(description.desc);
-    sections.push({ html: sanitize(loc), important: [], basic: [] });
+    const en = str(description.desc);
+    const loc = viDesc.desc ? fill(viDesc.desc, propValue, en) : en;
+    sections.push({ html: sanitize(loc), groups: [], basic: [] });
   }
 
   const tiers = arr(r.upgrades)
@@ -255,10 +433,11 @@ export function buildAbilityTooltip(r: Raw): AbilityTooltip {
       const list = arr(obj(u).property_upgrades);
       const bonus = new Map(list.map((p) => [str(obj(p).name), rawNumber(obj(p).bonus)] as const));
       const key = (["t1_desc", "t2_desc", "t3_desc"] as const)[i];
-      const template = viDesc[key] ?? str(description[key]);
+      const en = str(description[key]);
+      const template = viDesc[key] ?? en;
       return {
         cost: TIER_COSTS[i],
-        html: sanitize(fill(template, (k) => bonus.get(k) ?? propValue(k))),
+        html: sanitize(fill(template, (k) => bonus.get(k) ?? null, en)),
         changes: bonusStats(props, list),
       };
     });

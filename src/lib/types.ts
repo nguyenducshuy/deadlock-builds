@@ -103,6 +103,10 @@ export type ItemTooltip = {
   corrupted: Stat[];
   /** Trang bị "Kéo Xuống Đất": vô hiệu kỹ năng di chuyển */
   grounded: boolean;
+  /** Phù phép: gắn vào một kỹ năng để cường hoá (trường `imbue`) */
+  imbue: boolean;
+  /** Mã phân loại shop gốc (status_stun, hp, …) để lọc theo danh mục */
+  filters: string[];
   /** Các kỹ năng di chuyển bị vô hiệu */
   disables: AbilityRef[];
 };
@@ -113,7 +117,8 @@ export type AbilityTooltip = {
   chargeCooldown: string | null;
   /** Thông số nhỏ ở đầu (tầm, bán kính, thời gian) */
   chips: Stat[];
-  sections: { html: string; important: Stat[]; basic: Stat[] }[];
+  /** Mỗi đoạn: mô tả + các nhóm ô thông số (có tiêu đề như "Khi Đập Vào Tường:") + dòng thông số phụ */
+  sections: { html: string; groups: { title: string | null; stats: Stat[] }[]; basic: Stat[] }[];
   /** 3 bậc nâng cấp: giá điểm kỹ năng + mô tả + thông số thay đổi */
   tiers: { cost: number; html: string; changes: Stat[] }[];
   /** "Kỹ năng" / "Tuyệt chiêu" */
