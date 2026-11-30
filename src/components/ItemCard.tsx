@@ -23,17 +23,22 @@ export function winColor(win: number) {
 
 /**
  * Hình khung theo kiểu kích hoạt, như shop trong game:
- * Nội Tại = chữ nhật bo nhẹ · Kích Hoạt = bo tròn 2 góc trên · Dùng Ngay / Bật-Tắt = bo tròn 1 góc.
+ * - Nội Tại: chữ nhật bo nhẹ.
+ * - Kích Hoạt: đỉnh là mái vòm tròn (bo theo nửa chiều rộng ô), icon nằm trong khung tròn.
+ * - Dùng Ngay / Bật-Tắt: chỉ góc trên phải bo vòm, icon nằm trong khung tròn.
  */
-function shapeOf(item: Item) {
+function shapeOf(item: Item): { card: string; round: boolean } {
   switch (item.tooltip?.activation) {
     case "Kích Hoạt":
-      return "rounded-b-lg rounded-t-[30px]";
+      return {
+        card: "rounded-b-lg [border-top-left-radius:50%_46px] [border-top-right-radius:50%_46px]",
+        round: true,
+      };
     case "Dùng Ngay":
     case "Bật / Tắt":
-      return "rounded-b-lg rounded-tl-lg rounded-tr-[30px]";
+      return { card: "rounded-b-lg rounded-tl-lg [border-top-right-radius:60%_52px]", round: true };
     default:
-      return "rounded-lg";
+      return { card: "rounded-md", round: false };
   }
 }
 
@@ -59,6 +64,7 @@ export function ItemCard({
   const img = size === "lg" ? "h-16 w-16" : size === "sm" ? "h-10 w-10" : "h-12 w-12";
   const u = item.usage;
   const active = item.tooltip?.activation && item.tooltip.activation !== "Nội Tại";
+  const shape = shapeOf(item);
   return (
     <Hover content={<ItemTooltipCard item={item} />} className="block h-full">
       <div
@@ -71,18 +77,27 @@ export function ItemCard({
         onMouseLeave={onHoverChange ? () => onHoverChange(false) : undefined}
         onFocus={onHoverChange ? () => onHoverChange(true) : undefined}
         onBlur={onHoverChange ? () => onHoverChange(false) : undefined}
-        className={`relative flex h-full cursor-help flex-col items-center gap-1 overflow-hidden px-1.5 pb-2 pt-2.5 text-center shadow-[0_4px_12px_-4px_rgba(0,0,0,0.6)] ring-2 transition duration-150 hover:-translate-y-0.5 motion-reduce:transition-none motion-reduce:hover:translate-y-0 ${shapeOf(item)} ${
+        className={`relative flex h-full cursor-help flex-col items-center gap-1 overflow-hidden px-1.5 pb-2 text-center shadow-[0_4px_12px_-4px_rgba(0,0,0,0.6)] ring-2 transition duration-150 hover:-translate-y-0.5 motion-reduce:transition-none motion-reduce:hover:translate-y-0 ${shape.card} ${shape.round ? "pt-1.5" : "pt-2.5"} ${
           related ? "z-10 scale-[1.04] !bg-white !bg-none text-[#1a1a1a] shadow-[0_0_24px_rgba(255,255,255,0.45)] ring-white" : `ring-transparent ${CARD[slot]}`
         } ${dim ? "opacity-25 saturate-50" : ""}`}
       >
-        <span className={`absolute inset-x-0 top-0 h-1 ${STRIP[slot]}`} />
+        {!shape.round && <span className={`absolute inset-x-0 top-0 h-1 ${STRIP[slot]}`} />}
         {item.tooltip?.imbue && (
           // Ruy băng "PHÙ PHÉP" như trong shop của game
           <span className="absolute left-1/2 top-[42%] z-10 -translate-x-1/2 -rotate-6 whitespace-nowrap rounded-sm bg-[#3b2a5c] px-1.5 py-px text-[9px] font-black uppercase tracking-wide text-white shadow">
             Phù phép
           </span>
         )}
-        {item.image ? (
+        {shape.round ? (
+          // Trang bị kích hoạt: icon nằm trong khung tròn sáng như trong game
+          <span
+            className={`grid shrink-0 place-items-center rounded-full bg-[radial-gradient(circle_at_50%_40%,rgba(255,255,255,0.95),rgba(255,255,255,0.55)_70%)] shadow-[inset_0_-3px_6px_rgba(0,0,0,0.12),0_2px_4px_rgba(0,0,0,0.15)] ring-1 ring-black/10 ${
+              size === "lg" ? "h-[72px] w-[72px]" : size === "sm" ? "h-12 w-12" : "h-[60px] w-[60px]"
+            }`}
+          >
+            {item.image && <img src={item.image} alt="" loading="lazy" className={`${img} rounded-full object-contain drop-shadow`} />}
+          </span>
+        ) : item.image ? (
           <img src={item.image} alt="" loading="lazy" className={`${img} object-contain drop-shadow`} />
         ) : (
           <div className={img} />
