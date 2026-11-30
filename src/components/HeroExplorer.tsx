@@ -138,7 +138,7 @@ export function HeroExplorer({ heroes, items, initial }: { heroes: HeroTile[]; i
         <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#0b0d0d] via-[#0b0d0d]/70 to-transparent lg:from-[#0b0d0d]/90 lg:via-transparent" />
         <div className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#0b0d0d] to-transparent" />
 
-        <div className="relative mx-auto grid max-w-7xl gap-4 px-3 pb-6 pt-5 sm:px-4 lg:min-h-[calc(100vh-64px)] lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:pt-8">
+        <div className="relative grid gap-4 px-3 pb-6 pt-5 sm:px-6 lg:min-h-[calc(100vh-64px)] lg:grid-cols-[minmax(0,46%)_minmax(0,1fr)] lg:gap-8 lg:px-8 lg:pt-8 xl:px-12">
           {/* --- Lưới tướng --- */}
           <div className="order-2 lg:order-1">
             <div className="mb-3 flex flex-wrap items-end justify-between gap-2">
@@ -187,8 +187,8 @@ export function HeroExplorer({ heroes, items, initial }: { heroes: HeroTile[]; i
                         {h.builds}
                       </span>
                     )}
-                    <span className="absolute inset-x-0 bottom-0 flex justify-center bg-gradient-to-t from-black/80 to-transparent pb-1 pt-3">
-                      <Difficulty value={h.complexity} />
+                    <span className="absolute inset-x-0 bottom-0 flex justify-center bg-gradient-to-t from-black/70 to-transparent pb-1 pt-2">
+                      <Difficulty value={h.complexity} size="sm" />
                     </span>
                   </button>
                 );
@@ -204,12 +204,12 @@ export function HeroExplorer({ heroes, items, initial }: { heroes: HeroTile[]; i
                 key={d.art}
                 src={d.art}
                 alt={hero.name}
-                className="pointer-events-none absolute bottom-0 left-0 h-[82%] w-auto max-w-[75%] object-contain object-bottom drop-shadow-[0_20px_40px_rgba(0,0,0,0.6)] [mask-image:linear-gradient(to_bottom,black_72%,transparent_98%)] lg:left-[2%] lg:h-[88%]"
+                className="pointer-events-none absolute bottom-0 left-0 h-[82%] w-auto max-w-[75%] object-contain object-bottom drop-shadow-[0_20px_40px_rgba(0,0,0,0.6)] [mask-image:linear-gradient(to_bottom,black_72%,transparent_98%)] lg:left-[6%] lg:h-[90%]"
               />
             )}
 
             {/* Tên + thẻ + kỹ năng (góc phải dưới như game) */}
-            <div className="absolute inset-x-0 bottom-0 flex flex-col items-end gap-3 pr-12 sm:pr-16">
+            <div className="absolute inset-x-0 bottom-0 flex flex-col items-end gap-3 pb-2 pr-12 sm:pr-16 lg:pb-6">
               {hero.nameImage ? (
                 <img src={hero.nameImage} alt={hero.name} className="h-16 w-auto max-w-[70%] object-contain drop-shadow-[0_6px_16px_rgba(0,0,0,0.7)] sm:h-24 lg:h-28" />
               ) : (
@@ -288,7 +288,7 @@ export function HeroExplorer({ heroes, items, initial }: { heroes: HeroTile[]; i
 
         {/* Điện thoại / tablet: bảng chỉ số hiện ngay dưới */}
         {panel && (
-          <div className="relative mx-auto max-w-7xl px-3 pb-5 sm:px-4 lg:hidden">
+          <div className="relative px-3 pb-5 sm:px-6 lg:hidden">
             <StatPanel id={panel} d={d} />
           </div>
         )}
