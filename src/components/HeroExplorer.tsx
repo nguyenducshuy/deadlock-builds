@@ -1,0 +1,351 @@
+"use client";
+
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import type { HeroPayload, Item } from "@/lib/types";
+import { withUsage } from "@/lib/usage";
+import { AdminLink } from "./AdminLink";
+import { BuildCard } from "./BuildCard";
+import { Difficulty } from "./HeroGrid";
+import { HeroItems } from "./HeroItems";
+import { StatPanel, type PanelId } from "./HeroStatPanels";
+import { Hover } from "./Hover";
+import { AbilityTooltipCard } from "./tooltips";
+
+export type HeroTile = {
+  id: number;
+  name: string;
+  card: string | null;
+  role: string;
+  tags: string[];
+  complexity: number | null;
+  builds: number;
+};
+
+const fold = (s: string) =>
+  s
+    .normalize("NFD")
+    .replace(/[̀-ͯ]/g, "")
+    .replace(/[đĐ]/g, "d")
+    .toLowerCase();
+
+const TABS: { id: PanelId; label: string; icon: React.ReactNode }[] = [
+  {
+    id: "weapon",
+    label: "Chỉ số vũ khí",
+    icon: (
+      <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2.2" aria-hidden>
+        <circle cx="12" cy="12" r="8" />
+        <circle cx="12" cy="12" r="3" />
+        <path d="M12 1v4M12 19v4M1 12h4M19 12h4" />
+      </svg>
+    ),
+  },
+  {
+    id: "vitality",
+    label: "Chỉ số phòng thủ",
+    icon: (
+      <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2.2" aria-hidden>
+        <path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3Z" />
+        <path d="M9 12h6M12 9v6" />
+      </svg>
+    ),
+  },
+  {
+    id: "spirit",
+    label: "Chỉ số phép",
+    icon: (
+      <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2.2" aria-hidden>
+        <path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9L12 2.5Z" />
+      </svg>
+    ),
+  },
+  {
+    id: "boons",
+    label: "Phần thưởng ân huệ",
+    icon: (
+      <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2.2" aria-hidden>
+        <path d="M12 3 21 12 12 21 3 12Z" />
+        <path d="M12 8v8M8 12h8" />
+      </svg>
+    ),
+  },
+];
+
+function Section({ id, title, action, children }: { id?: string; title: string; action?: React.ReactNode; children: React.ReactNode }) {
+  return (
+    <section id={id} className="paper scroll-mt-20 rounded-2xl p-4 sm:p-5">
+      <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+        <h2 className="font-display text-xl text-white sm:text-2xl">{title}</h2>
+        {action}
+      </div>
+      {children}
+    </section>
+  );
+}
+
+/** Màn chọn tướng giống game + toàn bộ thông tin tướng khi cuộn xuống */
+export function HeroExplorer({ heroes, items, initial }: { heroes: HeroTile[]; items: Item[]; initial: HeroPayload }) {
+  const [payload, setPayload] = useState<HeroPayload>(initial);
+  const [loadingId, setLoadingId] = useState<number | null>(null);
+  const [panel, setPanel] = useState<PanelId | null>(null);
+  const [query, setQuery] = useState("");
+  const cacheRef = useRef(new Map<number, HeroPayload>([[initial.detail.hero.id, initial]]));
+  const d = payload.detail;
+  const hero = d.hero;
+
+  const select = useCallback(async (id: number) => {
+    setPanel(null);
+    // Đổi đường dẫn để chia sẻ / tải lại vẫn đúng tướng
+    window.history.replaceState(null, "", `/heroes/${id}`);
+    const cached = cacheRef.current.get(id);
+    if (cached) return setPayload(cached);
+    setLoadingId(id);
+    try {
+      const res = await fetch(`/api/heroes/${id}`);
+      if (!res.ok) throw new Error(String(res.status));
+      const data = (await res.json()) as HeroPayload;
+      cacheRef.current.set(id, data);
+      setPayload(data);
+    } catch {
+      window.location.href = `/heroes/${id}`;
+    } finally {
+      setLoadingId(null);
+    }
+  }, []);
+
+  // Esc đóng bảng chỉ số
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setPanel(null);
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, []);
+
+  const q = fold(query.trim());
+  const heroItems = useMemo(() => withUsage(items, payload.usage, `với ${hero.name}`), [items, payload.usage, hero.name]);
+  const builds = payload.builds;
+
+  return (
+    <div className="space-y-8">
+      {/* ===== Màn chọn tướng ===== */}
+      <section className="relative left-1/2 -mt-5 w-screen -translate-x-1/2 overflow-hidden border-b border-white/5 bg-[#0b0d0d] sm:-mt-8">
+        {hero.background && (
+          <img
+            src={hero.background}
+            alt=""
+            className="pointer-events-none absolute inset-0 h-full w-full object-cover object-[75%_center] opacity-95"
+          />
+        )}
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#0b0d0d] via-[#0b0d0d]/70 to-transparent lg:from-[#0b0d0d]/90 lg:via-transparent" />
+        <div className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#0b0d0d] to-transparent" />
+
+        <div className="relative mx-auto grid max-w-7xl gap-4 px-3 pb-6 pt-5 sm:px-4 lg:min-h-[calc(100vh-64px)] lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] lg:pt-8">
+          {/* --- Lưới tướng --- */}
+          <div className="order-2 lg:order-1">
+            <div className="mb-3 flex flex-wrap items-end justify-between gap-2">
+              <h1 className="font-display text-3xl uppercase tracking-wide text-[#8fa59c] sm:text-4xl">Chọn tướng</h1>
+              <input
+                className="input !w-full !rounded-lg !bg-black/40 sm:!w-56"
+                placeholder="Tìm tướng, vai trò…"
+                aria-label="Tìm tướng"
+                value={query}
+                onChange={(e) => setQuery(e.target.value)}
+              />
+            </div>
+            <div className="grid grid-cols-6 gap-1.5 sm:grid-cols-8 lg:grid-cols-7 xl:grid-cols-8">
+              {heroes.map((h) => {
+                const match = !q || fold([h.name, h.role, ...h.tags].join(" ")).includes(q);
+                const active = h.id === hero.id;
+                return (
+                  <button
+                    key={h.id}
+                    type="button"
+                    onClick={() => select(h.id)}
+                    aria-pressed={active}
+                    aria-label={`${h.name}${h.builds ? `, ${h.builds} build` : ""}`}
+                    title={h.name}
+                    className={`group relative aspect-[3/4] overflow-hidden rounded-[3px] bg-[#1b1f1e] ring-2 transition duration-150 ${
+                      active
+                        ? "z-10 scale-105 ring-[#e9e4d8] shadow-[0_0_18px_rgba(233,228,216,0.35)]"
+                        : "ring-black/60 hover:ring-white/50"
+                    } ${match ? "" : "opacity-20"}`}
+                  >
+                    {h.card && (
+                      <img
+                        src={h.card}
+                        alt=""
+                        loading="lazy"
+                        className={`h-full w-full object-cover transition duration-200 ${active ? "" : "brightness-[0.8] group-hover:brightness-100"}`}
+                      />
+                    )}
+                    {loadingId === h.id && (
+                      <span className="absolute inset-0 grid place-items-center bg-black/50">
+                        <span className="h-5 w-5 animate-spin rounded-full border-2 border-white/30 border-t-white" />
+                      </span>
+                    )}
+                    {h.builds > 0 && (
+                      <span className="absolute right-0.5 top-0.5 rounded-sm bg-gold px-1 text-[9px] font-black text-[#17130b]">
+                        {h.builds}
+                      </span>
+                    )}
+                    <span className="absolute inset-x-0 bottom-0 flex justify-center bg-gradient-to-t from-black/80 to-transparent pb-1 pt-3">
+                      <Difficulty value={h.complexity} />
+                    </span>
+                  </button>
+                );
+              })}
+            </div>
+            <p className="mt-3 text-xs text-white/45">Bấm vào tướng để xem · số vàng ở góc = số build · vạch dưới = độ khó.</p>
+          </div>
+
+          {/* --- Ảnh lớn + tên + kỹ năng + bảng chỉ số --- */}
+          <div className="relative order-1 min-h-[500px] sm:min-h-[560px] lg:order-2 lg:min-h-0">
+            {d.art && (
+              <img
+                key={d.art}
+                src={d.art}
+                alt={hero.name}
+                className="pointer-events-none absolute bottom-0 left-0 h-[82%] w-auto max-w-[75%] object-contain object-bottom drop-shadow-[0_20px_40px_rgba(0,0,0,0.6)] [mask-image:linear-gradient(to_bottom,black_72%,transparent_98%)] lg:left-[2%] lg:h-[88%]"
+              />
+            )}
+
+            {/* Tên + thẻ + kỹ năng (góc phải dưới như game) */}
+            <div className="absolute inset-x-0 bottom-0 flex flex-col items-end gap-3 pr-12 sm:pr-16">
+              {hero.nameImage ? (
+                <img src={hero.nameImage} alt={hero.name} className="h-16 w-auto max-w-[70%] object-contain drop-shadow-[0_6px_16px_rgba(0,0,0,0.7)] sm:h-24 lg:h-28" />
+              ) : (
+                <h2 className="font-display text-5xl text-white drop-shadow-lg">{hero.name}</h2>
+              )}
+              <p className="max-w-md text-right text-sm font-semibold text-[#cfeee2] drop-shadow sm:text-base">{hero.role}</p>
+              <div className="flex flex-wrap justify-end gap-2">
+                {hero.tags.map((t, i) => (
+                  <span
+                    key={t}
+                    className={`bg-gradient-to-b from-[#3f9a78] to-[#2b7058] px-3 py-1 font-display text-sm uppercase text-white shadow-lg sm:text-lg ${
+                      i % 2 ? "rotate-2" : "-rotate-1"
+                    }`}
+                  >
+                    {t}
+                  </span>
+                ))}
+              </div>
+              <div className="flex gap-2 sm:gap-3">
+                {d.abilities.map((a, i) => (
+                  <Hover key={a.id} content={<AbilityTooltipCard ability={a} />}>
+                    <span
+                      tabIndex={0}
+                      role="button"
+                      aria-label={`Kỹ năng ${i + 1}: ${a.name}`}
+                      className="group grid h-14 w-14 cursor-help place-items-center rounded-full bg-[radial-gradient(circle_at_50%_35%,#3f9a78,#1f5a48)] shadow-[0_6px_18px_-4px_rgba(0,0,0,0.8)] ring-2 ring-[#0b0d0d]/60 transition hover:scale-110 hover:ring-[#7ff0c8] sm:h-[72px] sm:w-[72px]"
+                    >
+                      {a.image && <img src={a.image} alt="" className="h-9 w-9 object-contain sm:h-11 sm:w-11" />}
+                    </span>
+                  </Hover>
+                ))}
+              </div>
+              <a
+                href="#hero-builds"
+                className="mt-1 inline-flex items-center gap-1 rounded-full bg-black/50 px-4 py-1.5 text-sm font-semibold text-white ring-1 ring-white/15 hover:bg-black/70"
+              >
+                Xem build & thông tin <span aria-hidden>↓</span>
+              </a>
+            </div>
+
+            {/* Thanh nút bảng chỉ số (cạnh phải như game) */}
+            <div
+              className="absolute right-0 top-1/2 z-20 flex -translate-y-1/2 flex-col gap-2"
+              onMouseLeave={() => setPanel(null)}
+            >
+              {TABS.map((t) => (
+                <button
+                  key={t.id}
+                  type="button"
+                  aria-label={t.label}
+                  aria-expanded={panel === t.id}
+                  title={t.label}
+                  onMouseEnter={() => setPanel(t.id)}
+                  onFocus={() => setPanel(t.id)}
+                  onClick={(e) => {
+                    // Chuột: rê là mở (không bật/tắt khi bấm). Cảm ứng / bàn phím: bấm để bật/tắt.
+                    const type = (e.nativeEvent as PointerEvent).pointerType;
+                    if (type === "mouse") return setPanel(t.id);
+                    setPanel(panel === t.id ? null : t.id);
+                  }}
+                  className={`grid h-10 w-10 place-items-center rounded-l-full rounded-r-md transition sm:h-11 sm:w-12 ${
+                    panel === t.id ? "bg-white text-[#17130b]" : "bg-black/55 text-white/80 ring-1 ring-white/10 hover:bg-black/75 hover:text-white"
+                  }`}
+                >
+                  {t.icon}
+                </button>
+              ))}
+              {panel && (
+                <div className="absolute right-full top-1/2 mr-2 hidden w-[min(540px,calc(100vw-80px))] -translate-y-1/2 lg:block">
+                  <StatPanel id={panel} d={d} />
+                </div>
+              )}
+            </div>
+          </div>
+        </div>
+
+        {/* Điện thoại / tablet: bảng chỉ số hiện ngay dưới */}
+        {panel && (
+          <div className="relative mx-auto max-w-7xl px-3 pb-5 sm:px-4 lg:hidden">
+            <StatPanel id={panel} d={d} />
+          </div>
+        )}
+      </section>
+
+      {/* ===== Phần cuộn xuống ===== */}
+      <div className="grid gap-6">
+        <Section
+          id="hero-builds"
+          title={`Build ${hero.name} (${builds.length})`}
+          action={<AdminLink href={`/admin/builds/new?hero=${hero.id}`}>+ Tạo build cho {hero.name}</AdminLink>}
+        >
+          {builds.length === 0 ? (
+            <p className="text-sm text-muted">Chưa có build nào cho tướng này.</p>
+          ) : (
+            <div className="grid gap-3 md:grid-cols-2">
+              {builds.map((b) => (
+                <BuildCard key={b.id} build={b} hero={hero} />
+              ))}
+            </div>
+          )}
+        </Section>
+
+        <Section title="Kỹ năng">
+          <div className="grid gap-4 xl:grid-cols-2">
+            {d.abilities.map((a) => (
+              <div key={a.id} className="[&>*]:!w-full [&>*]:!max-w-none">
+                <AbilityTooltipCard ability={a} />
+              </div>
+            ))}
+          </div>
+        </Section>
+
+        <Section title={`Trang bị với ${hero.name}`}>
+          <HeroItems items={heroItems} heroName={hero.name} />
+        </Section>
+
+        {(hero.playstyle || hero.lore) && (
+          <div className="grid gap-6 lg:grid-cols-2">
+            {hero.playstyle && (
+              <Section title="Lối chơi">
+                <p className="whitespace-pre-line leading-relaxed text-text/90">{hero.playstyle}</p>
+              </Section>
+            )}
+            {hero.lore && (
+              <Section title="Tiểu sử">
+                <details className="group">
+                  <summary className="cursor-pointer list-none">
+                    <p className="line-clamp-4 whitespace-pre-line leading-relaxed text-text/80 group-open:line-clamp-none">{hero.lore}</p>
+                    <span className="mt-2 inline-block text-sm font-semibold text-gold group-open:hidden">Đọc tiếp ▾</span>
+                  </summary>
+                </details>
+              </Section>
+            )}
+          </div>
+        )}
+      </div>
+    </div>
+  );
+}

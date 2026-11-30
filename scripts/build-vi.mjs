@@ -44,6 +44,10 @@ const names = {};
 const quips = {};
 const roles = {};
 
+// Tên súng của tướng: citadel_weapon_<tướng>_set
+for (const t of [heroes, modNames])
+  for (const [k, v] of t) if (/^citadel_weapon_[a-z0-9_]+$/.test(k) && v.trim()) names[k] ??= clean(v);
+
 // Tên item shop (upgrade_*)
 for (const [k, v] of modNames) {
   if (!k.endsWith("_search") && v.trim()) names[k] = clean(v);
@@ -129,6 +133,17 @@ for (const [k, v] of heroes) {
 }
 for (const info of Object.values(heroInfo)) if (info.tags) info.tags = info.tags.filter(Boolean);
 
+// Bảng chỉ số tướng: StatDesc_BulletDamage → "Sát Thương Đạn"; thuộc tính súng: "Bắn Nhanh", "Tầm Xa"
+const statDesc = {};
+const weaponAttrs = {};
+for (const t of all)
+  for (const [k, v] of t) {
+    let m = /^StatDesc_([A-Za-z0-9]+)$/.exec(k);
+    if (m && v.trim()) statDesc[m[1]] ??= clean(v);
+    m = /^Attribute_(EWeaponAttribute_[A-Za-z0-9]+)$/.exec(k);
+    if (m && v.trim()) weaponAttrs[m[1]] ??= clean(v);
+  }
+
 // ----- Từ điển Anh → Việt học từ dữ liệu deadlock-api -----
 // Nhiều thông số không có key <TênThôngSố>_label trong bản Việt hoá, nhưng cùng nhãn tiếng Anh
 // đã có bản dịch ở thông số khác. Tiêu đề nhóm ("On Hero Collide:") dịch qua key <class>_<slug>_header.
@@ -182,6 +197,8 @@ const out = {
   inline,
   filters,
   heroes: heroInfo,
+  statDesc,
+  weaponAttrs,
 };
 const outFile = path.join(root, "src/data/vi.json");
 fs.mkdirSync(path.dirname(outFile), { recursive: true });

@@ -171,3 +171,38 @@ export type BuildInput = {
 export const MAX_STEPS_PER_ABILITY = 4;
 export const ABILITY_COUNT = 4;
 export const STEP_LABELS = ["Mở", "T1", "T2", "T3"];
+
+// ---------- Màn chọn tướng (trang chủ) ----------
+
+export type StatCell = { label: string; value: string; scale?: string };
+
+/** Toàn bộ dữ liệu cho màn chọn tướng kiểu game */
+export type HeroDetail = {
+  hero: Hero;
+  abilities: Item[];
+  /** Ảnh tướng tách nền cỡ lớn (đặt trên ảnh nền) */
+  art: string | null;
+  weapon: {
+    name: string;
+    image: string | null;
+    attributes: string[];
+    dps: string | null;
+    falloff: [string, string] | null;
+    stats: StatCell[];
+    melee: StatCell[];
+  } | null;
+  vitality: { stats: StatCell[]; movement: StatCell[] };
+  spirit: { stats: StatCell[]; scaling: { icon: string | null; label: string; value: string }[] };
+  boons: {
+    max: number;
+    unlockAt: number[];
+    perBoon: StatCell[];
+  };
+};
+
+/** Gói gửi về khi bấm chọn một tướng */
+export type HeroPayload = {
+  detail: HeroDetail;
+  builds: Build[];
+  usage: Record<number, { pick: number; win: number }>;
+};

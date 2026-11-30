@@ -329,16 +329,7 @@ export const getItemUsage = cache(async (heroId?: number): Promise<Map<number, {
   return usage;
 });
 
-const pct = (n: number) => `${(n * 100).toLocaleString("vi-VN", { maximumFractionDigits: n < 0.1 ? 1 : 0 })}%`;
-
-/** Gắn "Được mua trong X% số trận" vào trang bị */
-export function withUsage(items: Item[], usage: Map<number, { pick: number; win: number }>, scope: string): Item[] {
-  if (!usage.size) return items;
-  return items.map((i) => {
-    const u = usage.get(i.id);
-    return u ? { ...i, usage: { pick: pct(u.pick), win: pct(u.win), scope, pickN: u.pick, winN: u.win } } : i;
-  });
-}
+export { withUsage } from "./usage";
 
 /** 4 kỹ năng của tướng theo thứ tự ô 1-4 */
 export const getHeroAbilities = cache(async (hero: Hero): Promise<Item[]> => {
@@ -350,3 +341,21 @@ export const getHeroAbilities = cache(async (hero: Hero): Promise<Item[]> => {
   if (fromSignatures.length) return fromSignatures.slice(0, 4);
   return items.filter((i) => i.type === "ability" && !i.className.includes("melee")).slice(0, 4);
 });
+
+// ---------- Dữ liệu thô cho màn chọn tướng (src/lib/heroDetail.ts) ----------
+
+/** JSON gốc của một tướng (starting_stats, shop_stat_display, level_info, …) */
+export const getHeroRaw = cache(async (id: number): Promise<Raw | null> => {
+  const data = (await getJson("/heroes?only_active=true")) ?? (await getJson("/heroes"));
+  if (!Array.isArray(data)) return null;
+  const found = data.find((h) => num(obj(h).id) === id);
+  return found ? obj(found) : null;
+});
+
+/** JSON gốc của một item theo class_name (vd: vũ khí của tướng) */
+export const getItemRaw = cache(async (className: string): Promise<Raw | null> => {
+  const data = await getJson(`/items/${className}`);
+  return data && typeof data === "object" ? obj(data) : null;
+});
+
+export { VI_NAMES };

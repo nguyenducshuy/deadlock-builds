@@ -77,6 +77,8 @@ body {
   font-family: var(--font-sans);
   font-size: 15px;
   min-height: 100vh;
+  /* Khối tràn hết chiều ngang (màn chọn tướng) không tạo thanh cuộn ngang */
+  overflow-x: clip;
 }
 
 /* Tiêu đề: Radiance đậm như tên kỹ năng / trang bị trong game */
