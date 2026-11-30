@@ -21,32 +21,59 @@ export function winColor(win: number) {
   return win >= 0.52 ? "text-[#2f8a2a]" : win < 0.48 ? "text-[#b3362a]" : "text-current opacity-75";
 }
 
+/**
+ * Hình khung theo kiểu kích hoạt, như shop trong game:
+ * Nội Tại = chữ nhật bo nhẹ · Kích Hoạt = bo tròn 2 góc trên · Dùng Ngay / Bật-Tắt = bo tròn 1 góc.
+ */
+function shapeOf(item: Item) {
+  switch (item.tooltip?.activation) {
+    case "Kích Hoạt":
+      return "rounded-b-lg rounded-t-[30px]";
+    case "Dùng Ngay":
+    case "Bật / Tắt":
+      return "rounded-b-lg rounded-tl-lg rounded-tr-[30px]";
+    default:
+      return "rounded-lg";
+  }
+}
+
 export function ItemCard({
   item,
   dim = false,
   size = "md",
   showUsage = false,
+  related = false,
+  onHoverChange,
 }: {
   item: Item;
   dim?: boolean;
   size?: "sm" | "md" | "lg";
   /** Hiện tỉ lệ mua / thắng dưới tên */
   showUsage?: boolean;
+  /** Đang được làm sáng vì là trang bị cha / con của trang bị đang rê chuột */
+  related?: boolean;
+  /** Báo cho shop biết đang rê chuột vào trang bị nào (để làm mờ / làm sáng) */
+  onHoverChange?: (on: boolean) => void;
 }) {
   const slot = item.slot ?? "weapon";
   const img = size === "lg" ? "h-16 w-16" : size === "sm" ? "h-10 w-10" : "h-12 w-12";
   const u = item.usage;
+  const active = item.tooltip?.activation && item.tooltip.activation !== "Nội Tại";
   return (
     <Hover content={<ItemTooltipCard item={item} />} className="block h-full">
       <div
         tabIndex={0}
         role="button"
-        aria-label={`${item.name}${item.nameAlt ? ` (${item.nameAlt})` : ""}${item.cost ? `, ${item.cost} linh hồn` : ""}${
-          u ? `, mua ${u.pick}, thắng ${u.win}` : ""
-        }`}
-        className={`relative flex h-full cursor-help flex-col items-center gap-1 overflow-hidden rounded-lg px-1.5 pb-2 pt-2.5 text-center shadow-[0_4px_12px_-4px_rgba(0,0,0,0.6)] ring-2 ring-transparent transition duration-150 hover:-translate-y-0.5 motion-reduce:transition-none motion-reduce:hover:translate-y-0 ${CARD[slot]} ${
-          dim ? "opacity-20" : ""
-        }`}
+        aria-label={`${item.name}${item.nameAlt ? ` (${item.nameAlt})` : ""}${active ? `, ${item.tooltip!.activation}` : ""}${
+          item.cost ? `, ${item.cost} linh hồn` : ""
+        }${u ? `, mua ${u.pick}, thắng ${u.win}` : ""}`}
+        onMouseEnter={onHoverChange ? () => onHoverChange(true) : undefined}
+        onMouseLeave={onHoverChange ? () => onHoverChange(false) : undefined}
+        onFocus={onHoverChange ? () => onHoverChange(true) : undefined}
+        onBlur={onHoverChange ? () => onHoverChange(false) : undefined}
+        className={`relative flex h-full cursor-help flex-col items-center gap-1 overflow-hidden px-1.5 pb-2 pt-2.5 text-center shadow-[0_4px_12px_-4px_rgba(0,0,0,0.6)] ring-2 transition duration-150 hover:-translate-y-0.5 motion-reduce:transition-none motion-reduce:hover:translate-y-0 ${shapeOf(item)} ${
+          related ? "z-10 scale-[1.04] !bg-white !bg-none text-[#1a1a1a] shadow-[0_0_24px_rgba(255,255,255,0.45)] ring-white" : `ring-transparent ${CARD[slot]}`
+        } ${dim ? "opacity-25 saturate-50" : ""}`}
       >
         <span className={`absolute inset-x-0 top-0 h-1 ${STRIP[slot]}`} />
         {item.tooltip?.imbue && (

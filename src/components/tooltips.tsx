@@ -1,4 +1,4 @@
-import type { AbilityRef, AbilityTooltip, Item, ItemUsage, Slot, Stat, StatTone } from "@/lib/types";
+import type { AbilityRef, AbilityTooltip, Item, ItemUsage, Slot, Stat } from "@/lib/types";
 
 /**
  * Thẻ tooltip mô phỏng giao diện trong game (đối chiếu ảnh chụp game tiếng Việt).
@@ -122,13 +122,27 @@ const ITEM_PALETTE: Record<Slot, Palette> = {
   },
 };
 
-/** Ô thông số kỹ năng: sát thương phép tím, vũ khí cam, hồi máu xanh, còn lại xám */
-const ABILITY_BOX: Record<StatTone, string> = {
-  spirit: "bg-[#5a4785] ring-[#b39cf0]/30",
-  weapon: "bg-[#6b4423] ring-[#f0b57a]/30",
-  vitality: "bg-[#38552a] ring-[#b4e08c]/30",
-  default: "bg-[#3c4245] ring-white/10",
-};
+/**
+ * Ô thông số kỹ năng như trong game: ô có nhân theo Sức Mạnh Phép (★) màu tím đậm viền tím,
+ * ô nhân theo Vũ Khí màu nâu cam, còn lại xám đậm.
+ */
+function abilityBox(s: Stat) {
+  if (s.scale?.kind === "spirit") return "bg-[linear-gradient(180deg,#3a2b5e,#2c2148)] ring-[#7d64c4]/70";
+  if (s.scale?.kind === "weapon") return "bg-[linear-gradient(180deg,#4a2e18,#3a2312)] ring-[#c98a4a]/60";
+  return "bg-[#2a282e] ring-white/12";
+}
+
+/** Biểu tượng điểm kỹ năng (hình thoi viền) như ô nâng cấp trong game */
+function AbilityPointIcon({ className = "h-3.5 w-3.5" }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} fill="none" stroke="currentColor" strokeWidth="2.6" aria-hidden>
+      <path d="M12 3 21 12 12 21 3 12Z" />
+      <path d="M12 9 15 12 12 15 9 12Z" fill="currentColor" stroke="none" />
+    </svg>
+  );
+}
+
+
 
 // ---------------- Thông số ----------------
 
@@ -370,7 +384,7 @@ export function AbilityTooltipCard({ ability }: { ability: Item }) {
   const t: AbilityTooltip | undefined = ability.abilityTooltip;
   return (
     <div className="w-[600px] max-w-[calc(100vw-16px)] space-y-1.5">
-      <div className="overflow-hidden rounded-lg border-2 border-[#4b5557] bg-[#2a2f31] shadow-[0_24px_60px_-12px_rgba(0,0,0,0.9)]">
+      <div className="overflow-hidden rounded-lg border-2 border-[#3f3b47] bg-[linear-gradient(180deg,#232129,#1a191e)] shadow-[0_24px_60px_-12px_rgba(0,0,0,0.9)]">
         <div className="space-y-3.5 p-5">
           {/* Tiêu đề + lượt dùng / hồi chiêu */}
           <div className="flex items-start gap-3">
@@ -427,10 +441,10 @@ export function AbilityTooltipCard({ ability }: { ability: Item }) {
                 {s.groups.map((g, gi) => (
                   <div key={gi} className="space-y-1">
                     {g.title && <div className="text-[14px] font-bold text-white/85">{g.title}</div>}
-                    <BoxGrid list={g.stats} box={(st) => ABILITY_BOX[st.tone]} />
+                    <BoxGrid list={g.stats} box={abilityBox} />
                   </div>
                 ))}
-                <RowGrid list={s.basic} bg="bg-[#363c3f]" />
+                <RowGrid list={s.basic} bg="bg-[#2a282e]" />
               </div>
             ))
           ) : (
@@ -445,9 +459,9 @@ export function AbilityTooltipCard({ ability }: { ability: Item }) {
       {t && t.tiers.length > 0 && (
         <div className="grid grid-cols-3 gap-1.5">
           {t.tiers.map((tier, i) => (
-            <div key={i} className="flex flex-col overflow-hidden rounded-lg border-2 border-[#4b5557] bg-[#2a2f31] shadow-lg">
-              <div className="flex items-center justify-center gap-1.5 py-1.5 text-[16px] font-bold text-[#7ff0c8]">
-                <SoulIcon className="h-4 w-4" />
+            <div key={i} className="flex flex-col overflow-hidden rounded-lg border-2 border-[#5a2a22] bg-[linear-gradient(180deg,#2e1916,#3c1c17)] shadow-lg">
+              <div className="flex items-center justify-center gap-1.5 py-1.5 text-[17px] font-bold text-[#ff6b4a]">
+                <AbilityPointIcon className="h-4 w-4" />
                 {tier.cost}
               </div>
               <div className="flex flex-1 items-center justify-center px-2.5 pb-3">

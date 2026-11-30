@@ -78,6 +78,14 @@ export function ItemShop({ items }: { items: Item[] }) {
     (!category || inCategory(i, category)) &&
     (!q || fold(i.name).includes(q) || fold(i.nameAlt).includes(q) || (i.tooltip?.tags ?? []).some((t) => fold(t).includes(q)));
   const filtering = Boolean(q || category);
+
+  // Rê chuột vào một trang bị: trang bị cha (Cần có) và con (Nâng cấp thành) sáng lên, còn lại mờ đi
+  const [hovered, setHovered] = useState<Item | null>(null);
+  const related = useMemo(() => {
+    if (!hovered?.tooltip) return null;
+    const names = [...hovered.tooltip.components, ...hovered.tooltip.upgradesTo].map((r) => r.name);
+    return names.length ? new Set(names) : null;
+  }, [hovered]);
   const found = filtering ? items.filter(matches).length : items.length;
 
   return (
@@ -175,7 +183,13 @@ export function ItemShop({ items }: { items: Item[] }) {
                 {items
                   .filter((i) => i.slot === c.slot && (i.cost ?? 0) === cost)
                   .map((item) => (
-                    <ItemCard key={item.id} item={item} dim={!matches(item)} />
+                    <ItemCard
+                      key={item.id}
+                      item={item}
+                      related={Boolean(related?.has(item.name))}
+                      dim={!matches(item) || Boolean(related && item.id !== hovered?.id && !related.has(item.name))}
+                      onHoverChange={(on) => setHovered((cur) => (on ? item : cur?.id === item.id ? null : cur))}
+                    />
                   ))}
               </div>
             ))}
