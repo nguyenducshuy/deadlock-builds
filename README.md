@@ -66,8 +66,9 @@ gh repo create nguyenducshuy/deadlock-builds --public --source . --push
   ```powershell
   npm run i18n:vi
   ```
-- Phông chữ **Deadlock VN Catalog** (Jost có thêm dấu tiếng Việt, giấy phép SIL OFL 1.1, xem `src/fonts/OFL.txt`) dùng cho toàn trang.
-- Không đưa VALVE Pulp và VALVE Oracle lên web, vì giấy phép của Valve chỉ cho dùng hai phông này trong game.
+- Phông chữ lấy từ gói Deadlock VN, đều đã có dấu tiếng Việt:
+  - **VALVE Pulp** cho tiêu đề, **VALVE Oracle** cho nội dung. Đây là nội dung game của Valve; điều khoản nằm trong `src/fonts/VALVE-FONTS.txt`, theo đó hai phông này chỉ được dùng trong game, phi thương mại.
+  - **Deadlock VN Catalog** (Jost, SIL OFL 1.1, xem `src/fonts/OFL.txt`) làm phông dự phòng.
 
 ## Ghi chú
 

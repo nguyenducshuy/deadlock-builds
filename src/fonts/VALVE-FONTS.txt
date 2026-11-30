@@ -1,0 +1,12 @@
+Deadlock VN Pulp / Deadlock VN Oracle
+=====================================
+
+These fonts are VALVE Pulp and VALVE Oracle from Deadlock with the missing Vietnamese letters added
+(built from each font's own accents and shapes). They are Valve game content:
+
+  "Copyright 2025 Valve Corp. All Rights Reserved. Like other Valve game content, you may use this font
+   to create Fan Art, as described in the Steam Subscriber Agreement."
+
+They are included only so Deadlock can display Vietnamese, in a free, non-commercial fan translation.
+Do not sell them or use them outside Deadlock. Valve Pulp and Valve Oracle are trademarks of
+Valve Corporation; designed by YouWorkForThem / Nicolas Massi for Valve.

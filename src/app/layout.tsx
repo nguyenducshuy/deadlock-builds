@@ -14,6 +14,24 @@ const catalog = localFont({
   ],
   variable: "--font-catalog",
   display: "swap",
+  preload: false, // chỉ là phông dự phòng
+});
+
+// VALVE Pulp / VALVE Oracle bổ sung dấu tiếng Việt — nội dung game của Valve, xem src/fonts/VALVE-FONTS.txt
+const pulp = localFont({
+  src: [{ path: "../fonts/DeadlockVN-Pulp-Bold.ttf", weight: "700" }],
+  variable: "--font-pulp",
+  display: "swap",
+});
+
+const oracle = localFont({
+  src: [
+    { path: "../fonts/DeadlockVN-Oracle-Medium.ttf", weight: "400 500", style: "normal" },
+    { path: "../fonts/DeadlockVN-Oracle-MediumItalic.ttf", weight: "400 500", style: "italic" },
+    { path: "../fonts/DeadlockVN-Oracle-SemiBold.ttf", weight: "600 900", style: "normal" },
+  ],
+  variable: "--font-oracle",
+  display: "swap",
 });
 
 export const metadata: Metadata = {
@@ -23,7 +41,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="vi" className={catalog.variable}>
+    <html lang="vi" className={`${catalog.variable} ${pulp.variable} ${oracle.variable}`}>
       <body className="antialiased">
         <header className="border-b border-line/70 bg-ink/80 backdrop-blur sticky top-0 z-20">
           <div className="mx-auto flex h-14 max-w-6xl items-center justify-between px-4">
