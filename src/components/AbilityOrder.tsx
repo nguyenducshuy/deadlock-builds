@@ -1,3 +1,4 @@
+import { img } from "@/lib/img";
 import { STEP_LABELS, type Item } from "@/lib/types";
 import { Hover } from "./Hover";
 import { AbilityTooltipCard } from "./tooltips";
@@ -15,7 +16,7 @@ function Label({ ability, slot }: { ability: Item | undefined; slot: number }) {
     <div className="flex cursor-help items-center gap-2.5 whitespace-nowrap">
       <span className="relative grid h-10 w-10 shrink-0 place-items-center rounded-full bg-gradient-to-b from-[#3a8c74] to-[#1d4d41] ring-2 ring-[#7ff0c8]/25">
         {ability?.image ? (
-          <img src={ability.image} alt="" className="h-6 w-6 object-contain" />
+          <img src={img(ability.image, 96)} alt="" className="h-6 w-6 object-contain" />
         ) : (
           <span className="text-white/70">{slot + 1}</span>
         )}

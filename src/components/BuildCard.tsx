@@ -1,3 +1,4 @@
+import { img } from "@/lib/img";
 import Link from "next/link";
 import type { Build, Hero } from "@/lib/types";
 
@@ -9,7 +10,7 @@ export function BuildCard({ build, hero }: { build: Build; hero?: Hero | null })
       className="group relative flex gap-3 overflow-hidden rounded-xl bg-white/[0.03] p-3 ring-1 ring-inset ring-white/5 transition hover:bg-white/[0.06] hover:ring-gold/40"
     >
       {hero?.icon && (
-        <img src={hero.icon} alt="" className="h-14 w-14 shrink-0 rounded-lg bg-black/30 object-cover ring-1 ring-white/10" />
+        <img src={img(hero.icon, 128)} alt="" className="h-14 w-14 shrink-0 rounded-lg bg-black/30 object-cover ring-1 ring-white/10" />
       )}
       <div className="min-w-0 flex-1">
         <div className="truncate font-display text-[17px] text-white transition group-hover:text-gold">{build.title}</div>

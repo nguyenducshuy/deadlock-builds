@@ -21,16 +21,8 @@ export type Hero = {
   lore: string;
   /** Độ khó 1-3 */
   complexity: number | null;
-  /** Chỉ số khởi đầu (Máu, Tốc độ, …) */
-  stats: { key: string; label: string; value: string }[];
   /** class_name vũ khí chính */
   weaponClass: string | null;
-};
-
-export type HeroWeapon = {
-  name: string;
-  image: string | null;
-  stats: { label: string; value: string }[];
 };
 
 /** Kỹ năng bị trang bị vô hiệu (vd: kỹ năng di chuyển bị Slowing Hex chặn) */

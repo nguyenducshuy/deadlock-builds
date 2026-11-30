@@ -13,5 +13,5 @@ export default async function HomePage() {
       </p>
     );
   }
-  return <HeroExplorer heroes={data.tiles} items={data.items} initial={data.initial} />;
+  return <HeroExplorer heroes={data.tiles} initial={data.initial} />;
 }

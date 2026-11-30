@@ -1,3 +1,4 @@
+import { img } from "@/lib/img";
 import type { Item, Slot } from "@/lib/types";
 import { Hover } from "./Hover";
 import { ItemTooltipCard } from "./tooltips";
@@ -25,7 +26,7 @@ export function ItemIcon({
       style={{ width: size, height: size }}
     >
       {item?.image ? (
-        <img src={item.image} alt={item.name} loading="lazy" className="h-[78%] w-[78%] object-contain" />
+        <img src={img(item.image, 128)} alt={item.name} loading="lazy" className="h-[78%] w-[78%] object-contain" />
       ) : (
         <span className="text-xs text-muted">?</span>
       )}

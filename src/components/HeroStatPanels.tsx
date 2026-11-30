@@ -1,3 +1,4 @@
+import { img } from "@/lib/img";
 import type { HeroDetail, StatCell } from "@/lib/types";
 
 /** Các bảng chỉ số như màn chọn tướng trong game (Vũ Khí / Phòng Thủ / Phép / Ân Huệ) */
@@ -62,7 +63,7 @@ export function WeaponPanel({ d }: { d: HeroDetail }) {
           </div>
         </div>
         <div className="relative w-40 shrink-0 text-right">
-          {w.image && <img src={w.image} alt="" className="ml-auto h-16 w-auto object-contain drop-shadow-lg" />}
+          {w.image && <img src={img(w.image, 384)} alt="" className="ml-auto h-16 w-auto object-contain drop-shadow-lg" />}
           {w.dps && (
             <div className="absolute right-0 top-0 text-[15px] font-bold text-white drop-shadow">
               {w.dps} <span className="text-[11px] opacity-75">DPS</span>
@@ -119,7 +120,7 @@ export function SpiritPanel({ d }: { d: HeroDetail }) {
             <div key={i} className="flex items-center gap-2 text-[14px]">
               {s.icon && (
                 <span className="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-white/15">
-                  <img src={s.icon} alt="" className="h-4 w-4 object-contain" />
+                  <img src={img(s.icon, 64)} alt="" className="h-4 w-4 object-contain" />
                 </span>
               )}
               <span className="flex-1 text-white/85">{s.label}</span>

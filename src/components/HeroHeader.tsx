@@ -1,3 +1,4 @@
+import { img } from "@/lib/img";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import type { Hero, Item } from "@/lib/types";
@@ -27,7 +28,7 @@ export function HeroHeader({
   return (
     <section className="relative overflow-hidden rounded-2xl border border-white/10 bg-[#0d1513]">
       {hero.background && (
-        <img src={hero.background} alt="" className="absolute inset-0 h-full w-full object-cover opacity-60" />
+        <img src={img(hero.background, 1920, 60)} alt="" className="absolute inset-0 h-full w-full object-cover opacity-60" />
       )}
       <div className="absolute inset-0 bg-gradient-to-r from-[#0b0f0e] via-[#0b0f0e]/70 to-[#0b0f0e]/10" />
       <div className="absolute inset-0 bg-gradient-to-t from-[#0b0f0e] via-transparent to-transparent" />
@@ -35,7 +36,7 @@ export function HeroHeader({
       <div className="relative flex flex-col gap-6 p-5 sm:flex-row sm:items-end sm:p-8">
         {hero.card && (
           <img
-            src={hero.card}
+            src={img(hero.card, 384)}
             alt={hero.name}
             className="w-32 shrink-0 self-start rounded-xl shadow-[0_16px_40px_-8px_rgba(0,0,0,0.9)] ring-1 ring-white/15 sm:w-44 sm:self-auto"
           />
@@ -87,7 +88,7 @@ export function HeroHeader({
                     aria-label={a.name}
                   >
                     <span className="relative grid h-14 w-14 place-items-center rounded-full sm:h-16 sm:w-16 bg-gradient-to-b from-[#3a8c74] to-[#1d4d41] shadow-[0_6px_18px_-4px_rgba(0,0,0,0.8)] ring-2 ring-[#7ff0c8]/25 transition group-hover:scale-105 group-hover:ring-[#7ff0c8]/80">
-                      {a.image && <img src={a.image} alt="" className="h-10 w-10 object-contain" />}
+                      {a.image && <img src={img(a.image, 96)} alt="" className="h-10 w-10 object-contain" />}
                       <span className="absolute -bottom-1 grid h-5 w-5 place-items-center rounded-full bg-[#0b0f0e] text-[11px] font-bold text-[#7ff0c8] ring-1 ring-[#7ff0c8]/40">
                         {i + 1}
                       </span>

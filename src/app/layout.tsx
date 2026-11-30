@@ -4,23 +4,15 @@ import Link from "next/link";
 import { NavLinks } from "@/components/NavLinks";
 import "./globals.css";
 
-// Radiance: phông chữ thân + tiêu đề của Deadlock khi chạy tiếng Việt (xem src/fonts/VALVE-FONTS.txt)
+// Radiance: phông chữ thân + tiêu đề của Deadlock khi chạy tiếng Việt (xem src/fonts/VALVE-FONTS.txt).
+// WOFF2, chỉ 3 độ đậm (~126KB); chữ nghiêng (ít dùng) để trình duyệt tự nghiêng.
 const radiance = localFont({
   src: [
-    { path: "../fonts/Radiance-regular.otf", weight: "400", style: "normal" },
-    { path: "../fonts/Radiance-regularitalic.otf", weight: "400", style: "italic" },
-    { path: "../fonts/Radiance-semibold.otf", weight: "500 600", style: "normal" },
-    { path: "../fonts/Radiance-semibolditalic.otf", weight: "500 600", style: "italic" },
-    { path: "../fonts/Radiance-bold.otf", weight: "700 900", style: "normal" },
+    { path: "../fonts/Radiance-regular.woff2", weight: "400", style: "normal" },
+    { path: "../fonts/Radiance-semibold.woff2", weight: "500 600", style: "normal" },
+    { path: "../fonts/Radiance-bold.woff2", weight: "700 900", style: "normal" },
   ],
   variable: "--font-radiance",
-  display: "swap",
-});
-
-// VALVE Pulp bổ sung dấu tiếng Việt (gói Deadlock VN) — chỉ dùng cho logo
-const pulp = localFont({
-  src: [{ path: "../fonts/DeadlockVN-Pulp-Bold.ttf", weight: "700" }],
-  variable: "--font-pulp",
   display: "swap",
 });
 
@@ -31,7 +23,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="vi" className={`${radiance.variable} ${pulp.variable}`}>
+    <html lang="vi" className={radiance.variable}>
       <body className="antialiased">
         <a href="#main" className="skip-link">
           Bỏ qua đến nội dung

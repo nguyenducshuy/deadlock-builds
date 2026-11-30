@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { HeroExplorer } from "@/components/HeroExplorer";
-import { getHero } from "@/lib/deadlock";
+import { getHero, getHeroes } from "@/lib/deadlock";
 import { getExplorerData } from "@/lib/explorerData";
 
 export const revalidate = 300;
 
-// Render theo yêu cầu rồi cache (ISR)
-export function generateStaticParams() {
-  return [];
+// Tạo sẵn cho mọi tướng khi build → lần mở / bấm đầu tiên không phải chờ server
+export async function generateStaticParams() {
+  return (await getHeroes()).map((h) => ({ id: String(h.id) }));
 }
 
 type Props = { params: Promise<{ id: string }> };
@@ -25,5 +25,5 @@ export default async function HeroPage({ params }: Props) {
   if (!hero) notFound();
   const data = await getExplorerData(heroId);
   if (!data) notFound();
-  return <HeroExplorer heroes={data.tiles} items={data.items} initial={data.initial} />;
+  return <HeroExplorer heroes={data.tiles} initial={data.initial} />;
 }

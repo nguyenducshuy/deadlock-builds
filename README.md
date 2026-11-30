@@ -11,16 +11,19 @@ Website chia sẻ build đồ và thứ tự nâng skill cho các tướng **Dea
 
 | Đường dẫn | Nội dung |
 | --- | --- |
-| `/` | Danh sách tướng và các build mới cập nhật |
-| `/heroes/[id]` | Skill của tướng và các build đã công khai |
-| `/builds/[id]` | Chi tiết build: các nhóm item, bảng thứ tự skill, hướng dẫn |
-| `/login` | Trang đăng nhập admin |
-| `/admin` | Quản lý build (bản nháp hoặc công khai, sửa, xoá) |
-| `/admin/builds/new` | Trình soạn build: chọn tướng, nhóm item, thứ tự skill |
+| `/` | Màn **Chọn Tướng** như trong game: lưới tướng, ảnh lớn, kỹ năng, bảng chỉ số; cuộn xuống có build, kỹ năng, trang bị kèm tỉ lệ mua/thắng |
+| `/heroes/[id]` | Cùng màn trên, chọn sẵn tướng đó (tạo sẵn khi build) |
+| `/builds/[id]` | Chi tiết build: các nhóm trang bị, thứ tự nâng kỹ năng, hướng dẫn |
+| `/items` | Shop trang bị như trong game, tooltip đầy đủ |
+| `/login`, `/admin` | Đăng nhập và quản lý build (bản nháp / công khai, sửa, xoá) |
+| `/admin/builds/new` | Trình soạn build |
+| `/api/heroes/[id]`, `/api/items` | Dữ liệu JSON cho màn chọn tướng (tạo sẵn, cache) |
 
 - `supabase/schema.sql`: tạo bảng `builds`, `admins` và các policy bảo mật
-- `src/lib/deadlock.ts`: đọc dữ liệu từ deadlock-api
+- `src/lib/deadlock.ts`: đọc dữ liệu từ deadlock-api · `tooltip.ts`: dựng tooltip · `heroDetail.ts`: bảng chỉ số tướng
+- `src/lib/img.ts`: ảnh qua bộ tối ưu của Vercel (thu nhỏ + AVIF/WebP, cache 31 ngày)
 - `src/app/admin/actions.ts`: lưu và xoá build (server action)
+- `scripts/build-vi.mjs`: trích bản Việt hoá → `src/data/vi.json`
 
 ## 1. Cài đặt Supabase
 

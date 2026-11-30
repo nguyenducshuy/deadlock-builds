@@ -1,3 +1,4 @@
+import { img } from "@/lib/img";
 import Link from "next/link";
 import { DeleteBuildButton } from "@/components/admin/DeleteBuildButton";
 import { getHeroes } from "@/lib/deadlock";
@@ -33,7 +34,7 @@ export default async function AdminPage() {
             return (
               <div key={b.id} className="flex flex-wrap items-center gap-3 px-4 py-3">
                 {hero?.icon ? (
-                  <img src={hero.icon} alt="" className="h-10 w-10 rounded bg-panel-2" />
+                  <img src={img(hero.icon, 128)} alt="" className="h-10 w-10 rounded bg-panel-2" />
                 ) : (
                   <div className="h-10 w-10 rounded bg-panel-2" />
                 )}

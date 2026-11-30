@@ -1,13 +1,10 @@
 Phông chữ trong thư mục này
 ==========================
 
-Radiance (Radiance-*.otf)
-  Phông chữ của Valve, chép từ thư mục cài Deadlock (game/citadel/panorama/fonts).
+Radiance (Radiance-regular / semibold / bold .woff2)
+  Phông chữ của Valve, chép từ thư mục cài Deadlock (game/citadel/panorama/fonts) và nén sang WOFF2.
   Khi chạy tiếng Việt, gói Deadlock VN cho game dùng Radiance thay "Retail Demo"
   (vì Retail không có dấu tiếng Việt), nên đây là phông chữ thân và tiêu đề trong game.
-
-Deadlock VN Pulp (DeadlockVN-Pulp-Bold.ttf)
-  VALVE Pulp có bổ sung dấu tiếng Việt, lấy từ gói Deadlock VN. Chỉ dùng cho logo.
 
 Đây là nội dung game của Valve:
   "Copyright Valve Corp. All Rights Reserved. Like other Valve game content, you may use this font

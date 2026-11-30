@@ -1,3 +1,4 @@
+import { img } from "@/lib/img";
 import type { Item, Slot } from "@/lib/types";
 import { Hover } from "./Hover";
 import { ItemTooltipCard } from "./tooltips";
@@ -61,7 +62,8 @@ export function ItemCard({
   onHoverChange?: (on: boolean) => void;
 }) {
   const slot = item.slot ?? "weapon";
-  const img = size === "lg" ? "h-16 w-16" : size === "sm" ? "h-10 w-10" : "h-12 w-12";
+  // Icon to gần kín ô như shop trong game
+  const iconSize = size === "lg" ? "h-[68px] w-[68px]" : size === "sm" ? "h-11 w-11" : "h-[58px] w-[58px]";
   const u = item.usage;
   const active = item.tooltip?.activation && item.tooltip.activation !== "Nội Tại";
   const shape = shapeOf(item);
@@ -92,15 +94,15 @@ export function ItemCard({
           // Trang bị kích hoạt: icon nằm trong khung tròn sáng như trong game
           <span
             className={`grid shrink-0 place-items-center rounded-full bg-[radial-gradient(circle_at_50%_40%,rgba(255,255,255,0.95),rgba(255,255,255,0.55)_70%)] shadow-[inset_0_-3px_6px_rgba(0,0,0,0.12),0_2px_4px_rgba(0,0,0,0.15)] ring-1 ring-black/10 ${
-              size === "lg" ? "h-[72px] w-[72px]" : size === "sm" ? "h-12 w-12" : "h-[60px] w-[60px]"
+              size === "lg" ? "h-[78px] w-[78px]" : size === "sm" ? "h-12 w-12" : "h-[66px] w-[66px]"
             }`}
           >
-            {item.image && <img src={item.image} alt="" loading="lazy" className={`${img} rounded-full object-contain drop-shadow`} />}
+            {item.image && <img src={img(item.image, 128)} alt="" loading="lazy" className={`${iconSize} rounded-full object-contain drop-shadow`} />}
           </span>
         ) : item.image ? (
-          <img src={item.image} alt="" loading="lazy" className={`${img} object-contain drop-shadow`} />
+          <img src={img(item.image, 128)} alt="" loading="lazy" className={`${iconSize} object-contain drop-shadow`} />
         ) : (
-          <div className={img} />
+          <div className={iconSize} />
         )}
         <span className={`font-bold leading-tight ${size === "lg" ? "text-[13px]" : "text-[11.5px]"}`}>{item.name}</span>
         {showUsage && u && (

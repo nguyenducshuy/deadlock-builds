@@ -1,11 +1,12 @@
 "use client";
 
+import { img } from "@/lib/img";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { HeroPayload, Item } from "@/lib/types";
 import { withUsage } from "@/lib/usage";
 import { AdminLink } from "./AdminLink";
 import { BuildCard } from "./BuildCard";
-import { Difficulty } from "./HeroGrid";
+import { Difficulty } from "./Difficulty";
 import { HeroItems } from "./HeroItems";
 import { StatPanel, type PanelId } from "./HeroStatPanels";
 import { Hover } from "./Hover";
@@ -84,34 +85,70 @@ function Section({ id, title, action, children }: { id?: string; title: string; 
 }
 
 /** Màn chọn tướng giống game + toàn bộ thông tin tướng khi cuộn xuống */
-export function HeroExplorer({ heroes, items, initial }: { heroes: HeroTile[]; items: Item[]; initial: HeroPayload }) {
+export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial: HeroPayload }) {
   const [payload, setPayload] = useState<HeroPayload>(initial);
   const [loadingId, setLoadingId] = useState<number | null>(null);
   const [panel, setPanel] = useState<PanelId | null>(null);
   const [query, setQuery] = useState("");
-  const cacheRef = useRef(new Map<number, HeroPayload>([[initial.detail.hero.id, initial]]));
+  // Bộ nhớ đệm các tướng đã tải / đang tải (chung cho rê chuột và bấm)
+  const cacheRef = useRef(new Map<number, Promise<HeroPayload>>([[initial.detail.hero.id, Promise.resolve(initial)]]));
   const d = payload.detail;
   const hero = d.hero;
 
-  const select = useCallback(async (id: number) => {
-    setPanel(null);
-    // Đổi đường dẫn để chia sẻ / tải lại vẫn đúng tướng
-    window.history.replaceState(null, "", `/heroes/${id}`);
-    const cached = cacheRef.current.get(id);
-    if (cached) return setPayload(cached);
-    setLoadingId(id);
-    try {
-      const res = await fetch(`/api/heroes/${id}`);
-      if (!res.ok) throw new Error(String(res.status));
-      const data = (await res.json()) as HeroPayload;
-      cacheRef.current.set(id, data);
-      setPayload(data);
-    } catch {
-      window.location.href = `/heroes/${id}`;
-    } finally {
-      setLoadingId(null);
+  /** Tải dữ liệu tướng + tải trước ảnh nền và ảnh lớn (gọi khi rê chuột để bấm là hiện ngay) */
+  const load = useCallback((id: number) => {
+    let p = cacheRef.current.get(id);
+    if (!p) {
+      p = fetch(`/api/heroes/${id}`).then((res) => {
+        if (!res.ok) throw new Error(String(res.status));
+        return res.json() as Promise<HeroPayload>;
+      });
+      p.then((data) => {
+        for (const src of [img(data.detail.hero.background, 1920, 60), img(data.detail.art, 640)])
+          if (src) new Image().src = src;
+      }).catch(() => cacheRef.current.delete(id));
+      cacheRef.current.set(id, p);
     }
+    return p;
   }, []);
+
+  const select = useCallback(
+    async (id: number) => {
+      setPanel(null);
+      // Đổi đường dẫn để chia sẻ / tải lại vẫn đúng tướng
+      window.history.replaceState(null, "", `/heroes/${id}`);
+      setLoadingId(id);
+      try {
+        setPayload(await load(id));
+      } catch {
+        window.location.href = `/heroes/${id}`;
+      } finally {
+        setLoadingId(null);
+      }
+    },
+    [load],
+  );
+
+  // Danh sách trang bị (nặng) chỉ tải khi cuộn gần tới phần "Trang bị với …"
+  const [items, setItems] = useState<Item[] | null>(null);
+  const itemsRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const el = itemsRef.current;
+    if (!el || items) return;
+    const io = new IntersectionObserver(
+      (entries) => {
+        if (!entries.some((e) => e.isIntersecting)) return;
+        io.disconnect();
+        fetch("/api/items")
+          .then((r) => r.json())
+          .then((data: Item[]) => setItems(data))
+          .catch(() => setItems([]));
+      },
+      { rootMargin: "800px" },
+    );
+    io.observe(el);
+    return () => io.disconnect();
+  }, [items]);
 
   // Esc đóng bảng chỉ số
   useEffect(() => {
@@ -121,7 +158,10 @@ export function HeroExplorer({ heroes, items, initial }: { heroes: HeroTile[]; i
   }, []);
 
   const q = fold(query.trim());
-  const heroItems = useMemo(() => withUsage(items, payload.usage, `với ${hero.name}`), [items, payload.usage, hero.name]);
+  const heroItems = useMemo(
+    () => (items ? withUsage(items, payload.usage, `với ${hero.name}`) : null),
+    [items, payload.usage, hero.name],
+  );
   const builds = payload.builds;
 
   return (
@@ -130,7 +170,8 @@ export function HeroExplorer({ heroes, items, initial }: { heroes: HeroTile[]; i
       <section className="relative left-1/2 -mt-5 w-screen -translate-x-1/2 overflow-hidden border-b border-white/5 bg-[#0b0d0d] sm:-mt-8">
         {hero.background && (
           <img
-            src={hero.background}
+            src={img(hero.background, 1920, 60)}
+            fetchPriority="high"
             alt=""
             className="pointer-events-none absolute inset-0 h-full w-full object-cover object-[75%_center] opacity-95"
           />
@@ -160,6 +201,8 @@ export function HeroExplorer({ heroes, items, initial }: { heroes: HeroTile[]; i
                     key={h.id}
                     type="button"
                     onClick={() => select(h.id)}
+                    onPointerEnter={() => load(h.id)}
+                    onFocus={() => load(h.id)}
                     aria-pressed={active}
                     aria-label={`${h.name}${h.builds ? `, ${h.builds} build` : ""}`}
                     title={h.name}
@@ -171,7 +214,7 @@ export function HeroExplorer({ heroes, items, initial }: { heroes: HeroTile[]; i
                   >
                     {h.card && (
                       <img
-                        src={h.card}
+                        src={img(h.card, 256, 60)}
                         alt=""
                         loading="lazy"
                         className={`h-full w-full rounded-[2px] object-cover object-top transition duration-200 ${active ? "" : "brightness-[0.82] group-hover:brightness-100"}`}
@@ -202,7 +245,7 @@ export function HeroExplorer({ heroes, items, initial }: { heroes: HeroTile[]; i
             {d.art && (
               <img
                 key={d.art}
-                src={d.art}
+                src={img(d.art, 640)}
                 alt={hero.name}
                 className="pointer-events-none absolute bottom-0 left-0 h-[82%] w-auto max-w-[75%] object-contain object-bottom drop-shadow-[0_20px_40px_rgba(0,0,0,0.6)] [mask-image:linear-gradient(to_bottom,black_72%,transparent_98%)] lg:left-[6%] lg:h-[90%]"
               />
@@ -237,7 +280,7 @@ export function HeroExplorer({ heroes, items, initial }: { heroes: HeroTile[]; i
                       aria-label={`Kỹ năng ${i + 1}: ${a.name}`}
                       className="group grid h-14 w-14 cursor-help place-items-center rounded-full bg-[radial-gradient(circle_at_50%_35%,#3f9a78,#1f5a48)] shadow-[0_6px_18px_-4px_rgba(0,0,0,0.8)] ring-2 ring-[#0b0d0d]/60 transition hover:scale-110 hover:ring-[#7ff0c8] sm:h-[72px] sm:w-[72px]"
                     >
-                      {a.image && <img src={a.image} alt="" className="h-9 w-9 object-contain sm:h-11 sm:w-11" />}
+                      {a.image && <img src={img(a.image, 96)} alt="" className="h-9 w-9 object-contain sm:h-11 sm:w-11" />}
                     </span>
                   </Hover>
                 ))}
@@ -323,7 +366,17 @@ export function HeroExplorer({ heroes, items, initial }: { heroes: HeroTile[]; i
         </Section>
 
         <Section title={`Trang bị với ${hero.name}`}>
-          <HeroItems items={heroItems} heroName={hero.name} />
+          <div ref={itemsRef}>
+            {heroItems ? (
+              <HeroItems items={heroItems} heroName={hero.name} />
+            ) : (
+              <div className="grid grid-cols-[repeat(auto-fill,minmax(96px,1fr))] gap-2.5" aria-busy="true" aria-label="Đang tải trang bị">
+                {Array.from({ length: 12 }, (_, i) => (
+                  <div key={i} className="h-32 animate-pulse rounded-lg bg-white/5" />
+                ))}
+              </div>
+            )}
+          </div>
         </Section>
 
         {(hero.playstyle || hero.lore) && (

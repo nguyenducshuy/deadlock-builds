@@ -1,3 +1,4 @@
+import { img } from "@/lib/img";
 import type { AbilityRef, AbilityTooltip, Item, ItemUsage, Slot, Stat } from "@/lib/types";
 
 /**
@@ -240,7 +241,7 @@ export function ItemTooltipCard({ item }: { item: Item }) {
             </div>
           </div>
           {item.image && (
-            <img src={item.image} alt="" className="h-16 w-16 shrink-0 object-contain drop-shadow-[0_4px_8px_rgba(0,0,0,0.45)]" />
+            <img src={img(item.image, 128)} alt="" className="h-16 w-16 shrink-0 object-contain drop-shadow-[0_4px_8px_rgba(0,0,0,0.45)]" />
           )}
         </div>
       </div>
@@ -337,7 +338,7 @@ function Disables({ list, bar }: { list: AbilityRef[]; bar: string }) {
             title={`${a.name} (${a.hero})`}
             className="grid h-8 w-8 place-items-center rounded bg-black/40 ring-1 ring-white/10"
           >
-            {a.image && <img src={a.image} alt={a.name} className="h-6 w-6 object-contain" />}
+            {a.image && <img src={img(a.image, 64)} alt={a.name} className="h-6 w-6 object-contain" />}
           </span>
         ))}
       </div>
@@ -361,7 +362,7 @@ function Related({ title, items, bar }: { title: string; items: { name: string; 
       <div className="flex flex-wrap gap-x-4 gap-y-1.5 bg-black/20 px-3.5 py-2">
         {items.map((r) => (
           <span key={r.name} className="flex items-center gap-2 text-[15px] font-bold text-white">
-            <PropIcon src={r.image} className="h-6 w-6" />
+            <PropIcon src={img(r.image, 64) ?? null} className="h-6 w-6" />
             {r.name}
           </span>
         ))}

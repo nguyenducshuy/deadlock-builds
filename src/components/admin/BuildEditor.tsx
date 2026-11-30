@@ -1,5 +1,6 @@
 "use client";
 
+import { img } from "@/lib/img";
 import { useRouter } from "next/navigation";
 import { useMemo, useState, useTransition } from "react";
 import { saveBuild } from "@/app/admin/actions";
@@ -171,7 +172,7 @@ export function BuildEditor({ heroes, shopItems, abilitiesByHero, initial, defau
                   h.id === heroId ? "border-gold" : "border-transparent opacity-70 hover:opacity-100"
                 }`}
               >
-                {h.icon ? <img src={h.icon} alt={h.name} className="h-full w-full object-cover" /> : h.name.slice(0, 2)}
+                {h.icon ? <img src={img(h.icon, 128)} alt={h.name} className="h-full w-full object-cover" /> : h.name.slice(0, 2)}
               </button>
             ))}
           </div>
@@ -390,7 +391,7 @@ export function BuildEditor({ heroes, shopItems, abilitiesByHero, initial, defau
                   >
                     {a?.image && (
                       <Hover content={<AbilityTooltipCard ability={a} />} tapToOpen={false}>
-                        <img src={a.image} alt="" className="h-7 w-7 object-contain" />
+                        <img src={img(a.image, 96)} alt="" className="h-7 w-7 object-contain" />
                       </Hover>
                     )}
                     <span className="text-left">

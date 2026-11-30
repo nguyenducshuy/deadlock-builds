@@ -1,10 +1,12 @@
+import { getHeroes } from "@/lib/deadlock";
 import { getHeroPayload } from "@/lib/heroPayload";
 
 // Cache 5 phút như các trang công khai
 export const revalidate = 300;
 
-export function generateStaticParams() {
-  return [];
+// Tạo sẵn cho mọi tướng khi build → bấm chọn tướng trả về ngay
+export async function generateStaticParams() {
+  return (await getHeroes()).map((h) => ({ id: String(h.id) }));
 }
 
 export async function GET(_req: Request, { params }: { params: Promise<{ id: string }> }) {

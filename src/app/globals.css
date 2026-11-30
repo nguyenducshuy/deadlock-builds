@@ -89,8 +89,10 @@ body {
 }
 
 .font-logo {
-  font-family: var(--font-pulp), var(--font-display);
-  letter-spacing: 0.02em;
+  font-family: var(--font-display);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
 }
 
 /* Khung "giấy" giống bảng shop trong game */

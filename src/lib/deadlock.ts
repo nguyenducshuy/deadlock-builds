@@ -2,27 +2,13 @@ import { unstable_cache } from "next/cache";
 import { cache } from "react";
 import vi from "@/data/vi.json";
 import { buildAbilityTooltip, buildItemTooltip } from "./tooltip";
-import type { AbilityRef, Hero, HeroWeapon, Item, Slot } from "./types";
+import type { AbilityRef, Hero, Item, Slot } from "./types";
 
 /** Bản Việt hoá (sinh bởi scripts/build-vi.mjs). Tên tướng giữ tiếng Anh giống trong game. */
 const VI_NAMES = vi.names as Record<string, string>;
 const VI_QUIPS = vi.quips as Record<string, string>;
 const VI_ROLES = vi.roles as Record<string, string>;
 const VI_HEROES = vi.heroes as Record<string, { tags?: string[]; playstyle?: string; lore?: string }>;
-
-const fmtNum = (n: number) => n.toLocaleString("vi-VN", { maximumFractionDigits: 2 });
-
-/** Chỉ số khởi đầu hiển thị ở trang tướng: [key trong starting_stats, nhãn, đơn vị] */
-const HERO_STATS: [string, string, string][] = [
-  ["max_health", "Máu Tối Đa", ""],
-  ["base_health_regen", "Hồi Máu", "/s"],
-  ["max_move_speed", "Tốc Độ Di Chuyển", "m/s"],
-  ["sprint_speed", "Tốc Độ Chạy Nước Rút", "m/s"],
-  ["stamina", "Thể Lực", ""],
-  ["light_melee_damage", "Đánh Nhẹ Cận Chiến", ""],
-  ["heavy_melee_damage", "Đánh Mạnh Cận Chiến", ""],
-  ["ground_dash_distance_in_meters", "Khoảng Cách Lướt", "m"],
-];
 
 /**
  * Dữ liệu tướng / item / skill lấy từ API công khai deadlock-api (phần assets).
@@ -91,11 +77,6 @@ function toHero(r: Raw): Hero | null {
   const className = str(r.class_name);
   const info = VI_HEROES[className] ?? {};
   const desc = obj(r.description);
-  const starting = obj(r.starting_stats);
-  const stats = HERO_STATS.flatMap(([key, label, unit]) => {
-    const n = num(obj(starting[key]).value);
-    return n ? [{ key, label, value: `${fmtNum(n)}${unit}` }] : [];
-  });
 
   return {
     id,
@@ -108,7 +89,6 @@ function toHero(r: Raw): Hero | null {
     playstyle: stripHtml(info.playstyle ?? str(desc.playstyle)),
     lore: stripHtml(info.lore ?? str(desc.lore)),
     complexity: num(r.complexity),
-    stats,
     weaponClass: str(heroItems.weapon_primary) || null,
     card: pickImage(images, [
       "icon_hero_card_webp",
@@ -264,37 +244,7 @@ function buildShopItems(raw: unknown): Item[] {
     );
 }
 
-/** Map id → trang bị (build chỉ chứa trang bị shop) */
-export const getItemMap = cache(async (): Promise<Map<number, Item>> => {
-  const items = await getShopItems();
-  return new Map(items.map((i) => [i.id, i]));
-});
 
-/** Vũ khí chính của tướng và thông số bắn */
-export const getHeroWeapon = cache(async (hero: Hero): Promise<HeroWeapon | null> => {
-  if (!hero.weaponClass) return null;
-  const w = obj(await getJson(`/items/${hero.weaponClass}`));
-  const wi = obj(w.weapon_info);
-  if (!Object.keys(wi).length) return null;
-  const m = (units: unknown) => (num(units) ?? 0) / 39.37; // đơn vị game → mét
-  const bullets = num(wi.bullets) ?? 1;
-  const rows: [string, number | null, string][] = [
-    ["Sát Thương Mỗi Giây", num(wi.damage_per_second), ""],
-    ["Sát Thương Mỗi Viên", num(wi.bullet_damage), bullets > 1 ? ` ×${bullets}` : ""],
-    ["Phát Bắn / Giây", num(wi.shots_per_second), ""],
-    ["Băng Đạn", num(wi.clip_size), ""],
-    ["Thời Gian Nạp Đạn", num(wi.reload_duration), "s"],
-    ["Sát Thương Mỗi Băng", num(wi.damage_per_magazine), ""],
-    ["Tốc Độ Đạn", num(wi.bullet_speed) ? m(wi.bullet_speed) : null, "m/s"],
-    ["Bắt Đầu Giảm Sát Thương", num(wi.damage_falloff_start_range) ? m(wi.damage_falloff_start_range) : null, "m"],
-    ["Giảm Tối Đa Ở", num(wi.damage_falloff_end_range) ? m(wi.damage_falloff_end_range) : null, "m"],
-  ];
-  return {
-    name: VI_NAMES[hero.weaponClass] ?? str(w.name),
-    image: pickImage(w, ["shop_image_webp", "shop_image", "image_webp", "image"]),
-    stats: rows.flatMap(([label, n, unit]) => (n ? [{ label, value: `${fmtNum(Math.round(n * 10) / 10)}${unit}` }] : [])),
-  };
-});
 
 // ---------- Thống kê mua trang bị (deadlock-api analytics) ----------
 
