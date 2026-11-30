@@ -70,11 +70,15 @@ async function getJson(path: string, { cacheRaw = true } = {}): Promise<unknown>
   }
 }
 
+const sortName = (n: string) => n.replace(/^The\s+/i, "");
+
 function toHero(r: Raw): Hero | null {
   const id = num(r.id);
   const name = str(r.name);
   if (id == null || !name) return null;
-  if (r.disabled === true || r.in_development === true || r.player_selectable === false) return null;
+  // Baba, Violet: in_development=true nhưng development_state="release" và chọn được trong game
+  if (r.disabled === true || r.player_selectable === false) return null;
+  if (r.in_development === true && str(r.development_state) !== "release") return null;
 
   const images = obj(r.images);
   const heroItems = obj(r.items);
@@ -177,7 +181,8 @@ export const getHeroes = cache(async (): Promise<Hero[]> => {
   return data
     .map((r) => toHero(obj(r)))
     .filter((h): h is Hero => h !== null)
-    .sort((a, b) => a.name.localeCompare(b.name));
+    // Như màn chọn tướng trong game: theo chữ cái, bỏ chữ "The" (The Doorman nằm ở D)
+    .sort((a, b) => sortName(a.name).localeCompare(sortName(b.name)));
 });
 
 export const getHero = cache(async (id: number) => (await getHeroes()).find((h) => h.id === id) ?? null);

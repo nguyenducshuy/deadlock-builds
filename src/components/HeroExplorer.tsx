@@ -138,7 +138,7 @@ export function HeroExplorer({ heroes, items, initial }: { heroes: HeroTile[]; i
         <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#0b0d0d] via-[#0b0d0d]/70 to-transparent lg:from-[#0b0d0d]/90 lg:via-transparent" />
         <div className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#0b0d0d] to-transparent" />
 
-        <div className="relative mx-auto grid max-w-7xl gap-4 px-3 pb-6 pt-5 sm:px-4 lg:min-h-[calc(100vh-64px)] lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] lg:pt-8">
+        <div className="relative mx-auto grid max-w-7xl gap-4 px-3 pb-6 pt-5 sm:px-4 lg:min-h-[calc(100vh-64px)] lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:pt-8">
           {/* --- Lưới tướng --- */}
           <div className="order-2 lg:order-1">
             <div className="mb-3 flex flex-wrap items-end justify-between gap-2">
@@ -151,7 +151,7 @@ export function HeroExplorer({ heroes, items, initial }: { heroes: HeroTile[]; i
                 onChange={(e) => setQuery(e.target.value)}
               />
             </div>
-            <div className="grid grid-cols-6 gap-1.5 sm:grid-cols-8 lg:grid-cols-7 xl:grid-cols-8">
+            <div className="grid grid-cols-6 gap-1.5 sm:grid-cols-9 sm:gap-2">
               {heroes.map((h) => {
                 const match = !q || fold([h.name, h.role, ...h.tags].join(" ")).includes(q);
                 const active = h.id === hero.id;
@@ -163,7 +163,7 @@ export function HeroExplorer({ heroes, items, initial }: { heroes: HeroTile[]; i
                     aria-pressed={active}
                     aria-label={`${h.name}${h.builds ? `, ${h.builds} build` : ""}`}
                     title={h.name}
-                    className={`group relative aspect-[3/4] overflow-hidden rounded-[3px] bg-[#1b1f1e] ring-2 transition duration-150 ${
+                    className={`group relative aspect-[5/8] overflow-hidden rounded-[3px] bg-[#2b2f2f] p-[3px] shadow-[0_4px_10px_rgba(0,0,0,0.6)] ring-2 transition duration-150 ${
                       active
                         ? "z-10 scale-105 ring-[#e9e4d8] shadow-[0_0_18px_rgba(233,228,216,0.35)]"
                         : "ring-black/60 hover:ring-white/50"
@@ -174,7 +174,7 @@ export function HeroExplorer({ heroes, items, initial }: { heroes: HeroTile[]; i
                         src={h.card}
                         alt=""
                         loading="lazy"
-                        className={`h-full w-full object-cover transition duration-200 ${active ? "" : "brightness-[0.8] group-hover:brightness-100"}`}
+                        className={`h-full w-full rounded-[2px] object-cover object-top transition duration-200 ${active ? "" : "brightness-[0.82] group-hover:brightness-100"}`}
                       />
                     )}
                     {loadingId === h.id && (
