@@ -25,10 +25,16 @@ export default function LoginPage() {
     e.preventDefault();
     setLoading(true);
     setError(null);
-    const { error } = await createClient().auth.signInWithPassword({ email, password });
+    const { error } = await createClient().auth.signInWithPassword({ email: email.trim(), password });
     setLoading(false);
     if (error) {
-      setError("Sai email hoặc mật khẩu.");
+      const messages: Record<string, string> = {
+        invalid_credentials: "Sai email hoặc mật khẩu.",
+        email_not_confirmed: "Tài khoản chưa được xác nhận email. Vào Supabase → Authentication → Users để xác nhận.",
+        user_banned: "Tài khoản đang bị khoá.",
+        over_request_rate_limit: "Thử quá nhiều lần, đợi vài phút rồi thử lại.",
+      };
+      setError(messages[error.code ?? ""] ?? `Lỗi đăng nhập: ${error.message}${error.code ? ` (${error.code})` : ""}`);
       return;
     }
     router.push("/admin");
