@@ -389,7 +389,7 @@ export function BuildEditor({ heroes, shopItems, abilitiesByHero, initial, defau
                     className="btn h-auto py-2"
                   >
                     {a?.image && (
-                      <Hover content={<AbilityTooltipCard ability={a} />}>
+                      <Hover content={<AbilityTooltipCard ability={a} />} tapToOpen={false}>
                         <img src={a.image} alt="" className="h-7 w-7 object-contain" />
                       </Hover>
                     )}

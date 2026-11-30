@@ -3,26 +3,44 @@
 import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from "react";
 import { createPortal } from "react-dom";
 
+/** Thiết bị cảm ứng (không rê chuột được) → tooltip mở dạng khung trượt từ dưới lên */
+function useTouch() {
+  const [touch, setTouch] = useState(false);
+  useEffect(() => {
+    const mq = window.matchMedia("(hover: none), (pointer: coarse)");
+    // Dự phòng: có cảm ứng + màn hình hẹp (một số trình duyệt / giả lập không báo hover:none)
+    const update = () => setTouch(mq.matches || (navigator.maxTouchPoints > 0 && window.innerWidth < 768));
+    update();
+    mq.addEventListener("change", update);
+    return () => mq.removeEventListener("change", update);
+  }, []);
+  return touch;
+}
+
 /**
- * Hiện `content` cạnh phần tử khi rê chuột (hoặc chạm trên điện thoại),
- * tự lật trái/phải và giữ trong khung nhìn.
+ * Hiện `content` khi rê chuột / focus bằng bàn phím (máy tính),
+ * hoặc khi chạm (điện thoại: khung trượt từ dưới, có nút đóng).
  */
 export function Hover({
   content,
   children,
   className = "inline-flex",
+  tapToOpen = true,
 }: {
   content: ReactNode;
   children: ReactNode;
   className?: string;
+  /** false: trên điện thoại chạm không mở tooltip (vd: ô chọn trang bị trong trình soạn) */
+  tapToOpen?: boolean;
 }) {
   const anchor = useRef<HTMLSpanElement>(null);
   const tip = useRef<HTMLDivElement>(null);
+  const touch = useTouch();
   const [open, setOpen] = useState(false);
   const [pos, setPos] = useState<{ x: number; y: number } | null>(null);
 
   useLayoutEffect(() => {
-    if (!open || !anchor.current || !tip.current) return;
+    if (!open || touch || !anchor.current || !tip.current) return;
     const a = anchor.current.getBoundingClientRect();
     const t = tip.current.getBoundingClientRect();
     const m = 8;
@@ -34,7 +52,7 @@ export function Hover({
     let y = a.top;
     if (y + t.height > vh - m) y = vh - t.height - m;
     setPos({ x: Math.max(m, x), y: Math.max(m, y) });
-  }, [open]);
+  }, [open, touch]);
 
   const show = () => setOpen(true);
   const hide = () => {
@@ -42,30 +60,72 @@ export function Hover({
     setPos(null);
   };
 
-  // Cuộn trang làm phần tử trôi khỏi chỗ cũ → ẩn tooltip
+  // Máy tính: cuộn trang làm phần tử trôi đi → ẩn. Điện thoại: Esc / nút đóng.
   useEffect(() => {
     if (!open) return;
     const close = () => {
       setOpen(false);
       setPos(null);
     };
-    window.addEventListener("scroll", close, { passive: true, capture: true });
-    return () => window.removeEventListener("scroll", close, { capture: true });
-  }, [open]);
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && close();
+    window.addEventListener("keydown", onKey);
+    if (!touch) window.addEventListener("scroll", close, { passive: true, capture: true });
+    return () => {
+      window.removeEventListener("keydown", onKey);
+      window.removeEventListener("scroll", close, { capture: true });
+    };
+  }, [open, touch]);
+
+  const handlers = touch
+    ? {
+        onClick: () => {
+          if (tapToOpen) setOpen(true);
+        },
+      }
+    : { onMouseEnter: show, onMouseLeave: hide, onFocus: show, onBlur: hide };
 
   return (
-    <span ref={anchor} className={className} onMouseEnter={show} onMouseLeave={hide} onFocus={show} onBlur={hide}>
+    <span ref={anchor} className={className} {...handlers}>
       {children}
       {open &&
         createPortal(
-          <div
-            ref={tip}
-            role="tooltip"
-            className="pointer-events-none fixed z-50"
-            style={{ left: pos?.x ?? -9999, top: pos?.y ?? 0, visibility: pos ? "visible" : "hidden" }}
-          >
-            {content}
-          </div>,
+          touch ? (
+            <div className="fixed inset-0 z-50 flex items-end justify-center" role="dialog" aria-modal="true">
+              <button
+                type="button"
+                aria-label="Đóng"
+                className="absolute inset-0 bg-black/60 backdrop-blur-[2px]"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  hide();
+                }}
+              />
+              <div className="relative max-h-[88vh] w-full overflow-y-auto overscroll-contain px-2 pb-3 pt-12">
+                <button
+                  type="button"
+                  autoFocus
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    hide();
+                  }}
+                  className="absolute right-3 top-1.5 z-10 rounded-full bg-black/75 px-4 py-1.5 text-sm font-bold text-white ring-1 ring-white/25"
+                >
+                  Đóng ✕
+                </button>
+                {/* Thẻ tooltip giãn hết chiều ngang điện thoại */}
+                <div className="mx-auto w-full max-w-[600px] [&>*]:!w-full [&>*]:!max-w-none">{content}</div>
+              </div>
+            </div>
+          ) : (
+            <div
+              ref={tip}
+              role="tooltip"
+              className="pointer-events-none fixed z-50"
+              style={{ left: pos?.x ?? -9999, top: pos?.y ?? 0, visibility: pos ? "visible" : "hidden" }}
+            >
+              {content}
+            </div>
+          ),
           document.body,
         )}
     </span>

@@ -3,7 +3,9 @@ import { notFound } from "next/navigation";
 import { BuildCard } from "@/components/BuildCard";
 import { HeroHeader } from "@/components/HeroHeader";
 import { getPublishedBuilds } from "@/lib/builds";
-import { getHero, getHeroAbilities, getHeroWeapon } from "@/lib/deadlock";
+import { AdminLink } from "@/components/AdminLink";
+import { HeroItems } from "@/components/HeroItems";
+import { getHero, getHeroAbilities, getHeroWeapon, getItemUsage, getShopItems, withUsage } from "@/lib/deadlock";
 
 export const revalidate = 300;
 
@@ -19,10 +21,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return { title: hero ? `Build ${hero.name}` : "Tướng", description: hero?.role };
 }
 
-function Panel({ title, children }: { title: string; children: React.ReactNode }) {
+function Panel({ title, children, action }: { title: string; children: React.ReactNode; action?: React.ReactNode }) {
   return (
-    <section className="paper rounded-2xl p-5">
-      <h2 className="mb-3 text-xs font-bold uppercase tracking-[0.18em] text-gold">{title}</h2>
+    <section className="paper rounded-2xl p-4 sm:p-5">
+      <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+        <h2 className="text-sm font-bold uppercase tracking-[0.16em] text-gold">{title}</h2>
+        {action}
+      </div>
       {children}
     </section>
   );
@@ -33,19 +38,25 @@ export default async function HeroPage({ params }: Props) {
   const hero = await getHero(heroId);
   if (!hero) notFound();
 
-  const [abilities, builds, weapon] = await Promise.all([
+  const [abilities, builds, weapon, items, usage] = await Promise.all([
     getHeroAbilities(hero),
     getPublishedBuilds({ heroId }),
     getHeroWeapon(hero),
+    getShopItems(),
+    getItemUsage(heroId),
   ]);
+  const heroItems = withUsage(items, usage, `với ${hero.name}`);
 
   return (
     <div className="space-y-6">
       <HeroHeader hero={hero} abilities={abilities} />
 
       <div className="grid gap-6 lg:grid-cols-[1fr_340px]">
-        <div className="space-y-6">
-          <Panel title={`Build (${builds.length})`}>
+        <div className="min-w-0 space-y-6">
+          <Panel
+            title={`Build (${builds.length})`}
+            action={<AdminLink href={`/admin/builds/new?hero=${hero.id}`}>+ Tạo build cho {hero.name}</AdminLink>}
+          >
             {builds.length === 0 ? (
               <p className="text-sm text-muted">Chưa có build nào cho tướng này.</p>
             ) : (
@@ -55,6 +66,10 @@ export default async function HeroPage({ params }: Props) {
                 ))}
               </div>
             )}
+          </Panel>
+
+          <Panel title={`Trang bị với ${hero.name}`}>
+            <HeroItems items={heroItems} heroName={hero.name} />
           </Panel>
 
           {hero.playstyle && (

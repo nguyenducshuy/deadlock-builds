@@ -32,5 +32,10 @@ export function ItemIcon({
     </div>
   );
   if (!item || !tooltip) return icon;
-  return <Hover content={<ItemTooltipCard item={item} />}>{icon}</Hover>;
+  // Dùng trong trình soạn build: chạm = thêm/xoá trang bị, nên trên điện thoại không mở tooltip
+  return (
+    <Hover content={<ItemTooltipCard item={item} />} tapToOpen={false}>
+      {icon}
+    </Hover>
+  );
 }

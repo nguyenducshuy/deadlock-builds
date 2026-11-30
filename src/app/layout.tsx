@@ -33,22 +33,27 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="vi" className={`${radiance.variable} ${pulp.variable}`}>
       <body className="antialiased">
+        <a href="#main" className="skip-link">
+          Bỏ qua đến nội dung
+        </a>
         <header className="sticky top-0 z-30 border-b border-white/5 bg-ink/75 backdrop-blur-xl">
-          <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4">
-            <Link href="/" className="group flex items-center gap-2.5">
+          <div className="mx-auto flex h-14 max-w-7xl items-center justify-between gap-2 px-3 sm:h-16 sm:gap-4 sm:px-4">
+            <Link href="/" className="group flex shrink-0 items-center gap-2.5" aria-label="Deadlock Builds — trang chủ">
               <span className="grid h-9 w-9 place-items-center rounded-lg bg-gradient-to-br from-gold to-gold-dim text-[#17130b] shadow-[0_0_20px_-4px_rgba(216,179,106,0.6)]">
                 <svg viewBox="0 0 24 24" className="h-5 w-5" aria-hidden>
                   <path d="M12 2 3 7v10l9 5 9-5V7l-9-5Zm0 4.2 5 2.8v6l-5 2.8-5-2.8V9l5-2.8Z" fill="currentColor" />
                 </svg>
               </span>
-              <span className="font-logo text-lg leading-none text-white">
+              <span className="hidden font-logo text-lg leading-none text-white min-[420px]:inline">
                 Deadlock <span className="text-gold">Builds</span>
               </span>
             </Link>
             <NavLinks />
           </div>
         </header>
-        <main className="mx-auto max-w-7xl px-4 py-8">{children}</main>
+        <main id="main" className="mx-auto max-w-7xl px-3 py-5 sm:px-4 sm:py-8">
+          {children}
+        </main>
         <footer className="border-t border-white/5">
           <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2 px-4 py-6 text-xs text-muted">
             <span>Trang fan, không liên kết với Valve.</span>

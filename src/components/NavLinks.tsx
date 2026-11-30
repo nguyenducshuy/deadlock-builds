@@ -19,7 +19,8 @@ export function NavLinks() {
           <Link
             key={l.href}
             href={l.href}
-            className={`rounded-lg px-3.5 py-1.5 text-sm font-semibold transition ${
+            aria-current={active ? "page" : undefined}
+            className={`rounded-lg px-3 py-1.5 text-sm font-semibold transition sm:px-3.5 ${
               active ? "bg-gold text-[#17130b] shadow" : "text-muted hover:bg-white/5 hover:text-text"
             }`}
           >

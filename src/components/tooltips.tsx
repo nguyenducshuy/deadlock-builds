@@ -279,8 +279,6 @@ export function ItemTooltipCard({ item }: { item: Item }) {
             {t.disables.length > 0 && <Disables list={t.disables} bar={p.bar} />}
             {item.usage && <Usage usage={item.usage} />}
             <MoreStats title="Thông số khác" list={t.extras} label={p.label} />
-            <MoreStats title="Khi nâng cấp trang bị" list={t.enhanced} label={p.label} />
-            <MoreStats title="Biến thể Corrupted" list={t.corrupted} label={p.label} />
             {t.components.length > 0 && <Related title="Cần có" items={t.components} bar={p.bar} />}
             {t.upgradesTo.length > 0 && <Related title="Nâng cấp thành" items={t.upgradesTo} bar={p.bar} />}
             {t.tags.length > 0 && (

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { AdminLink } from "@/components/AdminLink";
 import { BuildView } from "@/components/BuildView";
 import { HeroHeader } from "@/components/HeroHeader";
 import { SoulIcon } from "@/components/tooltips";
@@ -48,6 +49,9 @@ export default async function BuildPage({ params }: Props) {
         </span>
         <span>{new Set(allIds).size} trang bị</span>
         <span>Cập nhật {new Date(build.updated_at).toLocaleDateString("vi-VN")}</span>
+      </div>
+      <div className="flex flex-wrap gap-2 pt-1">
+        <AdminLink href={`/admin/builds/${build.id}`}>Sửa build</AdminLink>
       </div>
     </div>
   );

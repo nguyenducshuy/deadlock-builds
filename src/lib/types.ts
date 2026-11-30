@@ -37,7 +37,14 @@ export type HeroWeapon = {
 export type AbilityRef = { name: string; image: string | null; hero: string };
 
 /** Thống kê mua trang bị từ deadlock-api (analytics) */
-export type ItemUsage = { pick: string; win: string; scope: string };
+export type ItemUsage = {
+  pick: string;
+  win: string;
+  scope: string;
+  /** Giá trị 0-1 để sắp xếp / tô màu */
+  pickN: number;
+  winN: number;
+};
 
 export type Item = {
   id: number;

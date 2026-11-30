@@ -19,7 +19,7 @@ export function BuildView({
       <section className="paper overflow-hidden rounded-2xl">
         <header className="flex items-center justify-between border-b border-white/5 bg-gradient-to-r from-[#b8651f]/25 via-[#7651b5]/20 to-[#5c9a35]/25 px-5 py-3">
           <h2 className="font-display text-2xl text-white">Lối lên đồ</h2>
-          <span className="text-xs text-text/60">Rê chuột vào trang bị để xem chi tiết</span>
+          <span className="text-xs text-text/60">Rê chuột hoặc chạm vào trang bị để xem chi tiết</span>
         </header>
 
         <div className="divide-y divide-white/5">
@@ -46,7 +46,7 @@ export function BuildView({
                 </div>
                 <div className="grid grid-cols-[repeat(auto-fill,minmax(88px,1fr))] gap-2.5">
                   {items.map((item, idx) => (
-                    <ItemCard key={`${item.id}-${idx}`} item={item} />
+                    <ItemCard key={`${item.id}-${idx}`} item={item} showUsage />
                   ))}
                   {items.length === 0 && <p className="text-sm text-muted">Trống</p>}
                 </div>

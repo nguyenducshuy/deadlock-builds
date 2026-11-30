@@ -16,22 +16,35 @@ const STRIP: Record<Slot, string> = {
   vitality: "bg-vitality",
 };
 
+/** Màu tỉ lệ thắng: xanh ≥ 52%, đỏ < 48% */
+export function winColor(win: number) {
+  return win >= 0.52 ? "text-[#2f8a2a]" : win < 0.48 ? "text-[#b3362a]" : "text-current opacity-75";
+}
+
 export function ItemCard({
   item,
   dim = false,
   size = "md",
+  showUsage = false,
 }: {
   item: Item;
   dim?: boolean;
   size?: "sm" | "md" | "lg";
+  /** Hiện tỉ lệ mua / thắng dưới tên */
+  showUsage?: boolean;
 }) {
   const slot = item.slot ?? "weapon";
   const img = size === "lg" ? "h-16 w-16" : size === "sm" ? "h-10 w-10" : "h-12 w-12";
+  const u = item.usage;
   return (
     <Hover content={<ItemTooltipCard item={item} />} className="block h-full">
       <div
         tabIndex={0}
-        className={`relative flex h-full cursor-help flex-col items-center gap-1 overflow-hidden rounded-lg px-1.5 pb-2 pt-2.5 text-center shadow-[0_4px_12px_-4px_rgba(0,0,0,0.6)] ring-2 ring-transparent transition duration-150 hover:-translate-y-0.5 ${CARD[slot]} ${
+        role="button"
+        aria-label={`${item.name}${item.nameAlt ? ` (${item.nameAlt})` : ""}${item.cost ? `, ${item.cost} linh hồn` : ""}${
+          u ? `, mua ${u.pick}, thắng ${u.win}` : ""
+        }`}
+        className={`relative flex h-full cursor-help flex-col items-center gap-1 overflow-hidden rounded-lg px-1.5 pb-2 pt-2.5 text-center shadow-[0_4px_12px_-4px_rgba(0,0,0,0.6)] ring-2 ring-transparent transition duration-150 hover:-translate-y-0.5 motion-reduce:transition-none motion-reduce:hover:translate-y-0 ${CARD[slot]} ${
           dim ? "opacity-20" : ""
         }`}
       >
@@ -48,6 +61,12 @@ export function ItemCard({
           <div className={img} />
         )}
         <span className={`font-bold leading-tight ${size === "lg" ? "text-[13px]" : "text-[11.5px]"}`}>{item.name}</span>
+        {showUsage && u && (
+          <span className="mt-auto w-full space-y-0.5 border-t border-black/10 pt-1 text-[11px] font-bold leading-none">
+            <span className="block opacity-75">Mua {u.pick}</span>
+            <span className={`block ${winColor(u.winN)}`}>Thắng {u.win}</span>
+          </span>
+        )}
       </div>
     </Hover>
   );

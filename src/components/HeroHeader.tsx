@@ -78,7 +78,7 @@ export function HeroHeader({
           {children}
 
           {abilities.length > 0 && (
-            <div className="flex flex-wrap gap-3 pt-1">
+            <div className="grid grid-cols-4 gap-2 pt-1 sm:flex sm:flex-wrap sm:gap-3">
               {abilities.map((a, i) => (
                 <Hover key={a.id} content={<AbilityTooltipCard ability={a} />}>
                   <span
@@ -86,13 +86,13 @@ export function HeroHeader({
                     className="group flex cursor-help flex-col items-center gap-1.5"
                     aria-label={a.name}
                   >
-                    <span className="relative grid h-16 w-16 place-items-center rounded-full bg-gradient-to-b from-[#3a8c74] to-[#1d4d41] shadow-[0_6px_18px_-4px_rgba(0,0,0,0.8)] ring-2 ring-[#7ff0c8]/25 transition group-hover:scale-105 group-hover:ring-[#7ff0c8]/80">
+                    <span className="relative grid h-14 w-14 place-items-center rounded-full sm:h-16 sm:w-16 bg-gradient-to-b from-[#3a8c74] to-[#1d4d41] shadow-[0_6px_18px_-4px_rgba(0,0,0,0.8)] ring-2 ring-[#7ff0c8]/25 transition group-hover:scale-105 group-hover:ring-[#7ff0c8]/80">
                       {a.image && <img src={a.image} alt="" className="h-10 w-10 object-contain" />}
                       <span className="absolute -bottom-1 grid h-5 w-5 place-items-center rounded-full bg-[#0b0f0e] text-[11px] font-bold text-[#7ff0c8] ring-1 ring-[#7ff0c8]/40">
                         {i + 1}
                       </span>
                     </span>
-                    <span className="max-w-24 text-center text-xs font-semibold leading-tight text-white/85">{a.name}</span>
+                    <span className="max-w-24 text-center text-[11px] font-semibold sm:text-xs leading-tight text-white/85">{a.name}</span>
                   </span>
                 </Hover>
               ))}

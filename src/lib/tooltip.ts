@@ -384,8 +384,9 @@ export function buildItemTooltip(r: Raw): ItemTooltip {
     activation: ACTIVATION[str(r.activation)] ?? null,
     tags: Array.from(new Set(tags)),
     extras: extraStats(props, shown),
-    enhanced: arr(r.upgrades).flatMap((u) => bonusStats(props, arr(obj(u).property_upgrades))),
-    corrupted: bonusStats(props, arr(obj(r.corrupted_info).property_upgrades)),
+    // Không hiển thị chỉ số khi nâng cấp / Corrupted (tooltip quá dài), chỉ giữ "Nâng cấp thành"
+    enhanced: [],
+    corrupted: [],
     grounded: arr(r.shop_filters).includes("status_grounded"),
     imbue: Boolean(r.imbue),
     filters: arr(r.shop_filters).map(str).filter(Boolean),

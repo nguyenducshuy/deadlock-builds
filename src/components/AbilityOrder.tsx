@@ -20,7 +20,7 @@ function Label({ ability, slot }: { ability: Item | undefined; slot: number }) {
           <span className="text-white/70">{slot + 1}</span>
         )}
       </span>
-      <span className="max-w-40 truncate text-sm font-semibold text-white">{ability?.name ?? `Kỹ năng ${slot + 1}`}</span>
+      <span className="hidden max-w-40 truncate text-sm font-semibold text-white sm:inline">{ability?.name ?? `Kỹ năng ${slot + 1}`}</span>
     </div>
   );
 }

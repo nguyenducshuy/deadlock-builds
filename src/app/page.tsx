@@ -56,6 +56,7 @@ export default async function HomePage() {
               role: h.role,
               tags: h.tags,
               builds: counts.get(h.id) ?? 0,
+              complexity: h.complexity,
             }))}
           />
         )}

@@ -198,7 +198,7 @@ const loadShopItems = unstable_cache(
     for (const item of items) if (item.tooltip?.grounded) item.tooltip.disables = movement;
     return items;
   },
-  ["shop-items-v5"],
+  ["shop-items-v6"],
   { revalidate: REVALIDATE_SECONDS },
 );
 
@@ -336,7 +336,7 @@ export function withUsage(items: Item[], usage: Map<number, { pick: number; win:
   if (!usage.size) return items;
   return items.map((i) => {
     const u = usage.get(i.id);
-    return u ? { ...i, usage: { pick: pct(u.pick), win: pct(u.win), scope } } : i;
+    return u ? { ...i, usage: { pick: pct(u.pick), win: pct(u.win), scope, pickN: u.pick, winN: u.win } } : i;
   });
 }
 

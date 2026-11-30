@@ -82,7 +82,7 @@ export function ItemShop({ items }: { items: Item[] }) {
 
   return (
     <div className="space-y-4">
-      <div className="paper sticky top-[72px] z-20 flex flex-wrap items-center gap-3 rounded-xl p-2.5 backdrop-blur-xl">
+      <div className="paper z-20 flex lg:sticky lg:top-[72px] flex-wrap items-center gap-3 rounded-xl p-2.5 backdrop-blur-xl">
         <div className="relative min-w-0 flex-1 sm:max-w-md">
           <svg viewBox="0 0 24 24" className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted" fill="none" stroke="currentColor" strokeWidth="2.4" aria-hidden>
             <circle cx="11" cy="11" r="7" />
@@ -91,6 +91,7 @@ export function ItemShop({ items }: { items: Item[] }) {
           <input
             className="input !rounded-lg !py-2.5 !pl-9"
             placeholder="Tìm trang bị: tên Anh / Việt, hoặc công dụng (Choáng, Hồi Máu…)"
+            aria-label="Tìm trang bị"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
           />
