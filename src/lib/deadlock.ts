@@ -103,12 +103,16 @@ function toItem(r: Raw): Item | null {
     typeof description === "string" ? description : str(obj(description).desc) || str(obj(description).quip);
 
   const className = str(r.class_name);
+  const type = str(r.type);
+  const viName = VI_NAMES[className];
+  // Trang bị giữ tên tiếng Anh để dễ gõ tìm trong shop của game; kỹ năng dùng tên Việt
+  const englishFirst = type === "upgrade";
   return {
     id,
-    name: VI_NAMES[className] ?? name,
-    nameEn: name,
+    name: englishFirst ? name : (viName ?? name),
+    nameAlt: englishFirst ? (viName ?? "") : viName ? name : "",
     className,
-    type: str(r.type),
+    type,
     slot: toSlot(r.item_slot_type),
     tier: num(r.item_tier),
     cost: num(r.cost),

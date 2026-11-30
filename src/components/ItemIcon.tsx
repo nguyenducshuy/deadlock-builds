@@ -12,7 +12,7 @@ export function ItemIcon({ item, size = 48 }: { item?: Item | null; size?: numbe
     <div
       title={
         item
-          ? `${item.name}${item.nameEn && item.nameEn !== item.name ? ` (${item.nameEn})` : ""}${
+          ? `${item.name}${item.nameAlt && item.nameAlt !== item.name ? ` (${item.nameAlt})` : ""}${
               item.cost ? ` · ${item.cost.toLocaleString("vi-VN")}` : ""
             }`
           : "Item không xác định"

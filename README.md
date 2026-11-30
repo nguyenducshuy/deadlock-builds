@@ -61,7 +61,7 @@ gh repo create nguyenducshuy/deadlock-builds --public --source . --push
 
 ## Việt hoá và phông chữ
 
-- Tên trang bị, tên kỹ năng, mô tả ngắn kỹ năng và vai trò tướng lấy từ gói **Deadlock VN** (thư mục `deadlockvn-*`, không đưa lên git), ghép theo `class_name` của deadlock-api. Tên tướng giữ tiếng Anh giống trong game.
+- Tên kỹ năng, mô tả ngắn kỹ năng và vai trò tướng lấy từ gói **Deadlock VN** (thư mục `deadlockvn-*`, không đưa lên git), ghép theo `class_name` của deadlock-api. Tên tướng và **tên trang bị giữ tiếng Anh** để dễ gõ tìm trong shop của game; tên tiếng Việt của trang bị hiện khi rê chuột và vẫn tìm được trong trang admin.
 - Khi có bản Việt hoá mới, giải nén vào thư mục dự án rồi chạy lệnh sau, sau đó commit file `src/data/vi.json`:
   ```powershell
   npm run i18n:vi

@@ -15,9 +15,10 @@ export type Hero = {
 
 export type Item = {
   id: number;
-  /** Tên tiếng Việt (nếu có), không thì tiếng Anh */
+  /** Tên hiển thị: trang bị dùng tiếng Anh (dễ tìm trong game), kỹ năng dùng tiếng Việt */
   name: string;
-  nameEn: string;
+  /** Tên ở ngôn ngữ còn lại (tooltip + tìm kiếm) */
+  nameAlt: string;
   className: string;
   type: string; // "upgrade" | "ability" | "weapon" | ...
   slot: Slot | null;

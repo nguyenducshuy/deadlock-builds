@@ -78,7 +78,7 @@ export function BuildEditor({ heroes, shopItems, abilitiesByHero, initial, defau
       (i) =>
         (slot === "all" || i.slot === slot) &&
         (!tier || i.tier === tier) &&
-        (!q || fold(i.name).includes(q) || fold(i.nameEn).includes(q)),
+        (!q || fold(i.name).includes(q) || fold(i.nameAlt).includes(q)),
     );
   }, [shopItems, query, slot, tier]);
 
