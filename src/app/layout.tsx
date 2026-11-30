@@ -52,6 +52,9 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
               <Link href="/" className="hover:text-text">
                 Tướng
               </Link>
+              <Link href="/items" className="hover:text-text">
+                Trang bị
+              </Link>
               <Link href="/admin" className="hover:text-text">
                 Admin
               </Link>

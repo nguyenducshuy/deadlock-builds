@@ -1,5 +1,7 @@
+import { unstable_cache } from "next/cache";
 import { cache } from "react";
 import vi from "@/data/vi.json";
+import { buildAbilityTooltip, buildItemTooltip } from "./tooltip";
 import type { Hero, Item, Slot } from "./types";
 
 /** Bản Việt hoá (sinh bởi scripts/build-vi.mjs). Tên tướng giữ tiếng Anh giống trong game. */
@@ -38,9 +40,13 @@ function stripHtml(s: string) {
   return s.replace(/<br\s*\/?>/gi, "\n").replace(/<[^>]+>/g, "").replace(/\n{3,}/g, "\n\n").trim();
 }
 
-async function getJson(path: string): Promise<unknown> {
+/** `cacheRaw: false` khi response > 2MB: khi đó cache kết quả đã xử lý bằng unstable_cache */
+async function getJson(path: string, { cacheRaw = true } = {}): Promise<unknown> {
   try {
-    const res = await fetch(`${BASE}${path}`, { next: { revalidate: REVALIDATE_SECONDS } });
+    const res = await fetch(
+      `${BASE}${path}`,
+      cacheRaw ? { next: { revalidate: REVALIDATE_SECONDS } } : { cache: "no-store" },
+    );
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     return await res.json();
   } catch (err) {
@@ -110,6 +116,9 @@ function toItem(r: Raw): Item | null {
   const viName = VI_NAMES[className];
   // Trang bị giữ tên tiếng Anh để dễ gõ tìm trong shop của game; kỹ năng dùng tên Việt
   const englishFirst = type === "upgrade";
+  const abilityTooltip = type === "ability" ? buildAbilityTooltip(r) : undefined;
+  // Mô tả ngắn: quip tiếng Việt → mô tả tiếng Việt đầy đủ (đã điền số) → tiếng Anh
+  const viFull = abilityTooltip?.sections[0]?.html ? stripHtml(abilityTooltip.sections[0].html) : "";
   return {
     id,
     name: englishFirst ? name : (viName ?? name),
@@ -121,8 +130,10 @@ function toItem(r: Raw): Item | null {
     cost: num(r.cost),
     image: pickImage(r, ["shop_image_webp", "shop_image", "image_webp", "image"]),
     heroId: num(r.hero) ?? (Array.isArray(r.heroes) ? num(r.heroes[0]) : null),
-    description: VI_QUIPS[className] ?? stripHtml(descText),
+    description: VI_QUIPS[className] ?? (viFull || stripHtml(descText)),
     shopable: r.shopable !== false && r.disabled !== true,
+    tooltip: type === "upgrade" ? buildItemTooltip(r) : undefined,
+    abilityTooltip,
   };
 }
 
@@ -143,10 +154,45 @@ export const getHero = cache(async (id: number) => (await getHeroes()).find((h) 
 const SLOT_ORDER: Record<Slot, number> = { weapon: 0, vitality: 1, spirit: 2 };
 
 /** Trang bị mua được trong shop */
+// Response gốc ~2,7MB (vượt giới hạn 2MB của fetch cache) → cache kết quả đã rút gọn
+const loadShopItems = unstable_cache(
+  async (): Promise<Item[]> => {
+    const items = buildShopItems(await getJson("/items/by-type/upgrade", { cacheRaw: false }));
+    // Lỗi mạng → ném lỗi để không lưu danh sách rỗng vào cache
+    if (!items.length) throw new Error("deadlock-api: không có trang bị");
+    return items;
+  },
+  ["shop-items-v1"],
+  { revalidate: REVALIDATE_SECONDS },
+);
+
 export const getShopItems = cache(async (): Promise<Item[]> => {
-  const items = toItems(await getJson("/items/by-type/upgrade"));
+  try {
+    return await loadShopItems();
+  } catch (err) {
+    console.error("[deadlock-api] getShopItems:", err);
+    return [];
+  }
+});
+
+function buildShopItems(raw: unknown): Item[] {
+  const items = toItems(raw).filter((i) => i.type === "upgrade" && i.shopable && i.slot);
+
+  // Quan hệ nâng cấp: component_items = trang bị cần có trước
+  const byClass = new Map(items.map((i) => [i.className, i]));
+  const ref = (i: Item) => ({ name: i.name, image: i.image });
+  for (const r of Array.isArray(raw) ? raw : []) {
+    const item = byClass.get(str(obj(r).class_name));
+    if (!item?.tooltip) continue;
+    for (const c of Array.isArray(obj(r).component_items) ? (obj(r).component_items as unknown[]) : []) {
+      const component = byClass.get(str(c));
+      if (!component?.tooltip) continue;
+      item.tooltip.components.push(ref(component));
+      component.tooltip.upgradesTo.push(ref(item));
+    }
+  }
+
   return items
-    .filter((i) => i.type === "upgrade" && i.shopable && i.slot)
     .sort(
       (a, b) =>
         SLOT_ORDER[a.slot!] - SLOT_ORDER[b.slot!] ||
@@ -154,7 +200,7 @@ export const getShopItems = cache(async (): Promise<Item[]> => {
         (a.cost ?? 0) - (b.cost ?? 0) ||
         a.name.localeCompare(b.name),
     );
-});
+}
 
 /** Map id → trang bị (build chỉ chứa trang bị shop) */
 export const getItemMap = cache(async (): Promise<Map<number, Item>> => {

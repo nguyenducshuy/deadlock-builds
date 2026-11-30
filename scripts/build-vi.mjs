@@ -68,10 +68,55 @@ for (const [k, v] of heroes) {
   if (m) roles[m[1]] = clean(v);
 }
 
-const out = { source: path.basename(path.resolve(root, packDir)), names, quips, roles };
+// Mô tả đầy đủ cho tooltip (giữ HTML <span class> và chỗ trống {s:...} / {g:...} để web điền số)
+const mods = readTokens("citadel_mods/citadel_mods_vietnamese.txt");
+const attributes = readTokens("citadel_attributes/citadel_attributes_vietnamese.txt");
+const all = [mods, heroes, main, attributes, modNames];
+const lookup = (key) => {
+  for (const t of all) if (t.has(key)) return t.get(key);
+  return undefined;
+};
+
+const descs = {};
+for (const k of Object.keys(names)) {
+  const entry = {};
+  for (const suffix of ["desc", "t1_desc", "t2_desc", "t3_desc"]) {
+    const v = lookup(`${k}_${suffix}`);
+    if (v && v.trim()) entry[suffix] = v.trim();
+  }
+  if (Object.keys(entry).length) descs[k] = entry;
+}
+
+// Nhãn thông số: <TênThôngSố>_label → "Hồi Chiêu"
+const labels = {};
+for (const t of all)
+  for (const [k, v] of t) {
+    const m = /^(.+)_label$/.exec(k);
+    if (m && !k.endsWith("_postvalue_label") && v.trim()) labels[m[1]] ??= clean(v);
+  }
+
+// Thuộc tính chèn trong mô tả: {g:citadel_inline_attribute:'SpiritDamage'} → "sát thương phép"
+const inline = {};
+for (const t of all)
+  for (const [k, v] of t) {
+    const m = /^InlineAttribute_(.+)$/.exec(k);
+    if (m && v.trim()) inline[m[1]] ??= clean(v);
+  }
+
+// Thẻ phân loại trong shop: EShopFilterStatus_Grounded → "Kéo Xuống Đất" (khoá: chữ thường, bỏ _)
+const filters = {};
+for (const t of all)
+  for (const [k, v] of t) {
+    const m = /^EShopFilter(.+)$/.exec(k);
+    if (m && v.trim()) filters[m[1].replace(/_/g, "").toLowerCase()] ??= clean(v);
+  }
+
+const out = { source: path.basename(path.resolve(root, packDir)), names, quips, roles, descs, labels, inline, filters };
 const outFile = path.join(root, "src/data/vi.json");
 fs.mkdirSync(path.dirname(outFile), { recursive: true });
-fs.writeFileSync(outFile, JSON.stringify(out, null, 1) + "\n");
+fs.writeFileSync(outFile, JSON.stringify(out) + "\n");
 console.log(
-  `Đã ghi ${path.relative(root, outFile)}: ${Object.keys(names).length} tên, ${Object.keys(quips).length} mô tả skill, ${Object.keys(roles).length} vai trò tướng.`,
+  `Đã ghi ${path.relative(root, outFile)} (${Math.round(fs.statSync(outFile).size / 1024)}KB): ` +
+    `${Object.keys(names).length} tên, ${Object.keys(quips).length} mô tả ngắn, ${Object.keys(descs).length} mô tả đầy đủ, ` +
+    `${Object.keys(labels).length} nhãn thông số, ${Object.keys(inline).length} thuộc tính, ${Object.keys(roles).length} vai trò tướng.`,
 );

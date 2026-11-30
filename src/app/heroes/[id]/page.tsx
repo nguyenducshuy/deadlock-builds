@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { BuildCard } from "@/components/BuildCard";
+import { Hover } from "@/components/Hover";
+import { AbilityTooltipCard } from "@/components/tooltips";
 import { getPublishedBuilds } from "@/lib/builds";
 import { getHero, getHeroAbilities } from "@/lib/deadlock";
 
@@ -27,28 +29,41 @@ export default async function HeroPage({ params }: Props) {
 
   return (
     <div className="space-y-10">
-      <section className="flex flex-col gap-6 sm:flex-row">
-        {hero.card && (
-          <img src={hero.card} alt={hero.name} className="w-40 shrink-0 self-start rounded-lg border border-line" />
-        )}
-        <div className="min-w-0 flex-1">
-          <h1 className="font-display text-4xl font-bold uppercase">{hero.name}</h1>
-          {hero.role && <p className="mt-1 text-muted">{hero.role}</p>}
+      <section className="relative overflow-hidden rounded-2xl border border-[#2f5d52]/60 bg-gradient-to-br from-[#16302a] via-[#0f1b18] to-[#0b0f0e]">
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(60%_80%_at_85%_10%,rgba(127,240,200,0.12),transparent_70%)]" />
+        <div className="relative flex flex-col gap-6 p-5 sm:flex-row sm:p-7">
+          {hero.card && (
+            <img
+              src={hero.card}
+              alt={hero.name}
+              className="w-36 shrink-0 self-start rounded-xl shadow-[0_10px_40px_-5px_rgba(0,0,0,0.8)] ring-1 ring-white/10 sm:w-44"
+            />
+          )}
+          <div className="min-w-0 flex-1">
+            <h1 className="font-display text-5xl leading-none text-white drop-shadow sm:text-6xl">{hero.name}</h1>
+            {hero.role && <p className="mt-2 text-base text-[#9fe9cf]">{hero.role}</p>}
 
-          <div className="mt-6 grid gap-3 sm:grid-cols-2">
-            {abilities.map((a, i) => (
-              <div key={a.id} className="flex gap-3 rounded-lg border border-line bg-panel p-3">
-                <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-line bg-panel-2">
-                  {a.image ? <img src={a.image} alt="" className="h-8 w-8 object-contain" /> : i + 1}
-                </div>
-                <div className="min-w-0">
-                  <div className="text-sm font-semibold">
-                    <span className="text-muted">{i + 1}.</span> {a.name}
+            <div className="mt-6 grid gap-3 sm:grid-cols-2">
+              {abilities.map((a, i) => (
+                <Hover key={a.id} content={<AbilityTooltipCard ability={a} />} className="block">
+                  <div
+                    tabIndex={0}
+                    className="group flex cursor-help items-center gap-3 rounded-xl bg-black/30 p-3 ring-1 ring-inset ring-white/5 transition hover:bg-black/45 hover:ring-[#7ff0c8]/40"
+                  >
+                    <div className="relative flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-gradient-to-b from-[#2f7a66] to-[#1d4d41] shadow-lg ring-2 ring-[#7ff0c8]/30 transition group-hover:ring-[#7ff0c8]/70">
+                      {a.image ? <img src={a.image} alt="" className="h-9 w-9 object-contain" /> : i + 1}
+                      <span className="absolute -bottom-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full bg-[#0b0f0e] text-[11px] font-bold text-[#7ff0c8] ring-1 ring-[#7ff0c8]/40">
+                        {i + 1}
+                      </span>
+                    </div>
+                    <div className="min-w-0">
+                      <div className="font-semibold text-white">{a.name}</div>
+                      {a.description && <p className="mt-0.5 line-clamp-2 text-xs text-white/55">{a.description}</p>}
+                    </div>
                   </div>
-                  {a.description && <p className="mt-0.5 line-clamp-3 text-xs text-muted">{a.description}</p>}
-                </div>
-              </div>
-            ))}
+                </Hover>
+              ))}
+            </div>
           </div>
         </div>
       </section>

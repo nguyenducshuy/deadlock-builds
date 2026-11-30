@@ -1,4 +1,21 @@
 import { STEP_LABELS, type Item } from "@/lib/types";
+import { Hover } from "./Hover";
+import { AbilityTooltipCard } from "./tooltips";
+
+function label(ability: Item | undefined, slot: number) {
+  return (
+    <div className="flex cursor-help items-center gap-2 whitespace-nowrap">
+      <span className="flex h-8 w-8 items-center justify-center rounded-full border border-line bg-panel-2">
+        {ability?.image ? (
+          <img src={ability.image} alt="" className="h-6 w-6 object-contain" />
+        ) : (
+          <span className="text-muted">{slot + 1}</span>
+        )}
+      </span>
+      <span className="max-w-36 truncate text-sm">{ability?.name ?? `Kỹ năng ${slot + 1}`}</span>
+    </div>
+  );
+}
 
 /** Bảng thứ tự nâng kỹ năng: hàng = skill, cột = lượt nâng */
 export function AbilityOrder({ abilities, order }: { abilities: Item[]; order: number[] }) {
@@ -27,16 +44,11 @@ export function AbilityOrder({ abilities, order }: { abilities: Item[]; order: n
             return (
               <tr key={slot}>
                 <td className="pr-2">
-                  <div className="flex items-center gap-2 whitespace-nowrap">
-                    <span className="flex h-8 w-8 items-center justify-center rounded-full border border-line bg-panel-2">
-                      {ability?.image ? (
-                        <img src={ability.image} alt="" className="h-6 w-6 object-contain" />
-                      ) : (
-                        <span className="text-muted">{slot + 1}</span>
-                      )}
-                    </span>
-                    <span className="max-w-36 truncate text-sm">{ability?.name ?? `Kỹ năng ${slot + 1}`}</span>
-                  </div>
+                  {ability ? (
+                    <Hover content={<AbilityTooltipCard ability={ability} />}>{label(ability, slot)}</Hover>
+                  ) : (
+                    label(undefined, slot)
+                  )}
                 </td>
                 {steps.map((s, i) => (
                   <td key={i} className="h-9 w-9">

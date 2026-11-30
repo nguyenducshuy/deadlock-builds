@@ -4,6 +4,8 @@ import { useRouter } from "next/navigation";
 import { useMemo, useState, useTransition } from "react";
 import { saveBuild } from "@/app/admin/actions";
 import { AbilityOrder } from "@/components/AbilityOrder";
+import { Hover } from "@/components/Hover";
+import { AbilityTooltipCard } from "@/components/tooltips";
 import { ItemIcon, SLOT_STYLE } from "@/components/ItemIcon";
 import {
   ABILITY_COUNT,
@@ -386,7 +388,11 @@ export function BuildEditor({ heroes, shopItems, abilitiesByHero, initial, defau
                     onClick={() => addStep(s)}
                     className="btn h-auto py-2"
                   >
-                    {a?.image && <img src={a.image} alt="" className="h-7 w-7 object-contain" />}
+                    {a?.image && (
+                      <Hover content={<AbilityTooltipCard ability={a} />}>
+                        <img src={a.image} alt="" className="h-7 w-7 object-contain" />
+                      </Hover>
+                    )}
                     <span className="text-left">
                       <span className="block">
                         {s + 1}. {a?.name ?? `Kỹ năng ${s + 1}`}
