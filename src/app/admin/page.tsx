@@ -1,0 +1,71 @@
+import Link from "next/link";
+import { DeleteBuildButton } from "@/components/admin/DeleteBuildButton";
+import { getHeroes } from "@/lib/deadlock";
+import { createClient } from "@/lib/supabase/server";
+import type { Build } from "@/lib/types";
+
+export default async function AdminPage() {
+  const supabase = await createClient();
+  const [{ data, error }, heroes] = await Promise.all([
+    supabase.from("builds").select("*").order("updated_at", { ascending: false }),
+    getHeroes(),
+  ]);
+  const builds = (data as Build[]) ?? [];
+  const heroById = new Map(heroes.map((h) => [h.id, h]));
+
+  return (
+    <div>
+      <div className="mb-4 flex items-center justify-between">
+        <h1 className="font-display text-2xl font-bold uppercase">Tất cả build ({builds.length})</h1>
+        <Link href="/admin/builds/new" className="btn btn-primary">
+          + Tạo build
+        </Link>
+      </div>
+
+      {error && <p className="mb-4 text-sm text-danger">Lỗi đọc database: {error.message}</p>}
+
+      {builds.length === 0 ? (
+        <p className="rounded-lg border border-line bg-panel p-4 text-sm text-muted">Chưa có build nào.</p>
+      ) : (
+        <div className="divide-y divide-line overflow-hidden rounded-lg border border-line bg-panel">
+          {builds.map((b) => {
+            const hero = heroById.get(b.hero_id);
+            return (
+              <div key={b.id} className="flex flex-wrap items-center gap-3 px-4 py-3">
+                {hero?.icon ? (
+                  <img src={hero.icon} alt="" className="h-10 w-10 rounded bg-panel-2" />
+                ) : (
+                  <div className="h-10 w-10 rounded bg-panel-2" />
+                )}
+                <div className="min-w-0 flex-1">
+                  <div className="truncate font-medium">{b.title}</div>
+                  <div className="text-xs text-muted">
+                    {hero?.name ?? `Hero #${b.hero_id}`} · {new Date(b.updated_at).toLocaleString("vi-VN")}
+                  </div>
+                </div>
+                <span
+                  className={`rounded px-2 py-0.5 text-xs ${
+                    b.is_published ? "bg-vitality/15 text-vitality" : "bg-panel-2 text-muted"
+                  }`}
+                >
+                  {b.is_published ? "Công khai" : "Bản nháp"}
+                </span>
+                <div className="flex gap-2">
+                  {b.is_published && (
+                    <Link href={`/builds/${b.id}`} className="btn" target="_blank">
+                      Xem
+                    </Link>
+                  )}
+                  <Link href={`/admin/builds/${b.id}`} className="btn">
+                    Sửa
+                  </Link>
+                  <DeleteBuildButton id={b.id} title={b.title} />
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      )}
+    </div>
+  );
+}

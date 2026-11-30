@@ -1,0 +1,24 @@
+import type { Item, Slot } from "@/lib/types";
+
+export const SLOT_STYLE: Record<Slot, { border: string; bg: string; text: string; label: string }> = {
+  weapon: { border: "border-weapon/70", bg: "bg-weapon/15", text: "text-weapon", label: "Weapon" },
+  vitality: { border: "border-vitality/70", bg: "bg-vitality/15", text: "text-vitality", label: "Vitality" },
+  spirit: { border: "border-spirit/70", bg: "bg-spirit/15", text: "text-spirit", label: "Spirit" },
+};
+
+export function ItemIcon({ item, size = 48 }: { item?: Item | null; size?: number }) {
+  const style = item?.slot ? SLOT_STYLE[item.slot] : { border: "border-line", bg: "bg-panel-2" };
+  return (
+    <div
+      title={item ? `${item.name}${item.cost ? ` · ${item.cost.toLocaleString("vi-VN")}` : ""}` : "Item không xác định"}
+      className={`flex shrink-0 items-center justify-center rounded-md border ${style.border} ${style.bg}`}
+      style={{ width: size, height: size }}
+    >
+      {item?.image ? (
+        <img src={item.image} alt={item.name} loading="lazy" className="h-[78%] w-[78%] object-contain" />
+      ) : (
+        <span className="text-xs text-muted">?</span>
+      )}
+    </div>
+  );
+}

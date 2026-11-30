@@ -1,0 +1,22 @@
+import { createServerClient } from "@supabase/ssr";
+import { cookies } from "next/headers";
+import { SUPABASE_KEY, SUPABASE_URL } from "./env";
+
+/** Client gắn với phiên đăng nhập (dùng trong trang admin & server action) */
+export async function createClient() {
+  const cookieStore = await cookies();
+  return createServerClient(SUPABASE_URL, SUPABASE_KEY, {
+    cookies: {
+      getAll() {
+        return cookieStore.getAll();
+      },
+      setAll(cookiesToSet) {
+        try {
+          cookiesToSet.forEach(({ name, value, options }) => cookieStore.set(name, value, options));
+        } catch {
+          // Gọi từ Server Component: bỏ qua, middleware sẽ làm mới phiên
+        }
+      },
+    },
+  });
+}
