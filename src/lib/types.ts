@@ -15,7 +15,9 @@ export type Hero = {
 
 export type Item = {
   id: number;
+  /** Tên tiếng Việt (nếu có), không thì tiếng Anh */
   name: string;
+  nameEn: string;
   className: string;
   type: string; // "upgrade" | "ability" | "weapon" | ...
   slot: Slot | null;

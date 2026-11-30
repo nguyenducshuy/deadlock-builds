@@ -17,7 +17,7 @@ export default async function HomePage() {
     <div className="space-y-12">
       <section>
         <h1 className="font-display text-3xl font-bold uppercase">Chọn tướng</h1>
-        <p className="mt-1 text-sm text-muted">Build đồ và thứ tự nâng skill cho từng tướng Deadlock.</p>
+        <p className="mt-1 text-sm text-muted">Build đồ và thứ tự nâng kỹ năng cho từng tướng Deadlock.</p>
 
         {heroes.length === 0 ? (
           <p className="mt-6 rounded-lg border border-line bg-panel p-4 text-sm text-muted">

@@ -25,6 +25,14 @@ type Props = {
 };
 
 const uid = () => Math.random().toString(36).slice(2, 10);
+/** Bỏ dấu tiếng Việt + chữ thường để tìm kiếm */
+const fold = (s: string) =>
+  s
+    .normalize("NFD")
+    .replace(/[̀-ͯ]/g, "")
+    .replace(/đ/g, "d")
+    .replace(/Đ/g, "D")
+    .toLowerCase();
 const defaultGroups = (): ItemGroup[] =>
   ["Đầu game", "Giữa game", "Cuối game", "Tình huống"].map((name) => ({ id: uid(), name, note: "", items: [] }));
 
@@ -63,13 +71,14 @@ export function BuildEditor({ heroes, shopItems, abilitiesByHero, initial, defau
     [shopItems],
   );
 
+  // Tìm được bằng tên Việt (có/không dấu) lẫn tên tiếng Anh
   const filteredItems = useMemo(() => {
-    const q = query.trim().toLowerCase();
+    const q = fold(query.trim());
     return shopItems.filter(
       (i) =>
         (slot === "all" || i.slot === slot) &&
         (!tier || i.tier === tier) &&
-        (!q || i.name.toLowerCase().includes(q)),
+        (!q || fold(i.name).includes(q) || fold(i.nameEn).includes(q)),
     );
   }, [shopItems, query, slot, tier]);
 
@@ -188,7 +197,7 @@ export function BuildEditor({ heroes, shopItems, abilitiesByHero, initial, defau
       <section className="grid gap-4 lg:grid-cols-[1fr_380px]">
         <div className="space-y-3 rounded-lg border border-line bg-panel p-4">
           <div className="flex items-center justify-between">
-            <h2 className="font-semibold">3. Build đồ</h2>
+            <h2 className="font-semibold">3. Lối lên đồ (trang bị)</h2>
             <button
               type="button"
               className="btn"
@@ -219,7 +228,7 @@ export function BuildEditor({ heroes, shopItems, abilitiesByHero, initial, defau
                     value={g.name}
                     onChange={(e) => updateGroup(gi, { name: e.target.value })}
                   />
-                  <span className="text-xs text-muted">{total.toLocaleString("vi-VN")} souls</span>
+                  <span className="text-xs text-muted">{total.toLocaleString("vi-VN")} Linh Hồn</span>
                   <div className="ml-auto flex gap-1">
                     <button type="button" className="btn px-2" onClick={() => setGroups((gs) => move(gs, gi, gi - 1))}>
                       ↑
@@ -294,7 +303,7 @@ export function BuildEditor({ heroes, shopItems, abilitiesByHero, initial, defau
 
         {/* Item picker */}
         <div className="h-fit space-y-3 rounded-lg border border-line bg-panel p-4 lg:sticky lg:top-20">
-          <input className="input" placeholder="Tìm item…" value={query} onChange={(e) => setQuery(e.target.value)} />
+          <input className="input" placeholder="Tìm trang bị (Việt / English)…" value={query} onChange={(e) => setQuery(e.target.value)} />
           <div className="flex flex-wrap gap-1 text-xs">
             {(["all", "weapon", "vitality", "spirit"] as const).map((s) => (
               <button
@@ -317,7 +326,7 @@ export function BuildEditor({ heroes, shopItems, abilitiesByHero, initial, defau
                 onClick={() => setTier(t)}
                 className={`rounded px-2 py-1 ${tier === t ? "bg-gold text-[#17130b]" : "bg-panel-2"}`}
               >
-                {t ? `Tier ${t}` : "Mọi tier"}
+                {t ? `Cấp ${t}` : "Mọi cấp"}
               </button>
             ))}
           </div>
@@ -347,7 +356,7 @@ export function BuildEditor({ heroes, shopItems, abilitiesByHero, initial, defau
       {/* Skill */}
       <section className="space-y-4 rounded-lg border border-line bg-panel p-4">
         <div className="flex items-center justify-between">
-          <h2 className="font-semibold">4. Thứ tự nâng skill</h2>
+          <h2 className="font-semibold">4. Thứ tự nâng kỹ năng</h2>
           <div className="flex gap-2">
             <button type="button" className="btn" disabled={!order.length} onClick={() => setOrder((o) => o.slice(0, -1))}>
               Hoàn tác
@@ -380,7 +389,7 @@ export function BuildEditor({ heroes, shopItems, abilitiesByHero, initial, defau
                     {a?.image && <img src={a.image} alt="" className="h-7 w-7 object-contain" />}
                     <span className="text-left">
                       <span className="block">
-                        {s + 1}. {a?.name ?? `Skill ${s + 1}`}
+                        {s + 1}. {a?.name ?? `Kỹ năng ${s + 1}`}
                       </span>
                       <span className="block text-[11px] text-muted">
                         {counts[s]}/{MAX_STEPS_PER_ABILITY}

@@ -1,5 +1,11 @@
 import { cache } from "react";
+import vi from "@/data/vi.json";
 import type { Hero, Item, Slot } from "./types";
+
+/** Bản Việt hoá (sinh bởi scripts/build-vi.mjs). Tên tướng giữ tiếng Anh giống trong game. */
+const VI_NAMES = vi.names as Record<string, string>;
+const VI_QUIPS = vi.quips as Record<string, string>;
+const VI_ROLES = vi.roles as Record<string, string>;
 
 /**
  * Dữ liệu tướng / item / skill lấy từ API công khai deadlock-api (assets).
@@ -54,11 +60,12 @@ function toHero(r: Raw): Hero | null {
     .map((k) => str(heroItems[k]))
     .filter(Boolean);
 
+  const className = str(r.class_name);
   return {
     id,
     name,
-    className: str(r.class_name),
-    role: str(obj(r.description).role),
+    className,
+    role: VI_ROLES[className] ?? stripHtml(str(obj(r.description).role)),
     card: pickImage(images, [
       "icon_hero_card_webp",
       "icon_hero_card",
@@ -95,17 +102,19 @@ function toItem(r: Raw): Item | null {
   const descText =
     typeof description === "string" ? description : str(obj(description).desc) || str(obj(description).quip);
 
+  const className = str(r.class_name);
   return {
     id,
-    name,
-    className: str(r.class_name),
+    name: VI_NAMES[className] ?? name,
+    nameEn: name,
+    className,
     type: str(r.type),
     slot: toSlot(r.item_slot_type),
     tier: num(r.item_tier),
     cost: num(r.cost),
     image: pickImage(r, ["shop_image_webp", "shop_image", "image_webp", "image"]),
     heroId: num(r.hero),
-    description: stripHtml(descText),
+    description: VI_QUIPS[className] ?? stripHtml(descText),
     shopable: r.shopable !== false && r.disabled !== true,
   };
 }

@@ -1,15 +1,29 @@
 import type { Metadata } from "next";
+import localFont from "next/font/local";
 import Link from "next/link";
 import "./globals.css";
 
+// Deadlock VN Catalog: Jost bổ sung dấu tiếng Việt (SIL OFL 1.1, xem src/fonts/OFL.txt)
+const catalog = localFont({
+  src: [
+    { path: "../fonts/DeadlockVN-Catalog-Regular.ttf", weight: "400" },
+    { path: "../fonts/DeadlockVN-Catalog-Medium.ttf", weight: "500" },
+    { path: "../fonts/DeadlockVN-Catalog-SemiBold.ttf", weight: "600" },
+    { path: "../fonts/DeadlockVN-Catalog-Bold.ttf", weight: "700" },
+    { path: "../fonts/DeadlockVN-Catalog-Black.ttf", weight: "900" },
+  ],
+  variable: "--font-catalog",
+  display: "swap",
+});
+
 export const metadata: Metadata = {
   title: { default: "Deadlock Builds", template: "%s · Deadlock Builds" },
-  description: "Build đồ và thứ tự nâng skill cho các tướng Deadlock.",
+  description: "Build đồ và thứ tự nâng kỹ năng cho các tướng Deadlock.",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="vi">
+    <html lang="vi" className={catalog.variable}>
       <body className="antialiased">
         <header className="border-b border-line/70 bg-ink/80 backdrop-blur sticky top-0 z-20">
           <div className="mx-auto flex h-14 max-w-6xl items-center justify-between px-4">

@@ -14,9 +14,9 @@ export function BuildView({
   return (
     <div className="space-y-8">
       <section>
-        <h2 className="font-display mb-3 text-sm font-bold uppercase text-gold">Build đồ</h2>
+        <h2 className="font-display mb-3 text-sm font-bold uppercase text-gold">Lối lên đồ</h2>
         <div className="space-y-3">
-          {build.item_groups.length === 0 && <p className="text-sm text-muted">Chưa có item.</p>}
+          {build.item_groups.length === 0 && <p className="text-sm text-muted">Chưa có trang bị.</p>}
           {build.item_groups.map((group) => {
             const items = group.items.map((id) => itemMap.get(id));
             const total = items.reduce((sum, i) => sum + (i?.cost ?? 0), 0);
@@ -24,7 +24,7 @@ export function BuildView({
               <div key={group.id} className="rounded-lg border border-line bg-panel p-4">
                 <div className="mb-3 flex items-baseline justify-between gap-3">
                   <h3 className="font-semibold">{group.name}</h3>
-                  {total > 0 && <span className="text-xs text-muted">{total.toLocaleString("vi-VN")} souls</span>}
+                  {total > 0 && <span className="text-xs text-muted">{total.toLocaleString("vi-VN")} Linh Hồn</span>}
                 </div>
                 {group.note && <p className="mb-3 whitespace-pre-wrap text-sm text-muted">{group.note}</p>}
                 <div className="flex flex-wrap gap-3">
@@ -42,7 +42,7 @@ export function BuildView({
       </section>
 
       <section>
-        <h2 className="font-display mb-3 text-sm font-bold uppercase text-gold">Thứ tự nâng skill</h2>
+        <h2 className="font-display mb-3 text-sm font-bold uppercase text-gold">Thứ tự nâng kỹ năng</h2>
         <div className="rounded-lg border border-line bg-panel p-4">
           <AbilityOrder abilities={abilities} order={build.ability_order} />
         </div>

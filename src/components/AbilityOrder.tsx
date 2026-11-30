@@ -1,10 +1,10 @@
 import { STEP_LABELS, type Item } from "@/lib/types";
 
-/** Bảng thứ tự nâng skill: hàng = skill, cột = lượt nâng */
+/** Bảng thứ tự nâng kỹ năng: hàng = skill, cột = lượt nâng */
 export function AbilityOrder({ abilities, order }: { abilities: Item[]; order: number[] }) {
-  if (!order.length) return <p className="text-sm text-muted">Chưa có thứ tự nâng skill.</p>;
+  if (!order.length) return <p className="text-sm text-muted">Chưa có thứ tự nâng kỹ năng.</p>;
 
-  // Lượt thứ i nâng skill nào, và là lần thứ mấy của skill đó
+  // Lượt thứ i nâng kỹ năng nào, và là lần thứ mấy của skill đó
   const seen = [0, 0, 0, 0];
   const steps = order.map((slot) => ({ slot, level: seen[slot]++ }));
 
@@ -35,7 +35,7 @@ export function AbilityOrder({ abilities, order }: { abilities: Item[]; order: n
                         <span className="text-muted">{slot + 1}</span>
                       )}
                     </span>
-                    <span className="max-w-36 truncate text-sm">{ability?.name ?? `Skill ${slot + 1}`}</span>
+                    <span className="max-w-36 truncate text-sm">{ability?.name ?? `Kỹ năng ${slot + 1}`}</span>
                   </div>
                 </td>
                 {steps.map((s, i) => (

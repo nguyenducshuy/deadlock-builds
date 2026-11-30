@@ -59,6 +59,16 @@ gh repo create nguyenducshuy/deadlock-builds --public --source . --push
 3. Bấm **Deploy**. Từ đó, mỗi lần push lên nhánh `main`, Vercel sẽ tự deploy lại.
 4. (Tuỳ chọn) Trong Supabase, vào **Authentication → URL Configuration** và đặt **Site URL** thành domain Vercel của bạn.
 
+## Việt hoá và phông chữ
+
+- Tên trang bị, tên kỹ năng, mô tả ngắn kỹ năng và vai trò tướng lấy từ gói **Deadlock VN** (thư mục `deadlockvn-*`, không đưa lên git), ghép theo `class_name` của deadlock-api. Tên tướng giữ tiếng Anh giống trong game.
+- Khi có bản Việt hoá mới, giải nén vào thư mục dự án rồi chạy lệnh sau, sau đó commit file `src/data/vi.json`:
+  ```powershell
+  npm run i18n:vi
+  ```
+- Phông chữ **Deadlock VN Catalog** (Jost có thêm dấu tiếng Việt, giấy phép SIL OFL 1.1, xem `src/fonts/OFL.txt`) dùng cho toàn trang.
+- Không đưa VALVE Pulp và VALVE Oracle lên web, vì giấy phép của Valve chỉ cho dùng hai phông này trong game.
+
 ## Ghi chú
 
 - Trang công khai được cache 5 phút. Khi admin lưu build, các trang liên quan được làm mới ngay.
