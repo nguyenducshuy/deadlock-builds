@@ -8,10 +8,13 @@ const VI_QUIPS = vi.quips as Record<string, string>;
 const VI_ROLES = vi.roles as Record<string, string>;
 
 /**
- * Dữ liệu tướng / item / skill lấy từ API công khai deadlock-api (assets).
+ * Dữ liệu tướng / item / skill lấy từ API công khai deadlock-api (phần assets).
  * Mọi trường đều được đọc phòng thủ, vì API có thể đổi tên trường giữa các patch.
+ *
+ * Mỗi response phải < 2MB để Next.js cache được, nên không gọi /items (6,5MB):
+ * trang bị lấy qua /items/by-type/upgrade, kỹ năng lấy theo từng tướng.
  */
-const BASE = (process.env.DEADLOCK_ASSETS_URL || "https://assets.deadlock-api.com").replace(/\/$/, "");
+const BASE = (process.env.DEADLOCK_ASSETS_URL || "https://api.deadlock-api.com/v1/assets").replace(/\/$/, "");
 const REVALIDATE_SECONDS = 3600;
 
 type Raw = Record<string, unknown>;
@@ -117,14 +120,17 @@ function toItem(r: Raw): Item | null {
     tier: num(r.item_tier),
     cost: num(r.cost),
     image: pickImage(r, ["shop_image_webp", "shop_image", "image_webp", "image"]),
-    heroId: num(r.hero),
+    heroId: num(r.hero) ?? (Array.isArray(r.heroes) ? num(r.heroes[0]) : null),
     description: VI_QUIPS[className] ?? stripHtml(descText),
     shopable: r.shopable !== false && r.disabled !== true,
   };
 }
 
+const toItems = (data: unknown): Item[] =>
+  Array.isArray(data) ? data.map((r) => toItem(obj(r))).filter((i): i is Item => i !== null) : [];
+
 export const getHeroes = cache(async (): Promise<Hero[]> => {
-  const data = (await getJson("/v2/heroes?only_active=true")) ?? (await getJson("/v2/heroes"));
+  const data = (await getJson("/heroes?only_active=true")) ?? (await getJson("/heroes"));
   if (!Array.isArray(data)) return [];
   return data
     .map((r) => toHero(obj(r)))
@@ -134,17 +140,11 @@ export const getHeroes = cache(async (): Promise<Hero[]> => {
 
 export const getHero = cache(async (id: number) => (await getHeroes()).find((h) => h.id === id) ?? null);
 
-export const getAllItems = cache(async (): Promise<Item[]> => {
-  const data = await getJson("/v2/items");
-  if (!Array.isArray(data)) return [];
-  return data.map((r) => toItem(obj(r))).filter((i): i is Item => i !== null);
-});
-
 const SLOT_ORDER: Record<Slot, number> = { weapon: 0, vitality: 1, spirit: 2 };
 
-/** Item mua được trong shop (upgrade) */
+/** Trang bị mua được trong shop */
 export const getShopItems = cache(async (): Promise<Item[]> => {
-  const items = await getAllItems();
+  const items = toItems(await getJson("/items/by-type/upgrade"));
   return items
     .filter((i) => i.type === "upgrade" && i.shopable && i.slot)
     .sort(
@@ -156,17 +156,19 @@ export const getShopItems = cache(async (): Promise<Item[]> => {
     );
 });
 
+/** Map id → trang bị (build chỉ chứa trang bị shop) */
 export const getItemMap = cache(async (): Promise<Map<number, Item>> => {
-  const items = await getAllItems();
+  const items = await getShopItems();
   return new Map(items.map((i) => [i.id, i]));
 });
 
-/** 4 skill của tướng theo thứ tự ô 1-4 */
-export function abilitiesForHero(hero: Hero, items: Item[]): Item[] {
+/** 4 kỹ năng của tướng theo thứ tự ô 1-4 */
+export const getHeroAbilities = cache(async (hero: Hero): Promise<Item[]> => {
+  const items = toItems(await getJson(`/items/by-hero-id/${hero.id}`));
   const byClass = new Map(items.map((i) => [i.className, i]));
   const fromSignatures = hero.abilityClassNames
     .map((c) => byClass.get(c))
     .filter((i): i is Item => Boolean(i));
   if (fromSignatures.length) return fromSignatures.slice(0, 4);
-  return items.filter((i) => i.type === "ability" && i.heroId === hero.id).slice(0, 4);
-}
+  return items.filter((i) => i.type === "ability" && !i.className.includes("melee")).slice(0, 4);
+});

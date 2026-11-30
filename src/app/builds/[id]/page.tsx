@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BuildView } from "@/components/BuildView";
 import { getPublishedBuild } from "@/lib/builds";
-import { abilitiesForHero, getAllItems, getHero } from "@/lib/deadlock";
+import { getHero, getHeroAbilities, getItemMap } from "@/lib/deadlock";
 
 export const revalidate = 300;
 
@@ -23,9 +23,8 @@ export default async function BuildPage({ params }: Props) {
   const build = await getPublishedBuild((await params).id);
   if (!build) notFound();
 
-  const [hero, items] = await Promise.all([getHero(build.hero_id), getAllItems()]);
-  const itemMap = new Map(items.map((i) => [i.id, i]));
-  const abilities = hero ? abilitiesForHero(hero, items) : [];
+  const [hero, itemMap] = await Promise.all([getHero(build.hero_id), getItemMap()]);
+  const abilities = hero ? await getHeroAbilities(hero) : [];
 
   return (
     <div className="space-y-8">

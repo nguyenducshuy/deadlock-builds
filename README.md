@@ -4,7 +4,7 @@ Website chia sẻ build đồ và thứ tự nâng skill cho các tướng **Dea
 
 - **Frontend + API:** Next.js 15 (App Router), deploy lên **Vercel**
 - **Database + đăng nhập:** **Supabase** (Postgres, có Row Level Security)
-- **Dữ liệu game** (tướng, skill, item, ảnh): lấy tự động từ API công khai [deadlock-api](https://deadlock-api.com) (`assets.deadlock-api.com`), cache 1 giờ
+- **Dữ liệu game** (tướng, skill, item, ảnh): lấy tự động từ API công khai [deadlock-api](https://deadlock-api.com) (`api.deadlock-api.com/v1/assets`), cache 1 giờ
 - **Backend riêng (Render):** không cần. Server Actions của Next.js và RLS của Supabase đã lo phần ghi dữ liệu và phân quyền.
 
 ## Cấu trúc

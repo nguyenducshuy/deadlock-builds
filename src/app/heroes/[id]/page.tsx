@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { BuildCard } from "@/components/BuildCard";
 import { getPublishedBuilds } from "@/lib/builds";
-import { abilitiesForHero, getAllItems, getHero } from "@/lib/deadlock";
+import { getHero, getHeroAbilities } from "@/lib/deadlock";
 
 export const revalidate = 300;
 
@@ -23,8 +23,7 @@ export default async function HeroPage({ params }: Props) {
   const hero = await getHero(heroId);
   if (!hero) notFound();
 
-  const [items, builds] = await Promise.all([getAllItems(), getPublishedBuilds({ heroId })]);
-  const abilities = abilitiesForHero(hero, items);
+  const [abilities, builds] = await Promise.all([getHeroAbilities(hero), getPublishedBuilds({ heroId })]);
 
   return (
     <div className="space-y-10">
