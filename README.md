@@ -61,14 +61,15 @@ gh repo create nguyenducshuy/deadlock-builds --public --source . --push
 
 ## Việt hoá và phông chữ
 
-- Tên kỹ năng, mô tả ngắn kỹ năng và vai trò tướng lấy từ gói **Deadlock VN** (thư mục `deadlockvn-*`, không đưa lên git), ghép theo `class_name` của deadlock-api. Tên tướng và **tên trang bị giữ tiếng Anh** để dễ gõ tìm trong shop của game; tên tiếng Việt của trang bị hiện khi rê chuột và vẫn tìm được trong trang admin.
+- Tên và mô tả kỹ năng, nhãn thông số, thẻ phân loại trang bị, vai trò, thẻ, lối chơi và tiểu sử tướng lấy từ gói **Deadlock VN** (thư mục `deadlockvn-*`, không đưa lên git), ghép theo `class_name` của deadlock-api. Tên tướng và **tên trang bị giữ tiếng Anh** để dễ gõ tìm trong shop của game; tên tiếng Việt của trang bị hiện khi rê chuột và vẫn tìm được trong trang admin.
 - Khi có bản Việt hoá mới, giải nén vào thư mục dự án rồi chạy lệnh sau, sau đó commit file `src/data/vi.json`:
   ```powershell
   npm run i18n:vi
   ```
-- Phông chữ lấy từ gói Deadlock VN, đều đã có dấu tiếng Việt:
-  - **VALVE Pulp** cho tiêu đề, **VALVE Oracle** cho nội dung. Đây là nội dung game của Valve; điều khoản nằm trong `src/fonts/VALVE-FONTS.txt`, theo đó hai phông này chỉ được dùng trong game, phi thương mại.
-  - **Deadlock VN Catalog** (Jost, SIL OFL 1.1, xem `src/fonts/OFL.txt`) làm phông dự phòng.
+- Phông chữ (xem `src/fonts/VALVE-FONTS.txt`):
+  - **Radiance** (chép từ thư mục cài game) cho chữ thân và tiêu đề. Khi chạy tiếng Việt, gói Deadlock VN cho game dùng Radiance thay "Retail Demo" vì Retail không có dấu tiếng Việt, nên web hiển thị giống game.
+  - **Deadlock VN Pulp** (VALVE Pulp có dấu tiếng Việt) chỉ dùng cho logo.
+  - Cả hai là nội dung game của Valve, chỉ dùng cho trang fan phi thương mại này.
 
 ## Ghi chú
 

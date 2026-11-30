@@ -1,24 +1,29 @@
 import type { Metadata } from "next";
 import { ItemShop } from "@/components/ItemShop";
-import { getShopItems } from "@/lib/deadlock";
+import { getItemUsage, getShopItems, withUsage } from "@/lib/deadlock";
 
 export const revalidate = 3600;
 export const metadata: Metadata = { title: "Trang bị", description: "Toàn bộ trang bị trong shop Deadlock kèm thông số." };
 
 export default async function ItemsPage() {
-  const items = await getShopItems();
+  const [items, usage] = await Promise.all([getShopItems(), getItemUsage()]);
   return (
-    <div className="space-y-4">
-      <div>
-        <h1 className="font-display text-3xl font-bold uppercase">Trang bị</h1>
-        <p className="mt-1 text-sm text-muted">{items.length} trang bị trong shop, thông số theo bản cập nhật mới nhất.</p>
+    <div className="space-y-6">
+      <div className="flex flex-wrap items-end justify-between gap-3">
+        <div>
+          <p className="text-xs font-bold uppercase tracking-[0.2em] text-gold">Cửa hàng</p>
+          <h1 className="font-display text-4xl text-white">Trang bị</h1>
+          <p className="mt-1 text-sm text-muted">
+            {items.length} trang bị · thông số và tỉ lệ mua theo bản cập nhật mới nhất. Rê chuột (hoặc chạm) để xem chi tiết.
+          </p>
+        </div>
       </div>
       {items.length === 0 ? (
-        <p className="rounded-lg border border-line bg-panel p-4 text-sm text-muted">
+        <p className="rounded-xl border border-line bg-panel p-4 text-sm text-muted">
           Không tải được danh sách trang bị từ deadlock-api. Hãy thử lại sau ít phút.
         </p>
       ) : (
-        <ItemShop items={items} />
+        <ItemShop items={withUsage(items, usage, "")} />
       )}
     </div>
   );

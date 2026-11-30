@@ -1,4 +1,4 @@
-import type { AbilityTooltip, Item, Slot, Stat, StatTone } from "@/lib/types";
+import type { AbilityRef, AbilityTooltip, Item, ItemUsage, Slot, Stat, StatTone } from "@/lib/types";
 
 /**
  * Thẻ tooltip mô phỏng giao diện trong game.
@@ -82,7 +82,7 @@ const TONE_TEXT: Record<StatTone, string> = {
 
 function StatBox({ s }: { s: Stat }) {
   return (
-    <div className={`relative flex min-h-[64px] flex-col items-center justify-center rounded-md px-2 py-2 text-center ${TONE_BOX[s.tone]}`}>
+    <div className={`relative flex min-h-[76px] flex-col items-center justify-center rounded-md px-2 py-2 text-center ${TONE_BOX[s.tone]}`}>
       {s.scale && (
         <span
           className={`absolute right-1.5 top-1 flex items-center gap-0.5 text-[10px] font-bold ${
@@ -94,18 +94,18 @@ function StatBox({ s }: { s: Stat }) {
           <StarIcon />
         </span>
       )}
-      <div className={`flex items-center gap-1.5 text-[22px] font-bold leading-none ${TONE_TEXT[s.tone]}`}>
+      <div className={`flex items-center gap-1.5 text-[26px] font-bold leading-none ${TONE_TEXT[s.tone]}`}>
         <PropIcon src={s.icon} className="h-4 w-4" />
         {s.value}
       </div>
-      <div className="mt-1 text-[12px] font-semibold leading-tight text-white/85">{s.label}</div>
+      <div className="mt-1 text-[13.5px] font-semibold leading-tight text-white/85">{s.label}</div>
     </div>
   );
 }
 
 function StatLine({ s, muted = false }: { s: Stat; muted?: boolean }) {
   return (
-    <div className="flex items-center gap-1.5 text-[13px] leading-tight">
+    <div className="flex items-center gap-1.5 text-[14.5px] leading-tight">
       <PropIcon src={s.icon} className="h-3.5 w-3.5 opacity-75" />
       <span className={`font-bold ${muted ? "text-white/80" : TONE_TEXT[s.tone]}`}>{s.value}</span>
       <span className={muted ? "text-white/55" : "text-white/80"}>{s.label}</span>
@@ -185,14 +185,14 @@ export function ItemTooltipCard({ item }: { item: Item }) {
 
   return (
     <div
-      className={`w-[380px] max-w-[calc(100vw-16px)] overflow-hidden rounded-xl border bg-gradient-to-b shadow-[0_20px_60px_-10px_rgba(0,0,0,0.8)] ${theme.edge} ${theme.body}`}
+      className={`w-[440px] max-w-[calc(100vw-16px)] overflow-hidden rounded-xl border bg-gradient-to-b shadow-[0_20px_60px_-10px_rgba(0,0,0,0.8)] ${theme.edge} ${theme.body}`}
     >
       {/* Đầu thẻ */}
       <div className={`relative bg-gradient-to-br px-4 pb-3 pt-3 ${theme.head}`}>
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(120%_80%_at_100%_0%,rgba(255,255,255,0.18),transparent_60%)]" />
         <div className="relative flex items-start gap-3">
           <div className="min-w-0 flex-1">
-            <div className="font-display text-[26px] leading-none text-white drop-shadow">{item.name}</div>
+            <div className="font-display text-[30px] leading-none text-white drop-shadow">{item.name}</div>
             {item.nameAlt && <div className="mt-1 truncate text-xs text-white/70">{item.nameAlt}</div>}
             <div className="mt-2 flex items-center gap-3">
               {item.cost != null && (
@@ -231,7 +231,7 @@ export function ItemTooltipCard({ item }: { item: Item }) {
                 ))}
               </div>
             )}
-            {b.html && <Html html={b.html} className="px-1 text-[13px]" />}
+            {b.html && <Html html={b.html} className="px-1 text-[15px]" />}
           </div>
         ))}
 
@@ -239,7 +239,7 @@ export function ItemTooltipCard({ item }: { item: Item }) {
         {sections.map((b, i) => (
           <div key={i} className="overflow-hidden rounded-lg bg-black/25 ring-1 ring-inset ring-white/10">
             <div className="flex items-center justify-between bg-black/45 px-3 py-1.5">
-              <span className="text-[14px] font-bold text-white">{b.kind === "active" ? "Kích Hoạt" : "Nội Tại"}</span>
+              <span className="text-[16px] font-bold text-white">{b.kind === "active" ? "Kích Hoạt" : "Nội Tại"}</span>
               {b.cooldown && (
                 <span className="flex items-center gap-1 rounded bg-black/60 px-2 py-0.5 text-[13px] font-bold text-white">
                   <ClockIcon />
@@ -248,7 +248,7 @@ export function ItemTooltipCard({ item }: { item: Item }) {
               )}
             </div>
             <div className="space-y-2 p-2.5">
-              <Html html={b.html} className="text-[13px] leading-relaxed" />
+              <Html html={b.html} className="text-[15px] leading-relaxed" />
               <Stats important={b.important} basic={b.basic} />
             </div>
           </div>
@@ -258,6 +258,8 @@ export function ItemTooltipCard({ item }: { item: Item }) {
 
         {t && (
           <>
+            {t.disables.length > 0 && <Disables list={t.disables} />}
+            {item.usage && <Usage usage={item.usage} />}
             <MoreStats title="Thông số khác" list={t.extras} />
             <MoreStats title="Khi nâng cấp trang bị" list={t.enhanced} signed />
             <MoreStats title="Biến thể Corrupted" list={t.corrupted} signed />
@@ -276,6 +278,35 @@ export function ItemTooltipCard({ item }: { item: Item }) {
         )}
       </div>
     </div>
+  );
+}
+
+/** "MOVEMENT ABILITIES DISABLED" trong game */
+function Disables({ list }: { list: AbilityRef[] }) {
+  return (
+    <div>
+      <SectionTitle>Vô hiệu kỹ năng di chuyển ({list.length}):</SectionTitle>
+      <div className="flex flex-wrap gap-1 rounded-lg bg-black/30 p-2">
+        {list.map((a) => (
+          <span
+            key={`${a.hero}-${a.name}`}
+            title={`${a.name} (${a.hero})`}
+            className="grid h-8 w-8 place-items-center rounded-full bg-gradient-to-b from-[#2f7a66] to-[#1d4d41] ring-1 ring-white/10"
+          >
+            {a.image && <img src={a.image} alt={a.name} className="h-5 w-5 object-contain" />}
+          </span>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+/** "Được mua giữa trận trong X% số trận" */
+function Usage({ usage }: { usage: ItemUsage }) {
+  return (
+    <p className="text-[14px] font-semibold italic text-[#7ff0c8]">
+      Được mua trong {usage.pick} số trận{usage.scope ? ` ${usage.scope}` : ""} · thắng {usage.win}
+    </p>
   );
 }
 
@@ -308,7 +339,7 @@ function Badge({ children, title }: { children: React.ReactNode; title: string }
 export function AbilityTooltipCard({ ability }: { ability: Item }) {
   const t: AbilityTooltip | undefined = ability.abilityTooltip;
   return (
-    <div className="w-[500px] max-w-[calc(100vw-16px)] space-y-1.5">
+    <div className="w-[580px] max-w-[calc(100vw-16px)] space-y-1.5">
       <div className="overflow-hidden rounded-xl border border-[#3c7466]/60 bg-gradient-to-b from-[#1d2f2b] via-[#16231f] to-[#111a17] shadow-[0_20px_60px_-10px_rgba(0,0,0,0.85)]">
         <div className="pointer-events-none h-1 bg-gradient-to-r from-transparent via-[#7ff0c8]/50 to-transparent" />
         <div className="space-y-3 p-4">
@@ -320,7 +351,7 @@ export function AbilityTooltipCard({ ability }: { ability: Item }) {
               </div>
             )}
             <div className="min-w-0 flex-1">
-              <div className="font-display text-[26px] leading-none text-white">{ability.name}</div>
+              <div className="font-display text-[30px] leading-none text-white">{ability.name}</div>
               <div className="mt-1 flex flex-wrap items-center gap-2 text-xs text-white/55">
                 {t?.kind && <span className="font-semibold uppercase tracking-wide text-[#7ff0c8]">{t.kind}</span>}
                 {ability.nameAlt && <span>{ability.nameAlt}</span>}
@@ -368,7 +399,7 @@ export function AbilityTooltipCard({ ability }: { ability: Item }) {
           {t ? (
             t.sections.map((s, i) => (
               <div key={i} className="space-y-2">
-                <Html html={s.html} className="text-[14px] leading-relaxed" />
+                <Html html={s.html} className="text-[15.5px] leading-relaxed" />
                 <Stats important={s.important} basic={s.basic} />
               </div>
             ))
@@ -393,7 +424,18 @@ export function AbilityTooltipCard({ ability }: { ability: Item }) {
                 {tier.cost}
               </div>
               <div className="flex flex-1 items-center justify-center px-2 py-2.5">
-                <Html html={tier.html} className="text-center text-[12.5px] font-semibold leading-snug" />
+                {tier.html ? (
+                  <Html html={tier.html} className="text-center text-[14px] font-semibold leading-snug" />
+                ) : (
+                  // Không có mô tả chữ: liệt kê thông số thay đổi từ API
+                  <div className="space-y-0.5 text-center text-[14px] font-semibold leading-snug">
+                    {tier.changes.map((c) => (
+                      <div key={c.key}>
+                        <span className="text-white">{c.value}</span> <span className="text-white/75">{c.label}</span>
+                      </div>
+                    ))}
+                  </div>
+                )}
               </div>
             </div>
           ))}

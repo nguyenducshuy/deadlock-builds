@@ -215,6 +215,8 @@ export function buildItemTooltip(r: Raw): ItemTooltip {
     extras: extraStats(props, shown),
     enhanced: arr(r.upgrades).flatMap((u) => bonusStats(props, arr(obj(u).property_upgrades))),
     corrupted: bonusStats(props, arr(obj(r.corrupted_info).property_upgrades)),
+    grounded: arr(r.shop_filters).includes("status_grounded"),
+    disables: [],
   };
 }
 

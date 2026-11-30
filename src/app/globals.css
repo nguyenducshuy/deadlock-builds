@@ -14,8 +14,8 @@
   --color-spirit: #b47fe6;
   --color-danger: #e0604f;
 
-  --font-sans: var(--font-oracle), var(--font-catalog), "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
-  --font-display: var(--font-pulp), var(--font-catalog), "Segoe UI", system-ui, sans-serif;
+  --font-sans: var(--font-radiance), "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  --font-display: var(--font-radiance), "Segoe UI", system-ui, sans-serif;
 }
 
 html {
@@ -24,17 +24,34 @@ html {
 
 body {
   background:
-    radial-gradient(1200px 500px at 50% -200px, rgb(216 179 106 / 0.08), transparent 70%),
+    radial-gradient(1100px 520px at 15% -180px, rgb(127 240 200 / 0.07), transparent 70%),
+    radial-gradient(1000px 500px at 95% -150px, rgb(216 179 106 / 0.08), transparent 70%),
     var(--color-ink);
   color: var(--color-text);
   font-family: var(--font-sans);
+  font-size: 15px;
   min-height: 100vh;
 }
 
+/* Tiêu đề: Radiance đậm như tên kỹ năng / trang bị trong game */
 .font-display {
   font-family: var(--font-display);
   font-weight: 700;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.01em;
+}
+
+.font-logo {
+  font-family: var(--font-pulp), var(--font-display);
+  letter-spacing: 0.02em;
+}
+
+/* Khung "giấy" giống bảng shop trong game */
+.paper {
+  background:
+    linear-gradient(180deg, rgb(255 255 255 / 0.035), rgb(255 255 255 / 0.01)),
+    #191d1c;
+  border: 1px solid rgb(255 255 255 / 0.06);
+  box-shadow: 0 20px 50px -20px rgb(0 0 0 / 0.7);
 }
 
 .input {

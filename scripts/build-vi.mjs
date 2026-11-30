@@ -111,7 +111,35 @@ for (const t of all)
     if (m && v.trim()) filters[m[1].replace(/_/g, "").toLowerCase()] ??= clean(v);
   }
 
-const out = { source: path.basename(path.resolve(root, packDir)), names, quips, roles, descs, labels, inline, filters };
+// Tướng: thẻ (Citadel_<Tên>_HeroTag_n), lối chơi, tiểu sử — khoá theo class_name (hero_bookworm)
+const heroInfo = {};
+for (const [k, v] of heroes) {
+  const m = /^(hero_[a-z0-9_]+)_(playstyle|lore)$/.exec(k);
+  if (m && v.trim()) (heroInfo[m[1]] ??= {})[m[2]] = v.trim();
+}
+for (const [k, v] of heroes) {
+  const m = /^Citadel_([A-Za-z0-9]+)_HeroTag_(\d)$/.exec(k);
+  if (!m || !v.trim()) continue;
+  // Vài tướng dùng tên nội bộ khác giữa key thẻ và class_name
+  const TAG_ALIAS = { abrams: "atlas", engineer: "forge", vindicta: "hornet", geist: "ghost", digger: "krill" };
+  const short = m[1].toLowerCase();
+  const cls = `hero_${TAG_ALIAS[short] ?? short}`;
+  const info = (heroInfo[cls] ??= {});
+  (info.tags ??= [])[Number(m[2]) - 1] = clean(v);
+}
+for (const info of Object.values(heroInfo)) if (info.tags) info.tags = info.tags.filter(Boolean);
+
+const out = {
+  source: path.basename(path.resolve(root, packDir)),
+  names,
+  quips,
+  roles,
+  descs,
+  labels,
+  inline,
+  filters,
+  heroes: heroInfo,
+};
 const outFile = path.join(root, "src/data/vi.json");
 fs.mkdirSync(path.dirname(outFile), { recursive: true });
 fs.writeFileSync(outFile, JSON.stringify(out) + "\n");

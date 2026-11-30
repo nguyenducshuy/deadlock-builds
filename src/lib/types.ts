@@ -11,7 +11,33 @@ export type Hero = {
   icon: string | null;
   /** class_name của 4 skill (signature1..4) */
   abilityClassNames: string[];
+  /** Tên tướng dạng chữ nghệ thuật (SVG) như màn chọn tướng */
+  nameImage: string | null;
+  /** Ảnh nền của tướng */
+  background: string | null;
+  /** Thẻ như trong màn chọn tướng: "Tốt Bụng", "Người Bảo Vệ", … */
+  tags: string[];
+  playstyle: string;
+  lore: string;
+  /** Độ khó 1-3 */
+  complexity: number | null;
+  /** Chỉ số khởi đầu (Máu, Tốc độ, …) */
+  stats: { key: string; label: string; value: string }[];
+  /** class_name vũ khí chính */
+  weaponClass: string | null;
 };
+
+export type HeroWeapon = {
+  name: string;
+  image: string | null;
+  stats: { label: string; value: string }[];
+};
+
+/** Kỹ năng bị trang bị vô hiệu (vd: kỹ năng di chuyển bị Slowing Hex chặn) */
+export type AbilityRef = { name: string; image: string | null; hero: string };
+
+/** Thống kê mua trang bị từ deadlock-api (analytics) */
+export type ItemUsage = { pick: string; win: string; scope: string };
 
 export type Item = {
   id: number;
@@ -32,6 +58,8 @@ export type Item = {
   tooltip?: ItemTooltip;
   /** Tooltip đầy đủ như trong game (kỹ năng) */
   abilityTooltip?: AbilityTooltip;
+  /** "Được mua trong X% số trận" */
+  usage?: ItemUsage;
 };
 
 /** Màu của thông số, theo css_class trong game */
@@ -73,6 +101,10 @@ export type ItemTooltip = {
   enhanced: Stat[];
   /** Biến thể Corrupted (trường `corrupted_info`) */
   corrupted: Stat[];
+  /** Trang bị "Kéo Xuống Đất": vô hiệu kỹ năng di chuyển */
+  grounded: boolean;
+  /** Các kỹ năng di chuyển bị vô hiệu */
+  disables: AbilityRef[];
 };
 
 export type AbilityTooltip = {

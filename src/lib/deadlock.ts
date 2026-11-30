@@ -2,12 +2,27 @@ import { unstable_cache } from "next/cache";
 import { cache } from "react";
 import vi from "@/data/vi.json";
 import { buildAbilityTooltip, buildItemTooltip } from "./tooltip";
-import type { Hero, Item, Slot } from "./types";
+import type { AbilityRef, Hero, HeroWeapon, Item, Slot } from "./types";
 
 /** Bản Việt hoá (sinh bởi scripts/build-vi.mjs). Tên tướng giữ tiếng Anh giống trong game. */
 const VI_NAMES = vi.names as Record<string, string>;
 const VI_QUIPS = vi.quips as Record<string, string>;
 const VI_ROLES = vi.roles as Record<string, string>;
+const VI_HEROES = vi.heroes as Record<string, { tags?: string[]; playstyle?: string; lore?: string }>;
+
+const fmtNum = (n: number) => n.toLocaleString("vi-VN", { maximumFractionDigits: 2 });
+
+/** Chỉ số khởi đầu hiển thị ở trang tướng: [key trong starting_stats, nhãn, đơn vị] */
+const HERO_STATS: [string, string, string][] = [
+  ["max_health", "Máu Tối Đa", ""],
+  ["base_health_regen", "Hồi Máu", "/s"],
+  ["max_move_speed", "Tốc Độ Di Chuyển", "m/s"],
+  ["sprint_speed", "Tốc Độ Chạy Nước Rút", "m/s"],
+  ["stamina", "Thể Lực", ""],
+  ["light_melee_damage", "Đánh Nhẹ Cận Chiến", ""],
+  ["heavy_melee_damage", "Đánh Mạnh Cận Chiến", ""],
+  ["ground_dash_distance_in_meters", "Khoảng Cách Lướt", "m"],
+];
 
 /**
  * Dữ liệu tướng / item / skill lấy từ API công khai deadlock-api (phần assets).
@@ -70,11 +85,27 @@ function toHero(r: Raw): Hero | null {
     .filter(Boolean);
 
   const className = str(r.class_name);
+  const info = VI_HEROES[className] ?? {};
+  const desc = obj(r.description);
+  const starting = obj(r.starting_stats);
+  const stats = HERO_STATS.flatMap(([key, label, unit]) => {
+    const n = num(obj(starting[key]).value);
+    return n ? [{ key, label, value: `${fmtNum(n)}${unit}` }] : [];
+  });
+
   return {
     id,
     name,
     className,
-    role: VI_ROLES[className] ?? stripHtml(str(obj(r.description).role)),
+    role: VI_ROLES[className] ?? stripHtml(str(desc.role)),
+    nameImage: str(images.name_image).startsWith("http") ? str(images.name_image) : null,
+    background: pickImage(images, ["background_image_webp", "background_image"]),
+    tags: info.tags ?? (Array.isArray(r.tags) ? r.tags.map(str).filter(Boolean) : []),
+    playstyle: stripHtml(info.playstyle ?? str(desc.playstyle)),
+    lore: stripHtml(info.lore ?? str(desc.lore)),
+    complexity: num(r.complexity),
+    stats,
+    weaponClass: str(heroItems.weapon_primary) || null,
     card: pickImage(images, [
       "icon_hero_card_webp",
       "icon_hero_card",
@@ -157,14 +188,40 @@ const SLOT_ORDER: Record<Slot, number> = { weapon: 0, vitality: 1, spirit: 2 };
 // Response gốc ~2,7MB (vượt giới hạn 2MB của fetch cache) → cache kết quả đã rút gọn
 const loadShopItems = unstable_cache(
   async (): Promise<Item[]> => {
-    const items = buildShopItems(await getJson("/items/by-type/upgrade", { cacheRaw: false }));
+    const [raw, movement] = await Promise.all([
+      getJson("/items/by-type/upgrade", { cacheRaw: false }),
+      loadMovementAbilities(),
+    ]);
+    const items = buildShopItems(raw);
     // Lỗi mạng → ném lỗi để không lưu danh sách rỗng vào cache
     if (!items.length) throw new Error("deadlock-api: không có trang bị");
+    for (const item of items) if (item.tooltip?.grounded) item.tooltip.disables = movement;
     return items;
   },
-  ["shop-items-v1"],
+  ["shop-items-v2"],
   { revalidate: REVALIDATE_SECONDS },
 );
+
+/** Kỹ năng di chuyển của các tướng (bị trang bị "Kéo Xuống Đất" vô hiệu). Response gốc ~3,9MB. */
+async function loadMovementAbilities(): Promise<AbilityRef[]> {
+  const [raw, heroes] = await Promise.all([getJson("/items/by-type/ability", { cacheRaw: false }), getHeroes()]);
+  const heroById = new Map(heroes.map((h) => [h.id, h]));
+  const list: AbilityRef[] = [];
+  for (const r of Array.isArray(raw) ? raw : []) {
+    const a = obj(r);
+    const hero = heroById.get(num(a.hero) ?? -1);
+    const behaviours = Array.isArray(a.behaviours) ? a.behaviours : [];
+    if (!hero || !["signature", "ultimate"].includes(str(a.ability_type))) continue;
+    if (!behaviours.includes("CITADEL_ABILITY_BEHAVIOR_MOVEMENT")) continue;
+    if (!hero.abilityClassNames.includes(str(a.class_name))) continue;
+    list.push({
+      name: VI_NAMES[str(a.class_name)] ?? str(a.name),
+      image: pickImage(a, ["image_webp", "image"]),
+      hero: hero.name,
+    });
+  }
+  return list.sort((x, y) => x.hero.localeCompare(y.hero));
+}
 
 export const getShopItems = cache(async (): Promise<Item[]> => {
   try {
@@ -207,6 +264,81 @@ export const getItemMap = cache(async (): Promise<Map<number, Item>> => {
   const items = await getShopItems();
   return new Map(items.map((i) => [i.id, i]));
 });
+
+/** Vũ khí chính của tướng và thông số bắn */
+export const getHeroWeapon = cache(async (hero: Hero): Promise<HeroWeapon | null> => {
+  if (!hero.weaponClass) return null;
+  const w = obj(await getJson(`/items/${hero.weaponClass}`));
+  const wi = obj(w.weapon_info);
+  if (!Object.keys(wi).length) return null;
+  const m = (units: unknown) => (num(units) ?? 0) / 39.37; // đơn vị game → mét
+  const bullets = num(wi.bullets) ?? 1;
+  const rows: [string, number | null, string][] = [
+    ["Sát Thương Mỗi Giây", num(wi.damage_per_second), ""],
+    ["Sát Thương Mỗi Viên", num(wi.bullet_damage), bullets > 1 ? ` ×${bullets}` : ""],
+    ["Phát Bắn / Giây", num(wi.shots_per_second), ""],
+    ["Băng Đạn", num(wi.clip_size), ""],
+    ["Thời Gian Nạp Đạn", num(wi.reload_duration), "s"],
+    ["Sát Thương Mỗi Băng", num(wi.damage_per_magazine), ""],
+    ["Tốc Độ Đạn", num(wi.bullet_speed) ? m(wi.bullet_speed) : null, "m/s"],
+    ["Bắt Đầu Giảm Sát Thương", num(wi.damage_falloff_start_range) ? m(wi.damage_falloff_start_range) : null, "m"],
+    ["Giảm Tối Đa Ở", num(wi.damage_falloff_end_range) ? m(wi.damage_falloff_end_range) : null, "m"],
+  ];
+  return {
+    name: VI_NAMES[hero.weaponClass] ?? str(w.name),
+    image: pickImage(w, ["shop_image_webp", "shop_image", "image_webp", "image"]),
+    stats: rows.flatMap(([label, n, unit]) => (n ? [{ label, value: `${fmtNum(Math.round(n * 10) / 10)}${unit}` }] : [])),
+  };
+});
+
+// ---------- Thống kê mua trang bị (deadlock-api analytics) ----------
+
+const ANALYTICS = "https://api.deadlock-api.com/v1/analytics";
+
+async function getAnalytics(path: string): Promise<unknown> {
+  try {
+    const res = await fetch(`${ANALYTICS}${path}`, { next: { revalidate: 6 * 3600 } });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    return await res.json();
+  } catch (err) {
+    console.error(`[deadlock-api] analytics ${path} lỗi:`, err);
+    return null;
+  }
+}
+
+/** Tỉ lệ mua / thắng của từng trang bị, toàn bộ hoặc theo tướng */
+export const getItemUsage = cache(async (heroId?: number): Promise<Map<number, { pick: number; win: number }>> => {
+  const [items, heroStats] = await Promise.all([
+    getAnalytics(`/item-stats${heroId ? `?hero_id=${heroId}` : ""}`),
+    getAnalytics("/hero-stats"),
+  ]);
+  const usage = new Map<number, { pick: number; win: number }>();
+  if (!Array.isArray(items) || !Array.isArray(heroStats)) return usage;
+  // Mẫu số: số lượt chơi (người-trận) của tướng đó, hoặc của mọi tướng
+  const total = heroStats
+    .filter((h) => !heroId || num(obj(h).hero_id) === heroId)
+    .reduce((s, h) => s + (num(obj(h).matches) ?? 0), 0);
+  if (!total) return usage;
+  for (const it of items) {
+    const o = obj(it);
+    const id = num(o.item_id);
+    const matches = num(o.matches) ?? 0;
+    if (id == null || !matches) continue;
+    usage.set(id, { pick: matches / total, win: (num(o.wins) ?? 0) / matches });
+  }
+  return usage;
+});
+
+const pct = (n: number) => `${(n * 100).toLocaleString("vi-VN", { maximumFractionDigits: n < 0.1 ? 1 : 0 })}%`;
+
+/** Gắn "Được mua trong X% số trận" vào trang bị */
+export function withUsage(items: Item[], usage: Map<number, { pick: number; win: number }>, scope: string): Item[] {
+  if (!usage.size) return items;
+  return items.map((i) => {
+    const u = usage.get(i.id);
+    return u ? { ...i, usage: { pick: pct(u.pick), win: pct(u.win), scope } } : i;
+  });
+}
 
 /** 4 kỹ năng của tướng theo thứ tự ô 1-4 */
 export const getHeroAbilities = cache(async (hero: Hero): Promise<Item[]> => {

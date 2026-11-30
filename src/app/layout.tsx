@@ -1,73 +1,65 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
 import Link from "next/link";
+import { NavLinks } from "@/components/NavLinks";
 import "./globals.css";
 
-// Deadlock VN Catalog: Jost bổ sung dấu tiếng Việt (SIL OFL 1.1, xem src/fonts/OFL.txt)
-const catalog = localFont({
+// Radiance: phông chữ thân + tiêu đề của Deadlock khi chạy tiếng Việt (xem src/fonts/VALVE-FONTS.txt)
+const radiance = localFont({
   src: [
-    { path: "../fonts/DeadlockVN-Catalog-Regular.ttf", weight: "400" },
-    { path: "../fonts/DeadlockVN-Catalog-Medium.ttf", weight: "500" },
-    { path: "../fonts/DeadlockVN-Catalog-SemiBold.ttf", weight: "600" },
-    { path: "../fonts/DeadlockVN-Catalog-Bold.ttf", weight: "700" },
-    { path: "../fonts/DeadlockVN-Catalog-Black.ttf", weight: "900" },
+    { path: "../fonts/Radiance-regular.otf", weight: "400", style: "normal" },
+    { path: "../fonts/Radiance-regularitalic.otf", weight: "400", style: "italic" },
+    { path: "../fonts/Radiance-semibold.otf", weight: "500 600", style: "normal" },
+    { path: "../fonts/Radiance-semibolditalic.otf", weight: "500 600", style: "italic" },
+    { path: "../fonts/Radiance-bold.otf", weight: "700 900", style: "normal" },
   ],
-  variable: "--font-catalog",
+  variable: "--font-radiance",
   display: "swap",
-  preload: false, // chỉ là phông dự phòng
 });
 
-// VALVE Pulp / VALVE Oracle bổ sung dấu tiếng Việt — nội dung game của Valve, xem src/fonts/VALVE-FONTS.txt
+// VALVE Pulp bổ sung dấu tiếng Việt (gói Deadlock VN) — chỉ dùng cho logo
 const pulp = localFont({
   src: [{ path: "../fonts/DeadlockVN-Pulp-Bold.ttf", weight: "700" }],
   variable: "--font-pulp",
   display: "swap",
 });
 
-const oracle = localFont({
-  src: [
-    { path: "../fonts/DeadlockVN-Oracle-Medium.ttf", weight: "400 500", style: "normal" },
-    { path: "../fonts/DeadlockVN-Oracle-MediumItalic.ttf", weight: "400 500", style: "italic" },
-    { path: "../fonts/DeadlockVN-Oracle-SemiBold.ttf", weight: "600 900", style: "normal" },
-  ],
-  variable: "--font-oracle",
-  display: "swap",
-});
-
 export const metadata: Metadata = {
   title: { default: "Deadlock Builds", template: "%s · Deadlock Builds" },
-  description: "Build đồ và thứ tự nâng kỹ năng cho các tướng Deadlock.",
+  description: "Build đồ, thứ tự nâng kỹ năng và thông số trang bị cho các tướng Deadlock.",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="vi" className={`${catalog.variable} ${pulp.variable} ${oracle.variable}`}>
+    <html lang="vi" className={`${radiance.variable} ${pulp.variable}`}>
       <body className="antialiased">
-        <header className="border-b border-line/70 bg-ink/80 backdrop-blur sticky top-0 z-20">
-          <div className="mx-auto flex h-14 max-w-6xl items-center justify-between px-4">
-            <Link href="/" className="font-display text-lg font-bold uppercase text-gold">
-              Deadlock<span className="text-text"> Builds</span>
+        <header className="sticky top-0 z-30 border-b border-white/5 bg-ink/75 backdrop-blur-xl">
+          <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4">
+            <Link href="/" className="group flex items-center gap-2.5">
+              <span className="grid h-9 w-9 place-items-center rounded-lg bg-gradient-to-br from-gold to-gold-dim text-[#17130b] shadow-[0_0_20px_-4px_rgba(216,179,106,0.6)]">
+                <svg viewBox="0 0 24 24" className="h-5 w-5" aria-hidden>
+                  <path d="M12 2 3 7v10l9 5 9-5V7l-9-5Zm0 4.2 5 2.8v6l-5 2.8-5-2.8V9l5-2.8Z" fill="currentColor" />
+                </svg>
+              </span>
+              <span className="font-logo text-lg leading-none text-white">
+                Deadlock <span className="text-gold">Builds</span>
+              </span>
             </Link>
-            <nav className="flex items-center gap-5 text-sm text-muted">
-              <Link href="/" className="hover:text-text">
-                Tướng
-              </Link>
-              <Link href="/items" className="hover:text-text">
-                Trang bị
-              </Link>
-              <Link href="/admin" className="hover:text-text">
-                Admin
-              </Link>
-            </nav>
+            <NavLinks />
           </div>
         </header>
-        <main className="mx-auto max-w-6xl px-4 py-8">{children}</main>
-        <footer className="mx-auto max-w-6xl px-4 pb-10 pt-6 text-xs text-muted">
-          Trang fan, không liên kết với Valve. Dữ liệu game từ{" "}
-          <a href="https://deadlock-api.com" className="underline hover:text-text" target="_blank" rel="noreferrer">
-            deadlock-api.com
-          </a>
-          .
+        <main className="mx-auto max-w-7xl px-4 py-8">{children}</main>
+        <footer className="border-t border-white/5">
+          <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2 px-4 py-6 text-xs text-muted">
+            <span>Trang fan, không liên kết với Valve.</span>
+            <span>
+              Dữ liệu game từ{" "}
+              <a href="https://deadlock-api.com" className="underline hover:text-text" target="_blank" rel="noreferrer">
+                deadlock-api.com
+              </a>{" "}
+              · Việt hoá theo gói Deadlock VN
+            </span>
+          </div>
         </footer>
       </body>
     </html>
