@@ -1,6 +1,7 @@
 import { img } from "@/lib/img";
 import Link from "next/link";
 import { DeleteBuildButton } from "@/components/admin/DeleteBuildButton";
+import { ImportSuggestedButton } from "@/components/admin/ImportSuggestedButton";
 import { getHeroes } from "@/lib/deadlock";
 import { heroPath } from "@/lib/slug";
 import { createClient } from "@/lib/supabase/server";
@@ -19,9 +20,12 @@ export default async function AdminPage() {
     <div>
       <div className="mb-4 flex items-center justify-between">
         <h1 className="font-display text-2xl font-bold uppercase">Tất cả build ({builds.length})</h1>
-        <Link href="/" className="btn btn-primary">
-          + Tạo build (chọn tướng)
-        </Link>
+        <div className="flex flex-wrap items-center gap-2">
+          <ImportSuggestedButton />
+          <Link href="/" className="btn btn-primary">
+            + Tạo build (chọn tướng)
+          </Link>
+        </div>
       </div>
 
       {error && <p className="mb-4 text-sm text-danger">Lỗi đọc database: {error.message}</p>}

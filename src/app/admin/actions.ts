@@ -105,6 +105,46 @@ export async function saveBuild(input: BuildInput): Promise<Result> {
   return { ok: true, id: data.id };
 }
 
+/**
+ * Nhập các lối build đề xuất (src/data/de-xuat-build.json, sinh từ số liệu deadlock-api) dưới dạng bản nháp.
+ * Bỏ qua tướng đã có build nên bấm lại nhiều lần cũng không tạo trùng.
+ */
+export async function importSuggestedBuilds(): Promise<
+  { ok: true; created: number; heroes: number; skipped: string[] } | { ok: false; error: string }
+> {
+  const supabase = await createClient();
+  const {
+    data: { user },
+  } = await supabase.auth.getUser();
+  if (!user) return { ok: false, error: "Phiên đăng nhập đã hết hạn, hãy đăng nhập lại." };
+
+  const data = (await import("@/data/de-xuat-build.json")).default as unknown as Record<
+    string,
+    { hero: string; builds: (Omit<BuildInput, "hero_id" | "is_published" | "notes"> & { notes?: string })[] }
+  >;
+  const { data: existing, error: readErr } = await supabase.from("builds").select("hero_id");
+  if (readErr) return { ok: false, error: readErr.message };
+  const has = new Set((existing ?? []).map((r) => r.hero_id as number));
+
+  const rows = [];
+  const skipped: string[] = [];
+  for (const [heroId, h] of Object.entries(data)) {
+    if (has.has(Number(heroId))) {
+      skipped.push(h.hero);
+      continue;
+    }
+    for (const b of h.builds) rows.push(sanitize({ notes: "", ...b, hero_id: Number(heroId), is_published: false }));
+  }
+  if (rows.length) {
+    const { error } = await supabase.from("builds").insert(rows);
+    if (error) return { ok: false, error: `${error.message} (kiểm tra quyền admin trong bảng admins)` };
+  }
+  revalidatePath("/");
+  revalidatePath("/heroes/[id]", "page");
+  revalidatePath("/admin");
+  return { ok: true, created: rows.length, heroes: Object.keys(data).length - skipped.length, skipped };
+}
+
 export async function deleteBuild(id: string): Promise<Result> {
   const supabase = await createClient();
   const { data, error } = await supabase.from("builds").delete().eq("id", id).select("id, hero_id").maybeSingle();

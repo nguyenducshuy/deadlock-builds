@@ -1,0 +1,37 @@
+"use client";
+
+import { useRouter } from "next/navigation";
+import { useState, useTransition } from "react";
+import { importSuggestedBuilds } from "@/app/admin/actions";
+
+/** Nhập các lối build đề xuất theo số liệu (bản nháp) cho các tướng chưa có build */
+export function ImportSuggestedButton() {
+  const router = useRouter();
+  const [pending, startTransition] = useTransition();
+  const [msg, setMsg] = useState("");
+
+  return (
+    <div className="flex flex-wrap items-center gap-3">
+      <button
+        type="button"
+        className="btn"
+        disabled={pending}
+        onClick={() => {
+          if (!confirm("Nhập các lối build đề xuất (bản nháp) cho mọi tướng chưa có build?")) return;
+          startTransition(async () => {
+            const res = await importSuggestedBuilds();
+            setMsg(
+              res.ok
+                ? `Đã tạo ${res.created} build nháp cho ${res.heroes} tướng${res.skipped.length ? ` · bỏ qua ${res.skipped.length} tướng đã có build` : ""}.`
+                : `Lỗi: ${res.error}`,
+            );
+            router.refresh();
+          });
+        }}
+      >
+        {pending ? "Đang nhập…" : "Nhập build đề xuất"}
+      </button>
+      {msg && <span className="text-sm text-muted">{msg}</span>}
+    </div>
+  );
+}
