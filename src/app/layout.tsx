@@ -17,7 +17,9 @@ const radiance = localFont({
 });
 
 export const metadata: Metadata = {
-  title: { default: "Deadlock Builds", template: "%s · Deadlock Builds" },
+  // Domain chính: ảnh card (og:image) cần đường dẫn tuyệt đối đúng domain này
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://buildlock.vercel.app"),
+  title:{ default: "Deadlock Builds", template: "%s · Deadlock Builds" },
   description: "Build đồ, thứ tự nâng kỹ năng và thông số trang bị cho các tướng Deadlock.",
 };
 
