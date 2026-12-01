@@ -376,7 +376,7 @@ function phaseCosts(groups: ItemGroup[], itemMap: Map<number, Item>) {
 }
 
 /** Khung tuỳ chọn / khắc chế: không tính vào tiền của lối build */
-const OPTIONAL_BOX = new Set(["alt", "antiheal", "spiritres", "bulletres", "cleanse"]);
+const OPTIONAL_BOX = new Set(["alt", "antiheal", "spiritres", "bulletres", "cleanse", "opt"]);
 const SPLIT_MAX = 30000;
 const SPLIT: { slot: Slot; label: string; color: string }[] = [
   { slot: "weapon", label: "Súng", color: "#f0a55a" },
@@ -603,10 +603,14 @@ export function ItemBoard({
 
   const sel = groups.find((g) => g.id === selected) ?? null;
   // Người xem: mỗi giá trị y là một hàng lưới, chiều cao tự giãn theo nội dung
+  // Người xem: khung tuỳ trận (khắc chế, thay thế, tuỳ chọn) thu gọn, bấm mới hiện
+  const [showOpt, setShowOpt] = useState(false);
+  const optCount = groups.filter((g) => OPTIONAL_BOX.has(g.id)).length;
+  const shown = edit || showOpt ? groups : groups.filter((g) => !OPTIONAL_BOX.has(g.id));
   const rowOf = useMemo(() => {
-    const ys = [...new Set(groups.map((g) => g.y))].sort((a, b) => a - b);
+    const ys = [...new Set(shown.map((g) => g.y))].sort((a, b) => a - b);
     return new Map(ys.map((y, i) => [y, i + 1]));
-  }, [groups]);
+  }, [shown]);
 
   return (
     <div>
@@ -637,7 +641,7 @@ export function ItemBoard({
         onPointerUp={end}
         onPointerCancel={end}
       >
-        {[...groups]
+        {[...shown]
           .sort((a, b) => a.y - b.y || a.x - b.x)
           .map((g) => {
             const list = g.items.map((id) => itemMap.get(id)).filter((i): i is Item => Boolean(i));
@@ -807,6 +811,21 @@ export function ItemBoard({
             );
           })}
       </div>
+
+      {!edit && optCount > 0 && (
+        <button
+          type="button"
+          onClick={() => setShowOpt((v) => !v)}
+          aria-expanded={showOpt}
+          className="mt-3 flex w-full items-center justify-between gap-3 rounded-lg border border-dashed border-white/15 bg-white/[0.02] px-4 py-2.5 text-left text-sm hover:border-gold/50 hover:bg-white/[0.04]"
+        >
+          <span>
+            <span className="font-bold text-white">Đồ tuỳ trận</span>
+            <span className="text-text/60"> · khắc chế, thay thế, tuỳ chọn ({optCount} khung). Đủ đồ chính rồi hãy xem.</span>
+          </span>
+          <span className="shrink-0 text-gold">{showOpt ? "Thu gọn ▴" : "Xem thêm ▾"}</span>
+        </button>
+      )}
 
       {edit && sel && (
         <ItemPicker

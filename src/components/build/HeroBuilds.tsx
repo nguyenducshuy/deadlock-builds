@@ -5,6 +5,7 @@ import { deleteBuild, saveBuild } from "@/app/admin/actions";
 import { createClient } from "@/lib/supabase/client";
 import type { Build, Item, ItemGroup } from "@/lib/types";
 import { useIsAdmin } from "@/lib/useIsAdmin";
+import { Hover } from "../Hover";
 import { ItemBoard, withLayout } from "./ItemBoard";
 import { SkillPath } from "./SkillPath";
 
@@ -15,6 +16,42 @@ const DEFAULT_BOXES: ItemGroup[] = [
 ];
 
 const prep = (b: Build): Build => ({ ...b, item_groups: withLayout(b.item_groups ?? []) });
+
+/** Lối "Khuyên dùng" đánh dấu bằng "★ " đầu tên → đưa lên đầu (giữ nguyên thứ tự các lối còn lại) */
+const isRec = (b: Build) => b.title.startsWith("★");
+const sortBuilds = (l: Build[]) => [...l].sort((a, b) => Number(isRec(b)) - Number(isRec(a)));
+
+/** Giải thích thuật ngữ loại lối cho người mới */
+const TERMS: Record<string, string> = {
+  Gun: "Gun (súng): dồn tiền vào đồ tăng sát thương đạn, đứng tầm an toàn bắn liên tục.",
+  AP: "AP (sức mạnh phép, Spirit): dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.",
+  "Gun/AP": "Gun/AP (lai): vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.",
+  Melee: "Melee (cận chiến): áp sát đấm, đấm lao vào rồi hút máu đánh tiếp.",
+  Tank: "Tank (lì đòn): nhiều máu, nhiều kháng, lao vào trước chịu đòn cho đồng đội.",
+  "Hỗ trợ": "Hỗ trợ: hồi máu, tạo khiên, khống chế để đồng đội làm việc của họ.",
+  "Kích hoạt": "Kích hoạt: dựa vào nhiều món phải bấm (khống chế, dịch chuyển, khiên) để tạo pha xử lý.",
+  Burst: "Burst: dồn hết sát thương trong một pha, ít đồ trâu.",
+  Trâu: "Trâu: thêm máu và kháng để sống lâu khi bị lao vào.",
+};
+/** "★ Dậm Đất Rung Trời · AP Burst" → tên, loại lối, khuyên dùng */
+function splitTitle(t: string) {
+  const rec = t.startsWith("★");
+  const clean = t.replace(/^★\s*/, "");
+  const i = clean.lastIndexOf(" · ");
+  const kind = i > 0 ? clean.slice(i + 3) : "";
+  return { rec, name: i > 0 ? clean.slice(0, i) : clean, kind };
+}
+function KindChip({ kind }: { kind: string }) {
+  const words = kind in TERMS ? [kind] : kind.split(" ");
+  const text = words.map((w) => TERMS[w]).filter(Boolean);
+  const chip = <span className="rounded bg-white/10 px-1.5 py-px font-bold text-text/80">{kind}</span>;
+  if (!text.length) return chip;
+  return (
+    <Hover content={<div className="max-w-[300px] rounded-lg border border-white/15 bg-[#171b1a] px-3 py-2 text-sm leading-snug text-text shadow-lg">{text.map((x) => <p key={x}>{x}</p>)}</div>}>
+      <span className="cursor-help underline decoration-dotted underline-offset-2">{chip}</span>
+    </Hover>
+  );
+}
 
 /** Mục Build trên màn tướng: mỗi tab một build. Admin sửa trực tiếp tại đây. */
 export function HeroBuilds({
@@ -34,8 +71,8 @@ export function HeroBuilds({
   items: Item[] | null;
 }) {
   const isAdmin = useIsAdmin();
-  const [builds, setBuilds] = useState<Build[]>(() => published.map(prep));
-  const [activeId, setActiveId] = useState<string | null>(published[0]?.id ?? null);
+  const [builds, setBuilds] = useState<Build[]>(() => sortBuilds(published.map(prep)));
+  const [activeId, setActiveId] = useState<string | null>(() => sortBuilds(published)[0]?.id ?? null);
   const [dirty, setDirty] = useState<Set<string>>(new Set());
   const [pending, startTransition] = useTransition();
   const [error, setError] = useState("");
@@ -50,8 +87,9 @@ export function HeroBuilds({
       .order("created_at")
       .then(({ data }) => {
         if (!data) return;
-        setBuilds((data as Build[]).map(prep));
-        setActiveId((cur) => cur ?? data[0]?.id ?? null);
+        const sorted = sortBuilds((data as Build[]).map(prep));
+        setBuilds(sorted);
+        setActiveId((cur) => cur ?? sorted[0]?.id ?? null);
       });
   }, [isAdmin, heroId]);
 
@@ -149,6 +187,10 @@ export function HeroBuilds({
           <div className="flex flex-wrap gap-2" role="tablist" aria-label="Lối build">
             {builds.map((b, i) => {
               const on = b.id === active?.id;
+              const t = splitTitle(b.title);
+              // Dòng mô tả ngắn dưới tên: câu đầu của tóm tắt
+              const sents = (b.summary ?? "").split(/(?<=\.)\s/);
+              const tagline = sents.find((x) => !/^Max /.test(x)) ?? sents[0];
               return (
                 <button
                   key={b.id}
@@ -171,10 +213,15 @@ export function HeroBuilds({
                   </span>
                   <span className="min-w-0">
                     <span className={`block truncate font-display text-lg leading-tight ${on ? "text-white" : "text-text/75 group-hover:text-white"}`}>
-                      {b.title}
+                      {t.name}
                       {dirty.has(b.id) && <span className="ml-1 text-gold">•</span>}
                     </span>
-                    {!b.is_published && <span className="block text-[11px] text-text/45">bản nháp</span>}
+                    <span className="mt-1 flex flex-wrap items-center gap-1.5 text-[11px]">
+                      {t.rec && <span className="rounded bg-gold px-1.5 py-px font-bold text-[#17130b]">Khuyên dùng</span>}
+                      {t.kind && <KindChip kind={t.kind} />}
+                      {!b.is_published && <span className="text-text/45">bản nháp</span>}
+                    </span>
+                    {tagline && <span className="mt-1 block max-w-[280px] truncate text-[11px] text-text/55">{tagline}</span>}
                   </span>
                 </button>
               );

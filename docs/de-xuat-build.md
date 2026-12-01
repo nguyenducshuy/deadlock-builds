@@ -6,7 +6,7 @@ Nguồn: deadlock-api (đến 2026-12-01). Lối build gộp từ các build tro
 
 Thắng chung **48,3%** (hạng 26/44)
 
-### Double Bomb Carry · AP
+### Bom Đôi Gánh Team · AP
 
 Max Cú Đấm Bộc Phá trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 35,7% số trận · thắng 47,3%
@@ -32,7 +32,7 @@ Build gốc: DOUBLE BOMB CARRY BEBOP - deadlocked.gg (269.662 trận).
 Số liệu 30 ngày: 18,2% số trận của tướng dùng build này, thắng 47,3%.
 ```
 
-### prez54 Bomba · AP
+### Bom Ba Má · AP
 
 Max Móc Câu Gắp Địch trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 32,8% số trận · thắng 50,6%
@@ -56,7 +56,7 @@ Build gốc: prez54 Bomba (247.358 trận).
 Số liệu 30 ngày: 16,7% số trận của tướng dùng build này, thắng 50,6%.
 ```
 
-### Bebop? We Bebombin' These Fools · AP
+### Bom Tụi Nó Đi · AP
 
 Max Bom Dính trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 16,5% số trận · thắng 47,1%
@@ -81,7 +81,7 @@ Build gốc: Bebop? WE BEBOMBIN' THESE FOOLS (124.179 trận).
 Số liệu 30 ngày: 8,4% số trận của tướng dùng build này, thắng 47,1%.
 ```
 
-### Erebus Gun Bebop · Gun
+### Robot Cầm Súng · Gun
 
 Max Cú Đấm Bộc Phá trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 15,0% số trận · thắng 49,5%
@@ -112,7 +112,7 @@ Số liệu 30 ngày: 7,6% số trận của tướng dùng build này, thắng 
 
 Thắng chung **49,0%** (hạng 21/44)
 
-### Melee Gun Build · Melee
+### Vừa Đấm Vừa Bắn · Melee
 
 Max Nện Gậy trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
 27,5% số trận · thắng 48,5%
@@ -138,7 +138,7 @@ Build gốc: Billy - Melee Gun Build [58% WR] [tracklock.gg] (215.833 trận).
 Số liệu 30 ngày: 14,4% số trận của tướng dùng build này, thắng 48,5%.
 ```
 
-### BeepBeepBilly 1v12 · AP
+### Bíp Bíp Một Chấp Mười Hai · AP
 
 Max Nện Gậy trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 20,7% số trận · thắng 49,9%
@@ -165,7 +165,7 @@ Build gốc: BeepBeepBilly |1v12| 11/30★ Annotations on ALL (162.395 trận).
 Số liệu 30 ngày: 10,8% số trận của tướng dùng build này, thắng 49,9%.
 ```
 
-### 1 Shot G.O.A.T · Melee
+### Một Phát Là Xong · Melee
 
 Max Húc Bay trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
 20,0% số trận · thắng 49,3%
@@ -193,7 +193,7 @@ Build gốc: HipsterLion 70% WinRate 1 Shot G.O.A.T (157.291 trận).
 Số liệu 30 ngày: 10,5% số trận của tướng dùng build này, thắng 49,3%.
 ```
 
-### Punchy Compy Donkey · Melee
+### Đấm Như Lừa Đá · Melee
 
 Max Nện Gậy trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
 18,9% số trận · thắng 51,0%
@@ -220,7 +220,7 @@ Build gốc: ttvcrayon_fps punchy compy donkey (148.164 trận).
 Số liệu 30 ngày: 9,9% số trận của tướng dùng build này, thắng 51,0%.
 ```
 
-### Oriental Gun · Gun
+### Súng Phương Đông · Gun
 
 Max Nện Gậy trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 12,9% số trận · thắng 49,0%
@@ -250,7 +250,7 @@ Số liệu 30 ngày: 6,7% số trận của tướng dùng build này, thắng 
 
 Thắng chung **48,3%** (hạng 27/44)
 
-### I'm gonna burst · Melee
+### Sắp Nổ Tung Rồi · Melee
 
 Max Về Với Bóng Tối trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
 33,8% số trận · thắng 47,5%
@@ -274,7 +274,7 @@ Build gốc: I'm gonna burst (114.898 trận).
 Số liệu 30 ngày: 18,3% số trận của tướng dùng build này, thắng 47,5%.
 ```
 
-### Melee Spirit · Melee
+### Mèo Đen Cào Phép · Melee
 
 Max Nhảy Chém trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
 22,6% số trận · thắng 47,4%
@@ -299,7 +299,7 @@ Build gốc: Calico - Melee Spirit [60% WR] [tracklock.gg] (76.741 trận).
 Số liệu 30 ngày: 12,2% số trận của tướng dùng build này, thắng 47,4%.
 ```
 
-### Skelly's Spirit Assassin · AP
+### Sát Thủ Mèo Bóng Tối · AP
 
 Max Về Với Bóng Tối trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 18,3% số trận · thắng 49,1%
@@ -322,7 +322,7 @@ Build gốc: I love cat[girl]s! Skelly's Spirit Assassin Build (62.402 trận).
 Số liệu 30 ngày: 9,9% số trận của tướng dùng build này, thắng 49,1%.
 ```
 
-### Natan's Calico · Melee
+### Mèo Hoang Áp Sát · Melee
 
 Max Nhảy Chém trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
 13,4% số trận · thắng 50,6%
@@ -346,7 +346,7 @@ Build gốc: Natan's Calico (45.758 trận).
 Số liệu 30 ngày: 7,3% số trận của tướng dùng build này, thắng 50,6%.
 ```
 
-### Maldox Spirit · AP
+### Mèo Phép Thuần · AP
 
 Max Về Với Bóng Tối trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 11,9% số trận · thắng 48,8%
@@ -375,7 +375,7 @@ Số liệu 30 ngày: 6,5% số trận của tướng dùng build này, thắng 
 
 Thắng chung **53,0%** (hạng 10/44)
 
-### Incoming! Spirit Nuke · AP
+### Bom Phép Đang Rơi, Né Đi · AP
 
 Max Ba Lô Phản Lực trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 35,3% số trận · thắng 57,1%
@@ -400,7 +400,7 @@ Build gốc: Incoming! | Yeski Spirit Nuke! (ANNOTATED) (174.401 trận).
 Số liệu 30 ngày: 19,6% số trận của tướng dùng build này, thắng 57,1%.
 ```
 
-### Dive Bomber · Gun
+### Phi Công Cảm Tử · Gun
 
 Max Ba Lô Phản Lực trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 26,3% số trận · thắng 53,1%
@@ -424,7 +424,7 @@ Build gốc: DEADMAN DIVE BOMBER [55% WR] [deadlocklabs.gg] (129.834 trận).
 Số liệu 30 ngày: 14,6% số trận của tướng dùng build này, thắng 53,1%.
 ```
 
-### Divebomb Them · Gun/AP
+### Lao Thẳng Vào Mặt · Gun/AP
 
 Max Ba Lô Phản Lực trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 21,5% số trận · thắng 54,5%
@@ -450,7 +450,7 @@ Build gốc: Divebomb Their A..! [Lockbuilds.com] (106.325 trận).
 Số liệu 30 ngày: 11,9% số trận của tướng dùng build này, thắng 54,5%.
 ```
 
-### Hold My Beer · Gun/AP
+### Cầm Hộ Cốc Bia Phát · Gun/AP
 
 Max Ba Lô Phản Lực trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 16,9% số trận · thắng 55,9%
@@ -478,7 +478,7 @@ Số liệu 30 ngày: 9,3% số trận của tướng dùng build này, thắng 
 
 Thắng chung **46,0%** (hạng 36/44)
 
-### Door Maxing · AP
+### Mở Cửa Hết Cỡ · AP
 
 Max Cửa Đa Không Gian trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 28,5% số trận · thắng 45,7%
@@ -502,7 +502,7 @@ Build gốc: Joechuck's DOOR MAXING: Worst patch Ever Edition (100.724 trận).
 Số liệu 30 ngày: 15,3% số trận của tướng dùng build này, thắng 45,7%.
 ```
 
-### Bell Bomber · AP
+### Chuông Gọi Tử Thần · AP
 
 Max Chuông Gọi trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 21,1% số trận · thắng 47,1%
@@ -525,7 +525,7 @@ Build gốc: DOORMAN BELL BOMBER [52% WR] [deadlocklabs.gg] (74.421 trận).
 Số liệu 30 ngày: 11,3% số trận của tướng dùng build này, thắng 47,1%.
 ```
 
-### Doorman’s Welcome · AP
+### Kính Chào Quý Khách · AP
 
 Max Chuông Gọi trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 18,3% số trận · thắng 47,2%
@@ -551,7 +551,7 @@ Build gốc: SN|P3R : Doorman’s Welcome v2 (64.656 trận).
 Số liệu 30 ngày: 9,8% số trận của tướng dùng build này, thắng 47,2%.
 ```
 
-### Satoru Gojo Build · Gun/AP
+### Gojo Gác Cổng · Gun/AP
 
 Max Chuông Gọi trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 16,2% số trận · thắng 47,8%
@@ -578,7 +578,7 @@ Build gốc: Satoru Gojo Build (57.277 trận).
 Số liệu 30 ngày: 8,7% số trận của tướng dùng build này, thắng 47,8%.
 ```
 
-### No Vacancy · AP
+### Hết Phòng Rồi · AP
 
 Max Chuông Gọi trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 15,9% số trận · thắng 46,8%
@@ -607,7 +607,7 @@ Số liệu 30 ngày: 8,5% số trận của tướng dùng build này, thắng 
 
 Thắng chung **51,4%** (hạng 16/44)
 
-### Spirit Build · AP
+### Giáo Sư Hố Đen · AP
 
 Max Xung Động Năng trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 28,1% số trận · thắng 51,4%
@@ -631,7 +631,7 @@ Build gốc: Dynamo - Spirit Build [58% WR] [tracklock.gg] (138.740 trận).
 Số liệu 30 ngày: 15,6% số trận của tướng dùng build này, thắng 51,4%.
 ```
 
-### Da Biggest Wagh · Gun
+### Gầm Lên Thật To · Gun
 
 Max Xung Động Năng trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 23,0% số trận · thắng 52,3%
@@ -656,7 +656,7 @@ Build gốc: DA BIGGEST WAGH (113.370 trận).
 Số liệu 30 ngày: 12,7% số trận của tướng dùng build này, thắng 52,3%.
 ```
 
-### Big Belly Stomp · Gun
+### Giáo Sư Bụng Bự Dậm Học Trò · Gun
 
 Max Xung Động Năng trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 21,1% số trận · thắng 53,7%
@@ -681,7 +681,7 @@ Build gốc: BIG BELLY DYNAMO DADDY STEPS ON HIS STUDENTS (104.273 trận).
 Số liệu 30 ngày: 11,7% số trận của tướng dùng build này, thắng 53,7%.
 ```
 
-### The Biggest, The Largest · Gun/AP
+### To Nhất, Bự Nhất · Gun/AP
 
 Max Hào Quang Hồi Phục trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 14,5% số trận · thắng 52,1%
@@ -706,7 +706,7 @@ Build gốc: THE BIGGEST THE LARGEST (Halloween Edition) (71.285 trận).
 Số liệu 30 ngày: 8,0% số trận của tướng dùng build này, thắng 52,1%.
 ```
 
-### Venta Last Stomp/Singularity · AP
+### Cú Dậm Cuối Cùng · AP
 
 Max Xung Động Năng trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 13,3% số trận · thắng 53,1%
@@ -736,7 +736,7 @@ Số liệu 30 ngày: 7,3% số trận của tướng dùng build này, thắng 
 
 Thắng chung **48,1%** (hạng 28/44)
 
-### MikaelS Greentalon · AP
+### Thợ Săn Áo Xanh · AP
 
 Max Cú Săn Người trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 29,4% số trận · thắng 50,1%
@@ -762,7 +762,7 @@ Build gốc: MikaelS Greentalon [Lockbuilds.com] (126.805 trận).
 Số liệu 30 ngày: 16,7% số trận của tướng dùng build này, thắng 50,1%.
 ```
 
-### Spirit Godshot · AP
+### Phát Bắn Của Chúa · AP
 
 Max Phát Bắn Tích Tụ trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 26,0% số trận · thắng 49,0%
@@ -786,7 +786,7 @@ Build gốc: SN|P3R : Spirit Godshot v2 (112.155 trận).
 Số liệu 30 ngày: 14,7% số trận của tướng dùng build này, thắng 49,0%.
 ```
 
-### It's a Bird, It's a Nuke · AP
+### Chim? Máy Bay? Không, Bom Nguyên Tử! · AP
 
 Max Phát Bắn Tích Tụ trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 15,6% số trận · thắng 48,2%
@@ -811,7 +811,7 @@ Build gốc: It's a bird It's a plane no wait IT'S A NUKE!!! (67.381 trận).
 Số liệu 30 ngày: 8,9% số trận của tướng dùng build này, thắng 48,2%.
 ```
 
-### Spirit Build · AP
+### Mưa Tên Phép · AP
 
 Max Cú Săn Người trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 14,8% số trận · thắng 48,3%
@@ -836,7 +836,7 @@ Build gốc: Grey Talon - Spirit Build [50% WR] [tracklock.gg] (63.598 trận).
 Số liệu 30 ngày: 8,4% số trận của tướng dùng build này, thắng 48,3%.
 ```
 
-### Salty's Spirit Talon · AP
+### Cung Thủ Mặn Mòi · AP
 
 Max Cú Săn Người trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 14,1% số trận · thắng 48,0%
@@ -867,7 +867,7 @@ Số liệu 30 ngày: 8,0% số trận của tướng dùng build này, thắng 
 
 Thắng chung **48,7%** (hạng 22/44)
 
-### Luentii Gun · Gun
+### Nữ Cảnh Sát Súng Nhanh · Gun
 
 Max Thùng Thuốc Súng trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 48,1% số trận · thắng 49,5%
@@ -890,7 +890,7 @@ Build gốc: Luentii Gun Holliday ( NEW PATCH ) (230.212 trận).
 Số liệu 30 ngày: 25,7% số trận của tướng dùng build này, thắng 49,5%.
 ```
 
-### dato's gun build · Gun
+### Súng Chưa Chết Đâu · Gun
 
 Max Thùng Thuốc Súng trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 18,1% số trận · thắng 49,7%
@@ -915,7 +915,7 @@ Build gốc: dato's holliday gun build [GUN IS DEAD....] (86.579 trận).
 Số liệu 30 ngày: 9,7% số trận của tướng dùng build này, thắng 49,7%.
 ```
 
-### Spirit Build · AP
+### Thùng Thuốc Nổ Phép · AP
 
 Max Thùng Thuốc Súng trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 17,2% số trận · thắng 46,8%
@@ -942,7 +942,7 @@ Build gốc: Holliday - Spirit Build [53% WR] [tracklock.gg] (82.178 trận).
 Số liệu 30 ngày: 9,2% số trận của tướng dùng build này, thắng 46,8%.
 ```
 
-### Illaryaa · AP
+### Thòng Lọng Miền Tây · AP
 
 Max Thùng Thuốc Súng trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 16,6% số trận · thắng 48,7%
@@ -972,7 +972,7 @@ Số liệu 30 ngày: 8,9% số trận của tướng dùng build này, thắng 
 
 Thắng chung **51,5%** (hạng 13/44)
 
-### The Support That Kills · Hỗ trợ
+### Hỗ Trợ Biết Cắn · Hỗ trợ
 
 Max Tiếp Viện Không Quân trước. Đứng sau đồng đội, hồi máu, tạo khiên và cứu người; đồ thiên về giữ cả đội sống.  
 24,7% số trận · thắng 50,0%
@@ -999,7 +999,7 @@ Build gốc: IVY THE SUPPORT THAT KILLS - deadlocked.gg (98.847 trận).
 Số liệu 30 ngày: 12,8% số trận của tướng dùng build này, thắng 50,0%.
 ```
 
-### Highdocker's Gun Ivy · Gun
+### Tượng Đá Cầm Súng · Gun
 
 Max Liên Kết Dây Leo trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 23,4% số trận · thắng 53,4%
@@ -1025,7 +1025,7 @@ Build gốc: Highdocker's Gun Ivy Build (93.563 trận).
 Số liệu 30 ngày: 12,1% số trận của tướng dùng build này, thắng 53,4%.
 ```
 
-### Brazilian Chudzu Dealer 3 · Gun/AP
+### Dây Leo Lai Tạp · Gun/AP
 
 Max Liên Kết Dây Leo trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 19,2% số trận · thắng 53,9%
@@ -1050,7 +1050,7 @@ Build gốc: Brazilian Chudzu Dealer 3 (76.652 trận).
 Số liệu 30 ngày: 9,9% số trận của tướng dùng build này, thắng 53,9%.
 ```
 
-### Gun Build · Gun
+### Ivy Bắn Tỉa · Gun
 
 Max Liên Kết Dây Leo trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 16,5% số trận · thắng 51,2%
@@ -1078,7 +1078,7 @@ Build gốc: Ivy - Gun Build [51% WR] [tracklock.gg] (65.958 trận).
 Số liệu 30 ngày: 8,5% số trận của tướng dùng build này, thắng 51,2%.
 ```
 
-### Piggy's Support · Hỗ trợ
+### Bảo Mẫu Dây Leo · Hỗ trợ
 
 Max Tiếp Viện Không Quân trước. Đứng sau đồng đội, hồi máu, tạo khiên và cứu người; đồ thiên về giữ cả đội sống.  
 16,3% số trận · thắng 52,6%
@@ -1107,7 +1107,7 @@ Số liệu 30 ngày: 8,4% số trận của tướng dùng build này, thắng 
 
 Thắng chung **55,3%** (hạng 5/44)
 
-### Beam And Dome · AP
+### Tia Lạnh & Lồng Kính · AP
 
 Max Lựu Đạn Băng trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 30,5% số trận · thắng 55,6%
@@ -1132,7 +1132,7 @@ Build gốc: KELVIN BEAM AND DOME [63% WR] [deadlocklabs.gg] (95.921 trận).
 Số liệu 30 ngày: 15,6% số trận của tướng dùng build này, thắng 55,6%.
 ```
 
-### The Carry Machine · AP
+### Cỗ Máy Gánh Team · AP
 
 Max Lựu Đạn Băng trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 25,0% số trận · thắng 57,3%
@@ -1159,7 +1159,7 @@ Build gốc: THE CARRY MACHINE - deadlocked.gg (78.738 trận).
 Số liệu 30 ngày: 12,8% số trận của tướng dùng build này, thắng 57,3%.
 ```
 
-### Cirno's Medi-Beam · AP
+### Tia Băng Chữa Lành · AP
 
 Max Tia Bắc Cực trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 17,4% số trận · thắng 56,6%
@@ -1184,7 +1184,7 @@ Build gốc: Cirno's Medi-Beam (54.641 trận).
 Số liệu 30 ngày: 8,9% số trận của tướng dùng build này, thắng 56,6%.
 ```
 
-### Beam 'em Down! · AP
+### Đóng Băng Hết Cho Tao · AP
 
 Max Tia Bắc Cực trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 16,1% số trận · thắng 54,4%
@@ -1210,7 +1210,7 @@ Build gốc: Beam 'em Down! [by Lockbuilds] (50.590 trận).
 Số liệu 30 ngày: 8,2% số trận của tướng dùng build này, thắng 54,4%.
 ```
 
-### Cirno's Leaping Wizape · Melee
+### Khỉ Tuyết Nhảy Múa · Melee
 
 Max Lựu Đạn Băng trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
 11,0% số trận · thắng 57,1%
@@ -1239,7 +1239,7 @@ Số liệu 30 ngày: 5,6% số trận của tướng dùng build này, thắng 
 
 Thắng chung **51,5%** (hạng 12/44)
 
-### AShires' E6 Spirit Slam · AP
+### Dậm Đất Rung Trời · AP
 
 Max Đạp Xuống Đất trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 27,6% số trận · thắng 53,7%
@@ -1264,7 +1264,7 @@ Build gốc: AShires' E6 Spirit Slam Lash (204.295 trận).
 Số liệu 30 ngày: 15,8% số trận của tướng dùng build này, thắng 53,7%.
 ```
 
-### Big Damage Chad Lash · AP
+### Lash Chúa Tể Dame To · AP
 
 Max Đạp Xuống Đất trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 20,4% số trận · thắng 50,9%
@@ -1288,7 +1288,7 @@ Build gốc: Big damage absolute chad lash, bebop sucks (151.010 trận).
 Số liệu 30 ngày: 11,7% số trận của tướng dùng build này, thắng 50,9%.
 ```
 
-### Spirit Build · AP
+### Roi Phép Chuẩn Bài · AP
 
 Max Đạp Xuống Đất trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 18,2% số trận · thắng 50,3%
@@ -1312,7 +1312,7 @@ Build gốc: Lash - Spirit Build [52% WR] [tracklock.gg] (134.730 trận).
 Số liệu 30 ngày: 10,4% số trận của tướng dùng build này, thắng 50,3%.
 ```
 
-### Full Spirit Lash Is Back · AP
+### Full Phép Trở Lại Rồi · AP
 
 Max Quất Roi trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 17,0% số trận · thắng 51,2%
@@ -1335,7 +1335,7 @@ Build gốc: Deathy's FULL SPIRIT LASH IS BACK (125.498 trận).
 Số liệu 30 ngày: 9,7% số trận của tướng dùng build này, thắng 51,2%.
 ```
 
-### Sky Slam · AP
+### Từ Trên Trời Rơi Xuống · AP
 
 Max Đạp Xuống Đất trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 16,7% số trận · thắng 51,4%
@@ -1362,7 +1362,7 @@ Số liệu 30 ngày: 9,6% số trận của tướng dùng build này, thắng 
 
 Thắng chung **50,4%** (hạng 18/44)
 
-### Turret Factory · AP
+### Xưởng Đúc Trụ Súng · AP
 
 Max Dựng Tường Tâm Linh trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 27,1% số trận · thắng 50,9%
@@ -1387,7 +1387,7 @@ Build gốc: MCGINNIS TURRET FACTORY [59% WR] [deadlocklabs.gg] (80.374 trận).
 Số liệu 30 ngày: 15,4% số trận của tướng dùng build này, thắng 50,9%.
 ```
 
-### Turretception Ginnis · AP
+### Trụ Trong Trụ · AP
 
 Max Loạt Pháo Oanh Tạc trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 20,6% số trận · thắng 53,2%
@@ -1415,7 +1415,7 @@ Build gốc: TURRETCEPTION GINNIS [Lockbuilds.com] (61.149 trận).
 Số liệu 30 ngày: 11,7% số trận của tướng dùng build này, thắng 53,2%.
 ```
 
-### Turret Wall + Heroic Aura · Gun
+### Tường Trụ Hào Quang · Gun
 
 Max Dựng Tường Tâm Linh trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 14,0% số trận · thắng 54,1%
@@ -1439,7 +1439,7 @@ Build gốc: Elendilli - Turret Wall + Heroic Aura Enjoyer (V2) (41.643 trận).
 Số liệu 30 ngày: 8,0% số trận của tướng dùng build này, thắng 54,1%.
 ```
 
-### Heavy Turret Focus · Gun/AP
+### Dồn Hết Vào Trụ · Gun/AP
 
 Max Trụ Súng Tí Hon trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 13,2% số trận · thắng 50,5%
@@ -1465,7 +1465,7 @@ Build gốc: Heavy Turret Focus (39.218 trận).
 Số liệu 30 ngày: 7,5% số trận của tướng dùng build này, thắng 50,5%.
 ```
 
-### Spirit Build · AP
+### Bà Kỹ Sư Phép Thuật · AP
 
 Max Loạt Pháo Oanh Tạc trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 12,7% số trận · thắng 54,2%
@@ -1493,7 +1493,7 @@ Build gốc: McGinnis - Spirit Build [56% WR] [tracklock.gg] (37.552 trận).
 Số liệu 30 ngày: 7,2% số trận của tướng dùng build này, thắng 54,2%.
 ```
 
-### Chudginnus · AP
+### Bà Kỹ Sư Lầy Lội · AP
 
 Max Loạt Pháo Oanh Tạc trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 12,4% số trận · thắng 54,7%
@@ -1523,7 +1523,7 @@ Số liệu 30 ngày: 7,0% số trận của tướng dùng build này, thắng 
 
 Thắng chung **44,8%** (hạng 42/44)
 
-### Bite And Burn · AP
+### Cắn Xong Thiêu · AP
 
 Max Dù Khai Huyền Kết Liễu trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 28,4% số trận · thắng 44,1%
@@ -1547,7 +1547,7 @@ Build gốc: MINA BITE AND BURN [55% WR] [deadlocklabs.gg] (211.503 trận).
 Số liệu 30 ngày: 14,5% số trận của tướng dùng build này, thắng 44,1%.
 ```
 
-### Spirit Assassin · AP
+### Sát Thủ Ma Cà Rồng · AP
 
 Max Dù Khai Huyền Kết Liễu trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 17,8% số trận · thắng 44,0%
@@ -1571,7 +1571,7 @@ Build gốc: SPIRIT ASSASSIN MINA - deadlocked.gg (132.487 trận).
 Số liệu 30 ngày: 9,1% số trận của tướng dùng build này, thắng 44,0%.
 ```
 
-### Cosmetical · AP
+### Bá Tước Dạ Tiệc · AP
 
 Max Dù Khai Huyền Kết Liễu trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 17,2% số trận · thắng 46,5%
@@ -1594,7 +1594,7 @@ Build gốc: cosmetical (128.637 trận).
 Số liệu 30 ngày: 8,8% số trận của tướng dùng build này, thắng 46,5%.
 ```
 
-### Rank 1 LordNM · AP
+### Ma Cà Rồng Top 1 · AP
 
 Max Dù Khai Huyền Kết Liễu trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 14,5% số trận · thắng 46,4%
@@ -1623,7 +1623,7 @@ Số liệu 30 ngày: 7,4% số trận của tướng dùng build này, thắng 
 
 Thắng chung **43,5%** (hạng 44/44)
 
-### Gun/Curse · Gun
+### Súng Và Lời Nguyền · Gun
 
 Max Dấu Ấn Thần Đèn trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 27,4% số trận · thắng 46,2%
@@ -1648,7 +1648,7 @@ Build gốc: GUN/CURSE Mirage [Lockbuilds.com] (64.230 trận).
 Số liệu 30 ngày: 14,5% số trận của tướng dùng build này, thắng 46,2%.
 ```
 
-### Djinn’s Devastation · Gun/AP
+### Thần Đèn Tàn Phá · Gun/AP
 
 Max Dấu Ấn Thần Đèn trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 26,1% số trận · thắng 43,8%
@@ -1674,7 +1674,7 @@ Build gốc: SN|P3R: Djinn’s Devastation v2 (61.202 trận).
 Số liệu 30 ngày: 13,8% số trận của tướng dùng build này, thắng 43,8%.
 ```
 
-### Crayon's Spirit Mirage · AP
+### Ảo Ảnh Phép Thuật · AP
 
 Max Dấu Ấn Thần Đèn trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 25,2% số trận · thắng 44,3%
@@ -1701,7 +1701,7 @@ Build gốc: ttvcrayon_fps spirit mirage (59.133 trận).
 Số liệu 30 ngày: 13,3% số trận của tướng dùng build này, thắng 44,3%.
 ```
 
-### The Djinn Carry · Gun/AP
+### Thần Đèn Gánh Team · Gun/AP
 
 Max Dấu Ấn Thần Đèn trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 21,2% số trận · thắng 43,0%
@@ -1730,7 +1730,7 @@ Số liệu 30 ngày: 11,2% số trận của tướng dùng build này, thắng
 
 Thắng chung **48,5%** (hạng 25/44)
 
-### Mo Has Been Krilled · Gun
+### Mo Bị Krill Hoá · Gun
 
 Max Độn Thổ trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 32,8% số trận · thắng 50,8%
@@ -1756,7 +1756,7 @@ Build gốc: Mo has been Krilled #RIP#BUFFMO(Annotated) (105.240 trận).
 Số liệu 30 ngày: 18,8% số trận của tướng dùng build này, thắng 50,8%.
 ```
 
-### Spirit Build · AP
+### Bão Cát Phép Thuật · AP
 
 Max Độn Thổ trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 24,5% số trận · thắng 48,1%
@@ -1781,7 +1781,7 @@ Build gốc: Mo & Krill - Spirit Build [54% WR] [tracklock.gg] (78.581 trận).
 Số liệu 30 ngày: 14,0% số trận của tướng dùng build này, thắng 48,1%.
 ```
 
-### Chonky Boi Mo · AP
+### Mo Mập Ú · AP
 
 Max Độn Thổ trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 23,6% số trận · thắng 46,5%
@@ -1807,7 +1807,7 @@ Build gốc: CHONKY BOI MO [Lockbuilds.com] (75.869 trận).
 Số liệu 30 ngày: 13,6% số trận của tướng dùng build này, thắng 46,5%.
 ```
 
-### Number 1 Moleman · Tank
+### Chuột Chũi Số Một · Tank
 
 Max Độn Thổ trước. Lên máu và kháng thật dày, lao vào trước giữ giao tranh.  
 19,1% số trận · thắng 51,2%
@@ -1836,7 +1836,7 @@ Số liệu 30 ngày: 11,0% số trận của tướng dùng build này, thắng
 
 Thắng chung **51,4%** (hạng 15/44)
 
-### Piggy's Support · Hỗ trợ
+### Y Tá Hậu Phương · Hỗ trợ
 
 Max Mũi Tiêm Hồi Phục trước. Đứng sau đồng đội, hồi máu, tạo khiên và cứu người; đồ thiên về giữ cả đội sống.  
 35,7% số trận · thắng 51,5%
@@ -1862,7 +1862,7 @@ Build gốc: Piggy`s Support Harrow (twitch.tv/piggyxdd) (163.791 trận).
 Số liệu 30 ngày: 19,3% số trận của tướng dùng build này, thắng 51,5%.
 ```
 
-### Gun + Heal · Gun
+### Vừa Bắn Vừa Chữa · Gun
 
 Max Phác Đồ Rút Máu trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 26,8% số trận · thắng 50,6%
@@ -1887,7 +1887,7 @@ Build gốc: HARROWING MY NURSE  | GUN + HEAL  | L > R | (123.107 trận).
 Số liệu 30 ngày: 14,5% số trận của tướng dùng build này, thắng 50,6%.
 ```
 
-### No Team? No Problem · Gun/AP
+### Không Cần Đồng Đội · Gun/AP
 
 Max Phác Đồ Rút Máu trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 13,9% số trận · thắng 48,3%
@@ -1914,7 +1914,7 @@ Build gốc: no team? no problem (63.650 trận).
 Số liệu 30 ngày: 7,5% số trận của tướng dùng build này, thắng 48,3%.
 ```
 
-### Support Healer · Hỗ trợ
+### Y Tá Tận Tâm · Hỗ trợ
 
 Max Mũi Tiêm Hồi Phục trước. Đứng sau đồng đội, hồi máu, tạo khiên và cứu người; đồ thiên về giữ cả đội sống.  
 12,5% số trận · thắng 50,1%
@@ -1940,7 +1940,7 @@ Build gốc: Support/healer Harrow (57.515 trận).
 Số liệu 30 ngày: 6,8% số trận của tướng dùng build này, thắng 50,1%.
 ```
 
-### NA #1 Nurse · AP
+### Y Tá Top 1 · AP
 
 Max Nỗi Kinh Hoàng Rình Rập trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 11,1% số trận · thắng 50,5%
@@ -1972,7 +1972,7 @@ Số liệu 30 ngày: 6,0% số trận của tướng dùng build này, thắng 
 
 Thắng chung **46,8%** (hạng 33/44)
 
-### Sniper Mommy · Gun/AP
+### Mẹ Bỉm Bắn Tỉa · Gun/AP
 
 Max Súng Tỉa Động Năng trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 39,4% số trận · thắng 47,7%
@@ -1997,7 +1997,7 @@ Build gốc: Sniper Mommy [Fully annotated] (250.482 trận).
 Số liệu 30 ngày: 19,8% số trận của tướng dùng build này, thắng 47,7%.
 ```
 
-### Hybrid Build · Gun/AP
+### Nghịch Lý Lai Chuẩn · Gun/AP
 
 Max Súng Tỉa Động Năng trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 29,7% số trận · thắng 46,8%
@@ -2021,7 +2021,7 @@ Build gốc: Paradox - Hybrid Build [52% WR] [tracklock.gg] (188.927 trận).
 Số liệu 30 ngày: 14,9% số trận của tướng dùng build này, thắng 46,8%.
 ```
 
-### Goober · Gun/AP
+### Nghịch Lý Ngố Tàu · Gun/AP
 
 Max Súng Tỉa Động Năng trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 17,3% số trận · thắng 48,8%
@@ -2045,7 +2045,7 @@ Build gốc: Goober Paradox (110.268 trận).
 Số liệu 30 ngày: 8,7% số trận của tướng dùng build này, thắng 48,8%.
 ```
 
-### Swap Support · Hỗ trợ
+### Tráo Đổi Cứu Đồng Đội · Hỗ trợ
 
 Max Lựu Đạn Xung trước. Đứng sau đồng đội, hồi máu, tạo khiên và cứu người; đồ thiên về giữ cả đội sống.  
 13,6% số trận · thắng 47,3%
@@ -2072,7 +2072,7 @@ Số liệu 30 ngày: 6,8% số trận của tướng dùng build này, thắng 
 
 Thắng chung **44,4%** (hạng 43/44)
 
-### Dew's Build · AP
+### Giao Hàng Siêu Tốc · AP
 
 Max Áo Choàng Bay trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 33,7% số trận · thắng 44,0%
@@ -2096,7 +2096,7 @@ Build gốc: Dew (127.957 trận).
 Số liệu 30 ngày: 17,6% số trận của tướng dùng build này, thắng 44,0%.
 ```
 
-### Special Delivery · AP
+### Bưu Phẩm Đặc Biệt · AP
 
 Max Áo Choàng Bay trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 21,6% số trận · thắng 41,7%
@@ -2121,7 +2121,7 @@ Build gốc: SPECIAL DELIVERY - deadlocked.gg (81.987 trận).
 Số liệu 30 ngày: 11,3% số trận của tướng dùng build này, thắng 41,7%.
 ```
 
-### Infinite Damage Glitch · AP
+### Bug Dame Vô Hạn · AP
 
 Max Mưa Đạn trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 19,4% số trận · thắng 46,7%
@@ -2147,7 +2147,7 @@ Build gốc: Natan's Pocket Infinite Damage Glitch Edition (73.885 trận).
 Số liệu 30 ngày: 10,2% số trận của tướng dùng build này, thắng 46,7%.
 ```
 
-### Cosmetical · AP
+### Vali Bão Đạn · AP
 
 Max Áo Choàng Bay trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 14,1% số trận · thắng 44,2%
@@ -2172,7 +2172,7 @@ Build gốc: cosmetical (53.623 trận).
 Số liệu 30 ngày: 7,4% số trận của tướng dùng build này, thắng 44,2%.
 ```
 
-### Gami's Hybrid Tempo · Gun/AP
+### Nhịp Lai Siêu Nhanh · Gun/AP
 
 Max Áo Choàng Bay trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 11,3% số trận · thắng 43,4%
@@ -2202,7 +2202,7 @@ Số liệu 30 ngày: 5,9% số trận của tướng dùng build này, thắng 
 
 Thắng chung **54,8%** (hạng 7/44)
 
-### Rat-a-Tat · Gun
+### Rat-a-Tat Tạch Tạch · Gun
 
 Max Giáp Chuột Hoàng Gia trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 24,2% số trận · thắng 56,4%
@@ -2229,7 +2229,7 @@ Build gốc: SN|P3R : Rat-a-Tat ( Rat King Gun ) (192.407 trận).
 Số liệu 30 ngày: 12,9% số trận của tướng dùng build này, thắng 56,4%.
 ```
 
-### Definitive Build · Tank
+### Vua Chuột Chính Hiệu · Tank
 
 Max Lựu Đạn Phế Liệu trước. Lên máu và kháng thật dày, lao vào trước giữ giao tranh.  
 22,9% số trận · thắng 54,6%
@@ -2257,7 +2257,7 @@ Build gốc: RAT KING DEFINITIVE BUILD - deadlocked.gg (182.144 trận).
 Số liệu 30 ngày: 12,2% số trận của tướng dùng build này, thắng 54,6%.
 ```
 
-### Banner Tank · Tank
+### Vua Chuột Cầm Cờ · Tank
 
 Max Bầy Chuột trước. Lên máu và kháng thật dày, lao vào trước giữ giao tranh.  
 16,6% số trận · thắng 53,7%
@@ -2283,7 +2283,7 @@ Build gốc: RAT KING BANNER TANK [60% WR] [deadlocklabs.gg] (132.256 trận).
 Số liệu 30 ngày: 8,9% số trận của tướng dùng build này, thắng 53,7%.
 ```
 
-### NA #1 Rat King · Gun
+### Vua Chuột Top 1 · Gun
 
 Max Giáp Chuột Hoàng Gia trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 14,4% số trận · thắng 55,8%
@@ -2311,7 +2311,7 @@ Build gốc: NA #1 RAT KING - Shmuck (114.145 trận).
 Số liệu 30 ngày: 7,7% số trận của tướng dùng build này, thắng 55,8%.
 ```
 
-### Oses' Build · Gun
+### Chuột Cống Xả Đạn · Gun
 
 Max Bầy Chuột trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 11,1% số trận · thắng 53,5%
@@ -2338,7 +2338,7 @@ Build gốc: twitch.tv/oses (88.480 trận).
 Số liệu 30 ngày: 5,9% số trận của tướng dùng build này, thắng 53,5%.
 ```
 
-### Eternus Rat Goat · AP
+### Chuột Thần Phép Thuật · AP
 
 Max Bầy Chuột trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 10,7% số trận · thắng 54,6%
@@ -2369,7 +2369,7 @@ Số liệu 30 ngày: 5,7% số trận của tướng dùng build này, thắng 
 
 Thắng chung **45,9%** (hạng 37/44)
 
-### Predator Hunter · AP
+### Thợ Săn Kẻ Săn Mồi · AP
 
 Max Dao Găm Răng Cưa trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 25,8% số trận · thắng 46,6%
@@ -2395,7 +2395,7 @@ Build gốc: PREDATOR HUNTER (STAND STRONG SPIRIT SOLDIER) (161.979 trận).
 Số liệu 30 ngày: 13,4% số trận của tướng dùng build này, thắng 46,6%.
 ```
 
-### Dew's Build · Gun
+### Đồ Tể Cầm Súng · Gun
 
 Max Dao Găm Răng Cưa trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 22,4% số trận · thắng 46,2%
@@ -2422,7 +2422,7 @@ Build gốc: Dew (140.469 trận).
 Số liệu 30 ngày: 11,6% số trận của tướng dùng build này, thắng 46,2%.
 ```
 
-### First I Stick Em Then I Finish Em · AP
+### Đâm Trước Kết Liễu Sau · AP
 
 Max Dao Găm Răng Cưa trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 18,6% số trận · thắng 46,1%
@@ -2448,7 +2448,7 @@ Build gốc: FIRST I STICK EM THEN I FINISH EM (marky v4) (116.979 trận).
 Số liệu 30 ngày: 9,7% số trận của tướng dùng build này, thắng 46,1%.
 ```
 
-### Lomein One Shot · AP
+### Một Nhát Về Nhà · AP
 
 Max Dao Găm Răng Cưa trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 17,4% số trận · thắng 44,0%
@@ -2474,7 +2474,7 @@ Build gốc: Lomein One Shot Shiv [Lockbuilds.com] (108.949 trận).
 Số liệu 30 ngày: 9,0% số trận của tướng dùng build này, thắng 44,0%.
 ```
 
-### Bleeding Heart · Gun
+### Trái Tim Rỉ Máu · Gun
 
 Max Dao Găm Răng Cưa trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 15,8% số trận · thắng 47,1%
@@ -2505,7 +2505,7 @@ Số liệu 30 ngày: 8,2% số trận của tướng dùng build này, thắng 
 
 Thắng chung **46,6%** (hạng 35/44)
 
-### Auu! Hunt Them Down · Tank
+### Auuu! Săn Hết Tụi Nó · Tank
 
 Max Lời Nguyền Người Sói trước. Lên máu và kháng thật dày, lao vào trước giữ giao tranh.  
 22,5% số trận · thắng 45,5%
@@ -2529,7 +2529,7 @@ Build gốc: AUU! HUNT THEM DOWN - deadlocked.gg (136.598 trận).
 Số liệu 30 ngày: 12,2% số trận của tướng dùng build này, thắng 45,5%.
 ```
 
-### Close Range Gun · Gun
+### Súng Kề Mặt · Gun
 
 Max Lời Nguyền Người Sói trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 19,8% số trận · thắng 45,9%
@@ -2555,7 +2555,7 @@ Build gốc: Silver - Close Range Gun [52% WR] [tracklock.gg] (120.460 trận).
 Số liệu 30 ngày: 10,7% số trận của tướng dùng build này, thắng 45,9%.
 ```
 
-### ShiroRz Silver · Gun/AP
+### Sói Bạc Bản Mới · Gun/AP
 
 Max Lời Nguyền Người Sói trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 18,2% số trận · thắng 48,7%
@@ -2580,7 +2580,7 @@ Build gốc: ttv/ShiroRz major patch silver (new) (110.406 trận).
 Số liệu 30 ngày: 9,8% số trận của tướng dùng build này, thắng 48,7%.
 ```
 
-### Tangerine Silver · Gun
+### Sói Quýt · Gun
 
 Max Lời Nguyền Người Sói trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 15,2% số trận · thắng 48,0%
@@ -2604,7 +2604,7 @@ Build gốc: Tangerine Silver (92.227 trận).
 Số liệu 30 ngày: 8,2% số trận của tướng dùng build này, thắng 48,0%.
 ```
 
-### Mari, Mother of Silver · AP
+### Sói Mẹ Phép Thuật · AP
 
 Max Lời Nguyền Người Sói trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 13,0% số trận · thắng 47,4%
@@ -2631,7 +2631,7 @@ Build gốc: Mari, Mother of [regular] Silver (ANNOTATED) (79.115 trận).
 Số liệu 30 ngày: 7,1% số trận của tướng dùng build này, thắng 47,4%.
 ```
 
-### Grrr Bark Awoo · Gun
+### Gâu Gâu Auuu · Gun
 
 Max Cú Đá Bốt trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 11,3% số trận · thắng 47,5%
@@ -2660,7 +2660,7 @@ Số liệu 30 ngày: 6,1% số trận của tướng dùng build này, thắng 
 
 Thắng chung **45,6%** (hạng 41/44)
 
-### CF3 Magic Bolts of Boom · AP
+### Tia Phép Nổ Bùm Bùm · AP
 
 Max Tia Phép Định Hướng trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 56,7% số trận · thắng 45,5%
@@ -2684,7 +2684,7 @@ Build gốc: CF3 Magic Bolts of Boom V2.2 (127.278 trận).
 Số liệu 30 ngày: 29,8% số trận của tướng dùng build này, thắng 45,5%.
 ```
 
-### Raigeki The Ultimate Wizard · Gun
+### Lôi Kích Đại Pháp Sư · Gun
 
 Max Tia Phép Định Hướng trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 21,8% số trận · thắng 45,3%
@@ -2707,7 +2707,7 @@ Build gốc: RAIGEKI THE ULTIMATE WIZARD - RANK 1 SINCLAIR (49.013 trận).
 Số liệu 30 ngày: 11,5% số trận của tướng dùng build này, thắng 45,3%.
 ```
 
-### Ori's CF3 Rework · Melee
+### Ảo Thuật Gia Đấm Tay · Melee
 
 Max Tia Phép Định Hướng trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
 21,4% số trận · thắng 45,8%
@@ -2735,7 +2735,7 @@ Số liệu 30 ngày: 11,2% số trận của tướng dùng build này, thắng
 
 Thắng chung **48,0%** (hạng 30/44)
 
-### Max Spirit · AP
+### Full Phép Hoạ Sĩ · AP
 
 Max Mực Sống trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 29,5% số trận · thắng 46,5%
@@ -2761,7 +2761,7 @@ Build gốc: MAX SPIRIT VIOLET [Lockbuilds.com] (111.816 trận).
 Số liệu 30 ngày: 15,5% số trận của tướng dùng build này, thắng 46,5%.
 ```
 
-### Ink Burst · AP
+### Mực Nổ Tung Toé · AP
 
 Max Mực Sống trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 25,1% số trận · thắng 46,6%
@@ -2787,7 +2787,7 @@ Build gốc: E (95.279 trận).
 Số liệu 30 ngày: 13,2% số trận của tướng dùng build này, thắng 46,6%.
 ```
 
-### NA #1 Artist · AP
+### Hoạ Sĩ Top 1 · AP
 
 Max Mực Sống trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 17,3% số trận · thắng 50,6%
@@ -2812,7 +2812,7 @@ Build gốc: NA #1 ARTIST - SHMUCK (65.705 trận).
 Số liệu 30 ngày: 9,1% số trận của tướng dùng build này, thắng 50,6%.
 ```
 
-### The Promised Build · AP
+### Build Hứa Hẹn 3000 Năm · AP
 
 Max Mực Sống trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 14,6% số trận · thắng 46,7%
@@ -2839,7 +2839,7 @@ Build gốc: The Violet build that was promised 3000 years ago. (55.535 trận).
 Số liệu 30 ngày: 7,7% số trận của tướng dùng build này, thắng 46,7%.
 ```
 
-### Scribblenauts Gameplay!!! · AP
+### Vẽ Gì Ra Nấy · AP
 
 Max Mực Sống trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 13,5% số trận · thắng 48,3%
@@ -2869,7 +2869,7 @@ Số liệu 30 ngày: 7,1% số trận của tướng dùng build này, thắng 
 
 Thắng chung **45,7%** (hạng 39/44)
 
-### Spirit Build · AP
+### Thạch Nhầy Phép Thuật · AP
 
 Max Bắn Tóe Chất Nhầy trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 23,5% số trận · thắng 44,0%
@@ -2895,7 +2895,7 @@ Build gốc: Viscous - Spirit Build [51% WR] [tracklock.gg] (62.950 trận).
 Số liệu 30 ngày: 12,9% số trận của tướng dùng build này, thắng 44,0%.
 ```
 
-### Concerns of The Deep? I'm Punchin' · Tank
+### Thạch Nhầy Đấm Phát Chết · Tank
 
 Max Thủy Thạch Thần Chưởng trước. Lên máu và kháng thật dày, lao vào trước giữ giao tranh.  
 22,3% số trận · thắng 50,6%
@@ -2920,7 +2920,7 @@ Build gốc: Concerns of The Deep? I'm Punchin' (59.842 trận).
 Số liệu 30 ngày: 12,3% số trận của tướng dùng build này, thắng 50,6%.
 ```
 
-### Lomein Goo Brawler · Melee
+### Thạch Nhầy Lăn Xả · Melee
 
 Max Bắn Tóe Chất Nhầy trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
 18,7% số trận · thắng 44,6%
@@ -2949,7 +2949,7 @@ Build gốc: Lomein VISCOUS MadAnn0_0 edit (49.999 trận).
 Số liệu 30 ngày: 10,3% số trận của tướng dùng build này, thắng 44,6%.
 ```
 
-### Concerns of The Deep? I'm Goopin' · Melee
+### Nhầy Nhụa Áp Sát · Melee
 
 Max Bắn Tóe Chất Nhầy trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
 13,3% số trận · thắng 47,0%
@@ -2973,7 +2973,7 @@ Build gốc: Concerns of The Deep? I'm Goopin' (35.705 trận).
 Số liệu 30 ngày: 7,3% số trận của tướng dùng build này, thắng 47,0%.
 ```
 
-### AndrewChicken's Fistcous · Melee
+### Nắm Đấm Thạch Nhầy · Melee
 
 Max Thủy Thạch Thần Chưởng trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
 11,3% số trận · thắng 49,6%
@@ -2997,7 +2997,7 @@ Build gốc: AndrewChicken's NEW Fistcous Build (Annotated) (30.171 trận).
 Số liệu 30 ngày: 6,2% số trận của tướng dùng build này, thắng 49,6%.
 ```
 
-### Concerns of The Deep? I'm Cubin' · Tank
+### Hoá Khối Lì Đòn · Tank
 
 Max Khối Lập Phương Hộ Vệ trước. Lên máu và kháng thật dày, lao vào trước giữ giao tranh.  
 10,9% số trận · thắng 44,9%
@@ -3030,7 +3030,7 @@ Số liệu 30 ngày: 6,0% số trận của tướng dùng build này, thắng 
 
 Thắng chung **46,6%** (hạng 34/44)
 
-### Gun Build · Gun
+### Rắn Độc Xả Đạn · Gun
 
 Max Trườn Bò Cơ Động trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 30,5% số trận · thắng 44,1%
@@ -3056,7 +3056,7 @@ Build gốc: Vyper - Gun Build [60% WR] [tracklock.gg] (81.152 trận).
 Số liệu 30 ngày: 16,4% số trận của tướng dùng build này, thắng 44,1%.
 ```
 
-### Jiggah Scaling · AP
+### Rắn Càng Về Sau Càng Mạnh · AP
 
 Max Trườn Bò Cơ Động trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 22,8% số trận · thắng 48,0%
@@ -3082,7 +3082,7 @@ Build gốc: Jiggah Scaling Vyper (Rank 1) (60.544 trận).
 Số liệu 30 ngày: 12,3% số trận của tướng dùng build này, thắng 48,0%.
 ```
 
-### Vyper Brick · Gun
+### Rắn Cứng Như Gạch · Gun
 
 Max Trườn Bò Cơ Động trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 15,8% số trận · thắng 48,8%
@@ -3108,7 +3108,7 @@ Build gốc: im "vyper" brick (42.054 trận).
 Số liệu 30 ngày: 8,5% số trận của tướng dùng build này, thắng 48,8%.
 ```
 
-### I Got a Gun · Gun
+### Có Súng Là Có Tất Cả · Gun
 
 Max Trườn Bò Cơ Động trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 15,5% số trận · thắng 45,4%
@@ -3134,7 +3134,7 @@ Build gốc: I got a gun. This baby writes itself. (41.301 trận).
 Số liệu 30 ngày: 8,4% số trận của tướng dùng build này, thắng 45,4%.
 ```
 
-### Maxine Firerate Obliteration · Gun
+### Tốc Bắn Hủy Diệt · Gun
 
 Max Trườn Bò Cơ Động trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 15,3% số trận · thắng 45,7%
@@ -3163,7 +3163,7 @@ Số liệu 30 ngày: 8,2% số trận của tướng dùng build này, thắng 
 
 Thắng chung **51,9%** (hạng 11/44)
 
-### Gun Build · Gun
+### Cai Ngục Súng Chuẩn · Gun
 
 Max Bình Thuốc Giả Kim trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 28,1% số trận · thắng 51,6%
@@ -3190,7 +3190,7 @@ Build gốc: Warden - Gun Build [60% WR] [tracklock.gg] (108.544 trận).
 Số liệu 30 ngày: 15,9% số trận của tướng dùng build này, thắng 51,6%.
 ```
 
-### Oses' Build · Gun/AP
+### Giả Kim Lai Súng · Gun/AP
 
 Max Bình Thuốc Giả Kim trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 23,1% số trận · thắng 54,6%
@@ -3218,7 +3218,7 @@ Build gốc: twitch.tv/oses (89.085 trận).
 Số liệu 30 ngày: 13,1% số trận của tướng dùng build này, thắng 54,6%.
 ```
 
-### Geigster's Warden · Gun
+### Cai Ngục Khó Ở · Gun
 
 Max Bình Thuốc Giả Kim trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 19,8% số trận · thắng 54,6%
@@ -3244,7 +3244,7 @@ Build gốc: geigster (76.321 trận).
 Số liệu 30 ngày: 11,2% số trận của tướng dùng build này, thắng 54,6%.
 ```
 
-### FaxFox · Gun
+### Cai Ngục Cáo Già · Gun
 
 Max Bình Thuốc Giả Kim trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 15,2% số trận · thắng 54,1%
@@ -3271,7 +3271,7 @@ Build gốc: FaxFox Warden (58.537 trận).
 Số liệu 30 ngày: 8,6% số trận của tướng dùng build này, thắng 54,1%.
 ```
 
-### Crayon's Carry · Gun
+### Cai Ngục Gánh Team · Gun
 
 Max Bình Thuốc Giả Kim trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 13,8% số trận · thắng 54,0%
@@ -3302,7 +3302,7 @@ Số liệu 30 ngày: 7,8% số trận của tướng dùng build này, thắng 
 
 Thắng chung **48,7%** (hạng 23/44)
 
-### Actual Tesla Shred · Gun
+### Tesla Xé Nát Mọi Thứ · Gun
 
 Max Đụng Là Sấy trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 32,4% số trận · thắng 50,3%
@@ -3328,7 +3328,7 @@ Build gốc: Actual Tesla Shred [Lockbuilds.com] (223.084 trận).
 Số liệu 30 ngày: 17,0% số trận của tướng dùng build này, thắng 50,3%.
 ```
 
-### Wraith's Wrath · Gun
+### Cơn Thịnh Nộ Của Bà Đồng · Gun
 
 Max Đụng Là Sấy trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 22,1% số trận · thắng 51,2%
@@ -3354,7 +3354,7 @@ Build gốc: SN|P3R : Wraith's Wrath (152.585 trận).
 Số liệu 30 ngày: 11,6% số trận của tướng dùng build này, thắng 51,2%.
 ```
 
-### Parzelion's Build · Gun
+### Bài Tây Của Parzelion · Gun
 
 Max Phi Bài Ma Thuật trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 16,8% số trận · thắng 51,3%
@@ -3380,7 +3380,7 @@ Build gốc: Parzelion's Wraith Build (115.611 trận).
 Số liệu 30 ngày: 8,8% số trận của tướng dùng build này, thắng 51,3%.
 ```
 
-### Hybrid Build · Gun/AP
+### Bài Phép Lai Súng · Gun/AP
 
 Max Đụng Là Sấy trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 13,3% số trận · thắng 48,1%
@@ -3408,7 +3408,7 @@ Số liệu 30 ngày: 7,0% số trận của tướng dùng build này, thắng 
 
 Thắng chung **47,3%** (hạng 32/44)
 
-### FredTheFinch · AP
+### Kiếm Khách Phép Thuật · AP
 
 Max Tuyệt Kỹ Rút Kiếm trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 30,4% số trận · thắng 49,5%
@@ -3432,7 +3432,7 @@ Build gốc: FREDTHEFINCH YAMATO (168.134 trận).
 Số liệu 30 ngày: 16,4% số trận của tướng dùng build này, thắng 49,5%.
 ```
 
-### One Slash Is Enough · AP
+### Một Nhát Là Đủ · AP
 
 Max Tuyệt Kỹ Rút Kiếm trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 27,0% số trận · thắng 44,6%
@@ -3458,7 +3458,7 @@ Build gốc: ONE SLASH IS ENOUGH - deadlocked.gg (149.434 trận).
 Số liệu 30 ngày: 14,6% số trận của tướng dùng build này, thắng 44,6%.
 ```
 
-### ABL's Build · AP
+### Đu Dây Chém Bay · AP
 
 Max Tuyệt Kỹ Rút Kiếm trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 16,5% số trận · thắng 48,3%
@@ -3485,7 +3485,7 @@ Build gốc: ABL (twitch ablkz) (91.209 trận).
 Số liệu 30 ngày: 8,9% số trận của tướng dùng build này, thắng 48,3%.
 ```
 
-### Spirit Build · AP
+### Lưỡi Kiếm Phép · AP
 
 Max Tuyệt Kỹ Rút Kiếm trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 13,4% số trận · thắng 47,4%
@@ -3511,7 +3511,7 @@ Build gốc: Yamato - Spirit Build [53% WR] [tracklock.gg] (73.789 trận).
 Số liệu 30 ngày: 7,2% số trận của tướng dùng build này, thắng 47,4%.
 ```
 
-### Lystic's Yamato · Melee
+### Kiếm Sĩ Áp Sát · Melee
 
 Max Tuyệt Kỹ Rút Kiếm trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
 12,7% số trận · thắng 48,4%
@@ -3540,7 +3540,7 @@ Số liệu 30 ngày: 6,8% số trận của tướng dùng build này, thắng 
 
 Thắng chung **51,5%** (hạng 14/44)
 
-### Rumples 1v11 · Tank
+### Một Mình Cân Cả Server · Tank
 
 Max Gặp Là Tông trước. Lên máu và kháng thật dày, lao vào trước giữ giao tranh.  
 25,1% số trận · thắng 52,5%
@@ -3565,7 +3565,7 @@ Build gốc: Rumples 1v11 Abrams 11/27 (185.047 trận).
 Số liệu 30 ngày: 14,0% số trận của tướng dùng build này, thắng 52,5%.
 ```
 
-### Tanky Gun Build · Tank
+### Thám Tử Trâu Bò Cầm Súng · Tank
 
 Max Gặp Là Tông trước. Lên máu và kháng thật dày, lao vào trước giữ giao tranh.  
 23,3% số trận · thắng 51,3%
@@ -3589,7 +3589,7 @@ Build gốc: Abrams - Tanky Gun Build [59% WR] [tracklock.gg] (171.631 trận).
 Số liệu 30 ngày: 13,0% số trận của tướng dùng build này, thắng 51,3%.
 ```
 
-### Raid Boss · Tank
+### Raid Boss Thám Tử · Tank
 
 Max Gặp Là Tông trước. Lên máu và kháng thật dày, lao vào trước giữ giao tranh.  
 19,9% số trận · thắng 51,2%
@@ -3613,7 +3613,7 @@ Build gốc: RAID BOSS ABRAMS [Lockbuilds.com] (146.728 trận).
 Số liệu 30 ngày: 11,1% số trận của tướng dùng build này, thắng 51,2%.
 ```
 
-### Detective Brawler · Melee
+### Thám Tử Đấm Tay Không · Melee
 
 Max Gặp Là Tông trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
 16,9% số trận · thắng 51,7%
@@ -3640,7 +3640,7 @@ Build gốc: Investigate Enemies for Sexual misconduct (124.677 trận).
 Số liệu 30 ngày: 9,4% số trận của tướng dùng build này, thắng 51,7%.
 ```
 
-### Lystic's Abrams · Tank
+### Thám Tử Lì Đòn · Tank
 
 Max Gặp Là Tông trước. Lên máu và kháng thật dày, lao vào trước giữ giao tranh.  
 14,9% số trận · thắng 52,9%
@@ -3670,7 +3670,7 @@ Số liệu 30 ngày: 8,3% số trận của tướng dùng build này, thắng 
 
 Thắng chung **49,4%** (hạng 20/44)
 
-### Hybrid Duelist · Gun/AP
+### Đấu Sĩ Song Kiếm · Gun/AP
 
 Max Tiến Công Hoàn Hảo trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 22,2% số trận · thắng 47,7%
@@ -3695,7 +3695,7 @@ Build gốc: HYBRID DUELIST APOLLO - deadlocked.gg (126.888 trận).
 Số liệu 30 ngày: 11,6% số trận của tướng dùng build này, thắng 47,7%.
 ```
 
-### Spirit Build · AP
+### Kiếm Phép Chuẩn Bài · AP
 
 Max Tiến Công Hoàn Hảo trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 21,1% số trận · thắng 48,8%
@@ -3721,7 +3721,7 @@ Build gốc: Apollo - Spirit Build [56% WR] [tracklock.gg] (120.385 trận).
 Số liệu 30 ngày: 11,0% số trận của tướng dùng build này, thắng 48,8%.
 ```
 
-### ABL's Build · AP
+### Phản Đòn Nhanh Tay · AP
 
 Max Tiến Công Hoàn Hảo trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 15,9% số trận · thắng 51,2%
@@ -3744,7 +3744,7 @@ Build gốc: ABL (twitch ablkz) (90.699 trận).
 Số liệu 30 ngày: 8,3% số trận của tướng dùng build này, thắng 51,2%.
 ```
 
-### Devil May Care · AP
+### Ác Quỷ Chẳng Ngán · AP
 
 Max Tiến Công Hoàn Hảo trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 14,4% số trận · thắng 50,2%
@@ -3768,7 +3768,7 @@ Build gốc: SN|P3R : ϟ Devil May Care ϟ (81.959 trận).
 Số liệu 30 ngày: 7,5% số trận của tướng dùng build này, thắng 50,2%.
 ```
 
-### Top 1 Fencer · AP
+### Kiếm Sĩ Top 1 · AP
 
 Max Tiến Công Hoàn Hảo trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 13,7% số trận · thắng 50,9%
@@ -3793,7 +3793,7 @@ Build gốc: TOP 1 FENCER NA - SHMUCK (78.343 trận).
 Số liệu 30 ngày: 7,2% số trận của tướng dùng build này, thắng 50,9%.
 ```
 
-### Cac2510's Apollo · Melee
+### Kiếm Sĩ Áp Sát · Melee
 
 Max Tiến Công Hoàn Hảo trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
 12,7% số trận · thắng 49,1%
@@ -3823,7 +3823,7 @@ Số liệu 30 ngày: 6,6% số trận của tướng dùng build này, thắng 
 
 Thắng chung **55,1%** (hạng 6/44)
 
-### Bench Brawler · AP
+### Bà Ngoại Đầu Gấu · AP
 
 Max Sợi Chỉ Hút Hồn trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 34,7% số trận · thắng 56,3%
@@ -3849,7 +3849,7 @@ Build gốc: BABA BENCH BRAWLER [66% WR] [deadlocklabs.gg] (86.977 trận).
 Số liệu 30 ngày: 19,0% số trận của tướng dùng build này, thắng 56,3%.
 ```
 
-### Lomein's Baba · AP
+### Bà Ngoại Lầy Lội · AP
 
 Max Sợi Chỉ Hút Hồn trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 27,6% số trận · thắng 64,8%
@@ -3876,7 +3876,7 @@ Build gốc: lomein build (69.261 trận).
 Số liệu 30 ngày: 15,1% số trận của tướng dùng build này, thắng 64,8%.
 ```
 
-### Eido's Baba · Melee
+### Bà Ngoại Cận Chiến · Melee
 
 Max Sợi Chỉ Hút Hồn trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
 23,6% số trận · thắng 56,8%
@@ -3902,7 +3902,7 @@ Build gốc: Eido's Baba [Lockbuilds.com] (59.215 trận).
 Số liệu 30 ngày: 12,9% số trận của tướng dùng build này, thắng 56,8%.
 ```
 
-### Hex Marks the Spot · AP
+### Bùa Chú Đánh Dấu · AP
 
 Max Sợi Chỉ Hút Hồn trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 14,1% số trận · thắng 58,2%
@@ -3931,7 +3931,7 @@ Số liệu 30 ngày: 7,7% số trận của tướng dùng build này, thắng 
 
 Thắng chung **47,7%** (hạng 31/44)
 
-### Hybrid Build · Gun/AP
+### Ngôi Sao Lai Tạp · Gun/AP
 
 Max Luồng Sáng Hút Hồn trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 27,5% số trận · thắng 48,0%
@@ -3956,7 +3956,7 @@ Build gốc: Celeste - Hybrid Build [58% WR] [tracklock.gg] (174.018 trận).
 Số liệu 30 ngày: 14,7% số trận của tướng dùng build này, thắng 48,0%.
 ```
 
-### Dew's Build · AP
+### Dao Găm Rực Rỡ · AP
 
 Max Luồng Sáng Hút Hồn trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 19,1% số trận · thắng 50,9%
@@ -3981,7 +3981,7 @@ Build gốc: Dew (120.758 trận).
 Số liệu 30 ngày: 10,2% số trận của tướng dùng build này, thắng 50,9%.
 ```
 
-### Pinnkpawz Ball Build · AP
+### Quả Cầu Ánh Sáng · AP
 
 Max Luồng Sáng Hút Hồn trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 18,5% số trận · thắng 50,9%
@@ -4007,7 +4007,7 @@ Build gốc: pinnkpawz on TTV | ball build 11 / 20 (117.002 trận).
 Số liệu 30 ngày: 9,9% số trận của tướng dùng build này, thắng 50,9%.
 ```
 
-### Oses' Build · AP
+### Lăng Kính Phép Thuật · AP
 
 Max Lăng Kính Hộ Vệ trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 15,0% số trận · thắng 50,8%
@@ -4037,7 +4037,7 @@ Số liệu 30 ngày: 8,0% số trận của tướng dùng build này, thắng 
 
 Thắng chung **50,4%** (hạng 17/44)
 
-### DPS Gun · Gun
+### Kẻ Lang Thang Xả Đạn · Gun
 
 Max Dấu Kẻ Rình Mồi trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 33,0% số trận · thắng 51,2%
@@ -4063,7 +4063,7 @@ Build gốc: DRIFTER- DPS GUN (281.181 trận).
 Số liệu 30 ngày: 17,5% số trận của tướng dùng build này, thắng 51,2%.
 ```
 
-### Gun-Vampiric · Gun
+### Súng Hút Máu · Gun
 
 Max Dấu Kẻ Rình Mồi trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 22,9% số trận · thắng 50,9%
@@ -4088,7 +4088,7 @@ Build gốc: Drifter - Gun-Vampiric [62% WR] [tracklock.gg] (195.254 trận).
 Số liệu 30 ngày: 12,2% số trận của tướng dùng build này, thắng 50,9%.
 ```
 
-### Rend/Melee Dwiftuh · Melee
+### Xé Xác Áp Sát · Melee
 
 Max Xé Nát trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
 22,9% số trận · thắng 48,9%
@@ -4115,7 +4115,7 @@ Build gốc: Rend/Melee Dwiftuh [Lockbuilds.com] (194.979 trận).
 Số liệu 30 ngày: 12,1% số trận của tướng dùng build này, thắng 48,9%.
 ```
 
-### Sensu Melee Spirit Hybrid · Gun/AP
+### Săn Mồi Lai Tạp · Gun/AP
 
 Max Xé Nát trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 21,3% số trận · thắng 52,0%
@@ -4147,7 +4147,7 @@ Số liệu 30 ngày: 11,3% số trận của tướng dùng build này, thắng
 
 Thắng chung **57,3%** (hạng 1/44)
 
-### Jamlex Tank · Tank
+### Thầy Cúng Lì Đòn · Tank
 
 Max Bình Đầu Lâu Cảm Tử trước. Lên máu và kháng thật dày, lao vào trước giữ giao tranh.  
 40,6% số trận · thắng 61,1%
@@ -4175,7 +4175,7 @@ Build gốc: Jamlex Tank Graves (340.056 trận).
 Số liệu 30 ngày: 20,9% số trận của tướng dùng build này, thắng 61,1%.
 ```
 
-### Toxic Undertaker · Gun
+### Thầy Cúng Tẩm Độc · Gun
 
 Max Đất Nứt Quỷ Vồ trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 24,3% số trận · thắng 55,8%
@@ -4199,7 +4199,7 @@ Build gốc: GRAVES TOXIC UNDERTAKER [60% WR] [deadlocklabs.gg] (203.491 trận)
 Số liệu 30 ngày: 12,5% số trận của tướng dùng build này, thắng 55,8%.
 ```
 
-### Jamlex Tank, but Tankier · Tank
+### Lì Đòn Hơn Nữa · Tank
 
 Max Bình Đầu Lâu Cảm Tử trước. Lên máu và kháng thật dày, lao vào trước giữ giao tranh.  
 19,3% số trận · thắng 59,9%
@@ -4224,7 +4224,7 @@ Build gốc: Jamlex Tank Graves but Tankier (161.474 trận).
 Số liệu 30 ngày: 9,9% số trận của tướng dùng build này, thắng 59,9%.
 ```
 
-### Hybrid Build · Gun/AP
+### Thầy Cúng Lai Tạp · Gun/AP
 
 Max Đất Nứt Quỷ Vồ trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 15,7% số trận · thắng 58,7%
@@ -4254,7 +4254,7 @@ Số liệu 30 ngày: 8,1% số trận của tướng dùng build này, thắng 
 
 Thắng chung **54,3%** (hạng 8/44)
 
-### The Demon Build · Gun
+### Ác Quỷ Xả Đạn · Gun
 
 Max Dao Gây Ngủ trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 27,7% số trận · thắng 52,3%
@@ -4279,7 +4279,7 @@ Build gốc: THE DEMON BUILD - deadlocked.gg (227.864 trận).
 Số liệu 30 ngày: 13,9% số trận của tướng dùng build này, thắng 52,3%.
 ```
 
-### Parzelion's Build · Gun
+### Sát Thủ Của Parzelion · Gun
 
 Max Dao Gây Ngủ trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 27,1% số trận · thắng 55,2%
@@ -4306,7 +4306,7 @@ Build gốc: Parzelion's Haze Build (223.034 trận).
 Số liệu 30 ngày: 13,6% số trận của tướng dùng build này, thắng 55,2%.
 ```
 
-### Gun Build · Gun
+### Vũ Điệu Viên Đạn · Gun
 
 Max Dao Gây Ngủ trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 19,9% số trận · thắng 54,2%
@@ -4336,7 +4336,7 @@ Số liệu 30 ngày: 10,0% số trận của tướng dùng build này, thắng
 
 Thắng chung **48,7%** (hạng 24/44)
 
-### Molten Fury · Gun/AP
+### Cơn Thịnh Nộ Dung Nham · Gun/AP
 
 Max Thiêu Đốt trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 37,8% số trận · thắng 50,2%
@@ -4360,7 +4360,7 @@ Build gốc: SN|P3R : Molten Fury (259.726 trận).
 Số liệu 30 ngày: 19,9% số trận của tướng dùng build này, thắng 50,2%.
 ```
 
-### Rend And Burn · Gun/AP
+### Xé Xác Rồi Thiêu · Gun/AP
 
 Max Thiêu Đốt trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 26,6% số trận · thắng 46,4%
@@ -4385,7 +4385,7 @@ Build gốc: INFERNUS REND AND BURN [54% WR] [deadlocklabs.gg] (182.529 trận).
 Số liệu 30 ngày: 14,0% số trận của tướng dùng build này, thắng 46,4%.
 ```
 
-### Hybrid Build · Gun/AP
+### Lửa Lai Chuẩn Chỉ · Gun/AP
 
 Max Thiêu Đốt trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 19,2% số trận · thắng 48,7%
@@ -4409,7 +4409,7 @@ Build gốc: Infernus - Hybrid Build [52% WR] [tracklock.gg] (131.662 trận).
 Số liệu 30 ngày: 10,1% số trận của tướng dùng build này, thắng 48,7%.
 ```
 
-### Renon's Eternus · Gun/AP
+### Ngọn Lửa Rank Eternus · Gun/AP
 
 Max Lướt Lửa trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 16,4% số trận · thắng 47,6%
@@ -4439,7 +4439,7 @@ Số liệu 30 ngày: 8,6% số trận của tướng dùng build này, thắng 
 
 Thắng chung **55,4%** (hạng 4/44)
 
-### Mega Bomb Carry · AP
+### Siêu Bom Gánh Team · AP
 
 Max Bom Tinh Chất trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 29,2% số trận · thắng 55,9%
@@ -4463,7 +4463,7 @@ Build gốc: MEGA BOMB CARRY - deadlocked.gg (227.025 trận).
 Số liệu 30 ngày: 16,1% số trận của tướng dùng build này, thắng 55,9%.
 ```
 
-### ReyNetic 130k Bomb · AP
+### Bom 130k Dame · AP
 
 Max Bom Tinh Chất trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 24,4% số trận · thắng 56,3%
@@ -4488,7 +4488,7 @@ Build gốc: ReyNetic Bomb Build 130k DMG Build (NA TOP 10) (189.265 trận).
 Số liệu 30 ngày: 13,4% số trận của tướng dùng build này, thắng 56,3%.
 ```
 
-### Nuclear Bomb Geist · AP
+### Bom Hạt Nhân Quý Bà · AP
 
 Max Bom Tinh Chất trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 20,0% số trận · thắng 60,4%
@@ -4513,7 +4513,7 @@ Build gốc: ttvcrayon_fps x lightbringer nuclear bomb geist (155.615 trận).
 Số liệu 30 ngày: 11,0% số trận của tướng dùng build này, thắng 60,4%.
 ```
 
-### Oses' Build · AP
+### Quý Bà Hút Máu · AP
 
 Max Bom Tinh Chất trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 13,8% số trận · thắng 59,6%
@@ -4541,7 +4541,7 @@ Build gốc: twitch.tv/oses (107.119 trận).
 Số liệu 30 ngày: 7,6% số trận của tướng dùng build này, thắng 59,6%.
 ```
 
-### Blood Bomber · Gun
+### Ném Bom Bằng Máu · Gun
 
 Max Hút Sinh Mệnh trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 12,6% số trận · thắng 52,2%
@@ -4571,7 +4571,7 @@ Số liệu 30 ngày: 6,9% số trận của tướng dùng build này, thắng 
 
 Thắng chung **56,3%** (hạng 2/44)
 
-### Best Support Build · Hỗ trợ
+### Bảo Mẫu Quốc Dân · Hỗ trợ
 
 Max Sách Gọi Rồng trước. Đứng sau đồng đội, hồi máu, tạo khiên và cứu người; đồ thiên về giữ cả đội sống.  
 30,2% số trận · thắng 56,6%
@@ -4596,7 +4596,7 @@ Build gốc: BEST SUPPORT PAIGE BUILD - deadlocked.gg (159.330 trận).
 Số liệu 30 ngày: 15,5% số trận của tướng dùng build này, thắng 56,6%.
 ```
 
-### Dragon Support · Hỗ trợ
+### Mẹ Rồng Hỗ Trợ · Hỗ trợ
 
 Max Sách Gọi Rồng trước. Đứng sau đồng đội, hồi máu, tạo khiên và cứu người; đồ thiên về giữ cả đội sống.  
 29,2% số trận · thắng 58,2%
@@ -4619,7 +4619,7 @@ Build gốc: PAIGE DRAGON SUPPORT [60% WR] [deadlocklabs.gg] (153.983 trận).
 Số liệu 30 ngày: 15,0% số trận của tướng dùng build này, thắng 58,2%.
 ```
 
-### Stephano's Paige · AP
+### Mọt Sách Phép Thuật · AP
 
 Max Sách Gọi Rồng trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 16,7% số trận · thắng 56,5%
@@ -4643,7 +4643,7 @@ Build gốc: Stephano Sinclair (88.214 trận).
 Số liệu 30 ngày: 8,6% số trận của tướng dùng build này, thắng 56,5%.
 ```
 
-### Piggy's Support · Hỗ trợ
+### Bảo Mẫu Gọi Rồng · Hỗ trợ
 
 Max Giữ Chân Người Đọc trước. Đứng sau đồng đội, hồi máu, tạo khiên và cứu người; đồ thiên về giữ cả đội sống.  
 14,6% số trận · thắng 54,7%
@@ -4669,7 +4669,7 @@ Build gốc: Piggy`s Support Paige (twitch.tv/piggyxdd) (76.920 trận).
 Số liệu 30 ngày: 7,5% số trận của tướng dùng build này, thắng 54,7%.
 ```
 
-### Spirit Build · AP
+### Sách Phép Dồn Dame · AP
 
 Max Hào Quang Nhân Vật Chính trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 9,3% số trận · thắng 55,4%
@@ -4699,7 +4699,7 @@ Số liệu 30 ngày: 4,7% số trận của tướng dùng build này, thắng 
 
 Thắng chung **45,8%** (hạng 38/44)
 
-### Craziest Pillow Fight, But Crazier · AP
+### Đại Chiến Gối Ôm Bản Điên Hơn · AP
 
 Max Ném Gối trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 25,3% số trận · thắng 47,7%
@@ -4725,7 +4725,7 @@ Build gốc: The World's Craziest Pillow Fight, But Crazier (137.160 trận).
 Số liệu 30 ngày: 12,7% số trận của tướng dùng build này, thắng 47,7%.
 ```
 
-### Pillow Brawler · Melee
+### Gối Ôm Áp Sát · Melee
 
 Max Ném Gối trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
 20,2% số trận · thắng 44,7%
@@ -4751,7 +4751,7 @@ Build gốc: The Third Leg (109.622 trận).
 Số liệu 30 ngày: 10,1% số trận của tướng dùng build này, thắng 44,7%.
 ```
 
-### Best Support Build · Hỗ trợ
+### Bé Ngủ Hỗ Trợ · Hỗ trợ
 
 Max Đi Ké trước. Đứng sau đồng đội, hồi máu, tạo khiên và cứu người; đồ thiên về giữ cả đội sống.  
 19,4% số trận · thắng 42,7%
@@ -4777,7 +4777,7 @@ Build gốc: Best Support Rem Build - deadlocked.gg (105.091 trận).
 Số liệu 30 ngày: 9,7% số trận của tướng dùng build này, thắng 42,7%.
 ```
 
-### Sleepy Little Guy · Hỗ trợ
+### Bé Buồn Ngủ · Hỗ trợ
 
 Max Đi Ké trước. Đứng sau đồng đội, hồi máu, tạo khiên và cứu người; đồ thiên về giữ cả đội sống.  
 18,1% số trận · thắng 47,1%
@@ -4806,7 +4806,7 @@ Build gốc: Sleepy little guy!!! (97.818 trận).
 Số liệu 30 ngày: 9,0% số trận của tướng dùng build này, thắng 47,1%.
 ```
 
-### Craziest Pillow Fight · AP
+### Đại Chiến Gối Ôm · AP
 
 Max Ném Gối trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 17,0% số trận · thắng 47,0%
@@ -4836,7 +4836,7 @@ Số liệu 30 ngày: 8,5% số trận của tướng dùng build này, thắng 
 
 Thắng chung **55,6%** (hạng 3/44)
 
-### Spam Balls And Super Ultimate · AP
+### Xả Cầu Điện, Ult Rung Trời · AP
 
 Max Quá Tải Năng Lượng trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 48,4% số trận · thắng 55,6%
@@ -4863,7 +4863,7 @@ Build gốc: SPAM BALLS AND SUPER ULTIMATE - deadlocked.gg (317.186 trận).
 Số liệu 30 ngày: 25,0% số trận của tướng dùng build này, thắng 55,6%.
 ```
 
-### Ball Out · AP
+### Cầu Điện Ngập Mặt · AP
 
 Max Cầu Sét trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 21,0% số trận · thắng 57,6%
@@ -4890,7 +4890,7 @@ Build gốc: Ball Out with Seven (137.573 trận).
 Số liệu 30 ngày: 10,8% số trận của tướng dùng build này, thắng 57,6%.
 ```
 
-### Parzelion's Build · AP
+### Thần Sấm Parzelion · AP
 
 Max Quá Tải Năng Lượng trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 16,4% số trận · thắng 57,9%
@@ -4915,7 +4915,7 @@ Build gốc: Parzelion's Seven Build (107.558 trận).
 Số liệu 30 ngày: 8,5% số trận của tướng dùng build này, thắng 57,9%.
 ```
 
-### Hybrid Build · Gun/AP
+### Bão Điện Lai · Gun/AP
 
 Max Quá Tải Năng Lượng trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 14,1% số trận · thắng 54,7%
@@ -4948,7 +4948,7 @@ Số liệu 30 ngày: 7,3% số trận của tướng dùng build này, thắng 
 
 Thắng chung **48,0%** (hạng 29/44)
 
-### YaBoyCJ Spirit Solved · AP
+### Thế Cờ Đã Giải · AP
 
 Max Xuất Quân Hậu trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 33,6% số trận · thắng 49,9%
@@ -4972,7 +4972,7 @@ Build gốc: YaBoyCJ Solomon Spirit Solved V1.1 (82.697 trận).
 Số liệu 30 ngày: 18,6% số trận của tướng dùng build này, thắng 49,9%.
 ```
 
-### Checkmate Spirit · AP
+### Chiếu Tướng Bằng Phép · AP
 
 Max Xuất Quân Hậu trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 23,1% số trận · thắng 46,1%
@@ -4996,7 +4996,7 @@ Build gốc: CHECKMATE SPIRIT SOLOMON - deadlocked.gg (56.732 trận).
 Số liệu 30 ngày: 12,7% số trận của tướng dùng build này, thắng 46,1%.
 ```
 
-### Zugzwang · AP
+### Zugzwang – Đi Nước Nào Cũng Chết · AP
 
 Max Xuất Quân Hậu trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 16,7% số trận · thắng 49,5%
@@ -5020,7 +5020,7 @@ Build gốc: SN|P3R : 亗 Zugzwang 亗 ( Solomon Spirit ) (41.146 trận).
 Số liệu 30 ngày: 9,2% số trận của tướng dùng build này, thắng 49,5%.
 ```
 
-### Fleed's Spirit Gambit · AP
+### Thí Quân Phép Thuật · AP
 
 Max Khai Cuộc Tượng trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 13,5% số trận · thắng 48,7%
@@ -5044,7 +5044,7 @@ Build gốc: Fleed's Spirit Gambit (Updated for Patch!) (33.081 trận).
 Số liệu 30 ngày: 7,4% số trận của tướng dùng build này, thắng 48,7%.
 ```
 
-### Checkmate · AP
+### Chiếu Tướng! · AP
 
 Max Thế Trận Xe trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 13,1% số trận · thắng 47,6%
@@ -5071,7 +5071,7 @@ Số liệu 30 ngày: 7,2% số trận của tướng dùng build này, thắng 
 
 Thắng chung **45,6%** (hạng 40/44)
 
-### Gun Build · Gun
+### Thợ Săn Súng Chuẩn · Gun
 
 Max Cơn Thịnh Nộ Của Chúa trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 26,4% số trận · thắng 45,7%
@@ -5099,7 +5099,7 @@ Build gốc: Venator - Gun Build [tracklock.gg] (215.946 trận).
 Số liệu 30 ngày: 13,3% số trận của tướng dùng build này, thắng 45,7%.
 ```
 
-### Top 1 Priest · Gun
+### Linh Mục Top 1 · Gun
 
 Max Cơn Thịnh Nộ Của Chúa trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 21,4% số trận · thắng 45,3%
@@ -5127,7 +5127,7 @@ Build gốc: TOP 1 PRIEST NA - SHMUCK (175.297 trận).
 Số liệu 30 ngày: 10,8% số trận của tướng dùng build này, thắng 45,3%.
 ```
 
-### Chudator · Gun
+### Venator Đã Được Giải Mã · Gun
 
 Max Cơn Thịnh Nộ Của Chúa trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 20,0% số trận · thắng 46,5%
@@ -5154,7 +5154,7 @@ Build gốc: ftFades Chudator (SOLVED VENATOR) (164.059 trận).
 Số liệu 30 ngày: 10,1% số trận của tướng dùng build này, thắng 46,5%.
 ```
 
-### Dopamine Maxxing · Gun
+### Dopamine Tràn Trề · Gun
 
 Max Cơn Thịnh Nộ Của Chúa trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 16,4% số trận · thắng 46,0%
@@ -5182,7 +5182,7 @@ Build gốc: Possibly Solved Venator Dopamine Maxxing (134.485 trận).
 Số liệu 30 ngày: 8,3% số trận của tướng dùng build này, thắng 46,0%.
 ```
 
-### Parzelion's Build · Gun
+### Thợ Săn Của Parzelion · Gun
 
 Max Cơn Thịnh Nộ Của Chúa trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 15,7% số trận · thắng 48,2%
@@ -5215,7 +5215,7 @@ Số liệu 30 ngày: 7,9% số trận của tướng dùng build này, thắng 
 
 Thắng chung **53,2%** (hạng 9/44)
 
-### RawDawger's Victor · AP
+### Xác Sống Lì Lợm · AP
 
 Max Điện Kích Phản Đòn trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 31,2% số trận · thắng 56,6%
@@ -5240,7 +5240,7 @@ Build gốc: RawDawger (TTV RawDawgerDL) (195.533 trận).
 Số liệu 30 ngày: 16,3% số trận của tướng dùng build này, thắng 56,6%.
 ```
 
-### Pain Aura Tank · AP
+### Hào Quang Đau Khổ · AP
 
 Max Điện Kích Phản Đòn trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 30,5% số trận · thắng 52,0%
@@ -5266,7 +5266,7 @@ Build gốc: VICTOR PAIN AURA TANK [61% WR] [deadlocklabs.gg] (191.197 trận).
 Số liệu 30 ngày: 15,9% số trận của tướng dùng build này, thắng 52,0%.
 ```
 
-### Eido's Victor · AP
+### Bác Sĩ Điện Giật · AP
 
 Max Điện Kích Phản Đòn trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 25,1% số trận · thắng 56,3%
@@ -5293,7 +5293,7 @@ Build gốc: Eido's Victor [Lockbuilds.com] (157.504 trận).
 Số liệu 30 ngày: 13,1% số trận của tướng dùng build này, thắng 56,3%.
 ```
 
-### frankenstein never dies · Melee
+### Frankenstein Không Bao Giờ Chết · Melee
 
 Max Xác Sống Trỗi Dậy trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
 13,2% số trận · thắng 55,1%
@@ -5325,7 +5325,7 @@ Số liệu 30 ngày: 6,9% số trận của tướng dùng build này, thắng 
 
 Thắng chung **49,5%** (hạng 19/44)
 
-### Cashcoryy Rank #1 · Gun
+### Bắn Tỉa Top 1 · Gun
 
 Max Cọc Trói trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 44,5% số trận · thắng 52,2%
@@ -5352,7 +5352,7 @@ Build gốc: Cashcoryy Rank #1 Vindicta Build (276.504 trận).
 Số liệu 30 ngày: 25,0% số trận của tướng dùng build này, thắng 52,2%.
 ```
 
-### Long Range Gun · Gun
+### Phù Thủy Bắn Xa · Gun
 
 Max Cất Cánh trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 30,9% số trận · thắng 49,6%
@@ -5379,7 +5379,7 @@ Build gốc: Vindicta - Long Range Gun [54% WR] [tracklock.gg] (191.924 trận).
 Số liệu 30 ngày: 17,4% số trận của tướng dùng build này, thắng 49,6%.
 ```
 
-### Turbo Absolute Gun · Gun
+### Turbo Súng Tuyệt Đối · Gun
 
 Max Cất Cánh trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 13,2% số trận · thắng 48,2%
@@ -5406,7 +5406,7 @@ Build gốc: turbo absolute gun vindicta 95% WR top 10 EU RU NA (81.961 trận).
 Số liệu 30 ngày: 7,4% số trận của tướng dùng build này, thắng 48,2%.
 ```
 
-### APZ Carry · Gun
+### Phù Thủy Gánh Team · Gun
 
 Max Cất Cánh trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 11,3% số trận · thắng 48,0%
