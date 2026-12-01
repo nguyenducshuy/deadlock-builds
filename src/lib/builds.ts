@@ -19,14 +19,6 @@ export async function getPublishedBuilds(opts: { heroId?: number; limit?: number
   return (data as Build[]) ?? [];
 }
 
-export async function getPublishedBuild(id: string): Promise<Build | null> {
-  const db = publicClient();
-  if (!db || !/^[0-9a-f-]{36}$/i.test(id)) return null;
-  const { data, error } = await db.from("builds").select("*").eq("id", id).eq("is_published", true).maybeSingle();
-  if (error) console.error("[supabase] getPublishedBuild:", error.message);
-  return (data as Build) ?? null;
-}
-
 export async function getBuildCountsByHero(): Promise<Map<number, number>> {
   const db = publicClient();
   const counts = new Map<number, number>();

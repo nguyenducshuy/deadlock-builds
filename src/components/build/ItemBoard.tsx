@@ -1,0 +1,339 @@
+"use client";
+
+import { useMemo, useRef, useState } from "react";
+import { img } from "@/lib/img";
+import { BOARD_COLS, BOARD_ROW, type Item, type ItemGroup, type Slot } from "@/lib/types";
+import { Hover } from "../Hover";
+import { SLOT_STYLE } from "../ItemIcon";
+import { ItemTooltipCard, SoulIcon } from "../tooltips";
+
+const fold = (s: string) =>
+  s
+    .normalize("NFD")
+    .replace(/[̀-ͯ]/g, "")
+    .replace(/[đĐ]/g, "d")
+    .toLowerCase();
+
+/** Build cũ chưa có vị trí khung → xếp 3 khung một hàng */
+export function withLayout(groups: Partial<ItemGroup>[]): ItemGroup[] {
+  return groups.map((g, i) => ({
+    id: g.id ?? `g${i}`,
+    name: g.name ?? `Khung ${i + 1}`,
+    note: g.note ?? "",
+    items: g.items ?? [],
+    x: g.x ?? (i % 3) * 4,
+    y: g.y ?? Math.floor(i / 3) * 5,
+    w: g.w ?? 4,
+    h: g.h ?? 5,
+  }));
+}
+
+function ItemTile({ item, onRemove }: { item: Item; onRemove?: () => void }) {
+  const style = item.slot ? SLOT_STYLE[item.slot] : null;
+  const tile = (
+    <div className="group/tile relative flex w-[60px] flex-col items-center gap-0.5">
+      <div className={`grid h-12 w-12 place-items-center rounded-md border ${style?.border ?? "border-line"} ${style?.bg ?? "bg-panel-2"}`}>
+        {item.image && <img src={img(item.image, 96)} alt="" loading="lazy" className="h-9 w-9 object-contain" />}
+        {item.tier && (
+          <span className={`absolute right-1 top-0 text-[9px] font-black ${style?.text ?? "text-white"}`}>
+            {["I", "II", "III", "IV"][item.tier - 1]}
+          </span>
+        )}
+      </div>
+      <span className="w-full truncate text-center text-[11px] leading-tight text-text/80">{item.name}</span>
+      {onRemove && (
+        <button
+          type="button"
+          onClick={(e) => {
+            e.stopPropagation();
+            onRemove();
+          }}
+          aria-label={`Bỏ ${item.name}`}
+          className="absolute -right-1 -top-1 hidden h-5 w-5 place-items-center rounded-full bg-danger text-xs font-bold text-white group-hover/tile:grid"
+        >
+          ×
+        </button>
+      )}
+    </div>
+  );
+  return (
+    <Hover content={<ItemTooltipCard item={item} />} tapToOpen={!onRemove}>
+      {tile}
+    </Hover>
+  );
+}
+
+type Drag = { id: string; mode: "move" | "resize"; sx: number; sy: number; g: ItemGroup; colW: number };
+
+/**
+ * Bảng khung trang bị. Người xem: chỉ xem. Admin: kéo tiêu đề để dời khung, kéo góc phải dưới để đổi
+ * kích thước, bấm khung để mở bảng chọn trang bị bên phải.
+ */
+export function ItemBoard({
+  groups,
+  items,
+  onChange,
+}: {
+  groups: ItemGroup[];
+  items: Item[] | null;
+  onChange?: (groups: ItemGroup[]) => void;
+}) {
+  const edit = Boolean(onChange);
+  const boardRef = useRef<HTMLDivElement>(null);
+  const drag = useRef<Drag | null>(null);
+  // Vừa kéo xong thì cú "click" khi thả chuột không mở bảng chọn trang bị
+  const dragged = useRef(false);
+  const [selected, setSelected] = useState<string | null>(null);
+  const itemMap = useMemo(() => new Map((items ?? []).map((i) => [i.id, i])), [items]);
+  const rows = Math.max(0, ...groups.map((g) => g.y + g.h)) + (edit ? 3 : 0);
+
+  const update = (id: string, patch: Partial<ItemGroup>) =>
+    onChange?.(groups.map((g) => (g.id === id ? { ...g, ...patch } : g)));
+
+  const addBox = () => {
+    const id = `g${Date.now().toString(36)}`;
+    const y = Math.max(0, ...groups.map((g) => g.y + g.h));
+    onChange?.([...groups, { id, name: "Khung mới", note: "", items: [], x: 0, y, w: 4, h: 4 }]);
+    setSelected(id);
+  };
+
+  const start = (e: React.PointerEvent, g: ItemGroup, mode: Drag["mode"]) => {
+    if (!edit || !boardRef.current) return;
+    e.preventDefault();
+    e.stopPropagation();
+    dragged.current = false;
+    (e.currentTarget as HTMLElement).setPointerCapture(e.pointerId);
+    drag.current = { id: g.id, mode, sx: e.clientX, sy: e.clientY, g, colW: boardRef.current.clientWidth / BOARD_COLS };
+  };
+  const move = (e: React.PointerEvent) => {
+    const d = drag.current;
+    if (!d) return;
+    const dx = Math.round((e.clientX - d.sx) / d.colW);
+    const dy = Math.round((e.clientY - d.sy) / BOARD_ROW);
+    const g = d.g;
+    const patch =
+      d.mode === "move"
+        ? { x: Math.min(BOARD_COLS - g.w, Math.max(0, g.x + dx)), y: Math.max(0, g.y + dy) }
+        : { w: Math.min(BOARD_COLS - g.x, Math.max(2, g.w + dx)), h: Math.max(2, g.h + dy) };
+    const cur = groups.find((x) => x.id === d.id);
+    if (!cur || !Object.entries(patch).some(([k, v]) => cur[k as keyof ItemGroup] !== v)) return;
+    // Không cho khung chồng lên khung khác: chạm là dừng
+    const n = { ...cur, ...patch };
+    const hit = groups.some(
+      (o) => o.id !== n.id && n.x < o.x + o.w && o.x < n.x + n.w && n.y < o.y + o.h && o.y < n.y + n.h,
+    );
+    if (!hit) {
+      dragged.current = true;
+      update(d.id, patch);
+    }
+  };
+  const end = () => (drag.current = null);
+
+  const sel = groups.find((g) => g.id === selected) ?? null;
+
+  return (
+    <div>
+      {edit && (
+        <div className="mb-2 flex flex-wrap items-center gap-2">
+          <button type="button" className="btn" onClick={addBox}>
+            + Thêm khung
+          </button>
+          <span className="text-xs text-text/50">Kéo tiêu đề để dời · kéo góc ◢ để đổi cỡ · bấm khung để lắp trang bị</span>
+        </div>
+      )}
+
+      {groups.length === 0 && !edit && <p className="text-sm text-muted">Chưa có trang bị.</p>}
+
+      <div
+        ref={boardRef}
+        className="flex flex-col gap-3 md:relative md:block md:h-[calc(var(--rows)*var(--row))]"
+        style={{ "--rows": rows, "--row": `${BOARD_ROW}px` } as React.CSSProperties}
+        onPointerMove={move}
+        onPointerUp={end}
+        onPointerCancel={end}
+      >
+        {[...groups]
+          .sort((a, b) => a.y - b.y || a.x - b.x)
+          .map((g) => {
+            const list = g.items.map((id) => itemMap.get(id)).filter((i): i is Item => Boolean(i));
+            const cost = list.reduce((s, i) => s + (i.cost ?? 0), 0);
+            const active = selected === g.id;
+            return (
+              <section
+                key={g.id}
+                onClick={() => {
+                  if (dragged.current) dragged.current = false;
+                  else if (edit) setSelected(g.id);
+                }}
+                className={`flex flex-col overflow-hidden rounded-lg border bg-[#141716] md:absolute md:left-[calc(var(--x)*100%/12)] md:top-[calc(var(--y)*var(--row))] md:h-[calc(var(--h)*var(--row)-8px)] md:w-[calc(var(--w)*100%/12-8px)] ${
+                  active ? "border-gold shadow-[0_0_0_1px_var(--color-gold)]" : "border-white/10"
+                } ${edit ? "cursor-pointer" : ""}`}
+                style={{ "--x": g.x, "--y": g.y, "--w": g.w, "--h": g.h } as React.CSSProperties}
+              >
+                <header
+                  onPointerDown={(e) => start(e, g, "move")}
+                  className={`flex items-center gap-2 border-b border-white/5 bg-white/[0.03] px-3 py-1.5 ${edit ? "cursor-move touch-none" : ""}`}
+                >
+                  {edit ? (
+                    <>
+                      <span className="select-none text-text/40" aria-hidden>
+                        ⠿
+                      </span>
+                      <input
+                        value={g.name}
+                        onChange={(e) => update(g.id, { name: e.target.value })}
+                        onPointerDown={(e) => e.stopPropagation()}
+                        className="field-sizing-content min-w-8 max-w-[60%] cursor-text rounded bg-transparent px-1 text-sm font-bold text-white outline-none focus:bg-black/40"
+                        aria-label="Tên khung"
+                      />
+                      <span className="flex-1" />
+                    </>
+                  ) : (
+                    <h4 className="min-w-0 flex-1 truncate text-sm font-bold text-white">{g.name}</h4>
+                  )}
+                  {cost > 0 && (
+                    <span className="flex items-center gap-1 text-xs font-bold text-[#8ff5d2]">
+                      <SoulIcon className="h-3 w-3" />
+                      {cost.toLocaleString("vi-VN")}
+                    </span>
+                  )}
+                  {edit && (
+                    <button
+                      type="button"
+                      onPointerDown={(e) => e.stopPropagation()}
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        if (confirm(`Xoá khung "${g.name}"?`)) onChange?.(groups.filter((x) => x.id !== g.id));
+                      }}
+                      className="text-text/40 hover:text-danger"
+                      aria-label={`Xoá khung ${g.name}`}
+                    >
+                      ✕
+                    </button>
+                  )}
+                </header>
+                {edit ? (
+                  <input
+                    value={g.note ?? ""}
+                    onChange={(e) => update(g.id, { note: e.target.value })}
+                    placeholder="Chú thích khung…"
+                    className="border-b border-white/5 bg-transparent px-3 py-1 text-xs text-text/70 outline-none placeholder:text-text/30"
+                  />
+                ) : (
+                  g.note && <p className="px-3 pt-1.5 text-xs text-text/55">{g.note}</p>
+                )}
+                <div className="flex flex-1 flex-wrap content-start gap-2 overflow-auto p-2.5">
+                  {list.map((item) => (
+                    <ItemTile
+                      key={item.id}
+                      item={item}
+                      onRemove={edit ? () => update(g.id, { items: g.items.filter((id) => id !== item.id) }) : undefined}
+                    />
+                  ))}
+                  {!items && g.items.length > 0 && <span className="text-xs text-muted">Đang tải trang bị…</span>}
+                  {edit && list.length === 0 && <span className="text-xs text-text/35">Bấm để chọn trang bị</span>}
+                </div>
+                {edit && (
+                  <span
+                    onPointerDown={(e) => start(e, g, "resize")}
+                    className="absolute bottom-0 right-0 hidden h-4 w-4 cursor-se-resize touch-none text-[10px] leading-4 text-text/40 md:block"
+                    aria-hidden
+                  >
+                    ◢
+                  </span>
+                )}
+              </section>
+            );
+          })}
+      </div>
+
+      {edit && sel && <ItemPicker items={items} group={sel} onClose={() => setSelected(null)} onToggle={(id) =>
+        update(sel.id, { items: sel.items.includes(id) ? sel.items.filter((x) => x !== id) : [...sel.items, id] })
+      } />}
+    </div>
+  );
+}
+
+const SLOTS: (Slot | "all")[] = ["all", "weapon", "vitality", "spirit"];
+
+/** Bảng chọn trang bị bên phải (như shop trong game) */
+function ItemPicker({
+  items,
+  group,
+  onToggle,
+  onClose,
+}: {
+  items: Item[] | null;
+  group: ItemGroup;
+  onToggle: (id: number) => void;
+  onClose: () => void;
+}) {
+  const [slot, setSlot] = useState<Slot | "all">("all");
+  const [q, setQ] = useState("");
+  const f = fold(q.trim());
+  const shown = (items ?? []).filter(
+    (i) => (slot === "all" || i.slot === slot) && (!f || fold(`${i.name} ${i.nameAlt}`).includes(f)),
+  );
+  const tiers = [1, 2, 3, 4].map((t) => shown.filter((i) => i.tier === t));
+
+  return (
+    <aside className="fixed inset-y-0 right-0 z-50 flex w-[min(380px,100vw)] flex-col border-l border-white/10 bg-[#111413] shadow-2xl">
+      <header className="flex items-center gap-2 border-b border-white/10 p-3">
+        <div className="min-w-0 flex-1">
+          <p className="text-xs text-text/50">Lắp trang bị vào khung</p>
+          <p className="truncate font-bold text-gold">{group.name}</p>
+        </div>
+        <button type="button" className="btn" onClick={onClose}>
+          Xong
+        </button>
+      </header>
+      <div className="space-y-2 border-b border-white/10 p-3">
+        <input className="input" placeholder="Tìm trang bị…" value={q} onChange={(e) => setQ(e.target.value)} autoFocus />
+        <div className="flex gap-1">
+          {SLOTS.map((s) => (
+            <button
+              key={s}
+              type="button"
+              onClick={() => setSlot(s)}
+              className={`flex-1 rounded px-2 py-1 text-xs font-semibold ${
+                slot === s ? "bg-gold text-[#17130b]" : `bg-white/5 ${s === "all" ? "text-text/80" : SLOT_STYLE[s].text}`
+              }`}
+            >
+              {s === "all" ? "Tất cả" : SLOT_STYLE[s].label}
+            </button>
+          ))}
+        </div>
+      </div>
+      <div className="flex-1 space-y-4 overflow-y-auto p-3">
+        {!items && <p className="text-sm text-muted">Đang tải trang bị…</p>}
+        {tiers.map((list, t) =>
+          list.length ? (
+            <div key={t}>
+              <p className="mb-1.5 text-xs font-bold text-text/50">Bậc {["I", "II", "III", "IV"][t]}</p>
+              <div className="grid grid-cols-5 gap-1.5">
+                {list.map((i) => {
+                  const on = group.items.includes(i.id);
+                  const st = i.slot ? SLOT_STYLE[i.slot] : null;
+                  return (
+                    <button
+                      key={i.id}
+                      type="button"
+                      title={`${i.name}${i.nameAlt ? ` · ${i.nameAlt}` : ""}`}
+                      onClick={() => onToggle(i.id)}
+                      className={`relative grid aspect-square place-items-center rounded-md border ${st?.border ?? "border-line"} ${st?.bg ?? ""} ${
+                        on ? "ring-2 ring-gold" : "opacity-85 hover:opacity-100"
+                      }`}
+                    >
+                      {i.image && <img src={img(i.image, 96)} alt={i.name} loading="lazy" className="h-[70%] w-[70%] object-contain" />}
+                      {on && <span className="absolute right-0.5 top-0 text-xs font-black text-gold">✓</span>}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+          ) : null,
+        )}
+      </div>
+    </aside>
+  );
+}

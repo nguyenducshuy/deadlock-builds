@@ -3,7 +3,7 @@
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
-import { ABILITY_COUNT, MAX_STEPS_PER_ABILITY, type BuildInput, type ItemGroup } from "@/lib/types";
+import { BOARD_COLS, normalizeOrder, type BuildInput, type ItemGroup } from "@/lib/types";
 
 type Result = { ok: true; id: string } | { ok: false; error: string };
 
@@ -13,22 +13,29 @@ function sanitize(input: BuildInput) {
   const title = String(input.title ?? "").trim().slice(0, 120);
   if (!title) throw new Error("Tên build không được để trống.");
 
+  const int = (v: unknown, min: number, max: number, def: number) => {
+    const n = Math.round(Number(v));
+    return Number.isFinite(n) ? Math.min(max, Math.max(min, n)) : def;
+  };
   const item_groups: ItemGroup[] = (Array.isArray(input.item_groups) ? input.item_groups : [])
-    .slice(0, 12)
-    .map((g, i) => ({
-      id: String(g.id || `g${i}`).slice(0, 32),
-      name: String(g.name ?? "").trim().slice(0, 60) || `Nhóm ${i + 1}`,
-      note: String(g.note ?? "").trim().slice(0, 500),
-      items: Array.from(
-        new Set((Array.isArray(g.items) ? g.items : []).map(Number).filter((n) => Number.isInteger(n) && n > 0)),
-      ).slice(0, 40),
-    }));
+    .slice(0, 30)
+    .map((g, i) => {
+      const w = int(g.w, 2, BOARD_COLS, 4);
+      return {
+        id: String(g.id || `g${i}`).slice(0, 32),
+        name: String(g.name ?? "").trim().slice(0, 60) || `Khung ${i + 1}`,
+        note: String(g.note ?? "").trim().slice(0, 500),
+        items: Array.from(
+          new Set((Array.isArray(g.items) ? g.items : []).map(Number).filter((n) => Number.isInteger(n) && n > 0)),
+        ).slice(0, 40),
+        x: int(g.x, 0, BOARD_COLS - w, 0),
+        y: int(g.y, 0, 200, 0),
+        w,
+        h: int(g.h, 2, 40, 4),
+      };
+    });
 
-  const counts = new Array(ABILITY_COUNT).fill(0);
-  const ability_order = (Array.isArray(input.ability_order) ? input.ability_order : [])
-    .map(Number)
-    .filter((s) => Number.isInteger(s) && s >= 0 && s < ABILITY_COUNT && counts[s]++ < MAX_STEPS_PER_ABILITY)
-    .slice(0, ABILITY_COUNT * MAX_STEPS_PER_ABILITY);
+  const ability_order = normalizeOrder(input.ability_order);
 
   return {
     hero_id,
@@ -44,7 +51,7 @@ function sanitize(input: BuildInput) {
 function revalidateBuild(id: string, heroId: number) {
   revalidatePath("/");
   revalidatePath(`/heroes/${heroId}`);
-  revalidatePath(`/builds/${id}`);
+  revalidatePath(`/api/heroes/${heroId}`);
   revalidatePath("/admin");
 }
 

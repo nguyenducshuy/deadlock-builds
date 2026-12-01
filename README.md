@@ -11,17 +11,16 @@ Website chia sẻ build đồ và thứ tự nâng skill cho các tướng **Dea
 
 | Đường dẫn | Nội dung |
 | --- | --- |
-| `/` | Màn **Chọn Tướng** như trong game: lưới tướng, ảnh lớn, kỹ năng, bảng chỉ số; cuộn xuống có build, kỹ năng, trang bị kèm tỉ lệ mua/thắng |
+| `/` | Màn **Chọn Tướng** như trong game: lưới tướng, ảnh lớn, kỹ năng, bảng chỉ số; cuộn xuống có mục **Build** (mỗi build một tab: bảng nâng kỹ năng + các khung trang bị), kỹ năng, trang bị kèm tỉ lệ mua/thắng. Admin đã đăng nhập sửa build ngay tại đây |
 | `/heroes/[id]` | Cùng màn trên, chọn sẵn tướng đó (tạo sẵn khi build) |
-| `/builds/[id]` | Chi tiết build: các nhóm trang bị, thứ tự nâng kỹ năng, hướng dẫn |
 | `/items` | Shop trang bị như trong game, tooltip đầy đủ |
-| `/login`, `/admin` | Đăng nhập và quản lý build (bản nháp / công khai, sửa, xoá) |
-| `/admin/builds/new` | Trình soạn build |
+| `/login`, `/admin` | Đăng nhập và danh sách mọi build (bản nháp / công khai) |
 | `/api/heroes/[id]`, `/api/items` | Dữ liệu JSON cho màn chọn tướng (tạo sẵn, cache) |
 
 - `supabase/schema.sql`: tạo bảng `builds`, `admins` và các policy bảo mật
 - `src/lib/deadlock.ts`: đọc dữ liệu từ deadlock-api · `tooltip.ts`: dựng tooltip · `heroDetail.ts`: bảng chỉ số tướng
 - `src/lib/img.ts`: ảnh qua bộ tối ưu của Vercel (thu nhỏ + AVIF/WebP, cache 31 ngày)
+- `src/components/build/`: mục Build trên màn tướng — `HeroBuilds` (tab + công cụ admin), `SkillPath` (bảng nâng kỹ năng), `ItemBoard` (khung trang bị kéo thả + bảng chọn trang bị)
 - `src/app/admin/actions.ts`: lưu và xoá build (server action)
 - `scripts/build-vi.mjs`: trích bản Việt hoá → `src/data/vi.json`
 
@@ -78,5 +77,6 @@ gh repo create nguyenducshuy/deadlock-builds --public --source . --push
 
 - Trang công khai được cache 5 phút. Khi admin lưu build, các trang liên quan được làm mới ngay.
 - Thứ tự skill lưu dưới dạng mảng số ô skill (0–3). Mỗi ô tối đa 4 lần, theo thứ tự Mở → T1 → T2 → T3.
+- Khung trang bị lưu trong cột `item_groups`: `{id, name, note, items, x, y, w, h}`, vị trí theo lưới 12 cột, mỗi hàng cao 40px. Build cũ chưa có vị trí sẽ tự xếp 3 khung một hàng.
 - Nếu deadlock-api đổi tên miền, đặt biến `DEADLOCK_ASSETS_URL`.
 - Trang fan, không liên kết với Valve.

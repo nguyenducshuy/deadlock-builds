@@ -128,12 +128,20 @@ export type AbilityTooltip = {
   extras: Stat[];
 };
 
+/** Khung trang bị trong build: vị trí/kích thước theo lưới BOARD_COLS cột × hàng cao BOARD_ROW px */
 export type ItemGroup = {
   id: string;
   name: string;
   note?: string;
   items: number[];
+  x: number;
+  y: number;
+  w: number;
+  h: number;
 };
+
+export const BOARD_COLS = 12;
+export const BOARD_ROW = 40;
 
 export type Build = {
   id: string;
@@ -162,7 +170,14 @@ export type BuildInput = {
 /** Mỗi skill: mở khoá + 3 bậc nâng cấp */
 export const MAX_STEPS_PER_ABILITY = 4;
 export const ABILITY_COUNT = 4;
-export const STEP_LABELS = ["Mở", "T1", "T2", "T3"];
+
+/** Bỏ các lượt nâng vượt quá 4 lần / kỹ năng hoặc sai ô (dùng cả ở client và server) */
+export function normalizeOrder(order: unknown): number[] {
+  const counts = new Array(ABILITY_COUNT).fill(0);
+  return (Array.isArray(order) ? order : [])
+    .map(Number)
+    .filter((s) => Number.isInteger(s) && s >= 0 && s < ABILITY_COUNT && counts[s]++ < MAX_STEPS_PER_ABILITY);
+}
 
 // ---------- Màn chọn tướng (trang chủ) ----------
 

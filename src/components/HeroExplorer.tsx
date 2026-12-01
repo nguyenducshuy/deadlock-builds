@@ -4,8 +4,7 @@ import { img } from "@/lib/img";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { HeroPayload, Item } from "@/lib/types";
 import { withUsage } from "@/lib/usage";
-import { AdminLink } from "./AdminLink";
-import { BuildCard } from "./BuildCard";
+import { HeroBuilds } from "./build/HeroBuilds";
 import { Difficulty } from "./Difficulty";
 import { HeroItems } from "./HeroItems";
 import { StatPanel, type PanelId } from "./HeroStatPanels";
@@ -339,20 +338,17 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
 
       {/* ===== Phần cuộn xuống ===== */}
       <div className="grid gap-6">
-        <Section
-          id="hero-builds"
-          title={`Build ${hero.name} (${builds.length})`}
-          action={<AdminLink href={`/admin/builds/new?hero=${hero.id}`}>+ Tạo build cho {hero.name}</AdminLink>}
-        >
-          {builds.length === 0 ? (
-            <p className="text-sm text-muted">Chưa có build nào cho tướng này.</p>
-          ) : (
-            <div className="grid gap-3 md:grid-cols-2">
-              {builds.map((b) => (
-                <BuildCard key={b.id} build={b} hero={hero} />
-              ))}
-            </div>
-          )}
+        <Section id="hero-builds" title={`Build ${hero.name}`}>
+          <div ref={itemsRef}>
+            <HeroBuilds
+              key={hero.id}
+              heroId={hero.id}
+              heroName={hero.name}
+              abilities={d.abilities}
+              published={builds}
+              items={heroItems}
+            />
+          </div>
         </Section>
 
         <Section title="Kỹ năng">
@@ -366,7 +362,7 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
         </Section>
 
         <Section title={`Trang bị với ${hero.name}`}>
-          <div ref={itemsRef}>
+          <div>
             {heroItems ? (
               <HeroItems items={heroItems} heroName={hero.name} />
             ) : (

@@ -18,8 +18,8 @@ export default async function AdminPage() {
     <div>
       <div className="mb-4 flex items-center justify-between">
         <h1 className="font-display text-2xl font-bold uppercase">Tất cả build ({builds.length})</h1>
-        <Link href="/admin/builds/new" className="btn btn-primary">
-          + Tạo build
+        <Link href="/" className="btn btn-primary">
+          + Tạo build (chọn tướng)
         </Link>
       </div>
 
@@ -52,12 +52,7 @@ export default async function AdminPage() {
                   {b.is_published ? "Công khai" : "Bản nháp"}
                 </span>
                 <div className="flex gap-2">
-                  {b.is_published && (
-                    <Link href={`/builds/${b.id}`} className="btn" target="_blank">
-                      Xem
-                    </Link>
-                  )}
-                  <Link href={`/admin/builds/${b.id}`} className="btn">
+                  <Link href={`/heroes/${b.hero_id}#hero-builds`} className="btn">
                     Sửa
                   </Link>
                   <DeleteBuildButton id={b.id} title={b.title} />
