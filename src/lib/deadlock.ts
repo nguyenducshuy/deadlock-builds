@@ -104,6 +104,7 @@ function toHero(r: Raw): Hero | null {
     lore: stripHtml(info.lore ?? str(desc.lore)),
     // Tướng mới chưa có trong bảng: quy 3 mức của API sang 4 mức (3 → Thử thách)
     complexity: DIFFICULTY[name] ?? num(r.complexity),
+    color: /^#[0-9a-f]{6}$/i.test(str(obj(r.colors).style_hex)) ? str(obj(r.colors).style_hex) : null,
     weaponClass: str(heroItems.weapon_primary) || null,
     card: pickImage(images, [
       "icon_hero_card_webp",

@@ -175,7 +175,8 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
   const builds = payload.builds;
 
   return (
-    <div className="space-y-8">
+    // --hero: màu tướng cho vòng tròn kỹ năng (màn chọn tướng, bảng nâng kỹ năng, trang bị phù phép)
+    <div className="space-y-8" style={hero.color ? ({ "--hero": hero.color } as React.CSSProperties) : undefined}>
       {/* ===== Màn chọn tướng ===== */}
       <section className="relative left-1/2 -mt-5 w-screen -translate-x-1/2 overflow-hidden border-b border-white/5 bg-[#0b0d0d] sm:-mt-8">
         {hero.background && (
@@ -273,7 +274,7 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
                 {hero.tags.map((t, i) => (
                   <span
                     key={t}
-                    className={`bg-gradient-to-b from-[#3f9a78] to-[#2b7058] px-3 py-1 font-display text-sm uppercase text-white shadow-lg sm:text-lg ${
+                    className={`hero-tag px-3 py-1 font-display text-sm uppercase text-white shadow-lg sm:text-lg ${
                       i % 2 ? "rotate-2" : "-rotate-1"
                     }`}
                   >
@@ -288,7 +289,7 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
                       tabIndex={0}
                       role="button"
                       aria-label={`Kỹ năng ${i + 1}: ${a.name}`}
-                      className="group grid h-14 w-14 cursor-help place-items-center rounded-full bg-[radial-gradient(circle_at_50%_35%,#3f9a78,#1f5a48)] shadow-[0_6px_18px_-4px_rgba(0,0,0,0.8)] ring-2 ring-[#0b0d0d]/60 transition hover:scale-110 hover:ring-[#7ff0c8] sm:h-[72px] sm:w-[72px]"
+                      className="ability-orb group grid h-14 w-14 cursor-help place-items-center rounded-full shadow-[0_6px_18px_-4px_rgba(0,0,0,0.8)] ring-2 ring-[#0b0d0d]/60 transition hover:scale-110 sm:h-[72px] sm:w-[72px]"
                     >
                       {a.image && <img src={img(a.image, 96)} alt="" className="h-9 w-9 object-contain sm:h-11 sm:w-11" />}
                     </span>

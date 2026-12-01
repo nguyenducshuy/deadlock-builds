@@ -21,6 +21,8 @@ export type Hero = {
   lore: string;
   /** Độ khó 1-3 */
   complexity: number | null;
+  /** Màu chủ đạo của tướng trong game (colors.style_hex), tô vòng tròn kỹ năng */
+  color: string | null;
   /** class_name vũ khí chính */
   weaponClass: string | null;
 };

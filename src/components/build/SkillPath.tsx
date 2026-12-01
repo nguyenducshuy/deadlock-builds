@@ -51,7 +51,7 @@ export function SkillPath({
             const costs = a?.abilityTooltip?.tiers?.map((t) => t.cost) ?? DEFAULT_COST;
             const label = (
               <div className="flex items-center gap-2 whitespace-nowrap pr-2">
-                <span className="relative grid h-8 w-8 shrink-0 place-items-center rounded-full bg-gradient-to-b from-[#3a8c74] to-[#1d4d41]">
+                <span className="relative grid h-8 w-8 shrink-0 place-items-center rounded-full ability-dot">
                   {a?.image && <img src={img(a.image, 64)} alt="" className="h-5 w-5 object-contain" />}
                   <span className="absolute -bottom-1 -right-1 rounded bg-black/80 px-1 text-[10px] font-bold text-white">{slot + 1}</span>
                 </span>

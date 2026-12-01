@@ -32,7 +32,7 @@ export function withLayout(groups: Partial<ItemGroup>[]): ItemGroup[] {
 /** Icon kỹ năng tròn (giống bảng nâng kỹ năng) */
 function AbilityDot({ ability, slot, className = "h-5 w-5" }: { ability?: Item; slot: number; className?: string }) {
   return (
-    <span className={`relative grid shrink-0 place-items-center rounded-full bg-gradient-to-b from-[#3a8c74] to-[#1d4d41] ring-1 ring-black/60 ${className}`}>
+    <span className={`relative grid shrink-0 place-items-center rounded-full ability-dot ring-1 ring-black/60 ${className}`}>
       {ability?.image ? <img src={img(ability.image, 64)} alt="" className="h-[70%] w-[70%] object-contain" /> : <span className="text-[10px] font-bold">{slot + 1}</span>}
     </span>
   );
