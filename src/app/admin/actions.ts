@@ -112,7 +112,7 @@ export async function saveBuild(input: BuildInput): Promise<Result> {
 }
 
 /** Tên lối build đề xuất (Build Gun · …, Gun-AP · …, AP Burst · …) */
-const SUGGESTED_TITLE = /^(Build (Gun|AP|Tank|Melee) · |Gun-AP · |Lối |(Gun|AP|Gun/AP|Melee|Tank)( Burst| Trâu)? · )/;
+const SUGGESTED_TITLE = new RegExp("^(Build (Gun|AP|Tank|Melee) · |Gun-AP · |Lối |(Gun|AP|Gun/AP|Melee|Tank)( Burst| Trâu)? · )");
 
 /**
  * Nhập các lối build đề xuất (src/data/de-xuat-build.json, sinh từ số liệu deadlock-api) dưới dạng bản nháp.
