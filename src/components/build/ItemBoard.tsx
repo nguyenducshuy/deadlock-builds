@@ -87,13 +87,13 @@ export function formatBuyTime(raw: string): { short: string; long: string } {
   const s = raw.trim().replace(/^~\s*/, "").replace(/\s*(phút|ph|p|min|m)\.?$/i, "");
   const t = String.raw`(\d{1,2}(?::\d{2})?)`;
   let m;
-  if ((m = new RegExp(`^${t}\\s*[-–~]\\s*${t}$`).exec(s))) return { short: `~${m[1]}–${m[2]} phút`, long: `Mua trong khoảng phút ${m[1]} đến phút ${m[2]} của trận` };
+  if ((m = new RegExp(`^${t}\\s*[-–~]\\s*${t}$`).exec(s))) return { short: `${m[1]}–${m[2]} phút`, long: `Mua trong khoảng phút ${m[1]} đến phút ${m[2]} của trận` };
   if ((m = new RegExp(`^(?:[-–<≤]|trước)\\s*${t}$`, "i").exec(s))) return { short: `≤${m[1]} phút`, long: `Mua trước phút ${m[1]} của trận` };
   if ((m = new RegExp(`^(?:${t}\\s*\\+|(?:[>≥]|sau)\\s*${t})$`, "i").exec(s))) {
     const v = m[1] ?? m[2];
     return { short: `${v}+ phút`, long: `Mua sau phút ${v} của trận` };
   }
-  if ((m = new RegExp(`^${t}$`).exec(s))) return { short: `~${m[1]} phút`, long: `Mua vào khoảng phút ${m[1]} của trận` };
+  if ((m = new RegExp(`^${t}$`).exec(s))) return { short: `${m[1]} phút`, long: `Mua vào khoảng phút ${m[1]} của trận` };
   return { short: raw.trim(), long: `Thời gian mua: ${raw.trim()}` };
 }
 
@@ -189,7 +189,7 @@ function ItemTile({
   const ability = imbueSlot == null ? undefined : abilities[imbueSlot];
   const tile = (
     <div
-      className={`group/tile relative flex w-[76px] flex-col items-center gap-0.5 rounded-md ${
+      className={`group/tile relative flex w-[76px] shrink-0 snap-start flex-col items-center gap-0.5 rounded-md ${
         dnd?.over ? "shadow-[-5px_0_0_-2px_var(--color-gold)]" : ""
       }`}
       onDragOver={
@@ -270,8 +270,8 @@ function ItemTile({
             <CartIcon />
           </button>
         )}
-        {/* Góc trên phải: có chú thích (admin bấm để sửa) */}
-        {(note || onNote) && (
+        {/* Admin: nút sửa chú thích, chỉ hiện khi rê chuột vào ô */}
+        {onNote && (
           <button
             type="button"
             disabled={!onNote}
@@ -284,11 +284,11 @@ function ItemTile({
             onPointerDown={stop}
             title={note ? "Có chú thích — di chuột để xem" : "Thêm chú thích cho món này"}
             aria-label={note ? `Chú thích: ${note}` : `Thêm chú thích cho ${item.name}`}
-            className={`absolute -right-1.5 -top-1.5 grid h-[18px] w-[18px] place-items-center rounded-full text-[11px] font-black ring-2 ring-black/70 ${
-              note ? "bg-gold text-[#17130b]" : "hidden bg-black/75 text-text/60 hover:text-white group-hover/tile:grid"
-            } ${onNote ? "cursor-pointer" : "cursor-default"}`}
+            className={`absolute -right-1.5 -top-1.5 hidden h-[18px] w-[18px] cursor-pointer place-items-center rounded-full bg-black/80 text-[10px] ring-2 ring-black/70 hover:text-white group-hover/tile:grid ${
+              note ? "text-gold" : "text-text/60"
+            }`}
           >
-            i
+            ✎
           </button>
         )}
       </div>
@@ -318,26 +318,20 @@ function ItemTile({
   return (
     <Hover
       content={
-        imbueBanner || time || sell || note ? (
+        imbueBanner || sell || note ? (
           <div className="w-[460px] max-w-[calc(100vw-16px)]">
             {imbueBanner && <ImbueBanner ability={ability} slot={imbueSlot} heroColor={heroColor} />}
             {note && (
-              <div className="mb-1.5 rounded-lg border border-gold/40 bg-[#1d1a12] px-3 py-2 text-sm leading-snug text-text shadow-lg">
-                <span className="mr-1.5 inline-grid h-4 w-4 place-items-center rounded-full bg-gold text-[10px] font-black text-[#17130b]">i</span>
-                {note}
-              </div>
+              <div className="mb-1.5 rounded-lg border border-gold/35 bg-[#1d1a12] px-3 py-2 text-sm leading-snug whitespace-pre-line text-text shadow-lg [overflow-wrap:anywhere]">{note}</div>
             )}
-            {(time || sell) && (
+            {sell && (
               <div className="mb-1.5 flex flex-wrap items-center gap-x-4 gap-y-1 rounded-lg border border-white/15 bg-[#171b1a] px-3 py-2 text-sm font-semibold shadow-lg">
-                {time && <span className="text-[#8ff5d2]">⏱ {formatBuyTime(time).long}</span>}
-                {sell && (
-                  <span className="flex items-center gap-1.5 text-[#ff8a7a]">
-                    <span className="grid h-5 w-5 place-items-center rounded-full bg-[#d8392b] text-white">
-                      <CartIcon />
-                    </span>
-                    Bán khi hết ô trang bị
+                <span className="flex items-center gap-1.5 text-[#ff8a7a]">
+                  <span className="grid h-5 w-5 place-items-center rounded-full bg-[#d8392b] text-white">
+                    <CartIcon />
                   </span>
-                )}
+                  Bán khi hết ô trang bị
+                </span>
               </div>
             )}
             <ItemTooltipCard item={item} />
@@ -406,6 +400,20 @@ export function arrange(groups: ItemGroup[], fixedId?: string): ItemGroup[] {
   }
   return groups.map((g) => placed.find((p) => p.id === g.id)!);
 }
+
+/** Màu viền trên của khung theo mục đích (khung đề xuất), khung khác viền trung tính */
+const ACCENT: Record<string, string> = {
+  lane: "#78b84a",
+  farm: "#4fb3a0",
+  mid: "#d8b36a",
+  late: "#e3913b",
+  alt: "#b47fe6",
+  antiheal: "#e0604f",
+  spiritres: "#9d8cff",
+  bulletres: "#f0a55a",
+  cleanse: "#7fd1ff",
+};
+const accentOf = (g: ItemGroup) => ACCENT[g.id] ?? "rgb(255 255 255 / 0.12)";
 
 /** base: bảng lúc bắt đầu kéo — mỗi lần chuột di chuyển xếp lại từ đây nên khung bị đẩy sẽ về chỗ cũ khi kéo lui */
 type Drag = { id: string; mode: "move" | "resize"; sx: number; sy: number; g: ItemGroup; base: ItemGroup[]; colW: number };
@@ -525,6 +533,11 @@ export function ItemBoard({
   };
 
   const sel = groups.find((g) => g.id === selected) ?? null;
+  // Người xem: mỗi giá trị y là một hàng lưới, chiều cao tự giãn theo nội dung
+  const rowOf = useMemo(() => {
+    const ys = [...new Set(groups.map((g) => g.y))].sort((a, b) => a - b);
+    return new Map(ys.map((y, i) => [y, i + 1]));
+  }, [groups]);
 
   return (
     <div>
@@ -544,7 +557,11 @@ export function ItemBoard({
 
       <div
         ref={boardRef}
-        className="flex flex-col gap-3 md:relative md:block md:h-[calc(var(--rows)*var(--row))]"
+        className={
+          edit
+            ? "flex flex-col gap-3 md:relative md:block md:h-[calc(var(--rows)*var(--row))]"
+            : "flex flex-col gap-3 md:grid md:grid-cols-12 md:gap-2"
+        }
         style={{ "--rows": rows, "--row": `${BOARD_ROW}px` } as React.CSSProperties}
         onPointerMove={move}
         onPointerUp={end}
@@ -563,10 +580,22 @@ export function ItemBoard({
                   if (dragged.current) dragged.current = false;
                   else if (edit) setSelected(g.id);
                 }}
-                className={`flex flex-col overflow-hidden rounded-lg border bg-[#141716] md:absolute md:left-[calc(var(--x)*100%/12)] md:top-[calc(var(--y)*var(--row))] md:h-[calc(var(--h)*var(--row)-8px)] md:w-[calc(var(--w)*100%/12-8px)] ${
-                  active ? "border-gold shadow-[0_0_0_1px_var(--color-gold)]" : "border-white/10"
-                } ${edit ? "cursor-pointer" : ""}`}
-                style={{ "--x": g.x, "--y": g.y, "--w": g.w, "--h": g.h } as React.CSSProperties}
+                className={`@container flex min-w-0 flex-col overflow-hidden rounded-lg border border-t-2 bg-[#141716] ${
+                  edit
+                    ? "md:absolute md:left-[calc(var(--x)*100%/12)] md:top-[calc(var(--y)*var(--row))] md:h-[calc(var(--h)*var(--row)-8px)] md:w-[calc(var(--w)*100%/12-8px)]"
+                    : "md:[grid-column:var(--col)] md:[grid-row:var(--row-i)]"
+                } ${active ? "border-gold shadow-[0_0_0_1px_var(--color-gold)]" : "border-white/10"} ${edit ? "cursor-pointer" : ""}`}
+                style={
+                  {
+                    "--x": g.x,
+                    "--y": g.y,
+                    "--w": g.w,
+                    "--h": g.h,
+                    "--col": `${g.x + 1} / span ${g.w}`,
+                    "--row-i": rowOf.get(g.y) ?? "auto",
+                    borderTopColor: active ? undefined : accentOf(g),
+                  } as React.CSSProperties
+                }
               >
                 <header
                   onPointerDown={(e) => start(e, g, "move")}
@@ -587,15 +616,15 @@ export function ItemBoard({
                       <span className="flex-1" />
                     </>
                   ) : (
-                    <h4 className="min-w-0 flex-1 truncate text-sm font-bold text-white">{g.name}</h4>
+                    <h4 className="min-w-0 flex-1 text-sm font-bold leading-tight text-white">{g.name}</h4>
                   )}
                   {cost && cost.total > 0 && (
-                    <span className="flex items-center gap-2 text-xs font-bold">
+                    <span className="flex shrink-0 items-center gap-2 whitespace-nowrap text-xs font-bold">
                       <span className="flex items-center gap-1 text-[#8ff5d2]" title="Tiền mua đủ khung này (đã trừ mảnh mua từ trước)">
                         <SoulIcon className="h-3 w-3" />
                         {cost.phase.toLocaleString("vi-VN")}
                       </span>
-                      <span className="text-text/50" title="Tổng tiền tính đến hết khung này">
+                      <span className="hidden text-text/50 @[19rem]:inline" title="Tổng tiền tính đến hết khung này">
                         Σ {cost.total.toLocaleString("vi-VN")}
                       </span>
                     </span>
@@ -616,17 +645,21 @@ export function ItemBoard({
                   )}
                 </header>
                 {edit ? (
-                  <input
+                  <textarea
                     value={g.note ?? ""}
                     onChange={(e) => update(g.id, { note: e.target.value })}
+                    onClick={(e) => e.stopPropagation()}
                     placeholder="Chú thích khung…"
-                    className="border-b border-white/5 bg-transparent px-3 py-1 text-xs text-text/70 outline-none placeholder:text-text/30"
+                    rows={2}
+                    className="field-sizing-content max-h-24 min-h-[2.2rem] resize-none border-b border-white/5 bg-transparent px-3 py-1 text-xs leading-snug [overflow-wrap:anywhere] text-text/70 outline-none placeholder:text-text/30"
                   />
                 ) : (
-                  g.note && <p className="px-3 pt-1.5 text-xs text-text/55">{g.note}</p>
+                  g.note && <p className="whitespace-pre-line px-3 pt-2 text-[12.5px] leading-snug text-text/65 [overflow-wrap:anywhere]">{g.note}</p>
                 )}
                 <div
-                  className={`flex flex-1 flex-wrap content-start gap-2 overflow-auto p-2.5 ${
+                  className={`flex flex-1 content-start gap-2 p-2.5 ${
+                    edit ? "flex-wrap overflow-auto" : "snap-x overflow-x-auto overscroll-x-contain md:flex-wrap md:overflow-visible"
+                  } ${
                     dropAt === `${g.id}:end` ? "bg-gold/10 outline-1 -outline-offset-4 outline-dashed outline-gold/60" : ""
                   }`}
                   onDragOver={

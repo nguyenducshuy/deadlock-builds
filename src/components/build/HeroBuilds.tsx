@@ -225,7 +225,7 @@ export function HeroBuilds({
               {error && <p className="basis-full text-sm text-danger">{error}</p>}
             </div>
           ) : (
-            active.summary && <p className="whitespace-pre-line text-text/80">{active.summary}</p>
+            active.summary && <p className="whitespace-pre-line text-text/80 [overflow-wrap:anywhere]">{active.summary}</p>
           )}
 
           <div>
@@ -249,7 +249,7 @@ export function HeroBuilds({
             />
           </div>
 
-          {active.notes && <p className="whitespace-pre-wrap leading-relaxed text-text/80">{active.notes}</p>}
+          {active.notes && <p className="whitespace-pre-wrap leading-relaxed text-text/80 [overflow-wrap:anywhere]">{active.notes}</p>}
         </div>
       )}
       {!active && isAdmin && <p className="text-sm text-muted">Chưa có build. Bấm “+ Thêm build” để tạo.</p>}

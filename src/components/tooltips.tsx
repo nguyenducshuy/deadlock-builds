@@ -354,11 +354,11 @@ function Usage({ usage }: { usage: ItemUsage }) {
       {usage.winNo && <> · không mua: thắng {usage.winNo}</>}
       {(usage.buy || usage.sold) && (
         <span className="mt-0.5 block text-[14px] not-italic text-[#8ff5d2]/85">
-          {usage.buy && <>Mua trung bình lúc ~{usage.buy}</>}
+          {usage.buy && <>Mua trung bình ở phút {usage.buy}</>}
           {usage.buy && usage.sold && " · "}
           {usage.sold && (
             <>
-              Bán ở {usage.sold} số trận{usage.sell && <> (trung bình lúc ~{usage.sell})</>}, không tính lần ghép lên đồ lớn
+              Bán ở {usage.sold} số trận{usage.sell && <> (trung bình ở phút {usage.sell})</>}, không tính lần ghép lên đồ lớn
             </>
           )}
         </span>

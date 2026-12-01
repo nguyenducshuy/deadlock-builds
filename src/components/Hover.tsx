@@ -49,16 +49,29 @@ export function Hover({
     let x = a.right + m;
     if (x + t.width > vw - m) x = a.left - m - t.width;
     if (x < m) x = Math.min(Math.max(m, a.left + a.width / 2 - t.width / 2), vw - t.width - m);
+    // Tooltip cao hơn màn hình đã bị giới hạn max-height (cuộn bên trong), nên luôn vừa khung nhìn
+    const th = Math.min(t.height, vh - 2 * m);
     let y = a.top;
-    if (y + t.height > vh - m) y = vh - t.height - m;
+    if (y + th > vh - m) y = vh - th - m;
     setPos({ x: Math.max(m, x), y: Math.max(m, y) });
   }, [open, touch]);
 
-  const show = () => setOpen(true);
-  const hide = () => {
+  // Ẩn trễ một chút để kịp rê chuột từ phần tử sang tooltip (cuộn tooltip dài)
+  const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const show = () => {
+    if (timer.current) clearTimeout(timer.current);
+    setOpen(true);
+  };
+  const hideNow = () => {
+    if (timer.current) clearTimeout(timer.current);
     setOpen(false);
     setPos(null);
   };
+  const hide = () => {
+    if (timer.current) clearTimeout(timer.current);
+    timer.current = setTimeout(hideNow, 120);
+  };
+  useEffect(() => () => void (timer.current && clearTimeout(timer.current)), []);
 
   // Máy tính: cuộn trang làm phần tử trôi đi → ẩn. Điện thoại: Esc / nút đóng.
   useEffect(() => {
@@ -68,11 +81,16 @@ export function Hover({
       setPos(null);
     };
     const onKey = (e: KeyboardEvent) => e.key === "Escape" && close();
+    // Cuộn bên trong tooltip thì không đóng
+    const onScroll = (e: Event) => {
+      if (tip.current && e.target instanceof Node && tip.current.contains(e.target)) return;
+      close();
+    };
     window.addEventListener("keydown", onKey);
-    if (!touch) window.addEventListener("scroll", close, { passive: true, capture: true });
+    if (!touch) window.addEventListener("scroll", onScroll, { passive: true, capture: true });
     return () => {
       window.removeEventListener("keydown", onKey);
-      window.removeEventListener("scroll", close, { capture: true });
+      window.removeEventListener("scroll", onScroll, { capture: true });
     };
   }, [open, touch]);
 
@@ -120,7 +138,9 @@ export function Hover({
             <div
               ref={tip}
               role="tooltip"
-              className="pointer-events-none fixed z-50"
+              onMouseEnter={show}
+              onMouseLeave={hide}
+              className="fixed z-50 max-h-[calc(100vh-16px)] max-w-[calc(100vw-16px)] overflow-y-auto overscroll-contain [scrollbar-width:thin]"
               style={{ left: pos?.x ?? -9999, top: pos?.y ?? 0, visibility: pos ? "visible" : "hidden" }}
             >
               {content}
