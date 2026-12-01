@@ -481,7 +481,8 @@ const ACCENT: Record<string, string> = {
   bulletres: "#f0a55a",
   cleanse: "#7fd1ff",
 };
-const accentOf = (g: ItemGroup) => ACCENT[g.id] ?? "rgb(255 255 255 / 0.12)";
+// Khung đề xuất: lane, farm, mid-*, late, late-surv, alt, khắc chế
+const accentOf = (g: ItemGroup) => ACCENT[g.id] ?? ACCENT[g.id.split("-")[0]] ?? "rgb(255 255 255 / 0.12)";
 
 /** base: bảng lúc bắt đầu kéo — mỗi lần chuột di chuyển xếp lại từ đây nên khung bị đẩy sẽ về chỗ cũ khi kéo lui */
 type Drag = { id: string; mode: "move" | "resize"; sx: number; sy: number; g: ItemGroup; base: ItemGroup[]; colW: number };

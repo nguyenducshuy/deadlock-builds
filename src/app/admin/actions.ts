@@ -112,12 +112,12 @@ export async function saveBuild(input: BuildInput): Promise<Result> {
 }
 
 /** Tên lối build đề xuất (Build Gun · …, Gun-AP · …, AP Burst · …) */
-const SUGGESTED_TITLE = /^(Build (Gun|AP|Tank|Melee) · |Gun-AP · |AP (Burst|Trâu) · |Lối )/;
+const SUGGESTED_TITLE = /^(Build (Gun|AP|Tank|Melee) · |Gun-AP · |Lối |(Gun|AP|Gun/AP|Melee|Tank)( Burst| Trâu)? · )/;
 
 /**
  * Nhập các lối build đề xuất (src/data/de-xuat-build.json, sinh từ số liệu deadlock-api) dưới dạng bản nháp.
- * Bản nháp đề xuất cũ CHƯA ai sửa thì được thay bằng bản mới; build đã công khai hoặc đã sửa tay giữ nguyên,
- * tướng còn build như vậy thì bỏ qua (không tạo trùng).
+ * Thêm cả cho tướng đã có build do admin tự làm. Bản nháp đề xuất cũ CHƯA ai sửa thì được thay bằng bản mới;
+ * build đề xuất đã công khai hoặc đã sửa tay giữ nguyên, tướng còn build như vậy thì bỏ qua (không tạo trùng).
  */
 export async function importSuggestedBuilds(): Promise<
   { ok: true; created: number; replaced: number; heroes: number; skipped: string[] } | { ok: false; error: string }
@@ -143,7 +143,12 @@ export async function importSuggestedBuilds(): Promise<
       Math.abs(new Date(r.updated_at as string).getTime() - new Date(r.created_at as string).getTime()) < 5000,
   );
   const staleIds = new Set(stale.map((r) => r.id as string));
-  const has = new Set((existing ?? []).filter((r) => !staleIds.has(r.id as string)).map((r) => r.hero_id as number));
+  // Chỉ bỏ qua tướng còn build ĐỀ XUẤT đã sửa / công khai (tránh trùng); build admin tự làm không tính
+  const has = new Set(
+    (existing ?? [])
+      .filter((r) => !staleIds.has(r.id as string) && SUGGESTED_TITLE.test(String(r.title)))
+      .map((r) => r.hero_id as number),
+  );
   if (stale.length) {
     const { error } = await supabase.from("builds").delete().in("id", [...staleIds]);
     if (error) return { ok: false, error: `Không xoá được bản nháp cũ: ${error.message}` };

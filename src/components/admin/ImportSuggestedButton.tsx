@@ -17,12 +17,12 @@ export function ImportSuggestedButton() {
         className="btn"
         disabled={pending}
         onClick={() => {
-          if (!confirm("Nhập build đề xuất (bản nháp) cho tướng chưa có build, và thay các bản nháp đề xuất cũ chưa ai sửa bằng bản mới?")) return;
+          if (!confirm("Nhập build đề xuất (bản nháp) cho mọi tướng (không đụng build bạn tự làm), và thay các bản nháp đề xuất cũ chưa ai sửa bằng bản mới?")) return;
           startTransition(async () => {
             const res = await importSuggestedBuilds();
             setMsg(
               res.ok
-                ? `Đã tạo ${res.created} build nháp cho ${res.heroes} tướng${res.replaced ? ` (thay ${res.replaced} bản nháp cũ)` : ""}${res.skipped.length ? ` · bỏ qua ${res.skipped.length} tướng đã có build` : ""}.`
+                ? `Đã tạo ${res.created} build nháp cho ${res.heroes} tướng${res.replaced ? ` (thay ${res.replaced} bản nháp cũ)` : ""}${res.skipped.length ? ` · bỏ qua ${res.skipped.length} tướng có build đề xuất đã sửa` : ""}.`
                 : `Lỗi: ${res.error}`,
             );
             router.refresh();
