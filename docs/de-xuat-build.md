@@ -6,7 +6,7 @@ Nguồn: deadlock-api (đến 2026-12-01). Lối build gộp từ các build tro
 
 Thắng chung **48,3%** (hạng 26/44)
 
-### Bom Kép Gánh Team · AP
+### Double Bomb Carry · AP
 
 Max Cú Đấm Bộc Phá trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 85,0% số trận · thắng 48,5%
@@ -30,7 +30,7 @@ Gộp từ build: DOUBLE BOMB CARRY BEBOP - deadlocked.gg; prez54 Bomba.
 Số liệu 30 ngày: 85,0% số trận chơi lối này, thắng 48,5%.
 ```
 
-### Bebop Cầm Súng · Gun
+### Gun Bebop · Gun
 
 Max Cú Đấm Bộc Phá trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 15,0% số trận · thắng 49,5%
@@ -61,19 +61,19 @@ Số liệu 30 ngày: 15,0% số trận chơi lối này, thắng 49,5%.
 
 Thắng chung **49,0%** (hạng 21/44)
 
-### Billy Đấm Và Bắn · Melee
+### Melee Gun Billy · Melee
 
 Max Nện Gậy trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
-59,3% số trận · thắng 49,4%
+66,4% số trận · thắng 49,4%
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Melee Lifesteal, Close Quarters, Spirit Strike, Extra Charge | Mua từ trái sang phải. |
+| Đi lane (0–10′) | Melee Lifesteal, Close Quarters, Rebuttal, Spirit Strike, Extra Charge | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Farm rừng | Monster Rounds | Đẩy lane xong thì vào rừng farm. |
-| Giữa trận: sát thương cận chiến | Stalker, Lifestrike, Bullet Resist Shredder, Spirit Snatch, Melee Charge, Mystic Expansion | Nguồn sát thương chính của lối. |
+| Giữa trận: sát thương cận chiến | Stalker, Lifestrike, Bullet Resist Shredder, Melee Charge, Spirit Snatch | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Battle Vest, Healbane, Extra Health | Đủ trâu để vào giao tranh. |
-| Cuối trận | Greater Expansion, Berserker, Colossus, Phantom Strike, Frenzy | Đủ tiền thì mua theo thứ tự. |
-| Thay thế mạnh | Siphon Bullets, Silencer, Diviner's Kevlar, Cheat Death | Thay thế tốt khi cuối trận. |
+| Cuối trận | Berserker, Phantom Strike, Colossus, Frenzy, Silencer | Đủ tiền thì mua theo thứ tự. |
+| Thay thế mạnh | Greater Expansion, Scourge, Siphon Bullets, Diviner's Kevlar | Thay thế tốt khi cuối trận. |
 | Chống hồi máu | Crippling Headshot | Khi địch hồi máu nhiều. |
 | Kháng phép | Spirit Resilience, Witchmail, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut, Plated Armor, Bullet Resilience | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
@@ -81,12 +81,13 @@ Max Nện Gậy trước. Áp sát đánh cận chiến, đấm lao vào rồi h
 
 ```
 Nâng kỹ năng: max Nện Gậy, rồi Quẩy Tung, rồi Húc Bay, rồi Xích Cả Đám.
-Không nên mua: Cultist Sacrifice, Crushing Fists, Spirit Shielding (thắng thấp hơn món cùng giá).
-Gộp từ build: Billy - Melee Gun Build [58% WR] [tracklock.gg]; ttvcrayon_fps punchy compy donkey.
-Số liệu 30 ngày: 59,3% số trận chơi lối này, thắng 49,4%.
+Hết ô thì bán theo thứ tự: Rebuttal.
+Không nên mua: Cultist Sacrifice, Crushing Fists, Spirit Shielding, Extra Regen (thắng thấp hơn món cùng giá).
+Gộp từ build: Billy - Melee Gun Build [58% WR] [tracklock.gg]; HipsterLion 70% WinRate 1 Shot G.O.A.T.
+Số liệu 30 ngày: 66,4% số trận chơi lối này, thắng 49,4%.
 ```
 
-### Bíp Bíp Một Chấp Mười Hai · AP
+### BeepBeepBilly 1v12 · AP
 
 Max Nện Gậy trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 20,7% số trận · thắng 49,9%
@@ -112,48 +113,73 @@ Gộp từ build: BeepBeepBilly |1v12| 11/30★ Annotations on ALL.
 Số liệu 30 ngày: 20,7% số trận chơi lối này, thắng 49,9%.
 ```
 
-### Một Phát Là Xong · Hỗ trợ
+### Oriental Gun · Gun
 
-Max Húc Bay trước. Đứng sau đồng đội, hồi máu, tạo khiên và cứu người; đồ thiên về giữ cả đội sống.  
-20,0% số trận · thắng 49,3%
+Max Nện Gậy trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
+12,9% số trận · thắng 49,0%
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Close Quarters, Melee Lifesteal, Grit, Sprint Boots, Extra Charge | Mua từ trái sang phải. |
+| Đi lane (0–10′) | Melee Lifesteal, Close Quarters, Stalker, Extended Magazine, Extra Health | Mua từ trái sang phải. |
 | Farm rừng | Monster Rounds | Đẩy lane xong thì vào rừng farm. |
-| Giữa trận: sát thương | Lifestrike, Bullet Resist Shredder, Melee Charge, Slowing Hex | Nguồn sát thương chính của lối. |
-| Giữa trận: trâu & hồi máu | Battle Vest, Enduring Speed, Spirit Resilience | Đủ trâu để vào giao tranh. |
-| Cuối trận | Berserker, Phantom Strike, Frenzy, Siphon Bullets, Silencer | Đủ tiền thì mua theo thứ tự. |
-| Thay thế mạnh | Greater Expansion, Hunter's Aura, Colossus, Scourge | Thay thế tốt khi cuối trận. |
+| Giữa trận: sát thương súng | Spirit Strike, Bullet Resist Shredder, Lifestrike, Slowing Hex, Spirit Snatch, Melee Charge, Mystic Expansion, Slowing Bullets | Nguồn sát thương chính của lối. |
+| Giữa trận: trâu & hồi máu | Battle Vest, Enchanter's Emblem | Đủ trâu để vào giao tranh. |
+| Cuối trận | Weighted Shots, Hunter's Aura, Greater Expansion, Berserker, Cheat Death | Đủ tiền thì mua theo thứ tự. |
+| Thay thế mạnh | Scourge, Colossus, Siphon Bullets | Thay thế tốt khi cuối trận. |
 | Chống hồi máu | Healbane, Crippling Headshot | Khi địch hồi máu nhiều. |
-| Kháng phép | Witchmail, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
+| Kháng phép | Spirit Resilience, Witchmail, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut, Plated Armor, Bullet Resilience | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Debuff Reducer, Unstoppable, Reactive Barrier | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
 
 ```
-Nâng kỹ năng: max Húc Bay, rồi Nện Gậy, rồi Xích Cả Đám, rồi Quẩy Tung.
-Hết ô thì bán theo thứ tự: Monster Rounds.
-Không nên mua: Extra Regen, Healing Rite, Rusted Barrel, Spirit Shielding, Crushing Fists, Cursed Relic, Silence Wave, Decay, Disarming Hex, Cultist Sacrifice, Toxic Bullets, Fleetfoot, Knockdown, Weapon Shielding (thắng thấp hơn món cùng giá).
-Gộp từ build: HipsterLion 70% WinRate 1 Shot G.O.A.T.
-Số liệu 30 ngày: 20,0% số trận chơi lối này, thắng 49,3%.
+Nâng kỹ năng: max Nện Gậy, rồi Húc Bay, rồi Quẩy Tung, rồi Xích Cả Đám.
+Không nên mua: Burst Fire, Crushing Fists, Fleetfoot, Return Fire, Weapon Shielding, Cultist Sacrifice (thắng thấp hơn món cùng giá).
+Gộp từ build: Zizis Billy (NOV 27TH PATCH RUS ORIENTAL GUN).
+Số liệu 30 ngày: 12,9% số trận chơi lối này, thắng 49,0%.
 ```
 
 ## Calico
 
 Thắng chung **48,3%** (hạng 27/44)
 
-### Sát Thủ Phép Mèo Đen · Melee Burst
+### I'm Gonna Burst · Melee
 
-Max Về Với Bóng Tối trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp. Ít đồ trâu, dồn hết vào sát thương.  
+Max Về Với Bóng Tối trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
+69,8% số trận · thắng 48,1%
+
+| Khung | Trang bị | Ghi chú |
+|---|---|---|
+| Đi lane (0–10′) | Melee Lifesteal, Stalker, Spirit Strike, Close Quarters, Sprint Boots | Mua từ trái sang phải. |
+| Giữa trận: sát thương cận chiến | Cold Front, Melee Charge, Hunter's Aura, Spirit Shredder, Extra Spirit, Improved Spirit | Nguồn sát thương chính của lối. |
+| Giữa trận: trâu & hồi máu | Debuff Reducer, Guardian Ward | Đủ trâu để vào giao tranh. |
+| Giữa trận: cơ động | Trophy Collector, Enduring Speed | Chạy map, đuổi và thoát. |
+| Cuối trận: đồ chủ lực | Lifestrike, Crushing Fists, Phantom Strike | Đủ tiền thì mua theo thứ tự. |
+| Cuối trận: sống sót | Spellbreaker, Divine Barrier | Trận kéo dài thì lên để không bị bắt chết. |
+| Thay thế mạnh | Superior Cooldown, Spirit Burn, Ethereal Shift, Diviner's Kevlar | Thay thế tốt khi cuối trận. |
+| Chống hồi máu | Crippling Headshot | Khi địch hồi máu nhiều. |
+| Kháng phép | Witchmail, Indomitable, Counterspell | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
+| Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
+| Giải khống chế | Reactive Barrier, Dispel Magic | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
+
+```
+Nâng kỹ năng: max Về Với Bóng Tối, rồi Bom U Ám, rồi Kỹ năng 3, rồi Nhảy Chém.
+Không nên mua: Spirit Snatch, Arctic Blast, Boundless Spirit, Silence Wave, Healbane, Metal Skin, Plated Armor (thắng thấp hơn món cùng giá).
+Gộp từ build: I'm gonna burst; Calico - Melee Spirit [60% WR] [tracklock.gg].
+Số liệu 30 ngày: 69,8% số trận chơi lối này, thắng 48,1%.
+```
+
+### Spirit Assassin · AP
+
+Max Về Với Bóng Tối trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 30,2% số trận · thắng 49,0%
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Melee Lifesteal, Stalker, Spirit Strike, Sprint Boots, Close Quarters | Mua từ trái sang phải. |
-| Giữa trận: sát thương cận chiến | Cold Front, Hunter's Aura, Bullet Resist Shredder, Torment Pulse, Melee Charge | Nguồn sát thương chính của lối. |
+| Đi lane (0–10′) | Melee Lifesteal, Stalker, Spirit Strike, Sprint Boots, Extra Spirit | Mua từ trái sang phải. |
+| Giữa trận: sát thương chiêu | Cold Front, Hunter's Aura, Bullet Resist Shredder, Torment Pulse, Mystic Vulnerability | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Dispel Magic, Reactive Barrier | Đủ trâu để vào giao tranh. |
 | Giữa trận: cơ động | Trophy Collector, Enduring Speed | Chạy map, đuổi và thoát. |
-| Cuối trận: đồ chủ lực | Scourge, Crushing Fists, Spirit Burn | Đủ tiền thì mua theo thứ tự. |
+| Cuối trận: đồ chủ lực | Scourge, Spirit Burn, Escalating Exposure | Đủ tiền thì mua theo thứ tự. |
 | Cuối trận: sống sót | Indomitable, Ethereal Shift | Trận kéo dài thì lên để không bị bắt chết. |
 | Thay thế mạnh | Superior Cooldown, Spellbreaker, Crippling Headshot, Colossus | Thay thế tốt khi cuối trận. |
 | Kháng phép | Witchmail, Counterspell, Spirit Resilience | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -167,35 +193,11 @@ Gộp từ build: I love cat[girl]s! Skelly's Spirit Assassin Build; Maldox Cali
 Số liệu 30 ngày: 30,2% số trận chơi lối này, thắng 49,0%.
 ```
 
-### Bùng Nổ Cận Chiến · Melee Trâu
-
-Max Về Với Bóng Tối trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp. Thêm máu và kháng để sống lâu khi bị lao vào.  
-69,8% số trận · thắng 48,1%
-
-| Khung | Trang bị | Ghi chú |
-|---|---|---|
-| Đi lane (0–10′) | Melee Lifesteal, Stalker, Spirit Strike, Close Quarters, Sprint Boots | Mua từ trái sang phải. |
-| Giữa trận: sát thương cận chiến | Cold Front, Melee Charge, Hunter's Aura, Spirit Shredder, Extra Spirit, Improved Spirit, Compress Cooldown | Nguồn sát thương chính của lối. |
-| Giữa trận: trâu & hồi máu | Reactive Barrier, Debuff Reducer, Guardian Ward | Đủ trâu để vào giao tranh. |
-| Giữa trận: cơ động | Trophy Collector, Enduring Speed | Chạy map, đuổi và thoát. |
-| Cuối trận | Superior Cooldown, Indomitable, Juggernaut, Spellbreaker, Divine Barrier | Đủ tiền thì mua theo thứ tự. |
-| Thay thế mạnh | Spirit Burn, Ethereal Shift, Witchmail, Diviner's Kevlar | Thay thế tốt khi cuối trận. |
-| Chống hồi máu | Crippling Headshot | Khi địch hồi máu nhiều. |
-| Kháng phép | Counterspell, Spirit Resilience | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
-| Giải khống chế | Dispel Magic | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-
-```
-Nâng kỹ năng: max Về Với Bóng Tối, rồi Bom U Ám, rồi Kỹ năng 3, rồi Nhảy Chém.
-Không nên mua: Spirit Snatch, Arctic Blast, Boundless Spirit, Silence Wave, Healbane, Metal Skin, Plated Armor (thắng thấp hơn món cùng giá).
-Gộp từ build: I'm gonna burst; Calico - Melee Spirit [60% WR] [tracklock.gg].
-Số liệu 30 ngày: 69,8% số trận chơi lối này, thắng 48,1%.
-```
-
 ## Deadman Danny
 
 Thắng chung **53,0%** (hạng 10/44)
 
-### Lao Bom Từ Trên Trời · Gun/AP
+### Divebomb Them · Gun/AP
 
 Max Ba Lô Phản Lực trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 38,4% số trận · thắng 55,1%
@@ -217,7 +219,7 @@ Gộp từ build: Divebomb Their A..! [Lockbuilds.com]; SN|P3R : Hold My Beer ( 
 Số liệu 30 ngày: 38,4% số trận chơi lối này, thắng 55,1%.
 ```
 
-### Bom Phép Đang Rơi · AP
+### Incoming! Spirit Nuke · AP
 
 Max Ba Lô Phản Lực trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 35,3% số trận · thắng 57,1%
@@ -241,7 +243,7 @@ Gộp từ build: Incoming! | Yeski Spirit Nuke! (ANNOTATED).
 Số liệu 30 ngày: 35,3% số trận chơi lối này, thắng 57,1%.
 ```
 
-### Phi Công Thả Bom · Gun
+### Dive Bomber · Gun
 
 Max Ba Lô Phản Lực trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 26,3% số trận · thắng 53,1%
@@ -269,7 +271,7 @@ Số liệu 30 ngày: 26,3% số trận chơi lối này, thắng 53,1%.
 
 Thắng chung **46,0%** (hạng 36/44)
 
-### Mở Cửa Hết Cỡ · AP
+### Door Maxing · AP
 
 Max Cửa Đa Không Gian trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 83,8% số trận · thắng 46,6%
@@ -296,7 +298,7 @@ Gộp từ build: Joechuck's DOOR MAXING: Worst patch Ever Edition; DOORMAN BELL
 Số liệu 30 ngày: 83,8% số trận chơi lối này, thắng 46,6%.
 ```
 
-### Chuông Gọi Vô Hạn · Gun/AP
+### Bell Bomber · Gun/AP
 
 Max Chuông Gọi trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 16,2% số trận · thắng 47,8%
@@ -326,7 +328,7 @@ Số liệu 30 ngày: 16,2% số trận chơi lối này, thắng 47,8%.
 
 Thắng chung **51,4%** (hạng 16/44)
 
-### Gã Khổng Lồ Gầm Gừ · Gun
+### Da Biggest Wagh · Gun
 
 Max Xung Động Năng trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 44,1% số trận · thắng 53,0%
@@ -351,7 +353,7 @@ Gộp từ build: DA BIGGEST WAGH; BIG BELLY DYNAMO DADDY STEPS ON HIS STUDENTS.
 Số liệu 30 ngày: 44,1% số trận chơi lối này, thắng 53,0%.
 ```
 
-### Cú Dậm Cuối Cùng · AP
+### Last Stomp · AP
 
 Max Xung Động Năng trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 41,4% số trận · thắng 51,9%
@@ -375,7 +377,7 @@ Gộp từ build: Dynamo - Spirit Build [58% WR] [tracklock.gg]; Venta Last Stom
 Số liệu 30 ngày: 41,4% số trận chơi lối này, thắng 51,9%.
 ```
 
-### To Nhất, Lớn Nhất · Gun/AP
+### The Biggest, The Largest · Gun/AP
 
 Max Hào Quang Hồi Phục trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 14,5% số trận · thắng 52,1%
@@ -403,7 +405,7 @@ Số liệu 30 ngày: 14,5% số trận chơi lối này, thắng 52,1%.
 
 Thắng chung **48,1%** (hạng 28/44)
 
-### Talon Phép Xanh · AP Burst
+### Green Talon · AP Burst
 
 Max Cú Săn Người trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục. Ít đồ trâu, dồn hết vào sát thương.  
 43,6% số trận · thắng 49,4%
@@ -428,7 +430,7 @@ Gộp từ build: MikaelS Greentalon [Lockbuilds.com]; salty's spirit talon 11/3
 Số liệu 30 ngày: 43,6% số trận chơi lối này, thắng 49,4%.
 ```
 
-### Phát Bắn Thần Thánh · AP Trâu
+### Spirit Godshot · AP Trâu
 
 Max Phát Bắn Tích Tụ trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục. Thêm máu và kháng để sống lâu khi bị lao vào.  
 56,4% số trận · thắng 48,6%
@@ -459,7 +461,7 @@ Số liệu 30 ngày: 56,4% số trận chơi lối này, thắng 48,6%.
 
 Thắng chung **48,7%** (hạng 22/44)
 
-### Holliday Tay Súng Mới · Gun
+### Luentii Gun · Gun
 
 Max Thùng Thuốc Súng trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 66,2% số trận · thắng 49,5%
@@ -480,7 +482,7 @@ Gộp từ build: Luentii Gun Holliday ( NEW PATCH ); dato's holliday gun build 
 Số liệu 30 ngày: 66,2% số trận chơi lối này, thắng 49,5%.
 ```
 
-### Holliday Thuốc Nổ Phép · AP
+### Powder Keg Spirit · AP
 
 Max Thùng Thuốc Súng trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 33,8% số trận · thắng 47,7%
@@ -510,7 +512,7 @@ Số liệu 30 ngày: 33,8% số trận chơi lối này, thắng 47,7%.
 
 Thắng chung **51,5%** (hạng 13/44)
 
-### Hỗ Trợ Biết Giết · Hỗ trợ
+### The Support That Kills · Hỗ trợ
 
 Max Tiếp Viện Không Quân trước. Đứng sau đồng đội, hồi máu, tạo khiên và cứu người; đồ thiên về giữ cả đội sống.  
 41,0% số trận · thắng 51,0%
@@ -519,8 +521,10 @@ Max Tiếp Viện Không Quân trước. Đứng sau đồng đội, hồi máu,
 |---|---|---|
 | Đi lane (0–10′) | Extended Magazine, Titanic Magazine, Extra Regen, Healing Rite, Mystic Expansion | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Farm rừng | Monster Rounds | Đẩy lane xong thì vào rừng farm. |
-| Giữa trận: sát thương | Tesla Bullets, Bullet Resist Shredder, Mystic Slow, Slowing Hex | Nguồn sát thương chính của lối. |
-| Giữa trận: trâu & hồi máu | Healing Booster, Healing Nova, Healbane, Guardian Ward | Đủ trâu để vào giao tranh. |
+| Giữa trận: sức mạnh chiêu | Tesla Bullets, Bullet Resist Shredder | Nguồn sát thương chính của lối. |
+| Giữa trận: hồi máu & bảo vệ đồng đội | Healing Nova, Guardian Ward | Giữ đồng đội sống trong giao tranh. |
+| Giữa trận: khống chế | Mystic Slow, Slowing Hex | Làm chậm, hất ngã, câm lặng để giữ mục tiêu cho đồng đội. |
+| Giữa trận: trâu & hồi máu | Healing Booster, Healbane | Đủ trâu để vào giao tranh. |
 | Cuối trận | Rescue Beam, Healing Tempo, Divine Barrier, Scourge, Diviner's Kevlar | Đủ tiền thì mua theo thứ tự. |
 | Thay thế mạnh | Superior Duration, Crippling Headshot, Silencer, Spirit Burn | Thay thế tốt khi cuối trận. |
 | Chống hồi máu | Toxic Bullets, Inhibitor, Decay | Khi địch hồi máu nhiều. |
@@ -536,7 +540,7 @@ Gộp từ build: IVY THE SUPPORT THAT KILLS - deadlocked.gg; Piggy`s Support Iv
 Số liệu 30 ngày: 41,0% số trận chơi lối này, thắng 51,0%.
 ```
 
-### Ivy Cầm Súng · Gun
+### Highdocker's Gun Ivy · Gun
 
 Max Liên Kết Dây Leo trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 39,9% số trận · thắng 52,5%
@@ -563,7 +567,7 @@ Gộp từ build: Highdocker's Gun Ivy Build; Ivy - Gun Build [51% WR] [trackloc
 Số liệu 30 ngày: 39,9% số trận chơi lối này, thắng 52,5%.
 ```
 
-### Ivy Lai Tạp · Gun/AP
+### Chudzu Dealer · Gun/AP
 
 Max Liên Kết Dây Leo trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 19,2% số trận · thắng 53,9%
@@ -572,7 +576,8 @@ Max Liên Kết Dây Leo trước. Vừa bắn vừa dùng chiêu, đồ chia đ
 |---|---|---|
 | Đi lane (0–10′) | Extended Magazine, Titanic Magazine, Extra Spirit, Extra Charge, Mystic Expansion | Mua từ trái sang phải. |
 | Farm rừng | Monster Rounds | Đẩy lane xong thì vào rừng farm. |
-| Giữa trận: sát thương | Tesla Bullets, Active Reload, Slowing Hex, Mystic Vulnerability, Mystic Slow, Enchanter's Emblem, Improved Spirit, Duration Extender, Weakening Headshot | Nguồn sát thương chính của lối. |
+| Giữa trận: sát thương | Tesla Bullets, Active Reload, Mystic Vulnerability, Enchanter's Emblem, Improved Spirit, Duration Extender, Weakening Headshot | Nguồn sát thương chính của lối. |
+| Giữa trận: khống chế | Slowing Hex, Mystic Slow | Làm chậm, hất ngã, câm lặng để giữ mục tiêu cho đồng đội. |
 | Cuối trận | Superior Duration, Crippling Headshot, Silencer, Diviner's Kevlar, Spellslinger | Đủ tiền thì mua theo thứ tự. |
 | Thay thế mạnh | Superior Cooldown, Echo Shard, Spirit Burn | Thay thế tốt khi cuối trận. |
 | Chống hồi máu | Healbane, Toxic Bullets, Inhibitor | Khi địch hồi máu nhiều. |
@@ -592,7 +597,7 @@ Số liệu 30 ngày: 19,2% số trận chơi lối này, thắng 53,9%.
 
 Thắng chung **55,3%** (hạng 5/44)
 
-### Tia Băng Và Mái Vòm · AP
+### Beam and Dome · AP
 
 Max Lựu Đạn Băng trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 89,0% số trận · thắng 56,1%
@@ -617,22 +622,21 @@ Gộp từ build: KELVIN BEAM AND DOME [63% WR] [deadlocklabs.gg]; THE CARRY MAC
 Số liệu 30 ngày: 89,0% số trận chơi lối này, thắng 56,1%.
 ```
 
-### Phù Thủy Khỉ Nhảy · Gun/AP
+### Leaping Wizape · Melee
 
-Max Lựu Đạn Băng trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
+Max Lựu Đạn Băng trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
 11,0% số trận · thắng 57,1%
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Charge, Extra Spirit, Battle Vest, Extra Stamina, Sprint Boots, Mystic Burst, Mystic Expansion | Mua từ trái sang phải. |
-| Giữa trận: sát thương | Improved Spirit, Mystic Vulnerability | Nguồn sát thương chính của lối. |
-| Giữa trận: hồi chiêu & tầm chiêu | Rapid Recharge, Compress Cooldown, Duration Extender | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
-| Giữa trận: trâu & hồi máu | Enchanter's Emblem, Bullet Lifesteal | Đủ trâu để vào giao tranh. |
+| Đi lane (0–10′) | Extra Charge, Extra Spirit, Battle Vest, Extra Stamina, Sprint Boots | Mua từ trái sang phải. |
+| Giữa trận: sát thương cận chiến | Improved Spirit, Mystic Vulnerability | Nguồn sát thương chính của lối. |
+| Giữa trận: hồi chiêu & tầm chiêu | Superior Cooldown, Duration Extender | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: trâu & hồi máu | Enchanter's Emblem, Healbane, Healing Booster, Bullet Lifesteal | Đủ trâu để vào giao tranh. |
 | Giữa trận: cơ động | Kinetic Dash, Enduring Speed | Chạy map, đuổi và thoát. |
-| Cuối trận: đồ chủ lực | Superior Duration, Frenzy, Mystic Reverb | Đủ tiền thì mua theo thứ tự. |
+| Cuối trận: đồ chủ lực | Superior Duration, Frenzy, Transcendent Cooldown | Đủ tiền thì mua theo thứ tự. |
 | Cuối trận: sống sót | Majestic Leap, Vampiric Burst | Trận kéo dài thì lên để không bị bắt chết. |
-| Thay thế mạnh | Spirit Burn, Witchmail, Indomitable, Infuser | Thay thế tốt khi cuối trận. |
-| Chống hồi máu | Healbane | Khi địch hồi máu nhiều. |
+| Thay thế mạnh | Mystic Reverb, Spirit Burn, Witchmail, Indomitable | Thay thế tốt khi cuối trận. |
 | Kháng phép | Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
@@ -648,72 +652,71 @@ Số liệu 30 ngày: 11,0% số trận chơi lối này, thắng 57,1%.
 
 Thắng chung **51,5%** (hạng 12/44)
 
-### Dậm Đất Phép E6 · AP
+### Big Damage Chad Lash · AP Burst
 
-Max Đạp Xuống Đất trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
-83,0% số trận · thắng 51,8%
+Max Đạp Xuống Đất trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục. Ít đồ trâu, dồn hết vào sát thương.  
+37,4% số trận · thắng 51,0%
+
+| Khung | Trang bị | Ghi chú |
+|---|---|---|
+| Đi lane (0–10′) | Headshot Booster, Mystic Burst, Extra Spirit, Extra Charge, Mystic Expansion, Extra Stamina | Mua từ trái sang phải. |
+| Giữa trận: sát thương chiêu | Cold Front, Improved Spirit, Mystic Shot, Stamina Mastery, Headhunter, Tankbuster | Nguồn sát thương chính của lối. |
+| Giữa trận: hồi chiêu & tầm chiêu | Quicksilver Reload, Compress Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Cuối trận | Superior Cooldown, Spirit Burn, Magic Carpet, Mystic Reverb, Silencer | Đủ tiền thì mua theo thứ tự. |
+| Thay thế mạnh | Sharpshooter, Crippling Headshot, Divine Barrier, Diviner's Kevlar | Thay thế tốt khi cuối trận. |
+| Chống hồi máu | Healbane | Khi địch hồi máu nhiều. |
+| Kháng phép | Indomitable, Spellbreaker, Counterspell | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
+| Giải khống chế | Debuff Reducer, Unstoppable, Reactive Barrier | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
+
+```
+Nâng kỹ năng: max Đạp Xuống Đất, rồi Cú Quật Tử Thần, rồi Quất Roi, rồi Móc Kéo.
+Không nên mua: Monster Rounds, Restorative Shot, Boundless Spirit, Weapon Shielding, Spirit Shielding, Bullet Resilience, Refresher, Transcendent Cooldown, Rebuttal, Rusted Barrel, Slowing Hex, Cursed Relic, Metal Skin (thắng thấp hơn món cùng giá).
+Gộp từ build: Big damage absolute chad lash, bebop sucks; Deathy's FULL SPIRIT LASH IS BACK.
+Số liệu 30 ngày: 37,4% số trận chơi lối này, thắng 51,0%.
+```
+
+### E6 Spirit Slam · AP Trâu
+
+Max Đạp Xuống Đất trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục. Thêm máu và kháng để sống lâu khi bị lao vào.  
+62,6% số trận · thắng 52,1%
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
 | Đi lane (0–10′) | Mystic Burst, Extra Spirit, Quicksilver Reload, Extra Charge, Extra Stamina, Mystic Expansion | Mua từ trái sang phải. |
-| Giữa trận: sát thương chiêu | Improved Spirit, Cold Front, Tankbuster | Nguồn sát thương chính của lối. |
-| Giữa trận: hồi chiêu & tầm chiêu | Compress Cooldown, Greater Expansion | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
-| Giữa trận: trâu & hồi máu | Enchanter's Emblem, Stamina Mastery, Debuff Reducer | Đủ trâu để vào giao tranh. |
-| Cuối trận: đồ chủ lực | Mystic Reverb, Spirit Burn, Silencer | Đủ tiền thì mua theo thứ tự. |
-| Cuối trận: sống sót | Magic Carpet, Unstoppable | Trận kéo dài thì lên để không bị bắt chết. |
-| Thay thế mạnh | Sharpshooter, Indomitable, Crippling Headshot, Divine Barrier | Thay thế tốt khi cuối trận. |
-| Chống hồi máu | Healbane | Khi địch hồi máu nhiều. |
+| Giữa trận: sát thương chiêu | Improved Spirit, Tankbuster, Greater Expansion | Nguồn sát thương chính của lối. |
+| Giữa trận: trâu & hồi máu | Healbane, Enchanter's Emblem, Stamina Mastery, Restorative Locket, Reactive Barrier, Debuff Reducer | Đủ trâu để vào giao tranh. |
+| Cuối trận: đồ chủ lực | Mystic Reverb, Spirit Burn | Đủ tiền thì mua theo thứ tự. |
+| Cuối trận: sống sót | Magic Carpet, Unstoppable, Indomitable | Trận kéo dài thì lên để không bị bắt chết. |
+| Thay thế mạnh | Divine Barrier | Thay thế tốt khi cuối trận. |
+| Chống hồi máu | Crippling Headshot | Khi địch hồi máu nhiều. |
 | Kháng phép | Spellbreaker, Counterspell, Spirit Resilience | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
-| Giải khống chế | Reactive Barrier, Dispel Magic | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
+| Giải khống chế | Dispel Magic | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
 
 ```
 Nâng kỹ năng: max Đạp Xuống Đất, rồi Quất Roi, rồi Cú Quật Tử Thần, rồi Móc Kéo.
-Không nên mua: Boundless Spirit, Refresher, Bullet Resilience, Plated Armor, Spirit Shielding, Transcendent Cooldown (thắng thấp hơn món cùng giá).
-Gộp từ build: AShires' E6 Spirit Slam Lash; Big damage absolute chad lash, bebop sucks.
-Số liệu 30 ngày: 83,0% số trận chơi lối này, thắng 51,8%.
-```
-
-### Lash Phép Trở Lại · Kích hoạt
-
-Max Quất Roi trước. Dựa vào nhiều món kích hoạt (khống chế, dịch chuyển, khiên) để tạo pha xử lý.  
-17,0% số trận · thắng 51,2%
-
-| Khung | Trang bị | Ghi chú |
-|---|---|---|
-| Đi lane (0–10′) | Headshot Booster, Extra Spirit, Mystic Burst, Extra Charge, Mystic Expansion, Extra Stamina | Mua từ trái sang phải. |
-| Giữa trận: sát thương | Quicksilver Reload, Mystic Shot, Improved Spirit, Headhunter, Tankbuster | Nguồn sát thương chính của lối. |
-| Giữa trận: trâu & hồi máu | Healbane, Stamina Mastery, Guardian Ward | Đủ trâu để vào giao tranh. |
-| Cuối trận | Majestic Leap, Warp Stone, Mystic Reverb, Divine Barrier, Diviner's Kevlar | Đủ tiền thì mua theo thứ tự. |
-| Thay thế mạnh | Spirit Burn, Magic Carpet, Indomitable | Thay thế tốt khi cuối trận. |
-| Chống hồi máu | Crippling Headshot | Khi địch hồi máu nhiều. |
-| Kháng phép | Spellbreaker, Counterspell, Spirit Resilience | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
-| Giải khống chế | Debuff Reducer, Unstoppable, Reactive Barrier | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-
-```
-Nâng kỹ năng: max Quất Roi, rồi Đạp Xuống Đất, rồi Cú Quật Tử Thần, rồi Móc Kéo.
-Không nên mua: Rebuttal, Rusted Barrel, Slowing Hex, Boundless Spirit, Cursed Relic, Transcendent Cooldown, Metal Skin (thắng thấp hơn món cùng giá).
-Gộp từ build: Deathy's FULL SPIRIT LASH IS BACK.
-Số liệu 30 ngày: 17,0% số trận chơi lối này, thắng 51,2%.
+Không nên mua: Boundless Spirit, Refresher, Bullet Resilience, Plated Armor, Metal Skin, Transcendent Cooldown (thắng thấp hơn món cùng giá).
+Gộp từ build: AShires' E6 Spirit Slam Lash; Lash - Spirit Build [52% WR] [tracklock.gg].
+Số liệu 30 ngày: 62,6% số trận chơi lối này, thắng 52,1%.
 ```
 
 ## McGinnis
 
 Thắng chung **50,4%** (hạng 18/44)
 
-### Xưởng Sản Xuất Trụ Súng · AP
+### Turret Factory · AP
 
 Max Dựng Tường Tâm Linh trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
-60,4% số trận · thắng 52,4%
+72,7% số trận · thắng 52,8%
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Charge, Mystic Regeneration, Extra Stamina, Mystic Expansion, Extra Spirit | Mua từ trái sang phải. |
+| Đi lane (0–10′) | Extra Charge, Mystic Regeneration, Extra Stamina, Extra Spirit, Mystic Expansion | Mua từ trái sang phải. |
 | Farm rừng | Monster Rounds | Đẩy lane xong thì vào rừng farm. |
-| Giữa trận: sát thương chiêu | Mystic Vulnerability, Suppressor, Mystic Slow | Nguồn sát thương chính của lối. |
-| Giữa trận: hồi chiêu & tầm chiêu | Compress Cooldown, Superior Cooldown, Greater Expansion, Duration Extender | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: khống chế | Suppressor, Mystic Slow | Làm chậm, hất ngã, câm lặng để giữ mục tiêu cho đồng đội. |
+| Giữa trận: hồi chiêu & tầm chiêu | Compress Cooldown, Mystic Vulnerability, Superior Cooldown, Duration Extender | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: trâu & hồi máu | Enchanter's Emblem, Healbane | Đủ trâu để vào giao tranh. |
-| Cuối trận | Superior Duration, Escalating Exposure, Spirit Burn, Lightning Scroll, Refresher | Đủ tiền thì mua theo thứ tự. |
-| Thay thế mạnh | Indomitable, Unstoppable | Thay thế tốt khi cuối trận. |
+| Cuối trận | Greater Expansion, Escalating Exposure, Superior Duration, Spirit Burn, Lightning Scroll | Đủ tiền thì mua theo thứ tự. |
+| Thay thế mạnh | Indomitable, Unstoppable, Refresher | Thay thế tốt khi cuối trận. |
 | Chống hồi máu | Crippling Headshot | Khi địch hồi máu nhiều. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Debuff Reducer, Reactive Barrier | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
@@ -721,12 +724,12 @@ Max Dựng Tường Tâm Linh trước. Dồn sát thương bằng chiêu, lên 
 ```
 Nâng kỹ năng: max Dựng Tường Tâm Linh, rồi Trụ Y Tế, rồi Trụ Súng Tí Hon, rồi Loạt Pháo Oanh Tạc.
 Hết ô thì bán theo thứ tự: Monster Rounds.
-Không nên mua: Spirit Shielding, Spirit Resilience, Dispel Magic (thắng thấp hơn món cùng giá).
+Không nên mua: Spirit Resilience, Dispel Magic (thắng thấp hơn món cùng giá).
 Gộp từ build: MCGINNIS TURRET FACTORY [59% WR] [deadlocklabs.gg]; TURRETCEPTION GINNIS [Lockbuilds.com].
-Số liệu 30 ngày: 60,4% số trận chơi lối này, thắng 52,4%.
+Số liệu 30 ngày: 72,7% số trận chơi lối này, thắng 52,8%.
 ```
 
-### Tường Trụ Và Hào Quang · Gun
+### Turret Wall + Heroic Aura · Gun
 
 Max Dựng Tường Tâm Linh trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 14,0% số trận · thắng 54,1%
@@ -752,7 +755,7 @@ Gộp từ build: Elendilli - Turret Wall + Heroic Aura Enjoyer (V2).
 Số liệu 30 ngày: 14,0% số trận chơi lối này, thắng 54,1%.
 ```
 
-### Dồn Hết Vào Trụ · Gun/AP
+### Heavy Turret Focus · Gun/AP
 
 Max Trụ Súng Tí Hon trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 13,2% số trận · thắng 50,5%
@@ -761,7 +764,8 @@ Max Trụ Súng Tí Hon trước. Vừa bắn vừa dùng chiêu, đồ chia đ�
 |---|---|---|
 | Đi lane (0–10′) | Extra Charge, Intensifying Magazine, Sprint Boots, Mystic Expansion, Extra Spirit | Mua từ trái sang phải. |
 | Farm rừng | Monster Rounds | Đẩy lane xong thì vào rừng farm. |
-| Giữa trận: sát thương | Heroic Aura, Suppressor, Mystic Vulnerability, Mystic Slow | Nguồn sát thương chính của lối. |
+| Giữa trận: sát thương | Heroic Aura, Mystic Vulnerability | Nguồn sát thương chính của lối. |
+| Giữa trận: khống chế | Suppressor, Mystic Slow | Làm chậm, hất ngã, câm lặng để giữ mục tiêu cho đồng đội. |
 | Giữa trận: hồi chiêu & tầm chiêu | Rapid Recharge, Compress Cooldown, Greater Expansion | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: trâu & hồi máu | Enchanter's Emblem, Reactive Barrier | Đủ trâu để vào giao tranh. |
 | Cuối trận | Superior Cooldown, Echo Shard, Lightning Scroll, Spirit Burn, Indomitable | Đủ tiền thì mua theo thứ tự. |
@@ -782,7 +786,7 @@ Số liệu 30 ngày: 13,2% số trận chơi lối này, thắng 50,5%.
 
 Thắng chung **44,8%** (hạng 42/44)
 
-### Cắn Và Thiêu · AP Burst
+### Bite and Burn · AP Burst
 
 Max Dù Khai Huyền Kết Liễu trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục. Ít đồ trâu, dồn hết vào sát thương.  
 45,6% số trận · thắng 45,0%
@@ -806,7 +810,7 @@ Gộp từ build: MINA BITE AND BURN [55% WR] [deadlocklabs.gg]; cosmetical.
 Số liệu 30 ngày: 45,6% số trận chơi lối này, thắng 45,0%.
 ```
 
-### Sát Thủ Phép · AP Trâu
+### Spirit Assassin Mina · AP Trâu
 
 Max Dù Khai Huyền Kết Liễu trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục. Thêm máu và kháng để sống lâu khi bị lao vào.  
 54,4% số trận · thắng 45,2%
@@ -833,7 +837,7 @@ Số liệu 30 ngày: 54,4% số trận chơi lối này, thắng 45,2%.
 
 Thắng chung **43,5%** (hạng 44/44)
 
-### Cơn Tàn Phá Của Thần Đèn · Gun/AP
+### Djinn's Devastation · Gun/AP
 
 Max Dấu Ấn Thần Đèn trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 47,4% số trận · thắng 43,4%
@@ -860,7 +864,7 @@ Gộp từ build: SN|P3R: Djinn’s Devastation v2; THE DJINN CARRY [NEW PATCH] 
 Số liệu 30 ngày: 47,4% số trận chơi lối này, thắng 43,4%.
 ```
 
-### Súng Và Lời Nguyền · Gun
+### Gun and Curse · Gun
 
 Max Dấu Ấn Thần Đèn trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 27,4% số trận · thắng 46,2%
@@ -887,7 +891,7 @@ Gộp từ build: GUN/CURSE Mirage [Lockbuilds.com].
 Số liệu 30 ngày: 27,4% số trận chơi lối này, thắng 46,2%.
 ```
 
-### Mirage Phép Thuần · AP
+### Spirit Mirage · AP
 
 Max Dấu Ấn Thần Đèn trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 25,2% số trận · thắng 44,3%
@@ -919,7 +923,7 @@ Số liệu 30 ngày: 25,2% số trận chơi lối này, thắng 44,3%.
 
 Thắng chung **48,5%** (hạng 25/44)
 
-### Mo Phép Chuẩn · AP
+### Chonky Boi Mo · AP
 
 Max Độn Thổ trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 48,1% số trận · thắng 47,3%
@@ -943,7 +947,7 @@ Gộp từ build: Mo & Krill - Spirit Build [54% WR] [tracklock.gg]; CHONKY BOI 
 Số liệu 30 ngày: 48,1% số trận chơi lối này, thắng 47,3%.
 ```
 
-### Mo Bị Krill Hoá · Gun
+### Mo Has Been Krilled · Gun
 
 Max Độn Thổ trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 32,8% số trận · thắng 50,8%
@@ -969,7 +973,7 @@ Gộp từ build: Mo has been Krilled #RIP#BUFFMO(Annotated).
 Số liệu 30 ngày: 32,8% số trận chơi lối này, thắng 50,8%.
 ```
 
-### Chuột Chũi Số Một · Tank
+### Number 1 Moleman · Tank
 
 Max Độn Thổ trước. Lên máu và kháng thật dày, lao vào trước giữ giao tranh.  
 19,1% số trận · thắng 51,2%
@@ -999,7 +1003,7 @@ Số liệu 30 ngày: 19,1% số trận chơi lối này, thắng 51,2%.
 
 Thắng chung **51,4%** (hạng 15/44)
 
-### Y Tá Hỗ Trợ · Hỗ trợ
+### Piggy's Support Harrow · Hỗ trợ
 
 Max Mũi Tiêm Hồi Phục trước. Đứng sau đồng đội, hồi máu, tạo khiên và cứu người; đồ thiên về giữ cả đội sống.  
 48,2% số trận · thắng 51,1%
@@ -1008,11 +1012,10 @@ Max Mũi Tiêm Hồi Phục trước. Đứng sau đồng đội, hồi máu, t�
 |---|---|---|
 | Đi lane (0–10′) | Extended Magazine, Mystic Expansion, Extra Stamina, Extra Spirit, Healing Rite, Grit | Mua từ trái sang phải. |
 | Farm rừng | Monster Rounds | Đẩy lane xong thì vào rừng farm. |
-| Giữa trận: sát thương | Titanic Magazine, Improved Spirit | Nguồn sát thương chính của lối. |
+| Giữa trận: sức mạnh chiêu | Titanic Magazine, Improved Spirit | Nguồn sát thương chính của lối. |
 | Giữa trận: hồi chiêu & tầm chiêu | Arcane Surge, Quicksilver Reload, Compress Cooldown, Duration Extender | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: trâu & hồi máu | Healing Booster, Spirit Shielding, Guardian Ward | Đủ trâu để vào giao tranh. |
-| Cuối trận: đồ chủ lực | Superior Duration, Scourge | Đủ tiền thì mua theo thứ tự. |
-| Cuối trận: sống sót | Healing Nova, Cheat Death, Divine Barrier | Trận kéo dài thì lên để không bị bắt chết. |
+| Cuối trận | Healing Nova, Superior Duration, Cheat Death, Divine Barrier, Scourge | Đủ tiền thì mua theo thứ tự. |
 | Thay thế mạnh | Heroic Aura, Spirit Burn, Diviner's Kevlar, Silencer | Thay thế tốt khi cuối trận. |
 | Chống hồi máu | Healbane, Toxic Bullets | Khi địch hồi máu nhiều. |
 | Kháng phép | Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -1027,7 +1030,7 @@ Gộp từ build: Piggy`s Support Harrow (twitch.tv/piggyxdd); Support/healer Ha
 Số liệu 30 ngày: 48,2% số trận chơi lối này, thắng 51,1%.
 ```
 
-### Súng Kèm Hồi Máu · Gun
+### Gun + Heal · Gun
 
 Max Phác Đồ Rút Máu trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 26,8% số trận · thắng 50,6%
@@ -1052,7 +1055,7 @@ Gộp từ build: HARROWING MY NURSE  | GUN + HEAL  | L > R |.
 Số liệu 30 ngày: 26,8% số trận chơi lối này, thắng 50,6%.
 ```
 
-### Không Cần Đồng Đội · Gun/AP
+### No Team? No Problem · Gun/AP
 
 Max Phác Đồ Rút Máu trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 13,9% số trận · thắng 48,3%
@@ -1084,7 +1087,7 @@ Số liệu 30 ngày: 13,9% số trận chơi lối này, thắng 48,3%.
 
 Thắng chung **46,8%** (hạng 33/44)
 
-### Bà Mẹ Bắn Tỉa · Gun/AP
+### Sniper Mommy · Gun/AP
 
 Max Súng Tỉa Động Năng trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 86,4% số trận · thắng 47,6%
@@ -1107,20 +1110,22 @@ Gộp từ build: Sniper Mommy [Fully annotated]; Paradox - Hybrid Build [52% WR
 Số liệu 30 ngày: 86,4% số trận chơi lối này, thắng 47,6%.
 ```
 
-### Tráo Đổi Cứu Đồng Đội · Hỗ trợ
+### Swap Support · Hỗ trợ
 
 Max Lựu Đạn Xung trước. Đứng sau đồng đội, hồi máu, tạo khiên và cứu người; đồ thiên về giữ cả đội sống.  
 13,6% số trận · thắng 47,3%
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Healing Rite, Sprint Boots, Melee Lifesteal, Mystic Expansion, Grit, Mystic Burst | Mua từ trái sang phải. |
+| Đi lane (0–10′) | Healing Rite, Mystic Expansion, Grit, Sprint Boots, Mystic Burst | Mua từ trái sang phải. |
 | Farm rừng | Monster Rounds | Đẩy lane xong thì vào rừng farm. |
-| Giữa trận: sát thương | Lifestrike, Mystic Slow | Nguồn sát thương chính của lối. |
-| Giữa trận: trâu & hồi máu | Extra Health, Restorative Locket, Enchanter's Emblem, Guardian Ward | Đủ trâu để vào giao tranh. |
-| Giữa trận: cơ động | Extra Stamina, Trophy Collector, Stamina Mastery | Chạy map, đuổi và thoát. |
-| Cuối trận | Healing Nova, Diviner's Kevlar, Colossus, Divine Barrier, Cheat Death | Đủ tiền thì mua theo thứ tự. |
-| Thay thế mạnh | Siphon Bullets, Ethereal Shift, Silencer, Lucky Shot | Thay thế tốt khi cuối trận. |
+| Giữa trận: hồi máu & bảo vệ đồng đội | Restorative Locket, Guardian Ward | Giữ đồng đội sống trong giao tranh. |
+| Giữa trận: khống chế | Cold Front, Slowing Hex, Mystic Slow | Làm chậm, hất ngã, câm lặng để giữ mục tiêu cho đồng đội. |
+| Giữa trận: trâu & hồi máu | Extra Health, Enchanter's Emblem | Đủ trâu để vào giao tranh. |
+| Giữa trận: cơ động | Extra Stamina, Stamina Mastery | Chạy map, đuổi và thoát. |
+| Cuối trận: đồ chủ lực | Healing Nova, Arctic Blast, Divine Barrier | Đủ tiền thì mua theo thứ tự. |
+| Cuối trận: sống sót | Diviner's Kevlar, Colossus | Trận kéo dài thì lên để không bị bắt chết. |
+| Thay thế mạnh | Siphon Bullets, Ethereal Shift, Lucky Shot, Cheat Death | Thay thế tốt khi cuối trận. |
 | Chống hồi máu | Spirit Burn, Crippling Headshot | Khi địch hồi máu nhiều. |
 | Kháng phép | Indomitable, Spellbreaker, Counterspell | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
@@ -1138,7 +1143,7 @@ Số liệu 30 ngày: 13,6% số trận chơi lối này, thắng 47,3%.
 
 Thắng chung **44,4%** (hạng 43/44)
 
-### Giao Hàng Đặc Biệt · AP
+### Special Delivery · AP
 
 Max Áo Choàng Bay trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 88,7% số trận · thắng 44,1%
@@ -1165,7 +1170,7 @@ Gộp từ build: Dew; SPECIAL DELIVERY - deadlocked.gg.
 Số liệu 30 ngày: 88,7% số trận chơi lối này, thắng 44,1%.
 ```
 
-### Nhịp Lai Tốc Độ · Gun/AP
+### Hybrid Tempo · Gun/AP
 
 Max Áo Choàng Bay trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 11,3% số trận · thắng 43,4%
@@ -1195,7 +1200,7 @@ Số liệu 30 ngày: 11,3% số trận chơi lối này, thắng 43,4%.
 
 Thắng chung **54,8%** (hạng 7/44)
 
-### Rat-a-Tat Xả Đạn · Gun
+### Rat-a-Tat · Gun
 
 Max Giáp Chuột Hoàng Gia trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 49,7% số trận · thắng 55,6%
@@ -1220,7 +1225,7 @@ Gộp từ build: SN|P3R : Rat-a-Tat ( Rat King Gun ); NA #1 RAT KING - Shmuck.
 Số liệu 30 ngày: 49,7% số trận chơi lối này, thắng 55,6%.
 ```
 
-### Vua Chuột Cầm Cờ · Tank
+### Rat King Definitive · Tank
 
 Max Lựu Đạn Phế Liệu trước. Lên máu và kháng thật dày, lao vào trước giữ giao tranh.  
 39,6% số trận · thắng 54,2%
@@ -1248,7 +1253,7 @@ Gộp từ build: RAT KING DEFINITIVE BUILD - deadlocked.gg; RAT KING BANNER TAN
 Số liệu 30 ngày: 39,6% số trận chơi lối này, thắng 54,2%.
 ```
 
-### Chuột Thần Phép Thuật · AP
+### Eternus Rat Goat · AP
 
 Max Bầy Chuột trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 10,7% số trận · thắng 54,6%
@@ -1279,7 +1284,7 @@ Số liệu 30 ngày: 10,7% số trận chơi lối này, thắng 54,6%.
 
 Thắng chung **45,9%** (hạng 37/44)
 
-### Thợ Săn Kẻ Săn Mồi · AP
+### Predator Hunter · AP
 
 Max Dao Găm Răng Cưa trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 61,8% số trận · thắng 45,7%
@@ -1306,7 +1311,7 @@ Gộp từ build: PREDATOR HUNTER (STAND STRONG SPIRIT SOLDIER); FIRST I STICK E
 Số liệu 30 ngày: 61,8% số trận chơi lối này, thắng 45,7%.
 ```
 
-### Trái Tim Rỉ Máu · Gun
+### Bleeding Heart · Gun
 
 Max Dao Găm Răng Cưa trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 38,2% số trận · thắng 46,6%
@@ -1336,42 +1341,15 @@ Số liệu 30 ngày: 38,2% số trận chơi lối này, thắng 46,6%.
 
 Thắng chung **46,6%** (hạng 35/44)
 
-### Săn Lùng Chúng · Tank
-
-Max Lời Nguyền Người Sói trước. Lên máu và kháng thật dày, lao vào trước giữ giao tranh.  
-37,7% số trận · thắng 46,5%
-
-| Khung | Trang bị | Ghi chú |
-|---|---|---|
-| Đi lane (0–10′) | Restorative Shot, Melee Lifesteal, Close Quarters, Rebuttal, Grit | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
-| Giữa trận: sát thương | Slowing Bullets, Hunter's Aura, Duration Extender | Nguồn sát thương chính của lối. |
-| Giữa trận: trâu & hồi máu | Enchanter's Emblem, Battle Vest, Healbane, Spirit Shielding | Đủ trâu để vào giao tranh. |
-| Giữa trận: cơ động | Sprint Boots, Enduring Speed | Chạy map, đuổi và thoát. |
-| Cuối trận: đồ chủ lực | Superior Duration, Berserker | Đủ tiền thì mua theo thứ tự. |
-| Cuối trận: sống sót | Warp Stone, Spirit Resilience, Siphon Bullets | Trận kéo dài thì lên để không bị bắt chết. |
-| Thay thế mạnh | Frenzy, Silencer, Inhibitor, Scourge | Thay thế tốt khi cuối trận. |
-| Chống hồi máu | Toxic Bullets | Khi địch hồi máu nhiều. |
-| Kháng phép | Witchmail, Spellbreaker, Counterspell | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
-| Kháng đạn | Juggernaut, Bullet Resilience | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
-| Giải khống chế | Debuff Reducer, Dispel Magic, Reactive Barrier | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-
-```
-Nâng kỹ năng: max Lời Nguyền Người Sói, rồi Xả Trọn Băng, rồi Cú Đá Bốt, rồi Dây Ném Trói Chân.
-Hết ô thì bán theo thứ tự: Restorative Shot, Rebuttal.
-Không nên mua: Metal Skin, Plated Armor (thắng thấp hơn món cùng giá).
-Gộp từ build: AUU! HUNT THEM DOWN - deadlocked.gg; Tangerine Silver.
-Số liệu 30 ngày: 37,7% số trận chơi lối này, thắng 46,5%.
-```
-
-### Silver Súng Tầm Gần · Gun
+### Close Range Gun · Gun
 
 Max Lời Nguyền Người Sói trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
-31,1% số trận · thắng 46,5%
+46,3% số trận · thắng 47,0%
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
 | Đi lane (0–10′) | Restorative Shot, Melee Lifesteal, Close Quarters, Stalker | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
-| Giữa trận: sát thương súng | Slowing Bullets, Lifestrike, Point Blank, Weighted Shots, Hunter's Aura | Nguồn sát thương chính của lối. |
+| Giữa trận: sát thương súng | Slowing Bullets, Point Blank, Lifestrike, Hunter's Aura, Weighted Shots | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Grit, Battle Vest, Spirit Shielding | Đủ trâu để vào giao tranh. |
 | Cuối trận | Berserker, Spirit Resilience, Silencer, Ricochet, Spellslinger | Đủ tiền thì mua theo thứ tự. |
 | Thay thế mạnh | Superior Duration, Frenzy, Inhibitor | Thay thế tốt khi cuối trận. |
@@ -1383,12 +1361,38 @@ Max Lời Nguyền Người Sói trước. Đứng tầm an toàn xả đạn li
 ```
 Nâng kỹ năng: max Lời Nguyền Người Sói, rồi Cú Đá Bốt, rồi Dây Ném Trói Chân, rồi Xả Trọn Băng.
 Hết ô thì bán theo thứ tự: Restorative Shot.
-Không nên mua: Plated Armor (thắng thấp hơn món cùng giá).
-Gộp từ build: Silver - Close Range Gun [52% WR] [tracklock.gg]; Grrrr bark bark awoooo! :3.
-Số liệu 30 ngày: 31,1% số trận chơi lối này, thắng 46,5%.
+Gộp từ build: Silver - Close Range Gun [52% WR] [tracklock.gg]; Tangerine Silver.
+Số liệu 30 ngày: 46,3% số trận chơi lối này, thắng 47,0%.
 ```
 
-### Silver Lai Bản Mới · Gun/AP
+### Auu! Hunt Them Down · Tank
+
+Max Lời Nguyền Người Sói trước. Lên máu và kháng thật dày, lao vào trước giữ giao tranh.  
+22,5% số trận · thắng 45,5%
+
+| Khung | Trang bị | Ghi chú |
+|---|---|---|
+| Đi lane (0–10′) | Melee Lifesteal, Close Quarters, Extra Regen, Extra Health, Rebuttal, Grit | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Giữa trận: sát thương | Slowing Bullets, Slowing Hex | Nguồn sát thương chính của lối. |
+| Giữa trận: trâu & hồi máu | Battle Vest, Spirit Shielding, Healbane, Fortitude | Đủ trâu để vào giao tranh. |
+| Giữa trận: cơ động | Sprint Boots, Enduring Speed | Chạy map, đuổi và thoát. |
+| Cuối trận: đồ chủ lực | Phantom Strike, Silencer | Đủ tiền thì mua theo thứ tự. |
+| Cuối trận: sống sót | Spirit Resilience, Inhibitor, Siphon Bullets | Trận kéo dài thì lên để không bị bắt chết. |
+| Thay thế mạnh | Berserker, Superior Duration, Frenzy, Scourge | Thay thế tốt khi cuối trận. |
+| Chống hồi máu | Toxic Bullets | Khi địch hồi máu nhiều. |
+| Kháng phép | Witchmail, Spellbreaker, Counterspell | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
+| Kháng đạn | Juggernaut, Bullet Resilience | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
+| Giải khống chế | Debuff Reducer, Dispel Magic, Reactive Barrier | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
+
+```
+Nâng kỹ năng: max Lời Nguyền Người Sói, rồi Xả Trọn Băng, rồi Cú Đá Bốt, rồi Dây Ném Trói Chân.
+Hết ô thì bán theo thứ tự: Extra Regen, Rebuttal.
+Không nên mua: Metal Skin, Plated Armor (thắng thấp hơn món cùng giá).
+Gộp từ build: AUU! HUNT THEM DOWN - deadlocked.gg.
+Số liệu 30 ngày: 22,5% số trận chơi lối này, thắng 45,5%.
+```
+
+### Wolf Hybrid · Gun/AP
 
 Max Lời Nguyền Người Sói trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 18,2% số trận · thắng 48,7%
@@ -1417,7 +1421,7 @@ Số liệu 30 ngày: 18,2% số trận chơi lối này, thắng 48,7%.
 
 Thắng chung **45,6%** (hạng 41/44)
 
-### Tia Phép Bùm Bùm · AP
+### Magic Bolts of Boom · AP
 
 Max Tia Phép Định Hướng trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 56,7% số trận · thắng 45,5%
@@ -1443,7 +1447,7 @@ Gộp từ build: CF3 Magic Bolts of Boom V2.2.
 Số liệu 30 ngày: 56,7% số trận chơi lối này, thắng 45,5%.
 ```
 
-### Đại Pháp Sư Lôi Kích · Gun
+### Raigeki, The Ultimate Wizard · Gun
 
 Max Tia Phép Định Hướng trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 21,8% số trận · thắng 45,3%
@@ -1468,7 +1472,7 @@ Gộp từ build: RAIGEKI THE ULTIMATE WIZARD - RANK 1 SINCLAIR.
 Số liệu 30 ngày: 21,8% số trận chơi lối này, thắng 45,3%.
 ```
 
-### Ảo Thuật Gia Cận Chiến · Melee
+### Ori's CF3 Rework · Melee
 
 Max Tia Phép Định Hướng trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
 21,4% số trận · thắng 45,8%
@@ -1495,47 +1499,19 @@ Số liệu 30 ngày: 21,4% số trận chơi lối này, thắng 45,8%.
 
 Thắng chung **48,0%** (hạng 30/44)
 
-### Violet Phép Tối Đa · Kích hoạt
+### Ink Burst · AP Burst
 
-Max Mực Sống trước. Dựa vào nhiều món kích hoạt (khống chế, dịch chuyển, khiên) để tạo pha xử lý.  
-54,6% số trận · thắng 46,5%
-
-| Khung | Trang bị | Ghi chú |
-|---|---|---|
-| Đi lane (0–10′) | Restorative Shot, Rusted Barrel, Grit, Extra Charge, Extra Spirit | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
-| Giữa trận: sát thương | Cold Front, Improved Spirit, Mystic Shot, Spirit Sap | Nguồn sát thương chính của lối. |
-| Giữa trận: hồi chiêu & tầm chiêu | Rapid Recharge, Compress Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
-| Giữa trận: trâu & hồi máu | Spirit Shielding, Healbane, Enchanter's Emblem | Đủ trâu để vào giao tranh. |
-| Cuối trận: đồ chủ lực | Heroic Aura, Superior Cooldown, Focus Lens | Đủ tiền thì mua theo thứ tự. |
-| Cuối trận: sống sót | Ethereal Shift, Diviner's Kevlar | Trận kéo dài thì lên để không bị bắt chết. |
-| Thay thế mạnh | Superior Duration, Spirit Burn, Scourge, Silencer | Thay thế tốt khi cuối trận. |
-| Chống hồi máu | Toxic Bullets | Khi địch hồi máu nhiều. |
-| Kháng phép | Witchmail, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
-| Kháng đạn | Weapon Shielding | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
-| Giải khống chế | Reactive Barrier, Debuff Reducer, Divine Barrier | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-
-```
-Nâng kỹ năng: max Mực Sống, rồi Cảnh Trừu Tượng, rồi Tranh Tĩnh Vật, rồi Nhập Tâm.
-Hết ô thì bán theo thứ tự: Restorative Shot.
-Không nên mua: Arctic Blast, Slowing Hex, Decay, Disarming Hex, Metal Skin, Cursed Relic, Plated Armor, Headhunter (thắng thấp hơn món cùng giá).
-Gộp từ build: MAX SPIRIT VIOLET [Lockbuilds.com]; E.
-Số liệu 30 ngày: 54,6% số trận chơi lối này, thắng 46,5%.
-```
-
-### Nghệ Sĩ Số Một · AP
-
-Max Mực Sống trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
-45,4% số trận · thắng 48,7%
+Max Mực Sống trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục. Ít đồ trâu, dồn hết vào sát thương.  
+42,4% số trận · thắng 48,2%
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Charge, Extra Spirit, High-Velocity Rounds, Mystic Regeneration, Grit, Mystic Burst | Mua từ trái sang phải. |
-| Giữa trận: sát thương chiêu | Improved Spirit, Radiant Regeneration, Mystic Vulnerability | Nguồn sát thương chính của lối. |
+| Đi lane (0–10′) | Rusted Barrel, Extra Charge, Grit, Extra Spirit, Mystic Regeneration, Mystic Burst | Mua từ trái sang phải. |
+| Giữa trận: sát thương chiêu | Improved Spirit, Cold Front, Radiant Regeneration, Heroic Aura | Nguồn sát thương chính của lối. |
 | Giữa trận: hồi chiêu & tầm chiêu | Rapid Recharge, Compress Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
-| Giữa trận: trâu & hồi máu | Spirit Shielding, Healbane, Enchanter's Emblem, Spirit Lifesteal | Đủ trâu để vào giao tranh. |
-| Cuối trận: đồ chủ lực | Superior Cooldown, Escalating Exposure, Spirit Burn | Đủ tiền thì mua theo thứ tự. |
-| Cuối trận: sống sót | Ethereal Shift, Diviner's Kevlar | Trận kéo dài thì lên để không bị bắt chết. |
-| Thay thế mạnh | Superior Duration, Torment Pulse, Witchmail, Cheat Death | Thay thế tốt khi cuối trận. |
+| Giữa trận: trâu & hồi máu | Spirit Shielding, Healbane | Đủ trâu để vào giao tranh. |
+| Cuối trận | Superior Cooldown, Tankbuster, Ethereal Shift, Spirit Burn, Scourge | Đủ tiền thì mua theo thứ tự. |
+| Thay thế mạnh | Torment Pulse, Superior Duration, Diviner's Kevlar, Witchmail | Thay thế tốt khi cuối trận. |
 | Chống hồi máu | Toxic Bullets | Khi địch hồi máu nhiều. |
 | Kháng phép | Indomitable, Spellbreaker, Spirit Resilience | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Weapon Shielding | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
@@ -1543,16 +1519,42 @@ Max Mực Sống trước. Dồn sát thương bằng chiêu, lên đồ giảm 
 
 ```
 Nâng kỹ năng: max Mực Sống, rồi Cảnh Trừu Tượng, rồi Tranh Tĩnh Vật, rồi Nhập Tâm.
-Không nên mua: Metal Skin, Unstoppable, Plated Armor (thắng thấp hơn món cùng giá).
-Gộp từ build: NA #1 ARTIST - SHMUCK; The Violet build that was promised 3000 years ago..
-Số liệu 30 ngày: 45,4% số trận chơi lối này, thắng 48,7%.
+Không nên mua: Arctic Blast, Slowing Hex, Disarming Hex, Decay (thắng thấp hơn món cùng giá).
+Gộp từ build: E; NA #1 ARTIST - SHMUCK.
+Số liệu 30 ngày: 42,4% số trận chơi lối này, thắng 48,2%.
+```
+
+### Max Spirit Violet · AP Trâu
+
+Max Mực Sống trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục. Thêm máu và kháng để sống lâu khi bị lao vào.  
+57,6% số trận · thắng 47,0%
+
+| Khung | Trang bị | Ghi chú |
+|---|---|---|
+| Đi lane (0–10′) | Extra Spirit, Extra Regen, Extra Charge, Grit, Rusted Barrel, Mystic Burst | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Giữa trận: sát thương chiêu | Mystic Shot, Improved Spirit, Mystic Vulnerability | Nguồn sát thương chính của lối. |
+| Giữa trận: hồi chiêu & tầm chiêu | Rapid Recharge, Compress Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: trâu & hồi máu | Spirit Shielding, Enchanter's Emblem, Healbane, Weapon Shielding | Đủ trâu để vào giao tranh. |
+| Cuối trận: đồ chủ lực | Superior Cooldown, Spirit Burn, Escalating Exposure | Đủ tiền thì mua theo thứ tự. |
+| Cuối trận: sống sót | Diviner's Kevlar, Ethereal Shift | Trận kéo dài thì lên để không bị bắt chết. |
+| Thay thế mạnh | Superior Duration, Witchmail, Silencer, Cheat Death | Thay thế tốt khi cuối trận. |
+| Chống hồi máu | Toxic Bullets | Khi địch hồi máu nhiều. |
+| Kháng phép | Indomitable, Spellbreaker, Spirit Resilience | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
+| Giải khống chế | Reactive Barrier, Debuff Reducer, Divine Barrier | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
+
+```
+Nâng kỹ năng: max Mực Sống, rồi Cảnh Trừu Tượng, rồi Tranh Tĩnh Vật, rồi Nhập Tâm.
+Hết ô thì bán theo thứ tự: Extra Regen.
+Không nên mua: Arctic Blast, Slowing Hex, Decay, Disarming Hex, Metal Skin, Cursed Relic, Plated Armor, Headhunter, Unstoppable (thắng thấp hơn món cùng giá).
+Gộp từ build: MAX SPIRIT VIOLET [Lockbuilds.com]; The Violet build that was promised 3000 years ago..
+Số liệu 30 ngày: 57,6% số trận chơi lối này, thắng 47,0%.
 ```
 
 ## Viscous
 
 Thắng chung **45,7%** (hạng 39/44)
 
-### Nhớt Đấm Tay · Melee
+### Goo Brawler · Melee
 
 Max Bắn Tóe Chất Nhầy trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
 43,3% số trận · thắng 46,6%
@@ -1576,7 +1578,7 @@ Gộp từ build: Lomein VISCOUS MadAnn0_0 edit; Concerns of The Deep? I'm Goopi
 Số liệu 30 ngày: 43,3% số trận chơi lối này, thắng 46,6%.
 ```
 
-### Nhớt Hoá Khối Đấm · Tank
+### Concerns of the Deep: Punchin' · Tank
 
 Max Thủy Thạch Thần Chưởng trước. Lên máu và kháng thật dày, lao vào trước giữ giao tranh.  
 33,2% số trận · thắng 48,7%
@@ -1600,7 +1602,7 @@ Gộp từ build: Concerns of The Deep? I'm Punchin'; Concerns of The Deep? I'm 
 Số liệu 30 ngày: 33,2% số trận chơi lối này, thắng 48,7%.
 ```
 
-### Nhớt Phép Chuẩn · AP
+### Goo Spirit · AP
 
 Max Bắn Tóe Chất Nhầy trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 23,5% số trận · thắng 44,0%
@@ -1629,7 +1631,7 @@ Số liệu 30 ngày: 23,5% số trận chơi lối này, thắng 44,0%.
 
 Thắng chung **46,6%** (hạng 34/44)
 
-### Vyper Súng Chuẩn · Gun
+### Slither and Shoot · Gun
 
 Max Trườn Bò Cơ Động trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 77,2% số trận · thắng 45,6%
@@ -1653,7 +1655,7 @@ Gộp từ build: Vyper - Gun Build [60% WR] [tracklock.gg]; im "vyper" brick.
 Số liệu 30 ngày: 77,2% số trận chơi lối này, thắng 45,6%.
 ```
 
-### Vyper Phép Càng Về Sau Càng Mạnh · AP
+### Jiggah Scaling · AP
 
 Max Trườn Bò Cơ Động trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 22,8% số trận · thắng 48,0%
@@ -1680,7 +1682,7 @@ Số liệu 30 ngày: 22,8% số trận chơi lối này, thắng 48,0%.
 
 Thắng chung **51,9%** (hạng 11/44)
 
-### Warden Súng Chuẩn · Gun
+### Alchemist Gunner · Gun
 
 Max Bình Thuốc Giả Kim trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 76,9% số trận · thắng 53,3%
@@ -1707,7 +1709,7 @@ Gộp từ build: Warden - Gun Build [60% WR] [tracklock.gg]; geigster.
 Số liệu 30 ngày: 76,9% số trận chơi lối này, thắng 53,3%.
 ```
 
-### Warden Lai Giả Kim · Gun/AP
+### Alchemist Hybrid · Gun/AP
 
 Max Bình Thuốc Giả Kim trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 23,1% số trận · thắng 54,6%
@@ -1739,7 +1741,7 @@ Số liệu 30 ngày: 23,1% số trận chơi lối này, thắng 54,6%.
 
 Thắng chung **48,7%** (hạng 23/44)
 
-### Tesla Xé Nát · Gun
+### Actual Tesla Shred · Gun
 
 Max Đụng Là Sấy trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 86,7% số trận · thắng 50,9%
@@ -1765,7 +1767,7 @@ Gộp từ build: Actual Tesla Shred [Lockbuilds.com]; SN|P3R : Wraith's Wrath.
 Số liệu 30 ngày: 86,7% số trận chơi lối này, thắng 50,9%.
 ```
 
-### Wraith Lai Chuẩn · Gun/AP
+### Wraith's Wrath · Gun/AP
 
 Max Đụng Là Sấy trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 13,3% số trận · thắng 48,1%
@@ -1795,61 +1797,61 @@ Số liệu 30 ngày: 13,3% số trận chơi lối này, thắng 48,1%.
 
 Thắng chung **47,3%** (hạng 32/44)
 
-### Một Nhát Là Đủ · AP
+### One Slash Is Enough · AP
 
 Max Tuyệt Kỹ Rút Kiếm trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
-74,0% số trận · thắng 47,5%
+87,3% số trận · thắng 47,5%
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
 | Đi lane (0–10′) | Restorative Shot, Melee Lifesteal, Spirit Strike, Stalker, Extra Spirit | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Giữa trận: sát thương chiêu | Cold Front, Spirit Snatch, Improved Spirit | Nguồn sát thương chính của lối. |
-| Giữa trận: trâu & hồi máu | Spirit Lifesteal, Healbane, Grit, Healing Booster, Reactive Barrier | Đủ trâu để vào giao tranh. |
+| Giữa trận: trâu & hồi máu | Spirit Lifesteal, Healbane, Healing Booster, Enchanter's Emblem | Đủ trâu để vào giao tranh. |
 | Cuối trận: đồ chủ lực | Mystic Reverb, Spirit Burn, Refresher | Đủ tiền thì mua theo thứ tự. |
 | Cuối trận: sống sót | Witchmail, Diviner's Kevlar | Trận kéo dài thì lên để không bị bắt chết. |
 | Thay thế mạnh | Hunter's Aura, Escalating Exposure, Scourge | Thay thế tốt khi cuối trận. |
-| Kháng phép | Spirit Resilience, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
-| Kháng đạn | Juggernaut, Battle Vest, Bullet Resilience | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
-| Giải khống chế | Debuff Reducer, Dispel Magic | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-
-```
-Nâng kỹ năng: max Tuyệt Kỹ Rút Kiếm, rồi Huyết Long Trảm, rồi Hóa Thân Bóng Tối, rồi Đu Dây Tiếp Cận.
-Hết ô thì bán theo thứ tự: Restorative Shot, Melee Lifesteal.
-Không nên mua: Boundless Spirit, Metal Skin, Plated Armor, Transcendent Cooldown (thắng thấp hơn món cùng giá).
-Gộp từ build: FREDTHEFINCH YAMATO; ONE SLASH IS ENOUGH - deadlocked.gg.
-Số liệu 30 ngày: 74,0% số trận chơi lối này, thắng 47,5%.
-```
-
-### Kiếm Sĩ Phép Thuật · Melee
-
-Max Tuyệt Kỹ Rút Kiếm trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
-26,0% số trận · thắng 47,9%
-
-| Khung | Trang bị | Ghi chú |
-|---|---|---|
-| Đi lane (0–10′) | Restorative Shot, Melee Lifesteal, Spirit Strike, Stalker | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
-| Giữa trận: sát thương cận chiến | Spirit Snatch, Mystic Shot, Lifestrike, Compress Cooldown | Nguồn sát thương chính của lối. |
-| Giữa trận: trâu & hồi máu | Spirit Lifesteal, Healbane, Healing Booster, Enchanter's Emblem | Đủ trâu để vào giao tranh. |
-| Cuối trận: đồ chủ lực | Superior Cooldown, Mystic Reverb, Refresher | Đủ tiền thì mua theo thứ tự. |
-| Cuối trận: sống sót | Witchmail, Diviner's Kevlar | Trận kéo dài thì lên để không bị bắt chết. |
-| Thay thế mạnh | Hunter's Aura, Spirit Burn | Thay thế tốt khi cuối trận. |
 | Kháng phép | Spirit Resilience, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut, Battle Vest, Bullet Resilience | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Debuff Reducer, Reactive Barrier, Dispel Magic | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
 
 ```
 Nâng kỹ năng: max Tuyệt Kỹ Rút Kiếm, rồi Huyết Long Trảm, rồi Hóa Thân Bóng Tối, rồi Đu Dây Tiếp Cận.
-Hết ô thì bán theo thứ tự: Restorative Shot.
-Không nên mua: Boundless Spirit, Plated Armor, Return Fire, Transcendent Cooldown (thắng thấp hơn món cùng giá).
-Gộp từ build: Yamato - Spirit Build [53% WR] [tracklock.gg]; Lystic's YAMATO [Lockbuilds.com].
-Số liệu 30 ngày: 26,0% số trận chơi lối này, thắng 47,9%.
+Hết ô thì bán theo thứ tự: Restorative Shot, Melee Lifesteal.
+Không nên mua: Boundless Spirit, Metal Skin, Plated Armor, Transcendent Cooldown (thắng thấp hơn món cùng giá).
+Gộp từ build: FREDTHEFINCH YAMATO; ONE SLASH IS ENOUGH - deadlocked.gg.
+Số liệu 30 ngày: 87,3% số trận chơi lối này, thắng 47,5%.
+```
+
+### Lystic's Blade · Melee
+
+Max Tuyệt Kỹ Rút Kiếm trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
+12,7% số trận · thắng 48,4%
+
+| Khung | Trang bị | Ghi chú |
+|---|---|---|
+| Đi lane (0–10′) | Restorative Shot, Melee Lifesteal, Spirit Strike, Stalker | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Giữa trận: sát thương cận chiến | Mystic Shot, Spirit Snatch, Lifestrike, Torment Pulse | Nguồn sát thương chính của lối. |
+| Giữa trận: trâu & hồi máu | Spirit Lifesteal, Healbane, Healing Booster, Extra Health | Đủ trâu để vào giao tranh. |
+| Cuối trận: đồ chủ lực | Mystic Reverb, Spirit Burn, Refresher | Đủ tiền thì mua theo thứ tự. |
+| Cuối trận: sống sót | Witchmail, Colossus | Trận kéo dài thì lên để không bị bắt chết. |
+| Thay thế mạnh | Hunter's Aura, Diviner's Kevlar | Thay thế tốt khi cuối trận. |
+| Kháng phép | Spirit Resilience, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
+| Kháng đạn | Juggernaut, Battle Vest, Bullet Resilience | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
+| Giải khống chế | Debuff Reducer, Reactive Barrier, Dispel Magic | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
+
+```
+Nâng kỹ năng: max Tuyệt Kỹ Rút Kiếm, rồi Huyết Long Trảm, rồi Hóa Thân Bóng Tối, rồi Đu Dây Tiếp Cận.
+Hết ô thì bán theo thứ tự: Restorative Shot, Stalker.
+Không nên mua: Boundless Spirit, Transcendent Cooldown (thắng thấp hơn món cùng giá).
+Gộp từ build: Lystic's YAMATO [Lockbuilds.com].
+Số liệu 30 ngày: 12,7% số trận chơi lối này, thắng 48,4%.
 ```
 
 ## Abrams
 
 Thắng chung **51,5%** (hạng 14/44)
 
-### Một Chấp Mười Một · Tank
+### Rumples 1v11 · Tank
 
 Max Gặp Là Tông trước. Lên máu và kháng thật dày, lao vào trước giữ giao tranh.  
 83,1% số trận · thắng 51,9%
@@ -1875,7 +1877,7 @@ Gộp từ build: Rumples 1v11 Abrams 11/27; Abrams - Tanky Gun Build [59% WR] [
 Số liệu 30 ngày: 83,1% số trận chơi lối này, thắng 51,9%.
 ```
 
-### Thám Tử Đấm Tay · Melee
+### Detective Brawler · Melee
 
 Max Gặp Là Tông trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
 16,9% số trận · thắng 51,7%
@@ -1905,7 +1907,7 @@ Số liệu 30 ngày: 16,9% số trận chơi lối này, thắng 51,7%.
 
 Thắng chung **49,4%** (hạng 20/44)
 
-### Apollo Phép Chuẩn · AP
+### Apollo Spirit · AP
 
 Max Tiến Công Hoàn Hảo trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 65,1% số trận · thắng 50,1%
@@ -1929,7 +1931,7 @@ Gộp từ build: Apollo - Spirit Build [56% WR] [tracklock.gg]; ABL (twitch abl
 Số liệu 30 ngày: 65,1% số trận chơi lối này, thắng 50,1%.
 ```
 
-### Kiếm Sĩ Song Đấu · Gun/AP
+### Hybrid Duelist · Gun/AP
 
 Max Tiến Công Hoàn Hảo trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 22,2% số trận · thắng 47,7%
@@ -1953,7 +1955,7 @@ Gộp từ build: HYBRID DUELIST APOLLO - deadlocked.gg.
 Số liệu 30 ngày: 22,2% số trận chơi lối này, thắng 47,7%.
 ```
 
-### Apollo Áp Sát · Melee
+### Apollo Duelist Melee · Melee
 
 Max Tiến Công Hoàn Hảo trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
 12,7% số trận · thắng 49,1%
@@ -1982,7 +1984,7 @@ Số liệu 30 ngày: 12,7% số trận chơi lối này, thắng 49,1%.
 
 Thắng chung **55,1%** (hạng 6/44)
 
-### Võ Sĩ Dự Bị · AP
+### Bench Brawler · AP
 
 Max Sợi Chỉ Hút Hồn trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 76,4% số trận · thắng 59,7%
@@ -2006,7 +2008,7 @@ Gộp từ build: BABA BENCH BRAWLER [66% WR] [deadlocklabs.gg]; lomein build.
 Số liệu 30 ngày: 76,4% số trận chơi lối này, thắng 59,7%.
 ```
 
-### Baba Đánh Gần · Melee
+### Eido's Baba · Melee
 
 Max Sợi Chỉ Hút Hồn trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
 23,6% số trận · thắng 56,8%
@@ -2034,7 +2036,7 @@ Số liệu 30 ngày: 23,6% số trận chơi lối này, thắng 56,8%.
 
 Thắng chung **47,7%** (hạng 31/44)
 
-### Celeste Phép Cầu Sáng · AP
+### Ball Build · AP
 
 Max Luồng Sáng Hút Hồn trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 52,6% số trận · thắng 50,9%
@@ -2058,7 +2060,7 @@ Gộp từ build: Dew; pinnkpawz on TTV | ball build 11 / 20.
 Số liệu 30 ngày: 52,6% số trận chơi lối này, thắng 50,9%.
 ```
 
-### Celeste Lai Chuẩn · Gun/AP
+### Celeste Hybrid · Gun/AP
 
 Max Luồng Sáng Hút Hồn trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 27,5% số trận · thắng 48,0%
@@ -2084,7 +2086,7 @@ Gộp từ build: Celeste - Hybrid Build [58% WR] [tracklock.gg].
 Số liệu 30 ngày: 27,5% số trận chơi lối này, thắng 48,0%.
 ```
 
-### Giao Tranh Bằng Súng · Gun
+### Teamfight Gun · Gun
 
 Max Luồng Sáng Hút Hồn trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 19,9% số trận · thắng 46,9%
@@ -2112,44 +2114,19 @@ Số liệu 30 ngày: 19,9% số trận chơi lối này, thắng 46,9%.
 
 Thắng chung **50,4%** (hạng 17/44)
 
-### Drifter Xả Sát Thương · Tank
-
-Max Dấu Kẻ Rình Mồi trước. Lên máu và kháng thật dày, lao vào trước giữ giao tranh.  
-33,0% số trận · thắng 51,2%
-
-| Khung | Trang bị | Ghi chú |
-|---|---|---|
-| Đi lane (0–10′) | Close Quarters, Extra Stamina, Rapid Rounds, Extra Health, Sprint Boots | Mua từ trái sang phải. |
-| Giữa trận: sát thương | Point Blank, Bullet Resist Shredder, Duration Extender | Nguồn sát thương chính của lối. |
-| Giữa trận: trâu & hồi máu | Trophy Collector, Fortitude, Bullet Lifesteal, Battle Vest, Healbane, Debuff Reducer | Đủ trâu để vào giao tranh. |
-| Cuối trận: đồ chủ lực | Hunter's Aura, Superior Duration | Đủ tiền thì mua theo thứ tự. |
-| Cuối trận: sống sót | Warp Stone, Spirit Resilience, Unstoppable | Trận kéo dài thì lên để không bị bắt chết. |
-| Thay thế mạnh | Glass Cannon, Siphon Bullets, Inhibitor, Frenzy | Thay thế tốt khi cuối trận. |
-| Chống hồi máu | Crippling Headshot, Spirit Burn, Toxic Bullets | Khi địch hồi máu nhiều. |
-| Kháng phép | Indomitable, Spellbreaker, Counterspell | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
-| Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
-| Giải khống chế | Dispel Magic, Reactive Barrier | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-
-```
-Nâng kỹ năng: max Dấu Kẻ Rình Mồi, rồi Đêm Vĩnh Hằng, rồi Đánh Hơi Mùi Máu, rồi Xé Nát.
-Hết ô thì bán theo thứ tự: Battle Vest.
-Không nên mua: Bullet Resilience, Spirit Shielding, Disarming Hex, Arctic Blast, Spirit Snatch (thắng thấp hơn món cùng giá).
-Gộp từ build: DRIFTER- DPS GUN.
-Số liệu 30 ngày: 33,0% số trận chơi lối này, thắng 51,2%.
-```
-
-### Súng Ma Cà Rồng · Gun
+### DPS Gun · Gun
 
 Max Dấu Kẻ Rình Mồi trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
-22,9% số trận · thắng 50,9%
+55,9% số trận · thắng 51,1%
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Stalker, Close Quarters, Rapid Rounds, Extra Health, High-Velocity Rounds | Mua từ trái sang phải. |
-| Giữa trận: sát thương súng | Melee Charge, Battle Vest, Slowing Bullets, Duration Extender | Nguồn sát thương chính của lối. |
-| Giữa trận: cơ động | Sprint Boots, Trophy Collector, Extra Stamina, Kinetic Dash, Enduring Speed, Fleetfoot | Chạy map, đuổi và thoát. |
-| Cuối trận | Hunter's Aura, Superior Duration, Hollow Point, Blood Tribute, Silencer | Đủ tiền thì mua theo thứ tự. |
-| Thay thế mạnh | Glass Cannon, Crippling Headshot, Siphon Bullets, Frenzy | Thay thế tốt khi cuối trận. |
+| Đi lane (0–10′) | Close Quarters, Stalker, Extra Stamina, Rapid Rounds, Extra Health, Sprint Boots | Mua từ trái sang phải. |
+| Giữa trận: sát thương súng | Swift Striker, Point Blank, Duration Extender | Nguồn sát thương chính của lối. |
+| Giữa trận: trâu & hồi máu | Battle Vest, Bullet Lifesteal | Đủ trâu để vào giao tranh. |
+| Giữa trận: cơ động | Kinetic Dash, Trophy Collector, Fleetfoot | Chạy map, đuổi và thoát. |
+| Cuối trận | Hunter's Aura, Burst Fire, Superior Duration, Blood Tribute, Silencer | Đủ tiền thì mua theo thứ tự. |
+| Thay thế mạnh | Glass Cannon, Siphon Bullets, Frenzy, Crippling Headshot | Thay thế tốt khi cuối trận. |
 | Chống hồi máu | Inhibitor, Spirit Burn, Toxic Bullets | Khi địch hồi máu nhiều. |
 | Kháng phép | Spirit Resilience, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
@@ -2157,12 +2134,12 @@ Max Dấu Kẻ Rình Mồi trước. Đứng tầm an toàn xả đạn liên t�
 
 ```
 Nâng kỹ năng: max Dấu Kẻ Rình Mồi, rồi Đêm Vĩnh Hằng, rồi Đánh Hơi Mùi Máu, rồi Xé Nát.
-Không nên mua: Opening Rounds, Extra Regen, Spirit Snatch, Metal Skin (thắng thấp hơn món cùng giá).
-Gộp từ build: Drifter - Gun-Vampiric [62% WR] [tracklock.gg].
-Số liệu 30 ngày: 22,9% số trận chơi lối này, thắng 50,9%.
+Không nên mua: Bullet Resilience, Spirit Shielding, Disarming Hex, Arctic Blast, Spirit Snatch (thắng thấp hơn món cùng giá).
+Gộp từ build: DRIFTER- DPS GUN; Drifter - Gun-Vampiric [62% WR] [tracklock.gg].
+Số liệu 30 ngày: 55,9% số trận chơi lối này, thắng 51,1%.
 ```
 
-### Xé Nát Cận Chiến · Melee
+### Rend Melee Dwiftuh · Melee
 
 Max Xé Nát trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
 22,9% số trận · thắng 48,9%
@@ -2188,11 +2165,38 @@ Gộp từ build: Rend/Melee Dwiftuh [Lockbuilds.com].
 Số liệu 30 ngày: 22,9% số trận chơi lối này, thắng 48,9%.
 ```
 
+### Sensu Melee Spirit Hybrid · Gun/AP
+
+Max Xé Nát trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
+21,3% số trận · thắng 52,0%
+
+| Khung | Trang bị | Ghi chú |
+|---|---|---|
+| Đi lane (0–10′) | Mystic Burst, Stalker, Sprint Boots, Spirit Strike, Extra Health | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Giữa trận: sát thương | Bullet Resist Shredder, Melee Charge, Fortitude, Tankbuster | Nguồn sát thương chính của lối. |
+| Giữa trận: hồi chiêu & tầm chiêu | Compress Cooldown, Duration Extender | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: cơ động | Enduring Speed, Fleetfoot | Chạy map, đuổi và thoát. |
+| Cuối trận: đồ chủ lực | Hunter's Aura, Superior Cooldown, Superior Duration | Đủ tiền thì mua theo thứ tự. |
+| Cuối trận: sống sót | Warp Stone, Ethereal Shift | Trận kéo dài thì lên để không bị bắt chết. |
+| Thay thế mạnh | Glass Cannon, Crippling Headshot, Silencer, Frenzy | Thay thế tốt khi cuối trận. |
+| Chống hồi máu | Inhibitor, Spirit Burn, Toxic Bullets | Khi địch hồi máu nhiều. |
+| Kháng phép | Spirit Resilience, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
+| Kháng đạn | Battle Vest, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
+| Giải khống chế | Debuff Reducer, Unstoppable, Dispel Magic | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
+
+```
+Nâng kỹ năng: max Xé Nát, rồi Dấu Kẻ Rình Mồi, rồi Đêm Vĩnh Hằng, rồi Đánh Hơi Mùi Máu.
+Hết ô thì bán theo thứ tự: Stalker.
+Không nên mua: Spirit Snatch, Crushing Fists (thắng thấp hơn món cùng giá).
+Gộp từ build: Sensu Rank 1 Melee Spirit HYBRID Build.
+Số liệu 30 ngày: 21,3% số trận chơi lối này, thắng 52,0%.
+```
+
 ## Graves
 
 Thắng chung **57,3%** (hạng 1/44)
 
-### Graves Trâu Bò · Tank
+### Jamlex Tank Graves · Tank
 
 Max Bình Đầu Lâu Cảm Tử trước. Lên máu và kháng thật dày, lao vào trước giữ giao tranh.  
 59,9% số trận · thắng 60,7%
@@ -2216,7 +2220,7 @@ Gộp từ build: Jamlex Tank Graves; Jamlex Tank Graves but Tankier.
 Số liệu 30 ngày: 59,9% số trận chơi lối này, thắng 60,7%.
 ```
 
-### Kẻ Đào Mồ Độc Dược · Gun
+### Toxic Undertaker · Gun
 
 Max Đất Nứt Quỷ Vồ trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 24,3% số trận · thắng 55,8%
@@ -2240,7 +2244,7 @@ Gộp từ build: GRAVES TOXIC UNDERTAKER [60% WR] [deadlocklabs.gg].
 Số liệu 30 ngày: 24,3% số trận chơi lối này, thắng 55,8%.
 ```
 
-### Graves Lai Chuẩn · Gun/AP
+### Graves Hybrid · Gun/AP
 
 Max Đất Nứt Quỷ Vồ trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 15,7% số trận · thắng 58,7%
@@ -2268,7 +2272,7 @@ Số liệu 30 ngày: 15,7% số trận chơi lối này, thắng 58,7%.
 
 Thắng chung **54,3%** (hạng 8/44)
 
-### Ác Quỷ Xả Đạn · Gun
+### The Demon · Gun
 
 Max Dao Gây Ngủ trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 74,7% số trận · thắng 53,8%
@@ -2292,7 +2296,7 @@ Gộp từ build: THE DEMON BUILD - deadlocked.gg; Parzelion's Haze Build.
 Số liệu 30 ngày: 74,7% số trận chơi lối này, thắng 53,8%.
 ```
 
-### Haze Phép Bự Con · AP
+### Big Gordo AP · AP
 
 Max Dao Gây Ngủ trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 25,3% số trận · thắng 56,7%
@@ -2322,7 +2326,7 @@ Số liệu 30 ngày: 25,3% số trận chơi lối này, thắng 56,7%.
 
 Thắng chung **48,7%** (hạng 24/44)
 
-### Cơn Thịnh Nộ Dung Nham · Gun/AP Burst
+### Molten Fury · Gun/AP Burst
 
 Max Thiêu Đốt trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép. Ít đồ trâu, dồn hết vào sát thương.  
 37,8% số trận · thắng 50,2%
@@ -2346,7 +2350,7 @@ Gộp từ build: SN|P3R : Molten Fury.
 Số liệu 30 ngày: 37,8% số trận chơi lối này, thắng 50,2%.
 ```
 
-### Xé Toạc Và Thiêu Rụi · Gun/AP Trâu
+### Rend and Burn · Gun/AP Trâu
 
 Max Thiêu Đốt trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép. Thêm máu và kháng để sống lâu khi bị lao vào.  
 62,2% số trận · thắng 47,4%
@@ -2375,7 +2379,7 @@ Số liệu 30 ngày: 62,2% số trận chơi lối này, thắng 47,4%.
 
 Thắng chung **55,4%** (hạng 4/44)
 
-### Siêu Bom Gánh Team · AP
+### Mega Bomb Carry · AP
 
 Max Bom Tinh Chất trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 87,4% số trận · thắng 57,6%
@@ -2403,7 +2407,7 @@ Gộp từ build: MEGA BOMB CARRY - deadlocked.gg; ReyNetic Bomb Build 130k DMG 
 Số liệu 30 ngày: 87,4% số trận chơi lối này, thắng 57,6%.
 ```
 
-### Kẻ Ném Bom Máu · Gun
+### Blood Bomber · Gun
 
 Max Hút Sinh Mệnh trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 12,6% số trận · thắng 52,2%
@@ -2434,7 +2438,7 @@ Số liệu 30 ngày: 12,6% số trận chơi lối này, thắng 52,2%.
 
 Thắng chung **56,3%** (hạng 2/44)
 
-### Rồng Hỗ Trợ · Hỗ trợ
+### Dragon Support · Hỗ trợ
 
 Max Sách Gọi Rồng trước. Đứng sau đồng đội, hồi máu, tạo khiên và cứu người; đồ thiên về giữ cả đội sống.  
 74,0% số trận · thắng 56,9%
@@ -2442,10 +2446,11 @@ Max Sách Gọi Rồng trước. Đứng sau đồng đội, hồi máu, tạo k
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
 | Đi lane (0–10′) | High-Velocity Rounds, Grit, Healing Rite, Guardian Ward, Extra Spirit, Sprint Boots, Mystic Expansion | Mua từ trái sang phải. |
-| Giữa trận: hồi chiêu & tầm chiêu | Compress Cooldown, Improved Spirit, Duration Extender, Superior Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: sức mạnh chiêu | Slowing Hex, Improved Spirit | Nguồn sát thương chính của lối. |
+| Giữa trận: hồi chiêu & tầm chiêu | Compress Cooldown, Duration Extender, Superior Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: trâu & hồi máu | Trophy Collector, Healbane, Rescue Beam | Đủ trâu để vào giao tranh. |
-| Cuối trận | Superior Duration, Divine Barrier, Refresher, Spirit Burn, Scourge | Đủ tiền thì mua theo thứ tự. |
-| Thay thế mạnh | Mystic Reverb, Cheat Death | Thay thế tốt khi cuối trận. |
+| Cuối trận | Knockdown, Divine Barrier, Refresher, Spirit Burn, Scourge | Đủ tiền thì mua theo thứ tự. |
+| Thay thế mạnh | Superior Duration, Mystic Reverb, Cheat Death | Thay thế tốt khi cuối trận. |
 | Kháng phép | Indomitable, Spellbreaker, Spirit Shielding | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
@@ -2457,7 +2462,7 @@ Gộp từ build: BEST SUPPORT PAIGE BUILD - deadlocked.gg; PAIGE DRAGON SUPPORT
 Số liệu 30 ngày: 74,0% số trận chơi lối này, thắng 56,9%.
 ```
 
-### Paige Phép Dồn Sát Thương · AP
+### Spell Spammer · AP
 
 Max Sách Gọi Rồng trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 26,0% số trận · thắng 56,1%
@@ -2486,7 +2491,7 @@ Số liệu 30 ngày: 26,0% số trận chơi lối này, thắng 56,1%.
 
 Thắng chung **45,8%** (hạng 38/44)
 
-### Trận Chiến Gối Điên Rồ · AP
+### World's Craziest Pillow Fight · AP
 
 Max Ném Gối trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 42,3% số trận · thắng 47,4%
@@ -2510,7 +2515,7 @@ Gộp từ build: The World's Craziest Pillow Fight, But Crazier; The World's Cr
 Số liệu 30 ngày: 42,3% số trận chơi lối này, thắng 47,4%.
 ```
 
-### Bé Ngái Ngủ Hỗ Trợ · Hỗ trợ
+### Sleepy Little Support · Hỗ trợ
 
 Max Đi Ké trước. Đứng sau đồng đội, hồi máu, tạo khiên và cứu người; đồ thiên về giữ cả đội sống.  
 37,4% số trận · thắng 44,8%
@@ -2518,10 +2523,10 @@ Max Đi Ké trước. Đứng sau đồng đội, hồi máu, tạo khiên và c
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
 | Đi lane (0–10′) | Extra Charge, Grit, Extra Spirit, Sprint Boots, Healing Rite, Mystic Expansion | Mua từ trái sang phải. |
-| Giữa trận: sát thương | Improved Spirit, Duration Extender | Nguồn sát thương chính của lối. |
-| Giữa trận: trâu & hồi máu | Trophy Collector, Guardian Ward, Healing Booster, Healbane, Restorative Locket, Healing Nova | Đủ trâu để vào giao tranh. |
-| Cuối trận: đồ chủ lực | Superior Duration, Mystic Reverb, Spirit Burn | Đủ tiền thì mua theo thứ tự. |
-| Cuối trận: sống sót | Divine Barrier, Healing Tempo | Trận kéo dài thì lên để không bị bắt chết. |
+| Giữa trận: sức mạnh chiêu | Improved Spirit, Duration Extender | Nguồn sát thương chính của lối. |
+| Giữa trận: hồi máu & bảo vệ đồng đội | Guardian Ward, Restorative Locket, Healing Nova | Giữ đồng đội sống trong giao tranh. |
+| Giữa trận: trâu & hồi máu | Trophy Collector, Healing Booster, Healbane | Đủ trâu để vào giao tranh. |
+| Cuối trận | Superior Duration, Divine Barrier, Healing Tempo, Mystic Reverb, Spirit Burn | Đủ tiền thì mua theo thứ tự. |
 | Thay thế mạnh | Torment Pulse, Scourge, Escalating Exposure, Cheat Death | Thay thế tốt khi cuối trận. |
 | Kháng phép | Witchmail, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
@@ -2535,7 +2540,7 @@ Gộp từ build: Best Support Rem Build - deadlocked.gg; Sleepy little guy!!!.
 Số liệu 30 ngày: 37,4% số trận chơi lối này, thắng 44,8%.
 ```
 
-### Rem Đánh Gần · Melee
+### Pillow Brawler · Melee
 
 Max Ném Gối trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
 20,2% số trận · thắng 44,7%
@@ -2564,7 +2569,7 @@ Số liệu 30 ngày: 20,2% số trận chơi lối này, thắng 44,7%.
 
 Thắng chung **55,6%** (hạng 3/44)
 
-### Xả Cầu Điện, Ult Siêu Cấp · AP
+### Spam Balls, Super Ult · AP
 
 Max Quá Tải Năng Lượng trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 85,9% số trận · thắng 56,5%
@@ -2573,7 +2578,8 @@ Max Quá Tải Năng Lượng trước. Dồn sát thương bằng chiêu, lên 
 |---|---|---|
 | Đi lane (0–10′) | Extra Regen, Extra Stamina, Opening Rounds, Extra Spirit, Extra Charge, Mystic Expansion | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Farm rừng | Monster Rounds | Đẩy lane xong thì vào rừng farm. |
-| Giữa trận: sát thương chiêu | Suppressor, Improved Spirit, Mystic Vulnerability, Mystic Slow | Nguồn sát thương chính của lối. |
+| Giữa trận: sát thương chiêu | Improved Spirit, Mystic Vulnerability | Nguồn sát thương chính của lối. |
+| Giữa trận: khống chế | Suppressor, Mystic Slow | Làm chậm, hất ngã, câm lặng để giữ mục tiêu cho đồng đội. |
 | Giữa trận: hồi chiêu & tầm chiêu | Arcane Surge, Duration Extender | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: trâu & hồi máu | Healbane, Spirit Lifesteal | Đủ trâu để vào giao tranh. |
 | Cuối trận | Superior Duration, Greater Expansion, Spirit Burn, Lightning Scroll, Diviner's Kevlar | Đủ tiền thì mua theo thứ tự. |
@@ -2591,7 +2597,7 @@ Gộp từ build: SPAM BALLS AND SUPER ULTIMATE - deadlocked.gg; Ball Out with S
 Số liệu 30 ngày: 85,9% số trận chơi lối này, thắng 56,5%.
 ```
 
-### Seven Lai Chuẩn · Gun/AP
+### Storm Hybrid · Gun/AP
 
 Max Quá Tải Năng Lượng trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 14,1% số trận · thắng 54,7%
@@ -2619,7 +2625,7 @@ Số liệu 30 ngày: 14,1% số trận chơi lối này, thắng 54,7%.
 
 Thắng chung **48,0%** (hạng 29/44)
 
-### Nước Cờ Phép · AP Burst
+### Spirit Gambit · AP Burst
 
 Max Khai Cuộc Tượng trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục. Ít đồ trâu, dồn hết vào sát thương.  
 26,6% số trận · thắng 48,2%
@@ -2643,7 +2649,7 @@ Gộp từ build: Fleed's Spirit Gambit (Updated for Patch!); SOLOMON CHECKMATE 
 Số liệu 30 ngày: 26,6% số trận chơi lối này, thắng 48,2%.
 ```
 
-### Chiếu Tướng Phép · AP Trâu
+### Checkmate Spirit · AP Trâu
 
 Max Xuất Quân Hậu trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục. Thêm máu và kháng để sống lâu khi bị lao vào.  
 73,4% số trận · thắng 48,6%
@@ -2672,7 +2678,7 @@ Số liệu 30 ngày: 73,4% số trận chơi lối này, thắng 48,6%.
 
 Thắng chung **45,6%** (hạng 40/44)
 
-### Mục Sư Số Một · Gun Burst
+### Top 1 Priest · Gun Burst
 
 Max Cơn Thịnh Nộ Của Chúa trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng. Ít đồ trâu, dồn hết vào sát thương.  
 37,8% số trận · thắng 45,6%
@@ -2697,7 +2703,7 @@ Gộp từ build: TOP 1 PRIEST NA - SHMUCK; Possibly Solved Venator Dopamine Max
 Số liệu 30 ngày: 37,8% số trận chơi lối này, thắng 45,6%.
 ```
 
-### Venator Đã Giải Mã · Gun Trâu
+### Solved Venator · Gun Trâu
 
 Max Cơn Thịnh Nộ Của Chúa trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng. Thêm máu và kháng để sống lâu khi bị lao vào.  
 62,2% số trận · thắng 46,6%
@@ -2729,7 +2735,7 @@ Số liệu 30 ngày: 62,2% số trận chơi lối này, thắng 46,6%.
 
 Thắng chung **53,2%** (hạng 9/44)
 
-### Hào Quang Đau Đớn · AP
+### Pain Aura · AP
 
 Max Điện Kích Phản Đòn trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 86,8% số trận · thắng 54,9%
@@ -2755,7 +2761,7 @@ Gộp từ build: RawDawger (TTV RawDawgerDL); VICTOR PAIN AURA TANK [61% WR] [d
 Số liệu 30 ngày: 86,8% số trận chơi lối này, thắng 54,9%.
 ```
 
-### Frankenstein Bất Tử · Melee
+### Frankenstein Never Dies · Melee
 
 Max Xác Sống Trỗi Dậy trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
 13,2% số trận · thắng 55,1%
@@ -2786,7 +2792,7 @@ Số liệu 30 ngày: 13,2% số trận chơi lối này, thắng 55,1%.
 
 Thắng chung **49,5%** (hạng 19/44)
 
-### Tay Súng Tuyệt Đối · Gun Burst
+### Turbo Absolute Gun · Gun Burst
 
 Max Cất Cánh trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng. Ít đồ trâu, dồn hết vào sát thương.  
 24,5% số trận · thắng 48,1%
@@ -2810,7 +2816,7 @@ Gộp từ build: turbo absolute gun vindicta 95% WR top 10 EU RU NA; APZ Carry 
 Số liệu 30 ngày: 24,5% số trận chơi lối này, thắng 48,1%.
 ```
 
-### Thợ Săn Tầm Xa Số 1 · Gun Trâu
+### Rank #1 Long Range · Gun Trâu
 
 Max Cọc Trói trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng. Thêm máu và kháng để sống lâu khi bị lao vào.  
 75,5% số trận · thắng 51,1%
