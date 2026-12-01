@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { img } from "@/lib/img";
 import { BOARD_COLS, BOARD_ROW, type Item, type ItemGroup, type Slot } from "@/lib/types";
 import { Hover } from "../Hover";
@@ -67,6 +67,88 @@ function ImbueBanner({ ability, slot, heroColor }: { ability?: Item; slot: numbe
 
 const isImbue = (i: Item) => Boolean(i.tooltip?.imbue);
 
+/** Giỏ hàng trắng trong vòng đỏ: bán khi hết ô trang bị (như trong game) */
+function CartIcon() {
+  return (
+    <svg viewBox="0 0 24 24" className="h-3 w-3" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+      <path d="M2.5 3.5h3l2.2 11h10.6l2.2-8H7" />
+      <circle cx="9.5" cy="19.5" r="1.6" fill="currentColor" stroke="none" />
+      <circle cx="17" cy="19.5" r="1.6" fill="currentColor" stroke="none" />
+    </svg>
+  );
+}
+
+/**
+ * Chữ thời gian admin nhập → nhãn dễ đọc:
+ * "8" → "~8 phút" · "1-2" → "~1–2 phút" · "-3" → "≤3 phút" · "20+" → "20+ phút" · "8:30" → "~8:30 phút"
+ */
+export function formatBuyTime(raw: string): { short: string; long: string } {
+  const s = raw.trim().replace(/^~\s*/, "").replace(/\s*(phút|ph|p|min|m)\.?$/i, "");
+  const t = String.raw`(\d{1,2}(?::\d{2})?)`;
+  let m;
+  if ((m = new RegExp(`^${t}\\s*[-–~]\\s*${t}$`).exec(s))) return { short: `~${m[1]}–${m[2]} phút`, long: `Mua trong khoảng phút ${m[1]} đến phút ${m[2]} của trận` };
+  if ((m = new RegExp(`^(?:[-–<≤]|trước)\\s*${t}$`, "i").exec(s))) return { short: `≤${m[1]} phút`, long: `Mua trước phút ${m[1]} của trận` };
+  if ((m = new RegExp(`^(?:${t}\\s*\\+|(?:[>≥]|sau)\\s*${t})$`, "i").exec(s))) {
+    const v = m[1] ?? m[2];
+    return { short: `${v}+ phút`, long: `Mua sau phút ${v} của trận` };
+  }
+  if ((m = new RegExp(`^${t}$`).exec(s))) return { short: `~${m[1]} phút`, long: `Mua vào khoảng phút ${m[1]} của trận` };
+  return { short: raw.trim(), long: `Thời gian mua: ${raw.trim()}` };
+}
+
+/** Admin nhập phút: đang gõ thì là ô chữ, gõ xong (rời ô) tự hiện thành nhãn "⏱ ~8 phút"; bấm nhãn để sửa */
+function TimeInput({ value, onChange, label }: { value: string; onChange: (v: string) => void; label: string }) {
+  const [editing, setEditing] = useState(false);
+  if (value.trim() && !editing)
+    return (
+      <button
+        type="button"
+        onClick={(e) => {
+          stop(e);
+          setEditing(true);
+        }}
+        onPointerDown={stop}
+        aria-label={`Sửa thời gian mua ${label}`}
+        className="cursor-text rounded-full hover:ring-1 hover:ring-gold/60"
+      >
+        <BuyTime raw={value} />
+      </button>
+    );
+  return (
+    <input
+      autoFocus={editing}
+      value={value}
+      onChange={(e) => onChange(e.target.value)}
+      onFocus={() => setEditing(true)}
+      onBlur={() => setEditing(false)}
+      onKeyDown={(e) => e.key === "Enter" && (e.target as HTMLInputElement).blur()}
+      onClick={stop}
+      onPointerDown={stop}
+      maxLength={8}
+      placeholder="⏱ phút"
+      title="Phút mua: 8 · 1-2 (khoảng) · -3 (trước phút 3) · 20+ (sau phút 20)"
+      aria-label={`Thời gian mua ${label}`}
+      className="w-[64px] rounded-full bg-black/40 px-1 text-center text-[10.5px] font-bold text-[#8ff5d2] outline-none ring-1 ring-inset ring-[#8ff5d2]/30 placeholder:font-normal placeholder:text-text/35 focus:bg-black/70"
+    />
+  );
+}
+
+function BuyTime({ raw }: { raw: string }) {
+  const { short, long } = formatBuyTime(raw);
+  return (
+    <span
+      title={long}
+      className="flex items-center gap-1 whitespace-nowrap rounded-full bg-[#8ff5d2]/12 px-1.5 py-px text-[10.5px] font-bold leading-[15px] text-[#8ff5d2] ring-1 ring-inset ring-[#8ff5d2]/30"
+    >
+      <svg viewBox="0 0 24 24" className="h-3 w-3 shrink-0" fill="none" stroke="currentColor" strokeWidth="2.6" aria-hidden>
+        <circle cx="12" cy="12" r="9" />
+        <path d="M12 7v5l3 2" strokeLinecap="round" />
+      </svg>
+      {short}
+    </span>
+  );
+}
+
 /** Ngăn cú bấm trong ô (nhập giờ, bật/tắt bán) mở bảng chọn trang bị của khung */
 const stop = (e: React.SyntheticEvent) => e.stopPropagation();
 
@@ -80,7 +162,10 @@ function ItemTile({
   onRemove,
   onTime,
   onToggleSell,
+  dnd,
 }: {
+  /** Admin: kéo icon để đổi thứ tự / chuyển khung; thả lên ô này = chèn trước nó */
+  dnd?: { onStart: () => void; onEnd: () => void; onDrop: () => void; over: boolean; onOver: (on: boolean) => void };
   item: Item;
   /** Ô kỹ năng được phù phép (chỉ với trang bị phù phép) */
   imbueSlot?: number;
@@ -97,8 +182,45 @@ function ItemTile({
   const style = item.slot ? SLOT_STYLE[item.slot] : null;
   const ability = imbueSlot == null ? undefined : abilities[imbueSlot];
   const tile = (
-    <div className="group/tile relative flex w-[76px] flex-col items-center gap-0.5">
-      <div className={`relative grid h-12 w-12 place-items-center rounded-md border ${style?.border ?? "border-line"} ${style?.bg ?? "bg-panel-2"}`}>
+    <div
+      className={`group/tile relative flex w-[76px] flex-col items-center gap-0.5 rounded-md ${
+        dnd?.over ? "shadow-[-5px_0_0_-2px_var(--color-gold)]" : ""
+      }`}
+      onDragOver={
+        dnd &&
+        ((e) => {
+          e.preventDefault();
+          e.stopPropagation();
+          dnd.onOver(true);
+        })
+      }
+      onDragLeave={dnd && (() => dnd.onOver(false))}
+      onDrop={
+        dnd &&
+        ((e) => {
+          e.preventDefault();
+          e.stopPropagation();
+          dnd.onDrop();
+        })
+      }
+    >
+      <div
+        draggable={Boolean(dnd)}
+        onDragStart={
+          dnd &&
+          ((e) => {
+            e.stopPropagation();
+            e.dataTransfer.effectAllowed = "move";
+            e.dataTransfer.setData("text/plain", String(item.id));
+            dnd.onStart();
+          })
+        }
+        onDragEnd={dnd && (() => dnd.onEnd())}
+        title={dnd ? "Kéo để đổi thứ tự / chuyển sang khung khác" : undefined}
+        className={`relative grid h-12 w-12 place-items-center rounded-md border ${style?.border ?? "border-line"} ${style?.bg ?? "bg-panel-2"} ${
+          dnd ? "cursor-grab active:cursor-grabbing" : ""
+        }`}
+      >
         {item.image && <img src={img(item.image, 96)} alt="" loading="lazy" className="h-9 w-9 object-contain" />}
         {/* Góc dưới phải: bậc */}
         {item.tier && (
@@ -133,31 +255,22 @@ function ItemTile({
             title={sell ? "Bán khi hết ô trang bị" : "Đánh dấu: bán khi hết ô trang bị"}
             aria-label={sell ? `Bỏ đánh dấu bán ${item.name}` : `Đánh dấu bán ${item.name}`}
             aria-pressed={Boolean(sell)}
-            className={`absolute -bottom-1.5 -left-1.5 grid h-[18px] min-w-[18px] place-items-center rounded-full px-1 text-[9px] font-black leading-none ring-1 ring-black/70 ${
+            className={`absolute -bottom-1 -left-1.5 grid h-[18px] w-[18px] place-items-center rounded-full ring-2 ring-black/70 ${
               sell
-                ? "bg-[#e0533d] text-white"
-                : "hidden bg-black/70 text-text/60 hover:text-white group-hover/tile:grid"
+                ? "bg-[#d8392b] text-white shadow-[0_0_6px_rgba(216,57,43,0.7)]"
+                : "hidden bg-black/75 text-text/50 hover:text-white group-hover/tile:grid"
             } ${onToggleSell ? "cursor-pointer" : "cursor-default"}`}
           >
-            Bán
+            <CartIcon />
           </button>
         )}
       </div>
       <span className="line-clamp-2 w-full text-center text-[11px] leading-tight text-text/80 [overflow-wrap:anywhere]">{item.name}</span>
       {/* Thời gian mua: admin nhập, người xem chỉ thấy khi có */}
       {onTime ? (
-        <input
-          value={time ?? ""}
-          onChange={(e) => onTime(e.target.value)}
-          onClick={stop}
-          onPointerDown={stop}
-          maxLength={8}
-          placeholder="⏱ phút"
-          aria-label={`Thời gian mua ${item.name}`}
-          className="w-14 rounded bg-black/40 px-1 text-center text-[10px] text-[#8ff5d2] outline-none placeholder:text-text/30 focus:bg-black/70"
-        />
+        <TimeInput value={time ?? ""} onChange={onTime} label={item.name} />
       ) : (
-        time && <span className="text-[10px] font-semibold leading-tight text-[#8ff5d2]">⏱ {time}</span>
+        time && <BuyTime raw={time} />
       )}
       {onRemove && (
         <button
@@ -174,12 +287,26 @@ function ItemTile({
       )}
     </div>
   );
+  const imbueBanner = isImbue(item) && imbueSlot != null;
   return (
     <Hover
       content={
-        isImbue(item) && imbueSlot != null ? (
+        imbueBanner || time || sell ? (
           <div className="w-[460px] max-w-[calc(100vw-16px)]">
-            <ImbueBanner ability={ability} slot={imbueSlot} heroColor={heroColor} />
+            {imbueBanner && <ImbueBanner ability={ability} slot={imbueSlot} heroColor={heroColor} />}
+            {(time || sell) && (
+              <div className="mb-1.5 flex flex-wrap items-center gap-x-4 gap-y-1 rounded-lg border border-white/15 bg-[#171b1a] px-3 py-2 text-sm font-semibold shadow-lg">
+                {time && <span className="text-[#8ff5d2]">⏱ {formatBuyTime(time).long}</span>}
+                {sell && (
+                  <span className="flex items-center gap-1.5 text-[#ff8a7a]">
+                    <span className="grid h-5 w-5 place-items-center rounded-full bg-[#d8392b] text-white">
+                      <CartIcon />
+                    </span>
+                    Bán khi hết ô trang bị
+                  </span>
+                )}
+              </div>
+            )}
             <ItemTooltipCard item={item} />
           </div>
         ) : (
@@ -317,6 +444,45 @@ export function ItemBoard({
   };
   const end = () => (drag.current = null);
 
+  // Kéo thả trang bị: đổi thứ tự trong khung hoặc chuyển sang khung khác (kèm giờ mua, phù phép, đánh dấu bán)
+  const itemDrag = useRef<{ from: string; id: number } | null>(null);
+  const [dropAt, setDropAt] = useState<string | null>(null);
+  const moveItem = (toId: string, beforeId?: number) => {
+    const d = itemDrag.current;
+    itemDrag.current = null;
+    setDropAt(null);
+    if (!d || d.id === beforeId) return;
+    const from = groups.find((g) => g.id === d.from);
+    const to = groups.find((g) => g.id === toId);
+    if (!from || !to || (from !== to && to.items.includes(d.id))) return;
+    const insert = (list: number[]) => {
+      const rest = list.filter((x) => x !== d.id);
+      const at = beforeId == null ? -1 : rest.indexOf(beforeId);
+      return at < 0 ? [...rest, d.id] : [...rest.slice(0, at), d.id, ...rest.slice(at)];
+    };
+    if (from === to) return update(to.id, { items: insert(to.items) });
+    const key = String(d.id);
+    const omit = <T,>(r: Record<string, T> | undefined) => Object.fromEntries(Object.entries(r ?? {}).filter(([k]) => k !== key));
+    const carry = <T,>(r: Record<string, T> | undefined, into: Record<string, T> | undefined) =>
+      r?.[key] === undefined ? (into ?? {}) : { ...into, [key]: r[key] };
+    const sold = from.sell?.includes(d.id);
+    onChange?.(
+      groups.map((g) =>
+        g.id === from.id
+          ? { ...g, items: g.items.filter((x) => x !== d.id), times: omit(g.times), imbue: omit(g.imbue), sell: g.sell?.filter((x) => x !== d.id) }
+          : g.id === to.id
+            ? {
+                ...g,
+                items: insert(g.items),
+                times: carry(from.times, g.times),
+                imbue: carry(from.imbue, g.imbue),
+                sell: sold ? [...(g.sell ?? []), d.id] : g.sell,
+              }
+            : g,
+      ),
+    );
+  };
+
   const sel = groups.find((g) => g.id === selected) ?? null;
 
   return (
@@ -418,7 +584,29 @@ export function ItemBoard({
                 ) : (
                   g.note && <p className="px-3 pt-1.5 text-xs text-text/55">{g.note}</p>
                 )}
-                <div className="flex flex-1 flex-wrap content-start gap-2 overflow-auto p-2.5">
+                <div
+                  className={`flex flex-1 flex-wrap content-start gap-2 overflow-auto p-2.5 ${
+                    dropAt === `${g.id}:end` ? "bg-gold/10 outline-1 -outline-offset-4 outline-dashed outline-gold/60" : ""
+                  }`}
+                  onDragOver={
+                    edit
+                      ? (e) => {
+                          if (!itemDrag.current) return;
+                          e.preventDefault();
+                          setDropAt(`${g.id}:end`);
+                        }
+                      : undefined
+                  }
+                  onDragLeave={edit ? () => setDropAt((v) => (v === `${g.id}:end` ? null : v)) : undefined}
+                  onDrop={
+                    edit
+                      ? (e) => {
+                          e.preventDefault();
+                          moveItem(g.id);
+                        }
+                      : undefined
+                  }
+                >
                   {list.map((item) => (
                     <ItemTile
                       key={item.id}
@@ -428,6 +616,21 @@ export function ItemBoard({
                       heroColor={heroColor}
                       time={g.times?.[item.id]}
                       sell={g.sell?.includes(item.id)}
+                      dnd={
+                        edit
+                          ? {
+                              onStart: () => (itemDrag.current = { from: g.id, id: item.id }),
+                              onEnd: () => {
+                                itemDrag.current = null;
+                                setDropAt(null);
+                              },
+                              onDrop: () => moveItem(g.id, item.id),
+                              over: dropAt === `${g.id}:${item.id}`,
+                              onOver: (on) =>
+                                setDropAt((v) => (on ? `${g.id}:${item.id}` : v === `${g.id}:${item.id}` ? null : v)),
+                            }
+                          : undefined
+                      }
                       onRemove={edit ? () => update(g.id, { items: g.items.filter((id) => id !== item.id) }) : undefined}
                       onTime={edit ? (v) => update(g.id, { times: { ...g.times, [item.id]: v } }) : undefined}
                       onToggleSell={
@@ -500,6 +703,12 @@ function ItemPicker({
   const [slot, setSlot] = useState<Slot | "all">("all");
   const [q, setQ] = useState("");
   const f = fold(q.trim());
+
+  // Đẩy trang sang trái bằng bề rộng bảng (màn rộng) để khung bên phải không bị che
+  useEffect(() => {
+    document.body.classList.add("item-picker-open");
+    return () => document.body.classList.remove("item-picker-open");
+  }, []);
   const shown = (items ?? []).filter(
     (i) => (slot === "all" || i.slot === slot) && (!f || fold(`${i.name} ${i.nameAlt}`).includes(f)),
   );

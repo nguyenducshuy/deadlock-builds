@@ -385,6 +385,20 @@ function Related({ title, items, bar }: { title: string; items: { name: string; 
 
 // ---------------- Kỹ năng ----------------
 
+type StatGroup = { title: string | null; stats: Stat[] };
+
+/** Gom các nhóm có tiêu đề và đúng 1 ô liền nhau thành một cụm (hiển thị lưới 2 cột) */
+function packGroups(groups: StatGroup[]): StatGroup[][] {
+  const out: StatGroup[][] = [];
+  const single = (g: StatGroup) => Boolean(g.title) && g.stats.length === 1;
+  for (const g of groups) {
+    const last = out[out.length - 1];
+    if (last && single(g) && single(last[0])) last.push(g);
+    else out.push([g]);
+  }
+  return out;
+}
+
 function Badge({ children, title }: { children: React.ReactNode; title: string }) {
   return (
     <span title={title} className="flex items-center gap-1.5 rounded bg-black/45 px-2.5 py-1 text-[16px] font-bold text-white ring-1 ring-inset ring-white/10">
@@ -393,7 +407,14 @@ function Badge({ children, title }: { children: React.ReactNode; title: string }
   );
 }
 
-export function AbilityTooltipCard({ ability }: { ability: Item }) {
+export function AbilityTooltipCard({
+  ability,
+  altOf,
+}: {
+  ability: Item;
+  /** Tên kỹ năng chính khi đây là dạng thứ hai (Silver dạng sói) */
+  altOf?: string;
+}) {
   const t: AbilityTooltip | undefined = ability.abilityTooltip;
   return (
     <div className="w-[600px] max-w-[calc(100vw-16px)] space-y-1.5">
@@ -405,6 +426,9 @@ export function AbilityTooltipCard({ ability }: { ability: Item }) {
               <div className="font-display text-[32px] leading-none text-white">{ability.name}</div>
               <div className="mt-1.5 flex flex-wrap items-center gap-2 text-[13px] text-white/55">
                 {t?.kind && <span className="font-bold uppercase tracking-wide text-[#7ff0c8]">{t.kind}</span>}
+                {altOf && (
+                  <span className="rounded bg-[#c98a4a]/20 px-1.5 py-0.5 font-bold text-[#ffc58a]">Dạng biến hình · thay cho {altOf}</span>
+                )}
                 {ability.nameAlt && <span>{ability.nameAlt}</span>}
               </div>
             </div>
@@ -451,12 +475,24 @@ export function AbilityTooltipCard({ ability }: { ability: Item }) {
             t.sections.map((s, i) => (
               <div key={i} className="space-y-2.5">
                 <Html html={s.html} className="text-[16px] leading-relaxed" />
-                {s.groups.map((g, gi) => (
-                  <div key={gi} className="space-y-1">
-                    {g.title && <div className="text-[14px] font-bold text-white/85">{g.title}</div>}
-                    <BoxGrid list={g.stats} box={abilityBox} />
-                  </div>
-                ))}
+                {packGroups(s.groups).map((run, gi) =>
+                  run.length > 1 ? (
+                    // Nhiều nhóm một ô liền nhau (vd: 4 chất bài của Wraith) → lưới 2 cột như trong game
+                    <div key={gi} className="grid grid-cols-2 gap-x-1 gap-y-1.5">
+                      {run.map((g, ri) => (
+                        <div key={ri} className="flex flex-col gap-1">
+                          <div className="text-[12px] font-bold uppercase tracking-wide text-white/70">{g.title}</div>
+                          <StatBox s={g.stats[0]} box={abilityBox(g.stats[0])} />
+                        </div>
+                      ))}
+                    </div>
+                  ) : (
+                    <div key={gi} className="space-y-1">
+                      {run[0].title && <div className="text-[14px] font-bold text-white/85">{run[0].title}</div>}
+                      <BoxGrid list={run[0].stats} box={abilityBox} />
+                    </div>
+                  ),
+                )}
                 <RowGrid list={s.basic} bg="bg-[#2a282e]" />
               </div>
             ))
@@ -465,6 +501,15 @@ export function AbilityTooltipCard({ ability }: { ability: Item }) {
           )}
 
           {t && <MoreStats title="Thông số khác" list={t.extras} label="text-white/70" />}
+
+          {ability.sub && (
+            <div className="flex flex-wrap items-center gap-2 rounded bg-[#2a282e] px-3 py-2 text-[14px] text-white/75">
+              <span className="font-bold text-[#ffc58a]">Dạng biến hình:</span>
+              <PropIcon src={img(ability.sub.image, 64) ?? null} className="h-6 w-6" />
+              <b className="text-white">{ability.sub.name}</b>
+              <span className="text-white/45">(dùng chung điểm nâng cấp)</span>
+            </div>
+          )}
         </div>
       </div>
 

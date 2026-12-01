@@ -3,7 +3,7 @@
 import { img } from "@/lib/img";
 import { ABILITY_COUNT, MAX_STEPS_PER_ABILITY, normalizeOrder, type Item } from "@/lib/types";
 import { Hover } from "../Hover";
-import { AbilityTooltipCard } from "../tooltips";
+import { AbilityTooltipCard, ItemTooltipCard } from "../tooltips";
 
 const COLS = ABILITY_COUNT * MAX_STEPS_PER_ABILITY;
 const DEFAULT_COST = [1, 2, 5];
@@ -67,15 +67,29 @@ export function SkillPath({
                 <td className="sticky left-0 z-10 bg-[#1b1f1e]">
                   <div className="flex items-center">
                     {a ? <Hover content={<AbilityTooltipCard ability={a} />}>{label}</Hover> : label}
+                    {/* Kỹ năng dạng thứ hai (Silver dạng sói), dùng chung lượt nâng */}
+                    {a?.sub && (
+                      <Hover className="-ml-1 mr-1.5 inline-flex" content={<AbilityTooltipCard ability={a.sub} altOf={a.name} />}>
+                        <span
+                          tabIndex={0}
+                          aria-label={`Dạng biến hình: ${a.sub.name}`}
+                          className="grid h-6 w-6 shrink-0 cursor-help place-items-center rounded-full ability-dot ring-1 ring-black/60"
+                        >
+                          {a.sub.image && <img src={img(a.sub.image, 64)} alt="" className="h-4 w-4 object-contain" />}
+                        </span>
+                      </Hover>
+                    )}
                     {/* Trang bị phù phép cho kỹ năng này */}
                     {imbued?.[slot]?.map((it) => (
-                      <span
-                        key={it.id}
-                        title={`Phù phép: ${it.name}`}
-                        className="-ml-1 mr-1.5 grid h-6 w-6 shrink-0 place-items-center rounded-md bg-[#2c2550] ring-1 ring-[#8d7dd8]"
-                      >
-                        {it.image && <img src={img(it.image, 64)} alt={`Phù phép: ${it.name}`} className="h-4 w-4 object-contain" />}
-                      </span>
+                      <Hover key={it.id} className="-ml-1 mr-1.5 inline-flex" content={<ItemTooltipCard item={it} />}>
+                        <span
+                          tabIndex={0}
+                          aria-label={`Phù phép: ${it.name}`}
+                          className="grid h-6 w-6 shrink-0 cursor-help place-items-center rounded-md bg-[#2c2550] ring-1 ring-[#8d7dd8]"
+                        >
+                          {it.image && <img src={img(it.image, 64)} alt="" className="h-4 w-4 object-contain" />}
+                        </span>
+                      </Hover>
                     ))}
                   </div>
                 </td>

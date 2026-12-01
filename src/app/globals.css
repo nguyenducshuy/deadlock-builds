@@ -68,6 +68,13 @@ html {
   top: 12px;
 }
 
+/* Bảng lắp trang bị đang mở (màn rộng): chừa chỗ bên phải để khung trang bị không bị che */
+@media (min-width: 1024px) {
+  body.item-picker-open {
+    padding-right: 380px;
+  }
+}
+
 body {
   background:
     radial-gradient(1100px 520px at 15% -180px, rgb(127 240 200 / 0.07), transparent 70%),

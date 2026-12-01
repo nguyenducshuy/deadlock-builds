@@ -314,13 +314,30 @@ export { withUsage } from "./usage";
 
 /** 4 kỹ năng của tướng theo thứ tự ô 1-4 */
 export const getHeroAbilities = cache(async (hero: Hero): Promise<Item[]> => {
-  const items = toItems(await getJson(`/items/by-hero-id/${hero.id}`));
+  const raw = await getJson(`/items/by-hero-id/${hero.id}`);
+  const items = toItems(raw);
   const byClass = new Map(items.map((i) => [i.className, i]));
   const fromSignatures = hero.abilityClassNames
     .map((c) => byClass.get(c))
     .filter((i): i is Item => Boolean(i));
-  if (fromSignatures.length) return fromSignatures.slice(0, 4);
-  return items.filter((i) => i.type === "ability" && !i.className.includes("melee")).slice(0, 4);
+  const list = fromSignatures.length
+    ? fromSignatures.slice(0, 4)
+    : items.filter((i) => i.type === "ability" && !i.className.includes("melee")).slice(0, 4);
+
+  // Kỹ năng dạng thứ hai cùng ô (Silver: dạng sói) — dependent_abilities có cờ DisplayAsSubAbility
+  const rawByClass = new Map((Array.isArray(raw) ? raw : []).map((r) => [str(obj(r).class_name), obj(r)]));
+  return Promise.all(
+    list.map(async (a) => {
+      const deps = obj(rawByClass.get(a.className)?.dependent_abilities);
+      const subClass = Object.keys(deps).find((k) => {
+        const flags = obj(deps[k]).flags;
+        return Array.isArray(flags) && flags.includes("DisplayAsSubAbility");
+      });
+      if (!subClass) return a;
+      const sub = toItem(obj(await getJson(`/items/${subClass}`)));
+      return sub ? { ...a, sub } : a;
+    }),
+  );
 });
 
 // ---------- Dữ liệu thô cho màn chọn tướng (src/lib/heroDetail.ts) ----------

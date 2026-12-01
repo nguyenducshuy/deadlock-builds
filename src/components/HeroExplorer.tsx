@@ -284,16 +284,31 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
               </div>
               <div className="flex gap-2 sm:gap-3">
                 {d.abilities.map((a, i) => (
-                  <Hover key={a.id} content={<AbilityTooltipCard ability={a} />}>
-                    <span
-                      tabIndex={0}
-                      role="button"
-                      aria-label={`Kỹ năng ${i + 1}: ${a.name}`}
-                      className="ability-orb group grid h-14 w-14 cursor-help place-items-center rounded-full shadow-[0_6px_18px_-4px_rgba(0,0,0,0.8)] ring-2 ring-[#0b0d0d]/60 transition hover:scale-110 sm:h-[72px] sm:w-[72px]"
-                    >
-                      {a.image && <img src={img(a.image, 96)} alt="" className="h-9 w-9 object-contain sm:h-11 sm:w-11" />}
-                    </span>
-                  </Hover>
+                  <span key={a.id} className="relative">
+                    <Hover content={<AbilityTooltipCard ability={a} />}>
+                      <span
+                        tabIndex={0}
+                        role="button"
+                        aria-label={`Kỹ năng ${i + 1}: ${a.name}`}
+                        className="ability-orb group grid h-14 w-14 cursor-help place-items-center rounded-full shadow-[0_6px_18px_-4px_rgba(0,0,0,0.8)] ring-2 ring-[#0b0d0d]/60 transition hover:scale-110 sm:h-[72px] sm:w-[72px]"
+                      >
+                        {a.image && <img src={img(a.image, 96)} alt="" className="h-9 w-9 object-contain sm:h-11 sm:w-11" />}
+                      </span>
+                    </Hover>
+                    {/* Kỹ năng dạng thứ hai (Silver dạng sói): icon nhỏ góc dưới phải như trong game */}
+                    {a.sub && (
+                      <Hover className="absolute -bottom-1 -right-1 inline-flex" content={<AbilityTooltipCard ability={a.sub} altOf={a.name} />}>
+                        <span
+                          tabIndex={0}
+                          role="button"
+                          aria-label={`Dạng biến hình của kỹ năng ${i + 1}: ${a.sub.name}`}
+                          className="ability-orb grid h-6 w-6 cursor-help place-items-center rounded-full ring-2 ring-[#0b0d0d] transition hover:scale-125 sm:h-8 sm:w-8"
+                        >
+                          {a.sub.image && <img src={img(a.sub.image, 64)} alt="" className="h-4 w-4 object-contain sm:h-5 sm:w-5" />}
+                        </span>
+                      </Hover>
+                    )}
+                  </span>
                 ))}
               </div>
               <a
@@ -382,11 +397,18 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
 
         <Section title="Kỹ năng">
           <div className="grid gap-4 xl:grid-cols-2">
-            {d.abilities.map((a) => (
+            {d.abilities.flatMap((a) => [
               <div key={a.id} className="[&>*]:!w-full [&>*]:!max-w-none">
                 <AbilityTooltipCard ability={a} />
-              </div>
-            ))}
+              </div>,
+              ...(a.sub
+                ? [
+                    <div key={a.sub.id} className="[&>*]:!w-full [&>*]:!max-w-none">
+                      <AbilityTooltipCard ability={a.sub} altOf={a.name} />
+                    </div>,
+                  ]
+                : []),
+            ])}
           </div>
         </Section>
 

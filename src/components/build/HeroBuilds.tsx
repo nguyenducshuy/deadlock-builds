@@ -137,28 +137,62 @@ export function HeroBuilds({
 
   return (
     <div className="space-y-4">
-      {/* Tab build */}
-      <div className="flex flex-wrap items-end gap-1 border-b border-white/10">
-        {builds.map((b) => (
-          <button
-            key={b.id}
-            type="button"
-            onClick={() => setActiveId(b.id)}
-            className={`-mb-px rounded-t-md border border-b-0 px-4 py-2 text-sm font-bold ${
-              b.id === active?.id ? "border-gold/70 bg-[#191d1c] text-white" : "border-transparent text-text/55 hover:text-text"
-            }`}
-          >
-            {b.title}
-            {!b.is_published && <span className="ml-1.5 text-[10px] font-normal text-text/40">(nháp)</span>}
-            {dirty.has(b.id) && <span className="ml-1 text-gold">•</span>}
-          </button>
-        ))}
-        {isAdmin && (
-          <button type="button" onClick={add} disabled={pending} className="mb-1 ml-1 rounded px-3 py-1.5 text-sm font-bold text-gold hover:bg-white/5">
-            + Thêm build
-          </button>
-        )}
-      </div>
+      {/* Chọn lối build: thẻ to, có số thứ tự — nhiều build thì thấy ngay */}
+      {(builds.length > 1 || isAdmin) && (
+        <div>
+          {builds.length > 1 && (
+            <p className="mb-2 flex items-center gap-2 text-xs font-bold uppercase tracking-[0.14em] text-gold">
+              <span className="rounded-full bg-gold px-2 py-0.5 text-[11px] tracking-normal text-[#17130b]">{builds.length}</span>
+              lối build · bấm để chuyển
+            </p>
+          )}
+          <div className="flex flex-wrap gap-2" role="tablist" aria-label="Lối build">
+            {builds.map((b, i) => {
+              const on = b.id === active?.id;
+              return (
+                <button
+                  key={b.id}
+                  type="button"
+                  role="tab"
+                  aria-selected={on}
+                  onClick={() => setActiveId(b.id)}
+                  className={`group flex min-w-[150px] items-center gap-2.5 rounded-xl border-2 px-3.5 py-2.5 text-left transition ${
+                    on
+                      ? "border-gold bg-gold/15 shadow-[0_0_0_1px_rgba(0,0,0,0.4),0_6px_22px_-6px_rgba(214,170,84,0.55)]"
+                      : "border-white/10 bg-white/[0.04] hover:border-gold/50 hover:bg-white/[0.07]"
+                  }`}
+                >
+                  <span
+                    className={`grid h-7 w-7 shrink-0 place-items-center rounded-full text-sm font-black ${
+                      on ? "bg-gold text-[#17130b]" : "bg-white/10 text-text/70 group-hover:text-white"
+                    }`}
+                  >
+                    {i + 1}
+                  </span>
+                  <span className="min-w-0">
+                    <span className={`block truncate font-display text-lg leading-tight ${on ? "text-white" : "text-text/75 group-hover:text-white"}`}>
+                      {b.title}
+                      {dirty.has(b.id) && <span className="ml-1 text-gold">•</span>}
+                    </span>
+                    {!b.is_published && <span className="block text-[11px] text-text/45">bản nháp</span>}
+                  </span>
+                </button>
+              );
+            })}
+            {isAdmin && (
+              <button
+                type="button"
+                onClick={add}
+                disabled={pending}
+                className="rounded-xl border-2 border-dashed border-gold/40 px-4 py-2.5 text-sm font-bold text-gold hover:bg-gold/10"
+              >
+                + Thêm build
+              </button>
+            )}
+          </div>
+        </div>
+      )}
+      {builds.length === 1 && !isAdmin && <h3 className="font-display text-2xl text-white">{builds[0].title}</h3>}
 
       {active && (
         <div className="space-y-5">

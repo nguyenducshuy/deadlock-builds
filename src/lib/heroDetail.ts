@@ -113,7 +113,7 @@ async function bigArt(images: Raw): Promise<string | null> {
 /** Các chỉ số kỹ năng nhân theo Sức Mạnh Phép (bảng "Ảnh hưởng của Sức Mạnh Phép") */
 function spiritScaling(abilities: Item[]) {
   const out: { icon: string | null; label: string; value: string }[] = [];
-  for (const a of abilities) {
+  for (const a of abilities.flatMap((x) => (x.sub ? [x, x.sub] : [x]))) {
     const t = a.abilityTooltip;
     if (!t) continue;
     const all = [

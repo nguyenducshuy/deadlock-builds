@@ -78,6 +78,8 @@ export type Item = {
   tooltip?: ItemTooltip;
   /** Tooltip đầy đủ như trong game (kỹ năng) */
   abilityTooltip?: AbilityTooltip;
+  /** Kỹ năng dạng thứ hai cùng ô (vd: Silver dạng sói), dùng chung điểm nâng cấp với kỹ năng chính */
+  sub?: Item;
   /** "Được mua trong X% số trận" */
   usage?: ItemUsage;
 };
