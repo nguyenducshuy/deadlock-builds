@@ -132,13 +132,16 @@ export async function importSuggestedBuilds(): Promise<
     string,
     { hero: string; builds: (Omit<BuildInput, "hero_id" | "is_published" | "notes"> & { notes?: string })[] }
   >;
-  const { data: existing, error: readErr } = await supabase.from("builds").select("id, hero_id, title, is_published, created_at, updated_at");
+  const { data: existing, error: readErr } = await supabase.from("builds").select("id, hero_id, title, notes, is_published, created_at, updated_at");
+  // Build đề xuất: tên theo mẫu cũ, hoặc ghi chú có dòng số liệu do bộ sinh build thêm
+  const isSuggested = (r: { title?: unknown; notes?: unknown }) =>
+    SUGGESTED_TITLE.test(String(r.title)) || String(r.notes ?? "").includes("Số liệu 30 ngày");
   if (readErr) return { ok: false, error: readErr.message };
   // Bản nháp đề xuất chưa sửa (updated_at gần như bằng created_at) → thay được
   const stale = (existing ?? []).filter(
     (r) =>
       !r.is_published &&
-      SUGGESTED_TITLE.test(String(r.title)) &&
+      isSuggested(r) &&
       String(r.hero_id) in data &&
       Math.abs(new Date(r.updated_at as string).getTime() - new Date(r.created_at as string).getTime()) < 5000,
   );
@@ -146,7 +149,7 @@ export async function importSuggestedBuilds(): Promise<
   // Chỉ bỏ qua tướng còn build ĐỀ XUẤT đã sửa / công khai (tránh trùng); build admin tự làm không tính
   const has = new Set(
     (existing ?? [])
-      .filter((r) => !staleIds.has(r.id as string) && SUGGESTED_TITLE.test(String(r.title)))
+      .filter((r) => !staleIds.has(r.id as string) && isSuggested(r))
       .map((r) => r.hero_id as number),
   );
   if (stale.length) {

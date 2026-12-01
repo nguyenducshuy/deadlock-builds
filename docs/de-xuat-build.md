@@ -6,7 +6,7 @@ Nguồn: deadlock-api (đến 2026-12-01). Lối build gộp từ các build tro
 
 Thắng chung **48,3%** (hạng 26/44)
 
-### AP · Cú Đấm Bộc Phá
+### Bom Kép Gánh Team · AP
 
 Max Cú Đấm Bộc Phá trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 85,0% số trận · thắng 48,5%
@@ -26,10 +26,11 @@ Max Cú Đấm Bộc Phá trước. Dồn sát thương bằng chiêu, lên đ�
 ```
 Nâng kỹ năng: max Cú Đấm Bộc Phá, rồi Móc Câu Gắp Địch, rồi Bom Dính, rồi Tia Năng Lượng Tối Thượng.
 Không nên mua: Echo Shard, Metal Skin, Bullet Resilience, Boundless Spirit, Cursed Relic, Plated Armor, Refresher, Arcane Surge (thắng thấp hơn món cùng giá).
+Gộp từ build: DOUBLE BOMB CARRY BEBOP - deadlocked.gg; prez54 Bomba.
 Số liệu 30 ngày: 85,0% số trận chơi lối này, thắng 48,5%.
 ```
 
-### Gun · Cú Đấm Bộc Phá
+### Bebop Cầm Súng · Gun
 
 Max Cú Đấm Bộc Phá trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 15,0% số trận · thắng 49,5%
@@ -52,6 +53,7 @@ Max Cú Đấm Bộc Phá trước. Đứng tầm an toàn xả đạn liên t�
 Nâng kỹ năng: max Cú Đấm Bộc Phá, rồi Móc Câu Gắp Địch, rồi Bom Dính, rồi Tia Năng Lượng Tối Thượng.
 Hết ô thì bán theo thứ tự: Monster Rounds.
 Không nên mua: Headhunter, Cursed Relic, Restorative Shot, Disarming Hex, Knockdown, Plated Armor (thắng thấp hơn món cùng giá).
+Gộp từ build: Erebus GunBebop.
 Số liệu 30 ngày: 15,0% số trận chơi lối này, thắng 49,5%.
 ```
 
@@ -59,7 +61,7 @@ Số liệu 30 ngày: 15,0% số trận chơi lối này, thắng 49,5%.
 
 Thắng chung **49,0%** (hạng 21/44)
 
-### Melee · Nện Gậy
+### Billy Đấm Và Bắn · Melee
 
 Max Nện Gậy trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
 59,3% số trận · thắng 49,4%
@@ -80,10 +82,11 @@ Max Nện Gậy trước. Áp sát đánh cận chiến, đấm lao vào rồi h
 ```
 Nâng kỹ năng: max Nện Gậy, rồi Quẩy Tung, rồi Húc Bay, rồi Xích Cả Đám.
 Không nên mua: Cultist Sacrifice, Crushing Fists, Spirit Shielding (thắng thấp hơn món cùng giá).
+Gộp từ build: Billy - Melee Gun Build [58% WR] [tracklock.gg]; ttvcrayon_fps punchy compy donkey.
 Số liệu 30 ngày: 59,3% số trận chơi lối này, thắng 49,4%.
 ```
 
-### AP · Nện Gậy
+### Bíp Bíp Một Chấp Mười Hai · AP
 
 Max Nện Gậy trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 20,7% số trận · thắng 49,9%
@@ -105,10 +108,11 @@ Max Nện Gậy trước. Dồn sát thương bằng chiêu, lên đồ giảm h
 Nâng kỹ năng: max Nện Gậy, rồi Húc Bay, rồi Quẩy Tung, rồi Xích Cả Đám.
 Hết ô thì bán theo thứ tự: Enchanter's Emblem.
 Không nên mua: Cultist Sacrifice, Crushing Fists (thắng thấp hơn món cùng giá).
+Gộp từ build: BeepBeepBilly |1v12| 11/30★ Annotations on ALL.
 Số liệu 30 ngày: 20,7% số trận chơi lối này, thắng 49,9%.
 ```
 
-### Hỗ trợ · Húc Bay
+### Một Phát Là Xong · Hỗ trợ
 
 Max Húc Bay trước. Đứng sau đồng đội, hồi máu, tạo khiên và cứu người; đồ thiên về giữ cả đội sống.  
 20,0% số trận · thắng 49,3%
@@ -130,6 +134,7 @@ Max Húc Bay trước. Đứng sau đồng đội, hồi máu, tạo khiên và 
 Nâng kỹ năng: max Húc Bay, rồi Nện Gậy, rồi Xích Cả Đám, rồi Quẩy Tung.
 Hết ô thì bán theo thứ tự: Monster Rounds.
 Không nên mua: Extra Regen, Healing Rite, Rusted Barrel, Spirit Shielding, Crushing Fists, Cursed Relic, Silence Wave, Decay, Disarming Hex, Cultist Sacrifice, Toxic Bullets, Fleetfoot, Knockdown, Weapon Shielding (thắng thấp hơn món cùng giá).
+Gộp từ build: HipsterLion 70% WinRate 1 Shot G.O.A.T.
 Số liệu 30 ngày: 20,0% số trận chơi lối này, thắng 49,3%.
 ```
 
@@ -137,7 +142,7 @@ Số liệu 30 ngày: 20,0% số trận chơi lối này, thắng 49,3%.
 
 Thắng chung **48,3%** (hạng 27/44)
 
-### Melee Burst · Về Với Bóng Tối
+### Sát Thủ Phép Mèo Đen · Melee Burst
 
 Max Về Với Bóng Tối trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp. Ít đồ trâu, dồn hết vào sát thương.  
 30,2% số trận · thắng 49,0%
@@ -158,10 +163,11 @@ Max Về Với Bóng Tối trước. Áp sát đánh cận chiến, đấm lao v
 ```
 Nâng kỹ năng: max Về Với Bóng Tối, rồi Bom U Ám, rồi Kỹ năng 3, rồi Nhảy Chém.
 Không nên mua: Spirit Snatch, Arctic Blast, Boundless Spirit (thắng thấp hơn món cùng giá).
+Gộp từ build: I love cat[girl]s! Skelly's Spirit Assassin Build; Maldox Calico SPIRIT.
 Số liệu 30 ngày: 30,2% số trận chơi lối này, thắng 49,0%.
 ```
 
-### Melee Trâu · Về Với Bóng Tối
+### Bùng Nổ Cận Chiến · Melee Trâu
 
 Max Về Với Bóng Tối trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp. Thêm máu và kháng để sống lâu khi bị lao vào.  
 69,8% số trận · thắng 48,1%
@@ -181,6 +187,7 @@ Max Về Với Bóng Tối trước. Áp sát đánh cận chiến, đấm lao v
 ```
 Nâng kỹ năng: max Về Với Bóng Tối, rồi Bom U Ám, rồi Kỹ năng 3, rồi Nhảy Chém.
 Không nên mua: Spirit Snatch, Arctic Blast, Boundless Spirit, Silence Wave, Healbane, Metal Skin, Plated Armor (thắng thấp hơn món cùng giá).
+Gộp từ build: I'm gonna burst; Calico - Melee Spirit [60% WR] [tracklock.gg].
 Số liệu 30 ngày: 69,8% số trận chơi lối này, thắng 48,1%.
 ```
 
@@ -188,7 +195,7 @@ Số liệu 30 ngày: 69,8% số trận chơi lối này, thắng 48,1%.
 
 Thắng chung **53,0%** (hạng 10/44)
 
-### Gun/AP · Ba Lô Phản Lực
+### Lao Bom Từ Trên Trời · Gun/AP
 
 Max Ba Lô Phản Lực trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 38,4% số trận · thắng 55,1%
@@ -206,10 +213,11 @@ Max Ba Lô Phản Lực trước. Vừa bắn vừa dùng chiêu, đồ chia đ�
 ```
 Nâng kỹ năng: max Ba Lô Phản Lực, rồi Mưa Tên Lửa, rồi Chốt Kèo, rồi Xả Nhiên Liệu.
 Không nên mua: Boundless Spirit, Bullet Resilience, Metal Skin, Plated Armor, Divine Barrier, Weapon Shielding (thắng thấp hơn món cùng giá).
+Gộp từ build: Divebomb Their A..! [Lockbuilds.com]; SN|P3R : Hold My Beer ( Deadman Danny Hybrid ).
 Số liệu 30 ngày: 38,4% số trận chơi lối này, thắng 55,1%.
 ```
 
-### AP · Ba Lô Phản Lực
+### Bom Phép Đang Rơi · AP
 
 Max Ba Lô Phản Lực trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 35,3% số trận · thắng 57,1%
@@ -229,10 +237,11 @@ Max Ba Lô Phản Lực trước. Dồn sát thương bằng chiêu, lên đồ 
 ```
 Nâng kỹ năng: max Ba Lô Phản Lực, rồi Mưa Tên Lửa, rồi Chốt Kèo, rồi Xả Nhiên Liệu.
 Không nên mua: Monster Rounds, Boundless Spirit, Metal Skin (thắng thấp hơn món cùng giá).
+Gộp từ build: Incoming! | Yeski Spirit Nuke! (ANNOTATED).
 Số liệu 30 ngày: 35,3% số trận chơi lối này, thắng 57,1%.
 ```
 
-### Gun · Ba Lô Phản Lực
+### Phi Công Thả Bom · Gun
 
 Max Ba Lô Phản Lực trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 26,3% số trận · thắng 53,1%
@@ -252,6 +261,7 @@ Max Ba Lô Phản Lực trước. Đứng tầm an toàn xả đạn liên tục
 ```
 Nâng kỹ năng: max Ba Lô Phản Lực, rồi Mưa Tên Lửa, rồi Chốt Kèo, rồi Xả Nhiên Liệu.
 Không nên mua: Boundless Spirit (thắng thấp hơn món cùng giá).
+Gộp từ build: DEADMAN DIVE BOMBER [55% WR] [deadlocklabs.gg].
 Số liệu 30 ngày: 26,3% số trận chơi lối này, thắng 53,1%.
 ```
 
@@ -259,7 +269,7 @@ Số liệu 30 ngày: 26,3% số trận chơi lối này, thắng 53,1%.
 
 Thắng chung **46,0%** (hạng 36/44)
 
-### AP · Cửa Đa Không Gian
+### Mở Cửa Hết Cỡ · AP
 
 Max Cửa Đa Không Gian trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 83,8% số trận · thắng 46,6%
@@ -282,10 +292,11 @@ Max Cửa Đa Không Gian trước. Dồn sát thương bằng chiêu, lên đ�
 Nâng kỹ năng: max Cửa Đa Không Gian, rồi Xe Đẩy Hành Lý, rồi Chuông Gọi, rồi Bắt Cóc Khách.
 Hết ô thì bán theo thứ tự: Monster Rounds.
 Không nên mua: Vortex Web, Dispel Magic, Plated Armor, Decay, Silence Wave, Disarming Hex (thắng thấp hơn món cùng giá).
+Gộp từ build: Joechuck's DOOR MAXING: Worst patch Ever Edition; DOORMAN BELL BOMBER [52% WR] [deadlocklabs.gg].
 Số liệu 30 ngày: 83,8% số trận chơi lối này, thắng 46,6%.
 ```
 
-### Gun/AP · Chuông Gọi
+### Chuông Gọi Vô Hạn · Gun/AP
 
 Max Chuông Gọi trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 16,2% số trận · thắng 47,8%
@@ -307,6 +318,7 @@ Max Chuông Gọi trước. Vừa bắn vừa dùng chiêu, đồ chia đều s�
 Nâng kỹ năng: max Chuông Gọi, rồi Cửa Đa Không Gian, rồi Bắt Cóc Khách, rồi Xe Đẩy Hành Lý.
 Hết ô thì bán theo thứ tự: Close Quarters, Monster Rounds, Compress Cooldown.
 Không nên mua: Vortex Web, Weapon Shielding, Restorative Locket, Sharpshooter, Golden Goose Egg (thắng thấp hơn món cùng giá).
+Gộp từ build: Satoru Gojo Build.
 Số liệu 30 ngày: 16,2% số trận chơi lối này, thắng 47,8%.
 ```
 
@@ -314,7 +326,7 @@ Số liệu 30 ngày: 16,2% số trận chơi lối này, thắng 47,8%.
 
 Thắng chung **51,4%** (hạng 16/44)
 
-### Gun · Xung Động Năng
+### Gã Khổng Lồ Gầm Gừ · Gun
 
 Max Xung Động Năng trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 44,1% số trận · thắng 53,0%
@@ -335,10 +347,11 @@ Max Xung Động Năng trước. Đứng tầm an toàn xả đạn liên tục,
 ```
 Nâng kỹ năng: max Xung Động Năng, rồi Hoá Lượng Tử, rồi Hào Quang Hồi Phục, rồi Hố Đen Trong Tay.
 Không nên mua: Bullet Resilience, Dispel Magic, Transcendent Cooldown, Rusted Barrel, Spirit Sap, Slowing Hex, Suppressor, Healbane, Golden Goose Egg, Monster Rounds, Silence Wave, Counterspell, Decay, Knockdown, Cursed Relic, Disarming Hex (thắng thấp hơn món cùng giá).
+Gộp từ build: DA BIGGEST WAGH; BIG BELLY DYNAMO DADDY STEPS ON HIS STUDENTS.
 Số liệu 30 ngày: 44,1% số trận chơi lối này, thắng 53,0%.
 ```
 
-### AP · Xung Động Năng
+### Cú Dậm Cuối Cùng · AP
 
 Max Xung Động Năng trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 41,4% số trận · thắng 51,9%
@@ -358,10 +371,11 @@ Max Xung Động Năng trước. Dồn sát thương bằng chiêu, lên đồ g
 ```
 Nâng kỹ năng: max Xung Động Năng, rồi Hào Quang Hồi Phục, rồi Hố Đen Trong Tay, rồi Hoá Lượng Tử.
 Không nên mua: Transcendent Cooldown, Dispel Magic (thắng thấp hơn món cùng giá).
+Gộp từ build: Dynamo - Spirit Build [58% WR] [tracklock.gg]; Venta Last Stomp/Singularity.
 Số liệu 30 ngày: 41,4% số trận chơi lối này, thắng 51,9%.
 ```
 
-### Gun/AP · Hào Quang Hồi Phục
+### To Nhất, Lớn Nhất · Gun/AP
 
 Max Hào Quang Hồi Phục trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 14,5% số trận · thắng 52,1%
@@ -381,6 +395,7 @@ Max Hào Quang Hồi Phục trước. Vừa bắn vừa dùng chiêu, đồ chia
 ```
 Nâng kỹ năng: max Hào Quang Hồi Phục, rồi Hố Đen Trong Tay, rồi Xung Động Năng, rồi Hoá Lượng Tử.
 Không nên mua: Close Quarters, Point Blank, Transcendent Cooldown (thắng thấp hơn món cùng giá).
+Gộp từ build: THE BIGGEST THE LARGEST (Halloween Edition).
 Số liệu 30 ngày: 14,5% số trận chơi lối này, thắng 52,1%.
 ```
 
@@ -388,7 +403,7 @@ Số liệu 30 ngày: 14,5% số trận chơi lối này, thắng 52,1%.
 
 Thắng chung **48,1%** (hạng 28/44)
 
-### AP Burst · Cú Săn Người
+### Talon Phép Xanh · AP Burst
 
 Max Cú Săn Người trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục. Ít đồ trâu, dồn hết vào sát thương.  
 43,6% số trận · thắng 49,4%
@@ -409,10 +424,11 @@ Max Cú Săn Người trước. Dồn sát thương bằng chiêu, lên đồ gi
 ```
 Nâng kỹ năng: max Cú Săn Người, rồi Phát Bắn Tích Tụ, rồi Bẫy Trói Chân, rồi Mưa Tên.
 Không nên mua: Boundless Spirit, Weapon Shielding, Metal Skin, Plated Armor (thắng thấp hơn món cùng giá).
+Gộp từ build: MikaelS Greentalon [Lockbuilds.com]; salty's spirit talon 11/30.
 Số liệu 30 ngày: 43,6% số trận chơi lối này, thắng 49,4%.
 ```
 
-### AP Trâu · Phát Bắn Tích Tụ
+### Phát Bắn Thần Thánh · AP Trâu
 
 Max Phát Bắn Tích Tụ trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục. Thêm máu và kháng để sống lâu khi bị lao vào.  
 56,4% số trận · thắng 48,6%
@@ -435,6 +451,7 @@ Max Phát Bắn Tích Tụ trước. Dồn sát thương bằng chiêu, lên đ�
 Nâng kỹ năng: max Phát Bắn Tích Tụ, rồi Cú Săn Người, rồi Bẫy Trói Chân, rồi Mưa Tên.
 Hết ô thì bán theo thứ tự: Extra Regen.
 Không nên mua: Boundless Spirit, Bullet Resilience, Plated Armor, Rusted Barrel, Disarming Hex, Decay (thắng thấp hơn món cùng giá).
+Gộp từ build: SN|P3R : Spirit Godshot v2; It's a bird It's a plane no wait IT'S A NUKE!!!.
 Số liệu 30 ngày: 56,4% số trận chơi lối này, thắng 48,6%.
 ```
 
@@ -442,7 +459,7 @@ Số liệu 30 ngày: 56,4% số trận chơi lối này, thắng 48,6%.
 
 Thắng chung **48,7%** (hạng 22/44)
 
-### Gun · Thùng Thuốc Súng
+### Holliday Tay Súng Mới · Gun
 
 Max Thùng Thuốc Súng trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 66,2% số trận · thắng 49,5%
@@ -459,10 +476,11 @@ Max Thùng Thuốc Súng trước. Đứng tầm an toàn xả đạn liên tụ
 
 ```
 Nâng kỹ năng: max Thùng Thuốc Súng, rồi Tay Súng Cừ Khôi, rồi Bệ Bật Nhảy, rồi Thòng Lọng Phép.
+Gộp từ build: Luentii Gun Holliday ( NEW PATCH ); dato's holliday gun build [GUN IS DEAD....].
 Số liệu 30 ngày: 66,2% số trận chơi lối này, thắng 49,5%.
 ```
 
-### AP · Thùng Thuốc Súng
+### Holliday Thuốc Nổ Phép · AP
 
 Max Thùng Thuốc Súng trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 33,8% số trận · thắng 47,7%
@@ -484,6 +502,7 @@ Max Thùng Thuốc Súng trước. Dồn sát thương bằng chiêu, lên đồ
 ```
 Nâng kỹ năng: max Thùng Thuốc Súng, rồi Thòng Lọng Phép, rồi Bệ Bật Nhảy, rồi Tay Súng Cừ Khôi.
 Không nên mua: Boundless Spirit, Transcendent Cooldown, Healbane, Mystic Shot, Opening Rounds, Cursed Relic, Decay, Slowing Hex, Knockdown, Disarming Hex, Phantom Strike, Silence Wave, Suppressor (thắng thấp hơn món cùng giá).
+Gộp từ build: Holliday - Spirit Build [53% WR] [tracklock.gg]; illaryaa \|/.
 Số liệu 30 ngày: 33,8% số trận chơi lối này, thắng 47,7%.
 ```
 
@@ -491,7 +510,7 @@ Số liệu 30 ngày: 33,8% số trận chơi lối này, thắng 47,7%.
 
 Thắng chung **51,5%** (hạng 13/44)
 
-### Hỗ trợ · Tiếp Viện Không Quân
+### Hỗ Trợ Biết Giết · Hỗ trợ
 
 Max Tiếp Viện Không Quân trước. Đứng sau đồng đội, hồi máu, tạo khiên và cứu người; đồ thiên về giữ cả đội sống.  
 41,0% số trận · thắng 51,0%
@@ -513,10 +532,11 @@ Max Tiếp Viện Không Quân trước. Đứng sau đồng đội, hồi máu,
 Nâng kỹ năng: max Tiếp Viện Không Quân, rồi Hóa Đá, rồi Gai Trói, rồi Liên Kết Dây Leo.
 Hết ô thì bán theo thứ tự: Extra Regen.
 Không nên mua: Rusted Barrel, Rebuttal, Capacitor, Knockdown, Disarming Hex, Counterspell, Bullet Resilience, Cursed Relic (thắng thấp hơn món cùng giá).
+Gộp từ build: IVY THE SUPPORT THAT KILLS - deadlocked.gg; Piggy`s Support Ivy (twitch.tv/piggyxdd).
 Số liệu 30 ngày: 41,0% số trận chơi lối này, thắng 51,0%.
 ```
 
-### Gun · Liên Kết Dây Leo
+### Ivy Cầm Súng · Gun
 
 Max Liên Kết Dây Leo trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 39,9% số trận · thắng 52,5%
@@ -539,10 +559,11 @@ Max Liên Kết Dây Leo trước. Đứng tầm an toàn xả đạn liên tụ
 Nâng kỹ năng: max Liên Kết Dây Leo, rồi Hóa Đá, rồi Tiếp Viện Không Quân, rồi Gai Trói.
 Hết ô thì bán theo thứ tự: Monster Rounds.
 Không nên mua: Capacitor, Bullet Resilience, Plated Armor, Unstoppable, Metal Skin (thắng thấp hơn món cùng giá).
+Gộp từ build: Highdocker's Gun Ivy Build; Ivy - Gun Build [51% WR] [tracklock.gg].
 Số liệu 30 ngày: 39,9% số trận chơi lối này, thắng 52,5%.
 ```
 
-### Gun/AP · Liên Kết Dây Leo
+### Ivy Lai Tạp · Gun/AP
 
 Max Liên Kết Dây Leo trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 19,2% số trận · thắng 53,9%
@@ -563,6 +584,7 @@ Max Liên Kết Dây Leo trước. Vừa bắn vừa dùng chiêu, đồ chia đ
 Nâng kỹ năng: max Liên Kết Dây Leo, rồi Hóa Đá, rồi Tiếp Viện Không Quân, rồi Gai Trói.
 Hết ô thì bán theo thứ tự: Monster Rounds.
 Không nên mua: Rebuttal, Counterspell, Metal Skin, Capacitor, Knockdown, Disarming Hex, Cursed Relic, Spirit Shielding, Plated Armor (thắng thấp hơn món cùng giá).
+Gộp từ build: Brazilian Chudzu Dealer 3.
 Số liệu 30 ngày: 19,2% số trận chơi lối này, thắng 53,9%.
 ```
 
@@ -570,7 +592,7 @@ Số liệu 30 ngày: 19,2% số trận chơi lối này, thắng 53,9%.
 
 Thắng chung **55,3%** (hạng 5/44)
 
-### AP · Lựu Đạn Băng
+### Tia Băng Và Mái Vòm · AP
 
 Max Lựu Đạn Băng trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 89,0% số trận · thắng 56,1%
@@ -591,10 +613,11 @@ Max Lựu Đạn Băng trước. Dồn sát thương bằng chiêu, lên đồ g
 Nâng kỹ năng: max Lựu Đạn Băng, rồi Tia Bắc Cực, rồi Tạo Đường Băng, rồi Lãnh Địa Băng Giá.
 Hết ô thì bán theo thứ tự: Extra Regen.
 Không nên mua: Dispel Magic, Counterspell, Spirit Resilience, Bullet Resilience, Metal Skin, Divine Barrier, Plated Armor (thắng thấp hơn món cùng giá).
+Gộp từ build: KELVIN BEAM AND DOME [63% WR] [deadlocklabs.gg]; THE CARRY MACHINE - deadlocked.gg.
 Số liệu 30 ngày: 89,0% số trận chơi lối này, thắng 56,1%.
 ```
 
-### Gun/AP · Lựu Đạn Băng
+### Phù Thủy Khỉ Nhảy · Gun/AP
 
 Max Lựu Đạn Băng trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 11,0% số trận · thắng 57,1%
@@ -617,6 +640,7 @@ Max Lựu Đạn Băng trước. Vừa bắn vừa dùng chiêu, đồ chia đ�
 ```
 Nâng kỹ năng: max Lựu Đạn Băng, rồi Tạo Đường Băng, rồi Tia Bắc Cực, rồi Lãnh Địa Băng Giá.
 Không nên mua: Restorative Shot, Close Quarters, Point Blank, Melee Charge, Ballistic Enchantment, Warp Stone, Phantom Strike, Dispel Magic, Metal Skin, Spirit Resilience, Cursed Relic, Crushing Fists (thắng thấp hơn món cùng giá).
+Gộp từ build: Cirno's Leaping Wizape.
 Số liệu 30 ngày: 11,0% số trận chơi lối này, thắng 57,1%.
 ```
 
@@ -624,7 +648,7 @@ Số liệu 30 ngày: 11,0% số trận chơi lối này, thắng 57,1%.
 
 Thắng chung **51,5%** (hạng 12/44)
 
-### AP · Đạp Xuống Đất
+### Dậm Đất Phép E6 · AP
 
 Max Đạp Xuống Đất trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 83,0% số trận · thắng 51,8%
@@ -645,10 +669,11 @@ Max Đạp Xuống Đất trước. Dồn sát thương bằng chiêu, lên đ�
 ```
 Nâng kỹ năng: max Đạp Xuống Đất, rồi Quất Roi, rồi Cú Quật Tử Thần, rồi Móc Kéo.
 Không nên mua: Boundless Spirit, Refresher, Bullet Resilience, Plated Armor, Spirit Shielding, Transcendent Cooldown (thắng thấp hơn món cùng giá).
+Gộp từ build: AShires' E6 Spirit Slam Lash; Big damage absolute chad lash, bebop sucks.
 Số liệu 30 ngày: 83,0% số trận chơi lối này, thắng 51,8%.
 ```
 
-### Kích hoạt · Quất Roi
+### Lash Phép Trở Lại · Kích hoạt
 
 Max Quất Roi trước. Dựa vào nhiều món kích hoạt (khống chế, dịch chuyển, khiên) để tạo pha xử lý.  
 17,0% số trận · thắng 51,2%
@@ -667,6 +692,7 @@ Max Quất Roi trước. Dựa vào nhiều món kích hoạt (khống chế, d�
 ```
 Nâng kỹ năng: max Quất Roi, rồi Đạp Xuống Đất, rồi Cú Quật Tử Thần, rồi Móc Kéo.
 Không nên mua: Rebuttal, Rusted Barrel, Slowing Hex, Boundless Spirit, Cursed Relic, Transcendent Cooldown, Metal Skin (thắng thấp hơn món cùng giá).
+Gộp từ build: Deathy's FULL SPIRIT LASH IS BACK.
 Số liệu 30 ngày: 17,0% số trận chơi lối này, thắng 51,2%.
 ```
 
@@ -674,7 +700,7 @@ Số liệu 30 ngày: 17,0% số trận chơi lối này, thắng 51,2%.
 
 Thắng chung **50,4%** (hạng 18/44)
 
-### AP · Dựng Tường Tâm Linh
+### Xưởng Sản Xuất Trụ Súng · AP
 
 Max Dựng Tường Tâm Linh trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 60,4% số trận · thắng 52,4%
@@ -696,10 +722,11 @@ Max Dựng Tường Tâm Linh trước. Dồn sát thương bằng chiêu, lên 
 Nâng kỹ năng: max Dựng Tường Tâm Linh, rồi Trụ Y Tế, rồi Trụ Súng Tí Hon, rồi Loạt Pháo Oanh Tạc.
 Hết ô thì bán theo thứ tự: Monster Rounds.
 Không nên mua: Spirit Shielding, Spirit Resilience, Dispel Magic (thắng thấp hơn món cùng giá).
+Gộp từ build: MCGINNIS TURRET FACTORY [59% WR] [deadlocklabs.gg]; TURRETCEPTION GINNIS [Lockbuilds.com].
 Số liệu 30 ngày: 60,4% số trận chơi lối này, thắng 52,4%.
 ```
 
-### Gun · Dựng Tường Tâm Linh
+### Tường Trụ Và Hào Quang · Gun
 
 Max Dựng Tường Tâm Linh trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 14,0% số trận · thắng 54,1%
@@ -721,10 +748,11 @@ Max Dựng Tường Tâm Linh trước. Đứng tầm an toàn xả đạn liên
 ```
 Nâng kỹ năng: max Dựng Tường Tâm Linh, rồi Loạt Pháo Oanh Tạc, rồi Trụ Súng Tí Hon, rồi Trụ Y Tế.
 Hết ô thì bán theo thứ tự: Monster Rounds.
+Gộp từ build: Elendilli - Turret Wall + Heroic Aura Enjoyer (V2).
 Số liệu 30 ngày: 14,0% số trận chơi lối này, thắng 54,1%.
 ```
 
-### Gun/AP · Trụ Súng Tí Hon
+### Dồn Hết Vào Trụ · Gun/AP
 
 Max Trụ Súng Tí Hon trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 13,2% số trận · thắng 50,5%
@@ -746,6 +774,7 @@ Max Trụ Súng Tí Hon trước. Vừa bắn vừa dùng chiêu, đồ chia đ�
 Nâng kỹ năng: max Trụ Súng Tí Hon, rồi Trụ Y Tế, rồi Loạt Pháo Oanh Tạc, rồi Dựng Tường Tâm Linh.
 Hết ô thì bán theo thứ tự: Monster Rounds.
 Không nên mua: Rusted Barrel, Recharging Rush, Bullet Resilience, Spellbreaker, Spirit Resilience, Headshot Booster, Headhunter, Tesla Bullets, Capacitor, Melee Charge, Torment Pulse (thắng thấp hơn món cùng giá).
+Gộp từ build: Heavy Turret Focus.
 Số liệu 30 ngày: 13,2% số trận chơi lối này, thắng 50,5%.
 ```
 
@@ -753,7 +782,7 @@ Số liệu 30 ngày: 13,2% số trận chơi lối này, thắng 50,5%.
 
 Thắng chung **44,8%** (hạng 42/44)
 
-### AP Burst · Dù Khai Huyền Kết Liễu
+### Cắn Và Thiêu · AP Burst
 
 Max Dù Khai Huyền Kết Liễu trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục. Ít đồ trâu, dồn hết vào sát thương.  
 45,6% số trận · thắng 45,0%
@@ -773,10 +802,11 @@ Max Dù Khai Huyền Kết Liễu trước. Dồn sát thương bằng chiêu, l
 ```
 Nâng kỹ năng: max Dù Khai Huyền Kết Liễu, rồi Biến Ảnh Đàn Dơi, rồi Nụ Hôn Ma Cà Rồng, rồi Huyết Dạ Câm Lặng.
 Không nên mua: Boundless Spirit (thắng thấp hơn món cùng giá).
+Gộp từ build: MINA BITE AND BURN [55% WR] [deadlocklabs.gg]; cosmetical.
 Số liệu 30 ngày: 45,6% số trận chơi lối này, thắng 45,0%.
 ```
 
-### AP Trâu · Dù Khai Huyền Kết Liễu
+### Sát Thủ Phép · AP Trâu
 
 Max Dù Khai Huyền Kết Liễu trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục. Thêm máu và kháng để sống lâu khi bị lao vào.  
 54,4% số trận · thắng 45,2%
@@ -795,6 +825,7 @@ Max Dù Khai Huyền Kết Liễu trước. Dồn sát thương bằng chiêu, l
 ```
 Nâng kỹ năng: max Dù Khai Huyền Kết Liễu, rồi Biến Ảnh Đàn Dơi, rồi Nụ Hôn Ma Cà Rồng, rồi Huyết Dạ Câm Lặng.
 Không nên mua: Healbane, Bullet Resilience, Spirit Resilience, Weapon Shielding, Boundless Spirit (thắng thấp hơn món cùng giá).
+Gộp từ build: Kari's 1 v 11 Spirit Yamato Build; SPIRIT ASSASSIN MINA - deadlocked.gg.
 Số liệu 30 ngày: 54,4% số trận chơi lối này, thắng 45,2%.
 ```
 
@@ -802,7 +833,7 @@ Số liệu 30 ngày: 54,4% số trận chơi lối này, thắng 45,2%.
 
 Thắng chung **43,5%** (hạng 44/44)
 
-### Gun/AP · Dấu Ấn Thần Đèn
+### Cơn Tàn Phá Của Thần Đèn · Gun/AP
 
 Max Dấu Ấn Thần Đèn trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 47,4% số trận · thắng 43,4%
@@ -825,10 +856,11 @@ Max Dấu Ấn Thần Đèn trước. Vừa bắn vừa dùng chiêu, đồ chia
 Nâng kỹ năng: max Dấu Ấn Thần Đèn, rồi Lốc Cát, rồi Bọ Hung Lửa, rồi Lữ Khách.
 Hết ô thì bán theo thứ tự: Monster Rounds.
 Không nên mua: Ricochet, Metal Skin, Unstoppable, Spirit Shielding, Disarming Hex, Plated Armor (thắng thấp hơn món cùng giá).
+Gộp từ build: SN|P3R: Djinn’s Devastation v2; THE DJINN CARRY [NEW PATCH] - deadlocked.gg.
 Số liệu 30 ngày: 47,4% số trận chơi lối này, thắng 43,4%.
 ```
 
-### Gun · Dấu Ấn Thần Đèn
+### Súng Và Lời Nguyền · Gun
 
 Max Dấu Ấn Thần Đèn trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 27,4% số trận · thắng 46,2%
@@ -851,10 +883,11 @@ Max Dấu Ấn Thần Đèn trước. Đứng tầm an toàn xả đạn liên t
 Nâng kỹ năng: max Dấu Ấn Thần Đèn, rồi Bọ Hung Lửa, rồi Lốc Cát, rồi Lữ Khách.
 Hết ô thì bán theo thứ tự: Monster Rounds, Mystic Regeneration.
 Không nên mua: Ricochet (thắng thấp hơn món cùng giá).
+Gộp từ build: GUN/CURSE Mirage [Lockbuilds.com].
 Số liệu 30 ngày: 27,4% số trận chơi lối này, thắng 46,2%.
 ```
 
-### AP · Dấu Ấn Thần Đèn
+### Mirage Phép Thuần · AP
 
 Max Dấu Ấn Thần Đèn trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 25,2% số trận · thắng 44,3%
@@ -878,6 +911,7 @@ Max Dấu Ấn Thần Đèn trước. Dồn sát thương bằng chiêu, lên đ
 Nâng kỹ năng: max Dấu Ấn Thần Đèn, rồi Lốc Cát, rồi Bọ Hung Lửa, rồi Lữ Khách.
 Hết ô thì bán theo thứ tự: Monster Rounds, Mystic Regeneration.
 Không nên mua: Ricochet, Unstoppable, Plated Armor, Metal Skin (thắng thấp hơn món cùng giá).
+Gộp từ build: ttvcrayon_fps spirit mirage.
 Số liệu 30 ngày: 25,2% số trận chơi lối này, thắng 44,3%.
 ```
 
@@ -885,7 +919,7 @@ Số liệu 30 ngày: 25,2% số trận chơi lối này, thắng 44,3%.
 
 Thắng chung **48,5%** (hạng 25/44)
 
-### AP · Độn Thổ
+### Mo Phép Chuẩn · AP
 
 Max Độn Thổ trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 48,1% số trận · thắng 47,3%
@@ -905,10 +939,11 @@ Max Độn Thổ trước. Dồn sát thương bằng chiêu, lên đồ giảm 
 ```
 Nâng kỹ năng: max Độn Thổ, rồi Khinh Bỉ, rồi Liên Hoàn Chưởng, rồi Phun Cát.
 Không nên mua: Transcendent Cooldown, Plated Armor, Rusted Barrel, Extra Regen, Rebuttal, Spirit Shielding, Metal Skin, Weapon Shielding, Counterspell (thắng thấp hơn món cùng giá).
+Gộp từ build: Mo & Krill - Spirit Build [54% WR] [tracklock.gg]; CHONKY BOI MO [Lockbuilds.com].
 Số liệu 30 ngày: 48,1% số trận chơi lối này, thắng 47,3%.
 ```
 
-### Gun · Độn Thổ
+### Mo Bị Krill Hoá · Gun
 
 Max Độn Thổ trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 32,8% số trận · thắng 50,8%
@@ -930,10 +965,11 @@ Max Độn Thổ trước. Đứng tầm an toàn xả đạn liên tục, đồ
 ```
 Nâng kỹ năng: max Độn Thổ, rồi Khinh Bỉ, rồi Liên Hoàn Chưởng, rồi Phun Cát.
 Không nên mua: Transcendent Cooldown, Bullet Resilience, Decay, Plated Armor, Point Blank, Spirit Strike, Metal Skin (thắng thấp hơn món cùng giá).
+Gộp từ build: Mo has been Krilled #RIP#BUFFMO(Annotated).
 Số liệu 30 ngày: 32,8% số trận chơi lối này, thắng 50,8%.
 ```
 
-### Tank · Độn Thổ
+### Chuột Chũi Số Một · Tank
 
 Max Độn Thổ trước. Lên máu và kháng thật dày, lao vào trước giữ giao tranh.  
 19,1% số trận · thắng 51,2%
@@ -955,6 +991,7 @@ Max Độn Thổ trước. Lên máu và kháng thật dày, lao vào trước g
 Nâng kỹ năng: max Độn Thổ, rồi Khinh Bỉ, rồi Liên Hoàn Chưởng, rồi Phun Cát.
 Hết ô thì bán theo thứ tự: Monster Rounds.
 Không nên mua: Bullet Resilience, Metal Skin, Plated Armor (thắng thấp hơn món cùng giá).
+Gộp từ build: Prenut Build 1 (NUMBER 1 MOLEMAN(MUST USE)).
 Số liệu 30 ngày: 19,1% số trận chơi lối này, thắng 51,2%.
 ```
 
@@ -962,7 +999,7 @@ Số liệu 30 ngày: 19,1% số trận chơi lối này, thắng 51,2%.
 
 Thắng chung **51,4%** (hạng 15/44)
 
-### Hỗ trợ · Mũi Tiêm Hồi Phục
+### Y Tá Hỗ Trợ · Hỗ trợ
 
 Max Mũi Tiêm Hồi Phục trước. Đứng sau đồng đội, hồi máu, tạo khiên và cứu người; đồ thiên về giữ cả đội sống.  
 48,2% số trận · thắng 51,1%
@@ -986,10 +1023,11 @@ Max Mũi Tiêm Hồi Phục trước. Đứng sau đồng đội, hồi máu, t�
 Nâng kỹ năng: max Mũi Tiêm Hồi Phục, rồi Phác Đồ Rút Máu, rồi Hơi Thuốc Quỷ Ám, rồi Nỗi Kinh Hoàng Rình Rập.
 Hết ô thì bán theo thứ tự: Monster Rounds.
 Không nên mua: Rusted Barrel, Rebuttal, Healing Tempo, Rescue Beam, Disarming Hex, Slowing Hex, Decay, Knockdown, Silence Wave, Dispel Magic, Counterspell, Cursed Relic, Transcendent Cooldown, Active Reload (thắng thấp hơn món cùng giá).
+Gộp từ build: Piggy`s Support Harrow (twitch.tv/piggyxdd); Support/healer Harrow.
 Số liệu 30 ngày: 48,2% số trận chơi lối này, thắng 51,1%.
 ```
 
-### Gun · Phác Đồ Rút Máu
+### Súng Kèm Hồi Máu · Gun
 
 Max Phác Đồ Rút Máu trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 26,8% số trận · thắng 50,6%
@@ -1010,10 +1048,11 @@ Max Phác Đồ Rút Máu trước. Đứng tầm an toàn xả đạn liên t�
 Nâng kỹ năng: max Phác Đồ Rút Máu, rồi Mũi Tiêm Hồi Phục, rồi Hơi Thuốc Quỷ Ám, rồi Nỗi Kinh Hoàng Rình Rập.
 Hết ô thì bán theo thứ tự: Restorative Shot.
 Không nên mua: Healing Tempo (thắng thấp hơn món cùng giá).
+Gộp từ build: HARROWING MY NURSE  | GUN + HEAL  | L > R |.
 Số liệu 30 ngày: 26,8% số trận chơi lối này, thắng 50,6%.
 ```
 
-### Gun/AP · Phác Đồ Rút Máu
+### Không Cần Đồng Đội · Gun/AP
 
 Max Phác Đồ Rút Máu trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 13,9% số trận · thắng 48,3%
@@ -1037,6 +1076,7 @@ Max Phác Đồ Rút Máu trước. Vừa bắn vừa dùng chiêu, đồ chia �
 Nâng kỹ năng: max Phác Đồ Rút Máu, rồi Nỗi Kinh Hoàng Rình Rập, rồi Hơi Thuốc Quỷ Ám, rồi Mũi Tiêm Hồi Phục.
 Hết ô thì bán theo thứ tự: Monster Rounds, Extra Regen, Restorative Shot.
 Không nên mua: Rusted Barrel, Surge of Power, Dispel Magic, Healing Tempo, Transcendent Cooldown (thắng thấp hơn món cùng giá).
+Gộp từ build: no team? no problem.
 Số liệu 30 ngày: 13,9% số trận chơi lối này, thắng 48,3%.
 ```
 
@@ -1044,7 +1084,7 @@ Số liệu 30 ngày: 13,9% số trận chơi lối này, thắng 48,3%.
 
 Thắng chung **46,8%** (hạng 33/44)
 
-### Gun/AP · Súng Tỉa Động Năng
+### Bà Mẹ Bắn Tỉa · Gun/AP
 
 Max Súng Tỉa Động Năng trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 86,4% số trận · thắng 47,6%
@@ -1063,10 +1103,11 @@ Max Súng Tỉa Động Năng trước. Vừa bắn vừa dùng chiêu, đồ ch
 Nâng kỹ năng: max Súng Tỉa Động Năng, rồi Tường Thời Gian, rồi Lựu Đạn Xung, rồi Nghịch Lý Tráo Đổi.
 Hết ô thì bán theo thứ tự: Restorative Shot.
 Không nên mua: Mystic Reverb, Rebuttal, Transcendent Cooldown, Spirit Shielding (thắng thấp hơn món cùng giá).
+Gộp từ build: Sniper Mommy [Fully annotated]; Paradox - Hybrid Build [52% WR] [tracklock.gg].
 Số liệu 30 ngày: 86,4% số trận chơi lối này, thắng 47,6%.
 ```
 
-### Hỗ trợ · Lựu Đạn Xung
+### Tráo Đổi Cứu Đồng Đội · Hỗ trợ
 
 Max Lựu Đạn Xung trước. Đứng sau đồng đội, hồi máu, tạo khiên và cứu người; đồ thiên về giữ cả đội sống.  
 13,6% số trận · thắng 47,3%
@@ -1089,6 +1130,7 @@ Max Lựu Đạn Xung trước. Đứng sau đồng đội, hồi máu, tạo kh
 Nâng kỹ năng: max Lựu Đạn Xung, rồi Súng Tỉa Động Năng, rồi Nghịch Lý Tráo Đổi, rồi Tường Thời Gian.
 Hết ô thì bán theo thứ tự: Monster Rounds.
 Không nên mua: Cultist Sacrifice, Transcendent Cooldown, Knockdown, Silence Wave, Disarming Hex, Cursed Relic, Healbane, Decay, Toxic Bullets, Return Fire, Metal Skin, Echo Shard, Stalker, Capacitor, Spirit Strike, Extra Charge, Rusted Barrel, Suppressor, Melee Lifesteal, Spirit Shielding, Weapon Shielding, Bullet Resilience, Rescue Beam, Plated Armor, Mystic Reverb (thắng thấp hơn món cùng giá).
+Gộp từ build: thick thighs swap mommy.
 Số liệu 30 ngày: 13,6% số trận chơi lối này, thắng 47,3%.
 ```
 
@@ -1096,7 +1138,7 @@ Số liệu 30 ngày: 13,6% số trận chơi lối này, thắng 47,3%.
 
 Thắng chung **44,4%** (hạng 43/44)
 
-### AP · Áo Choàng Bay
+### Giao Hàng Đặc Biệt · AP
 
 Max Áo Choàng Bay trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 88,7% số trận · thắng 44,1%
@@ -1119,10 +1161,11 @@ Max Áo Choàng Bay trước. Dồn sát thương bằng chiêu, lên đồ gi�
 Nâng kỹ năng: max Áo Choàng Bay, rồi Mưa Đạn, rồi Va Li Phù Thủy, rồi Đọa Đày.
 Hết ô thì bán theo thứ tự: Extra Regen.
 Không nên mua: Battle Vest, Cultist Sacrifice, Transcendent Cooldown, Refresher, Spirit Shielding (thắng thấp hơn món cùng giá).
+Gộp từ build: Dew; SPECIAL DELIVERY - deadlocked.gg.
 Số liệu 30 ngày: 88,7% số trận chơi lối này, thắng 44,1%.
 ```
 
-### Gun/AP · Áo Choàng Bay
+### Nhịp Lai Tốc Độ · Gun/AP
 
 Max Áo Choàng Bay trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 11,3% số trận · thắng 43,4%
@@ -1144,6 +1187,7 @@ Max Áo Choàng Bay trước. Vừa bắn vừa dùng chiêu, đồ chia đều 
 ```
 Nâng kỹ năng: max Áo Choàng Bay, rồi Đọa Đày, rồi Va Li Phù Thủy, rồi Mưa Đạn.
 Không nên mua: Healing Rite, Transcendent Cooldown, Unstoppable, Rebuttal, Metal Skin, Plated Armor, Slowing Hex, Disarming Hex, Cursed Relic, Refresher (thắng thấp hơn món cùng giá).
+Gộp từ build: Hybrid Tempo - Gami.
 Số liệu 30 ngày: 11,3% số trận chơi lối này, thắng 43,4%.
 ```
 
@@ -1151,7 +1195,7 @@ Số liệu 30 ngày: 11,3% số trận chơi lối này, thắng 43,4%.
 
 Thắng chung **54,8%** (hạng 7/44)
 
-### Gun · Giáp Chuột Hoàng Gia
+### Rat-a-Tat Xả Đạn · Gun
 
 Max Giáp Chuột Hoàng Gia trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 49,7% số trận · thắng 55,6%
@@ -1172,10 +1216,11 @@ Max Giáp Chuột Hoàng Gia trước. Đứng tầm an toàn xả đạn liên 
 ```
 Nâng kỹ năng: max Giáp Chuột Hoàng Gia, rồi Lựu Đạn Phế Liệu, rồi Bầy Chuột, rồi Chuột Quốc Muôn Năm!.
 Không nên mua: Cultist Sacrifice, Plated Armor, Counterspell (thắng thấp hơn món cùng giá).
+Gộp từ build: SN|P3R : Rat-a-Tat ( Rat King Gun ); NA #1 RAT KING - Shmuck.
 Số liệu 30 ngày: 49,7% số trận chơi lối này, thắng 55,6%.
 ```
 
-### Tank · Lựu Đạn Phế Liệu
+### Vua Chuột Cầm Cờ · Tank
 
 Max Lựu Đạn Phế Liệu trước. Lên máu và kháng thật dày, lao vào trước giữ giao tranh.  
 39,6% số trận · thắng 54,2%
@@ -1199,10 +1244,11 @@ Max Lựu Đạn Phế Liệu trước. Lên máu và kháng thật dày, lao v�
 Nâng kỹ năng: max Lựu Đạn Phế Liệu, rồi Giáp Chuột Hoàng Gia, rồi Chuột Quốc Muôn Năm!, rồi Bầy Chuột.
 Hết ô thì bán theo thứ tự: Extra Regen.
 Không nên mua: Cultist Sacrifice, Healbane, Spirit Shielding, Counterspell, Bullet Resilience, Metal Skin, Return Fire, Plated Armor, Unstoppable (thắng thấp hơn món cùng giá).
+Gộp từ build: RAT KING DEFINITIVE BUILD - deadlocked.gg; RAT KING BANNER TANK [60% WR] [deadlocklabs.gg].
 Số liệu 30 ngày: 39,6% số trận chơi lối này, thắng 54,2%.
 ```
 
-### AP · Bầy Chuột
+### Chuột Thần Phép Thuật · AP
 
 Max Bầy Chuột trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 10,7% số trận · thắng 54,6%
@@ -1225,6 +1271,7 @@ Max Bầy Chuột trước. Dồn sát thương bằng chiêu, lên đồ giảm
 ```
 Nâng kỹ năng: max Bầy Chuột, rồi Giáp Chuột Hoàng Gia, rồi Chuột Quốc Muôn Năm!, rồi Lựu Đạn Phế Liệu.
 Không nên mua: Cultist Sacrifice, Enchanter's Emblem, Counterspell, Metal Skin, Unstoppable (thắng thấp hơn món cùng giá).
+Gộp từ build: ANGADXO RANK 50 ETERNUS RAT GOAT [Annotated].
 Số liệu 30 ngày: 10,7% số trận chơi lối này, thắng 54,6%.
 ```
 
@@ -1232,7 +1279,7 @@ Số liệu 30 ngày: 10,7% số trận chơi lối này, thắng 54,6%.
 
 Thắng chung **45,9%** (hạng 37/44)
 
-### AP · Dao Găm Răng Cưa
+### Thợ Săn Kẻ Săn Mồi · AP
 
 Max Dao Găm Răng Cưa trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 61,8% số trận · thắng 45,7%
@@ -1255,10 +1302,11 @@ Max Dao Găm Răng Cưa trước. Dồn sát thương bằng chiêu, lên đồ 
 Nâng kỹ năng: max Dao Găm Răng Cưa, rồi Lướt Chém, rồi Đòn Kết Liễu, rồi Trì Hoãn Sát Thương.
 Hết ô thì bán theo thứ tự: Monster Rounds.
 Không nên mua: Metal Skin, Plated Armor, Arctic Blast (thắng thấp hơn món cùng giá).
+Gộp từ build: PREDATOR HUNTER (STAND STRONG SPIRIT SOLDIER); FIRST I STICK EM THEN I FINISH EM (marky v4).
 Số liệu 30 ngày: 61,8% số trận chơi lối này, thắng 45,7%.
 ```
 
-### Gun · Dao Găm Răng Cưa
+### Trái Tim Rỉ Máu · Gun
 
 Max Dao Găm Răng Cưa trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 38,2% số trận · thắng 46,6%
@@ -1280,6 +1328,7 @@ Max Dao Găm Răng Cưa trước. Đứng tầm an toàn xả đạn liên tục
 Nâng kỹ năng: max Dao Găm Răng Cưa, rồi Đòn Kết Liễu, rồi Trì Hoãn Sát Thương, rồi Lướt Chém.
 Hết ô thì bán theo thứ tự: Monster Rounds, Restorative Shot, Close Quarters.
 Không nên mua: Arctic Blast, Plated Armor (thắng thấp hơn món cùng giá).
+Gộp từ build: Dew; ttvcrayon_fps BLEEDING HEART.
 Số liệu 30 ngày: 38,2% số trận chơi lối này, thắng 46,6%.
 ```
 
@@ -1287,7 +1336,7 @@ Số liệu 30 ngày: 38,2% số trận chơi lối này, thắng 46,6%.
 
 Thắng chung **46,6%** (hạng 35/44)
 
-### Tank · Lời Nguyền Người Sói
+### Săn Lùng Chúng · Tank
 
 Max Lời Nguyền Người Sói trước. Lên máu và kháng thật dày, lao vào trước giữ giao tranh.  
 37,7% số trận · thắng 46,5%
@@ -1310,10 +1359,11 @@ Max Lời Nguyền Người Sói trước. Lên máu và kháng thật dày, lao
 Nâng kỹ năng: max Lời Nguyền Người Sói, rồi Xả Trọn Băng, rồi Cú Đá Bốt, rồi Dây Ném Trói Chân.
 Hết ô thì bán theo thứ tự: Restorative Shot, Rebuttal.
 Không nên mua: Metal Skin, Plated Armor (thắng thấp hơn món cùng giá).
+Gộp từ build: AUU! HUNT THEM DOWN - deadlocked.gg; Tangerine Silver.
 Số liệu 30 ngày: 37,7% số trận chơi lối này, thắng 46,5%.
 ```
 
-### Gun · Lời Nguyền Người Sói
+### Silver Súng Tầm Gần · Gun
 
 Max Lời Nguyền Người Sói trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 31,1% số trận · thắng 46,5%
@@ -1334,10 +1384,11 @@ Max Lời Nguyền Người Sói trước. Đứng tầm an toàn xả đạn li
 Nâng kỹ năng: max Lời Nguyền Người Sói, rồi Cú Đá Bốt, rồi Dây Ném Trói Chân, rồi Xả Trọn Băng.
 Hết ô thì bán theo thứ tự: Restorative Shot.
 Không nên mua: Plated Armor (thắng thấp hơn món cùng giá).
+Gộp từ build: Silver - Close Range Gun [52% WR] [tracklock.gg]; Grrrr bark bark awoooo! :3.
 Số liệu 30 ngày: 31,1% số trận chơi lối này, thắng 46,5%.
 ```
 
-### Gun/AP · Lời Nguyền Người Sói
+### Silver Lai Bản Mới · Gun/AP
 
 Max Lời Nguyền Người Sói trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 18,2% số trận · thắng 48,7%
@@ -1358,6 +1409,7 @@ Max Lời Nguyền Người Sói trước. Vừa bắn vừa dùng chiêu, đồ
 Nâng kỹ năng: max Lời Nguyền Người Sói, rồi Xả Trọn Băng, rồi Cú Đá Bốt, rồi Dây Ném Trói Chân.
 Hết ô thì bán theo thứ tự: Restorative Shot.
 Không nên mua: Plated Armor (thắng thấp hơn món cùng giá).
+Gộp từ build: ttv/ShiroRz major patch silver (new).
 Số liệu 30 ngày: 18,2% số trận chơi lối này, thắng 48,7%.
 ```
 
@@ -1365,7 +1417,7 @@ Số liệu 30 ngày: 18,2% số trận chơi lối này, thắng 48,7%.
 
 Thắng chung **45,6%** (hạng 41/44)
 
-### AP · Tia Phép Định Hướng
+### Tia Phép Bùm Bùm · AP
 
 Max Tia Phép Định Hướng trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 56,7% số trận · thắng 45,5%
@@ -1387,10 +1439,11 @@ Max Tia Phép Định Hướng trước. Dồn sát thương bằng chiêu, lên
 Nâng kỹ năng: max Tia Phép Định Hướng, rồi Gậy Ông Đập Lưng Ông, rồi Úm Ba La Thỏ Xì Bùa, rồi Trợ Lý Trọn Đời.
 Hết ô thì bán theo thứ tự: Extra Regen.
 Không nên mua: Boundless Spirit, Cursed Relic, Knockdown, Transcendent Cooldown, Disarming Hex, Plated Armor, Cultist Sacrifice (thắng thấp hơn món cùng giá).
+Gộp từ build: CF3 Magic Bolts of Boom V2.2.
 Số liệu 30 ngày: 56,7% số trận chơi lối này, thắng 45,5%.
 ```
 
-### Gun · Tia Phép Định Hướng
+### Đại Pháp Sư Lôi Kích · Gun
 
 Max Tia Phép Định Hướng trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 21,8% số trận · thắng 45,3%
@@ -1411,10 +1464,11 @@ Max Tia Phép Định Hướng trước. Đứng tầm an toàn xả đạn liê
 ```
 Nâng kỹ năng: max Tia Phép Định Hướng, rồi Trợ Lý Trọn Đời, rồi Gậy Ông Đập Lưng Ông, rồi Úm Ba La Thỏ Xì Bùa.
 Không nên mua: Boundless Spirit, Transcendent Cooldown (thắng thấp hơn món cùng giá).
+Gộp từ build: RAIGEKI THE ULTIMATE WIZARD - RANK 1 SINCLAIR.
 Số liệu 30 ngày: 21,8% số trận chơi lối này, thắng 45,3%.
 ```
 
-### Melee · Tia Phép Định Hướng
+### Ảo Thuật Gia Cận Chiến · Melee
 
 Max Tia Phép Định Hướng trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
 21,4% số trận · thắng 45,8%
@@ -1433,6 +1487,7 @@ Max Tia Phép Định Hướng trước. Áp sát đánh cận chiến, đấm l
 ```
 Nâng kỹ năng: max Tia Phép Định Hướng, rồi Trợ Lý Trọn Đời, rồi Gậy Ông Đập Lưng Ông, rồi Úm Ba La Thỏ Xì Bùa.
 Không nên mua: Spirit Sap, Restorative Locket, Boundless Spirit, Transcendent Cooldown, Knockdown, Refresher, Disarming Hex, Metal Skin, Bullet Resilience, Plated Armor, Suppressor (thắng thấp hơn món cùng giá).
+Gộp từ build: Ori's CF3 Rework (Fully, FULLY Annotated).
 Số liệu 30 ngày: 21,4% số trận chơi lối này, thắng 45,8%.
 ```
 
@@ -1440,7 +1495,7 @@ Số liệu 30 ngày: 21,4% số trận chơi lối này, thắng 45,8%.
 
 Thắng chung **48,0%** (hạng 30/44)
 
-### Kích hoạt · Mực Sống
+### Violet Phép Tối Đa · Kích hoạt
 
 Max Mực Sống trước. Dựa vào nhiều món kích hoạt (khống chế, dịch chuyển, khiên) để tạo pha xử lý.  
 54,6% số trận · thắng 46,5%
@@ -1463,10 +1518,11 @@ Max Mực Sống trước. Dựa vào nhiều món kích hoạt (khống chế, 
 Nâng kỹ năng: max Mực Sống, rồi Cảnh Trừu Tượng, rồi Tranh Tĩnh Vật, rồi Nhập Tâm.
 Hết ô thì bán theo thứ tự: Restorative Shot.
 Không nên mua: Arctic Blast, Slowing Hex, Decay, Disarming Hex, Metal Skin, Cursed Relic, Plated Armor, Headhunter (thắng thấp hơn món cùng giá).
+Gộp từ build: MAX SPIRIT VIOLET [Lockbuilds.com]; E.
 Số liệu 30 ngày: 54,6% số trận chơi lối này, thắng 46,5%.
 ```
 
-### AP · Mực Sống
+### Nghệ Sĩ Số Một · AP
 
 Max Mực Sống trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 45,4% số trận · thắng 48,7%
@@ -1488,6 +1544,7 @@ Max Mực Sống trước. Dồn sát thương bằng chiêu, lên đồ giảm 
 ```
 Nâng kỹ năng: max Mực Sống, rồi Cảnh Trừu Tượng, rồi Tranh Tĩnh Vật, rồi Nhập Tâm.
 Không nên mua: Metal Skin, Unstoppable, Plated Armor (thắng thấp hơn món cùng giá).
+Gộp từ build: NA #1 ARTIST - SHMUCK; The Violet build that was promised 3000 years ago..
 Số liệu 30 ngày: 45,4% số trận chơi lối này, thắng 48,7%.
 ```
 
@@ -1495,7 +1552,7 @@ Số liệu 30 ngày: 45,4% số trận chơi lối này, thắng 48,7%.
 
 Thắng chung **45,7%** (hạng 39/44)
 
-### Melee · Bắn Tóe Chất Nhầy
+### Nhớt Đấm Tay · Melee
 
 Max Bắn Tóe Chất Nhầy trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
 43,3% số trận · thắng 46,6%
@@ -1515,10 +1572,11 @@ Max Bắn Tóe Chất Nhầy trước. Áp sát đánh cận chiến, đấm lao
 ```
 Nâng kỹ năng: max Bắn Tóe Chất Nhầy, rồi Khối Lập Phương Hộ Vệ, rồi Thủy Thạch Thần Chưởng, rồi Linh Thạch Ma Cầu.
 Không nên mua: Mystic Shot, Express Shot (thắng thấp hơn món cùng giá).
+Gộp từ build: Lomein VISCOUS MadAnn0_0 edit; Concerns of The Deep? I'm Goopin'.
 Số liệu 30 ngày: 43,3% số trận chơi lối này, thắng 46,6%.
 ```
 
-### Tank · Thủy Thạch Thần Chưởng
+### Nhớt Hoá Khối Đấm · Tank
 
 Max Thủy Thạch Thần Chưởng trước. Lên máu và kháng thật dày, lao vào trước giữ giao tranh.  
 33,2% số trận · thắng 48,7%
@@ -1538,10 +1596,11 @@ Max Thủy Thạch Thần Chưởng trước. Lên máu và kháng thật dày, 
 ```
 Nâng kỹ năng: max Thủy Thạch Thần Chưởng, rồi Khối Lập Phương Hộ Vệ, rồi Linh Thạch Ma Cầu, rồi Bắn Tóe Chất Nhầy.
 Không nên mua: Weapon Shielding, Restorative Locket, Metal Skin, Cursed Relic, Unstoppable, Plated Armor, Ethereal Shift, Echo Shard (thắng thấp hơn món cùng giá).
+Gộp từ build: Concerns of The Deep? I'm Punchin'; Concerns of The Deep? I'm Cubin'.
 Số liệu 30 ngày: 33,2% số trận chơi lối này, thắng 48,7%.
 ```
 
-### AP · Bắn Tóe Chất Nhầy
+### Nhớt Phép Chuẩn · AP
 
 Max Bắn Tóe Chất Nhầy trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 23,5% số trận · thắng 44,0%
@@ -1562,6 +1621,7 @@ Max Bắn Tóe Chất Nhầy trước. Dồn sát thương bằng chiêu, lên �
 ```
 Nâng kỹ năng: max Bắn Tóe Chất Nhầy, rồi Linh Thạch Ma Cầu, rồi Thủy Thạch Thần Chưởng, rồi Khối Lập Phương Hộ Vệ.
 Không nên mua: Express Shot, Mystic Shot, Weapon Shielding (thắng thấp hơn món cùng giá).
+Gộp từ build: Viscous - Spirit Build [51% WR] [tracklock.gg].
 Số liệu 30 ngày: 23,5% số trận chơi lối này, thắng 44,0%.
 ```
 
@@ -1569,7 +1629,7 @@ Số liệu 30 ngày: 23,5% số trận chơi lối này, thắng 44,0%.
 
 Thắng chung **46,6%** (hạng 34/44)
 
-### Gun · Trườn Bò Cơ Động
+### Vyper Súng Chuẩn · Gun
 
 Max Trườn Bò Cơ Động trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 77,2% số trận · thắng 45,6%
@@ -1589,10 +1649,11 @@ Max Trườn Bò Cơ Động trước. Đứng tầm an toàn xả đạn liên 
 ```
 Nâng kỹ năng: max Trườn Bò Cơ Động, rồi Nọc Độc Kết Liễu, rồi Dây Ném Hóa Đá, rồi Dao Găm Vặn Xoắn.
 Không nên mua: Mercurial Magnum (thắng thấp hơn món cùng giá).
+Gộp từ build: Vyper - Gun Build [60% WR] [tracklock.gg]; im "vyper" brick.
 Số liệu 30 ngày: 77,2% số trận chơi lối này, thắng 45,6%.
 ```
 
-### AP · Trườn Bò Cơ Động
+### Vyper Phép Càng Về Sau Càng Mạnh · AP
 
 Max Trườn Bò Cơ Động trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 22,8% số trận · thắng 48,0%
@@ -1611,6 +1672,7 @@ Max Trườn Bò Cơ Động trước. Dồn sát thương bằng chiêu, lên �
 ```
 Nâng kỹ năng: max Trườn Bò Cơ Động, rồi Nọc Độc Kết Liễu, rồi Dây Ném Hóa Đá, rồi Dao Găm Vặn Xoắn.
 Không nên mua: Mercurial Magnum, Capacitor, Plated Armor (thắng thấp hơn món cùng giá).
+Gộp từ build: Jiggah Scaling Vyper (Rank 1).
 Số liệu 30 ngày: 22,8% số trận chơi lối này, thắng 48,0%.
 ```
 
@@ -1618,7 +1680,7 @@ Số liệu 30 ngày: 22,8% số trận chơi lối này, thắng 48,0%.
 
 Thắng chung **51,9%** (hạng 11/44)
 
-### Gun · Bình Thuốc Giả Kim
+### Warden Súng Chuẩn · Gun
 
 Max Bình Thuốc Giả Kim trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 76,9% số trận · thắng 53,3%
@@ -1641,10 +1703,11 @@ Max Bình Thuốc Giả Kim trước. Đứng tầm an toàn xả đạn liên t
 Nâng kỹ năng: max Bình Thuốc Giả Kim, rồi Trận Chiến Cuối Cùng, rồi Ý Chí Sắt Đá, rồi Lời Thề Ràng Buộc.
 Hết ô thì bán theo thứ tự: Monster Rounds.
 Không nên mua: Mercurial Magnum, Plated Armor, Metal Skin (thắng thấp hơn món cùng giá).
+Gộp từ build: Warden - Gun Build [60% WR] [tracklock.gg]; geigster.
 Số liệu 30 ngày: 76,9% số trận chơi lối này, thắng 53,3%.
 ```
 
-### Gun/AP · Bình Thuốc Giả Kim
+### Warden Lai Giả Kim · Gun/AP
 
 Max Bình Thuốc Giả Kim trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 23,1% số trận · thắng 54,6%
@@ -1668,6 +1731,7 @@ Max Bình Thuốc Giả Kim trước. Vừa bắn vừa dùng chiêu, đồ chia
 Nâng kỹ năng: max Bình Thuốc Giả Kim, rồi Trận Chiến Cuối Cùng, rồi Ý Chí Sắt Đá, rồi Lời Thề Ràng Buộc.
 Hết ô thì bán theo thứ tự: Monster Rounds, Battle Vest.
 Không nên mua: Return Fire, Mercurial Magnum, Bullet Resilience, Plated Armor (thắng thấp hơn món cùng giá).
+Gộp từ build: twitch.tv/oses.
 Số liệu 30 ngày: 23,1% số trận chơi lối này, thắng 54,6%.
 ```
 
@@ -1675,7 +1739,7 @@ Số liệu 30 ngày: 23,1% số trận chơi lối này, thắng 54,6%.
 
 Thắng chung **48,7%** (hạng 23/44)
 
-### Gun · Đụng Là Sấy
+### Tesla Xé Nát · Gun
 
 Max Đụng Là Sấy trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 86,7% số trận · thắng 50,9%
@@ -1697,10 +1761,11 @@ Max Đụng Là Sấy trước. Đứng tầm an toàn xả đạn liên tục, 
 Nâng kỹ năng: max Đụng Là Sấy, rồi Phi Bài Ma Thuật, rồi Tốc Biến Săn Mồi, rồi Trói Hồn.
 Hết ô thì bán theo thứ tự: Monster Rounds, Extra Regen.
 Không nên mua: Healbane, Capacitor, Metal Skin, Plated Armor (thắng thấp hơn món cùng giá).
+Gộp từ build: Actual Tesla Shred [Lockbuilds.com]; SN|P3R : Wraith's Wrath.
 Số liệu 30 ngày: 86,7% số trận chơi lối này, thắng 50,9%.
 ```
 
-### Gun/AP · Đụng Là Sấy
+### Wraith Lai Chuẩn · Gun/AP
 
 Max Đụng Là Sấy trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 13,3% số trận · thắng 48,1%
@@ -1722,6 +1787,7 @@ Max Đụng Là Sấy trước. Vừa bắn vừa dùng chiêu, đồ chia đề
 ```
 Nâng kỹ năng: max Đụng Là Sấy, rồi Phi Bài Ma Thuật, rồi Tốc Biến Săn Mồi, rồi Trói Hồn.
 Hết ô thì bán theo thứ tự: Monster Rounds.
+Gộp từ build: Wraith - Hybrid Build [54% WR] [tracklock.gg].
 Số liệu 30 ngày: 13,3% số trận chơi lối này, thắng 48,1%.
 ```
 
@@ -1729,7 +1795,7 @@ Số liệu 30 ngày: 13,3% số trận chơi lối này, thắng 48,1%.
 
 Thắng chung **47,3%** (hạng 32/44)
 
-### AP · Tuyệt Kỹ Rút Kiếm
+### Một Nhát Là Đủ · AP
 
 Max Tuyệt Kỹ Rút Kiếm trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 74,0% số trận · thắng 47,5%
@@ -1750,10 +1816,11 @@ Max Tuyệt Kỹ Rút Kiếm trước. Dồn sát thương bằng chiêu, lên �
 Nâng kỹ năng: max Tuyệt Kỹ Rút Kiếm, rồi Huyết Long Trảm, rồi Hóa Thân Bóng Tối, rồi Đu Dây Tiếp Cận.
 Hết ô thì bán theo thứ tự: Restorative Shot, Melee Lifesteal.
 Không nên mua: Boundless Spirit, Metal Skin, Plated Armor, Transcendent Cooldown (thắng thấp hơn món cùng giá).
+Gộp từ build: FREDTHEFINCH YAMATO; ONE SLASH IS ENOUGH - deadlocked.gg.
 Số liệu 30 ngày: 74,0% số trận chơi lối này, thắng 47,5%.
 ```
 
-### Melee · Tuyệt Kỹ Rút Kiếm
+### Kiếm Sĩ Phép Thuật · Melee
 
 Max Tuyệt Kỹ Rút Kiếm trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
 26,0% số trận · thắng 47,9%
@@ -1774,6 +1841,7 @@ Max Tuyệt Kỹ Rút Kiếm trước. Áp sát đánh cận chiến, đấm lao
 Nâng kỹ năng: max Tuyệt Kỹ Rút Kiếm, rồi Huyết Long Trảm, rồi Hóa Thân Bóng Tối, rồi Đu Dây Tiếp Cận.
 Hết ô thì bán theo thứ tự: Restorative Shot.
 Không nên mua: Boundless Spirit, Plated Armor, Return Fire, Transcendent Cooldown (thắng thấp hơn món cùng giá).
+Gộp từ build: Yamato - Spirit Build [53% WR] [tracklock.gg]; Lystic's YAMATO [Lockbuilds.com].
 Số liệu 30 ngày: 26,0% số trận chơi lối này, thắng 47,9%.
 ```
 
@@ -1781,7 +1849,7 @@ Số liệu 30 ngày: 26,0% số trận chơi lối này, thắng 47,9%.
 
 Thắng chung **51,5%** (hạng 14/44)
 
-### Tank · Gặp Là Tông
+### Một Chấp Mười Một · Tank
 
 Max Gặp Là Tông trước. Lên máu và kháng thật dày, lao vào trước giữ giao tranh.  
 83,1% số trận · thắng 51,9%
@@ -1803,10 +1871,11 @@ Max Gặp Là Tông trước. Lên máu và kháng thật dày, lao vào trướ
 Nâng kỹ năng: max Gặp Là Tông, rồi Cú Đập Chấn Động, rồi Kháng Cự Hơn Quỷ, rồi Hút Sự Sống.
 Hết ô thì bán theo thứ tự: Monster Rounds, Restorative Shot, Rebuttal.
 Không nên mua: Crushing Fists (thắng thấp hơn món cùng giá).
+Gộp từ build: Rumples 1v11 Abrams 11/27; Abrams - Tanky Gun Build [59% WR] [tracklock.gg].
 Số liệu 30 ngày: 83,1% số trận chơi lối này, thắng 51,9%.
 ```
 
-### Melee · Gặp Là Tông
+### Thám Tử Đấm Tay · Melee
 
 Max Gặp Là Tông trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
 16,9% số trận · thắng 51,7%
@@ -1828,6 +1897,7 @@ Max Gặp Là Tông trước. Áp sát đánh cận chiến, đấm lao vào r�
 Nâng kỹ năng: max Gặp Là Tông, rồi Hút Sự Sống, rồi Cú Đập Chấn Động, rồi Kháng Cự Hơn Quỷ.
 Hết ô thì bán theo thứ tự: Restorative Shot.
 Không nên mua: Crushing Fists, Spirit Shielding, Weapon Shielding, Bullet Resilience (thắng thấp hơn món cùng giá).
+Gộp từ build: Investigate Enemies for Sexual misconduct.
 Số liệu 30 ngày: 16,9% số trận chơi lối này, thắng 51,7%.
 ```
 
@@ -1835,7 +1905,7 @@ Số liệu 30 ngày: 16,9% số trận chơi lối này, thắng 51,7%.
 
 Thắng chung **49,4%** (hạng 20/44)
 
-### AP · Tiến Công Hoàn Hảo
+### Apollo Phép Chuẩn · AP
 
 Max Tiến Công Hoàn Hảo trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 65,1% số trận · thắng 50,1%
@@ -1855,10 +1925,11 @@ Max Tiến Công Hoàn Hảo trước. Dồn sát thương bằng chiêu, lên �
 ```
 Nâng kỹ năng: max Tiến Công Hoàn Hảo, rồi Phản Đòn, rồi Thời Không Phán Quyết, rồi Ấn Thoát Thân.
 Không nên mua: Boundless Spirit, Transcendent Cooldown, Counterspell (thắng thấp hơn món cùng giá).
+Gộp từ build: Apollo - Spirit Build [56% WR] [tracklock.gg]; ABL (twitch ablkz).
 Số liệu 30 ngày: 65,1% số trận chơi lối này, thắng 50,1%.
 ```
 
-### Gun/AP · Tiến Công Hoàn Hảo
+### Kiếm Sĩ Song Đấu · Gun/AP
 
 Max Tiến Công Hoàn Hảo trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 22,2% số trận · thắng 47,7%
@@ -1878,10 +1949,11 @@ Max Tiến Công Hoàn Hảo trước. Vừa bắn vừa dùng chiêu, đồ chi
 ```
 Nâng kỹ năng: max Tiến Công Hoàn Hảo, rồi Phản Đòn, rồi Thời Không Phán Quyết, rồi Ấn Thoát Thân.
 Không nên mua: Monster Rounds, Counterspell, Boundless Spirit, Transcendent Cooldown (thắng thấp hơn món cùng giá).
+Gộp từ build: HYBRID DUELIST APOLLO - deadlocked.gg.
 Số liệu 30 ngày: 22,2% số trận chơi lối này, thắng 47,7%.
 ```
 
-### Melee · Tiến Công Hoàn Hảo
+### Apollo Áp Sát · Melee
 
 Max Tiến Công Hoàn Hảo trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
 12,7% số trận · thắng 49,1%
@@ -1902,6 +1974,7 @@ Max Tiến Công Hoàn Hảo trước. Áp sát đánh cận chiến, đấm lao
 Nâng kỹ năng: max Tiến Công Hoàn Hảo, rồi Phản Đòn, rồi Thời Không Phán Quyết, rồi Ấn Thoát Thân.
 Hết ô thì bán theo thứ tự: Rebuttal.
 Không nên mua: Boundless Spirit, Transcendent Cooldown (thắng thấp hơn món cùng giá).
+Gộp từ build: Cac2510 Apollo.
 Số liệu 30 ngày: 12,7% số trận chơi lối này, thắng 49,1%.
 ```
 
@@ -1909,7 +1982,7 @@ Số liệu 30 ngày: 12,7% số trận chơi lối này, thắng 49,1%.
 
 Thắng chung **55,1%** (hạng 6/44)
 
-### AP · Sợi Chỉ Hút Hồn
+### Võ Sĩ Dự Bị · AP
 
 Max Sợi Chỉ Hút Hồn trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 76,4% số trận · thắng 59,7%
@@ -1929,10 +2002,11 @@ Max Sợi Chỉ Hút Hồn trước. Dồn sát thương bằng chiêu, lên đ�
 ```
 Nâng kỹ năng: max Sợi Chỉ Hút Hồn, rồi Bà Ngoại Chân Dài, rồi Trà Của Baba, rồi Cho Chim Ăn.
 Không nên mua: Extra Regen, Radiant Regeneration, Healing Booster, Metal Skin (thắng thấp hơn món cùng giá).
+Gộp từ build: BABA BENCH BRAWLER [66% WR] [deadlocklabs.gg]; lomein build.
 Số liệu 30 ngày: 76,4% số trận chơi lối này, thắng 59,7%.
 ```
 
-### Melee · Sợi Chỉ Hút Hồn
+### Baba Đánh Gần · Melee
 
 Max Sợi Chỉ Hút Hồn trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
 23,6% số trận · thắng 56,8%
@@ -1952,6 +2026,7 @@ Max Sợi Chỉ Hút Hồn trước. Áp sát đánh cận chiến, đấm lao v
 ```
 Nâng kỹ năng: max Sợi Chỉ Hút Hồn, rồi Trà Của Baba, rồi Bà Ngoại Chân Dài, rồi Cho Chim Ăn.
 Không nên mua: Extra Regen, Radiant Regeneration, Rapid Recharge, Dispel Magic, Fortitude, Counterspell, Healing Nova, Metal Skin, Ethereal Shift (thắng thấp hơn món cùng giá).
+Gộp từ build: Eido's Baba [Lockbuilds.com].
 Số liệu 30 ngày: 23,6% số trận chơi lối này, thắng 56,8%.
 ```
 
@@ -1959,7 +2034,7 @@ Số liệu 30 ngày: 23,6% số trận chơi lối này, thắng 56,8%.
 
 Thắng chung **47,7%** (hạng 31/44)
 
-### AP · Luồng Sáng Hút Hồn
+### Celeste Phép Cầu Sáng · AP
 
 Max Luồng Sáng Hút Hồn trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 52,6% số trận · thắng 50,9%
@@ -1979,10 +2054,11 @@ Max Luồng Sáng Hút Hồn trước. Dồn sát thương bằng chiêu, lên �
 Nâng kỹ năng: max Luồng Sáng Hút Hồn, rồi Lăng Kính Hộ Vệ, rồi Ma Cầu Định Vị, rồi Dao Găm Rực Rỡ.
 Hết ô thì bán theo thứ tự: Extra Regen.
 Không nên mua: Metal Skin (thắng thấp hơn món cùng giá).
+Gộp từ build: Dew; pinnkpawz on TTV | ball build 11 / 20.
 Số liệu 30 ngày: 52,6% số trận chơi lối này, thắng 50,9%.
 ```
 
-### Gun/AP · Luồng Sáng Hút Hồn
+### Celeste Lai Chuẩn · Gun/AP
 
 Max Luồng Sáng Hút Hồn trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 27,5% số trận · thắng 48,0%
@@ -2004,10 +2080,11 @@ Max Luồng Sáng Hút Hồn trước. Vừa bắn vừa dùng chiêu, đồ chi
 ```
 Nâng kỹ năng: max Luồng Sáng Hút Hồn, rồi Lăng Kính Hộ Vệ, rồi Ma Cầu Định Vị, rồi Dao Găm Rực Rỡ.
 Hết ô thì bán theo thứ tự: Extra Regen.
+Gộp từ build: Celeste - Hybrid Build [58% WR] [tracklock.gg].
 Số liệu 30 ngày: 27,5% số trận chơi lối này, thắng 48,0%.
 ```
 
-### Gun · Luồng Sáng Hút Hồn
+### Giao Tranh Bằng Súng · Gun
 
 Max Luồng Sáng Hút Hồn trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 19,9% số trận · thắng 46,9%
@@ -2027,6 +2104,7 @@ Max Luồng Sáng Hút Hồn trước. Đứng tầm an toàn xả đạn liên 
 ```
 Nâng kỹ năng: max Luồng Sáng Hút Hồn, rồi Lăng Kính Hộ Vệ, rồi Ma Cầu Định Vị, rồi Dao Găm Rực Rỡ.
 Không nên mua: Extended Magazine, Active Reload, Stalker, Titanic Magazine, Tesla Bullets, Ricochet (thắng thấp hơn món cùng giá).
+Gộp từ build: Teamfight Haze Ult b.
 Số liệu 30 ngày: 19,9% số trận chơi lối này, thắng 46,9%.
 ```
 
@@ -2034,7 +2112,7 @@ Số liệu 30 ngày: 19,9% số trận chơi lối này, thắng 46,9%.
 
 Thắng chung **50,4%** (hạng 17/44)
 
-### Tank · Dấu Kẻ Rình Mồi
+### Drifter Xả Sát Thương · Tank
 
 Max Dấu Kẻ Rình Mồi trước. Lên máu và kháng thật dày, lao vào trước giữ giao tranh.  
 33,0% số trận · thắng 51,2%
@@ -2056,10 +2134,11 @@ Max Dấu Kẻ Rình Mồi trước. Lên máu và kháng thật dày, lao vào 
 Nâng kỹ năng: max Dấu Kẻ Rình Mồi, rồi Đêm Vĩnh Hằng, rồi Đánh Hơi Mùi Máu, rồi Xé Nát.
 Hết ô thì bán theo thứ tự: Battle Vest.
 Không nên mua: Bullet Resilience, Spirit Shielding, Disarming Hex, Arctic Blast, Spirit Snatch (thắng thấp hơn món cùng giá).
+Gộp từ build: DRIFTER- DPS GUN.
 Số liệu 30 ngày: 33,0% số trận chơi lối này, thắng 51,2%.
 ```
 
-### Gun · Dấu Kẻ Rình Mồi
+### Súng Ma Cà Rồng · Gun
 
 Max Dấu Kẻ Rình Mồi trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 22,9% số trận · thắng 50,9%
@@ -2079,10 +2158,11 @@ Max Dấu Kẻ Rình Mồi trước. Đứng tầm an toàn xả đạn liên t�
 ```
 Nâng kỹ năng: max Dấu Kẻ Rình Mồi, rồi Đêm Vĩnh Hằng, rồi Đánh Hơi Mùi Máu, rồi Xé Nát.
 Không nên mua: Opening Rounds, Extra Regen, Spirit Snatch, Metal Skin (thắng thấp hơn món cùng giá).
+Gộp từ build: Drifter - Gun-Vampiric [62% WR] [tracklock.gg].
 Số liệu 30 ngày: 22,9% số trận chơi lối này, thắng 50,9%.
 ```
 
-### Melee · Xé Nát
+### Xé Nát Cận Chiến · Melee
 
 Max Xé Nát trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
 22,9% số trận · thắng 48,9%
@@ -2104,6 +2184,7 @@ Max Xé Nát trước. Áp sát đánh cận chiến, đấm lao vào rồi hút
 ```
 Nâng kỹ năng: max Xé Nát, rồi Dấu Kẻ Rình Mồi, rồi Đêm Vĩnh Hằng, rồi Đánh Hơi Mùi Máu.
 Không nên mua: Cold Front, Spirit Snatch, Arctic Blast, Crushing Fists (thắng thấp hơn món cùng giá).
+Gộp từ build: Rend/Melee Dwiftuh [Lockbuilds.com].
 Số liệu 30 ngày: 22,9% số trận chơi lối này, thắng 48,9%.
 ```
 
@@ -2111,7 +2192,7 @@ Số liệu 30 ngày: 22,9% số trận chơi lối này, thắng 48,9%.
 
 Thắng chung **57,3%** (hạng 1/44)
 
-### Tank · Bình Đầu Lâu Cảm Tử
+### Graves Trâu Bò · Tank
 
 Max Bình Đầu Lâu Cảm Tử trước. Lên máu và kháng thật dày, lao vào trước giữ giao tranh.  
 59,9% số trận · thắng 60,7%
@@ -2131,10 +2212,11 @@ Max Bình Đầu Lâu Cảm Tử trước. Lên máu và kháng thật dày, lao
 Nâng kỹ năng: max Bình Đầu Lâu Cảm Tử, rồi Cướp Sinh Khí, rồi Đất Nứt Quỷ Vồ, rồi Sắc Lệnh Vay Mượn.
 Hết ô thì bán theo thứ tự: Restorative Shot.
 Không nên mua: Plated Armor, Split Shot, Spirit Sap, Extra Regen, Spirit Shredder, Transcendent Cooldown (thắng thấp hơn món cùng giá).
+Gộp từ build: Jamlex Tank Graves; Jamlex Tank Graves but Tankier.
 Số liệu 30 ngày: 59,9% số trận chơi lối này, thắng 60,7%.
 ```
 
-### Gun · Đất Nứt Quỷ Vồ
+### Kẻ Đào Mồ Độc Dược · Gun
 
 Max Đất Nứt Quỷ Vồ trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 24,3% số trận · thắng 55,8%
@@ -2154,10 +2236,11 @@ Max Đất Nứt Quỷ Vồ trước. Đứng tầm an toàn xả đạn liên t
 
 ```
 Nâng kỹ năng: max Đất Nứt Quỷ Vồ, rồi Sắc Lệnh Vay Mượn, rồi Cướp Sinh Khí, rồi Bình Đầu Lâu Cảm Tử.
+Gộp từ build: GRAVES TOXIC UNDERTAKER [60% WR] [deadlocklabs.gg].
 Số liệu 30 ngày: 24,3% số trận chơi lối này, thắng 55,8%.
 ```
 
-### Gun/AP · Đất Nứt Quỷ Vồ
+### Graves Lai Chuẩn · Gun/AP
 
 Max Đất Nứt Quỷ Vồ trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 15,7% số trận · thắng 58,7%
@@ -2177,6 +2260,7 @@ Max Đất Nứt Quỷ Vồ trước. Vừa bắn vừa dùng chiêu, đồ chia
 ```
 Nâng kỹ năng: max Đất Nứt Quỷ Vồ, rồi Cướp Sinh Khí, rồi Bình Đầu Lâu Cảm Tử, rồi Sắc Lệnh Vay Mượn.
 Hết ô thì bán theo thứ tự: Restorative Shot.
+Gộp từ build: Graves - Hybrid Build [59% WR] [tracklock.gg].
 Số liệu 30 ngày: 15,7% số trận chơi lối này, thắng 58,7%.
 ```
 
@@ -2184,7 +2268,7 @@ Số liệu 30 ngày: 15,7% số trận chơi lối này, thắng 58,7%.
 
 Thắng chung **54,3%** (hạng 8/44)
 
-### Gun · Dao Gây Ngủ
+### Ác Quỷ Xả Đạn · Gun
 
 Max Dao Gây Ngủ trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 74,7% số trận · thắng 53,8%
@@ -2204,10 +2288,11 @@ Max Dao Gây Ngủ trước. Đứng tầm an toàn xả đạn liên tục, đ�
 ```
 Nâng kỹ năng: max Dao Gây Ngủ, rồi Bom Khói, rồi Khóa Mục Tiêu, rồi Vũ Điệu Đạn.
 Không nên mua: Capacitor, Ricochet, Vampiric Burst, Spirit Shielding (thắng thấp hơn món cùng giá).
+Gộp từ build: THE DEMON BUILD - deadlocked.gg; Parzelion's Haze Build.
 Số liệu 30 ngày: 74,7% số trận chơi lối này, thắng 53,8%.
 ```
 
-### AP · Dao Gây Ngủ
+### Haze Phép Bự Con · AP
 
 Max Dao Gây Ngủ trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 25,3% số trận · thắng 56,7%
@@ -2229,6 +2314,7 @@ Max Dao Gây Ngủ trước. Dồn sát thương bằng chiêu, lên đồ giả
 Nâng kỹ năng: max Dao Gây Ngủ, rồi Bom Khói, rồi Khóa Mục Tiêu, rồi Vũ Điệu Đạn.
 Hết ô thì bán theo thứ tự: Extra Regen, Enchanter's Emblem.
 Không nên mua: Mystic Burst, Tankbuster, Refresher, Plated Armor, Dispel Magic, Bullet Resilience, Silence Wave, Return Fire, Suppressor, Ricochet (thắng thấp hơn món cùng giá).
+Gộp từ build: BIG GORDO AP.
 Số liệu 30 ngày: 25,3% số trận chơi lối này, thắng 56,7%.
 ```
 
@@ -2236,7 +2322,7 @@ Số liệu 30 ngày: 25,3% số trận chơi lối này, thắng 56,7%.
 
 Thắng chung **48,7%** (hạng 24/44)
 
-### Gun/AP Burst · Thiêu Đốt
+### Cơn Thịnh Nộ Dung Nham · Gun/AP Burst
 
 Max Thiêu Đốt trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép. Ít đồ trâu, dồn hết vào sát thương.  
 37,8% số trận · thắng 50,2%
@@ -2256,10 +2342,11 @@ Max Thiêu Đốt trước. Vừa bắn vừa dùng chiêu, đồ chia đều s�
 
 ```
 Nâng kỹ năng: max Thiêu Đốt, rồi Xăng Cháy, rồi Lướt Lửa, rồi Đại Hỏa Hoạn.
+Gộp từ build: SN|P3R : Molten Fury.
 Số liệu 30 ngày: 37,8% số trận chơi lối này, thắng 50,2%.
 ```
 
-### Gun/AP Trâu · Thiêu Đốt
+### Xé Toạc Và Thiêu Rụi · Gun/AP Trâu
 
 Max Thiêu Đốt trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép. Thêm máu và kháng để sống lâu khi bị lao vào.  
 62,2% số trận · thắng 47,4%
@@ -2280,6 +2367,7 @@ Max Thiêu Đốt trước. Vừa bắn vừa dùng chiêu, đồ chia đều s�
 
 ```
 Nâng kỹ năng: max Thiêu Đốt, rồi Xăng Cháy, rồi Lướt Lửa, rồi Đại Hỏa Hoạn.
+Gộp từ build: INFERNUS REND AND BURN [54% WR] [deadlocklabs.gg]; Infernus - Hybrid Build [52% WR] [tracklock.gg].
 Số liệu 30 ngày: 62,2% số trận chơi lối này, thắng 47,4%.
 ```
 
@@ -2287,7 +2375,7 @@ Số liệu 30 ngày: 62,2% số trận chơi lối này, thắng 47,4%.
 
 Thắng chung **55,4%** (hạng 4/44)
 
-### AP · Bom Tinh Chất
+### Siêu Bom Gánh Team · AP
 
 Max Bom Tinh Chất trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 87,4% số trận · thắng 57,6%
@@ -2311,10 +2399,11 @@ Max Bom Tinh Chất trước. Dồn sát thương bằng chiêu, lên đồ gi�
 Nâng kỹ năng: max Bom Tinh Chất, rồi Hút Sinh Mệnh, rồi Hoán Đổi Linh Hồn, rồi Ác Ý.
 Hết ô thì bán theo thứ tự: Monster Rounds, Extra Regen.
 Không nên mua: Healing Rite, Counterspell, Leech, Plated Armor (thắng thấp hơn món cùng giá).
+Gộp từ build: MEGA BOMB CARRY - deadlocked.gg; ReyNetic Bomb Build 130k DMG Build (NA TOP 10).
 Số liệu 30 ngày: 87,4% số trận chơi lối này, thắng 57,6%.
 ```
 
-### Gun · Hút Sinh Mệnh
+### Kẻ Ném Bom Máu · Gun
 
 Max Hút Sinh Mệnh trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
 12,6% số trận · thắng 52,2%
@@ -2337,6 +2426,7 @@ Max Hút Sinh Mệnh trước. Đứng tầm an toàn xả đạn liên tục, �
 Nâng kỹ năng: max Hút Sinh Mệnh, rồi Ác Ý, rồi Hoán Đổi Linh Hồn, rồi Bom Tinh Chất.
 Hết ô thì bán theo thứ tự: Monster Rounds, Extra Spirit, Extra Regen.
 Không nên mua: Mystic Regeneration, Spirit Shielding, Radiant Regeneration (thắng thấp hơn món cùng giá).
+Gộp từ build: GEIST BLOOD BOMBER [59% WR] [deadlocklabs.gg].
 Số liệu 30 ngày: 12,6% số trận chơi lối này, thắng 52,2%.
 ```
 
@@ -2344,7 +2434,7 @@ Số liệu 30 ngày: 12,6% số trận chơi lối này, thắng 52,2%.
 
 Thắng chung **56,3%** (hạng 2/44)
 
-### Hỗ trợ · Sách Gọi Rồng
+### Rồng Hỗ Trợ · Hỗ trợ
 
 Max Sách Gọi Rồng trước. Đứng sau đồng đội, hồi máu, tạo khiên và cứu người; đồ thiên về giữ cả đội sống.  
 74,0% số trận · thắng 56,9%
@@ -2363,10 +2453,11 @@ Max Sách Gọi Rồng trước. Đứng sau đồng đội, hồi máu, tạo k
 ```
 Nâng kỹ năng: max Sách Gọi Rồng, rồi Hào Quang Nhân Vật Chính, rồi Giữ Chân Người Đọc, rồi Binh Đoàn Trang Sách.
 Không nên mua: Rebuttal, Rusted Barrel, Counterspell, Disarming Hex, Silence Wave, Vortex Web, Cursed Relic (thắng thấp hơn món cùng giá).
+Gộp từ build: BEST SUPPORT PAIGE BUILD - deadlocked.gg; PAIGE DRAGON SUPPORT [60% WR] [deadlocklabs.gg].
 Số liệu 30 ngày: 74,0% số trận chơi lối này, thắng 56,9%.
 ```
 
-### AP · Sách Gọi Rồng
+### Paige Phép Dồn Sát Thương · AP
 
 Max Sách Gọi Rồng trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 26,0% số trận · thắng 56,1%
@@ -2387,6 +2478,7 @@ Max Sách Gọi Rồng trước. Dồn sát thương bằng chiêu, lên đồ g
 ```
 Nâng kỹ năng: max Sách Gọi Rồng, rồi Hào Quang Nhân Vật Chính, rồi Giữ Chân Người Đọc, rồi Binh Đoàn Trang Sách.
 Không nên mua: Long Range, Monster Rounds, Cultist Sacrifice (thắng thấp hơn món cùng giá).
+Gộp từ build: Stephano Sinclair; Paige - Spirit Build [58% WR] [tracklock.gg].
 Số liệu 30 ngày: 26,0% số trận chơi lối này, thắng 56,1%.
 ```
 
@@ -2394,7 +2486,7 @@ Số liệu 30 ngày: 26,0% số trận chơi lối này, thắng 56,1%.
 
 Thắng chung **45,8%** (hạng 38/44)
 
-### AP · Ném Gối
+### Trận Chiến Gối Điên Rồ · AP
 
 Max Ném Gối trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 42,3% số trận · thắng 47,4%
@@ -2414,10 +2506,11 @@ Max Ném Gối trước. Dồn sát thương bằng chiêu, lên đồ giảm h�
 ```
 Nâng kỹ năng: max Ném Gối, rồi Trợ Thủ Tí Hon, rồi Đi Ké, rồi Giờ Ngủ Trưa.
 Không nên mua: Dispel Magic, Knockdown, Transcendent Cooldown, Cursed Relic, Spirit Resilience, Bullet Resilience, Plated Armor, Disarming Hex, Rebuttal (thắng thấp hơn món cùng giá).
+Gộp từ build: The World's Craziest Pillow Fight, But Crazier; The World's Craziest Pillow Fight (L --> R).
 Số liệu 30 ngày: 42,3% số trận chơi lối này, thắng 47,4%.
 ```
 
-### Hỗ trợ · Đi Ké
+### Bé Ngái Ngủ Hỗ Trợ · Hỗ trợ
 
 Max Đi Ké trước. Đứng sau đồng đội, hồi máu, tạo khiên và cứu người; đồ thiên về giữ cả đội sống.  
 37,4% số trận · thắng 44,8%
@@ -2438,10 +2531,11 @@ Max Đi Ké trước. Đứng sau đồng đội, hồi máu, tạo khiên và c
 Nâng kỹ năng: max Đi Ké, rồi Trợ Thủ Tí Hon, rồi Giờ Ngủ Trưa, rồi Ném Gối.
 Hết ô thì bán theo thứ tự: Restorative Locket.
 Không nên mua: Rusted Barrel, Rescue Beam, Knockdown, Dispel Magic, Counterspell, Disarming Hex, Silence Wave, Spirit Resilience, Bullet Resilience, Transcendent Cooldown, Cursed Relic, Decay (thắng thấp hơn món cùng giá).
+Gộp từ build: Best Support Rem Build - deadlocked.gg; Sleepy little guy!!!.
 Số liệu 30 ngày: 37,4% số trận chơi lối này, thắng 44,8%.
 ```
 
-### Melee · Ném Gối
+### Rem Đánh Gần · Melee
 
 Max Ném Gối trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
 20,2% số trận · thắng 44,7%
@@ -2462,6 +2556,7 @@ Max Ném Gối trước. Áp sát đánh cận chiến, đấm lao vào rồi h�
 Nâng kỹ năng: max Ném Gối, rồi Đi Ké, rồi Trợ Thủ Tí Hon, rồi Giờ Ngủ Trưa.
 Hết ô thì bán theo thứ tự: Extra Regen.
 Không nên mua: Restorative Shot, Return Fire, Counterspell, Dispel Magic, Spirit Resilience, Metal Skin, Warp Stone, Bullet Resilience, Express Shot, Crushing Fists, Transcendent Cooldown, Leech, Plated Armor (thắng thấp hơn món cùng giá).
+Gộp từ build: The Third Leg.
 Số liệu 30 ngày: 20,2% số trận chơi lối này, thắng 44,7%.
 ```
 
@@ -2469,7 +2564,7 @@ Số liệu 30 ngày: 20,2% số trận chơi lối này, thắng 44,7%.
 
 Thắng chung **55,6%** (hạng 3/44)
 
-### AP · Quá Tải Năng Lượng
+### Xả Cầu Điện, Ult Siêu Cấp · AP
 
 Max Quá Tải Năng Lượng trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 85,9% số trận · thắng 56,5%
@@ -2492,10 +2587,11 @@ Max Quá Tải Năng Lượng trước. Dồn sát thương bằng chiêu, lên 
 Nâng kỹ năng: max Quá Tải Năng Lượng, rồi Mây Giông, rồi Cầu Sét, rồi Tích Điện.
 Hết ô thì bán theo thứ tự: Extra Regen.
 Không nên mua: Cultist Sacrifice, Intensifying Magazine, Metal Skin, Dispel Magic, Bullet Resilience, Counterspell, Escalating Exposure, Plated Armor (thắng thấp hơn món cùng giá).
+Gộp từ build: SPAM BALLS AND SUPER ULTIMATE - deadlocked.gg; Ball Out with Seven.
 Số liệu 30 ngày: 85,9% số trận chơi lối này, thắng 56,5%.
 ```
 
-### Gun/AP · Quá Tải Năng Lượng
+### Seven Lai Chuẩn · Gun/AP
 
 Max Quá Tải Năng Lượng trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
 14,1% số trận · thắng 54,7%
@@ -2515,6 +2611,7 @@ Max Quá Tải Năng Lượng trước. Vừa bắn vừa dùng chiêu, đồ ch
 ```
 Nâng kỹ năng: max Quá Tải Năng Lượng, rồi Cầu Sét, rồi Mây Giông, rồi Tích Điện.
 Không nên mua: Battle Vest, Cultist Sacrifice, Escalating Exposure, Dispel Magic, Plated Armor (thắng thấp hơn món cùng giá).
+Gộp từ build: Seven - Hybrid Build [56% WR] [tracklock.gg].
 Số liệu 30 ngày: 14,1% số trận chơi lối này, thắng 54,7%.
 ```
 
@@ -2522,7 +2619,7 @@ Số liệu 30 ngày: 14,1% số trận chơi lối này, thắng 54,7%.
 
 Thắng chung **48,0%** (hạng 29/44)
 
-### AP Burst · Khai Cuộc Tượng
+### Nước Cờ Phép · AP Burst
 
 Max Khai Cuộc Tượng trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục. Ít đồ trâu, dồn hết vào sát thương.  
 26,6% số trận · thắng 48,2%
@@ -2542,10 +2639,11 @@ Max Khai Cuộc Tượng trước. Dồn sát thương bằng chiêu, lên đồ
 ```
 Nâng kỹ năng: max Khai Cuộc Tượng, rồi Thế Thủ Quân Mã, rồi Xuất Quân Hậu, rồi Thế Trận Xe.
 Không nên mua: Boundless Spirit, Transcendent Cooldown, High-Velocity Rounds, Opening Rounds, Knockdown, Cursed Relic, Spirit Shielding (thắng thấp hơn món cùng giá).
+Gộp từ build: Fleed's Spirit Gambit (Updated for Patch!); SOLOMON CHECKMATE [deadlocklabs.gg].
 Số liệu 30 ngày: 26,6% số trận chơi lối này, thắng 48,2%.
 ```
 
-### AP Trâu · Xuất Quân Hậu
+### Chiếu Tướng Phép · AP Trâu
 
 Max Xuất Quân Hậu trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục. Thêm máu và kháng để sống lâu khi bị lao vào.  
 73,4% số trận · thắng 48,6%
@@ -2566,6 +2664,7 @@ Max Xuất Quân Hậu trước. Dồn sát thương bằng chiêu, lên đồ g
 ```
 Nâng kỹ năng: max Xuất Quân Hậu, rồi Thế Trận Xe, rồi Khai Cuộc Tượng, rồi Thế Thủ Quân Mã.
 Không nên mua: Boundless Spirit, Transcendent Cooldown, Refresher, Bullet Resilience, Metal Skin, Cursed Relic (thắng thấp hơn món cùng giá).
+Gộp từ build: YaBoyCJ Solomon Spirit Solved V1.1; CHECKMATE SPIRIT SOLOMON - deadlocked.gg.
 Số liệu 30 ngày: 73,4% số trận chơi lối này, thắng 48,6%.
 ```
 
@@ -2573,7 +2672,7 @@ Số liệu 30 ngày: 73,4% số trận chơi lối này, thắng 48,6%.
 
 Thắng chung **45,6%** (hạng 40/44)
 
-### Gun Burst · Cơn Thịnh Nộ Của Chúa
+### Mục Sư Số Một · Gun Burst
 
 Max Cơn Thịnh Nộ Của Chúa trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng. Ít đồ trâu, dồn hết vào sát thương.  
 37,8% số trận · thắng 45,6%
@@ -2594,10 +2693,11 @@ Max Cơn Thịnh Nộ Của Chúa trước. Đứng tầm an toàn xả đạn l
 Nâng kỹ năng: max Cơn Thịnh Nộ Của Chúa, rồi Lựu Đạn Ban Phước, rồi Thương Kích Chấn Tường, rồi Bẫy Khóa Chân Cổ Ngữ.
 Hết ô thì bán theo thứ tự: Restorative Shot, Close Quarters.
 Không nên mua: Vampiric Burst, Restorative Locket, Leech (thắng thấp hơn món cùng giá).
+Gộp từ build: TOP 1 PRIEST NA - SHMUCK; Possibly Solved Venator Dopamine Maxxing.
 Số liệu 30 ngày: 37,8% số trận chơi lối này, thắng 45,6%.
 ```
 
-### Gun Trâu · Cơn Thịnh Nộ Của Chúa
+### Venator Đã Giải Mã · Gun Trâu
 
 Max Cơn Thịnh Nộ Của Chúa trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng. Thêm máu và kháng để sống lâu khi bị lao vào.  
 62,2% số trận · thắng 46,6%
@@ -2621,6 +2721,7 @@ Max Cơn Thịnh Nộ Của Chúa trước. Đứng tầm an toàn xả đạn l
 Nâng kỹ năng: max Cơn Thịnh Nộ Của Chúa, rồi Thương Kích Chấn Tường, rồi Lựu Đạn Ban Phước, rồi Bẫy Khóa Chân Cổ Ngữ.
 Hết ô thì bán theo thứ tự: Restorative Shot.
 Không nên mua: Cultist Sacrifice, Vampiric Burst, Plated Armor (thắng thấp hơn món cùng giá).
+Gộp từ build: Venator - Gun Build [tracklock.gg]; ftFades Chudator (SOLVED VENATOR).
 Số liệu 30 ngày: 62,2% số trận chơi lối này, thắng 46,6%.
 ```
 
@@ -2628,7 +2729,7 @@ Số liệu 30 ngày: 62,2% số trận chơi lối này, thắng 46,6%.
 
 Thắng chung **53,2%** (hạng 9/44)
 
-### AP · Điện Kích Phản Đòn
+### Hào Quang Đau Đớn · AP
 
 Max Điện Kích Phản Đòn trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
 86,8% số trận · thắng 54,9%
@@ -2650,10 +2751,11 @@ Max Điện Kích Phản Đòn trước. Dồn sát thương bằng chiêu, lên
 Nâng kỹ năng: max Điện Kích Phản Đòn, rồi Hào Quang Đau Khổ, rồi Kích Điện, rồi Xác Sống Trỗi Dậy.
 Hết ô thì bán theo thứ tự: Extra Regen.
 Không nên mua: Infuser, Escalating Exposure (thắng thấp hơn món cùng giá).
+Gộp từ build: RawDawger (TTV RawDawgerDL); VICTOR PAIN AURA TANK [61% WR] [deadlocklabs.gg].
 Số liệu 30 ngày: 86,8% số trận chơi lối này, thắng 54,9%.
 ```
 
-### Melee · Xác Sống Trỗi Dậy
+### Frankenstein Bất Tử · Melee
 
 Max Xác Sống Trỗi Dậy trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
 13,2% số trận · thắng 55,1%
@@ -2676,6 +2778,7 @@ Max Xác Sống Trỗi Dậy trước. Áp sát đánh cận chiến, đấm lao
 Nâng kỹ năng: max Xác Sống Trỗi Dậy, rồi Điện Kích Phản Đòn, rồi Kích Điện, rồi Hào Quang Đau Khổ.
 Hết ô thì bán theo thứ tự: Melee Lifesteal.
 Không nên mua: Infuser, Escalating Exposure, Dispel Magic, Metal Skin, Return Fire (thắng thấp hơn món cùng giá).
+Gộp từ build: frankenstein never dies (11/29/26).
 Số liệu 30 ngày: 13,2% số trận chơi lối này, thắng 55,1%.
 ```
 
@@ -2683,7 +2786,7 @@ Số liệu 30 ngày: 13,2% số trận chơi lối này, thắng 55,1%.
 
 Thắng chung **49,5%** (hạng 19/44)
 
-### Gun Burst · Cất Cánh
+### Tay Súng Tuyệt Đối · Gun Burst
 
 Max Cất Cánh trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng. Ít đồ trâu, dồn hết vào sát thương.  
 24,5% số trận · thắng 48,1%
@@ -2703,10 +2806,11 @@ Max Cất Cánh trước. Đứng tầm an toàn xả đạn liên tục, đồ 
 ```
 Nâng kỹ năng: max Cất Cánh, rồi Ám Sát, rồi Quạ Tùy Thân, rồi Cọc Trói.
 Không nên mua: Mercurial Magnum, Boundless Spirit, Restorative Shot, Active Reload, Healbane, Rusted Barrel, Slowing Hex, Spirit Sap, Shadow Weave, Escalating Exposure, Guardian Ward, Rescue Beam, Headshot Booster (thắng thấp hơn món cùng giá).
+Gộp từ build: turbo absolute gun vindicta 95% WR top 10 EU RU NA; APZ Carry Vindicta - Twitch.tv/Aypeasy.
 Số liệu 30 ngày: 24,5% số trận chơi lối này, thắng 48,1%.
 ```
 
-### Gun Trâu · Cọc Trói
+### Thợ Săn Tầm Xa Số 1 · Gun Trâu
 
 Max Cọc Trói trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng. Thêm máu và kháng để sống lâu khi bị lao vào.  
 75,5% số trận · thắng 51,1%
@@ -2727,5 +2831,6 @@ Max Cọc Trói trước. Đứng tầm an toàn xả đạn liên tục, đồ 
 Nâng kỹ năng: max Cọc Trói, rồi Cất Cánh, rồi Ám Sát, rồi Quạ Tùy Thân.
 Hết ô thì bán theo thứ tự: Healing Rite, Opening Rounds.
 Không nên mua: Restorative Shot, Spirit Shielding, Metal Skin, Healbane, Weapon Shielding (thắng thấp hơn món cùng giá).
+Gộp từ build: Cashcoryy Rank #1 Vindicta Build; Vindicta - Long Range Gun [54% WR] [tracklock.gg].
 Số liệu 30 ngày: 75,5% số trận chơi lối này, thắng 51,1%.
 ```
