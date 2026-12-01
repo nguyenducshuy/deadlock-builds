@@ -38,7 +38,16 @@ export type ItemUsage = {
   /** Giá trị 0-1 để sắp xếp / tô màu */
   pickN: number;
   winN: number;
+  /** Thời gian mua trung bình ("2:22") */
+  buy?: string;
+  /** Thời gian bán trung bình, chỉ tính trận có bán ("8:48") */
+  sell?: string;
+  /** Tỉ lệ trận bán lại món này ("85%") */
+  sold?: string;
 };
+
+/** Số liệu thô từ deadlock-api cho một trang bị (tỉ lệ 0-1, thời gian theo giây) */
+export type UsageStat = { pick: number; win: number; buy: number | null; sell: number | null; sold: number | null };
 
 export type Item = {
   id: number;
@@ -219,5 +228,5 @@ export type HeroDetail = {
 export type HeroPayload = {
   detail: HeroDetail;
   builds: Build[];
-  usage: Record<number, { pick: number; win: number }>;
+  usage: Record<number, UsageStat>;
 };

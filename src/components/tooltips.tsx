@@ -351,6 +351,17 @@ function Usage({ usage }: { usage: ItemUsage }) {
   return (
     <p className="text-[15px] font-semibold italic text-[#8ff5d2] drop-shadow">
       Được mua trong {usage.pick} số trận{usage.scope ? ` ${usage.scope}` : ""} · thắng {usage.win}
+      {(usage.buy || usage.sold) && (
+        <span className="mt-0.5 block text-[14px] not-italic text-[#8ff5d2]/85">
+          {usage.buy && <>Mua trung bình lúc ~{usage.buy}</>}
+          {usage.buy && usage.sold && " · "}
+          {usage.sold && (
+            <>
+              Bán ở {usage.sold} số trận{usage.sell && <> (trung bình lúc ~{usage.sell})</>}
+            </>
+          )}
+        </span>
+      )}
     </p>
   );
 }

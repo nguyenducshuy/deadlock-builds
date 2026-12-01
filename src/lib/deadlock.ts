@@ -3,7 +3,7 @@ import { cache } from "react";
 import vi from "@/data/vi.json";
 import viExtra from "@/data/vi-extra.json";
 import { buildAbilityTooltip, buildItemTooltip } from "./tooltip";
-import type { AbilityRef, Hero, Item, Slot } from "./types";
+import type { AbilityRef, Hero, Item, Slot, UsageStat } from "./types";
 
 /** Bản Việt hoá (sinh bởi scripts/build-vi.mjs). Tên tướng giữ tiếng Anh giống trong game. */
 /** Tên trong gói Việt hoá + tên kỹ năng tướng mới gói chưa có (src/data/vi-extra.json) */
@@ -278,12 +278,12 @@ async function getAnalytics(path: string): Promise<unknown> {
 }
 
 /** Tỉ lệ mua / thắng của từng trang bị, toàn bộ hoặc theo tướng */
-export const getItemUsage = cache(async (heroId?: number): Promise<Map<number, { pick: number; win: number }>> => {
+export const getItemUsage = cache(async (heroId?: number): Promise<Map<number, UsageStat>> => {
   const [items, heroStats] = await Promise.all([
     getAnalytics(`/item-stats${heroId ? `?hero_id=${heroId}` : ""}`),
     getAnalytics("/hero-stats"),
   ]);
-  const usage = new Map<number, { pick: number; win: number }>();
+  const usage = new Map<number, UsageStat>();
   if (!Array.isArray(items) || !Array.isArray(heroStats)) return usage;
   // Mẫu số: số lượt chơi (người-trận) của tướng đó, hoặc của mọi tướng
   const total = heroStats
@@ -295,7 +295,14 @@ export const getItemUsage = cache(async (heroId?: number): Promise<Map<number, {
     const id = num(o.item_id);
     const matches = num(o.matches) ?? 0;
     if (id == null || !matches) continue;
-    usage.set(id, { pick: matches / total, win: (num(o.wins) ?? 0) / matches });
+    usage.set(id, {
+      pick: matches / total,
+      win: (num(o.wins) ?? 0) / matches,
+      // Thời gian mua / bán trung bình (giây) và tỉ lệ trận bán lại
+      buy: num(o.avg_buy_time_s),
+      sell: num(o.avg_sell_time_s),
+      sold: num(o.sold) != null ? num(o.sold)! / matches : null,
+    });
   }
   return usage;
 });
