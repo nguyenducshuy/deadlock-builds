@@ -44,10 +44,20 @@ export type ItemUsage = {
   sell?: string;
   /** Tỉ lệ trận bán lại món này ("85%") */
   sold?: string;
+  /** Tỉ lệ thắng khi không mua ("57%"), chỉ trong build của tướng */
+  winNo?: string;
 };
 
 /** Số liệu thô từ deadlock-api cho một trang bị (tỉ lệ 0-1, thời gian theo giây) */
-export type UsageStat = { pick: number; win: number; buy: number | null; sell: number | null; sold: number | null };
+export type UsageStat = {
+  pick: number;
+  win: number;
+  buy: number | null;
+  sell: number | null;
+  sold: number | null;
+  /** Tỉ lệ thắng các trận KHÔNG mua (chỉ có khi thống kê theo một tướng) */
+  winNo?: number | null;
+};
 
 export type Item = {
   id: number;

@@ -27,6 +27,7 @@ export function withUsage(items: Item[], usage: UsageMap, scope: string): Item[]
         buy: clock(u.buy),
         sell: u.sold ? clock(u.sell) : undefined,
         sold: u.sold != null ? pct(u.sold) : undefined,
+        winNo: u.winNo != null ? pct(u.winNo) : undefined,
       },
     };
   });

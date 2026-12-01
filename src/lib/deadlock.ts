@@ -286,9 +286,10 @@ export const getItemUsage = cache(async (heroId?: number): Promise<Map<number, U
   const usage = new Map<number, UsageStat>();
   if (!Array.isArray(items) || !Array.isArray(heroStats)) return usage;
   // Mẫu số: số lượt chơi (người-trận) của tướng đó, hoặc của mọi tướng
-  const total = heroStats
-    .filter((h) => !heroId || num(obj(h).hero_id) === heroId)
-    .reduce((s, h) => s + (num(obj(h).matches) ?? 0), 0);
+  const pool = heroStats.filter((h) => !heroId || num(obj(h).hero_id) === heroId);
+  const total = pool.reduce((s, h) => s + (num(obj(h).matches) ?? 0), 0);
+  // Số trận thắng của tướng: để tính tỉ lệ thắng khi KHÔNG mua (chỉ khi xem theo một tướng)
+  const totalWins = pool.reduce((s, h) => s + (num(obj(h).wins) ?? 0), 0);
   if (!total) return usage;
   for (const it of items) {
     const o = obj(it);
@@ -302,6 +303,8 @@ export const getItemUsage = cache(async (heroId?: number): Promise<Map<number, U
       buy: num(o.avg_buy_time_s),
       sell: num(o.avg_sell_time_s),
       sold: num(o.sold) != null ? num(o.sold)! / matches : null,
+      // (thắng của tướng − thắng khi mua) ÷ (trận của tướng − trận có mua); bỏ qua khi mẫu "không mua" quá nhỏ
+      winNo: heroId && total - matches >= 100 ? (totalWins - (num(o.wins) ?? 0)) / (total - matches) : null,
     });
   }
   return usage;
