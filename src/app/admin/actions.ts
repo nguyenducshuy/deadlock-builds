@@ -29,12 +29,21 @@ function sanitize(input: BuildInput) {
           .map(([k, v]) => [k, Number(v)] as const)
           .filter(([k, v]) => items.includes(Number(k)) && Number.isInteger(v) && v >= 0 && v < 4),
       );
+      // Thời gian mua: chữ ngắn tự do ("8:00", "10p"), chỉ giữ cho trang bị còn trong khung
+      const times = Object.fromEntries(
+        Object.entries(g.times && typeof g.times === "object" ? g.times : {})
+          .map(([k, v]) => [k, String(v ?? "").trim().slice(0, 8)] as const)
+          .filter(([k, v]) => items.includes(Number(k)) && v),
+      );
+      const sell = (Array.isArray(g.sell) ? g.sell : []).map(Number).filter((n) => items.includes(n));
       return {
         id: String(g.id || `g${i}`).slice(0, 32),
         name: String(g.name ?? "").trim().slice(0, 60) || `Khung ${i + 1}`,
         note: String(g.note ?? "").trim().slice(0, 500),
         items,
         imbue,
+        times,
+        sell: Array.from(new Set(sell)),
         x: int(g.x, 0, BOARD_COLS - w, 0),
         y: int(g.y, 0, 200, 0),
         w,

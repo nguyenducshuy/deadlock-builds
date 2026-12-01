@@ -22,6 +22,8 @@ export function withLayout(groups: Partial<ItemGroup>[]): ItemGroup[] {
     note: g.note ?? "",
     items: g.items ?? [],
     imbue: g.imbue ?? {},
+    times: g.times ?? {},
+    sell: g.sell ?? [],
     x: g.x ?? (i % 3) * 4,
     y: g.y ?? Math.floor(i / 3) * 5,
     w: g.w ?? 4,
@@ -65,19 +67,32 @@ function ImbueBanner({ ability, slot, heroColor }: { ability?: Item; slot: numbe
 
 const isImbue = (i: Item) => Boolean(i.tooltip?.imbue);
 
+/** Ngăn cú bấm trong ô (nhập giờ, bật/tắt bán) mở bảng chọn trang bị của khung */
+const stop = (e: React.SyntheticEvent) => e.stopPropagation();
+
 function ItemTile({
   item,
   imbueSlot,
   abilities,
   heroColor,
+  time,
+  sell,
   onRemove,
+  onTime,
+  onToggleSell,
 }: {
   item: Item;
   /** Ô kỹ năng được phù phép (chỉ với trang bị phù phép) */
   imbueSlot?: number;
   abilities: Item[];
   heroColor: string | null;
+  /** Thời gian mua gợi ý ("8:00") */
+  time?: string;
+  /** Bán khi hết ô trang bị */
+  sell?: boolean;
   onRemove?: () => void;
+  onTime?: (v: string) => void;
+  onToggleSell?: () => void;
 }) {
   const style = item.slot ? SLOT_STYLE[item.slot] : null;
   const ability = imbueSlot == null ? undefined : abilities[imbueSlot];
@@ -85,9 +100,16 @@ function ItemTile({
     <div className="group/tile relative flex w-[76px] flex-col items-center gap-0.5">
       <div className={`relative grid h-12 w-12 place-items-center rounded-md border ${style?.border ?? "border-line"} ${style?.bg ?? "bg-panel-2"}`}>
         {item.image && <img src={img(item.image, 96)} alt="" loading="lazy" className="h-9 w-9 object-contain" />}
+        {/* Góc dưới phải: bậc */}
         {item.tier && (
           <span className={`absolute bottom-0 right-0 rounded-tl rounded-br-md bg-black/75 px-1 text-[9px] font-black leading-[13px] ${style?.text ?? "text-white"}`}>
             {["I", "II", "III", "IV"][item.tier - 1]}
+          </span>
+        )}
+        {/* Góc trên trái: kỹ năng được phù phép + số chiêu */}
+        {isImbue(item) && imbueSlot != null && (
+          <span className="absolute -left-2 -top-2" title={`Phù phép cho chiêu ${imbueSlot + 1}${ability ? `: ${ability.name}` : ""}`}>
+            <AbilityDot ability={ability} slot={imbueSlot} className="h-6 w-6" big />
           </span>
         )}
         {isImbue(item) && imbueSlot == null && onRemove && (
@@ -98,16 +120,44 @@ function ItemTile({
             ?
           </span>
         )}
+        {/* Góc dưới trái: bán khi hết ô (admin bấm để bật/tắt) */}
+        {(sell || onToggleSell) && (
+          <button
+            type="button"
+            disabled={!onToggleSell}
+            onClick={(e) => {
+              stop(e);
+              onToggleSell?.();
+            }}
+            onPointerDown={stop}
+            title={sell ? "Bán khi hết ô trang bị" : "Đánh dấu: bán khi hết ô trang bị"}
+            aria-label={sell ? `Bỏ đánh dấu bán ${item.name}` : `Đánh dấu bán ${item.name}`}
+            aria-pressed={Boolean(sell)}
+            className={`absolute -bottom-1.5 -left-1.5 grid h-[18px] min-w-[18px] place-items-center rounded-full px-1 text-[9px] font-black leading-none ring-1 ring-black/70 ${
+              sell
+                ? "bg-[#e0533d] text-white"
+                : "hidden bg-black/70 text-text/60 hover:text-white group-hover/tile:grid"
+            } ${onToggleSell ? "cursor-pointer" : "cursor-default"}`}
+          >
+            Bán
+          </button>
+        )}
       </div>
       <span className="line-clamp-2 w-full text-center text-[11px] leading-tight text-text/80 [overflow-wrap:anywhere]">{item.name}</span>
-      {/* Kỹ năng được phù phép: icon cỡ như bảng nâng kỹ năng + số chiêu */}
-      {isImbue(item) && imbueSlot != null && (
-        <span className="flex items-center gap-1" title={`Phù phép cho chiêu ${imbueSlot + 1}${ability ? `: ${ability.name}` : ""}`}>
-          <span className="text-base font-bold leading-none text-[#c9b8ff]" aria-hidden>
-            ↳
-          </span>
-          <AbilityDot ability={ability} slot={imbueSlot} className="h-7 w-7" big />
-        </span>
+      {/* Thời gian mua: admin nhập, người xem chỉ thấy khi có */}
+      {onTime ? (
+        <input
+          value={time ?? ""}
+          onChange={(e) => onTime(e.target.value)}
+          onClick={stop}
+          onPointerDown={stop}
+          maxLength={8}
+          placeholder="⏱ phút"
+          aria-label={`Thời gian mua ${item.name}`}
+          className="w-14 rounded bg-black/40 px-1 text-center text-[10px] text-[#8ff5d2] outline-none placeholder:text-text/30 focus:bg-black/70"
+        />
+      ) : (
+        time && <span className="text-[10px] font-semibold leading-tight text-[#8ff5d2]">⏱ {time}</span>
       )}
       {onRemove && (
         <button
@@ -376,7 +426,20 @@ export function ItemBoard({
                       imbueSlot={g.imbue?.[item.id]}
                       abilities={abilities}
                       heroColor={heroColor}
+                      time={g.times?.[item.id]}
+                      sell={g.sell?.includes(item.id)}
                       onRemove={edit ? () => update(g.id, { items: g.items.filter((id) => id !== item.id) }) : undefined}
+                      onTime={edit ? (v) => update(g.id, { times: { ...g.times, [item.id]: v } }) : undefined}
+                      onToggleSell={
+                        edit
+                          ? () =>
+                              update(g.id, {
+                                sell: g.sell?.includes(item.id)
+                                  ? g.sell.filter((x) => x !== item.id)
+                                  : [...(g.sell ?? []), item.id],
+                              })
+                          : undefined
+                      }
                     />
                   ))}
                   {!items && g.items.length > 0 && <span className="text-xs text-muted">Đang tải trang bị…</span>}
