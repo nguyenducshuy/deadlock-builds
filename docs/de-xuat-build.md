@@ -13,7 +13,7 @@ Max Cú Đấm Bộc Phá trước. Dồn sát thương bằng chiêu, lên đ�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Mystic Burst, Spirit Strike, Extra Spirit, Extra Regen, Sprint Boots, Trophy Collector | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Mystic Burst, Spirit Strike, Extra Spirit, Extra Regen, Sprint Boots, Trophy Collector | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Giữa trận: sát thương chiêu | Improved Spirit, Spirit Snatch, Tankbuster, Compress Cooldown | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Enchanter's Emblem, Enduring Speed, Veil Walker | Đủ trâu để vào giao tranh. |
 | Cuối trận: đồ chủ lực | Echo Shard, Boundless Spirit, Superior Cooldown, Transcendent Cooldown | Đủ tiền thì mua theo thứ tự. |
@@ -39,9 +39,9 @@ Max Móc Câu Gắp Địch trước. Dồn sát thương bằng chiêu, lên đ
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Mystic Burst, Sprint Boots, Trophy Collector, Extra Spirit, Enchanter's Emblem, Spirit Strike | Mua từ trái sang phải. |
-| Giữa trận: sát thương chiêu | Improved Spirit, Tankbuster, Spirit Snatch | Nguồn sát thương chính của lối. |
-| Giữa trận: trâu & hồi máu | Healbane, Enduring Speed | Đủ trâu để vào giao tranh. |
+| Đi lane (0–8′) | Mystic Burst, Sprint Boots, Trophy Collector, Extra Spirit | Mua từ trái sang phải. |
+| Giữa trận: sát thương chiêu | Improved Spirit, Spirit Strike, Tankbuster, Spirit Snatch | Nguồn sát thương chính của lối. |
+| Giữa trận: trâu & hồi máu | Enchanter's Emblem, Healbane, Enduring Speed | Đủ trâu để vào giao tranh. |
 | Cuối trận | Echo Shard, Boundless Spirit, Surge of Power, Superior Cooldown, Mystic Reverb, Spirit Burn | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Crippling Headshot | Khi địch hồi máu nhiều. |
 | Kháng phép | Witchmail, Spirit Resilience, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -63,10 +63,10 @@ Max Bom Dính trước. Dồn sát thương bằng chiêu, lên đồ giảm h�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Mystic Burst, Trophy Collector, Spirit Strike, Slowing Hex, Extra Stamina | Mua từ trái sang phải. |
-| Giữa trận: sát thương chiêu | Spirit Snatch, Improved Spirit | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Mystic Burst, Trophy Collector, Spirit Strike | Mua từ trái sang phải. |
+| Giữa trận: sát thương chiêu | Slowing Hex, Spirit Snatch, Improved Spirit | Nguồn sát thương chính của lối. |
 | Giữa trận: hồi chiêu & tầm chiêu | Arcane Surge, Compress Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
-| Giữa trận: trâu & hồi máu | Veil Walker, Enchanter's Emblem, Debuff Reducer | Đủ trâu để vào giao tranh. |
+| Giữa trận: trâu & hồi máu | Extra Stamina, Veil Walker, Enchanter's Emblem, Debuff Reducer | Đủ trâu để vào giao tranh. |
 | Cuối trận | Tankbuster, Warp Stone, Echo Shard, Superior Cooldown, Boundless Spirit, Transcendent Cooldown | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Spirit Burn, Crippling Headshot, Healbane | Khi địch hồi máu nhiều. |
 | Kháng phép | Witchmail, Spirit Resilience, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -88,9 +88,9 @@ Max Cú Đấm Bộc Phá trước. Đứng tầm an toàn xả đạn liên t�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Regen, Headshot Booster, Spirit Strike, Stalker, Sprint Boots, Rapid Rounds | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
-| Giữa trận: sát thương súng | Headhunter, Bullet Resist Shredder, Veil Walker, Spirit Snatch, Swift Striker | Nguồn sát thương chính của lối. |
-| Giữa trận: cơ động | Enduring Speed, Fleetfoot | Chạy map, đuổi và thoát. |
+| Đi lane (0–8′) | Extra Regen, Headshot Booster, Spirit Strike, Stalker | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Giữa trận: sát thương súng | Headhunter, Bullet Resist Shredder, Veil Walker, Spirit Snatch, Rapid Rounds, Swift Striker | Nguồn sát thương chính của lối. |
+| Giữa trận: cơ động | Sprint Boots, Enduring Speed, Fleetfoot | Chạy map, đuổi và thoát. |
 | Cuối trận: đồ chủ lực | Weakening Headshot, Crippling Headshot, Silencer | Đủ tiền thì mua theo thứ tự. |
 | Cuối trận: sống sót | Spirit Resilience, Siphon Bullets | Trận kéo dài thì lên để không bị bắt chết. |
 | Thay thế mạnh | Hunter's Aura, Mystic Reverb, Spirit Burn | Thay thế tốt khi cuối trận. |
@@ -119,9 +119,9 @@ Max Nện Gậy trước. Áp sát đánh cận chiến, đấm lao vào rồi h
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Melee Lifesteal, Close Quarters, Grit, Stalker, Spirit Strike | Mua từ trái sang phải. |
+| Đi lane (0–8′) | Melee Lifesteal, Close Quarters, Grit | Mua từ trái sang phải. |
 | Farm rừng | Monster Rounds, Cultist Sacrifice | Đẩy lane xong thì vào rừng farm. |
-| Giữa trận: sát thương cận chiến | Battle Vest, Lifestrike, Melee Charge, Bullet Resist Shredder, Spirit Snatch | Nguồn sát thương chính của lối. |
+| Giữa trận: sát thương cận chiến | Stalker, Spirit Strike, Battle Vest, Lifestrike, Melee Charge, Bullet Resist Shredder, Spirit Snatch | Nguồn sát thương chính của lối. |
 | Giữa trận: hồi chiêu & tầm chiêu | Extra Charge, Mystic Expansion | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Cuối trận: đồ chủ lực | Rapid Recharge, Point Blank, Crushing Fists, Greater Expansion | Đủ tiền thì mua theo thứ tự. |
 | Cuối trận: sống sót | Healbane, Spirit Resilience | Trận kéo dài thì lên để không bị bắt chết. |
@@ -145,9 +145,10 @@ Max Nện Gậy trước. Dồn sát thương bằng chiêu, lên đồ giảm h
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Close Quarters, Melee Lifesteal, Grit, Stalker, Extra Charge, Mystic Expansion | Mua từ trái sang phải. |
+| Đi lane (0–8′) | Close Quarters, Melee Lifesteal, Grit, Stalker | Mua từ trái sang phải. |
 | Farm rừng | Monster Rounds, Cultist Sacrifice | Đẩy lane xong thì vào rừng farm. |
 | Giữa trận: sát thương chiêu | Weakening Headshot, Lifestrike, Spirit Strike, Melee Charge, Spirit Snatch, Point Blank, Bullet Resist Shredder | Nguồn sát thương chính của lối. |
+| Giữa trận: hồi chiêu & tầm chiêu | Extra Charge, Mystic Expansion | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: trâu & hồi máu | Battle Vest, Spirit Shielding | Đủ trâu để vào giao tranh. |
 | Cuối trận | Slowing Hex, Rapid Recharge, Spirit Resilience, Greater Expansion, Crushing Fists, Berserker | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Healbane, Crippling Headshot | Khi địch hồi máu nhiều. |
@@ -171,11 +172,12 @@ Max Húc Bay trước. Áp sát đánh cận chiến, đấm lao vào rồi hút
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Close Quarters, Melee Lifesteal, Extra Regen, Stalker, Sprint Boots, Extra Charge | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Close Quarters, Melee Lifesteal, Extra Regen, Stalker | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Farm rừng | Monster Rounds | Đẩy lane xong thì vào rừng farm. |
 | Giữa trận: sát thương cận chiến | Slowing Bullets, Lifestrike, Point Blank, Melee Charge, Weighted Shots, Slowing Hex | Nguồn sát thương chính của lối. |
-| Giữa trận: trâu & hồi máu | Battle Vest, Enduring Speed, Spirit Resilience | Đủ trâu để vào giao tranh. |
-| Cuối trận | Spirit Snatch, Crushing Fists, Rapid Recharge, Berserker, Juggernaut | Đủ tiền thì mua theo thứ tự. |
+| Giữa trận: trâu & hồi máu | Battle Vest, Spirit Resilience | Đủ trâu để vào giao tranh. |
+| Giữa trận: cơ động | Sprint Boots, Enduring Speed | Chạy map, đuổi và thoát. |
+| Cuối trận | Extra Charge, Spirit Snatch, Crushing Fists, Rapid Recharge, Berserker, Juggernaut | Đủ tiền thì mua theo thứ tự. |
 | Thay thế mạnh | Greater Expansion | Thay thế tốt khi cuối trận. |
 | Chống hồi máu | Healbane, Crippling Headshot | Khi địch hồi máu nhiều. |
 | Kháng phép | Witchmail, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -198,7 +200,7 @@ Max Nện Gậy trước. Áp sát đánh cận chiến, đấm lao vào rồi h
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Regen, Melee Lifesteal, Close Quarters, Stalker | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Extra Regen, Melee Lifesteal, Close Quarters, Stalker | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Farm rừng | Monster Rounds, Cultist Sacrifice | Đẩy lane xong thì vào rừng farm. |
 | Giữa trận: sát thương cận chiến | Lifestrike, Spirit Strike, Bullet Resist Shredder, Spirit Snatch, Melee Charge | Nguồn sát thương chính của lối. |
 | Giữa trận: hồi chiêu & tầm chiêu | Extra Charge, Mystic Expansion | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
@@ -225,9 +227,10 @@ Max Nện Gậy trước. Đứng tầm an toàn xả đạn liên tục, đồ 
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Melee Lifesteal, Close Quarters, Stalker, Spirit Strike, Extra Charge, Mystic Expansion | Mua từ trái sang phải. |
+| Đi lane (0–8′) | Melee Lifesteal, Close Quarters, Stalker | Mua từ trái sang phải. |
 | Farm rừng | Monster Rounds, Cultist Sacrifice | Đẩy lane xong thì vào rừng farm. |
-| Giữa trận: sát thương súng | Bullet Resist Shredder, Lifestrike, Slowing Hex, Spirit Snatch, Melee Charge | Nguồn sát thương chính của lối. |
+| Giữa trận: sát thương súng | Spirit Strike, Bullet Resist Shredder, Lifestrike, Slowing Hex, Spirit Snatch, Melee Charge | Nguồn sát thương chính của lối. |
+| Giữa trận: hồi chiêu & tầm chiêu | Extra Charge, Mystic Expansion | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: trâu & hồi máu | Battle Vest, Spirit Shielding | Đủ trâu để vào giao tranh. |
 | Cuối trận | Rapid Recharge, Point Blank, Weighted Shots, Spirit Resilience, Greater Expansion, Crushing Fists | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Healbane, Crippling Headshot | Khi địch hồi máu nhiều. |
@@ -254,9 +257,9 @@ Max Về Với Bóng Tối trước. Áp sát đánh cận chiến, đấm lao v
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Melee Lifesteal, Stalker, Spirit Strike, Cold Front, Sprint Boots | Mua từ trái sang phải. |
+| Đi lane (0–8′) | Melee Lifesteal, Stalker, Spirit Strike, Cold Front | Mua từ trái sang phải. |
 | Giữa trận: sát thương cận chiến | Spirit Snatch, Hunter's Aura, Melee Charge, Extra Spirit, Improved Spirit | Nguồn sát thương chính của lối. |
-| Giữa trận: cơ động | Trophy Collector, Enduring Speed | Chạy map, đuổi và thoát. |
+| Giữa trận: cơ động | Sprint Boots, Trophy Collector, Enduring Speed | Chạy map, đuổi và thoát. |
 | Cuối trận | Arctic Blast, Mystic Vulnerability, Lifestrike, Boundless Spirit, Superior Cooldown, Escalating Exposure | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Spirit Burn, Crippling Headshot | Khi địch hồi máu nhiều. |
 | Kháng phép | Witchmail, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -278,8 +281,9 @@ Max Nhảy Chém trước. Áp sát đánh cận chiến, đấm lao vào rồi 
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Melee Lifesteal, Spirit Strike, Stalker, Sprint Boots, Trophy Collector | Mua từ trái sang phải. |
-| Giữa trận: sát thương cận chiến | Cold Front, Spirit Snatch, Enduring Speed, Extra Spirit, Hunter's Aura, Improved Spirit, Compress Cooldown | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Melee Lifesteal, Spirit Strike, Stalker, Sprint Boots | Mua từ trái sang phải. |
+| Giữa trận: sát thương cận chiến | Cold Front, Spirit Snatch, Extra Spirit, Hunter's Aura, Improved Spirit, Compress Cooldown | Nguồn sát thương chính của lối. |
+| Giữa trận: cơ động | Trophy Collector, Enduring Speed | Chạy map, đuổi và thoát. |
 | Cuối trận | Torment Pulse, Arctic Blast, Lifestrike, Boundless Spirit, Superior Cooldown | Đủ tiền thì mua theo thứ tự. |
 | Thay thế mạnh | Spirit Burn, Indomitable | Thay thế tốt khi cuối trận. |
 | Chống hồi máu | Crippling Headshot | Khi địch hồi máu nhiều. |
@@ -302,7 +306,7 @@ Max Về Với Bóng Tối trước. Dồn sát thương bằng chiêu, lên đ�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Melee Lifesteal, Stalker, Spirit Strike, Sprint Boots, Trophy Collector | Mua từ trái sang phải. |
+| Đi lane (0–8′) | Melee Lifesteal, Stalker, Spirit Strike, Sprint Boots, Trophy Collector | Mua từ trái sang phải. |
 | Giữa trận: sát thương chiêu | Cold Front, Spirit Snatch, Hunter's Aura, Extra Spirit, Torment Pulse, Dispel Magic, Lifestrike | Nguồn sát thương chính của lối. |
 | Cuối trận | Improved Spirit, Arctic Blast, Boundless Spirit, Superior Cooldown, Scourge, Transcendent Cooldown | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Spirit Burn, Crippling Headshot | Khi địch hồi máu nhiều. |
@@ -325,8 +329,9 @@ Max Nhảy Chém trước. Áp sát đánh cận chiến, đấm lao vào rồi 
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Melee Lifesteal, Close Quarters, Stalker, Spirit Strike, Sprint Boots | Mua từ trái sang phải. |
-| Giữa trận: sát thương cận chiến | Enduring Speed, Cold Front, Point Blank, Melee Charge, Spirit Snatch, Lifestrike, Hunter's Aura, Compress Cooldown, Improved Spirit | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Melee Lifesteal, Close Quarters, Stalker, Spirit Strike | Mua từ trái sang phải. |
+| Giữa trận: sát thương cận chiến | Cold Front, Point Blank, Melee Charge, Spirit Snatch, Lifestrike, Hunter's Aura, Compress Cooldown, Improved Spirit | Nguồn sát thương chính của lối. |
+| Giữa trận: cơ động | Sprint Boots, Enduring Speed | Chạy map, đuổi và thoát. |
 | Cuối trận | Arctic Blast, Crushing Fists, Superior Cooldown, Mystic Vulnerability, Boundless Spirit, Transcendent Cooldown | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Spirit Burn, Crippling Headshot | Khi địch hồi máu nhiều. |
 | Kháng phép | Witchmail, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -348,9 +353,9 @@ Max Về Với Bóng Tối trước. Dồn sát thương bằng chiêu, lên đ�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Melee Lifesteal, Stalker, Spirit Strike, Cold Front, Sprint Boots, Trophy Collector, Extra Spirit | Mua từ trái sang phải. |
-| Giữa trận: sát thương chiêu | Spirit Snatch, Hunter's Aura | Nguồn sát thương chính của lối. |
-| Giữa trận: trâu & hồi máu | Enduring Speed, Dispel Magic | Đủ trâu để vào giao tranh. |
+| Đi lane (0–8′) | Melee Lifesteal, Stalker, Spirit Strike, Cold Front, Sprint Boots | Mua từ trái sang phải. |
+| Giữa trận: sát thương chiêu | Spirit Snatch, Hunter's Aura, Extra Spirit, Dispel Magic | Nguồn sát thương chính của lối. |
+| Giữa trận: cơ động | Trophy Collector, Enduring Speed | Chạy map, đuổi và thoát. |
 | Cuối trận | Arctic Blast, Improved Spirit, Mystic Vulnerability, Lifestrike, Boundless Spirit, Spirit Burn | Đủ tiền thì mua theo thứ tự. |
 | Thay thế mạnh | Superior Cooldown | Thay thế tốt khi cuối trận. |
 | Chống hồi máu | Crippling Headshot | Khi địch hồi máu nhiều. |
@@ -377,7 +382,7 @@ Max Ba Lô Phản Lực trước. Dồn sát thương bằng chiêu, lên đồ 
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | High-Velocity Rounds, Grit, Opening Rounds, Long Range | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | High-Velocity Rounds, Grit, Opening Rounds, Long Range | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Giữa trận: sát thương chiêu | Extra Spirit, Improved Spirit, Sharpshooter, Mystic Burst, Tankbuster | Nguồn sát thương chính của lối. |
 | Giữa trận: hồi chiêu & tầm chiêu | Mystic Expansion, Compress Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: trâu & hồi máu | Enchanter's Emblem, Reactive Barrier, Healbane | Đủ trâu để vào giao tranh. |
@@ -402,8 +407,8 @@ Max Ba Lô Phản Lực trước. Đứng tầm an toàn xả đạn liên tục
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | High-Velocity Rounds, Extra Spirit, Grit, Mystic Burst, Mystic Expansion, Improved Spirit | Mua từ trái sang phải. |
-| Giữa trận: sát thương súng | Tankbuster, Opening Rounds | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | High-Velocity Rounds, Extra Spirit, Grit, Mystic Burst, Mystic Expansion | Mua từ trái sang phải. |
+| Giữa trận: sát thương súng | Improved Spirit, Tankbuster, Opening Rounds | Nguồn sát thương chính của lối. |
 | Giữa trận: hồi chiêu & tầm chiêu | Compress Cooldown, Greater Expansion, Superior Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: trâu & hồi máu | Reactive Barrier, Spirit Lifesteal | Đủ trâu để vào giao tranh. |
 | Cuối trận | Spirit Burn, Transcendent Cooldown, Boundless Spirit, Mystic Reverb, Spiritual Overflow, Diviner's Kevlar | Đủ tiền thì mua theo thứ tự. |
@@ -426,9 +431,10 @@ Max Ba Lô Phản Lực trước. Vừa bắn vừa dùng chiêu, đồ chia đ�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | High-Velocity Rounds, Extra Regen, Opening Rounds, Extra Spirit, Grit, Mystic Burst, Mystic Expansion, Extra Health | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
-| Giữa trận: sát thương | Express Shot, Long Range, Improved Spirit, Sharpshooter, Tankbuster, Compress Cooldown | Nguồn sát thương chính của lối. |
-| Giữa trận: trâu & hồi máu | Enchanter's Emblem, Reactive Barrier, Fortitude | Đủ trâu để vào giao tranh. |
+| Đi lane (0–8′) | High-Velocity Rounds, Extra Regen, Opening Rounds | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Giữa trận: sát thương | Extra Spirit, Mystic Burst, Express Shot, Long Range, Improved Spirit, Sharpshooter, Tankbuster | Nguồn sát thương chính của lối. |
+| Giữa trận: hồi chiêu & tầm chiêu | Mystic Expansion, Compress Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: trâu & hồi máu | Grit, Enchanter's Emblem, Reactive Barrier, Extra Health, Fortitude | Đủ trâu để vào giao tranh. |
 | Cuối trận | Greater Expansion, Toxic Bullets, Superior Cooldown, Boundless Spirit, Indomitable, Spirit Burn | Đủ tiền thì mua theo thứ tự. |
 | Thay thế mạnh | Mystic Reverb | Thay thế tốt khi cuối trận. |
 | Chống hồi máu | Healbane | Khi địch hồi máu nhiều. |
@@ -451,10 +457,10 @@ Max Ba Lô Phản Lực trước. Vừa bắn vừa dùng chiêu, đồ chia đ�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | High-Velocity Rounds, Opening Rounds, Extra Spirit, Improved Spirit, Mystic Expansion, Extra Health | Mua từ trái sang phải. |
+| Đi lane (0–8′) | High-Velocity Rounds, Opening Rounds, Extra Spirit, Improved Spirit, Mystic Expansion | Mua từ trái sang phải. |
 | Giữa trận: sát thương | Mystic Burst, Long Range, Tankbuster, Express Shot, Sharpshooter | Nguồn sát thương chính của lối. |
 | Giữa trận: hồi chiêu & tầm chiêu | Greater Expansion, Compress Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
-| Giữa trận: trâu & hồi máu | Healbane, Grit, Reactive Barrier, Fortitude, Dispel Magic | Đủ trâu để vào giao tranh. |
+| Giữa trận: trâu & hồi máu | Extra Health, Healbane, Grit, Reactive Barrier, Fortitude, Dispel Magic | Đủ trâu để vào giao tranh. |
 | Cuối trận: đồ chủ lực | Toxic Bullets, Boundless Spirit, Superior Cooldown, Spirit Burn | Đủ tiền thì mua theo thứ tự. |
 | Cuối trận: sống sót | Spirit Resilience, Indomitable | Trận kéo dài thì lên để không bị bắt chết. |
 | Kháng phép | Spellbreaker, Counterspell, Spirit Shielding | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -479,8 +485,9 @@ Max Cửa Đa Không Gian trước. Dồn sát thương bằng chiêu, lên đ�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Charge, Mystic Burst, Mystic Expansion, Sprint Boots, Grit, Trophy Collector, Extra Spirit | Mua từ trái sang phải. |
-| Giữa trận: sát thương chiêu | Slowing Hex | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Extra Charge, Mystic Burst, Mystic Expansion, Sprint Boots | Mua từ trái sang phải. |
+| Giữa trận: sát thương chiêu | Extra Spirit, Slowing Hex | Nguồn sát thương chính của lối. |
+| Giữa trận: trâu & hồi máu | Grit, Trophy Collector | Đủ trâu để vào giao tranh. |
 | Cuối trận | Vortex Web, Greater Expansion, Cheat Death, Improved Spirit, Tankbuster, Rapid Recharge | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Spirit Burn, Healbane | Khi địch hồi máu nhiều. |
 | Kháng phép | Witchmail, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -502,8 +509,9 @@ Max Chuông Gọi trước. Dồn sát thương bằng chiêu, lên đồ giảm
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Charge, Mystic Burst, Mystic Expansion, Extra Spirit, Extra Health, Improved Spirit, High-Velocity Rounds | Mua từ trái sang phải. |
-| Giữa trận: hồi chiêu & tầm chiêu | Tankbuster, Compress Cooldown, Greater Expansion, Superior Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Đi lane (0–8′) | Extra Charge, Mystic Burst, Mystic Expansion, Extra Spirit, Extra Health | Mua từ trái sang phải. |
+| Giữa trận: sát thương chiêu | Improved Spirit, High-Velocity Rounds, Tankbuster | Nguồn sát thương chính của lối. |
+| Giữa trận: hồi chiêu & tầm chiêu | Compress Cooldown, Greater Expansion, Superior Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Cuối trận | Fortitude, Rapid Recharge, Spirit Burn, Boundless Spirit, Mystic Reverb, Transcendent Cooldown | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Healbane | Khi địch hồi máu nhiều. |
 | Kháng phép | Witchmail, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -524,9 +532,10 @@ Max Chuông Gọi trước. Dồn sát thương bằng chiêu, lên đồ giảm
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | High-Velocity Rounds, Extra Charge, Opening Rounds, Mystic Burst, Mystic Expansion, Extra Health | Mua từ trái sang phải. |
-| Giữa trận: sát thương chiêu | Extra Spirit, Improved Spirit, Fortitude, Recharging Rush, Tankbuster | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | High-Velocity Rounds, Extra Charge, Opening Rounds, Mystic Burst, Mystic Expansion | Mua từ trái sang phải. |
+| Giữa trận: sát thương chiêu | Extra Spirit, Improved Spirit, Recharging Rush, Tankbuster | Nguồn sát thương chính của lối. |
 | Giữa trận: hồi chiêu & tầm chiêu | Rapid Recharge, Compress Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: trâu & hồi máu | Extra Health, Fortitude | Đủ trâu để vào giao tranh. |
 | Giữa trận: cơ động | Sprint Boots, Trophy Collector | Chạy map, đuổi và thoát. |
 | Cuối trận | Greater Expansion, Ballistic Enchantment, Boundless Spirit, Superior Cooldown, Spirit Burn, Transcendent Cooldown | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Healbane | Khi địch hồi máu nhiều. |
@@ -549,10 +558,11 @@ Max Chuông Gọi trước. Vừa bắn vừa dùng chiêu, đồ chia đều s�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Grit, Mystic Expansion, Mystic Burst, Sprint Boots, Extra Charge, Trophy Collector, Extra Spirit | Mua từ trái sang phải. |
+| Đi lane (0–8′) | Grit, Mystic Expansion, Mystic Burst, Sprint Boots, Extra Charge | Mua từ trái sang phải. |
 | Farm rừng | Monster Rounds | Đẩy lane xong thì vào rừng farm. |
-| Giữa trận: hồi chiêu & tầm chiêu | Rapid Recharge, Compress Cooldown, Greater Expansion, Tankbuster, Superior Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
-| Giữa trận: trâu & hồi máu | Healbane, Reactive Barrier | Đủ trâu để vào giao tranh. |
+| Giữa trận: sát thương | Extra Spirit, Tankbuster | Nguồn sát thương chính của lối. |
+| Giữa trận: hồi chiêu & tầm chiêu | Rapid Recharge, Compress Cooldown, Greater Expansion, Superior Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: trâu & hồi máu | Trophy Collector, Healbane, Reactive Barrier | Đủ trâu để vào giao tranh. |
 | Cuối trận: đồ chủ lực | Mystic Reverb, Transcendent Cooldown, Boundless Spirit, Spirit Burn | Đủ tiền thì mua theo thứ tự. |
 | Cuối trận: sống sót | Cheat Death, Indomitable | Trận kéo dài thì lên để không bị bắt chết. |
 | Kháng phép | Witchmail, Spellbreaker, Counterspell | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -575,9 +585,10 @@ Max Chuông Gọi trước. Dồn sát thương bằng chiêu, lên đồ giảm
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | High-Velocity Rounds, Extra Charge, Mystic Burst, Opening Rounds, Mystic Shot, Extra Health, Mystic Expansion, Extra Spirit | Mua từ trái sang phải. |
-| Giữa trận: sát thương chiêu | Tankbuster, Improved Spirit, Fortitude, Slowing Hex | Nguồn sát thương chính của lối. |
-| Giữa trận: hồi chiêu & tầm chiêu | Rapid Recharge, Compress Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Đi lane (0–8′) | High-Velocity Rounds, Extra Charge, Mystic Burst, Opening Rounds | Mua từ trái sang phải. |
+| Giữa trận: sát thương chiêu | Mystic Shot, Extra Spirit, Tankbuster, Improved Spirit, Slowing Hex | Nguồn sát thương chính của lối. |
+| Giữa trận: hồi chiêu & tầm chiêu | Mystic Expansion, Rapid Recharge, Compress Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: trâu & hồi máu | Extra Health, Fortitude | Đủ trâu để vào giao tranh. |
 | Cuối trận | Greater Expansion, Boundless Spirit, Superior Cooldown, Vortex Web, Spirit Burn, Transcendent Cooldown | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Healbane | Khi địch hồi máu nhiều. |
 | Kháng phép | Witchmail, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -603,8 +614,8 @@ Max Xung Động Năng trước. Dồn sát thương bằng chiêu, lên đồ g
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Sprint Boots, Trophy Collector, Extra Charge, Arcane Surge, Mystic Expansion | Mua từ trái sang phải. |
-| Giữa trận: hồi chiêu & tầm chiêu | Compress Cooldown, Duration Extender, Superior Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Đi lane (0–8′) | Sprint Boots, Trophy Collector, Extra Charge, Arcane Surge | Mua từ trái sang phải. |
+| Giữa trận: hồi chiêu & tầm chiêu | Mystic Expansion, Compress Cooldown, Duration Extender, Superior Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: trâu & hồi máu | Healing Booster, Warp Stone | Đủ trâu để vào giao tranh. |
 | Cuối trận | Greater Expansion, Superior Duration, Rapid Recharge, Refresher, Transcendent Cooldown, Unstoppable | Đủ tiền thì mua theo thứ tự. |
 | Thay thế mạnh | Spirit Burn | Thay thế tốt khi cuối trận. |
@@ -627,9 +638,10 @@ Max Xung Động Năng trước. Đứng tầm an toàn xả đạn liên tục,
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Regen, Headshot Booster, Extra Charge, Mystic Expansion, Sprint Boots, Mystic Burst | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
-| Giữa trận: sát thương súng | Headhunter, Extra Spirit, Recharging Rush, Enduring Speed, Tankbuster, Surge of Power | Nguồn sát thương chính của lối. |
-| Giữa trận: hồi chiêu & tầm chiêu | Rapid Recharge, Compress Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Đi lane (0–8′) | Extra Regen, Headshot Booster, Extra Charge | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Giữa trận: sát thương súng | Headhunter, Extra Spirit, Recharging Rush, Mystic Burst, Tankbuster, Surge of Power | Nguồn sát thương chính của lối. |
+| Giữa trận: hồi chiêu & tầm chiêu | Mystic Expansion, Rapid Recharge, Compress Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: cơ động | Sprint Boots, Enduring Speed | Chạy map, đuổi và thoát. |
 | Cuối trận | Spirit Resilience, Superior Cooldown, Mystic Reverb, Greater Expansion, Transcendent Cooldown, Spirit Burn | Đủ tiền thì mua theo thứ tự. |
 | Kháng phép | Witchmail, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut, Plated Armor, Battle Vest | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
@@ -651,9 +663,10 @@ Max Xung Động Năng trước. Đứng tầm an toàn xả đạn liên tục,
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Headshot Booster, Extra Charge, Mystic Expansion, Mystic Burst, Trophy Collector | Mua từ trái sang phải. |
-| Giữa trận: sát thương súng | Headhunter, Recharging Rush, Enchanter's Emblem, Extra Spirit, Improved Spirit, Tankbuster | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Headshot Booster, Extra Charge, Mystic Expansion, Mystic Burst, Sprint Boots | Mua từ trái sang phải. |
+| Giữa trận: sát thương súng | Headhunter, Recharging Rush, Extra Spirit, Improved Spirit, Tankbuster | Nguồn sát thương chính của lối. |
 | Giữa trận: hồi chiêu & tầm chiêu | Rapid Recharge, Greater Expansion, Compress Cooldown, Duration Extender | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: trâu & hồi máu | Trophy Collector, Enchanter's Emblem | Đủ trâu để vào giao tranh. |
 | Cuối trận | Spirit Resilience, Superior Cooldown, Superior Duration, Boundless Spirit, Transcendent Cooldown, Refresher | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Spirit Burn | Khi địch hồi máu nhiều. |
 | Kháng phép | Witchmail, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -675,9 +688,9 @@ Max Hào Quang Hồi Phục trước. Vừa bắn vừa dùng chiêu, đồ chia
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Stamina, Arcane Surge, Sprint Boots, Trophy Collector, Extra Regen, Mystic Expansion | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
-| Giữa trận: hồi chiêu & tầm chiêu | Compress Cooldown, Duration Extender | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
-| Giữa trận: trâu & hồi máu | Healing Booster, Warp Stone, Debuff Reducer | Đủ trâu để vào giao tranh. |
+| Đi lane (0–8′) | Extra Stamina, Arcane Surge, Sprint Boots, Trophy Collector | Mua từ trái sang phải. |
+| Giữa trận: hồi chiêu & tầm chiêu | Compress Cooldown, Mystic Expansion, Duration Extender | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: trâu & hồi máu | Extra Regen, Healing Booster, Warp Stone, Debuff Reducer | Đủ trâu để vào giao tranh. |
 | Cuối trận | Superior Duration, Greater Expansion, Superior Cooldown, Refresher, Transcendent Cooldown, Unstoppable | Đủ tiền thì mua theo thứ tự. |
 | Thay thế mạnh | Spirit Burn | Thay thế tốt khi cuối trận. |
 | Kháng phép | Witchmail, Indomitable, Spirit Resilience | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -700,9 +713,9 @@ Max Xung Động Năng trước. Dồn sát thương bằng chiêu, lên đồ g
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Headshot Booster, Extra Charge, Sprint Boots, Mystic Expansion | Mua từ trái sang phải. |
+| Đi lane (0–8′) | Headshot Booster, Extra Charge, Sprint Boots | Mua từ trái sang phải. |
 | Giữa trận: sát thương chiêu | Headhunter, Recharging Rush | Nguồn sát thương chính của lối. |
-| Giữa trận: hồi chiêu & tầm chiêu | Compress Cooldown, Rapid Recharge, Duration Extender | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: hồi chiêu & tầm chiêu | Compress Cooldown, Rapid Recharge, Mystic Expansion, Duration Extender | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: trâu & hồi máu | Healbane, Enchanter's Emblem | Đủ trâu để vào giao tranh. |
 | Giữa trận: cơ động | Enduring Speed, Warp Stone | Chạy map, đuổi và thoát. |
 | Cuối trận | Superior Cooldown, Greater Expansion, Superior Duration, Unstoppable, Refresher, Transcendent Cooldown | Đủ tiền thì mua theo thứ tự. |
@@ -730,7 +743,7 @@ Max Cú Săn Người trước. Dồn sát thương bằng chiêu, lên đồ gi
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Mystic Burst, Extra Regen, Extra Charge, Opening Rounds, Extra Spirit, High-Velocity Rounds | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Mystic Burst, Extra Regen, Extra Charge, Opening Rounds, Extra Spirit, High-Velocity Rounds | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Giữa trận: sát thương chiêu | Improved Spirit, Enchanter's Emblem, Mystic Shot, Recharging Rush, Tankbuster, Long Range, Sharpshooter | Nguồn sát thương chính của lối. |
 | Giữa trận: hồi chiêu & tầm chiêu | Rapid Recharge, Compress Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: cơ động | Extra Stamina, Stamina Mastery | Chạy map, đuổi và thoát. |
@@ -756,8 +769,8 @@ Max Phát Bắn Tích Tụ trước. Dồn sát thương bằng chiêu, lên đ�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Mystic Burst, Extra Charge, High-Velocity Rounds, Opening Rounds, Long Range, Extra Spirit | Mua từ trái sang phải. |
-| Giữa trận: sát thương chiêu | Improved Spirit, Compress Cooldown, Tankbuster, Sharpshooter, Recharging Rush | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Mystic Burst, Extra Charge, High-Velocity Rounds, Opening Rounds | Mua từ trái sang phải. |
+| Giữa trận: sát thương chiêu | Long Range, Extra Spirit, Improved Spirit, Compress Cooldown, Tankbuster, Sharpshooter, Recharging Rush | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Enchanter's Emblem, Extra Stamina | Đủ trâu để vào giao tranh. |
 | Cuối trận | Rapid Recharge, Stamina Mastery, Superior Cooldown, Boundless Spirit, Spirit Burn, Mystic Reverb | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Crippling Headshot | Khi địch hồi máu nhiều. |
@@ -780,9 +793,9 @@ Max Phát Bắn Tích Tụ trước. Dồn sát thương bằng chiêu, lên đ�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Charge, Mystic Burst, Extra Spirit, Improved Spirit, Compress Cooldown | Mua từ trái sang phải. |
+| Đi lane (0–8′) | Extra Charge, Mystic Burst, Extra Spirit, Improved Spirit | Mua từ trái sang phải. |
 | Giữa trận: sát thương chiêu | Enchanter's Emblem, Tankbuster | Nguồn sát thương chính của lối. |
-| Giữa trận: hồi chiêu & tầm chiêu | Rapid Recharge, Superior Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: hồi chiêu & tầm chiêu | Compress Cooldown, Rapid Recharge, Superior Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: cơ động | Extra Stamina, Stamina Mastery | Chạy map, đuổi và thoát. |
 | Cuối trận | Boundless Spirit, Mystic Reverb, Transcendent Cooldown, Spirit Burn | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Crippling Headshot | Khi địch hồi máu nhiều. |
@@ -805,9 +818,10 @@ Max Cú Săn Người trước. Dồn sát thương bằng chiêu, lên đồ gi
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Mystic Burst, Extra Charge, Extra Spirit, Improved Spirit, High-Velocity Rounds, Extra Stamina | Mua từ trái sang phải. |
-| Giữa trận: sát thương chiêu | Opening Rounds, Enchanter's Emblem, Mystic Shot, Long Range, Recharging Rush, Tankbuster | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Mystic Burst, Extra Charge, Extra Spirit | Mua từ trái sang phải. |
+| Giữa trận: sát thương chiêu | Improved Spirit, High-Velocity Rounds, Opening Rounds, Mystic Shot, Long Range, Recharging Rush, Tankbuster | Nguồn sát thương chính của lối. |
 | Giữa trận: hồi chiêu & tầm chiêu | Compress Cooldown, Rapid Recharge | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: trâu & hồi máu | Enchanter's Emblem, Extra Stamina | Đủ trâu để vào giao tranh. |
 | Cuối trận | Stamina Mastery, Superior Cooldown, Sharpshooter, Boundless Spirit, Spirit Burn, Mystic Reverb | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Crippling Headshot | Khi địch hồi máu nhiều. |
 | Kháng phép | Indomitable, Counterspell, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -829,9 +843,11 @@ Max Cú Săn Người trước. Dồn sát thương bằng chiêu, lên đồ gi
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Mystic Burst, Extra Charge, Extra Spirit, Improved Spirit, Compress Cooldown, Extra Stamina | Mua từ trái sang phải. |
-| Giữa trận: sát thương chiêu | High-Velocity Rounds, Mystic Shot, Opening Rounds, Rapid Recharge, Tankbuster, Recharging Rush | Nguồn sát thương chính của lối. |
-| Giữa trận: trâu & hồi máu | Enchanter's Emblem, Stamina Mastery, Grit | Đủ trâu để vào giao tranh. |
+| Đi lane (0–8′) | Mystic Burst, Extra Charge, Extra Spirit, Improved Spirit | Mua từ trái sang phải. |
+| Giữa trận: sát thương chiêu | High-Velocity Rounds, Mystic Shot, Opening Rounds, Tankbuster, Recharging Rush | Nguồn sát thương chính của lối. |
+| Giữa trận: hồi chiêu & tầm chiêu | Compress Cooldown, Rapid Recharge | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: trâu & hồi máu | Enchanter's Emblem, Grit | Đủ trâu để vào giao tranh. |
+| Giữa trận: cơ động | Extra Stamina, Stamina Mastery | Chạy map, đuổi và thoát. |
 | Cuối trận | Boundless Spirit, Superior Cooldown, Reactive Barrier, Spirit Burn, Transcendent Cooldown, Mystic Reverb | Đủ tiền thì mua theo thứ tự. |
 | Thay thế mạnh | Spiritual Overflow | Thay thế tốt khi cuối trận. |
 | Chống hồi máu | Crippling Headshot | Khi địch hồi máu nhiều. |
@@ -858,7 +874,7 @@ Max Thùng Thuốc Súng trước. Đứng tầm an toàn xả đạn liên tụ
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Headshot Booster, Extra Charge, Extra Health, Long Range | Mua từ trái sang phải. |
+| Đi lane (0–8′) | Headshot Booster, Extra Charge, Extra Health, Long Range | Mua từ trái sang phải. |
 | Giữa trận: sát thương súng | Headhunter, Extended Magazine, Bullet Resist Shredder, Rapid Recharge, Rapid Rounds, High-Velocity Rounds, Swift Striker, Sharpshooter, Titanic Magazine | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Extra Stamina, Fortitude | Đủ trâu để vào giao tranh. |
 | Cuối trận | Stamina Mastery, Burst Fire, Glass Cannon, Lucky Shot | Đủ tiền thì mua theo thứ tự. |
@@ -881,8 +897,8 @@ Max Thùng Thuốc Súng trước. Đứng tầm an toàn xả đạn liên tụ
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Headshot Booster, Restorative Shot, Extra Charge, Battle Vest, Rapid Rounds, High-Velocity Rounds | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
-| Giữa trận: sát thương súng | Bullet Resist Shredder, Recharging Rush, Swift Striker, Long Range, Sharpshooter, Extended Magazine, Titanic Magazine, Weakening Headshot | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Headshot Booster, Restorative Shot, Extra Charge, Battle Vest | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Giữa trận: sát thương súng | Bullet Resist Shredder, Recharging Rush, Rapid Rounds, Swift Striker, High-Velocity Rounds, Long Range, Sharpshooter, Extended Magazine, Titanic Magazine, Weakening Headshot | Nguồn sát thương chính của lối. |
 | Giữa trận: hồi chiêu & tầm chiêu | Rapid Recharge, Quicksilver Reload | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: trâu & hồi máu | Extra Stamina, Dispel Magic | Đủ trâu để vào giao tranh. |
 | Cuối trận | Stamina Mastery, Hollow Point, Lucky Shot, Spellslinger, Crippling Headshot | Đủ tiền thì mua theo thứ tự. |
@@ -906,9 +922,10 @@ Max Thùng Thuốc Súng trước. Dồn sát thương bằng chiêu, lên đồ
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Charge, Restorative Shot, Headshot Booster, Extra Spirit, Mystic Burst, Extra Stamina | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
-| Giữa trận: sát thương chiêu | Improved Spirit, Recharging Rush, Stamina Mastery | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Extra Charge, Restorative Shot, Headshot Booster, Extra Spirit | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Giữa trận: sát thương chiêu | Improved Spirit, Mystic Burst, Recharging Rush | Nguồn sát thương chính của lối. |
 | Giữa trận: hồi chiêu & tầm chiêu | Rapid Recharge, Duration Extender | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: cơ động | Extra Stamina, Stamina Mastery | Chạy map, đuổi và thoát. |
 | Cuối trận | Tankbuster, Superior Duration, Superior Cooldown, Boundless Spirit | Đủ tiền thì mua theo thứ tự. |
 | Thay thế mạnh | Hollow Point, Burst Fire, Spellslinger | Thay thế tốt khi cuối trận. |
 | Chống hồi máu | Spirit Burn, Crippling Headshot | Khi địch hồi máu nhiều. |
@@ -932,9 +949,10 @@ Max Thùng Thuốc Súng trước. Dồn sát thương bằng chiêu, lên đồ
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Charge, Extra Spirit, Improved Spirit, Recharging Rush, Extra Stamina | Mua từ trái sang phải. |
+| Đi lane (0–8′) | Extra Charge, Extra Spirit, Improved Spirit, Recharging Rush | Mua từ trái sang phải. |
 | Giữa trận: sát thương chiêu | Rapid Recharge, Rapid Rounds, High-Velocity Rounds, Mystic Shot, Swift Striker, Opening Rounds, Mystic Burst, Surge of Power, Mystic Vulnerability | Nguồn sát thương chính của lối. |
-| Giữa trận: trâu & hồi máu | Enchanter's Emblem, Healbane, Stamina Mastery | Đủ trâu để vào giao tranh. |
+| Giữa trận: trâu & hồi máu | Enchanter's Emblem, Healbane | Đủ trâu để vào giao tranh. |
+| Giữa trận: cơ động | Extra Stamina, Stamina Mastery | Chạy map, đuổi và thoát. |
 | Cuối trận | Tankbuster, Duration Extender, Superior Duration, Boundless Spirit, Escalating Exposure, Spirit Burn | Đủ tiền thì mua theo thứ tự. |
 | Thay thế mạnh | Hollow Point, Burst Fire, Spellslinger | Thay thế tốt khi cuối trận. |
 | Chống hồi máu | Crippling Headshot | Khi địch hồi máu nhiều. |
@@ -961,9 +979,10 @@ Max Tiếp Viện Không Quân trước. Đứng sau đồng đội, hồi máu,
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extended Magazine, Titanic Magazine, Extra Regen, Mystic Expansion, Healing Rite | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Extended Magazine, Titanic Magazine, Extra Regen, Mystic Expansion | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Farm rừng | Monster Rounds | Đẩy lane xong thì vào rừng farm. |
-| Giữa trận: sức mạnh chiêu | Tesla Bullets, Active Reload, Bullet Resist Shredder, Healing Booster, Mystic Slow, Extra Spirit, Improved Spirit | Nguồn sát thương chính của lối. |
+| Giữa trận: sức mạnh chiêu | Tesla Bullets, Active Reload, Bullet Resist Shredder, Mystic Slow, Extra Spirit, Improved Spirit | Nguồn sát thương chính của lối. |
+| Giữa trận: trâu & hồi máu | Healing Rite, Healing Booster | Đủ trâu để vào giao tranh. |
 | Cuối trận | Capacitor, Greater Expansion, Healing Tempo, Lightning Scroll, Boundless Spirit | Đủ tiền thì mua theo thứ tự. |
 | Thay thế mạnh | Superior Duration | Thay thế tốt khi cuối trận. |
 | Chống hồi máu | Spirit Burn, Crippling Headshot, Healbane | Khi địch hồi máu nhiều. |
@@ -987,9 +1006,9 @@ Max Liên Kết Dây Leo trước. Đứng tầm an toàn xả đạn liên tụ
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extended Magazine, Titanic Magazine, Tesla Bullets, Extra Health, Rapid Rounds | Mua từ trái sang phải. |
-| Giữa trận: sát thương súng | Swift Striker, Active Reload, Bullet Resist Shredder | Nguồn sát thương chính của lối. |
-| Giữa trận: trâu & hồi máu | Battle Vest, Healbane | Đủ trâu để vào giao tranh. |
+| Đi lane (0–8′) | Extended Magazine, Titanic Magazine | Mua từ trái sang phải. |
+| Giữa trận: sát thương súng | Tesla Bullets, Rapid Rounds, Swift Striker, Active Reload, Bullet Resist Shredder | Nguồn sát thương chính của lối. |
+| Giữa trận: trâu & hồi máu | Extra Health, Battle Vest, Healbane | Đủ trâu để vào giao tranh. |
 | Cuối trận | Capacitor, Healing Booster, Spirit Resilience, Siphon Bullets, Healing Tempo | Đủ tiền thì mua theo thứ tự. |
 | Thay thế mạnh | Superior Duration, Superior Cooldown | Thay thế tốt khi cuối trận. |
 | Chống hồi máu | Spirit Burn, Crippling Headshot, Toxic Bullets | Khi địch hồi máu nhiều. |
@@ -1013,8 +1032,8 @@ Max Liên Kết Dây Leo trước. Vừa bắn vừa dùng chiêu, đồ chia đ
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extended Magazine, Titanic Magazine, Tesla Bullets, Extra Spirit, Mystic Expansion | Mua từ trái sang phải. |
-| Giữa trận: sát thương | Healbane, Active Reload, Mystic Vulnerability, Improved Spirit | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Extended Magazine, Titanic Magazine | Mua từ trái sang phải. |
+| Giữa trận: sát thương | Tesla Bullets, Healbane, Active Reload, Extra Spirit, Mystic Vulnerability, Mystic Expansion, Improved Spirit | Nguồn sát thương chính của lối. |
 | Giữa trận: khống chế | Slowing Hex, Mystic Slow | Làm chậm, hất ngã, câm lặng để giữ mục tiêu cho đồng đội. |
 | Cuối trận | Capacitor, Spirit Resilience, Greater Expansion, Escalating Exposure, Boundless Spirit, Lightning Scroll | Đủ tiền thì mua theo thứ tự. |
 | Thay thế mạnh | Superior Cooldown | Thay thế tốt khi cuối trận. |
@@ -1038,7 +1057,7 @@ Max Liên Kết Dây Leo trước. Đứng tầm an toàn xả đạn liên tụ
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extended Magazine, Titanic Magazine | Mua từ trái sang phải. |
+| Đi lane (0–8′) | Extended Magazine, Titanic Magazine | Mua từ trái sang phải. |
 | Farm rừng | Monster Rounds | Đẩy lane xong thì vào rừng farm. |
 | Giữa trận: sát thương súng | Tesla Bullets, Rapid Rounds, Active Reload, Swift Striker, Bullet Resist Shredder | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Battle Vest, Bullet Lifesteal, Healbane, Healing Booster, Spirit Lifesteal | Đủ trâu để vào giao tranh. |
@@ -1066,8 +1085,9 @@ Max Tiếp Viện Không Quân trước. Đứng sau đồng đội, hồi máu,
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extended Magazine, Rusted Barrel, Titanic Magazine, Healing Rite, Mystic Expansion | Mua từ trái sang phải. |
-| Giữa trận: sức mạnh chiêu | Tesla Bullets, Duration Extender, Mystic Slow | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Extended Magazine, Rusted Barrel, Titanic Magazine, Healing Rite | Mua từ trái sang phải. |
+| Giữa trận: sức mạnh chiêu | Tesla Bullets, Mystic Slow | Nguồn sát thương chính của lối. |
+| Giữa trận: hồi chiêu & tầm chiêu | Mystic Expansion, Duration Extender | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: trâu & hồi máu | Healing Nova, Healing Booster | Đủ trâu để vào giao tranh. |
 | Cuối trận | Healing Tempo, Disarming Hex, Capacitor, Greater Expansion, Superior Duration, Lightning Scroll | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Spirit Burn, Crippling Headshot, Healbane | Khi địch hồi máu nhiều. |
@@ -1094,9 +1114,9 @@ Max Lựu Đạn Băng trước. Dồn sát thương bằng chiêu, lên đồ g
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Charge, Extra Regen, Extra Spirit, Sprint Boots, Trophy Collector, Mystic Burst, Mystic Expansion | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Extra Charge, Extra Regen, Extra Spirit, Sprint Boots, Trophy Collector, Mystic Burst | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Giữa trận: sát thương chiêu | Healbane, Improved Spirit | Nguồn sát thương chính của lối. |
-| Giữa trận: hồi chiêu & tầm chiêu | Compress Cooldown, Duration Extender, Superior Cooldown, Greater Expansion, Superior Duration | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: hồi chiêu & tầm chiêu | Mystic Expansion, Compress Cooldown, Duration Extender, Superior Cooldown, Greater Expansion, Superior Duration | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Cuối trận | Rapid Recharge, Tankbuster, Spirit Burn, Transcendent Cooldown, Boundless Spirit, Escalating Exposure | Đủ tiền thì mua theo thứ tự. |
 | Thay thế mạnh | Infuser | Thay thế tốt khi cuối trận. |
 | Kháng phép | Witchmail, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -1119,10 +1139,10 @@ Max Lựu Đạn Băng trước. Dồn sát thương bằng chiêu, lên đồ g
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Charge, Extra Spirit, Extra Regen, Mystic Expansion, Trophy Collector | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Extra Charge, Extra Spirit, Extra Regen, Mystic Expansion, Sprint Boots | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Giữa trận: sát thương chiêu | Improved Spirit, Torment Pulse, Mystic Vulnerability | Nguồn sát thương chính của lối. |
 | Giữa trận: hồi chiêu & tầm chiêu | Duration Extender, Rapid Recharge, Compress Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
-| Giữa trận: trâu & hồi máu | Enchanter's Emblem, Healbane, Spirit Lifesteal | Đủ trâu để vào giao tranh. |
+| Giữa trận: trâu & hồi máu | Trophy Collector, Enchanter's Emblem, Healbane, Spirit Lifesteal | Đủ trâu để vào giao tranh. |
 | Cuối trận | Superior Cooldown, Boundless Spirit, Greater Expansion, Superior Duration, Escalating Exposure, Transcendent Cooldown | Đủ tiền thì mua theo thứ tự. |
 | Thay thế mạnh | Mystic Reverb | Thay thế tốt khi cuối trận. |
 | Chống hồi máu | Spirit Burn | Khi địch hồi máu nhiều. |
@@ -1146,10 +1166,10 @@ Max Tia Bắc Cực trước. Dồn sát thương bằng chiêu, lên đồ gi�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Spirit, Healing Rite, Extra Charge, Battle Vest, Arcane Surge, Extra Health, Enchanter's Emblem | Mua từ trái sang phải. |
+| Đi lane (0–8′) | Extra Spirit, Healing Rite, Extra Charge, Battle Vest, Arcane Surge, Extra Health | Mua từ trái sang phải. |
 | Giữa trận: sát thương chiêu | Improved Spirit, Torment Pulse, Mystic Vulnerability | Nguồn sát thương chính của lối. |
 | Giữa trận: hồi chiêu & tầm chiêu | Mystic Expansion, Compress Cooldown, Duration Extender | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
-| Giữa trận: trâu & hồi máu | Healbane, Fortitude | Đủ trâu để vào giao tranh. |
+| Giữa trận: trâu & hồi máu | Enchanter's Emblem, Healbane, Fortitude | Đủ trâu để vào giao tranh. |
 | Cuối trận | Superior Cooldown, Escalating Exposure, Rapid Recharge, Boundless Spirit, Greater Expansion, Superior Duration | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Spirit Burn | Khi địch hồi máu nhiều. |
 | Kháng phép | Witchmail, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -1171,7 +1191,7 @@ Max Tia Bắc Cực trước. Dồn sát thương bằng chiêu, lên đồ gi�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Charge, Extra Regen, Extra Spirit, Trophy Collector, Extra Stamina | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Extra Charge, Extra Regen, Extra Spirit, Trophy Collector, Extra Stamina | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Giữa trận: sát thương chiêu | Improved Spirit, Mystic Vulnerability, Torment Pulse | Nguồn sát thương chính của lối. |
 | Giữa trận: hồi chiêu & tầm chiêu | Arcane Surge, Duration Extender | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: trâu & hồi máu | Enchanter's Emblem, Healbane, Extra Health, Fortitude, Spirit Lifesteal | Đủ trâu để vào giao tranh. |
@@ -1197,9 +1217,9 @@ Max Lựu Đạn Băng trước. Áp sát đánh cận chiến, đấm lao vào 
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Spirit, Healing Rite, Battle Vest, Enchanter's Emblem, Sprint Boots | Mua từ trái sang phải. |
-| Giữa trận: sát thương cận chiến | Improved Spirit, Torment Pulse, Compress Cooldown | Nguồn sát thương chính của lối. |
-| Giữa trận: trâu & hồi máu | Healing Booster, Enduring Speed | Đủ trâu để vào giao tranh. |
+| Đi lane (0–8′) | Extra Spirit, Healing Rite, Battle Vest, Enchanter's Emblem | Mua từ trái sang phải. |
+| Giữa trận: sát thương cận chiến | Improved Spirit, Torment Pulse, Healing Booster, Compress Cooldown | Nguồn sát thương chính của lối. |
+| Giữa trận: cơ động | Sprint Boots, Enduring Speed | Chạy map, đuổi và thoát. |
 | Cuối trận | Superior Cooldown, Boundless Spirit, Superior Duration, Transcendent Cooldown | Đủ tiền thì mua theo thứ tự. |
 | Thay thế mạnh | Mystic Reverb, Spirit Burn | Thay thế tốt khi cuối trận. |
 | Chống hồi máu | Healbane | Khi địch hồi máu nhiều. |
@@ -1226,9 +1246,11 @@ Max Đạp Xuống Đất trước. Dồn sát thương bằng chiêu, lên đ�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Headshot Booster, Mystic Burst, Quicksilver Reload, Extra Charge, Improved Spirit, Extra Stamina, Mystic Expansion | Mua từ trái sang phải. |
-| Giữa trận: sát thương chiêu | Tankbuster, Greater Expansion, Headhunter | Nguồn sát thương chính của lối. |
-| Giữa trận: trâu & hồi máu | Healbane, Enchanter's Emblem, Stamina Mastery | Đủ trâu để vào giao tranh. |
+| Đi lane (0–8′) | Headshot Booster, Mystic Burst, Quicksilver Reload, Extra Charge, Extra Spirit | Mua từ trái sang phải. |
+| Giữa trận: sát thương chiêu | Improved Spirit, Tankbuster, Headhunter | Nguồn sát thương chính của lối. |
+| Giữa trận: hồi chiêu & tầm chiêu | Mystic Expansion, Greater Expansion | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: trâu & hồi máu | Healbane, Enchanter's Emblem | Đủ trâu để vào giao tranh. |
+| Giữa trận: cơ động | Extra Stamina, Stamina Mastery | Chạy map, đuổi và thoát. |
 | Cuối trận | Boundless Spirit, Mystic Reverb, Spirit Burn, Refresher | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Crippling Headshot | Khi địch hồi máu nhiều. |
 | Kháng phép | Indomitable, Spellbreaker, Counterspell | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -1249,8 +1271,10 @@ Max Đạp Xuống Đất trước. Dồn sát thương bằng chiêu, lên đ�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Headshot Booster, Mystic Burst, Extra Spirit, Improved Spirit, Trophy Collector, Cold Front, Extra Charge, Extra Stamina, Mystic Expansion | Mua từ trái sang phải. |
-| Giữa trận: sát thương chiêu | Mystic Shot, Stamina Mastery, Headhunter, Tankbuster | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Headshot Booster, Mystic Burst, Extra Spirit, Sprint Boots | Mua từ trái sang phải. |
+| Giữa trận: sát thương chiêu | Improved Spirit, Cold Front, Mystic Shot, Headhunter, Tankbuster | Nguồn sát thương chính của lối. |
+| Giữa trận: hồi chiêu & tầm chiêu | Extra Charge, Mystic Expansion | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: cơ động | Trophy Collector, Extra Stamina, Stamina Mastery | Chạy map, đuổi và thoát. |
 | Cuối trận | Greater Expansion, Compress Cooldown, Superior Cooldown, Boundless Spirit, Rapid Recharge, Spirit Burn | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Crippling Headshot, Healbane | Khi địch hồi máu nhiều. |
 | Kháng phép | Indomitable, Spellbreaker, Counterspell | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -1271,9 +1295,10 @@ Max Đạp Xuống Đất trước. Dồn sát thương bằng chiêu, lên đ�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Headshot Booster, Mystic Burst, Extra Spirit, Extra Charge, Quicksilver Reload, Improved Spirit, Extra Stamina, Mystic Expansion | Mua từ trái sang phải. |
-| Giữa trận: sát thương chiêu | Mystic Shot, Headhunter, Tankbuster | Nguồn sát thương chính của lối. |
-| Giữa trận: trâu & hồi máu | Healbane, Enchanter's Emblem, Stamina Mastery | Đủ trâu để vào giao tranh. |
+| Đi lane (0–8′) | Headshot Booster, Mystic Burst, Extra Spirit, Extra Charge, Quicksilver Reload | Mua từ trái sang phải. |
+| Giữa trận: sát thương chiêu | Improved Spirit, Mystic Expansion, Mystic Shot, Headhunter, Tankbuster | Nguồn sát thương chính của lối. |
+| Giữa trận: trâu & hồi máu | Healbane, Enchanter's Emblem | Đủ trâu để vào giao tranh. |
+| Giữa trận: cơ động | Extra Stamina, Stamina Mastery | Chạy map, đuổi và thoát. |
 | Cuối trận | Compress Cooldown, Greater Expansion, Boundless Spirit, Superior Cooldown, Spirit Burn, Refresher | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Crippling Headshot | Khi địch hồi máu nhiều. |
 | Kháng phép | Indomitable, Spellbreaker, Counterspell | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -1294,9 +1319,9 @@ Max Quất Roi trước. Dồn sát thương bằng chiêu, lên đồ giảm h�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Headshot Booster, Extra Spirit, Mystic Burst, Quicksilver Reload, Extra Charge, Mystic Expansion, Extra Stamina | Mua từ trái sang phải. |
-| Giữa trận: sát thương chiêu | Mystic Shot, Improved Spirit, Headhunter, Tankbuster | Nguồn sát thương chính của lối. |
-| Giữa trận: trâu & hồi máu | Healbane, Stamina Mastery | Đủ trâu để vào giao tranh. |
+| Đi lane (0–8′) | Headshot Booster, Extra Spirit, Mystic Burst, Quicksilver Reload, Extra Charge | Mua từ trái sang phải. |
+| Giữa trận: sát thương chiêu | Mystic Expansion, Mystic Shot, Healbane, Improved Spirit, Headhunter, Tankbuster | Nguồn sát thương chính của lối. |
+| Giữa trận: cơ động | Extra Stamina, Stamina Mastery | Chạy map, đuổi và thoát. |
 | Cuối trận | Compress Cooldown, Greater Expansion, Superior Cooldown, Boundless Spirit, Spirit Burn, Transcendent Cooldown | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Crippling Headshot | Khi địch hồi máu nhiều. |
 | Kháng phép | Indomitable, Spellbreaker, Counterspell | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -1317,9 +1342,9 @@ Max Đạp Xuống Đất trước. Dồn sát thương bằng chiêu, lên đ�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Mystic Burst, Extra Spirit, Extra Charge, Quicksilver Reload, Improved Spirit, Extra Stamina, Mystic Expansion | Mua từ trái sang phải. |
-| Giữa trận: sát thương chiêu | Stamina Mastery, Tankbuster | Nguồn sát thương chính của lối. |
-| Giữa trận: hồi chiêu & tầm chiêu | Compress Cooldown, Superior Cooldown, Greater Expansion | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Đi lane (0–8′) | Mystic Burst, Extra Spirit, Extra Charge, Quicksilver Reload, Improved Spirit | Mua từ trái sang phải. |
+| Giữa trận: hồi chiêu & tầm chiêu | Mystic Expansion, Tankbuster, Compress Cooldown, Superior Cooldown, Greater Expansion | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: cơ động | Extra Stamina, Stamina Mastery | Chạy map, đuổi và thoát. |
 | Cuối trận | Mystic Reverb, Rapid Recharge, Transcendent Cooldown, Boundless Spirit, Spirit Burn | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Crippling Headshot, Healbane | Khi địch hồi máu nhiều. |
 | Kháng phép | Indomitable, Spellbreaker, Counterspell | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -1344,7 +1369,7 @@ Max Dựng Tường Tâm Linh trước. Dồn sát thương bằng chiêu, lên 
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Charge, Sprint Boots, Mystic Expansion, Extra Spirit | Mua từ trái sang phải. |
+| Đi lane (0–8′) | Extra Charge, Sprint Boots, Mystic Expansion, Extra Spirit | Mua từ trái sang phải. |
 | Farm rừng | Monster Rounds | Đẩy lane xong thì vào rừng farm. |
 | Giữa trận: sát thương chiêu | Improved Spirit, Mystic Vulnerability, Enduring Speed | Nguồn sát thương chính của lối. |
 | Giữa trận: hồi chiêu & tầm chiêu | Compress Cooldown, Superior Cooldown, Greater Expansion | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
@@ -1369,9 +1394,10 @@ Max Loạt Pháo Oanh Tạc trước. Dồn sát thương bằng chiêu, lên đ
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Stamina, Extra Charge, Mystic Regeneration, Arcane Surge, Mystic Expansion | Mua từ trái sang phải. |
+| Đi lane (0–8′) | Extra Stamina, Extra Charge, Mystic Regeneration | Mua từ trái sang phải. |
 | Farm rừng | Monster Rounds | Đẩy lane xong thì vào rừng farm. |
-| Giữa trận: sát thương chiêu | Mystic Slow, Compress Cooldown, Mystic Vulnerability | Nguồn sát thương chính của lối. |
+| Giữa trận: sát thương chiêu | Mystic Slow, Mystic Vulnerability | Nguồn sát thương chính của lối. |
+| Giữa trận: hồi chiêu & tầm chiêu | Arcane Surge, Mystic Expansion, Compress Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: trâu & hồi máu | Enchanter's Emblem, Healbane | Đủ trâu để vào giao tranh. |
 | Giữa trận: cơ động | Sprint Boots, Enduring Speed | Chạy map, đuổi và thoát. |
 | Cuối trận | Rapid Recharge, Escalating Exposure, Greater Expansion, Stamina Mastery, Superior Cooldown, Superior Duration | Đủ tiền thì mua theo thứ tự. |
@@ -1396,8 +1422,9 @@ Max Dựng Tường Tâm Linh trước. Đứng tầm an toàn xả đạn liên
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Intensifying Magazine, Extra Charge, Extra Stamina, Arcane Surge, Mystic Expansion | Mua từ trái sang phải. |
-| Giữa trận: sát thương súng | Mystic Slow, Enchanter's Emblem, Compress Cooldown, Mystic Vulnerability | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Intensifying Magazine, Extra Charge, Extra Stamina, Arcane Surge | Mua từ trái sang phải. |
+| Giữa trận: sát thương súng | Mystic Slow, Enchanter's Emblem, Mystic Vulnerability | Nguồn sát thương chính của lối. |
+| Giữa trận: hồi chiêu & tầm chiêu | Mystic Expansion, Compress Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: cơ động | Sprint Boots, Enduring Speed | Chạy map, đuổi và thoát. |
 | Cuối trận | Escalating Exposure, Greater Expansion, Stamina Mastery, Rapid Recharge, Superior Cooldown, Superior Duration | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Spirit Burn, Healbane, Crippling Headshot | Khi địch hồi máu nhiều. |
@@ -1419,10 +1446,10 @@ Max Trụ Súng Tí Hon trước. Vừa bắn vừa dùng chiêu, đồ chia đ�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Charge, Intensifying Magazine, Sprint Boots, Mystic Regeneration, Mystic Expansion | Mua từ trái sang phải. |
-| Giữa trận: sát thương | Heroic Aura, Recharging Rush, Mystic Vulnerability | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Extra Charge, Intensifying Magazine, Sprint Boots | Mua từ trái sang phải. |
+| Giữa trận: sát thương | Mystic Regeneration, Heroic Aura, Recharging Rush, Mystic Vulnerability | Nguồn sát thương chính của lối. |
 | Giữa trận: khống chế | Suppressor, Mystic Slow | Làm chậm, hất ngã, câm lặng để giữ mục tiêu cho đồng đội. |
-| Giữa trận: hồi chiêu & tầm chiêu | Rapid Recharge, Compress Cooldown, Greater Expansion | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: hồi chiêu & tầm chiêu | Mystic Expansion, Rapid Recharge, Compress Cooldown, Greater Expansion | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: trâu & hồi máu | Enduring Speed, Enchanter's Emblem, Healbane | Đủ trâu để vào giao tranh. |
 | Cuối trận | Superior Cooldown, Escalating Exposure, Transcendent Cooldown, Juggernaut, Lightning Scroll | Đủ tiền thì mua theo thứ tự. |
 | Thay thế mạnh | Superior Duration | Thay thế tốt khi cuối trận. |
@@ -1445,12 +1472,12 @@ Max Loạt Pháo Oanh Tạc trước. Dồn sát thương bằng chiêu, lên đ
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Charge, Intensifying Magazine, Extra Stamina, Mystic Expansion | Mua từ trái sang phải. |
+| Đi lane (0–8′) | Extra Charge, Intensifying Magazine | Mua từ trái sang phải. |
 | Farm rừng | Monster Rounds | Đẩy lane xong thì vào rừng farm. |
 | Giữa trận: sát thương chiêu | Extra Spirit, Mystic Vulnerability, Heroic Aura, Improved Spirit | Nguồn sát thương chính của lối. |
 | Giữa trận: khống chế | Suppressor, Mystic Slow | Làm chậm, hất ngã, câm lặng để giữ mục tiêu cho đồng đội. |
-| Giữa trận: hồi chiêu & tầm chiêu | Arcane Surge, Compress Cooldown, Rapid Recharge | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
-| Giữa trận: trâu & hồi máu | Enchanter's Emblem, Healbane | Đủ trâu để vào giao tranh. |
+| Giữa trận: hồi chiêu & tầm chiêu | Arcane Surge, Mystic Expansion, Compress Cooldown, Rapid Recharge | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: trâu & hồi máu | Extra Stamina, Enchanter's Emblem, Healbane | Đủ trâu để vào giao tranh. |
 | Cuối trận | Greater Expansion, Superior Cooldown, Escalating Exposure, Boundless Spirit, Spirit Burn, Transcendent Cooldown | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Crippling Headshot | Khi địch hồi máu nhiều. |
 | Kháng phép | Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -1473,10 +1500,10 @@ Max Loạt Pháo Oanh Tạc trước. Dồn sát thương bằng chiêu, lên đ
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Charge, Intensifying Magazine, Extra Stamina, Mystic Expansion | Mua từ trái sang phải. |
+| Đi lane (0–8′) | Extra Charge, Intensifying Magazine, Extra Stamina | Mua từ trái sang phải. |
 | Giữa trận: sát thương chiêu | Heroic Aura, Mystic Vulnerability, Extra Spirit | Nguồn sát thương chính của lối. |
 | Giữa trận: khống chế | Suppressor, Mystic Slow | Làm chậm, hất ngã, câm lặng để giữ mục tiêu cho đồng đội. |
-| Giữa trận: hồi chiêu & tầm chiêu | Arcane Surge, Compress Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: hồi chiêu & tầm chiêu | Arcane Surge, Mystic Expansion, Compress Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: trâu & hồi máu | Healbane, Reactive Barrier | Đủ trâu để vào giao tranh. |
 | Cuối trận | Superior Cooldown, Escalating Exposure, Greater Expansion, Rapid Recharge, Improved Spirit, Lightning Scroll | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Spirit Burn, Crippling Headshot | Khi địch hồi máu nhiều. |
@@ -1503,9 +1530,10 @@ Max Dù Khai Huyền Kết Liễu trước. Dồn sát thương bằng chiêu, l
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Spirit, Mystic Burst, Mystic Expansion, Quicksilver Reload, Improved Spirit, Extra Stamina, Extra Health | Mua từ trái sang phải. |
-| Giữa trận: sát thương chiêu | Stamina Mastery, Tankbuster, Spirit Shredder | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Extra Spirit, Mystic Burst, Mystic Expansion, Quicksilver Reload, Improved Spirit | Mua từ trái sang phải. |
+| Giữa trận: sát thương chiêu | Extra Health, Tankbuster, Spirit Shredder | Nguồn sát thương chính của lối. |
 | Giữa trận: hồi chiêu & tầm chiêu | Compress Cooldown, Superior Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: cơ động | Extra Stamina, Stamina Mastery | Chạy map, đuổi và thoát. |
 | Cuối trận | Spirit Rend, Spirit Lifesteal, Spirit Burn, Greater Expansion, Boundless Spirit, Transcendent Cooldown | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Crippling Headshot, Toxic Bullets | Khi địch hồi máu nhiều. |
 | Kháng phép | Indomitable, Spellbreaker, Spirit Shielding | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -1526,8 +1554,10 @@ Max Dù Khai Huyền Kết Liễu trước. Dồn sát thương bằng chiêu, l
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Spirit, Mystic Burst, Extra Health, Quicksilver Reload, Extra Stamina, Mystic Expansion, Grit | Mua từ trái sang phải. |
-| Giữa trận: sát thương chiêu | Improved Spirit, Compress Cooldown, Tankbuster, Swift Striker, Stamina Mastery, Spirit Shredder | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Extra Spirit, Mystic Burst, Extra Health, Quicksilver Reload, Extra Stamina | Mua từ trái sang phải. |
+| Giữa trận: sát thương chiêu | Improved Spirit, Tankbuster, Swift Striker, Spirit Shredder | Nguồn sát thương chính của lối. |
+| Giữa trận: hồi chiêu & tầm chiêu | Mystic Expansion, Compress Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: trâu & hồi máu | Grit, Stamina Mastery | Đủ trâu để vào giao tranh. |
 | Cuối trận | Superior Cooldown, Boundless Spirit, Greater Expansion, Spirit Rend, Spirit Burn, Transcendent Cooldown | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Crippling Headshot, Toxic Bullets | Khi địch hồi máu nhiều. |
 | Kháng phép | Indomitable, Spellbreaker, Spirit Shielding | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -1548,9 +1578,9 @@ Max Dù Khai Huyền Kết Liễu trước. Dồn sát thương bằng chiêu, l
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Spirit, Mystic Burst, Improved Spirit, Mystic Expansion, Quicksilver Reload, Extra Stamina | Mua từ trái sang phải. |
-| Giữa trận: sát thương chiêu | Spirit Shredder, Tankbuster, Spirit Rend | Nguồn sát thương chính của lối. |
-| Giữa trận: trâu & hồi máu | Stamina Mastery, Dispel Magic | Đủ trâu để vào giao tranh. |
+| Đi lane (0–8′) | Extra Spirit, Mystic Burst, Improved Spirit, Mystic Expansion, Quicksilver Reload | Mua từ trái sang phải. |
+| Giữa trận: sát thương chiêu | Spirit Shredder, Tankbuster, Dispel Magic, Spirit Rend | Nguồn sát thương chính của lối. |
+| Giữa trận: cơ động | Extra Stamina, Stamina Mastery | Chạy map, đuổi và thoát. |
 | Cuối trận | Boundless Spirit, Compress Cooldown, Greater Expansion, Spirit Burn, Superior Cooldown, Transcendent Cooldown | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Crippling Headshot, Toxic Bullets | Khi địch hồi máu nhiều. |
 | Kháng phép | Indomitable, Spellbreaker, Spirit Shielding | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -1571,9 +1601,10 @@ Max Dù Khai Huyền Kết Liễu trước. Dồn sát thương bằng chiêu, l
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Spirit, Mystic Burst, Quicksilver Reload, Mystic Expansion, Improved Spirit, Extra Health, Grit, Extra Stamina, Rapid Rounds | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
-| Giữa trận: sát thương chiêu | Tankbuster, Swift Striker | Nguồn sát thương chính của lối. |
-| Giữa trận: trâu & hồi máu | Dispel Magic, Spirit Shielding, Reactive Barrier, Stamina Mastery | Đủ trâu để vào giao tranh. |
+| Đi lane (0–8′) | Extra Spirit, Mystic Burst, Quicksilver Reload, Mystic Expansion, Improved Spirit | Mua từ trái sang phải. |
+| Giữa trận: sát thương chiêu | Rapid Rounds, Tankbuster, Swift Striker | Nguồn sát thương chính của lối. |
+| Giữa trận: trâu & hồi máu | Extra Health, Grit, Dispel Magic, Spirit Shielding, Reactive Barrier | Đủ trâu để vào giao tranh. |
+| Giữa trận: cơ động | Extra Stamina, Stamina Mastery | Chạy map, đuổi và thoát. |
 | Cuối trận | Toxic Bullets, Spirit Shredder, Boundless Spirit, Spirit Rend, Spirit Burn, Greater Expansion | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Crippling Headshot | Khi địch hồi máu nhiều. |
 | Kháng phép | Indomitable, Spellbreaker, Counterspell | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -1599,8 +1630,9 @@ Max Dấu Ấn Thần Đèn trước. Đứng tầm an toàn xả đạn liên t
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Mystic Regeneration, Opening Rounds, Quicksilver Reload | Mua từ trái sang phải. |
-| Giữa trận: sát thương súng | Healbane, Suppressor, Recharging Rush, Extended Magazine, Mystic Vulnerability, Titanic Magazine, Toxic Bullets, Compress Cooldown | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Mystic Regeneration, Opening Rounds | Mua từ trái sang phải. |
+| Giữa trận: sát thương súng | Healbane, Suppressor, Recharging Rush, Extended Magazine, Mystic Vulnerability, Titanic Magazine, Toxic Bullets | Nguồn sát thương chính của lối. |
+| Giữa trận: hồi chiêu & tầm chiêu | Quicksilver Reload, Compress Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Cuối trận | Ricochet, Radiant Regeneration, Escalating Exposure, Superior Cooldown, Inhibitor, Mercurial Magnum | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Crippling Headshot, Spirit Burn | Khi địch hồi máu nhiều. |
 | Kháng phép | Indomitable, Spirit Resilience, Counterspell | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -1623,9 +1655,9 @@ Max Dấu Ấn Thần Đèn trước. Vừa bắn vừa dùng chiêu, đồ chia
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Mystic Regeneration, Compress Cooldown, Suppressor | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Mystic Regeneration, Compress Cooldown | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Farm rừng | Monster Rounds | Đẩy lane xong thì vào rừng farm. |
-| Giữa trận: sát thương | Extended Magazine, Mystic Vulnerability, Titanic Magazine, Toxic Bullets | Nguồn sát thương chính của lối. |
+| Giữa trận: sát thương | Suppressor, Extended Magazine, Mystic Vulnerability, Titanic Magazine, Toxic Bullets | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Healbane, Dispel Magic | Đủ trâu để vào giao tranh. |
 | Cuối trận | Ricochet, Spirit Shredder, Superior Cooldown, Escalating Exposure, Spirit Rend, Transcendent Cooldown | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Crippling Headshot, Inhibitor, Spirit Burn | Khi địch hồi máu nhiều. |
@@ -1649,9 +1681,10 @@ Max Dấu Ấn Thần Đèn trước. Dồn sát thương bằng chiêu, lên đ
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Mystic Regeneration, Suppressor, Healbane | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Mystic Regeneration, Suppressor | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Farm rừng | Monster Rounds | Đẩy lane xong thì vào rừng farm. |
-| Giữa trận: sát thương chiêu | Compress Cooldown, Mystic Vulnerability, Mystic Shot, Extended Magazine, Toxic Bullets, Titanic Magazine, Dispel Magic | Nguồn sát thương chính của lối. |
+| Giữa trận: sát thương chiêu | Compress Cooldown, Mystic Vulnerability, Mystic Shot, Extended Magazine, Toxic Bullets, Titanic Magazine | Nguồn sát thương chính của lối. |
+| Giữa trận: trâu & hồi máu | Healbane, Dispel Magic | Đủ trâu để vào giao tranh. |
 | Cuối trận: đồ chủ lực | Escalating Exposure, Superior Cooldown, Ricochet, Transcendent Cooldown | Đủ tiền thì mua theo thứ tự. |
 | Cuối trận: sống sót | Spirit Resilience, Inhibitor | Trận kéo dài thì lên để không bị bắt chết. |
 | Chống hồi máu | Crippling Headshot, Spirit Burn | Khi địch hồi máu nhiều. |
@@ -1675,7 +1708,7 @@ Max Dấu Ấn Thần Đèn trước. Vừa bắn vừa dùng chiêu, đồ chia
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Mystic Regeneration | Mua từ trái sang phải. |
+| Đi lane (0–8′) | Mystic Regeneration | Mua từ trái sang phải. |
 | Farm rừng | Monster Rounds | Đẩy lane xong thì vào rừng farm. |
 | Giữa trận: sát thương | Healbane, Suppressor, Extended Magazine, Mystic Vulnerability, Compress Cooldown, Improved Spirit, Titanic Magazine, Recharging Rush, Toxic Bullets | Nguồn sát thương chính của lối. |
 | Cuối trận | Ricochet, Superior Cooldown, Escalating Exposure, Transcendent Cooldown, Boundless Spirit, Inhibitor | Đủ tiền thì mua theo thứ tự. |
@@ -1704,9 +1737,10 @@ Max Độn Thổ trước. Đứng tầm an toàn xả đạn liên tục, đồ
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Mystic Expansion, Mystic Burst, Quicksilver Reload, Sprint Boots, Trophy Collector, Cold Front | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
-| Giữa trận: sát thương súng | Torment Pulse, Compress Cooldown | Nguồn sát thương chính của lối. |
-| Giữa trận: trâu & hồi máu | Healbane, Extra Health, Fortitude, Warp Stone | Đủ trâu để vào giao tranh. |
+| Đi lane (0–8′) | Mystic Expansion, Mystic Burst, Quicksilver Reload, Sprint Boots | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Giữa trận: sát thương súng | Cold Front, Torment Pulse, Compress Cooldown | Nguồn sát thương chính của lối. |
+| Giữa trận: trâu & hồi máu | Healbane, Extra Health, Fortitude | Đủ trâu để vào giao tranh. |
+| Giữa trận: cơ động | Trophy Collector, Warp Stone | Chạy map, đuổi và thoát. |
 | Cuối trận | Superior Cooldown, Spirit Resilience, Tankbuster, Greater Expansion, Scourge, Transcendent Cooldown | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Spirit Burn | Khi địch hồi máu nhiều. |
 | Kháng phép | Witchmail, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -1729,9 +1763,9 @@ Max Độn Thổ trước. Dồn sát thương bằng chiêu, lên đồ giảm 
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Mystic Burst, Quicksilver Reload, Trophy Collector, Mystic Expansion, Extra Spirit | Mua từ trái sang phải. |
-| Giữa trận: sát thương chiêu | Cold Front, Torment Pulse, Improved Spirit | Nguồn sát thương chính của lối. |
-| Giữa trận: hồi chiêu & tầm chiêu | Compress Cooldown, Duration Extender | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Đi lane (0–8′) | Mystic Burst, Quicksilver Reload, Trophy Collector | Mua từ trái sang phải. |
+| Giữa trận: sát thương chiêu | Extra Spirit, Cold Front, Torment Pulse, Improved Spirit | Nguồn sát thương chính của lối. |
+| Giữa trận: hồi chiêu & tầm chiêu | Mystic Expansion, Compress Cooldown, Duration Extender | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: trâu & hồi máu | Healbane, Warp Stone | Đủ trâu để vào giao tranh. |
 | Cuối trận | Superior Cooldown, Superior Duration, Tankbuster, Spirit Resilience, Arctic Blast, Transcendent Cooldown | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Spirit Burn | Khi địch hồi máu nhiều. |
@@ -1754,8 +1788,8 @@ Max Độn Thổ trước. Dồn sát thương bằng chiêu, lên đồ giảm 
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Mystic Burst, Quicksilver Reload, Mystic Expansion, Sprint Boots, Mystic Regeneration | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
-| Giữa trận: sát thương chiêu | Cold Front, Torment Pulse, Improved Spirit | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Mystic Burst, Quicksilver Reload, Mystic Expansion, Sprint Boots | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Giữa trận: sát thương chiêu | Cold Front, Mystic Regeneration, Torment Pulse, Improved Spirit | Nguồn sát thương chính của lối. |
 | Giữa trận: hồi chiêu & tầm chiêu | Compress Cooldown, Duration Extender | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: trâu & hồi máu | Trophy Collector, Healbane, Extra Health, Fortitude | Đủ trâu để vào giao tranh. |
 | Cuối trận | Superior Cooldown, Tankbuster, Superior Duration, Arctic Blast, Transcendent Cooldown, Boundless Spirit | Đủ tiền thì mua theo thứ tự. |
@@ -1780,7 +1814,7 @@ Max Độn Thổ trước. Lên máu và kháng thật dày, lao vào trước g
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Mystic Burst, Quicksilver Reload, Sprint Boots | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Mystic Burst, Quicksilver Reload, Sprint Boots | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Giữa trận: sát thương | Cold Front, Healbane, Torment Pulse, Compress Cooldown | Nguồn sát thương chính của lối. |
 | Giữa trận: cơ động | Enduring Speed, Warp Stone | Chạy map, đuổi và thoát. |
 | Cuối trận | Spirit Resilience, Duration Extender, Superior Duration, Superior Cooldown, Tankbuster, Arctic Blast | Đủ tiền thì mua theo thứ tự. |
@@ -1809,8 +1843,9 @@ Max Mũi Tiêm Hồi Phục trước. Đứng sau đồng đội, hồi máu, t�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extended Magazine, Mystic Expansion, Titanic Magazine, Restorative Shot, Extra Stamina, Kinetic Dash, Extra Spirit, Extra Charge | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
-| Giữa trận: hồi chiêu & tầm chiêu | Healing Booster, Arcane Surge, Quicksilver Reload | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Đi lane (0–8′) | Extended Magazine, Mystic Expansion, Titanic Magazine, Restorative Shot, Extra Stamina, Kinetic Dash | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Giữa trận: sức mạnh chiêu | Healing Booster, Extra Spirit | Nguồn sát thương chính của lối. |
+| Giữa trận: hồi chiêu & tầm chiêu | Arcane Surge, Quicksilver Reload, Extra Charge | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Cuối trận | Stamina Mastery, Improved Spirit, Healing Tempo, Superior Duration, Ricochet, Boundless Spirit | Đủ tiền thì mua theo thứ tự. |
 | Thay thế mạnh | Spirit Burn | Thay thế tốt khi cuối trận. |
 | Chống hồi máu | Healbane, Toxic Bullets | Khi địch hồi máu nhiều. |
@@ -1834,9 +1869,9 @@ Max Phác Đồ Rút Máu trước. Đứng tầm an toàn xả đạn liên t�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Restorative Shot, Titanic Magazine, Extra Stamina, Kinetic Dash, Mystic Expansion | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Restorative Shot, Titanic Magazine, Extra Stamina, Kinetic Dash | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Giữa trận: sát thương súng | Healing Booster, Toxic Bullets, Improved Spirit | Nguồn sát thương chính của lối. |
-| Giữa trận: hồi chiêu & tầm chiêu | Arcane Surge, Duration Extender, Compress Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: hồi chiêu & tầm chiêu | Mystic Expansion, Arcane Surge, Duration Extender, Compress Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Cuối trận | Superior Duration, Greater Expansion, Superior Cooldown, Ricochet, Healing Tempo, Boundless Spirit | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Spirit Burn, Healbane | Khi địch hồi máu nhiều. |
 | Kháng phép | Indomitable, Spirit Shielding, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -1859,7 +1894,7 @@ Max Phác Đồ Rút Máu trước. Vừa bắn vừa dùng chiêu, đồ chia �
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Regen, Extended Magazine, Restorative Shot, Extra Spirit | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Extra Regen, Extended Magazine, Restorative Shot, Extra Spirit | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Giữa trận: sát thương | Titanic Magazine, Mystic Vulnerability, Toxic Bullets, Rapid Rounds | Nguồn sát thương chính của lối. |
 | Giữa trận: hồi chiêu & tầm chiêu | Quicksilver Reload, Duration Extender | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: trâu & hồi máu | Extra Stamina, Spirit Shielding | Đủ trâu để vào giao tranh. |
@@ -1886,10 +1921,10 @@ Max Mũi Tiêm Hồi Phục trước. Đứng sau đồng đội, hồi máu, t�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extended Magazine, Sprint Boots, Extra Spirit, Titanic Magazine, Trophy Collector, Extra Stamina, Rapid Rounds, Mystic Expansion | Mua từ trái sang phải. |
-| Giữa trận: sức mạnh chiêu | Swift Striker, Improved Spirit | Nguồn sát thương chính của lối. |
-| Giữa trận: hồi chiêu & tầm chiêu | Arcane Surge, Compress Cooldown, Duration Extender | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
-| Giữa trận: trâu & hồi máu | Kinetic Dash, Healing Booster | Đủ trâu để vào giao tranh. |
+| Đi lane (0–8′) | Extended Magazine, Sprint Boots, Extra Spirit, Titanic Magazine, Trophy Collector | Mua từ trái sang phải. |
+| Giữa trận: sức mạnh chiêu | Rapid Rounds, Swift Striker, Healing Booster, Improved Spirit | Nguồn sát thương chính của lối. |
+| Giữa trận: hồi chiêu & tầm chiêu | Arcane Surge, Compress Cooldown, Duration Extender, Mystic Expansion | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: cơ động | Extra Stamina, Kinetic Dash | Chạy map, đuổi và thoát. |
 | Cuối trận | Superior Cooldown, Superior Duration, Healing Tempo, Ricochet, Transcendent Cooldown, Boundless Spirit | Đủ tiền thì mua theo thứ tự. |
 | Thay thế mạnh | Spirit Burn | Thay thế tốt khi cuối trận. |
 | Chống hồi máu | Healbane, Toxic Bullets | Khi địch hồi máu nhiều. |
@@ -1912,9 +1947,9 @@ Max Nỗi Kinh Hoàng Rình Rập trước. Dồn sát thương bằng chiêu, l
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extended Magazine, Extra Charge, Extra Regen, Titanic Magazine, Arcane Surge | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Extended Magazine, Extra Charge, Extra Regen, Titanic Magazine, Extra Stamina | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Giữa trận: sát thương chiêu | Rapid Rounds, Swift Striker, Extra Spirit, Improved Spirit | Nguồn sát thương chính của lối. |
-| Giữa trận: hồi chiêu & tầm chiêu | Quicksilver Reload, Mystic Expansion, Duration Extender, Compress Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: hồi chiêu & tầm chiêu | Arcane Surge, Quicksilver Reload, Mystic Expansion, Duration Extender, Compress Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: trâu & hồi máu | Healbane, Healing Booster, Enchanter's Emblem | Đủ trâu để vào giao tranh. |
 | Cuối trận: đồ chủ lực | Superior Duration, Superior Cooldown, Greater Expansion, Boundless Spirit | Đủ tiền thì mua theo thứ tự. |
 | Cuối trận: sống sót | Spirit Resilience, Healing Tempo | Trận kéo dài thì lên để không bị bắt chết. |
@@ -1944,9 +1979,9 @@ Max Súng Tỉa Động Năng trước. Vừa bắn vừa dùng chiêu, đồ ch
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | High-Velocity Rounds, Mystic Shot, Mystic Burst, Long Range, Extra Health, Extra Stamina | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | High-Velocity Rounds, Mystic Shot, Mystic Burst, Long Range | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Giữa trận: sát thương | Sharpshooter, Tankbuster, Compress Cooldown, Express Shot | Nguồn sát thương chính của lối. |
-| Giữa trận: trâu & hồi máu | Battle Vest, Fortitude | Đủ trâu để vào giao tranh. |
+| Giữa trận: trâu & hồi máu | Battle Vest, Extra Health, Fortitude, Extra Stamina | Đủ trâu để vào giao tranh. |
 | Cuối trận | Hollow Point, Stamina Mastery, Mystic Reverb, Superior Cooldown, Glass Cannon, Spirit Burn | Đủ tiền thì mua theo thứ tự. |
 | Thay thế mạnh | Superior Duration | Thay thế tốt khi cuối trận. |
 | Chống hồi máu | Crippling Headshot | Khi địch hồi máu nhiều. |
@@ -1969,8 +2004,9 @@ Max Súng Tỉa Động Năng trước. Vừa bắn vừa dùng chiêu, đồ ch
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Restorative Shot, High-Velocity Rounds, Long Range, Opening Rounds, Headshot Booster, Mystic Burst, Extra Stamina | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
-| Giữa trận: sát thương | Battle Vest, Sharpshooter, Mystic Shot, Express Shot, Tankbuster, Compress Cooldown | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Restorative Shot, High-Velocity Rounds, Long Range, Opening Rounds | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Giữa trận: sát thương | Headshot Booster, Mystic Burst, Sharpshooter, Mystic Shot, Express Shot, Tankbuster, Compress Cooldown | Nguồn sát thương chính của lối. |
+| Giữa trận: trâu & hồi máu | Battle Vest, Extra Stamina | Đủ trâu để vào giao tranh. |
 | Cuối trận | Hollow Point, Superior Cooldown, Headhunter, Stamina Mastery, Mystic Reverb, Spirit Burn | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Crippling Headshot | Khi địch hồi máu nhiều. |
 | Kháng phép | Indomitable, Spellbreaker, Counterspell | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -1992,8 +2028,8 @@ Max Súng Tỉa Động Năng trước. Vừa bắn vừa dùng chiêu, đồ ch
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Restorative Shot, High-Velocity Rounds, Battle Vest, Opening Rounds, Long Range | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
-| Giữa trận: sát thương | Sharpshooter, Express Shot, Mystic Burst, Hollow Point, Compress Cooldown | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Restorative Shot, High-Velocity Rounds, Battle Vest, Opening Rounds | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Giữa trận: sát thương | Long Range, Sharpshooter, Express Shot, Mystic Burst, Hollow Point, Compress Cooldown | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Extra Health, Fortitude | Đủ trâu để vào giao tranh. |
 | Cuối trận | Tankbuster, Superior Cooldown, Mystic Reverb, Spirit Burn, Transcendent Cooldown | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Crippling Headshot | Khi địch hồi máu nhiều. |
@@ -2016,10 +2052,10 @@ Max Lựu Đạn Xung trước. Đứng sau đồng đội, hồi máu, tạo kh
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Restorative Shot, Headshot Booster, High-Velocity Rounds, Long Range, Sharpshooter, Mystic Burst | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
-| Giữa trận: sức mạnh chiêu | Headhunter, Battle Vest, Hollow Point, Express Shot | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Restorative Shot, Headshot Booster, High-Velocity Rounds, Long Range | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Giữa trận: sức mạnh chiêu | Sharpshooter, Headhunter, Battle Vest, Hollow Point, Express Shot | Nguồn sát thương chính của lối. |
 | Giữa trận: cơ động | Extra Stamina, Stamina Mastery | Chạy map, đuổi và thoát. |
-| Cuối trận | Tankbuster, Compress Cooldown, Superior Cooldown, Spirit Burn, Crippling Headshot | Đủ tiền thì mua theo thứ tự. |
+| Cuối trận | Mystic Burst, Tankbuster, Compress Cooldown, Superior Cooldown, Spirit Burn, Crippling Headshot | Đủ tiền thì mua theo thứ tự. |
 | Kháng phép | Indomitable, Spellbreaker, Counterspell | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Giải khống chế | Debuff Reducer, Dispel Magic, Reactive Barrier | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
 | Tuỳ chọn của tác giả | Sprint Boots, Opening Rounds, Slowing Hex, Healbane, Weakening Headshot, Shadow Weave, Spirit Resilience, Transcendent Cooldown | Món tác giả để sẵn, đổi theo trận. |
@@ -2043,10 +2079,10 @@ Max Áo Choàng Bay trước. Dồn sát thương bằng chiêu, lên đồ gi�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Regen, Mystic Burst, Battle Vest, Mystic Expansion | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Extra Regen, Mystic Burst, Battle Vest | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Farm rừng | Monster Rounds, Cultist Sacrifice | Đẩy lane xong thì vào rừng farm. |
 | Giữa trận: sát thương chiêu | Rapid Rounds, Swift Striker, Cold Front, Warp Stone, Tankbuster | Nguồn sát thương chính của lối. |
-| Giữa trận: hồi chiêu & tầm chiêu | Compress Cooldown, Superior Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: hồi chiêu & tầm chiêu | Compress Cooldown, Mystic Expansion, Superior Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Cuối trận | Majestic Leap, Duration Extender, Superior Duration, Spirit Burn, Greater Expansion, Transcendent Cooldown | Đủ tiền thì mua theo thứ tự. |
 | Kháng phép | Indomitable, Spellbreaker, Counterspell | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Dispel Magic | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
@@ -2067,10 +2103,10 @@ Max Áo Choàng Bay trước. Dồn sát thương bằng chiêu, lên đồ gi�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Mystic Burst, Extra Regen, Cold Front, Swift Striker, Mystic Expansion | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Mystic Burst, Extra Regen, Rapid Rounds, Cold Front | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Farm rừng | Monster Rounds, Cultist Sacrifice | Đẩy lane xong thì vào rừng farm. |
-| Giữa trận: sát thương chiêu | Enchanter's Emblem, Tankbuster | Nguồn sát thương chính của lối. |
-| Giữa trận: hồi chiêu & tầm chiêu | Compress Cooldown, Duration Extender | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: sát thương chiêu | Swift Striker, Enchanter's Emblem, Tankbuster | Nguồn sát thương chính của lối. |
+| Giữa trận: hồi chiêu & tầm chiêu | Mystic Expansion, Compress Cooldown, Duration Extender | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Cuối trận | Superior Cooldown, Warp Stone, Superior Duration, Greater Expansion, Spirit Burn, Transcendent Cooldown | Đủ tiền thì mua theo thứ tự. |
 | Thay thế mạnh | Spiritual Overflow | Thay thế tốt khi cuối trận. |
 | Kháng phép | Indomitable, Spellbreaker, Counterspell | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -2092,10 +2128,10 @@ Max Mưa Đạn trước. Dồn sát thương bằng chiêu, lên đồ giảm h
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Mystic Burst, Restorative Shot, Extra Regen, Extra Spirit, Cold Front, Mystic Expansion | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Mystic Burst, Restorative Shot, Extra Regen, Extra Spirit, Cold Front | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Farm rừng | Monster Rounds, Cultist Sacrifice | Đẩy lane xong thì vào rừng farm. |
 | Giữa trận: sát thương chiêu | Rapid Rounds, Mystic Vulnerability, Swift Striker, Tankbuster, Improved Spirit | Nguồn sát thương chính của lối. |
-| Giữa trận: hồi chiêu & tầm chiêu | Compress Cooldown, Duration Extender, Superior Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: hồi chiêu & tầm chiêu | Compress Cooldown, Mystic Expansion, Duration Extender, Superior Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: trâu & hồi máu | Enchanter's Emblem, Majestic Leap | Đủ trâu để vào giao tranh. |
 | Cuối trận | Superior Duration, Dispel Magic, Greater Expansion, Spirit Burn, Transcendent Cooldown, Boundless Spirit | Đủ tiền thì mua theo thứ tự. |
 | Thay thế mạnh | Spiritual Overflow | Thay thế tốt khi cuối trận. |
@@ -2118,10 +2154,10 @@ Max Áo Choàng Bay trước. Dồn sát thương bằng chiêu, lên đồ gi�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Regen, Restorative Shot, Close Quarters, Mystic Burst, Battle Vest, Rapid Rounds, Mystic Expansion | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Extra Regen, Restorative Shot, Close Quarters, Mystic Burst, Battle Vest | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Farm rừng | Monster Rounds, Cultist Sacrifice | Đẩy lane xong thì vào rừng farm. |
-| Giữa trận: sát thương chiêu | Swift Striker, Warp Stone, Tankbuster | Nguồn sát thương chính của lối. |
-| Giữa trận: hồi chiêu & tầm chiêu | Duration Extender, Compress Cooldown, Superior Duration | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: sát thương chiêu | Rapid Rounds, Swift Striker, Warp Stone, Tankbuster | Nguồn sát thương chính của lối. |
+| Giữa trận: hồi chiêu & tầm chiêu | Duration Extender, Compress Cooldown, Superior Duration, Mystic Expansion | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Cuối trận: đồ chủ lực | Superior Cooldown, Spirit Burn, Greater Expansion, Transcendent Cooldown | Đủ tiền thì mua theo thứ tự. |
 | Cuối trận: sống sót | Majestic Leap, Cheat Death | Trận kéo dài thì lên để không bị bắt chết. |
 | Kháng phép | Indomitable, Spellbreaker, Counterspell | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -2143,10 +2179,11 @@ Max Áo Choàng Bay trước. Vừa bắn vừa dùng chiêu, đồ chia đều 
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Regen, Restorative Shot, Mystic Burst, Close Quarters, Battle Vest, Extra Stamina, Mystic Expansion | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Extra Regen, Restorative Shot, Mystic Burst, Close Quarters, Battle Vest | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Farm rừng | Monster Rounds, Cultist Sacrifice | Đẩy lane xong thì vào rừng farm. |
-| Giữa trận: sát thương | Rapid Rounds, Swift Striker, Tankbuster, Warp Stone | Nguồn sát thương chính của lối. |
-| Giữa trận: hồi chiêu & tầm chiêu | Duration Extender, Superior Duration | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: sát thương | Rapid Rounds, Swift Striker, Tankbuster | Nguồn sát thương chính của lối. |
+| Giữa trận: hồi chiêu & tầm chiêu | Duration Extender, Mystic Expansion, Superior Duration | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: cơ động | Extra Stamina, Warp Stone | Chạy map, đuổi và thoát. |
 | Cuối trận | Compress Cooldown, Majestic Leap, Superior Cooldown, Spirit Burn, Greater Expansion, Transcendent Cooldown | Đủ tiền thì mua theo thứ tự. |
 | Thay thế mạnh | Cheat Death, Spiritual Overflow | Thay thế tốt khi cuối trận. |
 | Kháng phép | Indomitable, Spellbreaker, Counterspell | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -2172,9 +2209,9 @@ Max Giáp Chuột Hoàng Gia trước. Đứng tầm an toàn xả đạn liên 
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | High-Velocity Rounds, Extra Health, Extra Regen, Opening Rounds, Extended Magazine, Swift Striker | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | High-Velocity Rounds, Extra Health, Extra Regen, Opening Rounds, Rapid Rounds | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Farm rừng | Monster Rounds | Đẩy lane xong thì vào rừng farm. |
-| Giữa trận: sát thương súng | Titanic Magazine, Mystic Expansion, Ballistic Enchantment | Nguồn sát thương chính của lối. |
+| Giữa trận: sát thương súng | Extended Magazine, Swift Striker, Titanic Magazine, Mystic Expansion, Ballistic Enchantment | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Battle Vest, Fortitude | Đủ trâu để vào giao tranh. |
 | Giữa trận: cơ động | Sprint Boots, Fleetfoot, Enduring Speed | Chạy map, đuổi và thoát. |
 | Cuối trận: đồ chủ lực | Berserker, Spellslinger | Đủ tiền thì mua theo thứ tự. |
@@ -2199,7 +2236,7 @@ Max Lựu Đạn Phế Liệu trước. Lên máu và kháng thật dày, lao v�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | High-Velocity Rounds, Extra Health, Opening Rounds, Sprint Boots, Extra Regen, Extended Magazine | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | High-Velocity Rounds, Extra Health, Opening Rounds, Sprint Boots, Extra Regen, Extended Magazine | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Farm rừng | Monster Rounds, Cultist Sacrifice | Đẩy lane xong thì vào rừng farm. |
 | Giữa trận: sát thương | Mystic Expansion, Ballistic Enchantment | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Bullet Lifesteal, Fortitude, Enduring Speed | Đủ trâu để vào giao tranh. |
@@ -2227,7 +2264,7 @@ Max Bầy Chuột trước. Lên máu và kháng thật dày, lao vào trước 
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | High-Velocity Rounds, Opening Rounds, Extra Health, Sprint Boots | Mua từ trái sang phải. |
+| Đi lane (0–8′) | High-Velocity Rounds, Opening Rounds, Extra Health, Sprint Boots | Mua từ trái sang phải. |
 | Farm rừng | Monster Rounds | Đẩy lane xong thì vào rừng farm. |
 | Giữa trận: hồi chiêu & tầm chiêu | Compress Cooldown, Berserker, Superior Cooldown, Duration Extender | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: trâu & hồi máu | Enduring Speed, Fortitude | Đủ trâu để vào giao tranh. |
@@ -2253,11 +2290,11 @@ Max Giáp Chuột Hoàng Gia trước. Đứng tầm an toàn xả đạn liên 
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | High-Velocity Rounds, Opening Rounds, Extra Health, Sprint Boots | Mua từ trái sang phải. |
+| Đi lane (0–8′) | High-Velocity Rounds, Opening Rounds, Extra Health | Mua từ trái sang phải. |
 | Farm rừng | Monster Rounds, Cultist Sacrifice | Đẩy lane xong thì vào rừng farm. |
 | Giữa trận: sát thương súng | Fortitude, Ballistic Enchantment | Nguồn sát thương chính của lối. |
 | Giữa trận: hồi chiêu & tầm chiêu | Mystic Expansion, Compress Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
-| Giữa trận: cơ động | Enduring Speed, Fleetfoot | Chạy map, đuổi và thoát. |
+| Giữa trận: cơ động | Sprint Boots, Enduring Speed, Fleetfoot | Chạy map, đuổi và thoát. |
 | Cuối trận: đồ chủ lực | Superior Cooldown, Berserker | Đủ tiền thì mua theo thứ tự. |
 | Cuối trận: sống sót | Spirit Resilience, Colossus, Plated Armor, Siphon Bullets | Trận kéo dài thì lên để không bị bắt chết. |
 | Thay thế mạnh | Spellslinger | Thay thế tốt khi cuối trận. |
@@ -2281,9 +2318,9 @@ Max Bầy Chuột trước. Đứng tầm an toàn xả đạn liên tục, đ�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Opening Rounds, Extra Health, Sprint Boots, Extended Magazine | Mua từ trái sang phải. |
+| Đi lane (0–8′) | Opening Rounds, Extra Health, Sprint Boots | Mua từ trái sang phải. |
 | Farm rừng | Monster Rounds | Đẩy lane xong thì vào rừng farm. |
-| Giữa trận: sát thương súng | Rapid Rounds, Swift Striker, Fortitude, Escalating Resilience, Compress Cooldown | Nguồn sát thương chính của lối. |
+| Giữa trận: sát thương súng | Extended Magazine, Rapid Rounds, Swift Striker, Fortitude, Escalating Resilience, Compress Cooldown | Nguồn sát thương chính của lối. |
 | Giữa trận: cơ động | Enduring Speed, Fleetfoot | Chạy map, đuổi và thoát. |
 | Cuối trận: đồ chủ lực | Berserker, Superior Cooldown, Transcendent Cooldown | Đủ tiền thì mua theo thứ tự. |
 | Cuối trận: sống sót | Spirit Resilience, Siphon Bullets, Juggernaut | Trận kéo dài thì lên để không bị bắt chết. |
@@ -2308,10 +2345,11 @@ Max Bầy Chuột trước. Dồn sát thương bằng chiêu, lên đồ giảm
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Rapid Rounds, Swift Striker, High-Velocity Rounds, Sprint Boots, Extra Health, Mystic Expansion | Mua từ trái sang phải. |
+| Đi lane (0–8′) | Rapid Rounds, Swift Striker, High-Velocity Rounds | Mua từ trái sang phải. |
 | Farm rừng | Monster Rounds, Cultist Sacrifice | Đẩy lane xong thì vào rừng farm. |
-| Giữa trận: sát thương chiêu | Opening Rounds, Extended Magazine, Fortitude, Titanic Magazine, Ballistic Enchantment | Nguồn sát thương chính của lối. |
-| Giữa trận: cơ động | Enduring Speed, Fleetfoot | Chạy map, đuổi và thoát. |
+| Giữa trận: sát thương chiêu | Opening Rounds, Mystic Expansion, Extended Magazine, Titanic Magazine, Ballistic Enchantment | Nguồn sát thương chính của lối. |
+| Giữa trận: trâu & hồi máu | Extra Health, Fortitude | Đủ trâu để vào giao tranh. |
+| Giữa trận: cơ động | Sprint Boots, Enduring Speed, Fleetfoot | Chạy map, đuổi và thoát. |
 | Cuối trận | Spirit Resilience, Berserker, Siphon Bullets, Juggernaut, Witchmail | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Crippling Headshot, Inhibitor | Khi địch hồi máu nhiều. |
 | Kháng phép | Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -2338,9 +2376,9 @@ Max Dao Găm Răng Cưa trước. Dồn sát thương bằng chiêu, lên đồ 
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Restorative Shot, Extra Regen, Extra Charge, Spirit Strike, Mystic Regeneration, Healbane | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
-| Giữa trận: sát thương chiêu | Cold Front, Decay, Radiant Regeneration, Mystic Vulnerability, Torment Pulse, Compress Cooldown | Nguồn sát thương chính của lối. |
-| Giữa trận: trâu & hồi máu | Enchanter's Emblem, Spirit Shielding, Spirit Lifesteal, Dispel Magic, Counterspell | Đủ trâu để vào giao tranh. |
+| Đi lane (0–8′) | Restorative Shot, Extra Regen, Extra Charge, Spirit Strike | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Giữa trận: sát thương chiêu | Mystic Regeneration, Cold Front, Decay, Radiant Regeneration, Mystic Vulnerability, Torment Pulse, Compress Cooldown | Nguồn sát thương chính của lối. |
+| Giữa trận: trâu & hồi máu | Healbane, Enchanter's Emblem, Spirit Shielding, Spirit Lifesteal, Dispel Magic, Counterspell | Đủ trâu để vào giao tranh. |
 | Cuối trận: đồ chủ lực | Rapid Recharge, Superior Cooldown, Escalating Exposure, Transcendent Cooldown | Đủ tiền thì mua theo thứ tự. |
 | Cuối trận: sống sót | Spirit Resilience, Witchmail | Trận kéo dài thì lên để không bị bắt chết. |
 | Chống hồi máu | Spirit Burn | Khi địch hồi máu nhiều. |
@@ -2364,8 +2402,8 @@ Max Dao Găm Răng Cưa trước. Đứng tầm an toàn xả đạn liên tục
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Restorative Shot, Close Quarters, Cold Front, Battle Vest, Bullet Resist Shredder | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
-| Giữa trận: sát thương súng | Decay, Hunter's Aura, High-Velocity Rounds, Express Shot | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Restorative Shot, Close Quarters, Cold Front, Battle Vest | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Giữa trận: sát thương súng | Bullet Resist Shredder, Decay, Hunter's Aura, High-Velocity Rounds, Express Shot | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Healbane, Dispel Magic | Đủ trâu để vào giao tranh. |
 | Cuối trận: đồ chủ lực | Berserker, Lucky Shot | Đủ tiền thì mua theo thứ tự. |
 | Cuối trận: sống sót | Spirit Resilience, Plated Armor | Trận kéo dài thì lên để không bị bắt chết. |
@@ -2391,7 +2429,7 @@ Max Dao Găm Răng Cưa trước. Dồn sát thương bằng chiêu, lên đồ 
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Restorative Shot, Extra Charge, Mystic Regeneration | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Restorative Shot, Extra Charge, Mystic Regeneration | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Giữa trận: sát thương chiêu | Mystic Vulnerability, Radiant Regeneration, Decay, Rapid Recharge, Torment Pulse | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Enchanter's Emblem, Healbane, Spirit Lifesteal, Healing Booster | Đủ trâu để vào giao tranh. |
 | Cuối trận: đồ chủ lực | Compress Cooldown, Escalating Exposure, Superior Cooldown, Transcendent Cooldown | Đủ tiền thì mua theo thứ tự. |
@@ -2417,8 +2455,8 @@ Max Dao Găm Răng Cưa trước. Dồn sát thương bằng chiêu, lên đồ 
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Restorative Shot, Close Quarters, Bullet Resist Shredder, Battle Vest, High-Velocity Rounds | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
-| Giữa trận: sát thương chiêu | Decay, Hunter's Aura, Express Shot | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Restorative Shot, Close Quarters, Bullet Resist Shredder, Battle Vest | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Giữa trận: sát thương chiêu | Decay, High-Velocity Rounds, Hunter's Aura, Express Shot | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Healbane, Dispel Magic | Đủ trâu để vào giao tranh. |
 | Cuối trận: đồ chủ lực | Berserker, Lucky Shot | Đủ tiền thì mua theo thứ tự. |
 | Cuối trận: sống sót | Spirit Resilience, Plated Armor | Trận kéo dài thì lên để không bị bắt chết. |
@@ -2443,7 +2481,7 @@ Max Dao Găm Răng Cưa trước. Đứng tầm an toàn xả đạn liên tục
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Restorative Shot, Extra Charge, Mystic Burst, Cold Front | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Restorative Shot, Extra Charge, Mystic Burst, Cold Front | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Farm rừng | Monster Rounds | Đẩy lane xong thì vào rừng farm. |
 | Giữa trận: sát thương súng | Mystic Vulnerability, Decay | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Healbane, Enchanter's Emblem, Spirit Lifesteal | Đủ trâu để vào giao tranh. |
@@ -2474,8 +2512,8 @@ Max Lời Nguyền Người Sói trước. Lên máu và kháng thật dày, lao
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Restorative Shot, Melee Lifesteal, Close Quarters, Stalker | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
-| Giữa trận: sát thương | Slowing Bullets, Battle Vest, Weighted Shots, Hunter's Aura, Point Blank | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Restorative Shot, Melee Lifesteal, Close Quarters | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Giữa trận: sát thương | Stalker, Slowing Bullets, Battle Vest, Weighted Shots, Hunter's Aura, Point Blank | Nguồn sát thương chính của lối. |
 | Cuối trận | Warp Stone, Berserker, Spirit Resilience, Debuff Reducer, Unstoppable, Spellbreaker | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Inhibitor, Healbane, Toxic Bullets | Khi địch hồi máu nhiều. |
 | Kháng phép | Witchmail, Spirit Shielding, Counterspell | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -2498,7 +2536,7 @@ Max Lời Nguyền Người Sói trước. Đứng tầm an toàn xả đạn li
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Restorative Shot, Melee Lifesteal, Close Quarters, Stalker | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Restorative Shot, Melee Lifesteal, Close Quarters, Stalker | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Giữa trận: sát thương súng | Slowing Hex, Slowing Bullets, Lifestrike, Point Blank, Hunter's Aura, Weighted Shots, Duration Extender | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Battle Vest, Healbane | Đủ trâu để vào giao tranh. |
 | Cuối trận: đồ chủ lực | Berserker, Superior Duration, Frenzy | Đủ tiền thì mua theo thứ tự. |
@@ -2524,7 +2562,7 @@ Max Lời Nguyền Người Sói trước. Vừa bắn vừa dùng chiêu, đồ
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Restorative Shot, Melee Lifesteal, Stalker, Close Quarters | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Restorative Shot, Melee Lifesteal, Stalker, Close Quarters | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Giữa trận: sát thương | Point Blank, Slowing Hex, Lifestrike, Healbane, Hunter's Aura, Duration Extender | Nguồn sát thương chính của lối. |
 | Cuối trận: đồ chủ lực | Superior Duration, Berserker, Frenzy | Đủ tiền thì mua theo thứ tự. |
 | Cuối trận: sống sót | Spirit Resilience, Debuff Reducer, Unstoppable | Trận kéo dài thì lên để không bị bắt chết. |
@@ -2549,7 +2587,7 @@ Max Lời Nguyền Người Sói trước. Đứng tầm an toàn xả đạn li
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Restorative Shot, Close Quarters, Stalker | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Restorative Shot, Close Quarters, Stalker | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Giữa trận: sát thương súng | Healbane, Hunter's Aura, Duration Extender | Nguồn sát thương chính của lối. |
 | Cuối trận | Superior Duration, Spirit Resilience, Berserker, Frenzy | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Inhibitor, Toxic Bullets | Khi địch hồi máu nhiều. |
@@ -2573,7 +2611,7 @@ Max Lời Nguyền Người Sói trước. Dồn sát thương bằng chiêu, l�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Grit, Close Quarters, Stalker | Mua từ trái sang phải. |
+| Đi lane (0–8′) | Grit, Close Quarters, Stalker | Mua từ trái sang phải. |
 | Giữa trận: sát thương chiêu | Cold Front, Spirit Strike, Bullet Resist Shredder, Spirit Snatch, Point Blank | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Spirit Shielding, Enchanter's Emblem, Battle Vest, Healbane | Đủ trâu để vào giao tranh. |
 | Giữa trận: cơ động | Sprint Boots, Enduring Speed | Chạy map, đuổi và thoát. |
@@ -2600,9 +2638,9 @@ Max Cú Đá Bốt trước. Đứng tầm an toàn xả đạn liên tục, đ�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Restorative Shot, Melee Lifesteal, Close Quarters, Stalker, Extra Stamina | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Restorative Shot, Melee Lifesteal, Close Quarters, Stalker | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Giữa trận: sát thương súng | Battle Vest, Lifestrike, Slowing Bullets, Point Blank, Weighted Shots | Nguồn sát thương chính của lối. |
-| Giữa trận: cơ động | Sprint Boots, Enduring Speed, Stamina Mastery | Chạy map, đuổi và thoát. |
+| Giữa trận: cơ động | Extra Stamina, Sprint Boots, Enduring Speed, Stamina Mastery | Chạy map, đuổi và thoát. |
 | Cuối trận: đồ chủ lực | Hunter's Aura, Berserker, Frenzy | Đủ tiền thì mua theo thứ tự. |
 | Cuối trận: sống sót | Debuff Reducer, Spirit Resilience, Unstoppable | Trận kéo dài thì lên để không bị bắt chết. |
 | Chống hồi máu | Inhibitor, Healbane, Toxic Bullets | Khi địch hồi máu nhiều. |
@@ -2629,8 +2667,9 @@ Max Tia Phép Định Hướng trước. Dồn sát thương bằng chiêu, lên
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Spirit, Extra Charge, Extra Regen, Improved Spirit, Mystic Expansion | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
-| Giữa trận: trâu & hồi máu | Rapid Recharge, Extra Health, Enchanter's Emblem, Fortitude | Đủ trâu để vào giao tranh. |
+| Đi lane (0–8′) | Extra Spirit, Extra Charge, Extra Regen, Improved Spirit | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Giữa trận: hồi chiêu & tầm chiêu | Rapid Recharge, Mystic Expansion | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: trâu & hồi máu | Extra Health, Enchanter's Emblem, Fortitude | Đủ trâu để vào giao tranh. |
 | Cuối trận | Boundless Spirit, Duration Extender, Greater Expansion, Superior Duration, Superior Cooldown, Spirit Burn | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Healbane | Khi địch hồi máu nhiều. |
 | Kháng phép | Indomitable, Spellbreaker, Spirit Resilience | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -2652,9 +2691,9 @@ Max Tia Phép Định Hướng trước. Đứng tầm an toàn xả đạn liê
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Charge, Extra Spirit, Improved Spirit, Mystic Expansion | Mua từ trái sang phải. |
+| Đi lane (0–8′) | Extra Charge, Extra Spirit, Improved Spirit | Mua từ trái sang phải. |
 | Farm rừng | Monster Rounds | Đẩy lane xong thì vào rừng farm. |
-| Giữa trận: sát thương súng | Rapid Recharge, Enchanter's Emblem | Nguồn sát thương chính của lối. |
+| Giữa trận: hồi chiêu & tầm chiêu | Rapid Recharge, Enchanter's Emblem, Mystic Expansion | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Cuối trận | Boundless Spirit, Greater Expansion, Compress Cooldown, Superior Cooldown, Magic Carpet, Superior Duration | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Spirit Burn, Healbane | Khi địch hồi máu nhiều. |
 | Kháng phép | Indomitable, Spellbreaker, Spirit Resilience | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -2675,9 +2714,10 @@ Max Tia Phép Định Hướng trước. Áp sát đánh cận chiến, đấm l
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Charge, Extra Spirit, Mystic Burst, Improved Spirit, Extra Stamina, Mystic Expansion | Mua từ trái sang phải. |
-| Giữa trận: sát thương cận chiến | Rapid Recharge, Mystic Vulnerability | Nguồn sát thương chính của lối. |
-| Giữa trận: trâu & hồi máu | Enchanter's Emblem, Stamina Mastery | Đủ trâu để vào giao tranh. |
+| Đi lane (0–8′) | Extra Charge, Extra Spirit, Mystic Burst, Improved Spirit | Mua từ trái sang phải. |
+| Giữa trận: sát thương cận chiến | Enchanter's Emblem, Mystic Vulnerability | Nguồn sát thương chính của lối. |
+| Giữa trận: hồi chiêu & tầm chiêu | Rapid Recharge, Mystic Expansion | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: cơ động | Extra Stamina, Stamina Mastery | Chạy map, đuổi và thoát. |
 | Cuối trận | Boundless Spirit, Tankbuster, Superior Cooldown, Greater Expansion, Escalating Exposure, Spirit Burn | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Healbane | Khi địch hồi máu nhiều. |
 | Kháng phép | Indomitable, Spellbreaker, Spirit Resilience | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -2702,7 +2742,7 @@ Max Mực Sống trước. Dồn sát thương bằng chiêu, lên đồ giảm 
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Restorative Shot, Extra Regen, Rusted Barrel, Extra Spirit, Extra Charge | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Restorative Shot, Extra Regen, Rusted Barrel, Extra Spirit, Extra Charge | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Giữa trận: sát thương chiêu | Improved Spirit, Mystic Shot, Mystic Burst | Nguồn sát thương chính của lối. |
 | Giữa trận: hồi chiêu & tầm chiêu | Rapid Recharge, Compress Cooldown, Duration Extender | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: trâu & hồi máu | Grit, Spirit Shielding, Healbane, Weapon Shielding, Warp Stone | Đủ trâu để vào giao tranh. |
@@ -2728,8 +2768,8 @@ Max Mực Sống trước. Dồn sát thương bằng chiêu, lên đồ giảm 
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Restorative Shot, Rusted Barrel, Grit, Extra Charge, Extra Spirit, Cold Front | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
-| Giữa trận: sát thương chiêu | Improved Spirit, Mystic Shot | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Restorative Shot, Rusted Barrel, Grit, Extra Charge, Extra Spirit | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Giữa trận: sát thương chiêu | Cold Front, Improved Spirit, Mystic Shot | Nguồn sát thương chính của lối. |
 | Giữa trận: hồi chiêu & tầm chiêu | Rapid Recharge, Compress Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: trâu & hồi máu | Spirit Shielding, Weapon Shielding, Healbane | Đủ trâu để vào giao tranh. |
 | Cuối trận | Warp Stone, Arctic Blast, Disarming Hex, Superior Cooldown, Transcendent Cooldown, Boundless Spirit | Đủ tiền thì mua theo thứ tự. |
@@ -2754,10 +2794,10 @@ Max Mực Sống trước. Dồn sát thương bằng chiêu, lên đồ giảm 
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Charge, Extra Spirit, High-Velocity Rounds, Opening Rounds, Improved Spirit, Grit | Mua từ trái sang phải. |
+| Đi lane (0–8′) | Extra Charge, Extra Spirit, High-Velocity Rounds, Opening Rounds, Improved Spirit | Mua từ trái sang phải. |
 | Giữa trận: sát thương chiêu | Mystic Regeneration, Radiant Regeneration, Mystic Burst, Mystic Vulnerability | Nguồn sát thương chính của lối. |
 | Giữa trận: hồi chiêu & tầm chiêu | Rapid Recharge, Compress Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
-| Giữa trận: trâu & hồi máu | Healbane, Spirit Shielding, Enchanter's Emblem, Spirit Lifesteal | Đủ trâu để vào giao tranh. |
+| Giữa trận: trâu & hồi máu | Grit, Healbane, Spirit Shielding, Enchanter's Emblem, Spirit Lifesteal | Đủ trâu để vào giao tranh. |
 | Cuối trận | Spiritual Overflow, Superior Cooldown, Torment Pulse, Tankbuster, Boundless Spirit, Escalating Exposure | Đủ tiền thì mua theo thứ tự. |
 | Thay thế mạnh | Superior Duration, Diviner's Kevlar | Thay thế tốt khi cuối trận. |
 | Chống hồi máu | Spirit Burn, Toxic Bullets | Khi địch hồi máu nhiều. |
@@ -2779,8 +2819,8 @@ Max Mực Sống trước. Dồn sát thương bằng chiêu, lên đồ giảm 
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Restorative Shot, Grit, Extra Charge, Extra Spirit, Extra Regen, Improved Spirit | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
-| Giữa trận: sát thương chiêu | Mystic Shot, Opening Rounds, Rusted Barrel, Mystic Burst, Disarming Hex | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Restorative Shot, Grit, Extra Charge, Extra Spirit, Extra Regen | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Giữa trận: sát thương chiêu | Improved Spirit, Mystic Shot, Opening Rounds, Rusted Barrel, Mystic Burst, Disarming Hex | Nguồn sát thương chính của lối. |
 | Giữa trận: hồi chiêu & tầm chiêu | Rapid Recharge, Compress Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: trâu & hồi máu | Spirit Shielding, Weapon Shielding, Guardian Ward, Reactive Barrier | Đủ trâu để vào giao tranh. |
 | Cuối trận: đồ chủ lực | Tankbuster, Superior Cooldown, Boundless Spirit, Transcendent Cooldown | Đủ tiền thì mua theo thứ tự. |
@@ -2806,7 +2846,7 @@ Max Mực Sống trước. Dồn sát thương bằng chiêu, lên đồ giảm 
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | High-Velocity Rounds, Mystic Regeneration, Opening Rounds, Extra Spirit, Extra Charge | Mua từ trái sang phải. |
+| Đi lane (0–8′) | High-Velocity Rounds, Mystic Regeneration, Opening Rounds, Extra Spirit, Extra Charge | Mua từ trái sang phải. |
 | Giữa trận: sát thương chiêu | Mystic Shot, Radiant Regeneration, Mystic Burst, Improved Spirit, Tankbuster, Mystic Vulnerability | Nguồn sát thương chính của lối. |
 | Giữa trận: hồi chiêu & tầm chiêu | Rapid Recharge, Compress Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: trâu & hồi máu | Healing Booster, Enchanter's Emblem, Healbane, Spirit Lifesteal | Đủ trâu để vào giao tranh. |
@@ -2836,10 +2876,11 @@ Max Bắn Tóe Chất Nhầy trước. Dồn sát thương bằng chiêu, lên �
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Mystic Burst, High-Velocity Rounds, Healing Rite, Extra Stamina, Mystic Expansion | Mua từ trái sang phải. |
+| Đi lane (0–8′) | Mystic Burst, High-Velocity Rounds | Mua từ trái sang phải. |
 | Giữa trận: sát thương chiêu | Mystic Shot, Extra Spirit, Improved Spirit, Express Shot, Spirit Strike, Tankbuster | Nguồn sát thương chính của lối. |
-| Giữa trận: hồi chiêu & tầm chiêu | Arcane Surge, Compress Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
-| Giữa trận: trâu & hồi máu | Enchanter's Emblem, Warp Stone, Healbane | Đủ trâu để vào giao tranh. |
+| Giữa trận: hồi chiêu & tầm chiêu | Mystic Expansion, Arcane Surge, Compress Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: trâu & hồi máu | Healing Rite, Enchanter's Emblem, Healbane | Đủ trâu để vào giao tranh. |
+| Giữa trận: cơ động | Extra Stamina, Warp Stone | Chạy map, đuổi và thoát. |
 | Cuối trận | Superior Cooldown, Spirit Snatch, Greater Expansion, Boundless Spirit, Transcendent Cooldown, Spirit Burn | Đủ tiền thì mua theo thứ tự. |
 | Thay thế mạnh | Point Blank, Ballistic Enchantment | Thay thế tốt khi cuối trận. |
 | Kháng phép | Witchmail, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -2861,8 +2902,9 @@ Max Thủy Thạch Thần Chưởng trước. Lên máu và kháng thật dày, 
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Mystic Burst, Close Quarters, Melee Lifesteal, Grit, Spirit Strike, Extra Charge, Mystic Expansion | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Mystic Burst, Close Quarters, Melee Lifesteal, Grit, Spirit Strike | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Giữa trận: sát thương | Melee Charge, Spirit Snatch, Point Blank, Lifestrike, Healbane | Nguồn sát thương chính của lối. |
+| Giữa trận: hồi chiêu & tầm chiêu | Extra Charge, Mystic Expansion | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Cuối trận | Tankbuster, Compress Cooldown, Greater Expansion, Rapid Recharge, Crushing Fists, Superior Cooldown | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Spirit Burn | Khi địch hồi máu nhiều. |
 | Kháng phép | Witchmail, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -2885,10 +2927,12 @@ Max Bắn Tóe Chất Nhầy trước. Áp sát đánh cận chiến, đấm lao
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Headshot Booster, Mystic Burst, High-Velocity Rounds, Mystic Shot, Sprint Boots, Mystic Expansion | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Headshot Booster, Mystic Burst, High-Velocity Rounds, Mystic Shot | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Farm rừng | Monster Rounds | Đẩy lane xong thì vào rừng farm. |
-| Giữa trận: sát thương cận chiến | Express Shot, Trophy Collector, Extra Spirit, Improved Spirit, Tankbuster, Spirit Strike, Compress Cooldown | Nguồn sát thương chính của lối. |
+| Giữa trận: sát thương cận chiến | Express Shot, Extra Spirit, Improved Spirit, Tankbuster, Spirit Strike | Nguồn sát thương chính của lối. |
 | Giữa trận: hồi máu & bảo vệ đồng đội | Healing Rite, Rescue Beam | Giữ đồng đội sống trong giao tranh. |
+| Giữa trận: hồi chiêu & tầm chiêu | Mystic Expansion, Compress Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: cơ động | Sprint Boots, Trophy Collector | Chạy map, đuổi và thoát. |
 | Cuối trận | Spirit Snatch, Greater Expansion, Boundless Spirit, Superior Cooldown, Transcendent Cooldown, Spirit Burn | Đủ tiền thì mua theo thứ tự. |
 | Thay thế mạnh | Point Blank | Thay thế tốt khi cuối trận. |
 | Chống hồi máu | Healbane | Khi địch hồi máu nhiều. |
@@ -2912,14 +2956,14 @@ Max Bắn Tóe Chất Nhầy trước. Áp sát đánh cận chiến, đấm lao
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Mystic Burst, High-Velocity Rounds, Grit, Spirit Strike, Mystic Expansion, Extra Spirit | Mua từ trái sang phải. |
-| Giữa trận: sát thương cận chiến | Express Shot, Mystic Shot, Spirit Snatch, Tankbuster | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Mystic Burst, High-Velocity Rounds, Grit | Mua từ trái sang phải. |
+| Giữa trận: sát thương cận chiến | Express Shot, Mystic Shot, Spirit Strike, Mystic Expansion, Spirit Snatch, Tankbuster | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Spirit Shielding, Healbane, Warp Stone | Đủ trâu để vào giao tranh. |
 | Cuối trận | Improved Spirit, Compress Cooldown, Greater Expansion, Spirit Burn, Superior Cooldown, Boundless Spirit | Đủ tiền thì mua theo thứ tự. |
 | Kháng phép | Witchmail, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut, Battle Vest | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Debuff Reducer, Reactive Barrier, Divine Barrier | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Healing Rite, Extra Charge, Melee Charge, Mystic Vulnerability, Rescue Beam, Spirit Resilience, Mystic Reverb, Transcendent Cooldown | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn của tác giả | Healing Rite, Extra Charge, Extra Spirit, Melee Charge, Rescue Beam, Spirit Resilience, Mystic Reverb, Transcendent Cooldown | Món tác giả để sẵn, đổi theo trận. |
 
 ```
 Nâng kỹ năng: max Bắn Tóe Chất Nhầy, rồi Thủy Thạch Thần Chưởng, rồi Khối Lập Phương Hộ Vệ, rồi Linh Thạch Ma Cầu.
@@ -2936,9 +2980,9 @@ Max Thủy Thạch Thần Chưởng trước. Áp sát đánh cận chiến, đ�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Close Quarters, Melee Lifesteal, High-Velocity Rounds, Mystic Burst, Trophy Collector, Extra Charge, Mystic Expansion, Spirit Strike | Mua từ trái sang phải. |
-| Giữa trận: sát thương cận chiến | Opening Rounds, Melee Charge, Point Blank, Lifestrike | Nguồn sát thương chính của lối. |
-| Giữa trận: hồi chiêu & tầm chiêu | Rapid Recharge, Superior Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Đi lane (0–8′) | Close Quarters, Melee Lifesteal, High-Velocity Rounds, Mystic Burst, Trophy Collector, Extra Charge | Mua từ trái sang phải. |
+| Giữa trận: sát thương cận chiến | Spirit Strike, Opening Rounds, Melee Charge, Point Blank, Lifestrike | Nguồn sát thương chính của lối. |
+| Giữa trận: hồi chiêu & tầm chiêu | Mystic Expansion, Rapid Recharge, Superior Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Cuối trận | Spirit Snatch, Crushing Fists, Greater Expansion, Tankbuster, Spirit Resilience, Transcendent Cooldown | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Spirit Burn, Healbane | Khi địch hồi máu nhiều. |
 | Kháng phép | Witchmail, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -2960,10 +3004,11 @@ Max Khối Lập Phương Hộ Vệ trước. Lên máu và kháng thật dày, 
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Mystic Burst, Close Quarters, Grit, Extra Stamina, Healing Rite, Arcane Surge, Spirit Strike, Mystic Expansion | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Mystic Burst, Close Quarters, Grit, Extra Stamina, Healing Rite | Mua từ trái sang phải. |
 | Farm rừng | Monster Rounds | Đẩy lane xong thì vào rừng farm. |
-| Giữa trận: sát thương | Spirit Snatch, Compress Cooldown, Healing Booster | Nguồn sát thương chính của lối. |
+| Giữa trận: sát thương | Spirit Strike, Spirit Snatch, Healing Booster | Nguồn sát thương chính của lối. |
 | Giữa trận: hồi máu & bảo vệ đồng đội | Guardian Ward, Healing Nova, Rescue Beam | Giữ đồng đội sống trong giao tranh. |
+| Giữa trận: hồi chiêu & tầm chiêu | Arcane Surge, Mystic Expansion, Compress Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: cơ động | Sprint Boots, Trophy Collector | Chạy map, đuổi và thoát. |
 | Cuối trận | Heroic Aura, Superior Cooldown, Divine Barrier, Greater Expansion, Tankbuster, Transcendent Cooldown | Đủ tiền thì mua theo thứ tự. |
 | Thay thế mạnh | Point Blank, Phantom Strike | Thay thế tốt khi cuối trận. |
@@ -2992,8 +3037,9 @@ Max Trườn Bò Cơ Động trước. Đứng tầm an toàn xả đạn liên 
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Close Quarters, Extra Spirit, Rapid Rounds, Grit, Improved Spirit, Extra Stamina | Mua từ trái sang phải. |
-| Giữa trận: sát thương súng | Swift Striker, Quicksilver Reload, Bullet Resist Shredder, Tesla Bullets, Split Shot, Intensifying Magazine, Burst Fire, Bullet Lifesteal | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Close Quarters, Extra Spirit, Rapid Rounds, Grit | Mua từ trái sang phải. |
+| Giữa trận: sát thương súng | Improved Spirit, Swift Striker, Quicksilver Reload, Bullet Resist Shredder, Tesla Bullets, Split Shot, Intensifying Magazine, Burst Fire | Nguồn sát thương chính của lối. |
+| Giữa trận: trâu & hồi máu | Extra Stamina, Bullet Lifesteal | Đủ trâu để vào giao tranh. |
 | Cuối trận: đồ chủ lực | Point Blank, Mercurial Magnum, Capacitor, Silencer | Đủ tiền thì mua theo thứ tự. |
 | Cuối trận: sống sót | Stamina Mastery, Vampiric Burst | Trận kéo dài thì lên để không bị bắt chết. |
 | Thay thế mạnh | Glass Cannon, Spiritual Overflow | Thay thế tốt khi cuối trận. |
@@ -3017,9 +3063,10 @@ Max Trườn Bò Cơ Động trước. Dồn sát thương bằng chiêu, lên �
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Close Quarters, Extra Spirit, Battle Vest, Improved Spirit, Quicksilver Reload, Rapid Rounds, Extra Stamina | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
-| Giữa trận: sát thương chiêu | Bullet Resist Shredder, Tesla Bullets, Split Shot, Burst Fire | Nguồn sát thương chính của lối. |
-| Giữa trận: trâu & hồi máu | Grit, Spirit Shielding, Stamina Mastery, Debuff Reducer | Đủ trâu để vào giao tranh. |
+| Đi lane (0–8′) | Close Quarters, Extra Spirit, Battle Vest, Improved Spirit | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Giữa trận: sát thương chiêu | Quicksilver Reload, Bullet Resist Shredder, Rapid Rounds, Tesla Bullets, Split Shot, Burst Fire | Nguồn sát thương chính của lối. |
+| Giữa trận: trâu & hồi máu | Grit, Spirit Shielding, Debuff Reducer | Đủ trâu để vào giao tranh. |
+| Giữa trận: cơ động | Extra Stamina, Stamina Mastery | Chạy map, đuổi và thoát. |
 | Cuối trận | Mercurial Magnum, Capacitor, Unstoppable, Ricochet, Silencer | Đủ tiền thì mua theo thứ tự. |
 | Thay thế mạnh | Glass Cannon, Lucky Shot | Thay thế tốt khi cuối trận. |
 | Chống hồi máu | Inhibitor, Crippling Headshot, Toxic Bullets | Khi địch hồi máu nhiều. |
@@ -3042,8 +3089,9 @@ Max Trườn Bò Cơ Động trước. Đứng tầm an toàn xả đạn liên 
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Close Quarters, Extra Spirit, Extra Regen, Quicksilver Reload, Improved Spirit, Bullet Resist Shredder, Extra Health | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
-| Giữa trận: sát thương súng | Tesla Bullets, Rapid Rounds, Fortitude, Burst Fire | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Close Quarters, Extra Spirit, Extra Regen, Quicksilver Reload, Improved Spirit | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Giữa trận: sát thương súng | Bullet Resist Shredder, Tesla Bullets, Rapid Rounds, Burst Fire | Nguồn sát thương chính của lối. |
+| Giữa trận: trâu & hồi máu | Extra Health, Fortitude | Đủ trâu để vào giao tranh. |
 | Giữa trận: cơ động | Sprint Boots, Fleetfoot, Enduring Speed | Chạy map, đuổi và thoát. |
 | Cuối trận | Split Shot, Mercurial Magnum, Ricochet, Silencer | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Inhibitor, Crippling Headshot, Toxic Bullets | Khi địch hồi máu nhiều. |
@@ -3067,9 +3115,10 @@ Max Trườn Bò Cơ Động trước. Đứng tầm an toàn xả đạn liên 
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Close Quarters, Rapid Rounds, Grit, Extra Stamina, Intensifying Magazine | Mua từ trái sang phải. |
-| Giữa trận: sát thương súng | Split Shot, Burst Fire, Point Blank, Quicksilver Reload | Nguồn sát thương chính của lối. |
-| Giữa trận: trâu & hồi máu | Spirit Shielding, Reactive Barrier, Stamina Mastery, Bullet Lifesteal | Đủ trâu để vào giao tranh. |
+| Đi lane (0–8′) | Close Quarters, Rapid Rounds, Grit | Mua từ trái sang phải. |
+| Giữa trận: sát thương súng | Intensifying Magazine, Split Shot, Burst Fire, Point Blank, Quicksilver Reload | Nguồn sát thương chính của lối. |
+| Giữa trận: trâu & hồi máu | Spirit Shielding, Reactive Barrier, Bullet Lifesteal | Đủ trâu để vào giao tranh. |
+| Giữa trận: cơ động | Extra Stamina, Stamina Mastery | Chạy map, đuổi và thoát. |
 | Cuối trận: đồ chủ lực | Mercurial Magnum, Ricochet | Đủ tiền thì mua theo thứ tự. |
 | Cuối trận: sống sót | Spirit Resilience, Vampiric Burst | Trận kéo dài thì lên để không bị bắt chết. |
 | Chống hồi máu | Inhibitor, Crippling Headshot, Toxic Bullets | Khi địch hồi máu nhiều. |
@@ -3092,8 +3141,8 @@ Max Trườn Bò Cơ Động trước. Đứng tầm an toàn xả đạn liên 
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Close Quarters, Grit, Rapid Rounds, Split Shot | Mua từ trái sang phải. |
-| Giữa trận: sát thương súng | Swift Striker, Burst Fire, Weakening Headshot, Quicksilver Reload | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Close Quarters, Grit, Rapid Rounds | Mua từ trái sang phải. |
+| Giữa trận: sát thương súng | Split Shot, Swift Striker, Burst Fire, Weakening Headshot, Quicksilver Reload | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Spirit Shielding, Extra Stamina, Spirit Lifesteal | Đủ trâu để vào giao tranh. |
 | Cuối trận: đồ chủ lực | Point Blank, Mercurial Magnum, Crippling Headshot, Spiritual Overflow | Đủ tiền thì mua theo thứ tự. |
 | Cuối trận: sống sót | Stamina Mastery, Spirit Resilience | Trận kéo dài thì lên để không bị bắt chết. |
@@ -3121,7 +3170,7 @@ Max Bình Thuốc Giả Kim trước. Đứng tầm an toàn xả đạn liên t
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | High-Velocity Rounds, Opening Rounds, Extended Magazine, Rapid Rounds, Battle Vest | Mua từ trái sang phải. |
+| Đi lane (0–8′) | High-Velocity Rounds, Opening Rounds, Extended Magazine, Rapid Rounds, Battle Vest | Mua từ trái sang phải. |
 | Farm rừng | Monster Rounds | Đẩy lane xong thì vào rừng farm. |
 | Giữa trận: sát thương súng | Swift Striker, Titanic Magazine, Quicksilver Reload | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Healbane, Spirit Lifesteal | Đủ trâu để vào giao tranh. |
@@ -3148,7 +3197,7 @@ Max Bình Thuốc Giả Kim trước. Vừa bắn vừa dùng chiêu, đồ chia
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | High-Velocity Rounds, Opening Rounds, Battle Vest, Extended Magazine, Rapid Rounds | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | High-Velocity Rounds, Opening Rounds, Battle Vest, Extended Magazine, Rapid Rounds | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Farm rừng | Monster Rounds | Đẩy lane xong thì vào rừng farm. |
 | Giữa trận: sát thương | Titanic Magazine, Swift Striker, Quicksilver Reload, Extra Spirit, Improved Spirit | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Extra Health, Fortitude, Fleetfoot, Healbane, Spirit Lifesteal | Đủ trâu để vào giao tranh. |
@@ -3176,9 +3225,9 @@ Max Bình Thuốc Giả Kim trước. Đứng tầm an toàn xả đạn liên t
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | High-Velocity Rounds, Extra Health, Opening Rounds, Extended Magazine, Titanic Magazine, Rapid Rounds, Swift Striker, Sprint Boots | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
-| Giữa trận: sát thương súng | Fortitude, Quicksilver Reload, Bullet Resist Shredder, Extra Spirit | Nguồn sát thương chính của lối. |
-| Giữa trận: cơ động | Enduring Speed, Fleetfoot | Chạy map, đuổi và thoát. |
+| Đi lane (0–8′) | High-Velocity Rounds, Extra Health, Opening Rounds, Extended Magazine, Titanic Magazine, Rapid Rounds | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Giữa trận: sát thương súng | Swift Striker, Fortitude, Quicksilver Reload, Bullet Resist Shredder, Extra Spirit | Nguồn sát thương chính của lối. |
+| Giữa trận: cơ động | Sprint Boots, Enduring Speed, Fleetfoot | Chạy map, đuổi và thoát. |
 | Cuối trận: đồ chủ lực | Mercurial Magnum, Improved Spirit, Spiritual Overflow | Đủ tiền thì mua theo thứ tự. |
 | Cuối trận: sống sót | Spirit Lifesteal, Spirit Resilience, Juggernaut | Trận kéo dài thì lên để không bị bắt chết. |
 | Chống hồi máu | Toxic Bullets, Crippling Headshot, Healbane | Khi địch hồi máu nhiều. |
@@ -3202,9 +3251,9 @@ Max Bình Thuốc Giả Kim trước. Đứng tầm an toàn xả đạn liên t
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | High-Velocity Rounds, Opening Rounds, Battle Vest, Rapid Rounds, Extended Magazine | Mua từ trái sang phải. |
+| Đi lane (0–8′) | High-Velocity Rounds, Opening Rounds, Battle Vest, Rapid Rounds | Mua từ trái sang phải. |
 | Farm rừng | Monster Rounds | Đẩy lane xong thì vào rừng farm. |
-| Giữa trận: sát thương súng | Swift Striker, Titanic Magazine, Quicksilver Reload, Improved Spirit | Nguồn sát thương chính của lối. |
+| Giữa trận: sát thương súng | Extended Magazine, Swift Striker, Titanic Magazine, Quicksilver Reload, Improved Spirit | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Healbane, Spirit Resilience, Spirit Lifesteal | Đủ trâu để vào giao tranh. |
 | Giữa trận: cơ động | Sprint Boots, Enduring Speed, Fleetfoot | Chạy map, đuổi và thoát. |
 | Cuối trận | Mercurial Magnum, Spiritual Overflow, Boundless Spirit, Juggernaut | Đủ tiền thì mua theo thứ tự. |
@@ -3229,8 +3278,8 @@ Max Bình Thuốc Giả Kim trước. Đứng tầm an toàn xả đạn liên t
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | High-Velocity Rounds, Opening Rounds, Extra Health, Rapid Rounds, Titanic Magazine, Swift Striker | Mua từ trái sang phải. |
-| Giữa trận: sát thương súng | Quicksilver Reload, Bullet Resist Shredder | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | High-Velocity Rounds, Opening Rounds, Extra Health, Rapid Rounds, Extended Magazine | Mua từ trái sang phải. |
+| Giữa trận: sát thương súng | Titanic Magazine, Swift Striker, Quicksilver Reload, Bullet Resist Shredder | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Fortitude, Spirit Lifesteal | Đủ trâu để vào giao tranh. |
 | Giữa trận: cơ động | Sprint Boots, Fleetfoot, Enduring Speed | Chạy map, đuổi và thoát. |
 | Cuối trận: đồ chủ lực | Mercurial Magnum, Spiritual Overflow | Đủ tiền thì mua theo thứ tự. |
@@ -3260,9 +3309,9 @@ Max Đụng Là Sấy trước. Đứng tầm an toàn xả đạn liên tục, 
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Regen, Rapid Rounds, Quicksilver Reload, Extra Spirit, Extended Magazine | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Extra Regen, Rapid Rounds, Quicksilver Reload | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Farm rừng | Monster Rounds | Đẩy lane xong thì vào rừng farm. |
-| Giữa trận: sát thương súng | Tesla Bullets, Recharging Rush, Swift Striker, Surge of Power | Nguồn sát thương chính của lối. |
+| Giữa trận: sát thương súng | Extra Spirit, Extended Magazine, Tesla Bullets, Recharging Rush, Swift Striker, Surge of Power | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Grit, Extra Health, Spirit Shielding, Fortitude | Đủ trâu để vào giao tranh. |
 | Cuối trận | Spirit Lifesteal, Capacitor, Spirit Shredder, Mercurial Magnum, Ricochet, Toxic Bullets | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Crippling Headshot, Inhibitor | Khi địch hồi máu nhiều. |
@@ -3286,7 +3335,7 @@ Max Đụng Là Sấy trước. Đứng tầm an toàn xả đạn liên tục, 
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Rapid Rounds, Extra Regen, Extra Health, Quicksilver Reload | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Rapid Rounds, Extra Regen, Extra Health, Quicksilver Reload | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Farm rừng | Monster Rounds | Đẩy lane xong thì vào rừng farm. |
 | Giữa trận: sát thương súng | Swift Striker, Tesla Bullets, Extra Spirit, Surge of Power, Improved Spirit | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Enchanter's Emblem, Fortitude, Dispel Magic, Spirit Lifesteal | Đủ trâu để vào giao tranh. |
@@ -3312,9 +3361,9 @@ Max Phi Bài Ma Thuật trước. Đứng tầm an toàn xả đạn liên tục
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Regen, Quicksilver Reload, Extra Spirit, Rapid Rounds | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Extra Regen, Quicksilver Reload, Extra Spirit | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Farm rừng | Monster Rounds | Đẩy lane xong thì vào rừng farm. |
-| Giữa trận: sát thương súng | Tesla Bullets, Swift Striker, Improved Spirit, Bullet Resist Shredder | Nguồn sát thương chính của lối. |
+| Giữa trận: sát thương súng | Rapid Rounds, Tesla Bullets, Swift Striker, Improved Spirit, Bullet Resist Shredder | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Grit, Dispel Magic, Spirit Shielding | Đủ trâu để vào giao tranh. |
 | Cuối trận | Capacitor, Spirit Shredder, Spirit Lifesteal, Boundless Spirit, Toxic Bullets, Spiritual Overflow | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Crippling Headshot, Inhibitor | Khi địch hồi máu nhiều. |
@@ -3338,7 +3387,7 @@ Max Đụng Là Sấy trước. Vừa bắn vừa dùng chiêu, đồ chia đề
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Quicksilver Reload, Rapid Rounds, Grit, Extra Spirit | Mua từ trái sang phải. |
+| Đi lane (0–8′) | Quicksilver Reload, Rapid Rounds, Grit, Extra Spirit | Mua từ trái sang phải. |
 | Farm rừng | Monster Rounds | Đẩy lane xong thì vào rừng farm. |
 | Giữa trận: sát thương | Swift Striker, Tesla Bullets, Split Shot, Improved Spirit, Surge of Power, Dispel Magic | Nguồn sát thương chính của lối. |
 | Cuối trận | Capacitor, Spirit Lifesteal, Toxic Bullets, Ricochet, Boundless Spirit, Mercurial Magnum | Đủ tiền thì mua theo thứ tự. |
@@ -3366,7 +3415,7 @@ Max Tuyệt Kỹ Rút Kiếm trước. Dồn sát thương bằng chiêu, lên �
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Restorative Shot, Melee Lifesteal, Stalker, Spirit Strike | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Restorative Shot, Melee Lifesteal, Stalker, Spirit Strike | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Giữa trận: sát thương chiêu | Extra Spirit, Spirit Snatch, Improved Spirit, Mystic Shot, Spirit Shredder, Mystic Burst | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Healbane, Spirit Lifesteal, Healing Booster, Bullet Lifesteal | Đủ trâu để vào giao tranh. |
 | Cuối trận | Boundless Spirit, Tankbuster, Torment Pulse, Mystic Reverb, Leech, Spirit Burn | Đủ tiền thì mua theo thứ tự. |
@@ -3390,8 +3439,8 @@ Max Tuyệt Kỹ Rút Kiếm trước. Dồn sát thương bằng chiêu, lên �
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Spirit Strike, Restorative Shot, Melee Lifesteal, Mystic Burst, Extra Spirit | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
-| Giữa trận: sát thương chiêu | Stalker, Mystic Shot, Improved Spirit, Spirit Snatch, Compress Cooldown | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Spirit Strike, Restorative Shot, Melee Lifesteal, Mystic Burst | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Giữa trận: sát thương chiêu | Stalker, Mystic Shot, Extra Spirit, Improved Spirit, Spirit Snatch, Compress Cooldown | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Spirit Lifesteal, Healing Booster | Đủ trâu để vào giao tranh. |
 | Cuối trận | Torment Pulse, Tankbuster, Superior Cooldown, Boundless Spirit, Transcendent Cooldown, Spirit Burn | Đủ tiền thì mua theo thứ tự. |
 | Thay thế mạnh | Hunter's Aura | Thay thế tốt khi cuối trận. |
@@ -3416,8 +3465,8 @@ Max Tuyệt Kỹ Rút Kiếm trước. Dồn sát thương bằng chiêu, lên �
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Restorative Shot, Stalker, Spirit Strike, Melee Lifesteal, Cold Front, Extra Spirit | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
-| Giữa trận: sát thương chiêu | Spirit Snatch, Improved Spirit, Mystic Shot, Spirit Shredder, Mystic Burst, Compress Cooldown | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Restorative Shot, Stalker, Spirit Strike, Melee Lifesteal, Cold Front | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Giữa trận: sát thương chiêu | Spirit Snatch, Extra Spirit, Improved Spirit, Mystic Shot, Spirit Shredder, Mystic Burst, Compress Cooldown | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Spirit Lifesteal, Healbane, Healing Booster, Bullet Lifesteal | Đủ trâu để vào giao tranh. |
 | Cuối trận: đồ chủ lực | Boundless Spirit, Tankbuster, Arctic Blast, Superior Cooldown | Đủ tiền thì mua theo thứ tự. |
 | Cuối trận: sống sót | Leech, Diviner's Kevlar | Trận kéo dài thì lên để không bị bắt chết. |
@@ -3443,8 +3492,8 @@ Max Tuyệt Kỹ Rút Kiếm trước. Dồn sát thương bằng chiêu, lên �
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Restorative Shot, Melee Lifesteal, Spirit Strike, Stalker, Extra Spirit | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
-| Giữa trận: sát thương chiêu | Cold Front, Improved Spirit, Spirit Snatch, Mystic Burst, Mystic Shot, Spirit Shredder, Compress Cooldown | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Restorative Shot, Melee Lifesteal, Spirit Strike, Stalker | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Giữa trận: sát thương chiêu | Extra Spirit, Cold Front, Improved Spirit, Spirit Snatch, Mystic Burst, Mystic Shot, Spirit Shredder, Compress Cooldown | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Healbane, Spirit Lifesteal, Healing Booster | Đủ trâu để vào giao tranh. |
 | Cuối trận | Lifestrike, Boundless Spirit, Tankbuster, Torment Pulse, Superior Cooldown, Mystic Reverb | Đủ tiền thì mua theo thứ tự. |
 | Thay thế mạnh | Witchmail | Thay thế tốt khi cuối trận. |
@@ -3469,7 +3518,7 @@ Max Tuyệt Kỹ Rút Kiếm trước. Áp sát đánh cận chiến, đấm lao
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Restorative Shot, Melee Lifesteal, Spirit Strike, Stalker | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Restorative Shot, Melee Lifesteal, Spirit Strike, Stalker | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Giữa trận: sát thương cận chiến | Mystic Shot, Spirit Snatch, Lifestrike, Mystic Regeneration, Torment Pulse, Mystic Burst, Improved Spirit, Compress Cooldown | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Spirit Lifesteal, Healbane, Healing Booster | Đủ trâu để vào giao tranh. |
 | Cuối trận | Radiant Regeneration, Tankbuster, Hunter's Aura, Superior Cooldown, Boundless Spirit, Mystic Reverb | Đủ tiền thì mua theo thứ tự. |
@@ -3498,7 +3547,7 @@ Max Gặp Là Tông trước. Lên máu và kháng thật dày, lao vào trướ
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Close Quarters, Melee Lifesteal, Melee Charge, Battle Vest | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Close Quarters, Melee Lifesteal, Melee Charge, Battle Vest | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Giữa trận: sát thương | Stalker, Bullet Resist Shredder, Spirit Strike, Hunter's Aura | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Warp Stone, Extra Health | Đủ trâu để vào giao tranh. |
 | Cuối trận: đồ chủ lực | Spirit Snatch, Crushing Fists, Phantom Strike | Đủ tiền thì mua theo thứ tự. |
@@ -3523,8 +3572,9 @@ Max Gặp Là Tông trước. Lên máu và kháng thật dày, lao vào trướ
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Restorative Shot, Close Quarters, Melee Lifesteal, Melee Charge, Battle Vest, Spirit Strike | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
-| Giữa trận: sát thương | Stalker, Bullet Resist Shredder, Warp Stone, Hunter's Aura, Lifestrike, Duration Extender | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Restorative Shot, Close Quarters, Melee Lifesteal, Melee Charge | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Giữa trận: sát thương | Stalker, Spirit Strike, Bullet Resist Shredder, Hunter's Aura, Lifestrike, Duration Extender | Nguồn sát thương chính của lối. |
+| Giữa trận: trâu & hồi máu | Battle Vest, Warp Stone | Đủ trâu để vào giao tranh. |
 | Cuối trận | Spirit Resilience, Point Blank, Superior Duration, Crushing Fists, Berserker, Phantom Strike | Đủ tiền thì mua theo thứ tự. |
 | Kháng phép | Witchmail, Spellbreaker, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut, Plated Armor | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
@@ -3546,8 +3596,8 @@ Max Gặp Là Tông trước. Lên máu và kháng thật dày, lao vào trướ
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Restorative Shot, Melee Lifesteal, Close Quarters, Melee Charge, Stalker | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
-| Giữa trận: sát thương | Bullet Resist Shredder, Hunter's Aura, Lifestrike, Torment Pulse, Mystic Regeneration, Spirit Strike | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Restorative Shot, Melee Lifesteal, Close Quarters, Melee Charge | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Giữa trận: sát thương | Stalker, Bullet Resist Shredder, Hunter's Aura, Lifestrike, Torment Pulse, Mystic Regeneration, Spirit Strike | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Extra Health, Fortitude | Đủ trâu để vào giao tranh. |
 | Cuối trận | Radiant Regeneration, Crushing Fists, Spirit Resilience, Berserker, Spirit Snatch, Phantom Strike | Đủ tiền thì mua theo thứ tự. |
 | Kháng phép | Witchmail, Spellbreaker, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -3570,9 +3620,9 @@ Max Gặp Là Tông trước. Áp sát đánh cận chiến, đấm lao vào r�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Restorative Shot, Close Quarters, Spirit Strike, Melee Lifesteal, Stalker, Melee Charge, Extra Health | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
-| Giữa trận: sát thương cận chiến | Lifestrike, Bullet Resist Shredder, Hunter's Aura, Spirit Snatch | Nguồn sát thương chính của lối. |
-| Giữa trận: trâu & hồi máu | Healing Booster, Fortitude, Debuff Reducer | Đủ trâu để vào giao tranh. |
+| Đi lane (0–8′) | Restorative Shot, Close Quarters, Spirit Strike, Melee Lifesteal | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Giữa trận: sát thương cận chiến | Stalker, Melee Charge, Lifestrike, Bullet Resist Shredder, Hunter's Aura, Spirit Snatch | Nguồn sát thương chính của lối. |
+| Giữa trận: trâu & hồi máu | Extra Health, Healing Booster, Fortitude, Debuff Reducer | Đủ trâu để vào giao tranh. |
 | Giữa trận: cơ động | Sprint Boots, Enduring Speed | Chạy map, đuổi và thoát. |
 | Cuối trận: đồ chủ lực | Crushing Fists, Point Blank | Đủ tiền thì mua theo thứ tự. |
 | Cuối trận: sống sót | Spirit Resilience, Colossus, Spellbreaker, Juggernaut | Trận kéo dài thì lên để không bị bắt chết. |
@@ -3597,8 +3647,8 @@ Max Gặp Là Tông trước. Lên máu và kháng thật dày, lao vào trướ
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Restorative Shot, Close Quarters, Melee Lifesteal, Melee Charge, Rebuttal | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
-| Giữa trận: sát thương | Stalker, Bullet Resist Shredder, Hunter's Aura, Duration Extender | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Restorative Shot, Close Quarters, Melee Lifesteal, Melee Charge | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Giữa trận: sát thương | Stalker, Bullet Resist Shredder, Rebuttal, Hunter's Aura, Duration Extender | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Battle Vest, Warp Stone | Đủ trâu để vào giao tranh. |
 | Cuối trận: đồ chủ lực | Berserker, Superior Duration, Crushing Fists, Phantom Strike | Đủ tiền thì mua theo thứ tự. |
 | Cuối trận: sống sót | Spirit Resilience, Debuff Reducer | Trận kéo dài thì lên để không bị bắt chết. |
@@ -3627,8 +3677,8 @@ Max Tiến Công Hoàn Hảo trước. Vừa bắn vừa dùng chiêu, đồ chi
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Spirit Strike, Mystic Burst, Melee Lifesteal, Extra Regen, Mystic Expansion, Extra Stamina | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
-| Giữa trận: sát thương | Improved Spirit, Melee Charge, Compress Cooldown, Spirit Snatch, Tankbuster, Lifestrike | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Spirit Strike, Mystic Burst, Melee Lifesteal, Extra Regen, Mystic Expansion | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Giữa trận: sát thương | Improved Spirit, Extra Stamina, Melee Charge, Compress Cooldown, Spirit Snatch, Tankbuster, Lifestrike | Nguồn sát thương chính của lối. |
 | Cuối trận | Superior Cooldown, Greater Expansion, Boundless Spirit, Transcendent Cooldown, Spirit Burn | Đủ tiền thì mua theo thứ tự. |
 | Thay thế mạnh | Superior Duration, Mystic Reverb | Thay thế tốt khi cuối trận. |
 | Chống hồi máu | Healbane | Khi địch hồi máu nhiều. |
@@ -3652,7 +3702,7 @@ Max Tiến Công Hoàn Hảo trước. Dồn sát thương bằng chiêu, lên �
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Mystic Burst, Extra Regen, Mystic Expansion, Extra Spirit | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Mystic Burst, Extra Regen, Mystic Expansion, Extra Spirit | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Giữa trận: sát thương chiêu | Improved Spirit, Compress Cooldown | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Healing Booster, Healbane | Đủ trâu để vào giao tranh. |
 | Cuối trận | Tankbuster, Superior Cooldown, Boundless Spirit, Greater Expansion, Torment Pulse | Đủ tiền thì mua theo thứ tự. |
@@ -3678,7 +3728,7 @@ Max Tiến Công Hoàn Hảo trước. Dồn sát thương bằng chiêu, lên �
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Spirit, Mystic Burst, Mystic Expansion, Improved Spirit | Mua từ trái sang phải. |
+| Đi lane (0–8′) | Extra Spirit, Mystic Burst, Mystic Expansion, Improved Spirit | Mua từ trái sang phải. |
 | Giữa trận: trâu & hồi máu | Spirit Lifesteal, Torment Pulse, Healing Booster, Healbane | Đủ trâu để vào giao tranh. |
 | Cuối trận | Compress Cooldown, Boundless Spirit, Superior Cooldown, Tankbuster, Greater Expansion, Spirit Burn | Đủ tiền thì mua theo thứ tự. |
 | Thay thế mạnh | Superior Duration, Berserker | Thay thế tốt khi cuối trận. |
@@ -3701,7 +3751,7 @@ Max Tiến Công Hoàn Hảo trước. Dồn sát thương bằng chiêu, lên �
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Mystic Burst, Extra Spirit, Improved Spirit, Mystic Expansion | Mua từ trái sang phải. |
+| Đi lane (0–8′) | Mystic Burst, Extra Spirit, Improved Spirit, Mystic Expansion | Mua từ trái sang phải. |
 | Giữa trận: sát thương chiêu | Compress Cooldown, Tankbuster | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Healbane, Spirit Lifesteal, Healing Booster | Đủ trâu để vào giao tranh. |
 | Cuối trận | Boundless Spirit, Superior Cooldown, Dispel Magic, Torment Pulse, Greater Expansion, Spirit Burn | Đủ tiền thì mua theo thứ tự. |
@@ -3725,8 +3775,9 @@ Max Tiến Công Hoàn Hảo trước. Dồn sát thương bằng chiêu, lên �
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Mystic Burst, Spirit Strike, Extra Regen, Mystic Expansion, Mystic Regeneration, Healbane | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
-| Giữa trận: sát thương chiêu | Spirit Snatch, Dispel Magic, Torment Pulse, Radiant Regeneration, Improved Spirit, Compress Cooldown | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Mystic Burst, Spirit Strike, Extra Regen, Mystic Expansion, Mystic Regeneration | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Giữa trận: sát thương chiêu | Spirit Snatch, Torment Pulse, Radiant Regeneration, Improved Spirit, Compress Cooldown | Nguồn sát thương chính của lối. |
+| Giữa trận: trâu & hồi máu | Healbane, Dispel Magic | Đủ trâu để vào giao tranh. |
 | Giữa trận: cơ động | Extra Stamina, Stamina Mastery | Chạy map, đuổi và thoát. |
 | Cuối trận | Tankbuster, Greater Expansion, Superior Cooldown, Spirit Resilience, Boundless Spirit, Spirit Burn | Đủ tiền thì mua theo thứ tự. |
 | Kháng phép | Witchmail, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -3749,8 +3800,9 @@ Max Tiến Công Hoàn Hảo trước. Áp sát đánh cận chiến, đấm lao
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Mystic Burst, Extra Spirit, Improved Spirit, Mystic Expansion | Mua từ trái sang phải. |
-| Giữa trận: trâu & hồi máu | Cold Front, Healing Booster, Healbane | Đủ trâu để vào giao tranh. |
+| Đi lane (0–8′) | Mystic Burst, Extra Spirit, Improved Spirit | Mua từ trái sang phải. |
+| Giữa trận: sát thương cận chiến | Cold Front, Mystic Expansion | Nguồn sát thương chính của lối. |
+| Giữa trận: trâu & hồi máu | Healing Booster, Healbane | Đủ trâu để vào giao tranh. |
 | Cuối trận: đồ chủ lực | Compress Cooldown, Tankbuster, Boundless Spirit, Superior Cooldown | Đủ tiền thì mua theo thứ tự. |
 | Cuối trận: sống sót | Spirit Resilience, Witchmail | Trận kéo dài thì lên để không bị bắt chết. |
 | Thay thế mạnh | Superior Duration | Thay thế tốt khi cuối trận. |
@@ -3778,9 +3830,10 @@ Max Sợi Chỉ Hút Hồn trước. Dồn sát thương bằng chiêu, lên đ�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Charge, Mystic Regeneration, Extra Regen, Spirit Strike, Grit, Mystic Expansion, Extra Spirit | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
-| Giữa trận: sát thương chiêu | Radiant Regeneration, Torment Pulse, Reactive Barrier | Nguồn sát thương chính của lối. |
-| Giữa trận: hồi chiêu & tầm chiêu | Compress Cooldown, Duration Extender, Superior Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Đi lane (0–8′) | Extra Charge, Mystic Regeneration, Extra Regen, Spirit Strike | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Giữa trận: sát thương chiêu | Radiant Regeneration, Torment Pulse, Extra Spirit | Nguồn sát thương chính của lối. |
+| Giữa trận: hồi chiêu & tầm chiêu | Mystic Expansion, Compress Cooldown, Duration Extender, Superior Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: trâu & hồi máu | Grit, Reactive Barrier | Đủ trâu để vào giao tranh. |
 | Cuối trận | Greater Expansion, Superior Duration, Spirit Snatch, Mystic Vulnerability, Transcendent Cooldown, Escalating Exposure | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Spirit Burn, Healbane | Khi địch hồi máu nhiều. |
 | Kháng phép | Witchmail, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -3803,9 +3856,9 @@ Max Sợi Chỉ Hút Hồn trước. Dồn sát thương bằng chiêu, lên đ�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Charge, Spirit Strike, Mystic Expansion | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Extra Charge, Spirit Strike | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Giữa trận: sát thương chiêu | Torment Pulse, Spirit Snatch, Mystic Vulnerability | Nguồn sát thương chính của lối. |
-| Giữa trận: hồi chiêu & tầm chiêu | Duration Extender, Compress Cooldown, Superior Duration | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: hồi chiêu & tầm chiêu | Mystic Expansion, Duration Extender, Compress Cooldown, Superior Duration | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: trâu & hồi máu | Grit, Weapon Shielding, Healbane, Reactive Barrier | Đủ trâu để vào giao tranh. |
 | Cuối trận: đồ chủ lực | Superior Cooldown, Greater Expansion, Escalating Exposure, Transcendent Cooldown | Đủ tiền thì mua theo thứ tự. |
 | Cuối trận: sống sót | Bullet Resilience, Indomitable | Trận kéo dài thì lên để không bị bắt chết. |
@@ -3830,10 +3883,10 @@ Max Sợi Chỉ Hút Hồn trước. Áp sát đánh cận chiến, đấm lao v
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Charge, Extra Regen, Mystic Regeneration, Spirit Strike, Grit, Mystic Expansion | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Extra Charge, Extra Regen, Mystic Regeneration, Spirit Strike | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Giữa trận: sát thương cận chiến | Torment Pulse, Spirit Snatch, Radiant Regeneration | Nguồn sát thương chính của lối. |
-| Giữa trận: hồi chiêu & tầm chiêu | Duration Extender, Compress Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
-| Giữa trận: trâu & hồi máu | Weapon Shielding, Reactive Barrier, Healbane | Đủ trâu để vào giao tranh. |
+| Giữa trận: hồi chiêu & tầm chiêu | Mystic Expansion, Duration Extender, Compress Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: trâu & hồi máu | Grit, Weapon Shielding, Reactive Barrier, Healbane | Đủ trâu để vào giao tranh. |
 | Cuối trận | Superior Duration, Bullet Resilience, Superior Cooldown, Mystic Vulnerability, Greater Expansion, Rapid Recharge | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Spirit Burn | Khi địch hồi máu nhiều. |
 | Kháng phép | Witchmail, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -3856,7 +3909,7 @@ Max Sợi Chỉ Hút Hồn trước. Dồn sát thương bằng chiêu, lên đ�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Charge, Mystic Regeneration | Mua từ trái sang phải. |
+| Đi lane (0–8′) | Extra Charge, Mystic Regeneration | Mua từ trái sang phải. |
 | Giữa trận: sát thương chiêu | Rapid Rounds, Extended Magazine, Swift Striker, Titanic Magazine, Radiant Regeneration, Mystic Vulnerability, Improved Spirit | Nguồn sát thương chính của lối. |
 | Giữa trận: hồi chiêu & tầm chiêu | Quicksilver Reload, Duration Extender, Compress Cooldown, Rapid Recharge, Mystic Expansion | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: trâu & hồi máu | Healbane, Spirit Lifesteal, Grit, Bullet Resilience, Reactive Barrier | Đủ trâu để vào giao tranh. |
@@ -3885,7 +3938,7 @@ Max Luồng Sáng Hút Hồn trước. Vừa bắn vừa dùng chiêu, đồ chi
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Regen, High-Velocity Rounds, Mystic Expansion, Grit, Mystic Burst | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Extra Regen, High-Velocity Rounds, Mystic Expansion, Grit, Mystic Burst | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Giữa trận: sát thương | Opening Rounds, Suppressor, Torment Pulse | Nguồn sát thương chính của lối. |
 | Giữa trận: hồi chiêu & tầm chiêu | Greater Expansion, Compress Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: trâu & hồi máu | Healbane, Spirit Shielding, Spirit Lifesteal, Weapon Shielding | Đủ trâu để vào giao tranh. |
@@ -3910,8 +3963,9 @@ Max Luồng Sáng Hút Hồn trước. Dồn sát thương bằng chiêu, lên �
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Regen, High-Velocity Rounds, Grit, Spirit Shielding, Mystic Burst, Mystic Expansion | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
-| Giữa trận: sát thương chiêu | Suppressor, Opening Rounds, Torment Pulse, Greater Expansion, Mystic Vulnerability | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Extra Regen, High-Velocity Rounds, Grit, Spirit Shielding | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Giữa trận: sát thương chiêu | Mystic Burst, Suppressor, Opening Rounds, Torment Pulse, Mystic Vulnerability | Nguồn sát thương chính của lối. |
+| Giữa trận: hồi chiêu & tầm chiêu | Mystic Expansion, Greater Expansion | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: trâu & hồi máu | Healbane, Weapon Shielding, Spirit Lifesteal | Đủ trâu để vào giao tranh. |
 | Cuối trận | Tankbuster, Witchmail, Spiritual Overflow, Spellslinger, Escalating Exposure | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Spirit Burn | Khi địch hồi máu nhiều. |
@@ -3934,10 +3988,10 @@ Max Luồng Sáng Hút Hồn trước. Dồn sát thương bằng chiêu, lên �
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Regen, High-Velocity Rounds, Opening Rounds, Mystic Burst, Mystic Expansion, Grit | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Extra Regen, High-Velocity Rounds, Opening Rounds, Mystic Burst, Mystic Expansion | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Giữa trận: sát thương chiêu | Torment Pulse, Tankbuster, Improved Spirit, Mystic Vulnerability | Nguồn sát thương chính của lối. |
 | Giữa trận: hồi chiêu & tầm chiêu | Greater Expansion, Compress Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
-| Giữa trận: trâu & hồi máu | Spirit Shielding, Weapon Shielding, Healbane, Reactive Barrier | Đủ trâu để vào giao tranh. |
+| Giữa trận: trâu & hồi máu | Grit, Spirit Shielding, Weapon Shielding, Healbane, Reactive Barrier | Đủ trâu để vào giao tranh. |
 | Cuối trận | Witchmail, Superior Cooldown, Refresher, Escalating Exposure, Boundless Spirit, Transcendent Cooldown | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Spirit Burn | Khi địch hồi máu nhiều. |
 | Kháng phép | Counterspell, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -3960,7 +4014,7 @@ Max Lăng Kính Hộ Vệ trước. Dồn sát thương bằng chiêu, lên đ�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Regen, High-Velocity Rounds, Mystic Expansion, Mystic Burst | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Extra Regen, High-Velocity Rounds, Mystic Expansion, Mystic Burst | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Giữa trận: sát thương chiêu | Torment Pulse, Opening Rounds, Greater Expansion | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Grit, Spirit Shielding, Healbane, Spirit Lifesteal, Bullet Lifesteal | Đủ trâu để vào giao tranh. |
 | Cuối trận | Mystic Vulnerability, Escalating Exposure, Spellslinger, Leech | Đủ tiền thì mua theo thứ tự. |
@@ -3990,10 +4044,10 @@ Max Dấu Kẻ Rình Mồi trước. Đứng tầm an toàn xả đạn liên t�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Close Quarters, Stalker, Extra Stamina, Rapid Rounds, Kinetic Dash, Extra Health, Sprint Boots | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Close Quarters, Stalker, Extra Stamina, Rapid Rounds, Kinetic Dash | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Giữa trận: sát thương súng | Swift Striker, Point Blank | Nguồn sát thương chính của lối. |
-| Giữa trận: trâu & hồi máu | Fortitude, Bullet Lifesteal | Đủ trâu để vào giao tranh. |
-| Giữa trận: cơ động | Trophy Collector, Enduring Speed | Chạy map, đuổi và thoát. |
+| Giữa trận: trâu & hồi máu | Extra Health, Fortitude, Bullet Lifesteal | Đủ trâu để vào giao tranh. |
+| Giữa trận: cơ động | Sprint Boots, Trophy Collector, Enduring Speed | Chạy map, đuổi và thoát. |
 | Cuối trận | Hunter's Aura, Burst Fire, Lucky Shot, Glass Cannon, Vampiric Burst, Silencer | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Crippling Headshot, Inhibitor, Spirit Burn | Khi địch hồi máu nhiều. |
 | Kháng phép | Spirit Resilience, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -4016,9 +4070,9 @@ Max Dấu Kẻ Rình Mồi trước. Đứng tầm an toàn xả đạn liên t�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Spirit Strike, Stalker, Sprint Boots, Close Quarters | Mua từ trái sang phải. |
-| Giữa trận: sát thương súng | Bullet Resist Shredder, Spirit Snatch, Healbane | Nguồn sát thương chính của lối. |
-| Giữa trận: cơ động | Trophy Collector, Enduring Speed | Chạy map, đuổi và thoát. |
+| Đi lane (0–8′) | Spirit Strike, Stalker | Mua từ trái sang phải. |
+| Giữa trận: sát thương súng | Close Quarters, Bullet Resist Shredder, Spirit Snatch, Healbane | Nguồn sát thương chính của lối. |
+| Giữa trận: cơ động | Sprint Boots, Trophy Collector, Enduring Speed | Chạy map, đuổi và thoát. |
 | Cuối trận | Shadow Weave, Hunter's Aura, Duration Extender, Point Blank, Superior Duration, Spirit Resilience | Đủ tiền thì mua theo thứ tự. |
 | Thay thế mạnh | Glass Cannon | Thay thế tốt khi cuối trận. |
 | Chống hồi máu | Crippling Headshot, Inhibitor, Spirit Burn | Khi địch hồi máu nhiều. |
@@ -4041,8 +4095,8 @@ Max Xé Nát trước. Áp sát đánh cận chiến, đấm lao vào rồi hút
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Melee Lifesteal, Stalker, Mystic Burst, Spirit Strike, Rapid Rounds | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
-| Giữa trận: sát thương cận chiến | Cold Front, Spirit Snatch, Melee Charge, Shadow Weave, Tankbuster | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Melee Lifesteal, Stalker, Mystic Burst, Spirit Strike | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Giữa trận: sát thương cận chiến | Cold Front, Spirit Snatch, Rapid Rounds, Melee Charge, Shadow Weave, Tankbuster | Nguồn sát thương chính của lối. |
 | Giữa trận: hồi chiêu & tầm chiêu | Compress Cooldown, Duration Extender | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: trâu & hồi máu | Extra Health, Sprint Boots, Fortitude | Đủ trâu để vào giao tranh. |
 | Cuối trận | Burst Fire, Hunter's Aura, Arctic Blast, Superior Cooldown, Superior Duration, Spirit Burn | Đủ tiền thì mua theo thứ tự. |
@@ -4068,9 +4122,10 @@ Max Xé Nát trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng v
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Melee Lifesteal, Mystic Burst, Stalker, Sprint Boots, Spirit Strike, Extra Health | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
-| Giữa trận: sát thương | Spirit Snatch, Bullet Resist Shredder, Melee Charge, Shadow Weave, Fortitude, Tankbuster | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Melee Lifesteal, Mystic Burst, Stalker, Sprint Boots, Spirit Strike | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Giữa trận: sát thương | Spirit Snatch, Bullet Resist Shredder, Melee Charge, Shadow Weave, Tankbuster | Nguồn sát thương chính của lối. |
 | Giữa trận: hồi chiêu & tầm chiêu | Compress Cooldown, Duration Extender | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: trâu & hồi máu | Extra Health, Fortitude | Đủ trâu để vào giao tranh. |
 | Giữa trận: cơ động | Trophy Collector, Enduring Speed, Fleetfoot | Chạy map, đuổi và thoát. |
 | Cuối trận | Lifestrike, Hunter's Aura, Superior Cooldown, Crushing Fists, Superior Duration, Spirit Burn | Đủ tiền thì mua theo thứ tự. |
 | Thay thế mạnh | Glass Cannon | Thay thế tốt khi cuối trận. |
@@ -4099,9 +4154,10 @@ Max Bình Đầu Lâu Cảm Tử trước. Lên máu và kháng thật dày, lao
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Restorative Shot, Grit, Extra Spirit, Extra Stamina | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Restorative Shot, Grit, Extra Spirit | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Giữa trận: sát thương | Tesla Bullets, Mystic Shot, Improved Spirit, Torment Pulse, Toxic Bullets | Nguồn sát thương chính của lối. |
-| Giữa trận: trâu & hồi máu | Weapon Shielding, Stamina Mastery, Enchanter's Emblem | Đủ trâu để vào giao tranh. |
+| Giữa trận: trâu & hồi máu | Weapon Shielding, Enchanter's Emblem | Đủ trâu để vào giao tranh. |
+| Giữa trận: cơ động | Extra Stamina, Stamina Mastery | Chạy map, đuổi và thoát. |
 | Cuối trận: đồ chủ lực | Mystic Vulnerability, Escalating Exposure, Capacitor, Spiritual Overflow | Đủ tiền thì mua theo thứ tự. |
 | Cuối trận: sống sót | Spirit Lifesteal, Siphon Bullets | Trận kéo dài thì lên để không bị bắt chết. |
 | Thay thế mạnh | Spirit Burn | Thay thế tốt khi cuối trận. |
@@ -4126,8 +4182,8 @@ Max Đất Nứt Quỷ Vồ trước. Đứng tầm an toàn xả đạn liên t
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Restorative Shot, Grit, Extra Spirit, Extra Stamina, Mystic Shot, Extended Magazine | Mua từ trái sang phải. |
-| Giữa trận: sát thương súng | Mystic Vulnerability, Toxic Bullets, Improved Spirit, Compress Cooldown | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Restorative Shot, Grit, Extra Spirit, Extra Stamina, Mystic Shot | Mua từ trái sang phải. |
+| Giữa trận: sát thương súng | Extended Magazine, Mystic Vulnerability, Toxic Bullets, Improved Spirit, Compress Cooldown | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Stamina Mastery, Spirit Shielding, Spirit Lifesteal | Đủ trâu để vào giao tranh. |
 | Cuối trận | Superior Cooldown, Escalating Exposure, Spiritual Overflow, Boundless Spirit, Siphon Bullets, Silencer | Đủ tiền thì mua theo thứ tự. |
 | Thay thế mạnh | Spirit Burn | Thay thế tốt khi cuối trận. |
@@ -4150,7 +4206,7 @@ Max Bình Đầu Lâu Cảm Tử trước. Lên máu và kháng thật dày, lao
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Restorative Shot, Grit, Extra Stamina | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Restorative Shot, Grit, Extra Stamina | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Giữa trận: sát thương | Tesla Bullets, Torment Pulse, Mystic Vulnerability, Toxic Bullets | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Weapon Shielding, Stamina Mastery, Enchanter's Emblem | Đủ trâu để vào giao tranh. |
 | Cuối trận: đồ chủ lực | Capacitor, Escalating Exposure, Spiritual Overflow | Đủ tiền thì mua theo thứ tự. |
@@ -4175,9 +4231,10 @@ Max Đất Nứt Quỷ Vồ trước. Vừa bắn vừa dùng chiêu, đồ chia
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Restorative Shot, Grit, Extra Spirit, Extra Stamina, Extended Magazine | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
-| Giữa trận: sát thương | Tesla Bullets, Mystic Shot, Improved Spirit, Titanic Magazine, Torment Pulse, Mystic Vulnerability | Nguồn sát thương chính của lối. |
-| Giữa trận: trâu & hồi máu | Enchanter's Emblem, Stamina Mastery, Spirit Lifesteal | Đủ trâu để vào giao tranh. |
+| Đi lane (0–8′) | Restorative Shot, Grit, Extra Spirit | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Giữa trận: sát thương | Extended Magazine, Tesla Bullets, Mystic Shot, Improved Spirit, Titanic Magazine, Torment Pulse, Mystic Vulnerability | Nguồn sát thương chính của lối. |
+| Giữa trận: trâu & hồi máu | Enchanter's Emblem, Spirit Lifesteal | Đủ trâu để vào giao tranh. |
+| Giữa trận: cơ động | Extra Stamina, Stamina Mastery | Chạy map, đuổi và thoát. |
 | Cuối trận | Toxic Bullets, Capacitor, Escalating Exposure, Boundless Spirit, Spiritual Overflow, Siphon Bullets | Đủ tiền thì mua theo thứ tự. |
 | Thay thế mạnh | Spirit Burn | Thay thế tốt khi cuối trận. |
 | Chống hồi máu | Inhibitor, Healbane | Khi địch hồi máu nhiều. |
@@ -4204,8 +4261,8 @@ Max Dao Gây Ngủ trước. Đứng tầm an toàn xả đạn liên tục, đ�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Rapid Rounds, Extra Health, Extra Spirit, Swift Striker, Active Reload | Mua từ trái sang phải. |
-| Giữa trận: sát thương súng | Surge of Power, Bullet Resist Shredder, Burst Fire, Slowing Hex | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Rapid Rounds, Extra Health, Extra Spirit, Swift Striker | Mua từ trái sang phải. |
+| Giữa trận: sát thương súng | Active Reload, Surge of Power, Bullet Resist Shredder, Burst Fire, Slowing Hex | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Battle Vest, Bullet Lifesteal, Fortitude | Đủ trâu để vào giao tranh. |
 | Cuối trận | Tesla Bullets, Vampiric Burst, Ricochet, Capacitor, Silencer | Đủ tiền thì mua theo thứ tự. |
 | Thay thế mạnh | Superior Duration, Mercurial Magnum | Thay thế tốt khi cuối trận. |
@@ -4229,10 +4286,10 @@ Max Dao Gây Ngủ trước. Đứng tầm an toàn xả đạn liên tục, đ�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Spirit, Rapid Rounds, Active Reload, Extra Health, Swift Striker, Sprint Boots | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Extra Spirit, Rapid Rounds, Active Reload, Extra Health, Swift Striker | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Giữa trận: sát thương súng | Slowing Hex, Surge of Power, Burst Fire, Tesla Bullets, Extra Charge | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Fortitude, Battle Vest | Đủ trâu để vào giao tranh. |
-| Giữa trận: cơ động | Fleetfoot, Enduring Speed | Chạy map, đuổi và thoát. |
+| Giữa trận: cơ động | Fleetfoot, Sprint Boots, Enduring Speed | Chạy map, đuổi và thoát. |
 | Cuối trận | Bullet Resist Shredder, Capacitor, Ricochet, Silencer, Spirit Resilience, Rapid Recharge | Đủ tiền thì mua theo thứ tự. |
 | Thay thế mạnh | Spiritual Overflow | Thay thế tốt khi cuối trận. |
 | Chống hồi máu | Crippling Headshot, Inhibitor, Toxic Bullets | Khi địch hồi máu nhiều. |
@@ -4256,9 +4313,9 @@ Max Dao Gây Ngủ trước. Đứng tầm an toàn xả đạn liên tục, đ�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Spirit, Rapid Rounds, Extended Magazine, Swift Striker, Active Reload, Extra Health | Mua từ trái sang phải. |
+| Đi lane (0–8′) | Extra Spirit, Rapid Rounds, Extended Magazine, Swift Striker, Active Reload | Mua từ trái sang phải. |
 | Giữa trận: sát thương súng | Titanic Magazine, Surge of Power, Bullet Resist Shredder, Tesla Bullets, Burst Fire | Nguồn sát thương chính của lối. |
-| Giữa trận: trâu & hồi máu | Battle Vest, Bullet Lifesteal, Fortitude | Đủ trâu để vào giao tranh. |
+| Giữa trận: trâu & hồi máu | Extra Health, Battle Vest, Bullet Lifesteal, Fortitude | Đủ trâu để vào giao tranh. |
 | Giữa trận: cơ động | Sprint Boots, Fleetfoot, Enduring Speed | Chạy map, đuổi và thoát. |
 | Cuối trận | Ricochet, Capacitor, Toxic Bullets, Lucky Shot, Silencer | Đủ tiền thì mua theo thứ tự. |
 | Thay thế mạnh | Mercurial Magnum, Siphon Bullets | Thay thế tốt khi cuối trận. |
@@ -4286,8 +4343,8 @@ Max Thiêu Đốt trước. Vừa bắn vừa dùng chiêu, đồ chia đều s�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Rapid Rounds, Improved Spirit, Swift Striker, Titanic Magazine | Mua từ trái sang phải. |
-| Giữa trận: sát thương | Mystic Vulnerability, Toxic Bullets | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Rapid Rounds, Improved Spirit, Extended Magazine, Swift Striker | Mua từ trái sang phải. |
+| Giữa trận: sát thương | Titanic Magazine, Mystic Vulnerability, Toxic Bullets | Nguồn sát thương chính của lối. |
 | Giữa trận: hồi chiêu & tầm chiêu | Duration Extender, Superior Duration | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: trâu & hồi máu | Healbane, Spirit Lifesteal, Dispel Magic | Đủ trâu để vào giao tranh. |
 | Cuối trận | Spirit Shredder, Escalating Exposure, Ricochet, Spirit Rend, Spiritual Overflow, Boundless Spirit | Đủ tiền thì mua theo thứ tự. |
@@ -4310,8 +4367,9 @@ Max Thiêu Đốt trước. Vừa bắn vừa dùng chiêu, đồ chia đều s�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Spirit, Extended Magazine, Improved Spirit, Duration Extender | Mua từ trái sang phải. |
-| Giữa trận: sát thương | Mystic Vulnerability, Titanic Magazine, Spirit Shredder, Toxic Bullets, Superior Duration | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Extra Spirit, Extended Magazine, Improved Spirit | Mua từ trái sang phải. |
+| Giữa trận: sát thương | Mystic Vulnerability, Titanic Magazine, Spirit Shredder, Toxic Bullets | Nguồn sát thương chính của lối. |
+| Giữa trận: hồi chiêu & tầm chiêu | Duration Extender, Superior Duration | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: trâu & hồi máu | Spirit Lifesteal, Bullet Lifesteal | Đủ trâu để vào giao tranh. |
 | Cuối trận | Spirit Rend, Escalating Exposure, Spiritual Overflow, Boundless Spirit, Leech, Spirit Burn | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Crippling Headshot, Inhibitor, Healbane | Khi địch hồi máu nhiều. |
@@ -4334,7 +4392,7 @@ Max Thiêu Đốt trước. Vừa bắn vừa dùng chiêu, đồ chia đều s�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Spirit, Rapid Rounds, Improved Spirit, Extended Magazine, Swift Striker | Mua từ trái sang phải. |
+| Đi lane (0–8′) | Extra Spirit, Rapid Rounds, Improved Spirit, Extended Magazine, Swift Striker | Mua từ trái sang phải. |
 | Giữa trận: sát thương | Titanic Magazine, Mystic Vulnerability, Toxic Bullets | Nguồn sát thương chính của lối. |
 | Giữa trận: hồi chiêu & tầm chiêu | Duration Extender, Superior Duration | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: trâu & hồi máu | Healbane, Spirit Lifesteal | Đủ trâu để vào giao tranh. |
@@ -4358,8 +4416,9 @@ Max Lướt Lửa trước. Vừa bắn vừa dùng chiêu, đồ chia đều s�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Rapid Rounds, Improved Spirit, Extended Magazine, Extra Health, Swift Striker, Titanic Magazine | Mua từ trái sang phải. |
-| Giữa trận: hồi chiêu & tầm chiêu | Extra Charge, Rapid Recharge, Duration Extender, Toxic Bullets | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Đi lane (0–8′) | Rapid Rounds, Improved Spirit, Extended Magazine, Extra Health, Swift Striker | Mua từ trái sang phải. |
+| Giữa trận: sát thương | Titanic Magazine, Toxic Bullets | Nguồn sát thương chính của lối. |
+| Giữa trận: hồi chiêu & tầm chiêu | Extra Charge, Rapid Recharge, Duration Extender | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: trâu & hồi máu | Spirit Lifesteal, Fortitude | Đủ trâu để vào giao tranh. |
 | Cuối trận | Superior Duration, Mystic Vulnerability, Spiritual Overflow, Boundless Spirit, Ricochet, Escalating Exposure | Đủ tiền thì mua theo thứ tự. |
 | Thay thế mạnh | Spirit Burn | Thay thế tốt khi cuối trận. |
@@ -4387,7 +4446,7 @@ Max Bom Tinh Chất trước. Dồn sát thương bằng chiêu, lên đồ gi�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Regen, Mystic Burst, Mystic Expansion | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Extra Regen, Mystic Burst, Mystic Expansion | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Giữa trận: sát thương chiêu | Improved Spirit, Mystic Vulnerability, Tankbuster, Compress Cooldown | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Spirit Lifesteal, Enchanter's Emblem, Healbane, Bullet Lifesteal | Đủ trâu để vào giao tranh. |
 | Cuối trận | Greater Expansion, Superior Cooldown, Escalating Exposure, Leech, Boundless Spirit, Spirit Burn | Đủ tiền thì mua theo thứ tự. |
@@ -4411,7 +4470,7 @@ Max Bom Tinh Chất trước. Dồn sát thương bằng chiêu, lên đồ gi�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Sprint Boots, Mystic Burst, Extra Spirit, Mystic Expansion, Extra Stamina | Mua từ trái sang phải. |
+| Đi lane (0–8′) | Sprint Boots, Mystic Burst, Extra Spirit, Mystic Expansion, Extra Stamina | Mua từ trái sang phải. |
 | Giữa trận: sát thương chiêu | Suppressor, Tankbuster | Nguồn sát thương chính của lối. |
 | Giữa trận: hồi chiêu & tầm chiêu | Arcane Surge, Compress Cooldown, Superior Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: trâu & hồi máu | Spirit Lifesteal, Enduring Speed | Đủ trâu để vào giao tranh. |
@@ -4436,7 +4495,7 @@ Max Bom Tinh Chất trước. Dồn sát thương bằng chiêu, lên đồ gi�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Regen, Mystic Burst, Mystic Expansion, Arcane Surge | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Extra Regen, Mystic Burst, Mystic Expansion, Arcane Surge | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Farm rừng | Monster Rounds | Đẩy lane xong thì vào rừng farm. |
 | Giữa trận: sát thương chiêu | Mystic Vulnerability, Compress Cooldown, Tankbuster | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Enchanter's Emblem, Spirit Lifesteal, Healbane | Đủ trâu để vào giao tranh. |
@@ -4461,10 +4520,11 @@ Max Bom Tinh Chất trước. Dồn sát thương bằng chiêu, lên đồ gi�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Regen, Mystic Burst, Mystic Expansion, Suppressor, Extra Stamina | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Extra Regen, Mystic Burst, Mystic Expansion, Suppressor | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Giữa trận: sát thương chiêu | Tankbuster, Ballistic Enchantment | Nguồn sát thương chính của lối. |
 | Giữa trận: hồi chiêu & tầm chiêu | Compress Cooldown, Superior Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
-| Giữa trận: trâu & hồi máu | Enchanter's Emblem, Healbane, Spirit Lifesteal, Kinetic Dash | Đủ trâu để vào giao tranh. |
+| Giữa trận: trâu & hồi máu | Enchanter's Emblem, Healbane, Spirit Lifesteal | Đủ trâu để vào giao tranh. |
+| Giữa trận: cơ động | Extra Stamina, Kinetic Dash | Chạy map, đuổi và thoát. |
 | Cuối trận: đồ chủ lực | Mystic Vulnerability, Escalating Exposure, Transcendent Cooldown, Spirit Burn | Đủ tiền thì mua theo thứ tự. |
 | Cuối trận: sống sót | Warp Stone, Cheat Death | Trận kéo dài thì lên để không bị bắt chết. |
 | Thay thế mạnh | Greater Expansion | Thay thế tốt khi cuối trận. |
@@ -4488,7 +4548,7 @@ Max Hút Sinh Mệnh trước. Đứng tầm an toàn xả đạn liên tục, �
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Mystic Burst, Mystic Regeneration, Extra Spirit, Mystic Expansion, Sprint Boots | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Mystic Burst, Mystic Regeneration, Extra Spirit, Mystic Expansion, Sprint Boots | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Giữa trận: sát thương súng | Radiant Regeneration, Mystic Vulnerability, Improved Spirit | Nguồn sát thương chính của lối. |
 | Giữa trận: hồi chiêu & tầm chiêu | Compress Cooldown, Superior Cooldown, Greater Expansion | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: trâu & hồi máu | Spirit Lifesteal, Enduring Speed | Đủ trâu để vào giao tranh. |
@@ -4518,10 +4578,10 @@ Max Sách Gọi Rồng trước. Đứng sau đồng đội, hồi máu, tạo k
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | High-Velocity Rounds, Healing Rite, Grit, Guardian Ward, Extra Spirit, Extra Charge, Sprint Boots, Mystic Expansion, Extra Stamina | Mua từ trái sang phải. |
-| Giữa trận: sức mạnh chiêu | Opening Rounds, Improved Spirit | Nguồn sát thương chính của lối. |
-| Giữa trận: hồi chiêu & tầm chiêu | Compress Cooldown, Superior Cooldown, Duration Extender, Arcane Surge | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
-| Giữa trận: trâu & hồi máu | Trophy Collector, Rescue Beam | Đủ trâu để vào giao tranh. |
+| Đi lane (0–8′) | High-Velocity Rounds, Healing Rite, Grit, Guardian Ward, Extra Spirit, Extra Charge | Mua từ trái sang phải. |
+| Giữa trận: sức mạnh chiêu | Opening Rounds, Improved Spirit, Rescue Beam | Nguồn sát thương chính của lối. |
+| Giữa trận: hồi chiêu & tầm chiêu | Mystic Expansion, Compress Cooldown, Superior Cooldown, Duration Extender, Arcane Surge | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: cơ động | Sprint Boots, Trophy Collector, Extra Stamina | Chạy map, đuổi và thoát. |
 | Cuối trận | Rapid Recharge, Greater Expansion, Superior Duration, Transcendent Cooldown, Divine Barrier, Boundless Spirit | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Spirit Burn, Healbane | Khi địch hồi máu nhiều. |
 | Kháng phép | Indomitable, Spellbreaker, Spirit Shielding | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -4543,8 +4603,9 @@ Max Sách Gọi Rồng trước. Đứng sau đồng đội, hồi máu, tạo k
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | High-Velocity Rounds, Opening Rounds, Grit, Guardian Ward, Extra Charge, Extra Spirit, Healing Rite, Mystic Expansion | Mua từ trái sang phải. |
-| Giữa trận: hồi chiêu & tầm chiêu | Improved Spirit, Compress Cooldown, Duration Extender, Superior Cooldown, Greater Expansion, Superior Duration | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Đi lane (0–8′) | High-Velocity Rounds, Opening Rounds, Grit, Guardian Ward, Extra Charge, Extra Spirit | Mua từ trái sang phải. |
+| Giữa trận: sức mạnh chiêu | Healing Rite, Improved Spirit | Nguồn sát thương chính của lối. |
+| Giữa trận: hồi chiêu & tầm chiêu | Mystic Expansion, Compress Cooldown, Duration Extender, Superior Cooldown, Greater Expansion, Superior Duration | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Cuối trận | Rapid Recharge, Transcendent Cooldown, Mystic Vulnerability, Boundless Spirit, Refresher, Spirit Burn | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Healbane | Khi địch hồi máu nhiều. |
 | Kháng phép | Indomitable, Spellbreaker, Spirit Shielding | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -4565,8 +4626,8 @@ Max Sách Gọi Rồng trước. Dồn sát thương bằng chiêu, lên đồ g
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Sprint Boots, Trophy Collector, Extra Charge | Mua từ trái sang phải. |
-| Giữa trận: hồi chiêu & tầm chiêu | Mystic Expansion, Slowing Hex, Rapid Recharge, Compress Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Đi lane (0–8′) | Sprint Boots, Trophy Collector | Mua từ trái sang phải. |
+| Giữa trận: hồi chiêu & tầm chiêu | Mystic Expansion, Extra Charge, Slowing Hex, Rapid Recharge, Compress Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Cuối trận | Vortex Web, Superior Cooldown, Duration Extender, Greater Expansion, Superior Duration, Transcendent Cooldown | Đủ tiền thì mua theo thứ tự. |
 | Thay thế mạnh | Refresher | Thay thế tốt khi cuối trận. |
 | Chống hồi máu | Spirit Burn, Healbane | Khi địch hồi máu nhiều. |
@@ -4589,10 +4650,10 @@ Max Giữ Chân Người Đọc trước. Đứng sau đồng đội, hồi máu
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | High-Velocity Rounds, Grit, Opening Rounds, Guardian Ward, Healing Rite, Mystic Expansion, Extra Spirit | Mua từ trái sang phải. |
-| Giữa trận: sức mạnh chiêu | Alchemical Fire, Improved Spirit | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | High-Velocity Rounds, Grit, Opening Rounds, Guardian Ward, Healing Rite | Mua từ trái sang phải. |
+| Giữa trận: sức mạnh chiêu | Extra Spirit, Alchemical Fire, Improved Spirit | Nguồn sát thương chính của lối. |
 | Giữa trận: khống chế | Slowing Hex, Knockdown | Làm chậm, hất ngã, câm lặng để giữ mục tiêu cho đồng đội. |
-| Giữa trận: hồi chiêu & tầm chiêu | Arcane Surge, Compress Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: hồi chiêu & tầm chiêu | Mystic Expansion, Arcane Surge, Compress Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: trâu & hồi máu | Spirit Shielding, Extra Stamina, Healbane | Đủ trâu để vào giao tranh. |
 | Cuối trận | Divine Barrier, Greater Expansion, Superior Cooldown, Superior Duration, Boundless Spirit, Transcendent Cooldown | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Spirit Burn | Khi địch hồi máu nhiều. |
@@ -4615,10 +4676,11 @@ Max Hào Quang Nhân Vật Chính trước. Dồn sát thương bằng chiêu, l
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | High-Velocity Rounds, Grit, Opening Rounds, Guardian Ward, Trophy Collector, Extra Charge, Mystic Expansion, Extra Spirit | Mua từ trái sang phải. |
+| Đi lane (0–8′) | High-Velocity Rounds, Grit, Opening Rounds, Guardian Ward, Sprint Boots | Mua từ trái sang phải. |
+| Giữa trận: sát thương chiêu | Extra Spirit, Healbane, Improved Spirit | Nguồn sát thương chính của lối. |
 | Giữa trận: khống chế | Slowing Hex, Knockdown | Làm chậm, hất ngã, câm lặng để giữ mục tiêu cho đồng đội. |
-| Giữa trận: hồi chiêu & tầm chiêu | Arcane Surge, Compress Cooldown, Improved Spirit, Duration Extender, Superior Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
-| Giữa trận: trâu & hồi máu | Extra Stamina, Healbane | Đủ trâu để vào giao tranh. |
+| Giữa trận: hồi chiêu & tầm chiêu | Extra Charge, Mystic Expansion, Arcane Surge, Compress Cooldown, Duration Extender, Superior Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: cơ động | Trophy Collector, Extra Stamina | Chạy map, đuổi và thoát. |
 | Cuối trận | Greater Expansion, Rapid Recharge, Divine Barrier, Superior Duration, Transcendent Cooldown, Boundless Spirit | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Spirit Burn | Khi địch hồi máu nhiều. |
 | Kháng phép | Indomitable, Spellbreaker, Spirit Shielding | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -4644,8 +4706,8 @@ Max Ném Gối trước. Dồn sát thương bằng chiêu, lên đồ giảm h�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Spirit, Extra Charge, Grit, Mystic Expansion, Mystic Burst, Improved Spirit | Mua từ trái sang phải. |
-| Giữa trận: sát thương chiêu | Mystic Vulnerability, Tankbuster | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Extra Spirit, Extra Charge, Grit, Mystic Expansion, Mystic Burst | Mua từ trái sang phải. |
+| Giữa trận: sát thương chiêu | Improved Spirit, Mystic Vulnerability, Tankbuster | Nguồn sát thương chính của lối. |
 | Giữa trận: hồi chiêu & tầm chiêu | Rapid Recharge, Compress Cooldown, Greater Expansion | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: trâu & hồi máu | Guardian Ward, Healing Booster | Đủ trâu để vào giao tranh. |
 | Cuối trận | Superior Cooldown, Torment Pulse, Boundless Spirit, Healing Tempo, Transcendent Cooldown, Spirit Burn | Đủ tiền thì mua theo thứ tự. |
@@ -4670,8 +4732,8 @@ Max Ném Gối trước. Áp sát đánh cận chiến, đấm lao vào rồi h�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Healing Rite, Extra Spirit | Mua từ trái sang phải. |
-| Giữa trận: sát thương cận chiến | Slowing Hex, Improved Spirit | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Healing Rite | Mua từ trái sang phải. |
+| Giữa trận: sát thương cận chiến | Slowing Hex, Extra Spirit, Improved Spirit | Nguồn sát thương chính của lối. |
 | Giữa trận: hồi chiêu & tầm chiêu | Arcane Surge, Duration Extender | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: trâu & hồi máu | Extra Stamina, Healing Booster | Đủ trâu để vào giao tranh. |
 | Cuối trận | Superior Cooldown, Superior Duration, Healing Tempo, Boundless Spirit, Transcendent Cooldown | Đủ tiền thì mua theo thứ tự. |
@@ -4696,9 +4758,10 @@ Max Đi Ké trước. Đứng sau đồng đội, hồi máu, tạo khiên và c
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Charge, Grit, Extra Stamina, Extra Spirit, Arcane Surge, Mystic Expansion, Healing Rite | Mua từ trái sang phải. |
-| Giữa trận: sức mạnh chiêu | Improved Spirit, Healing Booster, Rapid Recharge, Knockdown | Nguồn sát thương chính của lối. |
-| Giữa trận: hồi máu & bảo vệ đồng đội | Guardian Ward, Healing Nova | Giữ đồng đội sống trong giao tranh. |
+| Đi lane (0–8′) | Extra Charge, Grit, Extra Stamina, Extra Spirit, Arcane Surge | Mua từ trái sang phải. |
+| Giữa trận: sức mạnh chiêu | Improved Spirit, Healing Booster, Knockdown | Nguồn sát thương chính của lối. |
+| Giữa trận: hồi máu & bảo vệ đồng đội | Healing Rite, Guardian Ward, Healing Nova | Giữ đồng đội sống trong giao tranh. |
+| Giữa trận: hồi chiêu & tầm chiêu | Mystic Expansion, Rapid Recharge | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Cuối trận | Greater Expansion, Echo Shard, Transcendent Cooldown, Boundless Spirit, Healing Tempo, Divine Barrier | Đủ tiền thì mua theo thứ tự. |
 | Thay thế mạnh | Torment Pulse, Escalating Exposure | Thay thế tốt khi cuối trận. |
 | Chống hồi máu | Spirit Burn, Healbane | Khi địch hồi máu nhiều. |
@@ -4721,10 +4784,11 @@ Max Đi Ké trước. Đứng sau đồng đội, hồi máu, tạo khiên và c
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Close Quarters, Extra Charge, Grit, Extra Spirit, Sprint Boots, Guardian Ward, Healing Rite, Mystic Expansion | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Close Quarters, Extra Charge, Grit, Extra Spirit, Sprint Boots | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Giữa trận: sức mạnh chiêu | Decay, Improved Spirit | Nguồn sát thương chính của lối. |
-| Giữa trận: hồi chiêu & tầm chiêu | Arcane Surge, Compress Cooldown, Rapid Recharge, Duration Extender | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
-| Giữa trận: trâu & hồi máu | Enchanter's Emblem, Healbane, Healing Booster, Healing Nova | Đủ trâu để vào giao tranh. |
+| Giữa trận: hồi máu & bảo vệ đồng đội | Guardian Ward, Healing Rite, Healing Nova | Giữ đồng đội sống trong giao tranh. |
+| Giữa trận: hồi chiêu & tầm chiêu | Arcane Surge, Mystic Expansion, Compress Cooldown, Rapid Recharge, Duration Extender | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: trâu & hồi máu | Enchanter's Emblem, Healbane, Healing Booster | Đủ trâu để vào giao tranh. |
 | Giữa trận: cơ động | Trophy Collector, Extra Stamina | Chạy map, đuổi và thoát. |
 | Cuối trận | Superior Cooldown, Greater Expansion, Superior Duration, Divine Barrier, Transcendent Cooldown, Boundless Spirit | Đủ tiền thì mua theo thứ tự. |
 | Thay thế mạnh | Mystic Reverb, Escalating Exposure | Thay thế tốt khi cuối trận. |
@@ -4749,8 +4813,8 @@ Max Ném Gối trước. Dồn sát thương bằng chiêu, lên đồ giảm h�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Spirit, Extra Charge, Grit, Mystic Expansion, Mystic Burst, Improved Spirit | Mua từ trái sang phải. |
-| Giữa trận: sát thương chiêu | Mystic Vulnerability, Tankbuster | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Extra Spirit, Extra Charge, Grit, Mystic Expansion, Mystic Burst | Mua từ trái sang phải. |
+| Giữa trận: sát thương chiêu | Improved Spirit, Mystic Vulnerability, Tankbuster | Nguồn sát thương chính của lối. |
 | Giữa trận: hồi chiêu & tầm chiêu | Rapid Recharge, Compress Cooldown, Greater Expansion | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: trâu & hồi máu | Guardian Ward, Healing Booster | Đủ trâu để vào giao tranh. |
 | Cuối trận | Superior Cooldown, Torment Pulse, Boundless Spirit, Healing Tempo, Transcendent Cooldown, Spirit Burn | Đủ tiền thì mua theo thứ tự. |
@@ -4779,7 +4843,7 @@ Max Quá Tải Năng Lượng trước. Dồn sát thương bằng chiêu, lên 
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Charge, Extra Spirit, Mystic Expansion, Extra Regen | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Extra Charge, Extra Spirit, Mystic Expansion, Extra Regen | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Farm rừng | Monster Rounds, Cultist Sacrifice | Đẩy lane xong thì vào rừng farm. |
 | Giữa trận: sát thương chiêu | Intensifying Magazine, Improved Spirit, Mystic Vulnerability, Toxic Bullets | Nguồn sát thương chính của lối. |
 | Giữa trận: hồi chiêu & tầm chiêu | Duration Extender, Greater Expansion, Superior Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
@@ -4806,11 +4870,11 @@ Max Cầu Sét trước. Dồn sát thương bằng chiêu, lên đồ giảm h�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Regen, High-Velocity Rounds, Opening Rounds, Extra Health, Mystic Expansion, Extra Charge | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Extra Regen, High-Velocity Rounds, Opening Rounds | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Farm rừng | Monster Rounds | Đẩy lane xong thì vào rừng farm. |
 | Giữa trận: sát thương chiêu | Suppressor, Extra Spirit, Improved Spirit, Mystic Vulnerability, Ballistic Enchantment | Nguồn sát thương chính của lối. |
-| Giữa trận: hồi chiêu & tầm chiêu | Duration Extender, Superior Duration | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
-| Giữa trận: trâu & hồi máu | Enchanter's Emblem, Healbane, Spirit Lifesteal | Đủ trâu để vào giao tranh. |
+| Giữa trận: hồi chiêu & tầm chiêu | Mystic Expansion, Duration Extender, Superior Duration, Extra Charge | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: trâu & hồi máu | Enchanter's Emblem, Extra Health, Healbane, Spirit Lifesteal | Đủ trâu để vào giao tranh. |
 | Cuối trận | Escalating Exposure, Rapid Recharge, Boundless Spirit, Spirit Burn, Infuser, Spiritual Overflow | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Toxic Bullets | Khi địch hồi máu nhiều. |
 | Kháng phép | Indomitable, Spirit Resilience, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -4833,7 +4897,7 @@ Max Quá Tải Năng Lượng trước. Dồn sát thương bằng chiêu, lên 
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Grit, Arcane Surge | Mua từ trái sang phải. |
+| Đi lane (0–8′) | Grit, Arcane Surge | Mua từ trái sang phải. |
 | Farm rừng | Monster Rounds, Cultist Sacrifice | Đẩy lane xong thì vào rừng farm. |
 | Giữa trận: sát thương chiêu | Spirit Shredder, Mystic Vulnerability, Bullet Resist Shredder, Duration Extender | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Spirit Shielding, Healbane, Spirit Lifesteal | Đủ trâu để vào giao tranh. |
@@ -4858,11 +4922,12 @@ Max Quá Tải Năng Lượng trước. Vừa bắn vừa dùng chiêu, đồ ch
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Battle Vest, Extra Stamina, Suppressor | Mua từ trái sang phải. |
+| Đi lane (0–8′) | Battle Vest | Mua từ trái sang phải. |
 | Farm rừng | Monster Rounds, Cultist Sacrifice | Đẩy lane xong thì vào rừng farm. |
-| Giữa trận: sát thương | Mystic Vulnerability, Spirit Shredder, Improved Spirit | Nguồn sát thương chính của lối. |
+| Giữa trận: sát thương | Suppressor, Mystic Vulnerability, Spirit Shredder, Improved Spirit | Nguồn sát thương chính của lối. |
 | Giữa trận: hồi chiêu & tầm chiêu | Arcane Surge, Duration Extender | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
-| Giữa trận: trâu & hồi máu | Enchanter's Emblem, Healbane, Spirit Lifesteal, Fleetfoot, Bullet Lifesteal, Debuff Reducer | Đủ trâu để vào giao tranh. |
+| Giữa trận: trâu & hồi máu | Enchanter's Emblem, Healbane, Spirit Lifesteal, Bullet Lifesteal, Debuff Reducer | Đủ trâu để vào giao tranh. |
+| Giữa trận: cơ động | Extra Stamina, Fleetfoot | Chạy map, đuổi và thoát. |
 | Cuối trận: đồ chủ lực | Superior Duration, Toxic Bullets, Escalating Exposure, Boundless Spirit | Đủ tiền thì mua theo thứ tự. |
 | Cuối trận: sống sót | Leech, Unstoppable | Trận kéo dài thì lên để không bị bắt chết. |
 | Thay thế mạnh | Lightning Scroll | Thay thế tốt khi cuối trận. |
@@ -4890,10 +4955,10 @@ Max Xuất Quân Hậu trước. Dồn sát thương bằng chiêu, lên đồ g
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Spirit, Mystic Expansion, Improved Spirit, Mystic Burst, Compress Cooldown, Extra Stamina | Mua từ trái sang phải. |
-| Giữa trận: sát thương chiêu | Tankbuster, Mystic Slow, Mystic Vulnerability | Nguồn sát thương chính của lối. |
-| Giữa trận: hồi chiêu & tầm chiêu | Superior Cooldown, Greater Expansion | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
-| Giữa trận: trâu & hồi máu | Enchanter's Emblem, Stamina Mastery | Đủ trâu để vào giao tranh. |
+| Đi lane (0–8′) | Extra Spirit, Mystic Expansion, Improved Spirit, Mystic Burst | Mua từ trái sang phải. |
+| Giữa trận: sát thương chiêu | Enchanter's Emblem, Tankbuster, Mystic Slow, Mystic Vulnerability | Nguồn sát thương chính của lối. |
+| Giữa trận: hồi chiêu & tầm chiêu | Compress Cooldown, Superior Cooldown, Greater Expansion | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: cơ động | Extra Stamina, Stamina Mastery | Chạy map, đuổi và thoát. |
 | Cuối trận | Warp Stone, Boundless Spirit, Spirit Burn, Transcendent Cooldown, Lightning Scroll, Escalating Exposure | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Healbane | Khi địch hồi máu nhiều. |
 | Kháng phép | Indomitable, Spellbreaker, Spirit Resilience | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -4914,10 +4979,10 @@ Max Xuất Quân Hậu trước. Dồn sát thương bằng chiêu, lên đồ g
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Spirit, Mystic Burst, Mystic Expansion, Extra Stamina, Grit | Mua từ trái sang phải. |
+| Đi lane (0–8′) | Extra Spirit, Mystic Burst, Mystic Expansion, Extra Stamina | Mua từ trái sang phải. |
 | Giữa trận: sát thương chiêu | Improved Spirit, Mystic Vulnerability, Tankbuster | Nguồn sát thương chính của lối. |
 | Giữa trận: hồi chiêu & tầm chiêu | Compress Cooldown, Superior Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
-| Giữa trận: trâu & hồi máu | Guardian Ward, Stamina Mastery | Đủ trâu để vào giao tranh. |
+| Giữa trận: trâu & hồi máu | Grit, Guardian Ward, Stamina Mastery | Đủ trâu để vào giao tranh. |
 | Cuối trận | Greater Expansion, Boundless Spirit, Transcendent Cooldown, Escalating Exposure, Spirit Burn, Divine Barrier | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Healbane | Khi địch hồi máu nhiều. |
 | Kháng phép | Indomitable, Spellbreaker, Spirit Resilience | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -4938,10 +5003,10 @@ Max Xuất Quân Hậu trước. Dồn sát thương bằng chiêu, lên đồ g
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Spirit, Extra Regen, Improved Spirit, Mystic Burst, Opening Rounds, Mystic Expansion, Extra Stamina | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Extra Spirit, Extra Regen, Improved Spirit, Mystic Burst, Opening Rounds, Mystic Expansion | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Giữa trận: sát thương chiêu | Tankbuster, Mystic Vulnerability | Nguồn sát thương chính của lối. |
 | Giữa trận: hồi chiêu & tầm chiêu | Compress Cooldown, Superior Cooldown, Greater Expansion | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
-| Giữa trận: trâu & hồi máu | Grit, Enchanter's Emblem, Healbane, Guardian Ward | Đủ trâu để vào giao tranh. |
+| Giữa trận: trâu & hồi máu | Grit, Enchanter's Emblem, Extra Stamina, Healbane, Guardian Ward | Đủ trâu để vào giao tranh. |
 | Cuối trận | Stamina Mastery, Mystic Slow, Boundless Spirit, Spirit Burn, Transcendent Cooldown, Escalating Exposure | Đủ tiền thì mua theo thứ tự. |
 | Kháng phép | Indomitable, Spellbreaker, Spirit Resilience | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Giải khống chế | Divine Barrier, Reactive Barrier, Dispel Magic | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
@@ -4962,8 +5027,9 @@ Max Khai Cuộc Tượng trước. Dồn sát thương bằng chiêu, lên đồ
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Spirit, Mystic Burst, Mystic Expansion, Improved Spirit, Suppressor | Mua từ trái sang phải. |
-| Giữa trận: sát thương chiêu | Tankbuster, Extra Stamina, Mystic Vulnerability, Mystic Slow | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Extra Spirit, Mystic Burst, Mystic Expansion, Improved Spirit | Mua từ trái sang phải. |
+| Giữa trận: sát thương chiêu | Tankbuster, Extra Stamina, Mystic Vulnerability | Nguồn sát thương chính của lối. |
+| Giữa trận: khống chế | Suppressor, Mystic Slow | Làm chậm, hất ngã, câm lặng để giữ mục tiêu cho đồng đội. |
 | Giữa trận: hồi chiêu & tầm chiêu | Greater Expansion, Arcane Surge, Compress Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Cuối trận | Superior Cooldown, Boundless Spirit, Magic Carpet, Spirit Burn, Escalating Exposure, Lightning Scroll | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Healbane | Khi địch hồi máu nhiều. |
@@ -4985,8 +5051,9 @@ Max Thế Trận Xe trước. Dồn sát thương bằng chiêu, lên đồ gi�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | High-Velocity Rounds, Extra Spirit, Extra Stamina, Mystic Burst, Mystic Expansion, Improved Spirit | Mua từ trái sang phải. |
-| Giữa trận: hồi chiêu & tầm chiêu | Compress Cooldown, Superior Cooldown, Greater Expansion, Tankbuster, Duration Extender | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Đi lane (0–8′) | High-Velocity Rounds, Extra Spirit, Extra Stamina, Mystic Burst, Mystic Expansion | Mua từ trái sang phải. |
+| Giữa trận: sát thương chiêu | Improved Spirit, Tankbuster | Nguồn sát thương chính của lối. |
+| Giữa trận: hồi chiêu & tầm chiêu | Compress Cooldown, Superior Cooldown, Greater Expansion, Duration Extender | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Cuối trận | Superior Duration, Mystic Vulnerability, Stamina Mastery, Spirit Burn, Boundless Spirit, Mystic Reverb | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Healbane | Khi địch hồi máu nhiều. |
 | Kháng phép | Indomitable, Spellbreaker, Spirit Resilience | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -5011,9 +5078,9 @@ Max Cơn Thịnh Nộ Của Chúa trước. Đứng tầm an toàn xả đạn l
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Restorative Shot, Close Quarters, Extended Magazine, Battle Vest, Rapid Rounds | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Restorative Shot, Close Quarters, Extended Magazine, Battle Vest | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Farm rừng | Monster Rounds, Cultist Sacrifice | Đẩy lane xong thì vào rừng farm. |
-| Giữa trận: sát thương súng | Titanic Magazine, Swift Striker, Slowing Bullets | Nguồn sát thương chính của lối. |
+| Giữa trận: sát thương súng | Rapid Rounds, Titanic Magazine, Swift Striker, Slowing Bullets | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Bullet Lifesteal, Fortitude | Đủ trâu để vào giao tranh. |
 | Giữa trận: cơ động | Sprint Boots, Enduring Speed, Fleetfoot | Chạy map, đuổi và thoát. |
 | Cuối trận: đồ chủ lực | Weighted Shots, Silencer | Đủ tiền thì mua theo thứ tự. |
@@ -5039,8 +5106,9 @@ Max Cơn Thịnh Nộ Của Chúa trước. Đứng tầm an toàn xả đạn l
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Restorative Shot, Close Quarters, Intensifying Magazine, Sprint Boots, Extended Magazine, Extra Charge | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
-| Giữa trận: hồi chiêu & tầm chiêu | Hollow Point, Mystic Expansion, Rapid Recharge | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Đi lane (0–8′) | Restorative Shot, Close Quarters, Intensifying Magazine, Sprint Boots | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Giữa trận: sát thương súng | Extended Magazine, Hollow Point | Nguồn sát thương chính của lối. |
+| Giữa trận: hồi chiêu & tầm chiêu | Extra Charge, Mystic Expansion, Rapid Recharge | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: trâu & hồi máu | Extra Health, Fortitude | Đủ trâu để vào giao tranh. |
 | Giữa trận: cơ động | Enduring Speed, Fleetfoot | Chạy map, đuổi và thoát. |
 | Cuối trận: đồ chủ lực | Ballistic Enchantment, Escalating Resilience, Ricochet | Đủ tiền thì mua theo thứ tự. |
@@ -5066,11 +5134,11 @@ Max Cơn Thịnh Nộ Của Chúa trước. Đứng tầm an toàn xả đạn l
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Restorative Shot, Close Quarters, Battle Vest, Extra Charge | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Restorative Shot, Close Quarters, Battle Vest | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Giữa trận: sát thương súng | Rapid Rounds, Hollow Point, Swift Striker, Point Blank | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Extra Health, Fortitude | Đủ trâu để vào giao tranh. |
 | Giữa trận: cơ động | Sprint Boots, Enduring Speed, Fleetfoot | Chạy map, đuổi và thoát. |
-| Cuối trận: đồ chủ lực | Rapid Recharge, Spellslinger, Silencer | Đủ tiền thì mua theo thứ tự. |
+| Cuối trận: đồ chủ lực | Extra Charge, Rapid Recharge, Spellslinger, Silencer | Đủ tiền thì mua theo thứ tự. |
 | Cuối trận: sống sót | Spirit Resilience, Siphon Bullets | Trận kéo dài thì lên để không bị bắt chết. |
 | Chống hồi máu | Inhibitor, Crippling Headshot | Khi địch hồi máu nhiều. |
 | Kháng phép | Spellbreaker, Indomitable, Counterspell | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -5093,8 +5161,9 @@ Max Cơn Thịnh Nộ Của Chúa trước. Đứng tầm an toàn xả đạn l
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Restorative Shot, Close Quarters, Opening Rounds, Weakening Headshot, Extra Charge | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
-| Giữa trận: sát thương súng | Berserker, Hollow Point, Mystic Expansion | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Restorative Shot, Close Quarters, Opening Rounds | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Giữa trận: sát thương súng | Weakening Headshot, Berserker, Hollow Point | Nguồn sát thương chính của lối. |
+| Giữa trận: hồi chiêu & tầm chiêu | Extra Charge, Mystic Expansion | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: trâu & hồi máu | Battle Vest, Bullet Lifesteal | Đủ trâu để vào giao tranh. |
 | Giữa trận: cơ động | Sprint Boots, Enduring Speed | Chạy map, đuổi và thoát. |
 | Cuối trận | Recharging Rush, Rapid Recharge, Ballistic Enchantment, Vampiric Burst, Crippling Headshot, Silencer | Đủ tiền thì mua theo thứ tự. |
@@ -5120,9 +5189,9 @@ Max Cơn Thịnh Nộ Của Chúa trước. Đứng tầm an toàn xả đạn l
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Restorative Shot, Extra Health, Extended Magazine | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Restorative Shot, Extra Health | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Farm rừng | Monster Rounds, Cultist Sacrifice | Đẩy lane xong thì vào rừng farm. |
-| Giữa trận: sát thương súng | Rapid Rounds, Swift Striker, Titanic Magazine, Hollow Point | Nguồn sát thương chính của lối. |
+| Giữa trận: sát thương súng | Extended Magazine, Rapid Rounds, Swift Striker, Titanic Magazine, Hollow Point | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Battle Vest, Fortitude, Bullet Lifesteal | Đủ trâu để vào giao tranh. |
 | Giữa trận: cơ động | Sprint Boots, Enduring Speed, Fleetfoot | Chạy map, đuổi và thoát. |
 | Cuối trận: đồ chủ lực | Berserker, Silencer | Đủ tiền thì mua theo thứ tự. |
@@ -5153,8 +5222,9 @@ Max Điện Kích Phản Đòn trước. Dồn sát thương bằng chiêu, lên
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Spirit, Improved Spirit, Spirit Lifesteal, Mystic Expansion | Mua từ trái sang phải. |
-| Giữa trận: sát thương chiêu | Torment Pulse, Healing Booster, Mystic Vulnerability | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Extra Spirit, Improved Spirit | Mua từ trái sang phải. |
+| Giữa trận: sát thương chiêu | Torment Pulse, Mystic Expansion, Mystic Vulnerability | Nguồn sát thương chính của lối. |
+| Giữa trận: trâu & hồi máu | Spirit Lifesteal, Healing Booster | Đủ trâu để vào giao tranh. |
 | Giữa trận: cơ động | Sprint Boots, Enduring Speed | Chạy map, đuổi và thoát. |
 | Cuối trận | Infuser, Compress Cooldown, Escalating Exposure, Superior Cooldown, Greater Expansion, Transcendent Cooldown | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Spirit Burn, Healbane | Khi địch hồi máu nhiều. |
@@ -5177,9 +5247,10 @@ Max Điện Kích Phản Đòn trước. Dồn sát thương bằng chiêu, lên
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Spirit, Extra Regen, Healing Booster, Sprint Boots, Spirit Lifesteal, Extra Charge, Mystic Expansion | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
-| Giữa trận: sát thương chiêu | Enduring Speed, Mystic Vulnerability, Improved Spirit | Nguồn sát thương chính của lối. |
-| Giữa trận: hồi chiêu & tầm chiêu | Compress Cooldown, Greater Expansion | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Đi lane (0–8′) | Extra Spirit, Extra Regen, Healing Booster | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Giữa trận: sát thương chiêu | Spirit Lifesteal, Mystic Vulnerability, Improved Spirit | Nguồn sát thương chính của lối. |
+| Giữa trận: hồi chiêu & tầm chiêu | Extra Charge, Mystic Expansion, Compress Cooldown, Greater Expansion | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: cơ động | Sprint Boots, Enduring Speed | Chạy map, đuổi và thoát. |
 | Cuối trận | Escalating Exposure, Superior Cooldown, Transcendent Cooldown, Boundless Spirit, Refresher, Healing Tempo | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Spirit Burn, Healbane | Khi địch hồi máu nhiều. |
 | Kháng phép | Witchmail, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
@@ -5202,9 +5273,9 @@ Max Điện Kích Phản Đòn trước. Dồn sát thương bằng chiêu, lên
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Spirit, Extra Regen, Mystic Expansion | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Extra Spirit, Extra Regen | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Giữa trận: sát thương chiêu | Torment Pulse, Improved Spirit, Mystic Vulnerability | Nguồn sát thương chính của lối. |
-| Giữa trận: hồi chiêu & tầm chiêu | Extra Charge, Compress Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: hồi chiêu & tầm chiêu | Mystic Expansion, Extra Charge, Compress Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: trâu & hồi máu | Healing Booster, Spirit Lifesteal | Đủ trâu để vào giao tranh. |
 | Giữa trận: cơ động | Sprint Boots, Enduring Speed, Fleetfoot | Chạy map, đuổi và thoát. |
 | Cuối trận | Infuser, Escalating Exposure, Greater Expansion, Superior Cooldown, Rapid Recharge, Refresher | Đủ tiền thì mua theo thứ tự. |
@@ -5229,8 +5300,9 @@ Max Xác Sống Trỗi Dậy trước. Áp sát đánh cận chiến, đấm lao
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Extra Spirit, Improved Spirit, Extra Charge, Melee Lifesteal, Mystic Expansion | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
-| Giữa trận: sát thương cận chiến | Torment Pulse, Mystic Vulnerability, Compress Cooldown | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Extra Spirit, Improved Spirit, Extra Charge, Melee Lifesteal | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Giữa trận: sát thương cận chiến | Torment Pulse, Mystic Vulnerability | Nguồn sát thương chính của lối. |
+| Giữa trận: hồi chiêu & tầm chiêu | Mystic Expansion, Compress Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: trâu & hồi máu | Spirit Lifesteal, Healing Booster | Đủ trâu để vào giao tranh. |
 | Giữa trận: cơ động | Sprint Boots, Enduring Speed | Chạy map, đuổi và thoát. |
 | Cuối trận: đồ chủ lực | Greater Expansion, Escalating Exposure, Superior Cooldown, Transcendent Cooldown | Đủ tiền thì mua theo thứ tự. |
@@ -5260,7 +5332,7 @@ Max Cọc Trói trước. Đứng tầm an toàn xả đạn liên tục, đồ 
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | High-Velocity Rounds, Extra Spirit, Improved Spirit, Extra Charge | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | High-Velocity Rounds, Extra Spirit, Improved Spirit, Extra Charge | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Giữa trận: sát thương súng | Rapid Recharge, Rapid Rounds, Swift Striker, Long Range, Sharpshooter, Extended Magazine | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Battle Vest, Bullet Lifesteal | Đủ trâu để vào giao tranh. |
 | Giữa trận: cơ động | Sprint Boots, Enduring Speed | Chạy map, đuổi và thoát. |
@@ -5287,10 +5359,11 @@ Max Cất Cánh trước. Đứng tầm an toàn xả đạn liên tục, đồ 
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | High-Velocity Rounds, Opening Rounds, Extra Spirit, Extra Charge, Improved Spirit, Sprint Boots | Mua từ trái sang phải. |
-| Giữa trận: sát thương súng | Rapid Rounds, Long Range, Swift Striker, Sharpshooter, Extended Magazine, Titanic Magazine | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | High-Velocity Rounds, Opening Rounds, Extra Spirit, Extra Charge | Mua từ trái sang phải. |
+| Giữa trận: sát thương súng | Improved Spirit, Rapid Rounds, Long Range, Swift Striker, Sharpshooter, Extended Magazine, Titanic Magazine | Nguồn sát thương chính của lối. |
 | Giữa trận: hồi chiêu & tầm chiêu | Quicksilver Reload, Rapid Recharge | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
-| Giữa trận: trâu & hồi máu | Battle Vest, Enduring Speed, Bullet Lifesteal | Đủ trâu để vào giao tranh. |
+| Giữa trận: trâu & hồi máu | Battle Vest, Bullet Lifesteal | Đủ trâu để vào giao tranh. |
+| Giữa trận: cơ động | Sprint Boots, Enduring Speed | Chạy map, đuổi và thoát. |
 | Cuối trận | Burst Fire, Spellslinger, Vampiric Burst, Mercurial Magnum | Đủ tiền thì mua theo thứ tự. |
 | Thay thế mạnh | Crippling Headshot | Thay thế tốt khi cuối trận. |
 | Chống hồi máu | Spirit Burn | Khi địch hồi máu nhiều. |
@@ -5313,8 +5386,8 @@ Max Cất Cánh trước. Đứng tầm an toàn xả đạn liên tục, đồ 
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Mystic Burst, Extra Spirit, Sprint Boots, Extra Charge, Trophy Collector, High-Velocity Rounds, Rapid Rounds | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
-| Giữa trận: sát thương súng | Rapid Recharge, Long Range, Sharpshooter, Improved Spirit, Burst Fire, Counterspell | Nguồn sát thương chính của lối. |
+| Đi lane (0–8′) | Mystic Burst, Extra Spirit, Sprint Boots, Extra Charge, Trophy Collector | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Giữa trận: sát thương súng | High-Velocity Rounds, Rapid Recharge, Long Range, Rapid Rounds, Sharpshooter, Improved Spirit, Burst Fire, Counterspell | Nguồn sát thương chính của lối. |
 | Giữa trận: cơ động | Enduring Speed, Fleetfoot | Chạy map, đuổi và thoát. |
 | Cuối trận: đồ chủ lực | Blood Tribute, Boundless Spirit, Spellslinger, Lucky Shot | Đủ tiền thì mua theo thứ tự. |
 | Cuối trận: sống sót | Bullet Lifesteal, Vampiric Burst | Trận kéo dài thì lên để không bị bắt chết. |
@@ -5340,7 +5413,7 @@ Max Cất Cánh trước. Đứng tầm an toàn xả đạn liên tục, đồ 
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane (0–10′) | Restorative Shot, Rapid Rounds, Battle Vest, Extra Charge | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
+| Đi lane (0–8′) | Restorative Shot, Rapid Rounds, Battle Vest, Extra Charge | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Giữa trận: sát thương súng | Bullet Resist Shredder, High-Velocity Rounds, Rapid Recharge, Swift Striker, Active Reload, Long Range, Sharpshooter | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Fleetfoot, Bullet Lifesteal | Đủ trâu để vào giao tranh. |
 | Cuối trận: đồ chủ lực | Burst Fire, Spellslinger, Armor Piercer | Đủ tiền thì mua theo thứ tự. |
