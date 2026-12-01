@@ -58,6 +58,18 @@ async function getJson(path: string, { cacheRaw = true } = {}): Promise<unknown>
 
 const sortName = (n: string) => n.replace(/^The\s+/i, "");
 
+/** Độ khó 4 mức theo bảng phân loại trong game (API chỉ có 3 mức): 1 Dễ · 2 Bình thường · 3 Thử thách · 4 Khó */
+const DIFFICULTY: Record<string, number> = Object.fromEntries(
+  (
+    [
+      [4, "Sinclair"],
+      [3, "The Doorman,Holliday,Solomon,Pocket,Viscous,Shiv,Paradox,Silver,Celeste,Mina,Lash"],
+      [2, "Baba,Yamato,Apollo,Violet,Calico,Deadman Danny,Vyper,Vindicta,Billy,Mirage,Bebop,Grey Talon,Nurse Harrow,Venator,Ivy,Drifter,Lady Geist,Rem,Dynamo,Kelvin,Victor,Abrams,Paige"],
+      [1, "Wraith,Haze,McGinnis,Infernus,Warden,Mo & Krill,Graves,Seven,Rat King"],
+    ] as const
+  ).flatMap(([lv, names]) => names.split(",").map((n) => [n, lv])),
+);
+
 function toHero(r: Raw): Hero | null {
   const id = num(r.id);
   const name = str(r.name);
@@ -88,7 +100,8 @@ function toHero(r: Raw): Hero | null {
     tags: info.tags ?? (Array.isArray(r.tags) ? r.tags.map(str).filter(Boolean) : []),
     playstyle: stripHtml(info.playstyle ?? str(desc.playstyle)),
     lore: stripHtml(info.lore ?? str(desc.lore)),
-    complexity: num(r.complexity),
+    // Tướng mới chưa có trong bảng: quy 3 mức của API sang 4 mức (3 → Thử thách)
+    complexity: DIFFICULTY[name] ?? num(r.complexity),
     weaponClass: str(heroItems.weapon_primary) || null,
     card: pickImage(images, [
       "icon_hero_card_webp",

@@ -91,7 +91,34 @@ function phaseCosts(groups: ItemGroup[], itemMap: Map<number, Item>) {
   return out;
 }
 
-type Drag ={ id: string; mode: "move" | "resize"; sx: number; sy: number; g: ItemGroup; colW: number };
+const overlap = (a: ItemGroup, b: ItemGroup) => a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h;
+
+/**
+ * Xếp lại bảng như trình soạn build trong game: khung `fixedId` (đang kéo) giữ chỗ, khung bị lấn
+ * bị đẩy xuống dưới (dây chuyền), rồi mọi khung khác trôi lên lấp chỗ trống.
+ */
+export function arrange(groups: ItemGroup[], fixedId?: string): ItemGroup[] {
+  const fixed = groups.find((g) => g.id === fixedId);
+  const rest = groups.filter((g) => g !== fixed).sort((a, b) => a.y - b.y || a.x - b.x);
+  // Đẩy xuống
+  const pushed: ItemGroup[] = fixed ? [fixed] : [];
+  for (const g of rest) {
+    const n = { ...g };
+    for (let hit; (hit = pushed.find((o) => overlap(n, o))); ) n.y = hit.y + hit.h;
+    pushed.push(n);
+  }
+  // Trôi lên
+  const placed: ItemGroup[] = fixed ? [fixed] : [];
+  for (const g of pushed.filter((g) => g !== fixed).sort((a, b) => a.y - b.y || a.x - b.x)) {
+    const n = { ...g };
+    while (n.y > 0 && !placed.some((o) => overlap({ ...n, y: n.y - 1 }, o))) n.y--;
+    placed.push(n);
+  }
+  return groups.map((g) => placed.find((p) => p.id === g.id)!);
+}
+
+/** base: bảng lúc bắt đầu kéo — mỗi lần chuột di chuyển xếp lại từ đây nên khung bị đẩy sẽ về chỗ cũ khi kéo lui */
+type Drag = { id: string; mode: "move" | "resize"; sx: number; sy: number; g: ItemGroup; base: ItemGroup[]; colW: number };
 
 /**
  * Bảng khung trang bị. Người xem: chỉ xem. Admin: kéo tiêu đề để dời khung, kéo góc phải dưới để đổi
@@ -132,7 +159,7 @@ export function ItemBoard({
     e.stopPropagation();
     dragged.current = false;
     (e.currentTarget as HTMLElement).setPointerCapture(e.pointerId);
-    drag.current = { id: g.id, mode, sx: e.clientX, sy: e.clientY, g, colW: boardRef.current.clientWidth / BOARD_COLS };
+    drag.current = { id: g.id, mode, sx: e.clientX, sy: e.clientY, g, base: groups, colW: boardRef.current.clientWidth / BOARD_COLS };
   };
   const move = (e: React.PointerEvent) => {
     const d = drag.current;
@@ -144,17 +171,13 @@ export function ItemBoard({
       d.mode === "move"
         ? { x: Math.min(BOARD_COLS - g.w, Math.max(0, g.x + dx)), y: Math.max(0, g.y + dy) }
         : { w: Math.min(BOARD_COLS - g.x, Math.max(2, g.w + dx)), h: Math.max(2, g.h + dy) };
-    const cur = groups.find((x) => x.id === d.id);
-    if (!cur || !Object.entries(patch).some(([k, v]) => cur[k as keyof ItemGroup] !== v)) return;
-    // Không cho khung chồng lên khung khác: chạm là dừng
-    const n = { ...cur, ...patch };
-    const hit = groups.some(
-      (o) => o.id !== n.id && n.x < o.x + o.w && o.x < n.x + n.w && n.y < o.y + o.h && o.y < n.y + n.h,
+    const next = arrange(
+      d.base.map((x) => (x.id === d.id ? { ...x, ...patch } : x)),
+      d.id,
     );
-    if (!hit) {
-      dragged.current = true;
-      update(d.id, patch);
-    }
+    if (next.every((n, i) => (["x", "y", "w", "h"] as const).every((k) => n[k] === groups[i]?.[k]))) return;
+    dragged.current = true;
+    onChange?.(next.map((n, i) => ({ ...groups[i], x: n.x, y: n.y, w: n.w, h: n.h })));
   };
   const end = () => (drag.current = null);
 
@@ -237,7 +260,7 @@ export function ItemBoard({
                       onPointerDown={(e) => e.stopPropagation()}
                       onClick={(e) => {
                         e.stopPropagation();
-                        if (confirm(`Xoá khung "${g.name}"?`)) onChange?.(groups.filter((x) => x.id !== g.id));
+                        if (confirm(`Xoá khung "${g.name}"?`)) onChange?.(arrange(groups.filter((x) => x.id !== g.id)));
                       }}
                       className="text-text/40 hover:text-danger"
                       aria-label={`Xoá khung ${g.name}`}
