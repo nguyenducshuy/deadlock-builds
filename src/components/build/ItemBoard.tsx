@@ -315,18 +315,18 @@ function ItemPicker({
                   const on = group.items.includes(i.id);
                   const st = i.slot ? SLOT_STYLE[i.slot] : null;
                   return (
-                    <button
-                      key={i.id}
-                      type="button"
-                      title={`${i.name}${i.nameAlt ? ` · ${i.nameAlt}` : ""}`}
-                      onClick={() => onToggle(i.id)}
-                      className={`relative grid aspect-square place-items-center rounded-md border ${st?.border ?? "border-line"} ${st?.bg ?? ""} ${
-                        on ? "ring-2 ring-gold" : "opacity-85 hover:opacity-100"
-                      }`}
-                    >
-                      {i.image && <img src={img(i.image, 96)} alt={i.name} loading="lazy" className="h-[70%] w-[70%] object-contain" />}
-                      {on && <span className="absolute right-0.5 top-0 text-xs font-black text-gold">✓</span>}
-                    </button>
+                    <Hover key={i.id} content={<ItemTooltipCard item={i} />} className="block" tapToOpen={false}>
+                      <button
+                        type="button"
+                        onClick={() => onToggle(i.id)}
+                        className={`relative grid aspect-square w-full place-items-center rounded-md border ${st?.border ?? "border-line"} ${st?.bg ?? ""} ${
+                          on ? "ring-2 ring-gold" : "opacity-85 hover:opacity-100"
+                        }`}
+                      >
+                        {i.image && <img src={img(i.image, 96)} alt={i.name} loading="lazy" className="h-[70%] w-[70%] object-contain" />}
+                        {on && <span className="absolute right-0.5 top-0 text-xs font-black text-gold">✓</span>}
+                      </button>
+                    </Hover>
                   );
                 })}
               </div>
