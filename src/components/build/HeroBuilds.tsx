@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState, useTransition } from "react";
+import { useEffect, useMemo, useState, useTransition } from "react";
 import { deleteBuild, saveBuild } from "@/app/admin/actions";
 import { createClient } from "@/lib/supabase/client";
 import type { Build, Item, ItemGroup } from "@/lib/types";
@@ -20,12 +20,15 @@ const prep = (b: Build): Build => ({ ...b, item_groups: withLayout(b.item_groups
 export function HeroBuilds({
   heroId,
   heroName,
+  heroColor,
   abilities,
   published,
   items,
 }: {
   heroId: number;
   heroName: string;
+  /** Màu tướng: tooltip nằm ngoài màn tướng (portal) nên phải truyền tay cho icon kỹ năng */
+  heroColor: string | null;
   abilities: Item[];
   published: Build[];
   items: Item[] | null;
@@ -53,6 +56,18 @@ export function HeroBuilds({
   }, [isAdmin, heroId]);
 
   const active = builds.find((b) => b.id === activeId) ?? builds[0] ?? null;
+
+  // Trang bị phù phép theo từng kỹ năng (hiện cạnh tên kỹ năng ở bảng nâng kỹ năng)
+  const imbued = useMemo(() => {
+    const bySlot: Item[][] = [[], [], [], []];
+    const map = new Map((items ?? []).map((i) => [i.id, i]));
+    for (const g of active?.item_groups ?? [])
+      for (const [id, slot] of Object.entries(g.imbue ?? {})) {
+        const it = map.get(Number(id));
+        if (it && g.items.includes(it.id) && bySlot[slot] && !bySlot[slot].includes(it)) bySlot[slot].push(it);
+      }
+    return bySlot;
+  }, [active, items]);
 
   const patch = (p: Partial<Build>) => {
     if (!active) return;
@@ -183,6 +198,7 @@ export function HeroBuilds({
             <h3 className="mb-2 font-display text-xl text-white">Thứ tự nâng kỹ năng</h3>
             <SkillPath
               abilities={abilities}
+              imbued={imbued}
               order={active.ability_order}
               onChange={isAdmin ? (ability_order) => patch({ ability_order }) : undefined}
             />
@@ -194,6 +210,7 @@ export function HeroBuilds({
               groups={active.item_groups}
               items={items}
               abilities={abilities}
+              heroColor={heroColor}
               onChange={isAdmin ? (item_groups) => patch({ item_groups }) : undefined}
             />
           </div>

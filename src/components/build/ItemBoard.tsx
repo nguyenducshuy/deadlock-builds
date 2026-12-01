@@ -29,12 +29,37 @@ export function withLayout(groups: Partial<ItemGroup>[]): ItemGroup[] {
   }));
 }
 
-/** Icon kỹ năng tròn (giống bảng nâng kỹ năng) */
-function AbilityDot({ ability, slot, className = "h-5 w-5" }: { ability?: Item; slot: number; className?: string }) {
+/** Icon kỹ năng tròn (giống bảng nâng kỹ năng), có số chiêu 1–4 ở góc như phím trong game */
+function AbilityDot({ ability, slot, className = "h-5 w-5", big = false }: { ability?: Item; slot: number; className?: string; big?: boolean }) {
   return (
     <span className={`relative grid shrink-0 place-items-center rounded-full ability-dot ring-1 ring-black/60 ${className}`}>
-      {ability?.image ? <img src={img(ability.image, 64)} alt="" className="h-[70%] w-[70%] object-contain" /> : <span className="text-[10px] font-bold">{slot + 1}</span>}
+      {ability?.image && <img src={img(ability.image, 64)} alt="" className="h-[65%] w-[65%] object-contain" />}
+      <span
+        className={`absolute rounded bg-black/85 font-black text-white ${
+          big ? "-bottom-1 -right-1.5 px-1 text-[11px] leading-[15px]" : "-bottom-1 -right-1.5 px-[3px] text-[9px] leading-[12px]"
+        }`}
+      >
+        {slot + 1}
+      </span>
     </span>
+  );
+}
+
+/** Dòng "Phù phép cho: [icon] Tên (English) · Chiêu N" đặt trên tooltip trang bị */
+function ImbueBanner({ ability, slot, heroColor }: { ability?: Item; slot: number; heroColor: string | null }) {
+  return (
+    <div
+      className="mb-1.5 flex items-center gap-2 rounded-lg border border-[#8d7dd8]/60 bg-[#221c3a] px-3 py-2 text-sm shadow-lg"
+      style={heroColor ? ({ "--hero": heroColor } as React.CSSProperties) : undefined}
+    >
+      <span className="shrink-0 font-bold text-[#c9b8ff]">Phù phép cho:</span>
+      <AbilityDot ability={ability} slot={slot} className="h-7 w-7" big />
+      <span className="min-w-0 truncate">
+        <b className="text-white">{ability?.name ?? `Chiêu ${slot + 1}`}</b>
+        {ability?.nameAlt && <span className="text-text/60"> ({ability.nameAlt})</span>}
+      </span>
+      <span className="ml-auto shrink-0 rounded bg-black/40 px-1.5 text-xs font-bold text-white">Chiêu {slot + 1}</span>
+    </div>
   );
 }
 
@@ -44,12 +69,14 @@ function ItemTile({
   item,
   imbueSlot,
   abilities,
+  heroColor,
   onRemove,
 }: {
   item: Item;
   /** Ô kỹ năng được phù phép (chỉ với trang bị phù phép) */
   imbueSlot?: number;
   abilities: Item[];
+  heroColor: string | null;
   onRemove?: () => void;
 }) {
   const style = item.slot ? SLOT_STYLE[item.slot] : null;
@@ -63,26 +90,23 @@ function ItemTile({
             {["I", "II", "III", "IV"][item.tier - 1]}
           </span>
         )}
-        {isImbue(item) &&
-          (imbueSlot != null ? (
-            <span className="absolute -left-1.5 -top-1.5" title={`Phù phép cho: ${ability?.name ?? `kỹ năng ${imbueSlot + 1}`}`}>
-              <AbilityDot ability={ability} slot={imbueSlot} />
-            </span>
-          ) : (
-            onRemove && (
-              <span
-                className="absolute -left-1.5 -top-1.5 grid h-5 w-5 animate-pulse place-items-center rounded-full bg-[#8d7dd8] text-[11px] font-black text-white ring-1 ring-black/60"
-                title="Chưa chọn kỹ năng phù phép — bấm khung để chọn"
-              >
-                ?
-              </span>
-            )
-          ))}
+        {isImbue(item) && imbueSlot == null && onRemove && (
+          <span
+            className="absolute -left-1.5 -top-1.5 grid h-5 w-5 animate-pulse place-items-center rounded-full bg-[#8d7dd8] text-[11px] font-black text-white ring-1 ring-black/60"
+            title="Chưa chọn kỹ năng phù phép — bấm khung để chọn"
+          >
+            ?
+          </span>
+        )}
       </div>
       <span className="line-clamp-2 w-full text-center text-[11px] leading-tight text-text/80 [overflow-wrap:anywhere]">{item.name}</span>
+      {/* Kỹ năng được phù phép: icon cỡ như bảng nâng kỹ năng + số chiêu */}
       {isImbue(item) && imbueSlot != null && (
-        <span className="line-clamp-1 w-full text-center text-[10px] font-semibold leading-tight text-[#c9b8ff]">
-          ↳ {ability?.name ?? `Kỹ năng ${imbueSlot + 1}`}
+        <span className="flex items-center gap-1" title={`Phù phép cho chiêu ${imbueSlot + 1}${ability ? `: ${ability.name}` : ""}`}>
+          <span className="text-base font-bold leading-none text-[#c9b8ff]" aria-hidden>
+            ↳
+          </span>
+          <AbilityDot ability={ability} slot={imbueSlot} className="h-7 w-7" big />
         </span>
       )}
       {onRemove && (
@@ -101,7 +125,19 @@ function ItemTile({
     </div>
   );
   return (
-    <Hover content={<ItemTooltipCard item={item} />} tapToOpen={!onRemove}>
+    <Hover
+      content={
+        isImbue(item) && imbueSlot != null ? (
+          <div className="w-[460px] max-w-[calc(100vw-16px)]">
+            <ImbueBanner ability={ability} slot={imbueSlot} heroColor={heroColor} />
+            <ItemTooltipCard item={item} />
+          </div>
+        ) : (
+          <ItemTooltipCard item={item} />
+        )
+      }
+      tapToOpen={!onRemove}
+    >
       {tile}
     </Hover>
   );
@@ -172,12 +208,14 @@ export function ItemBoard({
   groups,
   items,
   abilities,
+  heroColor,
   onChange,
 }: {
   groups: ItemGroup[];
   items: Item[] | null;
   /** 4 kỹ năng của tướng — để chọn/hiện kỹ năng được phù phép */
   abilities: Item[];
+  heroColor: string | null;
   onChange?: (groups: ItemGroup[]) => void;
 }) {
   const edit = Boolean(onChange);
@@ -337,6 +375,7 @@ export function ItemBoard({
                       item={item}
                       imbueSlot={g.imbue?.[item.id]}
                       abilities={abilities}
+                      heroColor={heroColor}
                       onRemove={edit ? () => update(g.id, { items: g.items.filter((id) => id !== item.id) }) : undefined}
                     />
                   ))}

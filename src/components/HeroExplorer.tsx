@@ -372,6 +372,7 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
               key={hero.id}
               heroId={hero.id}
               heroName={hero.name}
+              heroColor={hero.color}
               abilities={d.abilities}
               published={builds}
               items={heroItems}

@@ -23,10 +23,13 @@ function Unlock() {
  */
 export function SkillPath({
   abilities,
+  imbued,
   order,
   onChange,
 }: {
   abilities: Item[];
+  /** Trang bị phù phép cho từng kỹ năng (theo ô 0–3), hiện icon cạnh tên kỹ năng */
+  imbued?: Item[][];
   order: number[];
   onChange?: (order: number[]) => void;
 }) {
@@ -62,7 +65,19 @@ export function SkillPath({
               <tr key={slot}>
                 {/* Cột kỹ năng dính bên trái khi cuộn ngang trên điện thoại */}
                 <td className="sticky left-0 z-10 bg-[#1b1f1e]">
-                  {a ? <Hover content={<AbilityTooltipCard ability={a} />}>{label}</Hover> : label}
+                  <div className="flex items-center">
+                    {a ? <Hover content={<AbilityTooltipCard ability={a} />}>{label}</Hover> : label}
+                    {/* Trang bị phù phép cho kỹ năng này */}
+                    {imbued?.[slot]?.map((it) => (
+                      <span
+                        key={it.id}
+                        title={`Phù phép: ${it.name}`}
+                        className="-ml-1 mr-1.5 grid h-6 w-6 shrink-0 place-items-center rounded-md bg-[#2c2550] ring-1 ring-[#8d7dd8]"
+                      >
+                        {it.image && <img src={img(it.image, 64)} alt={`Phù phép: ${it.name}`} className="h-4 w-4 object-contain" />}
+                      </span>
+                    ))}
+                  </div>
                 </td>
                 {Array.from({ length: COLS }, (_, col) => {
                   const s = steps[col];
