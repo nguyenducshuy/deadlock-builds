@@ -334,7 +334,7 @@ Max Xung Động Năng trước. Dồn sát thương bằng chiêu, lên đồ g
 | Giải khống chế | Debuff Reducer, Reactive Barrier, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
 
 ```
-Nâng kỹ năng: max Xung Động Năng, rồi Hào Quang Hồi Phục, rồi Hoá Lượng Tử, rồi Hố Đen Trong Tay.
+Nâng kỹ năng: max Xung Động Năng, rồi Hào Quang Hồi Phục, rồi Hố Đen Trong Tay, rồi Hoá Lượng Tử.
 Không nên mua: Transcendent Cooldown, Slowing Hex, Silence Wave, Knockdown (thắng thấp hơn món cùng giá).
 Số liệu 30 ngày: 57,9% số trận chơi lối này, thắng 51,3%.
 ```
