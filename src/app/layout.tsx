@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import localFont from "next/font/local";
 import Link from "next/link";
 import { NavLinks } from "@/components/NavLinks";
+import { og } from "@/lib/seo";
 import "./globals.css";
 
 // Radiance: phông chữ thân + tiêu đề của Deadlock khi chạy tiếng Việt (xem src/fonts/VALVE-FONTS.txt).
@@ -21,6 +22,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://buildlock.vercel.app"),
   title:{ default: "Deadlock Builds", template: "%s · Deadlock Builds" },
   description: "Build đồ, thứ tự nâng kỹ năng và thông số trang bị cho các tướng Deadlock.",
+  openGraph: og("/", "Deadlock Builds", "Build đồ, thứ tự nâng kỹ năng và thông số trang bị cho các tướng Deadlock."),
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

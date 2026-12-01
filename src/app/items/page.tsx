@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
 import { ItemShop } from "@/components/ItemShop";
 import { getItemUsage, getShopItems, withUsage } from "@/lib/deadlock";
+import { og } from "@/lib/seo";
 
 export const revalidate = 3600;
-export const metadata: Metadata = { title: "Trang bị", description: "Toàn bộ trang bị trong shop Deadlock kèm thông số." };
+const DESC = "Toàn bộ trang bị trong shop Deadlock kèm thông số.";
+export const metadata: Metadata = { title: "Trang bị", description: DESC, openGraph: og("/items", "Trang bị · Deadlock Builds", DESC) };
 
 export default async function ItemsPage() {
   const [items, usage] = await Promise.all([getShopItems(), getItemUsage()]);

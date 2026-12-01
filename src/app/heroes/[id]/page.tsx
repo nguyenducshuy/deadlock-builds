@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { HeroExplorer } from "@/components/HeroExplorer";
 import { getHero, getHeroes } from "@/lib/deadlock";
 import { getExplorerData } from "@/lib/explorerData";
+import { og } from "@/lib/seo";
 
 export const revalidate = 300;
 
@@ -15,7 +16,12 @@ type Props = { params: Promise<{ id: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const hero = await getHero(Number((await params).id));
-  return { title: hero ? `Build ${hero.name}` : "Tướng", description: hero?.role };
+  const title = hero ? `Build ${hero.name}` : "Tướng";
+  return {
+    title,
+    description: hero?.role,
+    openGraph: og(`/heroes/${(await params).id}`, `${title} · Deadlock Builds`, hero?.role),
+  };
 }
 
 /** Trang tướng = màn chọn tướng với tướng này được chọn sẵn */
