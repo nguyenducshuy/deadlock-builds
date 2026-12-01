@@ -1,4 +1,5 @@
 import vi from "@/data/vi.json";
+import viExtra from "@/data/vi-extra.json";
 import type { AbilityTooltip, ItemTooltip, Stat, StatTone, TooltipBlock } from "./types";
 
 /**
@@ -17,6 +18,8 @@ const VI_FILTERS = vi.filters as Record<string, string>;
 /** Nhãn tiếng Anh của API → tiếng Việt (học từ dữ liệu, xem scripts/build-vi.mjs) */
 const VI_LABELS_EN = vi.labelsEn as Record<string, string>;
 const VI_HEADERS_EN = vi.headersEn as Record<string, string>;
+/** Dịch bổ sung (tay) cho câu / nhãn / tiêu đề mà gói Việt hoá chưa có hoặc đã cũ */
+const VI_EXTRA = viExtra as { texts: Record<string, string>; labels: Record<string, string>; headers: Record<string, string>; names: Record<string, string> };
 
 const str = (v: unknown) => (typeof v === "string" ? v : typeof v === "number" ? String(v) : "");
 const obj = (v: unknown): Raw => (v && typeof v === "object" && !Array.isArray(v) ? (v as Raw) : {});
@@ -204,11 +207,12 @@ function scaleOf(p: Raw): Stat["scale"] {
 
 function labelOf(props: Raw, key: string) {
   const en = str(obj(props[key]).label).trim();
-  return VI_LABELS[key] ?? VI_LABELS_EN[en] ?? LABEL_VI[en] ?? en;
+  return VI_LABELS[key] ?? VI_LABELS_EN[en] ?? LABEL_VI[en] ?? VI_EXTRA.labels[en] ?? en;
 }
 
 /** Tiêu đề nhóm thông số ("On Wall Hit:") → tiếng Việt */
-const headerVi = (en: string) => VI_HEADERS_EN[en] ?? HEADER_VI[en] ?? (en.startsWith("#") ? "" : en);
+const headerVi = (en: string) =>
+  VI_HEADERS_EN[en] ?? HEADER_VI[en] ?? VI_EXTRA.headers[en] ?? (en.startsWith("#") ? "" : en);
 
 function stat(props: Raw, key: string, override?: { value: unknown; forceSign?: boolean }): Stat | null {
   const p = obj(props[key]);
@@ -257,6 +261,9 @@ function importantStat(props: Raw, p: Raw): Stat | null {
   };
 }
 
+/** Dòng nâng cấp tăng hệ số theo Sức Mạnh Phép / Vũ Khí (không phải giá trị cộng thẳng) */
+const isScaleUpgrade = (u: unknown) => str(obj(u).upgrade_type) === "EAddToScale" || Boolean(str(obj(u).scale_stat_filter));
+
 /** Chỉ số cộng thêm dạng [{name, bonus}] */
 const bonusStats = (props: Raw, list: unknown[]) =>
   list
@@ -304,6 +311,7 @@ function numbersIn(english: string): string[] {
 function fill(template: string, value: (key: string) => string | null, english = ""): string {
   const fallback = numbersIn(english);
   let index = 0;
+  let sentenceStart = true;
   return template
     .replace(
       /\{g:citadel_inline_attribute:'([^']+)'\}/g,
@@ -311,10 +319,56 @@ function fill(template: string, value: (key: string) => string | null, english =
     )
     .replace(/\{g:citadel_binding:'([^']+)'\}/g, (_, k: string) => `<span class="keycap">${KEYS_VI[k] ?? k}</span>`)
     .replace(/\{i:[A-Za-z0-9_]+\}/g, "N")
-    .replace(/\{s:([A-Za-z0-9_]+)\}/g, (_, k: string) => {
+    .replace(/\{s:([A-Za-z0-9_]+)\}/g, (m, k: string, offset: number, whole: string) => {
+      // Tên tướng (game tự chèn) → "bạn", viết hoa nếu đứng đầu câu; không chiếm số thứ tự trong bản tiếng Anh
+      if (k === "hero_name") {
+        sentenceStart = !whole.slice(0, offset).replace(/<[^>]+>/g, "").trim() || /[.!?:]\s*(<[^>]+>\s*)*$/.test(whole.slice(0, offset));
+        return sentenceStart ? "Bạn" : "bạn";
+      }
       const i = index++;
       return value(k) ?? fallback[i] ?? "?";
     });
+}
+
+/**
+ * Bản Việt hoá đã cũ so với game (game đổi chỉ số, gói dịch chưa cập nhật): số biến {s:…} trong bản dịch
+ * khác số con số trong bản tiếng Anh hiện tại mà lại có biến không tìm được giá trị → không dùng bản dịch đó.
+ */
+function staleVi(template: string, value: (key: string) => string | null, english: string): boolean {
+  const keys = [...template.matchAll(/\{s:([A-Za-z0-9_]+)\}/g)].map((m) => m[1]).filter((k) => k !== "hero_name");
+  if (!keys.length) return false;
+  const missing = keys.some((k) => value(k) == null);
+  return missing && keys.length !== numbersIn(english).length;
+}
+
+/**
+ * Câu tiếng Anh chưa có trong gói Việt hoá → bản dịch bổ sung (src/data/vi-extra.json), khớp theo câu đã bỏ
+ * thẻ HTML và thay mọi con số bằng "#"; số thật lấy lại từ bản tiếng Anh theo thứ tự.
+ */
+export const normEn = (html: string) =>
+  html
+    .replace(/<svg[\s\S]*?<\/svg>/gi, "")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/&nbsp;/g, " ")
+    .replace(/\d+(?:\.\d+)?/g, "#")
+    .replace(/\s+([.,:;!?)%])/g, "$1")
+    .replace(/\(\s+/g, "(")
+    .replace(/\s+/g, " ")
+    .trim();
+
+function extraVi(english: string): string | null {
+  const vi = VI_EXTRA.texts[normEn(english)];
+  if (!vi) return null;
+  const nums = numbersIn(english);
+  let i = 0;
+  return vi.replace(/#/g, () => `<span class="highlight">${nums[i++] ?? "#"}</span>`);
+}
+
+/** Bản dịch gói Việt hoá nếu còn khớp game, không thì bản dịch bổ sung, cuối cùng giữ tiếng Anh */
+function translate(viTemplate: string | undefined, value: (key: string) => string | null, english: string): string {
+  const out = viTemplate && !staleVi(viTemplate, value, english) ? fill(viTemplate, value, english) : fill(english, value, english);
+  // Bản dịch bổ sung áp lên câu đang hiện (kể cả câu trong gói Việt hoá còn sót tiếng Anh)
+  return extraVi(out) ?? out;
 }
 
 const rawNumber = (v: unknown) => {
@@ -342,7 +396,7 @@ export function buildItemTooltip(r: Raw): ItemTooltip {
       const a = obj(attr);
       const loc = str(a.loc_string);
       if (loc) {
-        const text = !usedViDesc && viDesc ? fill(viDesc, propValue, loc) : loc;
+        const text = !usedViDesc && viDesc ? translate(viDesc, propValue, loc) : (extraVi(loc) ?? loc);
         usedViDesc ||= Boolean(viDesc);
         block.html += (block.html ? "<br>" : "") + sanitize(text);
       }
@@ -363,7 +417,7 @@ export function buildItemTooltip(r: Raw): ItemTooltip {
   // Trang bị không có tooltip_sections: dùng mô tả chung
   if (!blocks.length) {
     const en = str(obj(r.description).desc);
-    const text = viDesc ? fill(viDesc, propValue, en) : en;
+    const text = translate(viDesc, propValue, en);
     if (text) blocks.push({ kind: "passive", cooldown: null, html: sanitize(text), important: [], basic: [] });
   }
   // Hồi chiêu của trang bị nội tại không nằm trong section "active"
@@ -419,12 +473,12 @@ export function buildAbilityTooltip(r: Raw): AbilityTooltip {
     const basic = stats(props, arr(s.basic_properties));
     [...groups.flatMap((g) => g.stats), ...basic].forEach((st) => shown.add(st.key));
     const en = str(s.loc_string);
-    const loc = i === 0 && viDesc.desc ? fill(viDesc.desc, propValue, en) : en;
+    const loc = i === 0 ? translate(viDesc.desc, propValue, en) : (extraVi(en) ?? en);
     sections.push({ html: sanitize(loc), groups, basic });
   });
   if (!sections.length) {
     const en = str(description.desc);
-    const loc = viDesc.desc ? fill(viDesc.desc, propValue, en) : en;
+    const loc = translate(viDesc.desc, propValue, en);
     sections.push({ html: sanitize(loc), groups: [], basic: [] });
   }
 
@@ -432,14 +486,22 @@ export function buildAbilityTooltip(r: Raw): AbilityTooltip {
     .slice(0, 3)
     .map((u, i) => {
       const list = arr(obj(u).property_upgrades);
-      const bonus = new Map(list.map((p) => [str(obj(p).name), rawNumber(obj(p).bonus)] as const));
+      // Một bậc có thể ghi 2 dòng cùng tên: giá trị (+14) và hệ số Phép/Vũ Khí (+0,16 × Phép).
+      // Trước đây dòng hệ số đè lên giá trị → hiện sai "+0,16%".
+      const plain = list.filter((p) => !isScaleUpgrade(p));
+      const bonus = new Map(plain.map((p) => [str(obj(p).name), rawNumber(obj(p).bonus)] as const));
       const key = (["t1_desc", "t2_desc", "t3_desc"] as const)[i];
       const en = str(description[key]);
-      const template = viDesc[key] ?? en;
+      const scaleNotes = list.filter(isScaleUpgrade).map((p) => {
+        const o = obj(p);
+        const kind = /Tech/.test(str(o.scale_stat_filter)) ? "Phép" : "Vũ Khí";
+        const label = labelOf(props, str(o.name));
+        return `<br><span class="inline-attribute-label ${kind === "Phép" ? "TechPower" : "WeaponPower"}">${label ? `${label}: ` : ""}+${rawNumber(o.bonus)} × Sức Mạnh ${kind}</span>`;
+      });
       return {
         cost: TIER_COSTS[i],
-        html: sanitize(fill(template, (k) => bonus.get(k) ?? null, en)),
-        changes: bonusStats(props, list),
+        html: sanitize(translate(viDesc[key], (k) => bonus.get(k) ?? null, en) + scaleNotes.join("")),
+        changes: bonusStats(props, plain),
       };
     });
 

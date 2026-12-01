@@ -1,4 +1,5 @@
 import vi from "@/data/vi.json";
+import viExtra from "@/data/vi-extra.json";
 import { getHero, getHeroAbilities, getHeroRaw, getItemRaw, VI_NAMES } from "./deadlock";
 import type { HeroDetail, Item, StatCell } from "./types";
 
@@ -15,6 +16,8 @@ const str = (v: unknown) => (typeof v === "string" ? v : "");
 
 const VI_STAT = vi.statDesc as Record<string, string>;
 const VI_ATTR = vi.weaponAttrs as Record<string, string>;
+/** Tên súng gói Việt hoá chưa có (tướng mới) */
+const VI_EXTRA_NAMES = viExtra.names as Record<string, string>;
 
 /** Nhãn không có trong gói Việt hoá */
 const STAT_FALLBACK: Record<string, string> = {
@@ -166,7 +169,11 @@ export async function getHeroDetail(heroId: number): Promise<HeroDetail | null> 
     art,
     weapon: weaponRaw
       ? {
-          name: VI_NAMES[hero.weaponClass!] ?? VI_NAMES[hero.weaponClass!.replace(/\d+$/, "")] ?? str(weaponRaw.name),
+          name:
+            VI_NAMES[hero.weaponClass!] ??
+            VI_NAMES[hero.weaponClass!.replace(/\d+$/, "")] ??
+            VI_EXTRA_NAMES[str(weaponRaw.name)] ??
+            str(weaponRaw.name),
           image: str(wDisplay.weapon_image_webp) || str(wDisplay.weapon_image) || null,
           attributes: arr(wDisplay.weapon_attributes).map((a) => VI_ATTR[str(a)] ?? str(a).replace("EWeaponAttribute_", "")),
           dps: num(wi.damage_per_second) ? fmt(Math.floor(num(wi.damage_per_second)!)) : null,

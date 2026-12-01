@@ -1,11 +1,13 @@
 import { unstable_cache } from "next/cache";
 import { cache } from "react";
 import vi from "@/data/vi.json";
+import viExtra from "@/data/vi-extra.json";
 import { buildAbilityTooltip, buildItemTooltip } from "./tooltip";
 import type { AbilityRef, Hero, Item, Slot } from "./types";
 
 /** Bản Việt hoá (sinh bởi scripts/build-vi.mjs). Tên tướng giữ tiếng Anh giống trong game. */
-const VI_NAMES = vi.names as Record<string, string>;
+/** Tên trong gói Việt hoá + tên kỹ năng tướng mới gói chưa có (src/data/vi-extra.json) */
+const VI_NAMES = { ...(viExtra.abilities as Record<string, string>), ...(vi.names as Record<string, string>) };
 const VI_QUIPS = vi.quips as Record<string, string>;
 const VI_ROLES = vi.roles as Record<string, string>;
 const VI_HEROES = vi.heroes as Record<string, { tags?: string[]; playstyle?: string; lore?: string }>;
