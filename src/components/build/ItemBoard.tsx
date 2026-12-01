@@ -31,16 +31,16 @@ export function withLayout(groups: Partial<ItemGroup>[]): ItemGroup[] {
 function ItemTile({ item, onRemove }: { item: Item; onRemove?: () => void }) {
   const style = item.slot ? SLOT_STYLE[item.slot] : null;
   const tile = (
-    <div className="group/tile relative flex w-[60px] flex-col items-center gap-0.5">
-      <div className={`grid h-12 w-12 place-items-center rounded-md border ${style?.border ?? "border-line"} ${style?.bg ?? "bg-panel-2"}`}>
+    <div className="group/tile relative flex w-[76px] flex-col items-center gap-0.5">
+      <div className={`relative grid h-12 w-12 place-items-center rounded-md border ${style?.border ?? "border-line"} ${style?.bg ?? "bg-panel-2"}`}>
         {item.image && <img src={img(item.image, 96)} alt="" loading="lazy" className="h-9 w-9 object-contain" />}
         {item.tier && (
-          <span className={`absolute right-1 top-0 text-[9px] font-black ${style?.text ?? "text-white"}`}>
+          <span className={`absolute bottom-0 right-0 rounded-tl rounded-br-md bg-black/75 px-1 text-[9px] font-black leading-[13px] ${style?.text ?? "text-white"}`}>
             {["I", "II", "III", "IV"][item.tier - 1]}
           </span>
         )}
       </div>
-      <span className="w-full truncate text-center text-[11px] leading-tight text-text/80">{item.name}</span>
+      <span className="line-clamp-2 w-full break-words text-center text-[11px] leading-tight text-text/80">{item.name}</span>
       {onRemove && (
         <button
           type="button"
