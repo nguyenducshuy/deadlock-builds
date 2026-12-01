@@ -63,7 +63,35 @@ function ItemTile({ item, onRemove }: { item: Item; onRemove?: () => void }) {
   );
 }
 
-type Drag = { id: string; mode: "move" | "resize"; sx: number; sy: number; g: ItemGroup; colW: number };
+/**
+ * Tiền từng khung theo thứ tự mua (trên → dưới, trái → phải). Món nâng từ mảnh đã mua trước đó
+ * chỉ trả phần chênh, mảnh đó bị dùng hết. phase = tiền mua đủ khung, total = cộng dồn tới hết khung.
+ */
+function phaseCosts(groups: ItemGroup[], itemMap: Map<number, Item>) {
+  const byName = new Map([...itemMap.values()].map((i) => [i.name, i]));
+  const owned = new Set<number>();
+  const out = new Map<string, { phase: number; total: number }>();
+  let total = 0;
+  for (const g of [...groups].sort((a, b) => a.y - b.y || a.x - b.x)) {
+    let phase = 0;
+    for (const id of g.items) {
+      const it = itemMap.get(id);
+      if (!it) continue;
+      let c = it.cost ?? 0;
+      for (const comp of it.tooltip?.components ?? []) {
+        const part = byName.get(comp.name);
+        if (part && owned.delete(part.id)) c -= part.cost ?? 0;
+      }
+      owned.add(id);
+      phase += Math.max(0, c);
+    }
+    total += phase;
+    out.set(g.id, { phase, total });
+  }
+  return out;
+}
+
+type Drag ={ id: string; mode: "move" | "resize"; sx: number; sy: number; g: ItemGroup; colW: number };
 
 /**
  * Bảng khung trang bị. Người xem: chỉ xem. Admin: kéo tiêu đề để dời khung, kéo góc phải dưới để đổi
@@ -85,6 +113,7 @@ export function ItemBoard({
   const dragged = useRef(false);
   const [selected, setSelected] = useState<string | null>(null);
   const itemMap = useMemo(() => new Map((items ?? []).map((i) => [i.id, i])), [items]);
+  const costs = useMemo(() => phaseCosts(groups, itemMap), [groups, itemMap]);
   const rows = Math.max(0, ...groups.map((g) => g.y + g.h)) + (edit ? 3 : 0);
 
   const update = (id: string, patch: Partial<ItemGroup>) =>
@@ -156,7 +185,7 @@ export function ItemBoard({
           .sort((a, b) => a.y - b.y || a.x - b.x)
           .map((g) => {
             const list = g.items.map((id) => itemMap.get(id)).filter((i): i is Item => Boolean(i));
-            const cost = list.reduce((s, i) => s + (i.cost ?? 0), 0);
+            const cost = costs.get(g.id);
             const active = selected === g.id;
             return (
               <section
@@ -191,10 +220,15 @@ export function ItemBoard({
                   ) : (
                     <h4 className="min-w-0 flex-1 truncate text-sm font-bold text-white">{g.name}</h4>
                   )}
-                  {cost > 0 && (
-                    <span className="flex items-center gap-1 text-xs font-bold text-[#8ff5d2]">
-                      <SoulIcon className="h-3 w-3" />
-                      {cost.toLocaleString("vi-VN")}
+                  {cost && cost.total > 0 && (
+                    <span className="flex items-center gap-2 text-xs font-bold">
+                      <span className="flex items-center gap-1 text-[#8ff5d2]" title="Tiền mua đủ khung này (đã trừ mảnh mua từ trước)">
+                        <SoulIcon className="h-3 w-3" />
+                        {cost.phase.toLocaleString("vi-VN")}
+                      </span>
+                      <span className="text-text/50" title="Tổng tiền tính đến hết khung này">
+                        Σ {cost.total.toLocaleString("vi-VN")}
+                      </span>
                     </span>
                   )}
                   {edit && (
