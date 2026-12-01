@@ -2,6 +2,7 @@ import { img } from "@/lib/img";
 import Link from "next/link";
 import { DeleteBuildButton } from "@/components/admin/DeleteBuildButton";
 import { getHeroes } from "@/lib/deadlock";
+import { heroPath } from "@/lib/slug";
 import { createClient } from "@/lib/supabase/server";
 import type { Build } from "@/lib/types";
 
@@ -53,7 +54,7 @@ export default async function AdminPage() {
                   {b.is_published ? "Công khai" : "Bản nháp"}
                 </span>
                 <div className="flex gap-2">
-                  <Link href={`/heroes/${b.hero_id}#hero-builds`} className="btn">
+                  <Link href={`${hero ? heroPath(hero.name) : `/heroes/${b.hero_id}`}#hero-builds`} className="btn">
                     Sửa
                   </Link>
                   <DeleteBuildButton id={b.id} title={b.title} />

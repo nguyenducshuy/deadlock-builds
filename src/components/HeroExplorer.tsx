@@ -5,6 +5,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import type { HeroPayload, Item } from "@/lib/types";
 import { withUsage } from "@/lib/usage";
+import { heroPath } from "@/lib/slug";
 import { HeroBuilds } from "./build/HeroBuilds";
 import { Difficulty } from "./Difficulty";
 import { HeroItems } from "./HeroItems";
@@ -120,17 +121,22 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
     async (id: number) => {
       setPanel(null);
       // Đổi đường dẫn để chia sẻ / tải lại vẫn đúng tướng
-      window.history.replaceState(null, "", `/heroes/${id}`);
+      const tile = heroes.find((h) => h.id === id);
+      const path = tile ? heroPath(tile.name) : `/heroes/${id}`;
+      window.history.replaceState(null, "", path);
       setLoadingId(id);
       try {
-        setPayload(await load(id));
+        const data = await load(id);
+        setPayload(data);
+        // Tiêu đề tab giống khi mở thẳng /heroes/[id]
+        document.title = `Build ${data.detail.hero.name} · Deadlock Builds`;
       } catch {
-        window.location.href = `/heroes/${id}`;
+        window.location.href = path;
       } finally {
         setLoadingId(null);
       }
     },
-    [load],
+    [load, heroes],
   );
 
   // Danh sách trang bị (nặng) chỉ tải khi cuộn gần tới phần "Trang bị với …"

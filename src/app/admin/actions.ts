@@ -57,7 +57,8 @@ function sanitize(input: BuildInput) {
 
 function revalidateBuild(id: string, heroId: number) {
   revalidatePath("/");
-  revalidatePath(`/heroes/${heroId}`);
+  // Trang tướng dùng đường dẫn chữ (/heroes/lady-geist): làm mới cả nhóm trang tướng
+  revalidatePath("/heroes/[id]", "page");
   revalidatePath(`/api/heroes/${heroId}`);
   revalidatePath("/admin");
 }
@@ -91,7 +92,7 @@ export async function saveBuild(input: BuildInput): Promise<Result> {
   }
 
   revalidateBuild(data.id, row.hero_id);
-  if (previousHeroId && previousHeroId !== row.hero_id) revalidatePath(`/heroes/${previousHeroId}`);
+  if (previousHeroId && previousHeroId !== row.hero_id) revalidatePath(`/api/heroes/${previousHeroId}`);
   return { ok: true, id: data.id };
 }
 
