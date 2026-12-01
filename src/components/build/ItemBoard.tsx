@@ -435,7 +435,7 @@ function SpendSplit({ groups, itemMap }: { groups: ItemGroup[]; itemMap: Map<num
                 style={{ width: `${Math.min(100, (sum[s.slot] / SPLIT_MAX) * 100)}%`, background: s.color }}
               />
             </span>
-            <span className="w-12 shrink-0 text-right tabular-nums text-text/70">{(sum[s.slot] / 1000).toFixed(1).replace(".", ",")}k</span>
+            <span className="w-12 shrink-0 text-right tabular-nums text-text/70">{sum[s.slot] ? `${(sum[s.slot] / 1000).toFixed(1).replace(".", ",")}k` : "0"}</span>
           </div>
         ))}
       </div>
