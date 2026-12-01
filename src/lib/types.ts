@@ -134,6 +134,8 @@ export type ItemGroup = {
   name: string;
   note?: string;
   items: number[];
+  /** Trang bị phù phép → kỹ năng được phù phép (id trang bị → ô kỹ năng 0-3) */
+  imbue?: Record<string, number>;
   x: number;
   y: number;
   w: number;

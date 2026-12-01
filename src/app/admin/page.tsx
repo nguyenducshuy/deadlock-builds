@@ -38,7 +38,8 @@ export default async function AdminPage() {
                 ) : (
                   <div className="h-10 w-10 rounded bg-panel-2" />
                 )}
-                <div className="min-w-0 flex-1">
+                {/* Điện thoại: tên build chiếm cả hàng, trạng thái + nút xuống hàng dưới */}
+                <div className="min-w-0 flex-1 basis-[calc(100%-52px)] sm:basis-auto">
                   <div className="truncate font-medium">{b.title}</div>
                   <div className="text-xs text-muted">
                     {hero?.name ?? `Hero #${b.hero_id}`} · {new Date(b.updated_at).toLocaleString("vi-VN")}

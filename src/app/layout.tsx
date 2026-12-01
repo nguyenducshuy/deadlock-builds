@@ -56,6 +56,10 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
               </a>{" "}
               · Việt hoá theo gói Deadlock VN
             </span>
+            {/* Quản trị để riêng dưới chân trang, tách khỏi menu chính cho người xem khỏi nhầm */}
+            <Link href="/admin" className="basis-full text-text/40 underline-offset-2 hover:text-text hover:underline sm:basis-auto">
+              Quản trị
+            </Link>
           </div>
         </footer>
       </body>

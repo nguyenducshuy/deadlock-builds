@@ -60,7 +60,10 @@ export function SkillPath({
             );
             return (
               <tr key={slot}>
-                <td>{a ? <Hover content={<AbilityTooltipCard ability={a} />}>{label}</Hover> : label}</td>
+                {/* Cột kỹ năng dính bên trái khi cuộn ngang trên điện thoại */}
+                <td className="sticky left-0 z-10 bg-[#1b1f1e]">
+                  {a ? <Hover content={<AbilityTooltipCard ability={a} />}>{label}</Hover> : label}
+                </td>
                 {Array.from({ length: COLS }, (_, col) => {
                   const s = steps[col];
                   const filled = s?.slot === slot;

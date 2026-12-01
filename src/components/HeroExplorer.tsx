@@ -2,6 +2,7 @@
 
 import { img } from "@/lib/img";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 import type { HeroPayload, Item } from "@/lib/types";
 import { withUsage } from "@/lib/usage";
 import { HeroBuilds } from "./build/HeroBuilds";
@@ -73,7 +74,8 @@ const TABS: { id: PanelId; label: string; icon: React.ReactNode }[] = [
 
 function Section({ id, title, action, children }: { id?: string; title: string; action?: React.ReactNode; children: React.ReactNode }) {
   return (
-    <section id={id} className="paper scroll-mt-20 rounded-2xl p-4 sm:p-5">
+    // min-w-0: ô lưới không bị nội dung rộng (bảng nâng kỹ năng) kéo giãn ra ngoài màn hình điện thoại
+    <section id={id} className="paper min-w-0 scroll-mt-20 rounded-2xl p-4 sm:p-5">
       <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
         <h2 className="font-display text-xl text-white sm:text-2xl">{title}</h2>
         {action}
@@ -82,6 +84,9 @@ function Section({ id, title, action, children }: { id?: string; title: string; 
     </section>
   );
 }
+
+/** Màn hình rộng (lg): bảng chỉ số mở khi rê chuột; hẹp hơn thì là khung trượt, chỉ bật/tắt khi bấm */
+const isWide = () => matchMedia("(min-width: 1024px)").matches;
 
 /** Màn chọn tướng giống game + toàn bộ thông tin tướng khi cuộn xuống */
 export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial: HeroPayload }) {
@@ -295,7 +300,7 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
             {/* Thanh nút bảng chỉ số (cạnh phải như game) */}
             <div
               className="absolute right-0 top-1/2 z-20 flex -translate-y-1/2 flex-col gap-2"
-              onMouseLeave={() => setPanel(null)}
+              onMouseLeave={() => isWide() && setPanel(null)}
             >
               {TABS.map((t) => (
                 <button
@@ -304,12 +309,12 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
                   aria-label={t.label}
                   aria-expanded={panel === t.id}
                   title={t.label}
-                  onMouseEnter={() => setPanel(t.id)}
+                  onMouseEnter={() => isWide() && setPanel(t.id)}
                   onFocus={() => setPanel(t.id)}
                   onClick={(e) => {
                     // Chuột: rê là mở (không bật/tắt khi bấm). Cảm ứng / bàn phím: bấm để bật/tắt.
                     const type = (e.nativeEvent as PointerEvent).pointerType;
-                    if (type === "mouse") return setPanel(t.id);
+                    if (type === "mouse" && isWide()) return setPanel(t.id);
                     setPanel(panel === t.id ? null : t.id);
                   }}
                   className={`grid h-10 w-10 place-items-center rounded-l-full rounded-r-md transition sm:h-11 sm:w-12 ${
@@ -328,12 +333,28 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
           </div>
         </div>
 
-        {/* Điện thoại / tablet: bảng chỉ số hiện ngay dưới */}
-        {panel && (
-          <div className="relative px-3 pb-5 sm:px-6 lg:hidden">
-            <StatPanel id={panel} d={d} />
-          </div>
-        )}
+        {/* Điện thoại / tablet: bảng chỉ số trượt từ dưới lên (nằm cuối danh sách tướng thì không ai thấy) */}
+        {/* Portal ra body: section có transform nên `fixed` bên trong bị neo theo section chứ không theo màn hình */}
+        {panel &&
+          createPortal(
+          <div className="fixed inset-0 z-50 flex items-end justify-center lg:hidden" role="dialog" aria-modal="true">
+            <button type="button" aria-label="Đóng" className="absolute inset-0 bg-black/60 backdrop-blur-[2px]" onClick={() => setPanel(null)} />
+            <div className="relative max-h-[88vh] w-full overflow-y-auto overscroll-contain px-2 pb-3 pt-12">
+              <button
+                type="button"
+                autoFocus
+                onClick={() => setPanel(null)}
+                className="absolute right-3 top-1.5 z-10 rounded-full bg-black/75 px-4 py-1.5 text-sm font-bold text-white ring-1 ring-white/25"
+              >
+                Đóng ✕
+              </button>
+              <div className="mx-auto max-w-[600px]">
+                <StatPanel id={panel} d={d} />
+              </div>
+            </div>
+          </div>,
+            document.body,
+          )}
       </section>
 
       {/* ===== Phần cuộn xuống ===== */}

@@ -21,6 +21,7 @@ export function withLayout(groups: Partial<ItemGroup>[]): ItemGroup[] {
     name: g.name ?? `Khung ${i + 1}`,
     note: g.note ?? "",
     items: g.items ?? [],
+    imbue: g.imbue ?? {},
     x: g.x ?? (i % 3) * 4,
     y: g.y ?? Math.floor(i / 3) * 5,
     w: g.w ?? 4,
@@ -28,8 +29,31 @@ export function withLayout(groups: Partial<ItemGroup>[]): ItemGroup[] {
   }));
 }
 
-function ItemTile({ item, onRemove }: { item: Item; onRemove?: () => void }) {
+/** Icon kỹ năng tròn (giống bảng nâng kỹ năng) */
+function AbilityDot({ ability, slot, className = "h-5 w-5" }: { ability?: Item; slot: number; className?: string }) {
+  return (
+    <span className={`relative grid shrink-0 place-items-center rounded-full bg-gradient-to-b from-[#3a8c74] to-[#1d4d41] ring-1 ring-black/60 ${className}`}>
+      {ability?.image ? <img src={img(ability.image, 64)} alt="" className="h-[70%] w-[70%] object-contain" /> : <span className="text-[10px] font-bold">{slot + 1}</span>}
+    </span>
+  );
+}
+
+const isImbue = (i: Item) => Boolean(i.tooltip?.imbue);
+
+function ItemTile({
+  item,
+  imbueSlot,
+  abilities,
+  onRemove,
+}: {
+  item: Item;
+  /** Ô kỹ năng được phù phép (chỉ với trang bị phù phép) */
+  imbueSlot?: number;
+  abilities: Item[];
+  onRemove?: () => void;
+}) {
   const style = item.slot ? SLOT_STYLE[item.slot] : null;
+  const ability = imbueSlot == null ? undefined : abilities[imbueSlot];
   const tile = (
     <div className="group/tile relative flex w-[76px] flex-col items-center gap-0.5">
       <div className={`relative grid h-12 w-12 place-items-center rounded-md border ${style?.border ?? "border-line"} ${style?.bg ?? "bg-panel-2"}`}>
@@ -39,8 +63,28 @@ function ItemTile({ item, onRemove }: { item: Item; onRemove?: () => void }) {
             {["I", "II", "III", "IV"][item.tier - 1]}
           </span>
         )}
+        {isImbue(item) &&
+          (imbueSlot != null ? (
+            <span className="absolute -left-1.5 -top-1.5" title={`Phù phép cho: ${ability?.name ?? `kỹ năng ${imbueSlot + 1}`}`}>
+              <AbilityDot ability={ability} slot={imbueSlot} />
+            </span>
+          ) : (
+            onRemove && (
+              <span
+                className="absolute -left-1.5 -top-1.5 grid h-5 w-5 animate-pulse place-items-center rounded-full bg-[#8d7dd8] text-[11px] font-black text-white ring-1 ring-black/60"
+                title="Chưa chọn kỹ năng phù phép — bấm khung để chọn"
+              >
+                ?
+              </span>
+            )
+          ))}
       </div>
-      <span className="line-clamp-2 w-full break-words text-center text-[11px] leading-tight text-text/80">{item.name}</span>
+      <span className="line-clamp-2 w-full text-center text-[11px] leading-tight text-text/80 [overflow-wrap:anywhere]">{item.name}</span>
+      {isImbue(item) && imbueSlot != null && (
+        <span className="line-clamp-1 w-full text-center text-[10px] font-semibold leading-tight text-[#c9b8ff]">
+          ↳ {ability?.name ?? `Kỹ năng ${imbueSlot + 1}`}
+        </span>
+      )}
       {onRemove && (
         <button
           type="button"
@@ -127,10 +171,13 @@ type Drag = { id: string; mode: "move" | "resize"; sx: number; sy: number; g: It
 export function ItemBoard({
   groups,
   items,
+  abilities,
   onChange,
 }: {
   groups: ItemGroup[];
   items: Item[] | null;
+  /** 4 kỹ năng của tướng — để chọn/hiện kỹ năng được phù phép */
+  abilities: Item[];
   onChange?: (groups: ItemGroup[]) => void;
 }) {
   const edit = Boolean(onChange);
@@ -154,7 +201,8 @@ export function ItemBoard({
   };
 
   const start = (e: React.PointerEvent, g: ItemGroup, mode: Drag["mode"]) => {
-    if (!edit || !boardRef.current) return;
+    // Điện thoại: khung xếp dọc, không kéo thả (để còn cuộn trang)
+    if (!edit || !boardRef.current || !matchMedia("(min-width: 768px)").matches) return;
     e.preventDefault();
     e.stopPropagation();
     dragged.current = false;
@@ -190,7 +238,10 @@ export function ItemBoard({
           <button type="button" className="btn" onClick={addBox}>
             + Thêm khung
           </button>
-          <span className="text-xs text-text/50">Kéo tiêu đề để dời · kéo góc ◢ để đổi cỡ · bấm khung để lắp trang bị</span>
+          <span className="text-xs text-text/50">
+            <span className="hidden md:inline">Kéo tiêu đề để dời · kéo góc ◢ để đổi cỡ · </span>Bấm khung để lắp trang bị
+            <span className="md:hidden"> · sắp xếp khung trên máy tính</span>
+          </span>
         </div>
       )}
 
@@ -224,11 +275,11 @@ export function ItemBoard({
               >
                 <header
                   onPointerDown={(e) => start(e, g, "move")}
-                  className={`flex items-center gap-2 border-b border-white/5 bg-white/[0.03] px-3 py-1.5 ${edit ? "cursor-move touch-none" : ""}`}
+                  className={`flex items-center gap-2 border-b border-white/5 bg-white/[0.03] px-3 py-1.5 ${edit ? "md:cursor-move md:touch-none" : ""}`}
                 >
                   {edit ? (
                     <>
-                      <span className="select-none text-text/40" aria-hidden>
+                      <span className="hidden select-none text-text/40 md:inline" aria-hidden>
                         ⠿
                       </span>
                       <input
@@ -284,6 +335,8 @@ export function ItemBoard({
                     <ItemTile
                       key={item.id}
                       item={item}
+                      imbueSlot={g.imbue?.[item.id]}
+                      abilities={abilities}
                       onRemove={edit ? () => update(g.id, { items: g.items.filter((id) => id !== item.id) }) : undefined}
                     />
                   ))}
@@ -304,9 +357,19 @@ export function ItemBoard({
           })}
       </div>
 
-      {edit && sel && <ItemPicker items={items} group={sel} onClose={() => setSelected(null)} onToggle={(id) =>
-        update(sel.id, { items: sel.items.includes(id) ? sel.items.filter((x) => x !== id) : [...sel.items, id] })
-      } />}
+      {edit && sel && (
+        <ItemPicker
+          items={items}
+          itemMap={itemMap}
+          abilities={abilities}
+          group={sel}
+          onClose={() => setSelected(null)}
+          onToggle={(id) =>
+            update(sel.id, { items: sel.items.includes(id) ? sel.items.filter((x) => x !== id) : [...sel.items, id] })
+          }
+          onImbue={(id, slot) => update(sel.id, { imbue: { ...sel.imbue, [id]: slot } })}
+        />
+      )}
     </div>
   );
 }
@@ -316,15 +379,22 @@ const SLOTS: (Slot | "all")[] = ["all", "weapon", "vitality", "spirit"];
 /** Bảng chọn trang bị bên phải (như shop trong game) */
 function ItemPicker({
   items,
+  itemMap,
+  abilities,
   group,
   onToggle,
+  onImbue,
   onClose,
 }: {
   items: Item[] | null;
+  itemMap: Map<number, Item>;
+  abilities: Item[];
   group: ItemGroup;
   onToggle: (id: number) => void;
+  onImbue: (itemId: number, slot: number) => void;
   onClose: () => void;
 }) {
+  const imbued = group.items.map((id) => itemMap.get(id)).filter((i): i is Item => Boolean(i && isImbue(i)));
   const [slot, setSlot] = useState<Slot | "all">("all");
   const [q, setQ] = useState("");
   const f = fold(q.trim());
@@ -345,7 +415,7 @@ function ItemPicker({
         </button>
       </header>
       <div className="space-y-2 border-b border-white/10 p-3">
-        <input className="input" placeholder="Tìm trang bị…" value={q} onChange={(e) => setQ(e.target.value)} autoFocus />
+        <input className="input" placeholder="Tìm trang bị…" value={q} onChange={(e) => setQ(e.target.value)} autoFocus={matchMedia("(pointer: fine)").matches} />
         <div className="flex gap-1">
           {SLOTS.map((s) => (
             <button
@@ -361,13 +431,40 @@ function ItemPicker({
           ))}
         </div>
       </div>
+      {imbued.length > 0 && (
+        <div className="space-y-1.5 border-b border-white/10 bg-[#3a3560]/25 p-3">
+          <p className="text-xs font-bold text-[#c9b8ff]">Phù phép cho kỹ năng nào?</p>
+          {imbued.map((i) => {
+            const cur = group.imbue?.[i.id];
+            return (
+              <div key={i.id} className="flex items-center gap-2">
+                {i.image && <img src={img(i.image, 64)} alt="" className="h-7 w-7 shrink-0 object-contain" />}
+                <span className="min-w-0 flex-1 truncate text-sm">{i.name}</span>
+                {[0, 1, 2, 3].map((s) => (
+                  <button
+                    key={s}
+                    type="button"
+                    onClick={() => onImbue(i.id, s)}
+                    title={abilities[s]?.name ?? `Kỹ năng ${s + 1}`}
+                    aria-label={`Phù phép ${i.name} cho ${abilities[s]?.name ?? `kỹ năng ${s + 1}`}`}
+                    aria-pressed={cur === s}
+                    className={`rounded-full ${cur === s ? "ring-2 ring-gold" : "opacity-50 hover:opacity-100"}`}
+                  >
+                    <AbilityDot ability={abilities[s]} slot={s} className="h-7 w-7" />
+                  </button>
+                ))}
+              </div>
+            );
+          })}
+        </div>
+      )}
       <div className="flex-1 space-y-4 overflow-y-auto p-3">
         {!items && <p className="text-sm text-muted">Đang tải trang bị…</p>}
         {tiers.map((list, t) =>
           list.length ? (
             <div key={t}>
               <p className="mb-1.5 text-xs font-bold text-text/50">Bậc {["I", "II", "III", "IV"][t]}</p>
-              <div className="grid grid-cols-5 gap-1.5">
+              <div className="grid grid-cols-5 gap-x-1.5 gap-y-2">
                 {list.map((i) => {
                   const on = group.items.includes(i.id);
                   const st = i.slot ? SLOT_STYLE[i.slot] : null;
@@ -383,6 +480,8 @@ function ItemPicker({
                         {i.image && <img src={img(i.image, 96)} alt={i.name} loading="lazy" className="h-[70%] w-[70%] object-contain" />}
                         {on && <span className="absolute right-0.5 top-0 text-xs font-black text-gold">✓</span>}
                       </button>
+                      {/* Tên dưới icon: điện thoại không rê chuột xem tooltip được */}
+                      <span className="mt-0.5 line-clamp-2 break-words text-center text-[10px] leading-tight text-text/60">{i.name}</span>
                     </Hover>
                   );
                 })}

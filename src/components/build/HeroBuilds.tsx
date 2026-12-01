@@ -193,6 +193,7 @@ export function HeroBuilds({
             <ItemBoard
               groups={active.item_groups}
               items={items}
+              abilities={abilities}
               onChange={isAdmin ? (item_groups) => patch({ item_groups }) : undefined}
             />
           </div>

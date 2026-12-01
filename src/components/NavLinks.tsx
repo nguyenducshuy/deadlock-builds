@@ -4,9 +4,8 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 
 const LINKS = [
-  { href: "/", label: "Tướng", match: (p: string) => p === "/" || p.startsWith("/heroes") || p.startsWith("/builds") },
+  { href: "/", label: "Tướng", match: (p: string) => p === "/" || p.startsWith("/heroes") },
   { href: "/items", label: "Trang bị", match: (p: string) => p.startsWith("/items") },
-  { href: "/admin", label: "Admin", match: (p: string) => p.startsWith("/admin") || p.startsWith("/login") },
 ];
 
 export function NavLinks() {

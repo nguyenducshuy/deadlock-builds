@@ -21,13 +21,20 @@ function sanitize(input: BuildInput) {
     .slice(0, 30)
     .map((g, i) => {
       const w = int(g.w, 2, BOARD_COLS, 4);
+      const items = Array.from(
+        new Set((Array.isArray(g.items) ? g.items : []).map(Number).filter((n) => Number.isInteger(n) && n > 0)),
+      ).slice(0, 40);
+      const imbue = Object.fromEntries(
+        Object.entries(g.imbue && typeof g.imbue === "object" ? g.imbue : {})
+          .map(([k, v]) => [k, Number(v)] as const)
+          .filter(([k, v]) => items.includes(Number(k)) && Number.isInteger(v) && v >= 0 && v < 4),
+      );
       return {
         id: String(g.id || `g${i}`).slice(0, 32),
         name: String(g.name ?? "").trim().slice(0, 60) || `Khung ${i + 1}`,
         note: String(g.note ?? "").trim().slice(0, 500),
-        items: Array.from(
-          new Set((Array.isArray(g.items) ? g.items : []).map(Number).filter((n) => Number.isInteger(n) && n > 0)),
-        ).slice(0, 40),
+        items,
+        imbue,
         x: int(g.x, 0, BOARD_COLS - w, 0),
         y: int(g.y, 0, 200, 0),
         w,
