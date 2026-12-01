@@ -434,8 +434,8 @@ Kỹ năng: `1 1 2 3 1 2 4 2 4 2 1 4 4 3 3` · nâng tối đa 2. Ba Lô Phản 
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi đường (0–10′) | High-Velocity Rounds (~2′) · Grit (~5′) · Extra Spirit (~7′) · Opening Rounds (~8′) · Mystic Burst (~9′) · Mystic Expansion (~12′, phù phép 2) | Mua lần lượt từ trái sang phải. Grit để trụ lane. High-Velocity Rounds, Opening Rounds, Extra Spirit, Mystic Burst, Mystic Expansion để đánh lính và cấu máu. Món có giỏ đỏ là đồ tạm, hết ô thì bán. Món khác giữ lại để ghép đồ lớn. |
-| Cốt lõi giữa trận (10–22′) | Improved Spirit (~11′) · Reactive Barrier (~14′) · Tankbuster (~16′) · Compress Cooldown (~17′, phù phép 2) · Healbane (~18′) · Greater Expansion (~21′) | Mấy món làm nên sức mạnh của lối AP, cố có đủ trước phút 22. Lên đồ: Extra Spirit (~7′) → Improved Spirit (~11′), Mystic Expansion (~12′) → Greater Expansion (~21′), Mystic Burst (~9′) → Tankbuster (~16′), Grit (~5′) → Reactive Barrier (~14′). |
+| Đi đường (0–10′) | High-Velocity Rounds (~2′) · Grit (~5′) · Extra Spirit (~7′) · Opening Rounds (~8′) · Mystic Burst (~9′) · Mystic Expansion (~12′, phù phép 1) | Mua lần lượt từ trái sang phải. Grit để trụ lane. High-Velocity Rounds, Opening Rounds, Extra Spirit, Mystic Burst, Mystic Expansion để đánh lính và cấu máu. Món có giỏ đỏ là đồ tạm, hết ô thì bán. Món khác giữ lại để ghép đồ lớn. |
+| Cốt lõi giữa trận (10–22′) | Improved Spirit (~11′) · Reactive Barrier (~14′) · Tankbuster (~16′) · Compress Cooldown (~17′, phù phép 1) · Healbane (~18′) · Greater Expansion (~21′) | Mấy món làm nên sức mạnh của lối AP, cố có đủ trước phút 22. Lên đồ: Extra Spirit (~7′) → Improved Spirit (~11′), Mystic Expansion (~12′) → Greater Expansion (~21′), Mystic Burst (~9′) → Tankbuster (~16′), Grit (~5′) → Reactive Barrier (~14′). |
 | Sức mạnh cuối trận (20′+) | Superior Cooldown (~22′) · Dispel Magic (~26′, Δ +1.5) · Spirit Burn (~31′, Δ +2.2) · Mystic Reverb (~34′, phù phép 2, Δ +4.1) · Diviner's Kevlar (~37′, Δ +5.1) | Đồ lớn khi trận kéo dài, đủ tiền thì mua từ trái sang. Lên đồ: Compress Cooldown (~17′) → Superior Cooldown (~22′). |
 | Món mạnh thay thế | Escalating Exposure (~36′, Δ +2.5) · Silencer (~40′, Δ +2.9) · Ethereal Shift (~41′, Δ +2.7) · Cheat Death (~44′, Δ +3.9) | Cùng giá nhưng thắng nhiều hơn. Đủ đồ chính rồi thì có thể đổi vào thay một món cuối trận. |
 | Chống hồi máu | Toxic Bullets (~21′) | Đối thủ hồi máu nhiều (tướng tự hồi, đồ hút máu, có người hồi cho cả đội) thì mua. Trúng đòn là nó hồi ít hẳn, dễ hạ hơn. |
@@ -485,7 +485,7 @@ Kỹ năng: `1 1 2 3 1 2 4 2 4 2 1 4 4 3 3` · nâng tối đa 2. Ba Lô Phản 
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi đường (0–10′) | High-Velocity Rounds (~2′) · Opening Rounds (~5′) · Extra Spirit (~9′) · Grit (~9′) · Mystic Burst (~11′) · Mystic Expansion (~14′, phù phép 3) | Mua lần lượt từ trái sang phải. Grit để trụ lane. High-Velocity Rounds, Opening Rounds, Extra Spirit, Mystic Burst, Mystic Expansion để đánh lính và cấu máu. Món có giỏ đỏ là đồ tạm, hết ô thì bán. Món khác giữ lại để ghép đồ lớn. |
+| Đi đường (0–10′) | High-Velocity Rounds (~2′) · Opening Rounds (~5′) · Extra Spirit (~9′) · Grit (~9′) · Mystic Burst (~11′) · Mystic Expansion (~14′, phù phép 1) | Mua lần lượt từ trái sang phải. Grit để trụ lane. High-Velocity Rounds, Opening Rounds, Extra Spirit, Mystic Burst, Mystic Expansion để đánh lính và cấu máu. Món có giỏ đỏ là đồ tạm, hết ô thì bán. Món khác giữ lại để ghép đồ lớn. |
 | Cốt lõi giữa trận (10–22′) | Enchanter's Emblem (~12′, Δ +1.8) · Express Shot (~13′) · Reactive Barrier (~14′) · Improved Spirit (~14′) · Healbane (~17′) · Tankbuster (~21′) · Compress Cooldown (~24′, phù phép 1) | Mấy món làm nên sức mạnh của lối Tank, cố có đủ trước phút 22. Lên đồ: Extra Spirit (~9′) → Improved Spirit (~14′), Mystic Burst (~11′) → Tankbuster (~21′), Grit (~9′) → Reactive Barrier (~14′), High-Velocity Rounds (~2′) → Express Shot (~13′). |
 | Sức mạnh cuối trận (20′+) | Greater Expansion (~24′) · Dispel Magic (~25′, Δ +1.5) · Superior Cooldown (~27′) · Spirit Burn (~35′, Δ +2.2) · Diviner's Kevlar (~40′, Δ +5.1) | Đồ lớn khi trận kéo dài, đủ tiền thì mua từ trái sang. Lên đồ: Mystic Expansion (~14′) → Greater Expansion (~24′), Compress Cooldown (~24′) → Superior Cooldown (~27′). |
 | Món mạnh thay thế | Escalating Exposure (~37′, Δ +2.5) · Mystic Reverb (~38′, phù phép 2, Δ +4.1) · Ethereal Shift (~38′, Δ +2.7) · Cheat Death (~43′, Δ +3.9) | Cùng giá nhưng thắng nhiều hơn. Đủ đồ chính rồi thì có thể đổi vào thay một món cuối trận. |
@@ -540,7 +540,7 @@ Kỹ năng: `2 2 3 1 2 3 4 1 2 3 3 1 1 4 4` · nâng tối đa 2. Ba Lô Phản 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
 | Đi đường (0–10′) | High-Velocity Rounds (~3′) · Extra Spirit (~5′) · Grit (~8′) · Mystic Expansion (~10′, phù phép 1) · Mystic Burst (~11′) | Mua lần lượt từ trái sang phải. Grit để trụ lane. High-Velocity Rounds, Extra Spirit, Mystic Expansion, Mystic Burst để đánh lính và cấu máu. Món có giỏ đỏ là đồ tạm, hết ô thì bán. Món khác giữ lại để ghép đồ lớn. |
-| Cốt lõi giữa trận (10–22′) | Opening Rounds (~8′) · Reactive Barrier (~11′) · Improved Spirit (~13′) · Compress Cooldown (~15′) · Express Shot (~16′) · Tankbuster (~21′) · Spirit Lifesteal (~23′, Δ +1.7) | Mấy món làm nên sức mạnh của lối Gun-AP, cố có đủ trước phút 22. Lên đồ: Extra Spirit (~5′) → Improved Spirit (~13′), Mystic Burst (~11′) → Tankbuster (~21′), Grit (~8′) → Reactive Barrier (~11′), High-Velocity Rounds (~3′) → Opening Rounds (~8′), High-Velocity Rounds (~3′) → Express Shot (~16′). |
+| Cốt lõi giữa trận (10–22′) | Opening Rounds (~8′) · Reactive Barrier (~11′) · Improved Spirit (~13′) · Compress Cooldown (~15′, phù phép 1) · Express Shot (~16′) · Tankbuster (~21′) · Spirit Lifesteal (~23′, Δ +1.7) | Mấy món làm nên sức mạnh của lối Gun-AP, cố có đủ trước phút 22. Lên đồ: Extra Spirit (~5′) → Improved Spirit (~13′), Mystic Burst (~11′) → Tankbuster (~21′), Grit (~8′) → Reactive Barrier (~11′), High-Velocity Rounds (~3′) → Opening Rounds (~8′), High-Velocity Rounds (~3′) → Express Shot (~16′). |
 | Sức mạnh cuối trận (20′+) | Spiritual Overflow (~34′, Δ +1.5) · Spirit Burn (~35′, Δ +2.2) · Mystic Reverb (~36′, phù phép 2, Δ +4.1) · Lucky Shot (~37′, Δ +2.6) · Silencer (~38′, Δ +2.9) | Đồ lớn khi trận kéo dài, đủ tiền thì mua từ trái sang. Lên đồ: Spirit Lifesteal (~23′) → Spiritual Overflow (~34′). |
 | Món mạnh thay thế | Ethereal Shift (~38′, Δ +2.7) · Diviner's Kevlar (~38′, Δ +5.1) · Spellslinger (~39′, Δ +4.5) · Cheat Death (~42′, Δ +3.9) | Cùng giá nhưng thắng nhiều hơn. Đủ đồ chính rồi thì có thể đổi vào thay một món cuối trận. |
 | Chống hồi máu | Toxic Bullets (~25′) · Healbane (~19′) | Đối thủ hồi máu nhiều (tướng tự hồi, đồ hút máu, có người hồi cho cả đội) thì mua. Trúng đòn là nó hồi ít hẳn, dễ hạ hơn. |
@@ -600,7 +600,7 @@ Kỹ năng: `1 1 3 2 1 4 4 1 3 2 3 3 4 4 2` · nâng tối đa 1. Chuông Gọi 
 |---|---|---|
 | Đi đường (0–10′) | Extra Charge (~5′) · Mystic Burst (~5′) · Mystic Expansion (~7′, phù phép 2) · Grit (~7′) · Extra Spirit (~9′) | Mua lần lượt từ trái sang phải. Grit để trụ lane. Extra Charge, Mystic Burst, Mystic Expansion, Extra Spirit để đánh lính và cấu máu. Món có giỏ đỏ là đồ tạm, hết ô thì bán. Món khác giữ lại để ghép đồ lớn. |
 | Đi rừng & lên tiền | Monster Rounds (~2′) | Đẩy lane xong hoặc lúc đổi lane thì vào rừng farm. Món này đánh quái rừng và lính nhanh hơn, lên tiền sớm. |
-| Cốt lõi giữa trận (10–22′) | Improved Spirit (~14′) · Compress Cooldown (~18′) · Enchanter's Emblem (~18′) · Tankbuster (~18′) · Rapid Recharge (~19′) · Greater Expansion (~20′) | Mấy món làm nên sức mạnh của lối AP Burst, cố có đủ trước phút 22. Lên đồ: Mystic Burst (~5′) → Tankbuster (~18′), Mystic Expansion (~7′) → Greater Expansion (~20′), Extra Charge (~5′) → Rapid Recharge (~19′), Extra Spirit (~9′) → Improved Spirit (~14′). |
+| Cốt lõi giữa trận (10–22′) | Improved Spirit (~14′) · Compress Cooldown (~18′, phù phép 2) · Enchanter's Emblem (~18′) · Tankbuster (~18′) · Rapid Recharge (~19′) · Greater Expansion (~20′) | Mấy món làm nên sức mạnh của lối AP Burst, cố có đủ trước phút 22. Lên đồ: Mystic Burst (~5′) → Tankbuster (~18′), Mystic Expansion (~7′) → Greater Expansion (~20′), Extra Charge (~5′) → Rapid Recharge (~19′), Extra Spirit (~9′) → Improved Spirit (~14′). |
 | Sức mạnh cuối trận (20′+) | Superior Cooldown (~23′) · Cheat Death (~31′) · Spirit Burn (~31′, Δ +2.5) · Mystic Reverb (~32′, phù phép 1, Δ +4.1) · Witchmail (~43′, Δ +3.9) | Đồ lớn khi trận kéo dài, đủ tiền thì mua từ trái sang. Lên đồ: Compress Cooldown (~18′) → Superior Cooldown (~23′). |
 | Món mạnh thay thế | Heroic Aura (~25′, Δ +2.7) · Diviner's Kevlar (~41′, Δ +4.1) · Scourge (~41′, Δ +5.9) · Ethereal Shift (~45′, Δ +4.1) | Cùng giá nhưng thắng nhiều hơn. Đủ đồ chính rồi thì có thể đổi vào thay một món cuối trận. |
 | Chống hồi máu | Healbane (~17′) | Đối thủ hồi máu nhiều (tướng tự hồi, đồ hút máu, có người hồi cho cả đội) thì mua. Trúng đòn là nó hồi ít hẳn, dễ hạ hơn. |
@@ -610,36 +610,36 @@ Kỹ năng: `1 1 3 2 1 4 4 1 3 2 3 3 4 4 2` · nâng tối đa 1. Chuông Gọi 
 
 <details><summary>Chú thích từng món</summary>
 
-- **Extra Charge** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Mảnh của Rapid Recharge: giữ lại, nâng lên Rapid Recharge khoảng ~19′ (nâng cấp không tốn thêm ô). 85% người chơi lối này mua.
-- **Mystic Burst** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Mảnh của Tankbuster: giữ lại, nâng lên Tankbuster khoảng ~18′ (nâng cấp không tốn thêm ô). 96% người chơi lối này mua.
-- **Mystic Expansion** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Phù phép vào kỹ năng 2 (Cửa Đa Không Gian). Mảnh của Greater Expansion: giữ lại, nâng lên Greater Expansion khoảng ~20′ (nâng cấp không tốn thêm ô). 89% người chơi lối này mua.
-- **Grit** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn.
-- **Extra Spirit** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Mảnh của Improved Spirit: giữ lại, nâng lên Improved Spirit khoảng ~14′ (nâng cấp không tốn thêm ô). 68% người chơi lối này mua.
-- **Monster Rounds** (Đi rừng & lên tiền): Farm: +25% sát thương lên lính và quái rừng — dọn rừng nhanh hơn.
-- **Improved Spirit** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Nâng từ Extra Spirit mua trước đó. 69% người chơi lối này mua.
-- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Món đặc trưng của lối AP Burst — các lối khác hầu như không mua. Mảnh của Superior Cooldown: giữ lại, nâng lên Superior Cooldown khoảng ~23′ (nâng cấp không tốn thêm ô). 72% người chơi lối này mua.
-- **Enchanter's Emblem** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Món đặc trưng của lối AP Burst — các lối khác hầu như không mua. 67% người chơi lối này mua.
-- **Tankbuster** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Nâng từ Mystic Burst mua trước đó. 88% người chơi lối này mua.
-- **Rapid Recharge** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Nâng từ Extra Charge mua trước đó. 77% người chơi lối này mua.
-- **Greater Expansion** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Nâng từ Mystic Expansion mua trước đó. 85% người chơi lối này mua.
-- **Superior Cooldown** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Nâng từ Compress Cooldown mua trước đó. 65% người chơi lối này mua.
-- **Cheat Death** (Sức mạnh cuối trận (20′+)): Cuối trận: giúp sống sót và giữ giao tranh lâu. 73% người chơi lối này mua.
-- **Spirit Burn** (Sức mạnh cuối trận (20′+)): Khắc chế hồi máu: giảm 70% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +2.5% so với món cùng giá mua cùng lúc. 79% người chơi lối này mua.
-- **Mystic Reverb** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Phù phép vào kỹ năng 1 (Chuông Gọi). Thắng +4.1% so với món cùng giá mua cùng lúc. 76% người chơi lối này mua.
-- **Witchmail** (Sức mạnh cuối trận (20′+)): Chống sát thương kỹ năng (+22% kháng phép) — mua khi địch nhiều tướng phép. Thắng +3.9% so với món cùng giá mua cùng lúc.
-- **Heroic Aura** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +2.7% so với món cùng giá mua cùng lúc.
-- **Diviner's Kevlar** (Món mạnh thay thế): Thay thế: món trâu / tiện ích mạnh khác. Thắng +4.1% so với món cùng giá mua cùng lúc.
-- **Scourge** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Thắng +5.9% so với món cùng giá mua cùng lúc.
-- **Ethereal Shift** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Thắng +4.1% so với món cùng giá mua cùng lúc.
-- **Healbane** (Chống hồi máu): Khắc chế hồi máu: giảm 35% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu.
-- **Indomitable** (Kháng phép): Chống sát thương kỹ năng (+10% kháng phép) — mua khi địch nhiều tướng phép.
-- **Spellbreaker** (Kháng phép): Chống sát thương kỹ năng (+18% kháng phép) — mua khi địch nhiều tướng phép.
-- **Counterspell** (Kháng phép): Chống sát thương kỹ năng — mua khi địch nhiều tướng phép.
-- **Juggernaut** (Kháng đạn): Chống sát thương súng — mua khi địch có tướng súng mạnh.
-- **Battle Vest** (Kháng đạn): Chống sát thương súng (+18% kháng đạn) — mua khi địch có tướng súng mạnh.
-- **Reactive Barrier** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói.
-- **Debuff Reducer** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế.
-- **Divine Barrier** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói.
+- **Extra Charge** (Đi đường (0–10′)): Thêm một lượt Chuông Gọi, cấu máu nhiều hơn ở lane. Ném chuông dọa người để giành linh hồn từ lính cũng hay. Lên Rapid Recharge.
+- **Mystic Burst** (Đi đường (0–10′)): Chuông Gọi dễ vượt mốc sát thương nên mỗi lần tích đầy là chuông sau nổ đau hơn. Sau lên Tankbuster.
+- **Mystic Expansion** (Đi đường (0–10′)): Phù phép vào Cửa Đa Không Gian để đặt cửa xa hơn, dễ đi gank, cướp mục tiêu và chạy thoát. Sau này lên Greater Expansion.
+- **Grit** (Đi đường (0–10′)): Khiên rẻ để đổi máu ở lane, đỡ một pha burst. Lên Reactive Barrier sau.
+- **Extra Spirit** (Đi đường (0–10′)): Cả va chạm lẫn vụ nổ của Chuông Gọi đều ăn AP. Lane gặp đối thủ khó chịu thì cân nhắc đồ trâu trước. Sau này lên Improved Spirit.
+- **Monster Rounds** (Đi rừng & lên tiền): Dọn bãi quái nhanh đầu game và chịu đòn lính tốt hơn. Giữa game lên Cultist Sacrifice nếu muốn farm rừng địch.
+- **Improved Spirit** (Cốt lõi giữa trận (10–22′)): Chuông và Xe Đẩy Hành Lý đau hơn, có thêm chút hồi máu rất cần. Muốn mua đồ tiện ích thì bỏ qua.
+- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Phù phép vào Cửa Đa Không Gian vì cửa thiếu hồi chiêu nhất, gần như trận nào cũng có cửa. Đừng chạy ra xa khỏi cửa của mình. Sau này lên Superior Cooldown. Món riêng của lối AP Burst, lối khác ít mua.
+- **Enchanter's Emblem** (Cốt lõi giữa trận (10–22′)): Lane gặp tướng phép thì lên trước. Còn khỏe là chuông ném nhanh và đau hơn. Món riêng của lối AP Burst, lối khác ít mua.
+- **Tankbuster** (Cốt lõi giữa trận (10–22′)): Đẩy Xe Đẩy Hành Lý dập tường dễ vượt mốc, cứ vài giây là có thêm sát thương xuyên kháng. Đừng cố lên sớm khi đang thua.
+- **Rapid Recharge** (Cốt lõi giữa trận (10–22′)): Thêm lượt và nạp chuông nhanh hơn, spam Chuông Gọi liên tục. Mốc phép chính cùng Greater Expansion.
+- **Greater Expansion** (Cốt lõi giữa trận (10–22′)): Chuông nổ rộng hơn, Xe Đẩy Hành Lý và cửa đặt xa hơn. Ai dùng cửa nhiều thì rất hợp.
+- **Superior Cooldown** (Sức mạnh cuối trận (20′+)): Chuông, xe đẩy và cửa ra liên tục. Cửa hết là đặt cửa mới ngay được.
+- **Cheat Death** (Sức mạnh cuối trận (20′+)): Chống chết một lần, rồi chạy qua cửa của bạn. Lúc nó kích hoạt thì đừng mơ đánh tiếp, chạy ngay.
+- **Spirit Burn** (Sức mạnh cuối trận (20′+)): Chuông rồi Xe Đẩy Hành Lý là đủ kích đốt, ai trúng cũng bị cắt hồi. Lên rồi thì bán Healbane. Thắng nhiều hơn món cùng giá 2,5%.
+- **Mystic Reverb** (Sức mạnh cuối trận (20′+)): Phù phép vào Chuông Gọi: làm chậm, hút máu và nổ thêm lần nữa quanh mục tiêu. Ném quanh người thay vì vào người để ăn vụ nổ. Thắng nhiều hơn món cùng giá 4,1%.
+- **Witchmail** (Sức mạnh cuối trận (20′+)): Ăn phép là chuông hồi nhanh hơn. Hợp giữa và cuối game, lúc thủ nhà trước đội phép rất ngon. Thắng nhiều hơn món cùng giá 3,9%.
+- **Heroic Aura** (Món mạnh thay thế): Thêm kháng đạn cho đồng đội và lính xung quanh, dắt cả đội qua cửa gank. Đồng đội như McGinnis có rồi thì không cộng dồn. Thắng nhiều hơn món cùng giá 2,7%.
+- **Diviner's Kevlar** (Món mạnh thay thế): Mỗi lần Bắt Cóc Khách là có khiên và thêm AP. Ult liên tục thì buff liên tục, đi rừng địch tìm mồi. Thắng nhiều hơn món cùng giá 4,1%.
+- **Scourge** (Món mạnh thay thế): Bật cho tank hoặc carry đứng đầu của đội để họ có kháng phép và aura sát thương. Đội có tank tốt thì hợp. Thắng nhiều hơn món cùng giá 5,9%.
+- **Ethereal Shift** (Món mạnh thay thế): Miễn sát thương một lúc, chờ cửa hồi để chạy. Dùng khi bị lao vào đúng lúc hết chiêu. Thắng nhiều hơn món cùng giá 4,1%.
+- **Healbane** (Chống hồi máu): Cắt hồi sớm khi gặp đội hồi máu nhiều. Có Spirit Burn thì bán.
+- **Indomitable** (Kháng phép): Bị choáng trước khi kịp đặt cửa là chết. Món này chặn cú choáng hay câm lặng đầu tiên, nâng từ Reactive Barrier.
+- **Spellbreaker** (Kháng phép): Gặp tướng phép burst mạnh thì lên. Chặn bớt một phát lớn.
+- **Counterspell** (Kháng phép): Sau khi Bắt Cóc Khách thường bị lao vào trả đũa. Gạt chặn rồi chạy qua cửa.
+- **Juggernaut** (Kháng đạn): Gặp nhiều làm chậm hay súng bắn nhanh thì cân nhắc. Doorman hơi giấy nên không phải lúc nào cũng hợp.
+- **Battle Vest** (Kháng đạn): Món xanh rẻ đầu game, kháng đạn khi còn khỏe. Đi cùng Fortitude để có mốc trâu sớm.
+- **Reactive Barrier** (Giải khống chế): Doorman hay đứng sát đám địch, có khiên khi bị choáng hay trói rất hữu ích. Gặp tướng nhiều khống chế thì lên.
+- **Debuff Reducer** (Giải khống chế): Giảm thời gian khống chế và hiệu ứng. Gặp Paradox, Lady Geist hay đối thủ nhiều trang bị chủ động thì mua.
+- **Divine Barrier** (Giải khống chế): Xóa hiệu ứng và cho khiên cho đồng đội, cứu carry khỏi ult Pocket hay burst. Cũng tự bật cho mình được.
 
 </details>
 
@@ -668,37 +668,37 @@ Kỹ năng: `1 1 2 3 1 2 4 2 2 3 3 3 1 4 4` · nâng tối đa 2. Cửa Đa Khô
 
 <details><summary>Chú thích từng món</summary>
 
-- **High-Velocity Rounds** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. Mảnh của Opening Rounds: giữ lại, nâng lên Opening Rounds khoảng ~7′ (nâng cấp không tốn thêm ô). 61% người chơi lối này mua.
-- **Extra Charge** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Mảnh của Rapid Recharge: giữ lại, nâng lên Rapid Recharge khoảng ~18′ (nâng cấp không tốn thêm ô). 96% người chơi lối này mua.
-- **Mystic Burst** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Mảnh của Tankbuster: giữ lại, nâng lên Tankbuster khoảng ~21′ (nâng cấp không tốn thêm ô). 96% người chơi lối này mua.
-- **Mystic Expansion** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Phù phép vào kỹ năng 2 (Cửa Đa Không Gian). 96% người chơi lối này mua.
-- **Sprint Boots** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. Mảnh của Trophy Collector: giữ lại, nâng lên Trophy Collector khoảng ~11′ (nâng cấp không tốn thêm ô).
-- **Extra Spirit** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Mảnh của Improved Spirit: giữ lại, nâng lên Improved Spirit khoảng ~17′ (nâng cấp không tốn thêm ô). 67% người chơi lối này mua.
-- **Monster Rounds** (Đi rừng & lên tiền): Farm: +25% sát thương lên lính và quái rừng — dọn rừng nhanh hơn. Món tạm: bán khi hết ô (thường quanh ~25′).
-- **Opening Rounds** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Món đặc trưng của lối AP Trâu — các lối khác hầu như không mua. Nâng từ High-Velocity Rounds mua trước đó. 63% người chơi lối này mua.
-- **Trophy Collector** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Nâng từ Sprint Boots mua trước đó.
-- **Slowing Hex** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Món đặc trưng của lối AP Trâu — các lối khác hầu như không mua. 66% người chơi lối này mua.
-- **Improved Spirit** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Nâng từ Extra Spirit mua trước đó. 80% người chơi lối này mua.
-- **Rapid Recharge** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Món đặc trưng của lối AP Trâu — các lối khác hầu như không mua. Nâng từ Extra Charge mua trước đó. 89% người chơi lối này mua.
-- **Tankbuster** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Nâng từ Mystic Burst mua trước đó. 86% người chơi lối này mua.
-- **Spirit Burn** (Sức mạnh cuối trận (20′+)): Khắc chế hồi máu: giảm 70% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +2.5% so với món cùng giá mua cùng lúc. 79% người chơi lối này mua.
-- **Mystic Reverb** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Phù phép vào kỹ năng 1 (Chuông Gọi). Thắng +4.1% so với món cùng giá mua cùng lúc. 63% người chơi lối này mua.
-- **Magic Carpet** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Thắng +6.4% so với món cùng giá mua cùng lúc.
-- **Witchmail** (Sức mạnh cuối trận (20′+)): Chống sát thương kỹ năng (+22% kháng phép) — mua khi địch nhiều tướng phép. Thắng +3.9% so với món cùng giá mua cùng lúc.
-- **Scourge** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Thắng +5.9% so với món cùng giá mua cùng lúc.
-- **Heroic Aura** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +2.7% so với món cùng giá mua cùng lúc.
-- **Majestic Leap** (Món mạnh thay thế): Thay thế: món trâu / tiện ích mạnh khác. Thắng +3.5% so với món cùng giá mua cùng lúc.
-- **Hunter's Aura** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +3.0% so với món cùng giá mua cùng lúc.
-- **Ethereal Shift** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Thắng +4.1% so với món cùng giá mua cùng lúc.
-- **Healbane** (Chống hồi máu): Khắc chế hồi máu: giảm 35% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu.
-- **Indomitable** (Kháng phép): Chống sát thương kỹ năng (+10% kháng phép) — mua khi địch nhiều tướng phép.
-- **Spellbreaker** (Kháng phép): Chống sát thương kỹ năng (+18% kháng phép) — mua khi địch nhiều tướng phép.
-- **Counterspell** (Kháng phép): Chống sát thương kỹ năng — mua khi địch nhiều tướng phép.
-- **Juggernaut** (Kháng đạn): Chống sát thương súng — mua khi địch có tướng súng mạnh.
-- **Battle Vest** (Kháng đạn): Chống sát thương súng (+18% kháng đạn) — mua khi địch có tướng súng mạnh.
-- **Reactive Barrier** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói.
-- **Debuff Reducer** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế.
-- **Divine Barrier** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói.
+- **High-Velocity Rounds** (Đi đường (0–10′)): Đạn Doorman bay chậm, có món này last hit và bắn nổ chuông từ xa dễ hơn. Cuối game bán. Sau này lên Opening Rounds.
+- **Extra Charge** (Đi đường (0–10′)): Thêm một lượt Chuông Gọi, cấu máu nhiều hơn ở lane. Ném chuông dọa người để giành linh hồn từ lính cũng hay. Lên Rapid Recharge.
+- **Mystic Burst** (Đi đường (0–10′)): Chuông Gọi dễ vượt mốc sát thương nên mỗi lần tích đầy là chuông sau nổ đau hơn. Sau lên Tankbuster.
+- **Mystic Expansion** (Đi đường (0–10′)): Phù phép vào Cửa Đa Không Gian để đặt cửa xa hơn, dễ đi gank, cướp mục tiêu và chạy thoát.
+- **Sprint Boots** (Đi đường (0–10′)): Chạy nhanh đi xoay lane và gank. Lên Trophy Collector ngay nếu muốn.
+- **Extra Spirit** (Đi đường (0–10′)): Cả va chạm lẫn vụ nổ của Chuông Gọi đều ăn AP. Lane gặp đối thủ khó chịu thì cân nhắc đồ trâu trước. Sau này lên Improved Spirit.
+- **Monster Rounds** (Đi rừng & lên tiền): Dọn bãi quái nhanh đầu game và chịu đòn lính tốt hơn. Giữa game lên Cultist Sacrifice nếu muốn farm rừng địch. Thường bán quanh phút 25.
+- **Opening Rounds** (Cốt lõi giữa trận (10–22′)): Thêm sát thương súng lên mục tiêu còn nhiều máu. Nếu đi món này thì nên mua sớm, giữa game bán. Món riêng của lối AP Trâu, lối khác ít mua.
+- **Trophy Collector** (Cốt lõi giữa trận (10–22′)): Đi cửa khắp bản đồ cả trận, mỗi lần hạ gục hay hỗ trợ là cộng dồn linh hồn và tầm. Thua lane nặng thì đừng mua.
+- **Slowing Hex** (Cốt lõi giữa trận (10–22′)): Dùng ngay trước Bắt Cóc Khách để khách không kịp chạy tới thang máy, dễ ăn trả phòng trễ. Gặp tướng cơ động như Infernus, Dynamo thì lên sớm. Món riêng của lối AP Trâu, lối khác ít mua.
+- **Improved Spirit** (Cốt lõi giữa trận (10–22′)): Chuông và Xe Đẩy Hành Lý đau hơn, có thêm chút hồi máu rất cần. Muốn mua đồ tiện ích thì bỏ qua.
+- **Rapid Recharge** (Cốt lõi giữa trận (10–22′)): Thêm lượt và nạp chuông nhanh hơn, spam Chuông Gọi liên tục. Mốc phép chính cùng Greater Expansion. Món riêng của lối AP Trâu, lối khác ít mua.
+- **Tankbuster** (Cốt lõi giữa trận (10–22′)): Đẩy Xe Đẩy Hành Lý dập tường dễ vượt mốc, cứ vài giây là có thêm sát thương xuyên kháng. Đừng cố lên sớm khi đang thua.
+- **Spirit Burn** (Sức mạnh cuối trận (20′+)): Chuông rồi Xe Đẩy Hành Lý là đủ kích đốt, ai trúng cũng bị cắt hồi. Lên rồi thì bán Healbane. Thắng nhiều hơn món cùng giá 2,5%.
+- **Mystic Reverb** (Sức mạnh cuối trận (20′+)): Phù phép vào Chuông Gọi: làm chậm, hút máu và nổ thêm lần nữa quanh mục tiêu. Ném quanh người thay vì vào người để ăn vụ nổ. Thắng nhiều hơn món cùng giá 4,1%.
+- **Magic Carpet** (Sức mạnh cuối trận (20′+)): Món vui là chính, bay đi xa. Muốn thắng thì đừng mua. Thắng nhiều hơn món cùng giá 6,4%.
+- **Witchmail** (Sức mạnh cuối trận (20′+)): Ăn phép là chuông hồi nhanh hơn. Hợp giữa và cuối game, lúc thủ nhà trước đội phép rất ngon. Thắng nhiều hơn món cùng giá 3,9%.
+- **Scourge** (Sức mạnh cuối trận (20′+)): Bật cho tank hoặc carry đứng đầu của đội để họ có kháng phép và aura sát thương. Đội có tank tốt thì hợp. Thắng nhiều hơn món cùng giá 5,9%.
+- **Heroic Aura** (Món mạnh thay thế): Thêm kháng đạn cho đồng đội và lính xung quanh, dắt cả đội qua cửa gank. Đồng đội như McGinnis có rồi thì không cộng dồn. Thắng nhiều hơn món cùng giá 2,7%.
+- **Majestic Leap** (Món mạnh thay thế): Bay lên cao lấy góc để Bắt Cóc Khách rồi dùng xe đẩy và cửa dẫn khách về phía đồng đội. Món tùy chọn. Thắng nhiều hơn món cùng giá 3,5%.
+- **Hunter's Aura** (Món mạnh thay thế): Đứng gần một mục tiêu là giảm kháng đạn và tốc bắn nó gấp đôi. Hợp nếu bạn hay đi rình một mình. Thắng nhiều hơn món cùng giá 3,0%.
+- **Ethereal Shift** (Món mạnh thay thế): Miễn sát thương một lúc, chờ cửa hồi để chạy. Dùng khi bị lao vào đúng lúc hết chiêu. Thắng nhiều hơn món cùng giá 4,1%.
+- **Healbane** (Chống hồi máu): Cắt hồi sớm khi gặp đội hồi máu nhiều. Có Spirit Burn thì bán.
+- **Indomitable** (Kháng phép): Bị choáng trước khi kịp đặt cửa là chết. Món này chặn cú choáng hay câm lặng đầu tiên, nâng từ Reactive Barrier.
+- **Spellbreaker** (Kháng phép): Gặp tướng phép burst mạnh thì lên. Chặn bớt một phát lớn.
+- **Counterspell** (Kháng phép): Sau khi Bắt Cóc Khách thường bị lao vào trả đũa. Gạt chặn rồi chạy qua cửa.
+- **Juggernaut** (Kháng đạn): Gặp nhiều làm chậm hay súng bắn nhanh thì cân nhắc. Doorman hơi giấy nên không phải lúc nào cũng hợp.
+- **Battle Vest** (Kháng đạn): Món xanh rẻ đầu game, kháng đạn khi còn khỏe. Đi cùng Fortitude để có mốc trâu sớm.
+- **Reactive Barrier** (Giải khống chế): Doorman hay đứng sát đám địch, có khiên khi bị choáng hay trói rất hữu ích. Gặp tướng nhiều khống chế thì lên.
+- **Debuff Reducer** (Giải khống chế): Giảm thời gian khống chế và hiệu ứng. Gặp Paradox, Lady Geist hay đối thủ nhiều trang bị chủ động thì mua.
+- **Divine Barrier** (Giải khống chế): Xóa hiệu ứng và cho khiên cho đồng đội, cứu carry khỏi ult Pocket hay burst. Cũng tự bật cho mình được.
 
 </details>
 
@@ -719,7 +719,7 @@ Kỹ năng: `1 1 3 2 1 4 1 2 2 2 3 3 3 4 4` · nâng tối đa 1. Xung Động N
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi đường (0–10′) | Headshot Booster (~3′) · Extra Charge (~4′) · Mystic Burst (~8′) · Sprint Boots (~10′) · Mystic Expansion (~11′, phù phép 1) | Mua lần lượt từ trái sang phải. Sprint Boots để trụ lane. Headshot Booster, Extra Charge, Mystic Burst, Mystic Expansion để đánh lính và cấu máu. Món có giỏ đỏ là đồ tạm, hết ô thì bán. Món khác giữ lại để ghép đồ lớn. |
+| Đi đường (0–10′) | Headshot Booster (~3′) · Extra Charge (~4′) · Mystic Burst (~8′) · Sprint Boots (~10′) · Mystic Expansion (~11′, phù phép 4) | Mua lần lượt từ trái sang phải. Sprint Boots để trụ lane. Headshot Booster, Extra Charge, Mystic Burst, Mystic Expansion để đánh lính và cấu máu. Món có giỏ đỏ là đồ tạm, hết ô thì bán. Món khác giữ lại để ghép đồ lớn. |
 | Cốt lõi giữa trận (10–22′) | Recharging Rush (~14′) · Enchanter's Emblem (~15′) · Rapid Recharge (~16′) · Compress Cooldown (~19′, phù phép 4) · Tankbuster (~20′) · Duration Extender (~22′, phù phép 4) · Weakening Headshot (~28′, Δ +2.4) | Mấy món làm nên sức mạnh của lối AP, cố có đủ trước phút 22. Lên đồ: Extra Charge (~4′) → Rapid Recharge (~16′), Mystic Burst (~8′) → Tankbuster (~20′). |
 | Sức mạnh cuối trận (20′+) | Greater Expansion (~25′) · Superior Duration (~28′, Δ +1.5) · Diviner's Kevlar (~38′, Δ +3.8) · Scourge (~40′, Δ +3.3) · Crippling Headshot (~40′, Δ +2.2) | Đồ lớn khi trận kéo dài, đủ tiền thì mua từ trái sang. Lên đồ: Duration Extender (~22′) → Superior Duration (~28′), Mystic Expansion (~11′) → Greater Expansion (~25′), Weakening Headshot (~28′) → Crippling Headshot (~40′). |
 | Món mạnh thay thế | Magic Carpet (~34′, Δ +6.2) · Spiritual Overflow (~38′, Δ +3.5) · Witchmail (~38′, Δ +4.2) · Cheat Death (~40′, Δ +4.2) | Cùng giá nhưng thắng nhiều hơn. Đủ đồ chính rồi thì có thể đổi vào thay một món cuối trận. |
@@ -730,37 +730,37 @@ Kỹ năng: `1 1 3 2 1 4 1 2 2 2 3 3 3 4 4` · nâng tối đa 1. Xung Động N
 
 <details><summary>Chú thích từng món</summary>
 
-- **Headshot Booster** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. 71% người chơi lối này mua.
-- **Extra Charge** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Mảnh của Rapid Recharge: giữ lại, nâng lên Rapid Recharge khoảng ~16′ (nâng cấp không tốn thêm ô). 97% người chơi lối này mua.
-- **Mystic Burst** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Mảnh của Tankbuster: giữ lại, nâng lên Tankbuster khoảng ~20′ (nâng cấp không tốn thêm ô).
-- **Sprint Boots** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn.
-- **Mystic Expansion** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Phù phép vào kỹ năng 1 (Xung Động Năng). Mảnh của Greater Expansion: giữ lại, nâng lên Greater Expansion khoảng ~25′ (nâng cấp không tốn thêm ô). 88% người chơi lối này mua.
-- **Recharging Rush** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. 71% người chơi lối này mua.
-- **Enchanter's Emblem** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh.
-- **Rapid Recharge** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Món đặc trưng của lối AP — các lối khác hầu như không mua. Nâng từ Extra Charge mua trước đó. 89% người chơi lối này mua.
-- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Phù phép vào kỹ năng 4 (Hố Đen Trong Tay).
-- **Tankbuster** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Món đặc trưng của lối AP — các lối khác hầu như không mua. Nâng từ Mystic Burst mua trước đó. 61% người chơi lối này mua.
-- **Duration Extender** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Phù phép vào kỹ năng 4 (Hố Đen Trong Tay). Mảnh của Superior Duration: giữ lại, nâng lên Superior Duration khoảng ~28′ (nâng cấp không tốn thêm ô).
-- **Weakening Headshot** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Mảnh của Crippling Headshot: giữ lại, nâng lên Crippling Headshot khoảng ~40′ (nâng cấp không tốn thêm ô). Thắng +2.4% so với món cùng giá mua cùng lúc.
-- **Greater Expansion** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Nâng từ Mystic Expansion mua trước đó. 77% người chơi lối này mua.
-- **Superior Duration** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Nâng từ Duration Extender mua trước đó. Thắng +1.5% so với món cùng giá mua cùng lúc. 75% người chơi lối này mua.
-- **Diviner's Kevlar** (Sức mạnh cuối trận (20′+)): Cuối trận: giúp sống sót và giữ giao tranh lâu. Thắng +3.8% so với món cùng giá mua cùng lúc.
-- **Scourge** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Món đặc trưng của lối AP — các lối khác hầu như không mua. Thắng +3.3% so với món cùng giá mua cùng lúc.
-- **Crippling Headshot** (Sức mạnh cuối trận (20′+)): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Món đặc trưng của lối AP — các lối khác hầu như không mua. Nâng từ Weakening Headshot mua trước đó. Thắng +2.2% so với món cùng giá mua cùng lúc.
-- **Magic Carpet** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Thắng +6.2% so với món cùng giá mua cùng lúc.
-- **Spiritual Overflow** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +3.5% so với món cùng giá mua cùng lúc.
-- **Witchmail** (Món mạnh thay thế): Chống sát thương kỹ năng (+22% kháng phép) — mua khi địch nhiều tướng phép. Thắng +4.2% so với món cùng giá mua cùng lúc.
-- **Cheat Death** (Món mạnh thay thế): Thay thế: món trâu / tiện ích mạnh khác. Thắng +4.2% so với món cùng giá mua cùng lúc.
-- **Spirit Burn** (Chống hồi máu): Khắc chế hồi máu: giảm 70% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +2.5% so với món cùng giá mua cùng lúc.
-- **Indomitable** (Kháng phép): Chống sát thương kỹ năng (+10% kháng phép) — mua khi địch nhiều tướng phép. Thắng +2.2% so với món cùng giá mua cùng lúc.
-- **Spirit Resilience** (Kháng phép): Chống sát thương kỹ năng (+30% kháng phép) — mua khi địch nhiều tướng phép.
-- **Spellbreaker** (Kháng phép): Chống sát thương kỹ năng (+18% kháng phép) — mua khi địch nhiều tướng phép.
-- **Juggernaut** (Kháng đạn): Chống sát thương súng — mua khi địch có tướng súng mạnh.
-- **Plated Armor** (Kháng đạn): Chống sát thương súng — mua khi địch có tướng súng mạnh.
-- **Battle Vest** (Kháng đạn): Chống sát thương súng (+18% kháng đạn) — mua khi địch có tướng súng mạnh. Lưu ý: thắng −1.8% so với món cùng giá — giữ vì gần như bắt buộc với lối này.
-- **Debuff Reducer** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế. Thắng +2.3% so với món cùng giá mua cùng lúc.
-- **Reactive Barrier** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. Thắng +1.9% so với món cùng giá mua cùng lúc.
-- **Unstoppable** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế.
+- **Headshot Booster** (Đi đường (0–10′)): Cấu máu đầu game bằng phát bắn trúng đầu. Mảnh của Headhunter, đang ăn thì dồn tiền cho đồ phép luôn.
+- **Extra Charge** (Đi đường (0–10′)): Thêm lượt Xung Động Năng, có nâng cấp thêm lượt là tung liên tục. Sát thương thật sự đến khi chiêu này lên cấp cao. Sau này lên Rapid Recharge.
+- **Mystic Burst** (Đi đường (0–10′)): Thêm burst ở lane, Xung Động Năng trúng đau hơn. Lên Tankbuster.
+- **Sprint Boots** (Đi đường (0–10′)): Chạy nhanh để xoay đi gank. Lên Enduring Speed hoặc Trophy Collector.
+- **Mystic Expansion** (Đi đường (0–10′)): Phù phép vào Hố Đen Trong Tay để hút được cả cụm rộng hơn. Món cho mốc sức mạnh phép đầu tiên. Sau này lên Greater Expansion.
+- **Recharging Rush** (Cốt lõi giữa trận (10–22′)): Bắn đủ sát thương là hồi thêm lượt Xung Động Năng. Bắn trúng đầu bằng Headhunter thì gần như được lượt miễn phí.
+- **Enchanter's Emblem** (Cốt lõi giữa trận (10–22′)): Gặp đội phép mà ít khống chế thì lên. Còn khỏe là thêm kháng phép và giảm hồi chiêu.
+- **Rapid Recharge** (Cốt lõi giữa trận (10–22′)): Nhiều lượt và nạp nhanh cho Xung Động Năng, món cốt lõi không bao giờ bán. Đang thua thì có thể để sau. Món riêng của lối AP, lối khác ít mua.
+- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Phù phép vào Hố Đen Trong Tay để ult hồi nhanh hơn. Thường mua ngay sau lần ult đầu tiên.
+- **Tankbuster** (Cốt lõi giữa trận (10–22′)): Gặp tướng trâu trên 3k máu hay nhiều kháng phép thì rất đáng. Sát thương xuyên kháng. Món riêng của lối AP, lối khác ít mua.
+- **Duration Extender** (Cốt lõi giữa trận (10–22′)): Phù phép vào Hố Đen Trong Tay để giữ đối thủ trong hố lâu hơn, cả đội có thêm thời gian dồn sát thương. Sau này lên Superior Duration.
+- **Weakening Headshot** (Cốt lõi giữa trận (10–22′)): Trúng đầu là trừ kháng đạn. Hợp khi đội bạn nhiều tướng súng. Sau này lên Crippling Headshot. Thắng nhiều hơn món cùng giá 2,4%.
+- **Greater Expansion** (Sức mạnh cuối trận (20′+)): Tầm và bán kính cho mọi chiêu và trang bị. Ult giữa hố boss giữa bản đồ là phủ hết, mua sớm được.
+- **Superior Duration** (Sức mạnh cuối trận (20′+)): Ult kéo dài hơn và Hào Quang Hồi Phục cũng lâu hơn. Cần Refresher hay Unstoppable thì để sau. Thắng nhiều hơn món cùng giá 1,5%.
+- **Diviner's Kevlar** (Sức mạnh cuối trận (20′+)): Có khiên và AP khi bật Hố Đen Trong Tay, đứng vận ult chắc hơn. Thêm giảm hồi chiêu ult. Thắng nhiều hơn món cùng giá 3,8%.
+- **Scourge** (Sức mạnh cuối trận (20′+)): Bật cho mình trước khi ult hoặc cho tank đội. Mạnh cuối game khi gặp đội nhiều phép. Món riêng của lối AP, lối khác ít mua. Thắng nhiều hơn món cùng giá 3,3%.
+- **Crippling Headshot** (Sức mạnh cuối trận (20′+)): Trúng đầu là trừ kháng và cắt hồi. Mua cuối game khi đối thủ nhiều kháng hay có carry mạnh. Món riêng của lối AP, lối khác ít mua. Thắng nhiều hơn món cùng giá 2,2%.
+- **Magic Carpet** (Món mạnh thay thế): Bay đi miễn làm chậm, thêm một cách chạy. Có thể thay Warp Stone. Thắng nhiều hơn món cùng giá 6,2%.
+- **Spiritual Overflow** (Món mạnh thay thế): Bắn trúng tướng là tích tốc bắn, AP và hút máu phép. Hợp lối Gun-AP. Thắng nhiều hơn món cùng giá 3,5%.
+- **Witchmail** (Món mạnh thay thế): Ăn phép nhiều là chiêu hồi nhanh. Gặp Infernus thì đứng trong lửa là ult hồi rất nhanh. Thắng nhiều hơn món cùng giá 4,2%.
+- **Cheat Death** (Món mạnh thay thế): Chống chết một lần khi bị burst lúc đang ult. Cuối game rất có ích. Thắng nhiều hơn món cùng giá 4,2%.
+- **Spirit Burn** (Chống hồi máu): Đủ sát thương phép là đốt và cắt hồi. Hợp cuối game cho build full AP. Thắng nhiều hơn món cùng giá 2,5%.
+- **Indomitable** (Kháng phép): Bị choáng hay câm lặng nhiều thì lên, nâng từ Reactive Barrier. Đang gánh thì đi cùng Unstoppable, đang thua thì đừng. Thắng nhiều hơn món cùng giá 2,2%.
+- **Spirit Resilience** (Kháng phép): Ăn nhiều sát thương phép thì lên, có thể bán Enchanter's Emblem để thay.
+- **Spellbreaker** (Kháng phép): Gặp Seven, Lash, Grey Talon dồn phép vào bạn giữa lúc ult thì món này chặn bớt phát lớn đầu tiên.
+- **Juggernaut** (Kháng đạn): Bị làm chậm nhiều hay đội bạn bị bắn nhiều thì lên. Hết ô cũng là món nâng dễ.
+- **Plated Armor** (Kháng đạn): Chống súng và hiệu ứng từ đạn. Gặp Haze, Infernus, Wraith, Vyper thì rất ngon.
+- **Battle Vest** (Kháng đạn): Gặp từ ba tướng súng trở lên thì mua sớm, đi cùng Return Fire là đầu game rất trâu. Có đồ chính rồi thì bán. Thắng ít hơn món cùng giá 1,8% nhưng lối này gần như phải có.
+- **Debuff Reducer** (Giải khống chế): Bị choáng trước khi Hoá Lượng Tử là hỏng pha mở giao tranh. Rất cần khi gặp Infernus, Shiv. Lên Spellbreaker. Thắng nhiều hơn món cùng giá 2,3%.
+- **Reactive Barrier** (Giải khống chế): Có khiên khi bị choáng hay câm lặng. Không muốn đi đồ xóa hiệu ứng thì mua, sau lên Indomitable. Thắng nhiều hơn món cùng giá 1,9%.
+- **Unstoppable** (Giải khống chế): Bật để không bị ngắt khi vận Hố Đen Trong Tay. Gặp khống chế nhiều là món bắt buộc, nhất là cuối game.
 
 </details>
 
@@ -788,35 +788,35 @@ Kỹ năng: `1 1 3 2 1 4 1 3 2 2 3 3 2 4 4` · nâng tối đa 1. Xung Động N
 
 <details><summary>Chú thích từng món</summary>
 
-- **Headshot Booster** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu.
-- **Sprint Boots** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. 73% người chơi lối này mua.
-- **Extra Stamina** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. Mảnh của Arcane Surge: giữ lại, nâng lên Arcane Surge khoảng ~11′ (nâng cấp không tốn thêm ô).
-- **Extra Charge** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. 69% người chơi lối này mua.
-- **Mystic Expansion** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Phù phép vào kỹ năng 4 (Hố Đen Trong Tay). Mảnh của Greater Expansion: giữ lại, nâng lên Greater Expansion khoảng ~24′ (nâng cấp không tốn thêm ô). 91% người chơi lối này mua.
-- **Arcane Surge** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Nâng từ Extra Stamina mua trước đó. 76% người chơi lối này mua.
-- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Phù phép vào kỹ năng 4 (Hố Đen Trong Tay). Mảnh của Superior Cooldown: giữ lại, nâng lên Superior Cooldown khoảng ~21′ (nâng cấp không tốn thêm ô). 83% người chơi lối này mua.
-- **Enchanter's Emblem** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. 62% người chơi lối này mua.
-- **Duration Extender** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Phù phép vào kỹ năng 4 (Hố Đen Trong Tay). Mảnh của Superior Duration: giữ lại, nâng lên Superior Duration khoảng ~24′ (nâng cấp không tốn thêm ô). 71% người chơi lối này mua.
-- **Warp Stone** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. 76% người chơi lối này mua.
-- **Superior Cooldown** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Nâng từ Compress Cooldown mua trước đó. 82% người chơi lối này mua.
-- **Greater Expansion** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Nâng từ Mystic Expansion mua trước đó. 83% người chơi lối này mua.
-- **Superior Duration** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Nâng từ Duration Extender mua trước đó. Thắng +1.5% so với món cùng giá mua cùng lúc. 77% người chơi lối này mua.
-- **Diviner's Kevlar** (Sức mạnh cuối trận (20′+)): Cuối trận: giúp sống sót và giữ giao tranh lâu. Món đặc trưng của lối Tank — các lối khác hầu như không mua. Thắng +3.8% so với món cùng giá mua cùng lúc. 71% người chơi lối này mua.
-- **Witchmail** (Sức mạnh cuối trận (20′+)): Chống sát thương kỹ năng (+22% kháng phép) — mua khi địch nhiều tướng phép. Thắng +4.2% so với món cùng giá mua cùng lúc.
-- **Cheat Death** (Sức mạnh cuối trận (20′+)): Cuối trận: giúp sống sót và giữ giao tranh lâu. Món đặc trưng của lối Tank — các lối khác hầu như không mua. Thắng +4.2% so với món cùng giá mua cùng lúc.
-- **Heroic Aura** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +2.7% so với món cùng giá mua cùng lúc.
-- **Indomitable** (Món mạnh thay thế): Chống sát thương kỹ năng (+10% kháng phép) — mua khi địch nhiều tướng phép. Nâng từ Reactive Barrier mua trước đó. Thắng +2.2% so với món cùng giá mua cùng lúc.
-- **Siphon Bullets** (Món mạnh thay thế): Thay thế: món trâu / tiện ích mạnh khác. Thắng +2.4% so với món cùng giá mua cùng lúc.
-- **Scourge** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Thắng +3.3% so với món cùng giá mua cùng lúc.
-- **Spirit Burn** (Chống hồi máu): Khắc chế hồi máu: giảm 70% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +2.5% so với món cùng giá mua cùng lúc.
-- **Spirit Resilience** (Kháng phép): Chống sát thương kỹ năng (+30% kháng phép) — mua khi địch nhiều tướng phép.
-- **Spellbreaker** (Kháng phép): Chống sát thương kỹ năng (+18% kháng phép) — mua khi địch nhiều tướng phép.
-- **Juggernaut** (Kháng đạn): Chống sát thương súng — mua khi địch có tướng súng mạnh.
-- **Plated Armor** (Kháng đạn): Chống sát thương súng — mua khi địch có tướng súng mạnh.
-- **Battle Vest** (Kháng đạn): Chống sát thương súng (+18% kháng đạn) — mua khi địch có tướng súng mạnh. Lưu ý: thắng −1.8% so với món cùng giá — giữ vì gần như bắt buộc với lối này.
-- **Debuff Reducer** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế. Thắng +2.3% so với món cùng giá mua cùng lúc.
-- **Reactive Barrier** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. Mảnh của Indomitable: giữ lại, nâng lên Indomitable khoảng ~35′ (nâng cấp không tốn thêm ô). Thắng +1.9% so với món cùng giá mua cùng lúc.
-- **Unstoppable** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế.
+- **Headshot Booster** (Đi đường (0–10′)): Cấu máu đầu game bằng phát bắn trúng đầu. Mảnh của Headhunter, đang ăn thì dồn tiền cho đồ phép luôn.
+- **Sprint Boots** (Đi đường (0–10′)): Chạy nhanh để xoay đi gank. Lên Enduring Speed hoặc Trophy Collector.
+- **Extra Stamina** (Đi đường (0–10′)): Thêm một lần lướt để vào vị trí ult. Mảnh của Arcane Surge.
+- **Extra Charge** (Đi đường (0–10′)): Thêm lượt Xung Động Năng, có nâng cấp thêm lượt là tung liên tục. Sát thương thật sự đến khi chiêu này lên cấp cao.
+- **Mystic Expansion** (Đi đường (0–10′)): Phù phép vào Hố Đen Trong Tay để hút được cả cụm rộng hơn. Món cho mốc sức mạnh phép đầu tiên. Sau này lên Greater Expansion.
+- **Arcane Surge** (Cốt lõi giữa trận (10–22′)): Lướt nhảy rồi dùng Hào Quang Hồi Phục hay Hố Đen Trong Tay là tăng tầm, thời gian và AP. Rất mạnh đầu game, nhưng có tiếng động báo hiệu.
+- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Phù phép vào Hố Đen Trong Tay để ult hồi nhanh hơn. Thường mua ngay sau lần ult đầu tiên. Sau này lên Superior Cooldown.
+- **Enchanter's Emblem** (Cốt lõi giữa trận (10–22′)): Gặp đội phép mà ít khống chế thì lên. Còn khỏe là thêm kháng phép và giảm hồi chiêu.
+- **Duration Extender** (Cốt lõi giữa trận (10–22′)): Phù phép vào Hố Đen Trong Tay để giữ đối thủ trong hố lâu hơn, cả đội có thêm thời gian dồn sát thương. Sau này lên Superior Duration.
+- **Warp Stone** (Cốt lõi giữa trận (10–22′)): Dịch chuyển nhanh thêm kháng đạn, vào ult bất ngờ đối thủ không kịp phản ứng. Gặp tướng bay thì mua sớm.
+- **Superior Cooldown** (Cốt lõi giữa trận (10–22′)): Giảm hồi chiêu cả bộ, Xung Động Năng và ult ra nhiều hơn. Cần Refresher hay Unstoppable thì để sau.
+- **Greater Expansion** (Sức mạnh cuối trận (20′+)): Tầm và bán kính cho mọi chiêu và trang bị. Ult giữa hố boss giữa bản đồ là phủ hết, mua sớm được.
+- **Superior Duration** (Sức mạnh cuối trận (20′+)): Ult kéo dài hơn và Hào Quang Hồi Phục cũng lâu hơn. Cần Refresher hay Unstoppable thì để sau. Thắng nhiều hơn món cùng giá 1,5%.
+- **Diviner's Kevlar** (Sức mạnh cuối trận (20′+)): Có khiên và AP khi bật Hố Đen Trong Tay, đứng vận ult chắc hơn. Thêm giảm hồi chiêu ult. Món riêng của lối Tank, lối khác ít mua. Thắng nhiều hơn món cùng giá 3,8%.
+- **Witchmail** (Sức mạnh cuối trận (20′+)): Ăn phép nhiều là chiêu hồi nhanh. Gặp Infernus thì đứng trong lửa là ult hồi rất nhanh. Thắng nhiều hơn món cùng giá 4,2%.
+- **Cheat Death** (Sức mạnh cuối trận (20′+)): Chống chết một lần khi bị burst lúc đang ult. Cuối game rất có ích. Món riêng của lối Tank, lối khác ít mua. Thắng nhiều hơn món cùng giá 4,2%.
+- **Heroic Aura** (Món mạnh thay thế): Thêm kháng đạn cho đồng đội và lính quanh bạn. Đội nhiều súng thì càng hợp. Thắng nhiều hơn món cùng giá 2,7%.
+- **Indomitable** (Món mạnh thay thế): Bị choáng hay câm lặng nhiều thì lên, nâng từ Reactive Barrier. Đang gánh thì đi cùng Unstoppable, đang thua thì đừng. Thắng nhiều hơn món cùng giá 2,2%.
+- **Siphon Bullets** (Món mạnh thay thế): Bắn là hút máu tối đa đối thủ. Lựa chọn cho build Tank khi gặp đội trâu. Thắng nhiều hơn món cùng giá 2,4%.
+- **Scourge** (Món mạnh thay thế): Bật cho mình trước khi ult hoặc cho tank đội. Mạnh cuối game khi gặp đội nhiều phép. Thắng nhiều hơn món cùng giá 3,3%.
+- **Spirit Burn** (Chống hồi máu): Đủ sát thương phép là đốt và cắt hồi. Hợp cuối game cho build full AP. Thắng nhiều hơn món cùng giá 2,5%.
+- **Spirit Resilience** (Kháng phép): Ăn nhiều sát thương phép thì lên, có thể bán Enchanter's Emblem để thay.
+- **Spellbreaker** (Kháng phép): Gặp Seven, Lash, Grey Talon dồn phép vào bạn giữa lúc ult thì món này chặn bớt phát lớn đầu tiên.
+- **Juggernaut** (Kháng đạn): Bị làm chậm nhiều hay đội bạn bị bắn nhiều thì lên. Hết ô cũng là món nâng dễ.
+- **Plated Armor** (Kháng đạn): Chống súng và hiệu ứng từ đạn. Gặp Haze, Infernus, Wraith, Vyper thì rất ngon.
+- **Battle Vest** (Kháng đạn): Gặp từ ba tướng súng trở lên thì mua sớm, đi cùng Return Fire là đầu game rất trâu. Có đồ chính rồi thì bán. Thắng ít hơn món cùng giá 1,8% nhưng lối này gần như phải có.
+- **Debuff Reducer** (Giải khống chế): Bị choáng trước khi Hoá Lượng Tử là hỏng pha mở giao tranh. Rất cần khi gặp Infernus, Shiv. Lên Spellbreaker. Thắng nhiều hơn món cùng giá 2,3%.
+- **Reactive Barrier** (Giải khống chế): Có khiên khi bị choáng hay câm lặng. Không muốn đi đồ xóa hiệu ứng thì mua, sau lên Indomitable. Thắng nhiều hơn món cùng giá 1,9%.
+- **Unstoppable** (Giải khống chế): Bật để không bị ngắt khi vận Hố Đen Trong Tay. Gặp khống chế nhiều là món bắt buộc, nhất là cuối game.
 
 </details>
 
@@ -843,35 +843,35 @@ Kỹ năng: `1 1 3 3 2 4 4 3 4 3 2 2 1 4 1` · nâng tối đa 3. Hào Quang H�
 
 <details><summary>Chú thích từng món</summary>
 
-- **Extra Stamina** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. 88% người chơi lối này mua.
-- **Arcane Surge** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. 90% người chơi lối này mua.
-- **Sprint Boots** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. 84% người chơi lối này mua.
-- **Trophy Collector** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. 88% người chơi lối này mua.
-- **Mystic Expansion** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Phù phép vào kỹ năng 4 (Hố Đen Trong Tay). Mảnh của Ballistic Enchantment: giữ lại, nâng lên Ballistic Enchantment khoảng ~28′ (nâng cấp không tốn thêm ô). 93% người chơi lối này mua.
-- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Phù phép vào kỹ năng 4 (Hố Đen Trong Tay). Mảnh của Superior Cooldown: giữ lại, nâng lên Superior Cooldown khoảng ~23′ (nâng cấp không tốn thêm ô). 90% người chơi lối này mua.
-- **High-Velocity Rounds** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Mảnh của Opening Rounds: giữ lại, nâng lên Opening Rounds khoảng ~17′ (nâng cấp không tốn thêm ô).
-- **Duration Extender** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Phù phép vào kỹ năng 4 (Hố Đen Trong Tay). Mảnh của Superior Duration: giữ lại, nâng lên Superior Duration khoảng ~22′ (nâng cấp không tốn thêm ô). 87% người chơi lối này mua.
-- **Healing Booster** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Món đặc trưng của lối Gun-AP — các lối khác hầu như không mua. 74% người chơi lối này mua.
-- **Opening Rounds** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Món đặc trưng của lối Gun-AP — các lối khác hầu như không mua. Nâng từ High-Velocity Rounds mua trước đó. 78% người chơi lối này mua.
-- **Recharging Rush** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. 74% người chơi lối này mua.
-- **Warp Stone** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. 80% người chơi lối này mua.
-- **Superior Duration** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Nâng từ Duration Extender mua trước đó. Thắng +1.5% so với món cùng giá mua cùng lúc. 86% người chơi lối này mua.
-- **Greater Expansion** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Nâng từ Mystic Expansion mua trước đó. 88% người chơi lối này mua.
-- **Superior Cooldown** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Nâng từ Compress Cooldown mua trước đó. 88% người chơi lối này mua.
-- **Ballistic Enchantment** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Món đặc trưng của lối Gun-AP — các lối khác hầu như không mua. Phù phép vào kỹ năng 4 (Hố Đen Trong Tay). Nâng từ Mystic Expansion mua trước đó. 75% người chơi lối này mua.
-- **Witchmail** (Sức mạnh cuối trận (20′+)): Chống sát thương kỹ năng (+22% kháng phép) — mua khi địch nhiều tướng phép. Thắng +4.2% so với món cùng giá mua cùng lúc.
-- **Diviner's Kevlar** (Món mạnh thay thế): Thay thế: món trâu / tiện ích mạnh khác. Thắng +3.8% so với món cùng giá mua cùng lúc.
-- **Spirit Burn** (Món mạnh thay thế): Khắc chế hồi máu: giảm 70% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +2.5% so với món cùng giá mua cùng lúc.
-- **Indomitable** (Món mạnh thay thế): Chống sát thương kỹ năng (+10% kháng phép) — mua khi địch nhiều tướng phép. Nâng từ Reactive Barrier mua trước đó. Thắng +2.2% so với món cùng giá mua cùng lúc.
-- **Cheat Death** (Món mạnh thay thế): Thay thế: món trâu / tiện ích mạnh khác. Thắng +4.2% so với món cùng giá mua cùng lúc.
-- **Spirit Resilience** (Kháng phép): Chống sát thương kỹ năng (+30% kháng phép) — mua khi địch nhiều tướng phép.
-- **Spellbreaker** (Kháng phép): Chống sát thương kỹ năng (+18% kháng phép) — mua khi địch nhiều tướng phép.
-- **Juggernaut** (Kháng đạn): Chống sát thương súng — mua khi địch có tướng súng mạnh.
-- **Plated Armor** (Kháng đạn): Chống sát thương súng — mua khi địch có tướng súng mạnh.
-- **Battle Vest** (Kháng đạn): Chống sát thương súng (+18% kháng đạn) — mua khi địch có tướng súng mạnh. Lưu ý: thắng −1.8% so với món cùng giá — giữ vì gần như bắt buộc với lối này.
-- **Debuff Reducer** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế. Thắng +2.3% so với món cùng giá mua cùng lúc.
-- **Reactive Barrier** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. Mảnh của Indomitable: giữ lại, nâng lên Indomitable khoảng ~37′ (nâng cấp không tốn thêm ô). Thắng +1.9% so với món cùng giá mua cùng lúc.
-- **Unstoppable** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế.
+- **Extra Stamina** (Đi đường (0–10′)): Thêm một lần lướt để vào vị trí ult. Mảnh của Arcane Surge.
+- **Arcane Surge** (Đi đường (0–10′)): Lướt nhảy rồi dùng Hào Quang Hồi Phục hay Hố Đen Trong Tay là tăng tầm, thời gian và AP. Rất mạnh đầu game, nhưng có tiếng động báo hiệu.
+- **Sprint Boots** (Đi đường (0–10′)): Chạy nhanh để xoay đi gank. Lên Enduring Speed hoặc Trophy Collector.
+- **Trophy Collector** (Đi đường (0–10′)): Thêm tầm chiêu, tốc chạy và linh hồn mỗi khi có mạng hay hỗ trợ. Mua càng sớm càng tốt rồi chạy khắp các trận đánh.
+- **Mystic Expansion** (Đi đường (0–10′)): Phù phép vào Hố Đen Trong Tay để hút được cả cụm rộng hơn. Món cho mốc sức mạnh phép đầu tiên. Sau này lên Ballistic Enchantment.
+- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Phù phép vào Hố Đen Trong Tay để ult hồi nhanh hơn. Thường mua ngay sau lần ult đầu tiên. Sau này lên Superior Cooldown.
+- **High-Velocity Rounds** (Cốt lõi giữa trận (10–22′)): Đạn bay nhanh hơn, dễ bắn trúng. Mảnh của Opening Rounds.
+- **Duration Extender** (Cốt lõi giữa trận (10–22′)): Phù phép vào Hố Đen Trong Tay để giữ đối thủ trong hố lâu hơn, cả đội có thêm thời gian dồn sát thương. Sau này lên Superior Duration.
+- **Healing Booster** (Cốt lõi giữa trận (10–22′)): Tăng hồi máu cho bạn và đồng đội đứng trong Hào Quang Hồi Phục. Mua khi đang thua lane. Món riêng của lối Gun-AP, lối khác ít mua.
+- **Opening Rounds** (Cốt lõi giữa trận (10–22′)): Dọn lính nhanh và thêm chút AP. Về sau bán để lên Armor Piercer. Món riêng của lối Gun-AP, lối khác ít mua.
+- **Recharging Rush** (Cốt lõi giữa trận (10–22′)): Bắn đủ sát thương là hồi thêm lượt Xung Động Năng. Bắn trúng đầu bằng Headhunter thì gần như được lượt miễn phí.
+- **Warp Stone** (Cốt lõi giữa trận (10–22′)): Dịch chuyển nhanh thêm kháng đạn, vào ult bất ngờ đối thủ không kịp phản ứng. Gặp tướng bay thì mua sớm.
+- **Superior Duration** (Sức mạnh cuối trận (20′+)): Ult kéo dài hơn và Hào Quang Hồi Phục cũng lâu hơn. Cần Refresher hay Unstoppable thì để sau. Thắng nhiều hơn món cùng giá 1,5%.
+- **Greater Expansion** (Sức mạnh cuối trận (20′+)): Tầm và bán kính cho mọi chiêu và trang bị. Ult giữa hố boss giữa bản đồ là phủ hết, mua sớm được.
+- **Superior Cooldown** (Sức mạnh cuối trận (20′+)): Giảm hồi chiêu cả bộ, Xung Động Năng và ult ra nhiều hơn. Cần Refresher hay Unstoppable thì để sau.
+- **Ballistic Enchantment** (Sức mạnh cuối trận (20′+)): Phù phép vào Hố Đen Trong Tay để ult to hơn, hút trúng càng nhiều tướng thì súng càng mạnh. Món cốt lõi cho lối Gun-AP. Món riêng của lối Gun-AP, lối khác ít mua.
+- **Witchmail** (Sức mạnh cuối trận (20′+)): Ăn phép nhiều là chiêu hồi nhanh. Gặp Infernus thì đứng trong lửa là ult hồi rất nhanh. Thắng nhiều hơn món cùng giá 4,2%.
+- **Diviner's Kevlar** (Món mạnh thay thế): Có khiên và AP khi bật Hố Đen Trong Tay, đứng vận ult chắc hơn. Thêm giảm hồi chiêu ult. Thắng nhiều hơn món cùng giá 3,8%.
+- **Spirit Burn** (Món mạnh thay thế): Đủ sát thương phép là đốt và cắt hồi. Hợp cuối game cho build full AP. Thắng nhiều hơn món cùng giá 2,5%.
+- **Indomitable** (Món mạnh thay thế): Bị choáng hay câm lặng nhiều thì lên, nâng từ Reactive Barrier. Đang gánh thì đi cùng Unstoppable, đang thua thì đừng. Thắng nhiều hơn món cùng giá 2,2%.
+- **Cheat Death** (Món mạnh thay thế): Chống chết một lần khi bị burst lúc đang ult. Cuối game rất có ích. Thắng nhiều hơn món cùng giá 4,2%.
+- **Spirit Resilience** (Kháng phép): Ăn nhiều sát thương phép thì lên, có thể bán Enchanter's Emblem để thay.
+- **Spellbreaker** (Kháng phép): Gặp Seven, Lash, Grey Talon dồn phép vào bạn giữa lúc ult thì món này chặn bớt phát lớn đầu tiên.
+- **Juggernaut** (Kháng đạn): Bị làm chậm nhiều hay đội bạn bị bắn nhiều thì lên. Hết ô cũng là món nâng dễ.
+- **Plated Armor** (Kháng đạn): Chống súng và hiệu ứng từ đạn. Gặp Haze, Infernus, Wraith, Vyper thì rất ngon.
+- **Battle Vest** (Kháng đạn): Gặp từ ba tướng súng trở lên thì mua sớm, đi cùng Return Fire là đầu game rất trâu. Có đồ chính rồi thì bán. Thắng ít hơn món cùng giá 1,8% nhưng lối này gần như phải có.
+- **Debuff Reducer** (Giải khống chế): Bị choáng trước khi Hoá Lượng Tử là hỏng pha mở giao tranh. Rất cần khi gặp Infernus, Shiv. Lên Spellbreaker. Thắng nhiều hơn món cùng giá 2,3%.
+- **Reactive Barrier** (Giải khống chế): Có khiên khi bị choáng hay câm lặng. Không muốn đi đồ xóa hiệu ứng thì mua, sau lên Indomitable. Thắng nhiều hơn món cùng giá 1,9%.
+- **Unstoppable** (Giải khống chế): Bật để không bị ngắt khi vận Hố Đen Trong Tay. Gặp khống chế nhiều là món bắt buộc, nhất là cuối game.
 
 </details>
 
@@ -901,36 +901,36 @@ Kỹ năng: `1 1 2 3 4 4 4 1 4 3 1 3 2 2 3` · nâng tối đa 4. Cú Săn Ngư�
 
 <details><summary>Chú thích từng món</summary>
 
-- **Mystic Burst** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Phù phép vào kỹ năng 1 (Phát Bắn Tích Tụ). Mảnh của Tankbuster: giữ lại, nâng lên Tankbuster khoảng ~19′ (nâng cấp không tốn thêm ô). 99% người chơi lối này mua.
-- **Extra Charge** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Mảnh của Rapid Recharge: giữ lại, nâng lên Rapid Recharge khoảng ~19′ (nâng cấp không tốn thêm ô). 99% người chơi lối này mua.
-- **High-Velocity Rounds** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. 63% người chơi lối này mua.
-- **Extra Spirit** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Mảnh của Improved Spirit: giữ lại, nâng lên Improved Spirit khoảng ~12′ (nâng cấp không tốn thêm ô). 90% người chơi lối này mua.
-- **Extra Stamina** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. Mảnh của Stamina Mastery: giữ lại, nâng lên Stamina Mastery khoảng ~21′ (nâng cấp không tốn thêm ô). 63% người chơi lối này mua.
-- **Improved Spirit** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Nâng từ Extra Spirit mua trước đó. 93% người chơi lối này mua.
-- **Mystic Shot** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. 76% người chơi lối này mua.
-- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Phù phép vào kỹ năng 4 (Cú Săn Người). Mảnh của Superior Cooldown: giữ lại, nâng lên Superior Cooldown khoảng ~26′ (nâng cấp không tốn thêm ô).
-- **Recharging Rush** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. 77% người chơi lối này mua.
-- **Tankbuster** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Nâng từ Mystic Burst mua trước đó. 95% người chơi lối này mua.
-- **Rapid Recharge** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Nâng từ Extra Charge mua trước đó. 95% người chơi lối này mua.
-- **Stamina Mastery** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Nâng từ Extra Stamina mua trước đó. 82% người chơi lối này mua.
-- **Reactive Barrier** (Cốt lõi giữa trận (10–22′)): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. Mảnh của Indomitable: giữ lại, nâng lên Indomitable khoảng ~38′ (nâng cấp không tốn thêm ô). Thắng +2.0% so với món cùng giá mua cùng lúc.
-- **Spirit Lifesteal** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Mảnh của Spiritual Overflow: giữ lại, nâng lên Spiritual Overflow khoảng ~40′ (nâng cấp không tốn thêm ô). Thắng +4.5% so với món cùng giá mua cùng lúc.
-- **Superior Cooldown** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Nâng từ Compress Cooldown mua trước đó. 71% người chơi lối này mua.
-- **Mystic Reverb** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Phù phép vào kỹ năng 1 (Phát Bắn Tích Tụ). Thắng +2.6% so với món cùng giá mua cùng lúc. 64% người chơi lối này mua.
-- **Spirit Burn** (Sức mạnh cuối trận (20′+)): Khắc chế hồi máu: giảm 70% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. 80% người chơi lối này mua.
-- **Indomitable** (Sức mạnh cuối trận (20′+)): Chống sát thương kỹ năng (+10% kháng phép) — mua khi địch nhiều tướng phép. Nâng từ Reactive Barrier mua trước đó. Thắng +1.9% so với món cùng giá mua cùng lúc.
-- **Spiritual Overflow** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Nâng từ Spirit Lifesteal mua trước đó. Thắng +3.6% so với món cùng giá mua cùng lúc.
-- **Superior Duration** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Thắng +3.9% so với món cùng giá mua cùng lúc.
-- **Escalating Exposure** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Thắng +3.1% so với món cùng giá mua cùng lúc.
-- **Unstoppable** (Món mạnh thay thế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế. Nâng từ Debuff Reducer mua trước đó. Thắng +2.6% so với món cùng giá mua cùng lúc.
-- **Cheat Death** (Món mạnh thay thế): Thay thế: món trâu / tiện ích mạnh khác. Thắng +4.1% so với món cùng giá mua cùng lúc.
-- **Crippling Headshot** (Chống hồi máu): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +2.1% so với món cùng giá mua cùng lúc.
-- **Counterspell** (Kháng phép): Chống sát thương kỹ năng — mua khi địch nhiều tướng phép.
-- **Spellbreaker** (Kháng phép): Chống sát thương kỹ năng (+18% kháng phép) — mua khi địch nhiều tướng phép.
-- **Spirit Resilience** (Kháng phép): Chống sát thương kỹ năng (+30% kháng phép) — mua khi địch nhiều tướng phép. Lưu ý: thắng −1.9% so với món cùng giá — giữ vì gần như bắt buộc với lối này.
-- **Battle Vest** (Kháng đạn): Chống sát thương súng (+18% kháng đạn) — mua khi địch có tướng súng mạnh.
-- **Debuff Reducer** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế. Mảnh của Unstoppable: giữ lại, nâng lên Unstoppable khoảng ~45′ (nâng cấp không tốn thêm ô).
-- **Dispel Magic** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói.
+- **Mystic Burst** (Đi đường (0–10′)): Đi với Phát Bắn Tích Tụ là chuẩn bài, mỗi lần tích đầy thì phát tên kế tiếp nổ thêm sát thương. Sau lên Tankbuster.
+- **Extra Charge** (Đi đường (0–10′)): Thêm một lượt Phát Bắn Tích Tụ để cấu máu ở lane trong lúc chưa có cú. Đang muốn dồn mạng sớm thì bỏ qua được. Sau này lên Rapid Recharge.
+- **High-Velocity Rounds** (Đi đường (0–10′)): Tên và đạn bay nhanh hơn, dễ trúng hơn khi bắn xen giữa các phát tên. Lên Opening Rounds.
+- **Extra Spirit** (Đi đường (0–10′)): Thêm AP rẻ, cả tên lẫn cú đều đau hơn. Gặp đội cơ động thì có thể lấy Slowing Hex thay. Sau này lên Improved Spirit.
+- **Extra Stamina** (Đi đường (0–10′)): Thêm một lần lướt. Talon chẳng có gì để chạy trước khi có Mưa Tên. Sau này lên Stamina Mastery.
+- **Improved Spirit** (Cốt lõi giữa trận (10–22′)): AP rẻ cho tên và Cú Săn Người. Định đi Surge of Power thì bỏ qua.
+- **Mystic Shot** (Cốt lõi giữa trận (10–22′)): Viên đạn kế tiếp gây thêm phép, đi cùng Opening Rounds đầu game để chốt mạng.
+- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Phù phép vào Cú Săn Người để thả cú thường xuyên hơn. Mốc phép quan trọng đầu game. Sau này lên Superior Cooldown.
+- **Recharging Rush** (Cốt lõi giữa trận (10–22′)): Bắn đủ sát thương súng là hồi thêm lượt Phát Bắn Tích Tụ, rất dễ kích. Giao tranh có thêm một phát tên to.
+- **Tankbuster** (Cốt lõi giữa trận (10–22′)): Phát tên lớn xuyên kháng phép, đau hơn với tướng trâu. Nếu đã có Mystic Reverb thì không cần vội.
+- **Rapid Recharge** (Cốt lõi giữa trận (10–22′)): Thêm lượt và nạp nhanh cho Phát Bắn Tích Tụ. Cố có trước trận rift đầu tiên.
+- **Stamina Mastery** (Cốt lõi giữa trận (10–22′)): Thêm thể lực để lướt né khi bị đuổi. Bị dí nhiều thì phải có, không thì mua sau Superior Cooldown.
+- **Reactive Barrier** (Cốt lõi giữa trận (10–22′)): Có khiên khi bị choáng, trói hay câm lặng. Không phải trận nào cũng cần, thường mua trước để lên Indomitable. Thắng nhiều hơn món cùng giá 2,0%.
+- **Spirit Lifesteal** (Cốt lõi giữa trận (10–22′)): Hút máu từ phép để trụ lâu hơn khi bắn tên từ xa. Sau lên Spiritual Overflow. Thắng nhiều hơn món cùng giá 4,5%.
+- **Superior Cooldown** (Sức mạnh cuối trận (20′+)): Cú, bẫy và Mưa Tên hồi nhanh hơn, ở trên trời nhiều hơn. Đi theo lối Mưa Tên thì càng nên lên sớm.
+- **Mystic Reverb** (Sức mạnh cuối trận (20′+)): Phù phép vào Phát Bắn Tích Tụ: phát tên nổ thêm lần nữa quanh mục tiêu. Món cốt lõi cuối game. Thắng nhiều hơn món cùng giá 2,6%.
+- **Spirit Burn** (Sức mạnh cuối trận (20′+)): Phát tên to là đủ kích đốt, có luôn cắt hồi. Gần như trận nào cũng nên có.
+- **Indomitable** (Sức mạnh cuối trận (20′+)): Chặn một lần khống chế cứng như hất ngã, thêm kháng. Gặp Haze hay đội bắt lẻ thì lên. Thắng nhiều hơn món cùng giá 1,9%.
+- **Spiritual Overflow** (Sức mạnh cuối trận (20′+)): Bắn trúng tướng là tích tốc bắn, AP và hút máu. Có thể thay một món súng rẻ, nhưng nên giữ Recharging Rush. Thắng nhiều hơn món cùng giá 3,6%.
+- **Superior Duration** (Món mạnh thay thế): Mưa Tên kéo dài hơn, bay lâu hơn. Bẫy cũng nguyền lâu hơn nếu bạn hay dùng bẫy. Thắng nhiều hơn món cùng giá 3,9%.
+- **Escalating Exposure** (Món mạnh thay thế): Bẫy, tên và cú cùng cộng dồn khuếch đại lên một mục tiêu, cú lao vào là chết. Hợp cuối game. Thắng nhiều hơn món cùng giá 3,1%.
+- **Unstoppable** (Món mạnh thay thế): Chỉ khi bị hất ngã hay khống chế quá nhiều. Đa số trận Counterspell rẻ hơn mà đủ dùng. Thắng nhiều hơn món cùng giá 2,6%.
+- **Cheat Death** (Món mạnh thay thế): Chống chết một lần để kịp chạy hoặc làm một pha quan trọng. Hợp khi bạn đang gánh cuối game. Thắng nhiều hơn món cùng giá 4,1%.
+- **Crippling Headshot** (Chống hồi máu): Trúng đầu là trừ kháng và cắt hồi. Món trừ kháng cuối game. Thắng nhiều hơn món cùng giá 2,1%.
+- **Counterspell** (Kháng phép): Gạt chặn được hất ngã hay chiêu của Lash, Rem. Món trâu đáng mua nhất nếu bạn gạt chuẩn.
+- **Spellbreaker** (Kháng phép): Cuối game có tiền mà vẫn bị dồn chết thì lên. Chặn bớt một phát phép lớn.
+- **Spirit Resilience** (Kháng phép): Ăn burst phép nhiều quá thì mua. Xuống máu là thêm kháng phép. Thắng ít hơn món cùng giá 1,9% nhưng lối này gần như phải có.
+- **Battle Vest** (Kháng đạn): Gặp lane súng hay đội nhiều súng thì lên. Còn khỏe là có kháng đạn và sát thương súng.
+- **Debuff Reducer** (Giải khống chế): Gặp Shiv, Infernus, Mirage thì giảm thời gian hiệu ứng. Sau lên Unstoppable hoặc Spellbreaker.
+- **Dispel Magic** (Giải khống chế): Xóa hiệu ứng bất lợi, chủ yếu để chống Shiv, Infernus, Mirage.
 
 </details>
 
@@ -958,33 +958,33 @@ Kỹ năng: `1 1 2 3 1 2 4 2 4 4 1 4 3 3 3` · nâng tối đa 1. Phát Bắn T�
 
 <details><summary>Chú thích từng món</summary>
 
-- **Mystic Burst** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Mảnh của Tankbuster: giữ lại, nâng lên Tankbuster khoảng ~19′ (nâng cấp không tốn thêm ô). 99% người chơi lối này mua.
-- **Extra Charge** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Mảnh của Rapid Recharge: giữ lại, nâng lên Rapid Recharge khoảng ~20′ (nâng cấp không tốn thêm ô). 99% người chơi lối này mua.
-- **High-Velocity Rounds** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu.
-- **Extra Spirit** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Mảnh của Improved Spirit: giữ lại, nâng lên Improved Spirit khoảng ~10′ (nâng cấp không tốn thêm ô). 78% người chơi lối này mua.
-- **Extra Stamina** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. Mảnh của Stamina Mastery: giữ lại, nâng lên Stamina Mastery khoảng ~21′ (nâng cấp không tốn thêm ô).
-- **Improved Spirit** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Nâng từ Extra Spirit mua trước đó. 97% người chơi lối này mua.
-- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Món đặc trưng của lối AP Trâu — các lối khác hầu như không mua. Phù phép vào kỹ năng 4 (Cú Săn Người). Mảnh của Superior Cooldown: giữ lại, nâng lên Superior Cooldown khoảng ~24′ (nâng cấp không tốn thêm ô). 90% người chơi lối này mua.
-- **Enchanter's Emblem** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. 80% người chơi lối này mua.
-- **Tankbuster** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Nâng từ Mystic Burst mua trước đó. 95% người chơi lối này mua.
-- **Rapid Recharge** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Nâng từ Extra Charge mua trước đó. 94% người chơi lối này mua.
-- **Stamina Mastery** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Nâng từ Extra Stamina mua trước đó. 76% người chơi lối này mua.
-- **Reactive Barrier** (Cốt lõi giữa trận (10–22′)): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. Mảnh của Indomitable: giữ lại, nâng lên Indomitable khoảng ~39′ (nâng cấp không tốn thêm ô). Thắng +2.0% so với món cùng giá mua cùng lúc.
-- **Debuff Reducer** (Cốt lõi giữa trận (10–22′)): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế. Mảnh của Spellbreaker: giữ lại, nâng lên Spellbreaker khoảng ~41′ (nâng cấp không tốn thêm ô).
-- **Superior Cooldown** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Nâng từ Compress Cooldown mua trước đó. 84% người chơi lối này mua.
-- **Counterspell** (Sức mạnh cuối trận (20′+)): Chống sát thương kỹ năng — mua khi địch nhiều tướng phép. Món đặc trưng của lối AP Trâu — các lối khác hầu như không mua. 79% người chơi lối này mua.
-- **Mystic Reverb** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Phù phép vào kỹ năng 1 (Phát Bắn Tích Tụ). Thắng +2.6% so với món cùng giá mua cùng lúc. 80% người chơi lối này mua.
-- **Indomitable** (Sức mạnh cuối trận (20′+)): Chống sát thương kỹ năng (+10% kháng phép) — mua khi địch nhiều tướng phép. Nâng từ Reactive Barrier mua trước đó. Thắng +1.9% so với món cùng giá mua cùng lúc. 80% người chơi lối này mua.
-- **Spellbreaker** (Sức mạnh cuối trận (20′+)): Chống sát thương kỹ năng (+18% kháng phép) — mua khi địch nhiều tướng phép. Món đặc trưng của lối AP Trâu — các lối khác hầu như không mua. Nâng từ Debuff Reducer mua trước đó. 80% người chơi lối này mua.
-- **Superior Duration** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Thắng +3.9% so với món cùng giá mua cùng lúc.
-- **Escalating Exposure** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Thắng +3.1% so với món cùng giá mua cùng lúc.
-- **Spiritual Overflow** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +3.6% so với món cùng giá mua cùng lúc.
-- **Cheat Death** (Món mạnh thay thế): Thay thế: món trâu / tiện ích mạnh khác. Thắng +4.1% so với món cùng giá mua cùng lúc.
-- **Spirit Burn** (Chống hồi máu): Khắc chế hồi máu: giảm 70% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. 60% người chơi lối này mua.
-- **Crippling Headshot** (Chống hồi máu): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +2.1% so với món cùng giá mua cùng lúc.
-- **Spirit Resilience** (Kháng phép): Chống sát thương kỹ năng (+30% kháng phép) — mua khi địch nhiều tướng phép. Lưu ý: thắng −1.9% so với món cùng giá — giữ vì gần như bắt buộc với lối này.
-- **Battle Vest** (Kháng đạn): Chống sát thương súng (+18% kháng đạn) — mua khi địch có tướng súng mạnh.
-- **Dispel Magic** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói.
+- **Mystic Burst** (Đi đường (0–10′)): Đi với Phát Bắn Tích Tụ là chuẩn bài, mỗi lần tích đầy thì phát tên kế tiếp nổ thêm sát thương. Sau lên Tankbuster.
+- **Extra Charge** (Đi đường (0–10′)): Thêm một lượt Phát Bắn Tích Tụ để cấu máu ở lane trong lúc chưa có cú. Đang muốn dồn mạng sớm thì bỏ qua được. Sau này lên Rapid Recharge.
+- **High-Velocity Rounds** (Đi đường (0–10′)): Tên và đạn bay nhanh hơn, dễ trúng hơn khi bắn xen giữa các phát tên. Lên Opening Rounds.
+- **Extra Spirit** (Đi đường (0–10′)): Thêm AP rẻ, cả tên lẫn cú đều đau hơn. Gặp đội cơ động thì có thể lấy Slowing Hex thay. Sau này lên Improved Spirit.
+- **Extra Stamina** (Đi đường (0–10′)): Thêm một lần lướt. Talon chẳng có gì để chạy trước khi có Mưa Tên. Sau này lên Stamina Mastery.
+- **Improved Spirit** (Cốt lõi giữa trận (10–22′)): AP rẻ cho tên và Cú Săn Người. Định đi Surge of Power thì bỏ qua.
+- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Phù phép vào Cú Săn Người để thả cú thường xuyên hơn. Mốc phép quan trọng đầu game. Sau này lên Superior Cooldown. Món riêng của lối AP Trâu, lối khác ít mua.
+- **Enchanter's Emblem** (Cốt lõi giữa trận (10–22′)): Còn khỏe là có thêm AP, kháng phép và giảm hồi chiêu. Món trâu được mua nhiều nhất, gặp đội phép thì càng nên có.
+- **Tankbuster** (Cốt lõi giữa trận (10–22′)): Phát tên lớn xuyên kháng phép, đau hơn với tướng trâu. Nếu đã có Mystic Reverb thì không cần vội.
+- **Rapid Recharge** (Cốt lõi giữa trận (10–22′)): Thêm lượt và nạp nhanh cho Phát Bắn Tích Tụ. Cố có trước trận rift đầu tiên.
+- **Stamina Mastery** (Cốt lõi giữa trận (10–22′)): Thêm thể lực để lướt né khi bị đuổi. Bị dí nhiều thì phải có, không thì mua sau Superior Cooldown.
+- **Reactive Barrier** (Cốt lõi giữa trận (10–22′)): Có khiên khi bị choáng, trói hay câm lặng. Không phải trận nào cũng cần, thường mua trước để lên Indomitable. Thắng nhiều hơn món cùng giá 2,0%.
+- **Debuff Reducer** (Cốt lõi giữa trận (10–22′)): Gặp Shiv, Infernus, Mirage thì giảm thời gian hiệu ứng. Sau lên Unstoppable hoặc Spellbreaker.
+- **Superior Cooldown** (Sức mạnh cuối trận (20′+)): Cú, bẫy và Mưa Tên hồi nhanh hơn, ở trên trời nhiều hơn. Đi theo lối Mưa Tên thì càng nên lên sớm.
+- **Counterspell** (Sức mạnh cuối trận (20′+)): Gạt chặn được hất ngã hay chiêu của Lash, Rem. Món trâu đáng mua nhất nếu bạn gạt chuẩn. Món riêng của lối AP Trâu, lối khác ít mua.
+- **Mystic Reverb** (Sức mạnh cuối trận (20′+)): Phù phép vào Phát Bắn Tích Tụ: phát tên nổ thêm lần nữa quanh mục tiêu. Món cốt lõi cuối game. Thắng nhiều hơn món cùng giá 2,6%.
+- **Indomitable** (Sức mạnh cuối trận (20′+)): Chặn một lần khống chế cứng như hất ngã, thêm kháng. Gặp Haze hay đội bắt lẻ thì lên. Thắng nhiều hơn món cùng giá 1,9%.
+- **Spellbreaker** (Sức mạnh cuối trận (20′+)): Cuối game có tiền mà vẫn bị dồn chết thì lên. Chặn bớt một phát phép lớn. Món riêng của lối AP Trâu, lối khác ít mua.
+- **Superior Duration** (Món mạnh thay thế): Mưa Tên kéo dài hơn, bay lâu hơn. Bẫy cũng nguyền lâu hơn nếu bạn hay dùng bẫy. Thắng nhiều hơn món cùng giá 3,9%.
+- **Escalating Exposure** (Món mạnh thay thế): Bẫy, tên và cú cùng cộng dồn khuếch đại lên một mục tiêu, cú lao vào là chết. Hợp cuối game. Thắng nhiều hơn món cùng giá 3,1%.
+- **Spiritual Overflow** (Món mạnh thay thế): Bắn trúng tướng là tích tốc bắn, AP và hút máu. Có thể thay một món súng rẻ, nhưng nên giữ Recharging Rush. Thắng nhiều hơn món cùng giá 3,6%.
+- **Cheat Death** (Món mạnh thay thế): Chống chết một lần để kịp chạy hoặc làm một pha quan trọng. Hợp khi bạn đang gánh cuối game. Thắng nhiều hơn món cùng giá 4,1%.
+- **Spirit Burn** (Chống hồi máu): Phát tên to là đủ kích đốt, có luôn cắt hồi. Gần như trận nào cũng nên có.
+- **Crippling Headshot** (Chống hồi máu): Trúng đầu là trừ kháng và cắt hồi. Món trừ kháng cuối game. Thắng nhiều hơn món cùng giá 2,1%.
+- **Spirit Resilience** (Kháng phép): Ăn burst phép nhiều quá thì mua. Xuống máu là thêm kháng phép. Thắng ít hơn món cùng giá 1,9% nhưng lối này gần như phải có.
+- **Battle Vest** (Kháng đạn): Gặp lane súng hay đội nhiều súng thì lên. Còn khỏe là có kháng đạn và sát thương súng.
+- **Dispel Magic** (Giải khống chế): Xóa hiệu ứng bất lợi, chủ yếu để chống Shiv, Infernus, Mirage.
 
 </details>
 
@@ -1311,8 +1311,8 @@ Kỹ năng: `1 1 3 2 1 3 4 2 2 1 3 3 2 4 4` · nâng tối đa 1. Lựu Đạn B
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
 | Đi đường (0–10′) | Extra Charge (~4′) · Extra Regen (~4′, ⚠ Δ −1.7, bán sau) · Extra Spirit (~5′) · Sprint Boots (~8′) · Mystic Expansion (~13′, phù phép 3, Δ +1.5) | Mua lần lượt từ trái sang phải. Extra Regen, Sprint Boots để trụ lane. Extra Charge, Extra Spirit, Mystic Expansion để đánh lính và cấu máu. Món có giỏ đỏ là đồ tạm, hết ô thì bán. Món khác giữ lại để ghép đồ lớn. |
-| Cốt lõi giữa trận (10–22′) | Trophy Collector (~9′) · Enchanter's Emblem (~11′) · Healbane (~16′) · Mystic Vulnerability (~18′) · Duration Extender (~20′, phù phép 3, Δ +1.6) · Compress Cooldown (~20′, phù phép 2) | Mấy món làm nên sức mạnh của lối AP, cố có đủ trước phút 22. Lên đồ: Sprint Boots (~8′) → Trophy Collector (~9′). |
-| Sức mạnh cuối trận (20′+) | Greater Expansion (~26′) · Superior Duration (~26′, Δ +2.1) · Spirit Burn (~32′, Δ +2.8) · Mystic Reverb (~35′, phù phép 1, Δ +5.3) · Witchmail (~38′, Δ +5.0) | Đồ lớn khi trận kéo dài, đủ tiền thì mua từ trái sang. Lên đồ: Duration Extender (~20′) → Superior Duration (~26′), Mystic Expansion (~13′) → Greater Expansion (~26′). Hết ô thì bán theo thứ tự: Extra Regen. |
+| Cốt lõi giữa trận (10–22′) | Trophy Collector (~9′) · Enchanter's Emblem (~11′) · Healbane (~16′) · Mystic Vulnerability (~18′) · Duration Extender (~20′, phù phép 3, Δ +1.6) · Compress Cooldown (~20′, phù phép 4) | Mấy món làm nên sức mạnh của lối AP, cố có đủ trước phút 22. Lên đồ: Sprint Boots (~8′) → Trophy Collector (~9′). |
+| Sức mạnh cuối trận (20′+) | Greater Expansion (~26′) · Superior Duration (~26′, Δ +2.1) · Spirit Burn (~32′, Δ +2.8) · Mystic Reverb (~35′, phù phép 3, Δ +5.3) · Witchmail (~38′, Δ +5.0) | Đồ lớn khi trận kéo dài, đủ tiền thì mua từ trái sang. Lên đồ: Duration Extender (~20′) → Superior Duration (~26′), Mystic Expansion (~13′) → Greater Expansion (~26′). Hết ô thì bán theo thứ tự: Extra Regen. |
 | Món mạnh thay thế | Infuser (~36′, Δ +2.3) · Indomitable (~37′, Δ +3.7) · Scourge (~39′, Δ +4.3) · Cheat Death (~44′, Δ +3.7) | Cùng giá nhưng thắng nhiều hơn. Đủ đồ chính rồi thì có thể đổi vào thay một món cuối trận. |
 | Kháng phép | Spellbreaker (~38′) | Đối thủ có từ 2 tướng phép trở lên, hoặc bạn toàn chết vì chiêu, thì mua. Món rẻ lên sớm cho đỡ bị nổ chiêu. |
 | Kháng đạn | Juggernaut (~37′) · Battle Vest (~8′) | Bạn toàn chết vì đạn, đối thủ có tướng súng đang giàu, thì mua. Giữa trận dùng món rẻ, cuối trận lên món bậc IV. |
@@ -1432,37 +1432,37 @@ Kỹ năng: `3 3 1 2 3 1 4 2 1 1 4 4 4 3 2` · nâng tối đa 1. Đạp Xuống
 
 <details><summary>Chú thích từng món</summary>
 
-- **Headshot Booster** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. 89% người chơi lối này mua.
-- **Mystic Burst** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Mảnh của Tankbuster: giữ lại, nâng lên Tankbuster khoảng ~19′ (nâng cấp không tốn thêm ô). 91% người chơi lối này mua.
-- **Extra Spirit** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Mảnh của Improved Spirit: giữ lại, nâng lên Improved Spirit khoảng ~10′ (nâng cấp không tốn thêm ô). 90% người chơi lối này mua.
-- **Extra Charge** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. 91% người chơi lối này mua.
-- **Mystic Expansion** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Phù phép vào kỹ năng 4 (Cú Quật Tử Thần). Mảnh của Greater Expansion: giữ lại, nâng lên Greater Expansion khoảng ~24′ (nâng cấp không tốn thêm ô). 97% người chơi lối này mua.
-- **Improved Spirit** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Nâng từ Extra Spirit mua trước đó. 84% người chơi lối này mua.
-- **Extra Stamina** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Mảnh của Stamina Mastery: giữ lại, nâng lên Stamina Mastery khoảng ~20′ (nâng cấp không tốn thêm ô). 76% người chơi lối này mua.
-- **Enchanter's Emblem** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. 78% người chơi lối này mua.
-- **Tankbuster** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Nâng từ Mystic Burst mua trước đó. 91% người chơi lối này mua.
-- **Stamina Mastery** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Nâng từ Extra Stamina mua trước đó. 99% người chơi lối này mua.
-- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Món đặc trưng của lối AP — các lối khác hầu như không mua. Phù phép vào kỹ năng 4 (Cú Quật Tử Thần).
-- **Majestic Leap** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Món đặc trưng của lối AP — các lối khác hầu như không mua.
-- **Greater Expansion** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Nâng từ Mystic Expansion mua trước đó. 100% người chơi lối này mua.
-- **Magic Carpet** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Thắng +7.6% so với món cùng giá mua cùng lúc.
-- **Spirit Burn** (Sức mạnh cuối trận (20′+)): Khắc chế hồi máu: giảm 70% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +2.5% so với món cùng giá mua cùng lúc. 76% người chơi lối này mua.
-- **Mystic Reverb** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Phù phép vào kỹ năng 1 (Đạp Xuống Đất). Thắng +3.7% so với món cùng giá mua cùng lúc. 75% người chơi lối này mua.
-- **Silencer** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Thắng +6.7% so với món cùng giá mua cùng lúc.
-- **Crippling Headshot** (Món mạnh thay thế): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +4.6% so với món cùng giá mua cùng lúc.
-- **Lucky Shot** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +4.9% so với món cùng giá mua cùng lúc.
-- **Spellslinger** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +9.5% so với món cùng giá mua cùng lúc.
-- **Diviner's Kevlar** (Món mạnh thay thế): Thay thế: món trâu / tiện ích mạnh khác. Thắng +4.7% so với món cùng giá mua cùng lúc.
-- **Healbane** (Chống hồi máu): Khắc chế hồi máu: giảm 35% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu.
-- **Toxic Bullets** (Chống hồi máu): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Lưu ý: thắng −1.9% so với món cùng giá — giữ vì gần như bắt buộc với lối này.
-- **Witchmail** (Kháng phép): Chống sát thương kỹ năng (+22% kháng phép) — mua khi địch nhiều tướng phép. Thắng +3.9% so với món cùng giá mua cùng lúc.
-- **Indomitable** (Kháng phép): Chống sát thương kỹ năng (+10% kháng phép) — mua khi địch nhiều tướng phép. Thắng +2.1% so với món cùng giá mua cùng lúc.
-- **Spellbreaker** (Kháng phép): Chống sát thương kỹ năng (+18% kháng phép) — mua khi địch nhiều tướng phép.
-- **Juggernaut** (Kháng đạn): Chống sát thương súng — mua khi địch có tướng súng mạnh.
-- **Battle Vest** (Kháng đạn): Chống sát thương súng (+18% kháng đạn) — mua khi địch có tướng súng mạnh.
-- **Divine Barrier** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. Thắng +3.3% so với món cùng giá mua cùng lúc.
-- **Unstoppable** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế. 79% người chơi lối này mua.
-- **Debuff Reducer** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế. Thắng +2.9% so với món cùng giá mua cùng lúc.
+- **Headshot Booster** (Đi đường (0–10′)): Cấu rẻ bằng súng khi Đạp Xuống Đất đang hồi. Muốn dồn hết vào sát thương dậm thì bỏ qua, mua rồi thì sau bán, không cần lên Headhunter.
+- **Mystic Burst** (Đi đường (0–10′)): Món đầu tiên cho lối chơi dậm. Đạp Xuống Đất từ trên mái nhà hay Quất Roi trúng đủ mạnh là ăn thêm một cục sát thương. Sau lên Tankbuster.
+- **Extra Spirit** (Đi đường (0–10′)): Mỗi cú dậm và roi đều đau hơn, Quất Roi cũng hồi nhiều hơn. AP rẻ đầu game, lên Improved Spirit.
+- **Extra Charge** (Đi đường (0–10′)): Thêm một lượt Móc Kéo. Móc làm mới nhảy trên không nên bay cao gấp đôi, dậm xuống đau hơn hẳn. Cuối game cần ô thì bán.
+- **Mystic Expansion** (Đi đường (0–10′)): Phù phép vào Cú Quật Tử Thần cho tầm túm rộng hơn, quật được nhiều người. Cố có trước giao tranh Rift, sau lên Greater Expansion.
+- **Improved Spirit** (Cốt lõi giữa trận (10–22′)): Đạp Xuống Đất và Quất Roi là phần lớn sát thương, cả hai đều ăn AP. Mua sau Quicksilver Reload để chạm mốc đồ phép đầu tiên.
+- **Extra Stamina** (Cốt lõi giữa trận (10–22′)): Càng bay cao Đạp Xuống Đất càng đau. Thêm lượt lướt để lên cao hơn, sau ghép Stamina Mastery.
+- **Enchanter's Emblem** (Cốt lõi giữa trận (10–22′)): Gặp đội nhiều phép thì mua để có kháng phép. Giữ trên ngưỡng máu là có thêm AP và giảm hồi chiêu.
+- **Tankbuster** (Cốt lõi giữa trận (10–22′)): Món sát thương tốt nhất cho bản AP, nhất là khi đối thủ có tướng nhiều máu như Abrams, Mo & Krill, Bebop. Đối thủ ít máu thì lên Boundless Spirit trước.
+- **Stamina Mastery** (Cốt lõi giữa trận (10–22′)): Nhảy ba lần, đi lại trên không cực tốt để lên cao dậm. Không mua Majestic Leap thì lấy món này.
+- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Phù phép vào Cú Quật Tử Thần để có ult thường xuyên hơn. Ult sẵn thì đi tìm giao tranh, đang hồi thì chơi chậm lại. Món riêng của lối AP, lối khác ít mua.
+- **Majestic Leap** (Cốt lõi giữa trận (10–22′)): Bật lên cao có lá chắn, rồi dậm xuống luôn. Ổn định nhưng Warp Stone thường tốt hơn. Món riêng của lối AP, lối khác ít mua.
+- **Greater Expansion** (Sức mạnh cuối trận (20′+)): Ult túm rộng hơn, chiêu lan rộng hơn, Spirit Burn dễ dính nhiều người.
+- **Magic Carpet** (Sức mạnh cuối trận (20′+)): Đồ di chuyển rất hợp Lash nếu dư ô, bay lên rồi dậm xuống. Chỉ mua sau món 6.4k đầu tiên. Thắng nhiều hơn món cùng giá 7,6%.
+- **Spirit Burn** (Sức mạnh cuối trận (20′+)): Chống hồi máu kèm sát thương nổ. Chọn món này hoặc Mystic Reverb, Reverb cho sát thương tổng cao hơn. Thắng nhiều hơn món cùng giá 2,5%.
+- **Mystic Reverb** (Sức mạnh cuối trận (20′+)): Phù phép vào Đạp Xuống Đất để dậm nổ thêm một đợt sát thương lớn. Bản đồ mới khó dậm chuẩn nên tùy trận. Thắng nhiều hơn món cùng giá 3,7%.
+- **Silencer** (Sức mạnh cuối trận (20′+)): Gặp đội nhiều phép thì bắn cho chúng câm lặng, sát thương phép của chúng giảm hẳn. Thắng nhiều hơn món cùng giá 6,7%.
+- **Crippling Headshot** (Món mạnh thay thế): Bắn đầu trước khi Đạp Xuống Đất để trừ kháng phép, cú dậm đau hơn. Gặp Victor, Yamato hay đội nhiều kháng thì mua. Thắng nhiều hơn món cùng giá 4,6%.
+- **Lucky Shot** (Món mạnh thay thế): Thêm sát thương súng theo tỉ lệ, hợp khi chơi Lash lai súng cuối game. Thắng nhiều hơn món cùng giá 4,9%.
+- **Spellslinger** (Món mạnh thay thế): Lash dùng chiêu liên tục nên giữ cộng dồn dễ. Đối thủ ít hồi máu thì món này cho Lash nhiều hơn Spirit Burn. Thắng nhiều hơn món cùng giá 9,5%.
+- **Diviner's Kevlar** (Món mạnh thay thế): Hay bị dồn chết lúc đang vận ult thì mua để có lá chắn. Rất cuối game, thường thì Refresher tốt hơn. Thắng nhiều hơn món cùng giá 4,7%.
+- **Healbane** (Chống hồi máu): Gặp lane hồi máu mạnh thì mua ngay, mỗi cú dậm và roi đều cắt hồi. Có Spirit Burn rồi thì bán.
+- **Toxic Bullets** (Chống hồi máu): Gặp Shiv, Geist hay tướng hồi máu nhiều và bạn bắn trúng đều thì mua. Sau đợt giảm sức mạnh thì kém hơn trước. Thắng ít hơn món cùng giá 1,9% nhưng lối này gần như phải có.
+- **Witchmail** (Kháng phép): Lash hồi chiêu ngắn nên mỗi lần ăn phép là có chiêu sớm hơn, đi cùng Superior Cooldown khi gặp đội nhiều phép như Seven. Thắng nhiều hơn món cùng giá 3,9%.
+- **Indomitable** (Kháng phép): Cú Quật Tử Thần cần vận chiêu trọn vẹn. Món này giải lần choáng hay câm lặng đầu tiên, hợp khi đối thủ ít khống chế. Thắng nhiều hơn món cùng giá 2,1%.
+- **Spellbreaker** (Kháng phép): Gặp phép dồn có thể bắn rơi bạn giữa trời như Pocket hay Dynamo thì mua, đòn lớn đầu tiên bị giảm hẳn.
+- **Juggernaut** (Kháng đạn): Nâng từ Enduring Speed, chống súng khá. Đang thắng thì có món này lao vào bớt rủi ro hẳn.
+- **Battle Vest** (Kháng đạn): Kháng đạn đầu game khi gặp lane súng.
+- **Divine Barrier** (Giải khống chế): Xóa hiệu ứng bất lợi cho mình hoặc đồng đội, kèm lá chắn và tầm. Dùng khi cần bán bớt đồ mà vẫn muốn giải. Thắng nhiều hơn món cùng giá 3,3%.
+- **Unstoppable** (Giải khống chế): Gần như bắt buộc ở món 6.4k thứ hai. Bấm ngay trước khi ult, nhất là khi Abrams hay Mo có Phantom Punch hoặc đối thủ nhiều Knockdown.
+- **Debuff Reducer** (Giải khống chế): Gặp Holliday, Mo & Krill, Pocket thì mua. Ghép lên Unstoppable hoặc Spellbreaker. Thắng nhiều hơn món cùng giá 2,9%.
 
 </details>
 
@@ -1488,35 +1488,35 @@ Kỹ năng: `1 1 3 3 2 3 4 1 1 3 2 4 4 4 2` · nâng tối đa 1. Đạp Xuống
 
 <details><summary>Chú thích từng món</summary>
 
-- **Mystic Burst** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Mảnh của Tankbuster: giữ lại, nâng lên Tankbuster khoảng ~19′ (nâng cấp không tốn thêm ô). 99% người chơi lối này mua.
-- **Extra Spirit** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Mảnh của Improved Spirit: giữ lại, nâng lên Improved Spirit khoảng ~10′ (nâng cấp không tốn thêm ô).
-- **Extra Charge** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. 99% người chơi lối này mua.
-- **Extra Stamina** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. Mảnh của Stamina Mastery: giữ lại, nâng lên Stamina Mastery khoảng ~20′ (nâng cấp không tốn thêm ô). 100% người chơi lối này mua.
-- **Mystic Expansion** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Phù phép vào kỹ năng 4 (Cú Quật Tử Thần). 88% người chơi lối này mua.
-- **Grit** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. Thắng +1.8% so với món cùng giá mua cùng lúc. 87% người chơi lối này mua.
-- **Quicksilver Reload** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Phù phép vào kỹ năng 3 (Quất Roi). 88% người chơi lối này mua.
-- **Improved Spirit** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Nâng từ Extra Spirit mua trước đó. 100% người chơi lối này mua.
-- **Enchanter's Emblem** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. 89% người chơi lối này mua.
-- **Healbane** (Cốt lõi giữa trận (10–22′)): Khắc chế hồi máu: giảm 35% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Món đặc trưng của lối Tank — các lối khác hầu như không mua. 88% người chơi lối này mua.
-- **Tankbuster** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Nâng từ Mystic Burst mua trước đó. 100% người chơi lối này mua.
-- **Stamina Mastery** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Nâng từ Extra Stamina mua trước đó. 100% người chơi lối này mua.
-- **Reactive Barrier** (Cốt lõi giữa trận (10–22′)): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. Mảnh của Indomitable: giữ lại, nâng lên Indomitable khoảng ~36′ (nâng cấp không tốn thêm ô).
-- **Guardian Ward** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Mảnh của Divine Barrier: giữ lại, nâng lên Divine Barrier khoảng ~40′ (nâng cấp không tốn thêm ô).
-- **Magic Carpet** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Món đặc trưng của lối Tank — các lối khác hầu như không mua. Thắng +7.6% so với món cùng giá mua cùng lúc. 99% người chơi lối này mua.
-- **Spirit Burn** (Sức mạnh cuối trận (20′+)): Khắc chế hồi máu: giảm 70% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +2.5% so với món cùng giá mua cùng lúc. 100% người chơi lối này mua.
-- **Mystic Reverb** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Phù phép vào kỹ năng 1 (Đạp Xuống Đất). Thắng +3.7% so với món cùng giá mua cùng lúc. 100% người chơi lối này mua.
-- **Indomitable** (Sức mạnh cuối trận (20′+)): Chống sát thương kỹ năng (+10% kháng phép) — mua khi địch nhiều tướng phép. Món đặc trưng của lối Tank — các lối khác hầu như không mua. Nâng từ Reactive Barrier mua trước đó. Thắng +2.1% so với món cùng giá mua cùng lúc. 100% người chơi lối này mua.
-- **Divine Barrier** (Sức mạnh cuối trận (20′+)): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. Món đặc trưng của lối Tank — các lối khác hầu như không mua. Nâng từ Guardian Ward mua trước đó. Thắng +3.3% so với món cùng giá mua cùng lúc. 88% người chơi lối này mua.
-- **Crippling Headshot** (Món mạnh thay thế): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +4.6% so với món cùng giá mua cùng lúc.
-- **Spiritual Overflow** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +3.6% so với món cùng giá mua cùng lúc.
-- **Witchmail** (Món mạnh thay thế): Chống sát thương kỹ năng (+22% kháng phép) — mua khi địch nhiều tướng phép. Thắng +3.9% so với món cùng giá mua cùng lúc.
-- **Diviner's Kevlar** (Món mạnh thay thế): Thay thế: món trâu / tiện ích mạnh khác. Thắng +4.7% so với món cùng giá mua cùng lúc.
-- **Spellbreaker** (Kháng phép): Chống sát thương kỹ năng (+18% kháng phép) — mua khi địch nhiều tướng phép. 100% người chơi lối này mua.
-- **Counterspell** (Kháng phép): Chống sát thương kỹ năng — mua khi địch nhiều tướng phép. 100% người chơi lối này mua.
-- **Spirit Resilience** (Kháng phép): Chống sát thương kỹ năng (+30% kháng phép) — mua khi địch nhiều tướng phép. Lưu ý: thắng −1.7% so với món cùng giá — giữ vì gần như bắt buộc với lối này. 99% người chơi lối này mua.
-- **Unstoppable** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế. 100% người chơi lối này mua.
-- **Debuff Reducer** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế. Thắng +2.9% so với món cùng giá mua cùng lúc.
-- **Dispel Magic** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói.
+- **Mystic Burst** (Đi đường (0–10′)): Món đầu tiên cho lối chơi dậm. Đạp Xuống Đất từ trên mái nhà hay Quất Roi trúng đủ mạnh là ăn thêm một cục sát thương. Sau lên Tankbuster.
+- **Extra Spirit** (Đi đường (0–10′)): Mỗi cú dậm và roi đều đau hơn, Quất Roi cũng hồi nhiều hơn. AP rẻ đầu game, lên Improved Spirit.
+- **Extra Charge** (Đi đường (0–10′)): Thêm một lượt Móc Kéo. Móc làm mới nhảy trên không nên bay cao gấp đôi, dậm xuống đau hơn hẳn. Cuối game cần ô thì bán.
+- **Extra Stamina** (Đi đường (0–10′)): Càng bay cao Đạp Xuống Đất càng đau. Thêm lượt lướt để lên cao hơn, sau ghép Stamina Mastery.
+- **Mystic Expansion** (Đi đường (0–10′)): Phù phép vào Cú Quật Tử Thần cho tầm túm rộng hơn, quật được nhiều người. Cố có trước giao tranh Rift, sau lên Greater Expansion.
+- **Grit** (Đi đường (0–10′)): Bật lá chắn ngay trước khi lao vào dậm để đối thủ không phạt lại kịp. Sau nâng lên đồ lá chắn. Thắng nhiều hơn món cùng giá 1,8%.
+- **Quicksilver Reload** (Cốt lõi giữa trận (10–22′)): Phù phép vào Quất Roi: roi đau hơn nên hồi máu nhiều hơn, dùng xong là đầy đạn để bắn tiếp khi roi hồi chiêu. Đổi máu ở lane rất tốt.
+- **Improved Spirit** (Cốt lõi giữa trận (10–22′)): Đạp Xuống Đất và Quất Roi là phần lớn sát thương, cả hai đều ăn AP. Mua sau Quicksilver Reload để chạm mốc đồ phép đầu tiên.
+- **Enchanter's Emblem** (Cốt lõi giữa trận (10–22′)): Gặp đội nhiều phép thì mua để có kháng phép. Giữ trên ngưỡng máu là có thêm AP và giảm hồi chiêu.
+- **Healbane** (Cốt lõi giữa trận (10–22′)): Gặp lane hồi máu mạnh thì mua ngay, mỗi cú dậm và roi đều cắt hồi. Có Spirit Burn rồi thì bán. Món riêng của lối Tank, lối khác ít mua.
+- **Tankbuster** (Cốt lõi giữa trận (10–22′)): Món sát thương tốt nhất cho bản AP, nhất là khi đối thủ có tướng nhiều máu như Abrams, Mo & Krill, Bebop. Đối thủ ít máu thì lên Boundless Spirit trước.
+- **Stamina Mastery** (Cốt lõi giữa trận (10–22′)): Nhảy ba lần, đi lại trên không cực tốt để lên cao dậm. Không mua Majestic Leap thì lấy món này.
+- **Reactive Barrier** (Cốt lõi giữa trận (10–22′)): Gặp choáng ở lane như Bebop, Haze thì mua. Có lá chắn khi bị khống chế, sau lên Indomitable.
+- **Guardian Ward** (Cốt lõi giữa trận (10–22′)): Lá chắn và chạy nhanh cho mình hoặc đồng đội, sau lên Divine Barrier.
+- **Magic Carpet** (Sức mạnh cuối trận (20′+)): Đồ di chuyển rất hợp Lash nếu dư ô, bay lên rồi dậm xuống. Chỉ mua sau món 6.4k đầu tiên. Món riêng của lối Tank, lối khác ít mua. Thắng nhiều hơn món cùng giá 7,6%.
+- **Spirit Burn** (Sức mạnh cuối trận (20′+)): Chống hồi máu kèm sát thương nổ. Chọn món này hoặc Mystic Reverb, Reverb cho sát thương tổng cao hơn. Thắng nhiều hơn món cùng giá 2,5%.
+- **Mystic Reverb** (Sức mạnh cuối trận (20′+)): Phù phép vào Đạp Xuống Đất để dậm nổ thêm một đợt sát thương lớn. Bản đồ mới khó dậm chuẩn nên tùy trận. Thắng nhiều hơn món cùng giá 3,7%.
+- **Indomitable** (Sức mạnh cuối trận (20′+)): Cú Quật Tử Thần cần vận chiêu trọn vẹn. Món này giải lần choáng hay câm lặng đầu tiên, hợp khi đối thủ ít khống chế. Món riêng của lối Tank, lối khác ít mua. Thắng nhiều hơn món cùng giá 2,1%.
+- **Divine Barrier** (Sức mạnh cuối trận (20′+)): Xóa hiệu ứng bất lợi cho mình hoặc đồng đội, kèm lá chắn và tầm. Dùng khi cần bán bớt đồ mà vẫn muốn giải. Món riêng của lối Tank, lối khác ít mua. Thắng nhiều hơn món cùng giá 3,3%.
+- **Crippling Headshot** (Món mạnh thay thế): Bắn đầu trước khi Đạp Xuống Đất để trừ kháng phép, cú dậm đau hơn. Gặp Victor, Yamato hay đội nhiều kháng thì mua. Thắng nhiều hơn món cùng giá 4,6%.
+- **Spiritual Overflow** (Món mạnh thay thế): Món gần cuối khi đã giàu: bán Mystic Shot đi rồi lấy món này, bắn trúng tướng để có AP, tốc bắn và hút máu phép. Thắng nhiều hơn món cùng giá 3,6%.
+- **Witchmail** (Món mạnh thay thế): Lash hồi chiêu ngắn nên mỗi lần ăn phép là có chiêu sớm hơn, đi cùng Superior Cooldown khi gặp đội nhiều phép như Seven. Thắng nhiều hơn món cùng giá 3,9%.
+- **Diviner's Kevlar** (Món mạnh thay thế): Hay bị dồn chết lúc đang vận ult thì mua để có lá chắn. Rất cuối game, thường thì Refresher tốt hơn. Thắng nhiều hơn món cùng giá 4,7%.
+- **Spellbreaker** (Kháng phép): Gặp phép dồn có thể bắn rơi bạn giữa trời như Pocket hay Dynamo thì mua, đòn lớn đầu tiên bị giảm hẳn.
+- **Counterspell** (Kháng phép): Rất tùy trận, dùng để chặn ult như Drifter hay Apollo. Thường Unstoppable tốt hơn.
+- **Spirit Resilience** (Kháng phép): Nếu chỉ mua được một món kháng phép thì món này tốt hơn Spellbreaker. Mua khi bị phép dồn nhiều. Thắng ít hơn món cùng giá 1,7% nhưng lối này gần như phải có.
+- **Unstoppable** (Giải khống chế): Gần như bắt buộc ở món 6.4k thứ hai. Bấm ngay trước khi ult, nhất là khi Abrams hay Mo có Phantom Punch hoặc đối thủ nhiều Knockdown.
+- **Debuff Reducer** (Giải khống chế): Gặp Holliday, Mo & Krill, Pocket thì mua. Ghép lên Unstoppable hoặc Spellbreaker. Thắng nhiều hơn món cùng giá 2,9%.
+- **Dispel Magic** (Giải khống chế): Gặp Knockdown, Infernus hay bom của Bebop thì mua để giải. Slowing Hex mạnh lên nên cần nhiều hơn.
 
 </details>
 
@@ -1549,34 +1549,34 @@ Kỹ năng: `3 2 1 1 1 3 4 3 3 2 2 2 1 4 4` · nâng tối đa 3. Dựng Tườn
 
 <details><summary>Chú thích từng món</summary>
 
-- **Extra Charge** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Mảnh của Rapid Recharge: giữ lại, nâng lên Rapid Recharge khoảng ~21′ (nâng cấp không tốn thêm ô). 99% người chơi lối này mua.
-- **Intensifying Magazine** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. Lưu ý: thắng −1.8% so với món cùng giá — giữ vì gần như bắt buộc với lối này.
-- **Extra Stamina** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. 71% người chơi lối này mua.
-- **Mystic Expansion** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Phù phép vào kỹ năng 1 (Trụ Súng Tí Hon). Mảnh của Greater Expansion: giữ lại, nâng lên Greater Expansion khoảng ~24′ (nâng cấp không tốn thêm ô). Thắng +1.7% so với món cùng giá mua cùng lúc. 98% người chơi lối này mua.
-- **Extra Spirit** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính.
-- **Monster Rounds** (Đi rừng & lên tiền): Farm: +25% sát thương lên lính và quái rừng — dọn rừng nhanh hơn. Món tạm: bán khi hết ô (thường quanh ~28′). 62% người chơi lối này mua.
-- **Enchanter's Emblem** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. 86% người chơi lối này mua.
-- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Món đặc trưng của lối AP — các lối khác hầu như không mua. Phù phép vào kỹ năng 4 (Loạt Pháo Oanh Tạc). Mảnh của Superior Cooldown: giữ lại, nâng lên Superior Cooldown khoảng ~23′ (nâng cấp không tốn thêm ô). 86% người chơi lối này mua.
-- **Mystic Vulnerability** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Món đặc trưng của lối AP — các lối khác hầu như không mua. 98% người chơi lối này mua.
-- **Mystic Slow** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Mảnh của Lightning Scroll: giữ lại, nâng lên Lightning Scroll khoảng ~34′ (nâng cấp không tốn thêm ô). Thắng +1.8% so với món cùng giá mua cùng lúc.
-- **Healbane** (Cốt lõi giữa trận (10–22′)): Khắc chế hồi máu: giảm 35% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. 86% người chơi lối này mua.
-- **Heroic Aura** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Thắng +2.0% so với món cùng giá mua cùng lúc. 64% người chơi lối này mua.
-- **Rapid Recharge** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Nâng từ Extra Charge mua trước đó. 79% người chơi lối này mua.
-- **Duration Extender** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Phù phép vào kỹ năng 4 (Loạt Pháo Oanh Tạc). Mảnh của Superior Duration: giữ lại, nâng lên Superior Duration khoảng ~28′ (nâng cấp không tốn thêm ô). Thắng +2.8% so với món cùng giá mua cùng lúc.
-- **Superior Cooldown** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Món đặc trưng của lối AP — các lối khác hầu như không mua. Nâng từ Compress Cooldown mua trước đó. 100% người chơi lối này mua.
-- **Greater Expansion** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Món đặc trưng của lối AP — các lối khác hầu như không mua. Nâng từ Mystic Expansion mua trước đó. Thắng +1.6% so với món cùng giá mua cùng lúc. 93% người chơi lối này mua.
-- **Superior Duration** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Nâng từ Duration Extender mua trước đó. Thắng +3.2% so với món cùng giá mua cùng lúc. 61% người chơi lối này mua.
-- **Spirit Burn** (Sức mạnh cuối trận (20′+)): Khắc chế hồi máu: giảm 70% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +3.7% so với món cùng giá mua cùng lúc. 67% người chơi lối này mua.
-- **Lightning Scroll** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Nâng từ Mystic Slow mua trước đó. Thắng +1.8% so với món cùng giá mua cùng lúc. 78% người chơi lối này mua.
-- **Unstoppable** (Món mạnh thay thế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế. Nâng từ Debuff Reducer mua trước đó. Thắng +2.5% so với món cùng giá mua cùng lúc.
-- **Indomitable** (Món mạnh thay thế): Chống sát thương kỹ năng (+10% kháng phép) — mua khi địch nhiều tướng phép. Nâng từ Reactive Barrier mua trước đó. Thắng +2.9% so với món cùng giá mua cùng lúc.
-- **Refresher** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Thắng +3.7% so với món cùng giá mua cùng lúc.
-- **Ethereal Shift** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Thắng +3.4% so với món cùng giá mua cùng lúc.
-- **Crippling Headshot** (Chống hồi máu): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Lưu ý: thắng −1.5% so với món cùng giá — giữ vì gần như bắt buộc với lối này.
-- **Witchmail** (Kháng phép): Chống sát thương kỹ năng (+22% kháng phép) — mua khi địch nhiều tướng phép. Thắng +1.9% so với món cùng giá mua cùng lúc.
-- **Juggernaut** (Kháng đạn): Chống sát thương súng — mua khi địch có tướng súng mạnh.
-- **Debuff Reducer** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế. Mảnh của Unstoppable: giữ lại, nâng lên Unstoppable khoảng ~36′ (nâng cấp không tốn thêm ô). Thắng +2.4% so với món cùng giá mua cùng lúc.
-- **Reactive Barrier** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. Mảnh của Indomitable: giữ lại, nâng lên Indomitable khoảng ~36′ (nâng cấp không tốn thêm ô). Thắng +2.4% so với món cùng giá mua cùng lúc.
+- **Extra Charge** (Đi đường (0–10′)): Luôn có thêm một Trụ Súng Tí Hon sẵn sàng. Đặt dồn trụ để ép Guardian đối thủ, sau lên Rapid Recharge.
+- **Intensifying Magazine** (Đi đường (0–10′)): Món súng mạnh nhất cho McGinnis: súng của bà vốn bắn càng lâu càng nhanh nên khoảng tăng dần không thành vấn đề. Đánh lính, tướng, Guardian đều đau, có thể bỏ Monster Rounds. Thắng ít hơn món cùng giá 1,8% nhưng lối này gần như phải có.
+- **Extra Stamina** (Đi đường (0–10′)): McGinnis chỉ có 2 thanh thể lực nên thêm một lượt lướt khác hẳn ở lane, chạy thoát kẻ lao vào. Sau lên Arcane Surge.
+- **Mystic Expansion** (Đi đường (0–10′)): Phù phép vào Trụ Súng Tí Hon để trụ bắn từ xa hơn. Nếu nâng ult trước thì đặt vào Loạt Pháo Oanh Tạc cho bắn tới người đang lùi. Sau này lên Greater Expansion. Thắng nhiều hơn món cùng giá 1,7%.
+- **Extra Spirit** (Đi đường (0–10′)): Thêm DPS cho trụ và tường nổ đau hơn. Đầu game chưa thấy nhiều, sang giữa game mới rõ, sau ghép Improved Spirit.
+- **Monster Rounds** (Đi rừng & lên tiền): Trụ đánh lính yếu, súng cần thêm sát thương lên lính để dọn lane nhanh đầu game. Thường bán quanh phút 28.
+- **Enchanter's Emblem** (Cốt lõi giữa trận (10–22′)): Bạn đứng sau trụ nên giữ trên ngưỡng máu dễ, Trụ Y Tế còn hồi máu. Có kháng phép, AP và giảm hồi chiêu gần như miễn phí.
+- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Phù phép vào Loạt Pháo Oanh Tạc để có ult thường xuyên hơn. Mua sau khi vừa ult vì đang hồi chiêu thì không giảm. Sau lên Superior Cooldown. Món riêng của lối AP, lối khác ít mua.
+- **Mystic Vulnerability** (Cốt lõi giữa trận (10–22′)): Đạn trụ là sát thương phép nên kháng phép đối thủ luôn bị trừ, đồng đội cũng ăn theo. Món chính cho bản trụ, sau lên Escalating Exposure. Món riêng của lối AP, lối khác ít mua.
+- **Mystic Slow** (Cốt lõi giữa trận (10–22′)): Trụ và tường làm chậm mọi người trúng phải, kẻ lao vào khó tới được bạn. Hợp khi gặp tướng chạy nhanh, sau lên Lightning Scroll. Thắng nhiều hơn món cùng giá 1,8%.
+- **Healbane** (Cốt lõi giữa trận (10–22′)): Trụ, ult và tường đều cắt hồi máu liên tục. Gặp Victor, Geist hay tướng hút máu mà đội chưa ai có thì mua sớm.
+- **Heroic Aura** (Cốt lõi giữa trận (10–22′)): Tăng kháng đạn và tốc bắn cho đồng đội lẫn trụ, DPS trụ tăng vọt. Đẩy mục tiêu và lính Rift rất tốt, hay bị nhắm thì mua Stamina Mastery trước. Thắng nhiều hơn món cùng giá 2,0%.
+- **Rapid Recharge** (Cốt lõi giữa trận (10–22′)): Có tổng cộng 5 trụ và hồi nhanh hơn. Mua sớm để giành Rift, giấu trụ ở góc chỉ bắn khi đối thủ bước vào vòng.
+- **Duration Extender** (Cốt lõi giữa trận (10–22′)): Phù phép vào Loạt Pháo Oanh Tạc để bắn lâu hơn. Đi cùng Unstoppable hay Indomitable để ult không bị ngắt. Sau này lên Superior Duration. Thắng nhiều hơn món cùng giá 2,8%.
+- **Superior Cooldown** (Sức mạnh cuối trận (20′+)): Nhiều trụ, nhiều tường, nhiều Trụ Y Tế hơn. Rất hợp khi đánh boss giữa hoặc thủ nhà. Món riêng của lối AP, lối khác ít mua.
+- **Greater Expansion** (Sức mạnh cuối trận (20′+)): Tường dài hơn, hồi máu rộng hơn, ult phủ rộng hơn, trụ bắn xa hơn. Đối thủ khó nhảy ra khỏi vùng pháo. Món riêng của lối AP, lối khác ít mua. Thắng nhiều hơn món cùng giá 1,6%.
+- **Superior Duration** (Sức mạnh cuối trận (20′+)): Trụ đứng gần như mãi, dễ có nhiều trụ cùng lúc. Ult, tường, Trụ Y Tế và cả Unstoppable đều kéo dài. Thắng nhiều hơn món cùng giá 3,2%.
+- **Spirit Burn** (Sức mạnh cuối trận (20′+)): Có hai trụ trên sân là kích Spirit Burn trong chớp mắt, đốt và cắt hồi máu cả đám. Mua khi đối thủ hồi máu nhiều và không có đồ giải. Thắng nhiều hơn món cùng giá 3,7%.
+- **Lightning Scroll** (Sức mạnh cuối trận (20′+)): Ai trúng Loạt Pháo Oanh Tạc là choáng thêm một lần, không chạy ra được. Hợp nhất khi đối thủ có ult phải vận như Dynamo, Haze, Mo & Krill, Seven. Thắng nhiều hơn món cùng giá 1,8%.
+- **Unstoppable** (Món mạnh thay thế): Luôn bật trước khi ult để không bị choáng ngắt. Gặp đội lao vào như Shiv, Abrams, Lash thì bật rồi cứ đánh cạnh trụ. Thắng nhiều hơn món cùng giá 2,5%.
+- **Indomitable** (Món mạnh thay thế): Giải lần choáng đầu tiên từ ult của Rem, Lash, Mina, Paradox, Mo & Krill hay móc của Bebop. Khó mua cả món này lẫn Unstoppable, chọn một. Thắng nhiều hơn món cùng giá 2,9%.
+- **Refresher** (Món mạnh thay thế): Đồ xa xỉ cuối game. Dùng hết trụ, Trụ Y Tế và ult rồi bấm để làm thêm một lượt khi đang phá nhà hoặc thủ nhà. Thắng nhiều hơn món cùng giá 3,7%.
+- **Ethereal Shift** (Món mạnh thay thế): Nút hoảng loạn: miễn sát thương ngắn để sống sót khi bị lao vào. Thắng nhiều hơn món cùng giá 3,4%.
+- **Crippling Headshot** (Chống hồi máu): Đội chưa ai có thì mua: trừ kháng cho súng, trụ và Mercurial Magnum, lại cắt hồi máu. Mua sớm khi đối thủ hồi nhiều hoặc kháng cao. Thắng ít hơn món cùng giá 1,5% nhưng lối này gần như phải có.
+- **Witchmail** (Kháng phép): Gặp đội đánh phép đều thì mua, ăn phép là chiêu hồi nhanh hơn, cứ thế mà rải trụ và tường liên tục. Thắng nhiều hơn món cùng giá 1,9%.
+- **Juggernaut** (Kháng đạn): Haze hay Wraith bắn bạn sẽ bị giảm tốc bắn, làm chậm cũng bớt dính. Mua khi dư tiền mà hết ô, gặp tướng cận chiến hay tốc bắn cao.
+- **Debuff Reducer** (Giải khống chế): Mảnh để lên Unstoppable. Mua sớm thì khi bị Lash ult vẫn kịp dựng tường, cũng đỡ sát thương theo thời gian. Thắng nhiều hơn món cùng giá 2,4%.
+- **Reactive Barrier** (Giải khống chế): Có lá chắn khi bị khống chế. Gặp đội nhiều choáng thì mua rồi lên Indomitable. Thắng nhiều hơn món cùng giá 2,4%.
 
 </details>
 
@@ -1604,27 +1604,27 @@ Kỹ năng: `3 2 1 1 1 3 4 3 3 2 2 2 1 4 4` · nâng tối đa 3. Dựng Tườn
 
 <details><summary>Chú thích từng món</summary>
 
-- **Intensifying Magazine** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. Lưu ý: thắng −1.8% so với món cùng giá — giữ vì gần như bắt buộc với lối này. 72% người chơi lối này mua.
-- **Extra Stamina** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. Mảnh của Stamina Mastery: giữ lại, nâng lên Stamina Mastery khoảng ~25′ (nâng cấp không tốn thêm ô).
-- **Sprint Boots** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. Mảnh của Enduring Speed: giữ lại, nâng lên Enduring Speed khoảng ~17′ (nâng cấp không tốn thêm ô). 65% người chơi lối này mua.
-- **Monster Rounds** (Đi rừng & lên tiền): Farm: +25% sát thương lên lính và quái rừng — dọn rừng nhanh hơn. Món tạm: bán khi hết ô (thường quanh ~28′). 72% người chơi lối này mua.
-- **Enduring Speed** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Món đặc trưng của lối Gun — các lối khác hầu như không mua. Nâng từ Sprint Boots mua trước đó. 100% người chơi lối này mua.
-- **Heroic Aura** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Thắng +2.0% so với món cùng giá mua cùng lúc.
-- **Bullet Resist Shredder** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Món đặc trưng của lối Gun — các lối khác hầu như không mua. 70% người chơi lối này mua.
-- **Healing Booster** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Mảnh của Healing Tempo: giữ lại, nâng lên Healing Tempo khoảng ~34′ (nâng cấp không tốn thêm ô).
-- **Weakening Headshot** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Món đặc trưng của lối Gun — các lối khác hầu như không mua. Mảnh của Crippling Headshot: giữ lại, nâng lên Crippling Headshot khoảng ~35′ (nâng cấp không tốn thêm ô). 65% người chơi lối này mua.
-- **Stamina Mastery** (Sức mạnh cuối trận (20′+)): Cuối trận: giúp sống sót và giữ giao tranh lâu. Nâng từ Extra Stamina mua trước đó. Thắng +1.9% so với món cùng giá mua cùng lúc.
-- **Warp Stone** (Sức mạnh cuối trận (20′+)): Cuối trận: giúp sống sót và giữ giao tranh lâu.
-- **Blood Tribute** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng.
-- **Healing Tempo** (Sức mạnh cuối trận (20′+)): Cuối trận: giúp sống sót và giữ giao tranh lâu. Nâng từ Healing Booster mua trước đó.
-- **Crippling Headshot** (Sức mạnh cuối trận (20′+)): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Món đặc trưng của lối Gun — các lối khác hầu như không mua. Nâng từ Weakening Headshot mua trước đó. Lưu ý: thắng −1.5% so với món cùng giá — giữ vì gần như bắt buộc với lối này. 97% người chơi lối này mua.
-- **Unstoppable** (Món mạnh thay thế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế. Nâng từ Debuff Reducer mua trước đó. Thắng +2.5% so với món cùng giá mua cùng lúc.
-- **Indomitable** (Món mạnh thay thế): Chống sát thương kỹ năng (+10% kháng phép) — mua khi địch nhiều tướng phép. Nâng từ Reactive Barrier mua trước đó. Thắng +2.9% so với món cùng giá mua cùng lúc.
-- **Spirit Burn** (Chống hồi máu): Khắc chế hồi máu: giảm 70% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +3.7% so với món cùng giá mua cùng lúc.
-- **Healbane** (Chống hồi máu): Khắc chế hồi máu: giảm 35% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu.
-- **Juggernaut** (Kháng đạn): Chống sát thương súng — mua khi địch có tướng súng mạnh.
-- **Debuff Reducer** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế. Mảnh của Unstoppable: giữ lại, nâng lên Unstoppable khoảng ~36′ (nâng cấp không tốn thêm ô). Thắng +2.4% so với món cùng giá mua cùng lúc.
-- **Reactive Barrier** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. Mảnh của Indomitable: giữ lại, nâng lên Indomitable khoảng ~36′ (nâng cấp không tốn thêm ô). Thắng +2.4% so với món cùng giá mua cùng lúc.
+- **Intensifying Magazine** (Đi đường (0–10′)): Món súng mạnh nhất cho McGinnis: súng của bà vốn bắn càng lâu càng nhanh nên khoảng tăng dần không thành vấn đề. Đánh lính, tướng, Guardian đều đau, có thể bỏ Monster Rounds. Thắng ít hơn món cùng giá 1,8% nhưng lối này gần như phải có.
+- **Extra Stamina** (Đi đường (0–10′)): McGinnis chỉ có 2 thanh thể lực nên thêm một lượt lướt khác hẳn ở lane, chạy thoát kẻ lao vào. Sau lên Arcane Surge. Sau này lên Stamina Mastery.
+- **Sprint Boots** (Đi đường (0–10′)): McGinnis chậm và hay bị đuổi. Đi một mình thì lên Trophy Collector, còn lại giữ lên Enduring Speed.
+- **Monster Rounds** (Đi rừng & lên tiền): Trụ đánh lính yếu, súng cần thêm sát thương lên lính để dọn lane nhanh đầu game. Thường bán quanh phút 28.
+- **Enduring Speed** (Cốt lõi giữa trận (10–22′)): Chống làm chậm để không bị kẹt xa trụ, quan trọng nhất là lúc ult vì bà tự bị chậm. Gần như bắt buộc cho bản ult. Món riêng của lối Gun, lối khác ít mua.
+- **Heroic Aura** (Cốt lõi giữa trận (10–22′)): Tăng kháng đạn và tốc bắn cho đồng đội lẫn trụ, DPS trụ tăng vọt. Đẩy mục tiêu và lính Rift rất tốt, hay bị nhắm thì mua Stamina Mastery trước. Thắng nhiều hơn món cùng giá 2,0%.
+- **Bullet Resist Shredder** (Cốt lõi giữa trận (10–22′)): Trụ và Mercurial Magnum kích được, trừ kháng đạn cho đồng đội súng như Wraith, Haze. Mua khi gặp tướng trâu. Món riêng của lối Gun, lối khác ít mua.
+- **Healing Booster** (Cốt lõi giữa trận (10–22′)): Trụ Y Tế hồi cho bạn nhiều hơn, sau lên Healing Tempo.
+- **Weakening Headshot** (Cốt lõi giữa trận (10–22′)): Giờ bắn gì cũng trừ kháng đạn. Mua sớm nếu cần trừ kháng, sau lên Crippling Headshot. Món riêng của lối Gun, lối khác ít mua.
+- **Stamina Mastery** (Sức mạnh cuối trận (20′+)): Kẻ lao vào rất thích bắt McGinnis. Thêm lượt lướt để chạy, leo nhà, kích Arcane Surge nhiều hơn. Thắng nhiều hơn món cùng giá 1,9%.
+- **Warp Stone** (Sức mạnh cuối trận (20′+)): Dịch chuyển để leo nhà hoặc thoát khỏi chỗ hiểm. Tầm chiêu cao thì đi xa hơn.
+- **Blood Tribute** (Sức mạnh cuối trận (20′+)): Bật lên để có kháng hiệu ứng bất lợi và chạy nhanh, đỡ được các đòn choáng dài như lao của Abrams.
+- **Healing Tempo** (Sức mạnh cuối trận (20′+)): Ai đứng trong Trụ Y Tế cũng được tốc bắn và chạy nhanh. Chỉ đáng khi bạn nâng hồi máu trước ult.
+- **Crippling Headshot** (Sức mạnh cuối trận (20′+)): Đội chưa ai có thì mua: trừ kháng cho súng, trụ và Mercurial Magnum, lại cắt hồi máu. Mua sớm khi đối thủ hồi nhiều hoặc kháng cao. Món riêng của lối Gun, lối khác ít mua. Thắng ít hơn món cùng giá 1,5% nhưng lối này gần như phải có.
+- **Unstoppable** (Món mạnh thay thế): Luôn bật trước khi ult để không bị choáng ngắt. Gặp đội lao vào như Shiv, Abrams, Lash thì bật rồi cứ đánh cạnh trụ. Thắng nhiều hơn món cùng giá 2,5%.
+- **Indomitable** (Món mạnh thay thế): Giải lần choáng đầu tiên từ ult của Rem, Lash, Mina, Paradox, Mo & Krill hay móc của Bebop. Khó mua cả món này lẫn Unstoppable, chọn một. Thắng nhiều hơn món cùng giá 2,9%.
+- **Spirit Burn** (Chống hồi máu): Có hai trụ trên sân là kích Spirit Burn trong chớp mắt, đốt và cắt hồi máu cả đám. Mua khi đối thủ hồi máu nhiều và không có đồ giải. Thắng nhiều hơn món cùng giá 3,7%.
+- **Healbane** (Chống hồi máu): Trụ, ult và tường đều cắt hồi máu liên tục. Gặp Victor, Geist hay tướng hút máu mà đội chưa ai có thì mua sớm.
+- **Juggernaut** (Kháng đạn): Haze hay Wraith bắn bạn sẽ bị giảm tốc bắn, làm chậm cũng bớt dính. Mua khi dư tiền mà hết ô, gặp tướng cận chiến hay tốc bắn cao.
+- **Debuff Reducer** (Giải khống chế): Mảnh để lên Unstoppable. Mua sớm thì khi bị Lash ult vẫn kịp dựng tường, cũng đỡ sát thương theo thời gian. Thắng nhiều hơn món cùng giá 2,4%.
+- **Reactive Barrier** (Giải khống chế): Có lá chắn khi bị khống chế. Gặp đội nhiều choáng thì mua rồi lên Indomitable. Thắng nhiều hơn món cùng giá 2,4%.
 
 </details>
 
@@ -1653,33 +1653,33 @@ Kỹ năng: `3 1 1 2 1 3 4 3 1 2 2 2 3 4 4` · nâng tối đa 1. Dù Khai Huy�
 
 <details><summary>Chú thích từng món</summary>
 
-- **Extra Spirit** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Mảnh của Improved Spirit: giữ lại, nâng lên Improved Spirit khoảng ~9′ (nâng cấp không tốn thêm ô). 100% người chơi lối này mua.
-- **Mystic Burst** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Mảnh của Tankbuster: giữ lại, nâng lên Tankbuster khoảng ~18′ (nâng cấp không tốn thêm ô). 90% người chơi lối này mua.
-- **Mystic Expansion** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Phù phép vào kỹ năng 1 (Dù Khai Huyền Kết Liễu). 98% người chơi lối này mua.
-- **Extra Stamina** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. Mảnh của Stamina Mastery: giữ lại, nâng lên Stamina Mastery khoảng ~17′ (nâng cấp không tốn thêm ô). 99% người chơi lối này mua.
-- **Grit** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. Mảnh của Reactive Barrier: giữ lại, nâng lên Reactive Barrier khoảng ~21′ (nâng cấp không tốn thêm ô).
-- **Quicksilver Reload** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Phù phép vào kỹ năng 1 (Dù Khai Huyền Kết Liễu). 89% người chơi lối này mua.
-- **Improved Spirit** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Nâng từ Extra Spirit mua trước đó. 90% người chơi lối này mua.
-- **Stamina Mastery** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Nâng từ Extra Stamina mua trước đó. 90% người chơi lối này mua.
-- **Tankbuster** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Nâng từ Mystic Burst mua trước đó. 100% người chơi lối này mua.
-- **Spirit Shredder** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. 82% người chơi lối này mua.
-- **Reactive Barrier** (Cốt lõi giữa trận (10–22′)): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. Nâng từ Grit mua trước đó.
-- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Phù phép vào kỹ năng 2 (Biến Ảnh Đàn Dơi). Mảnh của Superior Cooldown: giữ lại, nâng lên Superior Cooldown khoảng ~26′ (nâng cấp không tốn thêm ô).
-- **Superior Cooldown** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Nâng từ Compress Cooldown mua trước đó. 100% người chơi lối này mua.
-- **Spirit Burn** (Sức mạnh cuối trận (20′+)): Khắc chế hồi máu: giảm 70% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. 99% người chơi lối này mua.
-- **Ethereal Shift** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Thắng +4.1% so với món cùng giá mua cùng lúc. 79% người chơi lối này mua.
-- **Cheat Death** (Sức mạnh cuối trận (20′+)): Cuối trận: giúp sống sót và giữ giao tranh lâu. Thắng +6.1% so với món cùng giá mua cùng lúc.
-- **Diviner's Kevlar** (Sức mạnh cuối trận (20′+)): Cuối trận: giúp sống sót và giữ giao tranh lâu. Thắng +5.5% so với món cùng giá mua cùng lúc.
-- **Spiritual Overflow** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +3.0% so với món cùng giá mua cùng lúc.
-- **Crippling Headshot** (Món mạnh thay thế): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +3.3% so với món cùng giá mua cùng lúc.
-- **Siphon Bullets** (Món mạnh thay thế): Thay thế: món trâu / tiện ích mạnh khác. Thắng +3.1% so với món cùng giá mua cùng lúc.
-- **Spellslinger** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +6.3% so với món cùng giá mua cùng lúc.
-- **Toxic Bullets** (Chống hồi máu): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu.
-- **Indomitable** (Kháng phép): Chống sát thương kỹ năng (+10% kháng phép) — mua khi địch nhiều tướng phép.
-- **Spellbreaker** (Kháng phép): Chống sát thương kỹ năng (+18% kháng phép) — mua khi địch nhiều tướng phép.
-- **Spirit Shielding** (Kháng phép): Chống sát thương kỹ năng (+15% kháng phép) — mua khi địch nhiều tướng phép.
-- **Dispel Magic** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói.
-- **Debuff Reducer** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế. Thắng +1.7% so với món cùng giá mua cùng lúc.
+- **Extra Spirit** (Đi đường (0–10′)): Món mua đầu tiên: Dù Khai Huyền Kết Liễu và cú cắn của Nụ Hôn Ma Cà Rồng đều đau hơn. Sau ghép Improved Spirit.
+- **Mystic Burst** (Đi đường (0–10′)): Cú chém dù đủ mạnh để kích món này, cứ sạc đầy là có thêm một đòn nổ. Farm rừng nhanh hơn, sau lên Tankbuster.
+- **Mystic Expansion** (Đi đường (0–10′)): Phù phép vào Dù Khai Huyền Kết Liễu để chém xa hơn, đứng chỗ an toàn hơn mà vẫn trúng. Sau lên Greater Expansion.
+- **Extra Stamina** (Đi đường (0–10′)): Mina chết khi không chạy được. Thêm một lượt lướt rẻ, sau lên Stamina Mastery.
+- **Grit** (Đi đường (0–10′)): Lá chắn rẻ để đỡ một đợt dồn, đổi máu ở lane có lợi hơn. Sau nâng lên Reactive Barrier hoặc đồ lá chắn.
+- **Quicksilver Reload** (Cốt lõi giữa trận (10–22′)): Phù phép vào Dù Khai Huyền Kết Liễu: sạc xong là cú chém đau hơn, nạp đầy đạn và bắn nhanh hơn. Giữ sát thương đều trong giao tranh dài.
+- **Improved Spirit** (Cốt lõi giữa trận (10–22′)): Mua ngay sau Quicksilver Reload. Đạn của Mina có sát thương phép từ Nụ Hôn Ma Cà Rồng nên AP cũng là sát thương súng.
+- **Stamina Mastery** (Cốt lõi giữa trận (10–22′)): Thêm lượt lướt trên không cộng với Biến Ảnh Đàn Dơi, rất khó bị bắt. Hết ô thì nâng đồ khác trước rồi mua sau.
+- **Tankbuster** (Cốt lõi giữa trận (10–22′)): Cú chém dù sạc đầy vượt ngưỡng sát thương nên cứ vài giây lại có một đòn bỏ qua kháng phép. Cần cho lối dồn sát thương lăn cầu tuyết.
+- **Spirit Shredder** (Cốt lõi giữa trận (10–22′)): Đạn trừ kháng phép, cả đội được hút máu phép lên mục tiêu. Cú cắn của Nụ Hôn Ma Cà Rồng đau hơn hẳn, sau lên Spirit Rend.
+- **Reactive Barrier** (Cốt lõi giữa trận (10–22′)): Có lá chắn miễn phí khi bị choáng hay câm lặng. Thường mua Dispel Magic trước, cái này để sau nếu đối thủ có chiêu khống chế khó đoán, rồi lên Indomitable.
+- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Phù phép vào Biến Ảnh Đàn Dơi để có chiêu thoát sớm hơn. Mua sớm nếu bạn hay bị bắt khi chiêu đang hồi. Sau này lên Superior Cooldown.
+- **Superior Cooldown** (Sức mạnh cuối trận (20′+)): Hồi chiêu cực quan trọng với Mina: nhiều cú chém, nhiều lần bay, nhiều cú cắn hơn mỗi trận đánh.
+- **Spirit Burn** (Sức mạnh cuối trận (20′+)): Chém dù cộng một cú cắn là đốt được mục tiêu và cắt hồi máu. Mua trước Boundless Spirit, farm cũng nhanh.
+- **Ethereal Shift** (Sức mạnh cuối trận (20′+)): Bất tử theo ý muốn: lao vào, khi bị quay lại đánh thì bật, ra ngoài bắn tiếp. Cũng dùng để câu giờ chờ chiêu hồi. Thắng nhiều hơn món cùng giá 4,1%.
+- **Cheat Death** (Sức mạnh cuối trận (20′+)): Mina luôn là người bị nhảy vào đầu tiên. Món này mua thêm thời gian để Biến Ảnh Đàn Dơi bay ra. Thắng nhiều hơn món cùng giá 6,1%.
+- **Diviner's Kevlar** (Sức mạnh cuối trận (20′+)): Mỗi lần thả Huyết Dạ Câm Lặng là có lá chắn và AP tạm thời, ult cũng hồi nhanh hơn. Thắng nhiều hơn món cùng giá 5,5%.
+- **Spiritual Overflow** (Món mạnh thay thế): Nụ Hôn Ma Cà Rồng khiến Mina bắn suốt trận nên tích món này nhanh. AP từ đây quay lại làm cú chém dù đau hơn. Thắng nhiều hơn món cùng giá 3,0%.
+- **Crippling Headshot** (Món mạnh thay thế): Bắn đầu tốt thì mua khi gặp tướng hồi máu, hoặc khi cả đội đối thủ đều lên kháng phép. Thắng nhiều hơn món cùng giá 3,3%.
+- **Siphon Bullets** (Món mạnh thay thế): Cuối game gặp đội nhiều tướng trâu máu cao thì mua, bắn là hút máu tối đa của chúng. Thắng nhiều hơn món cùng giá 3,1%.
+- **Spellslinger** (Món mạnh thay thế): Mina dùng chiêu liên tục nên giữ cộng dồn dễ, tốc bắn và nạp đạn tăng để bắn kích Nụ Hôn Ma Cà Rồng. Thắng nhiều hơn món cùng giá 6,3%.
+- **Toxic Bullets** (Chống hồi máu): Gặp đội nhiều tướng trâu hoặc tự hồi máu thì rất ngon: chảy máu theo máu tối đa và cắt hồi.
+- **Indomitable** (Kháng phép): Đỡ lần choáng hay ru ngủ kế tiếp để còn kịp Biến Ảnh Đàn Dơi. Bán Extra Health để lấy món này nếu cần.
+- **Spellbreaker** (Kháng phép): Mina rất mỏng khi Biến Ảnh Đàn Dơi đang hồi. Đòn phép lớn đầu tiên bị cắt bớt nên sống để bay tiếp.
+- **Spirit Shielding** (Kháng phép): Gặp lane phép dồn mạnh thì mua. Thay cho đồ di chuyển giữa game nếu đối thủ toàn tướng nổ phép.
+- **Dispel Magic** (Giải khống chế): Bị Slowing Hex, đốt, tước vũ khí thì giải rồi bay đi. Phần lớn trận nên có, có thể thay Extra Stamina.
+- **Debuff Reducer** (Giải khống chế): Gặp nhiều tước vũ khí, nguyền hay hiệu ứng bất lợi thì mua, sau lên Dispel Magic, Spellbreaker hoặc Unstoppable. Thắng nhiều hơn món cùng giá 1,7%.
 
 </details>
 
@@ -1707,35 +1707,35 @@ Kỹ năng: `3 1 1 2 1 3 4 3 1 2 2 2 3 4 4` · nâng tối đa 1. Dù Khai Huy�
 
 <details><summary>Chú thích từng món</summary>
 
-- **Extra Spirit** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Mảnh của Improved Spirit: giữ lại, nâng lên Improved Spirit khoảng ~9′ (nâng cấp không tốn thêm ô). 74% người chơi lối này mua.
-- **Mystic Burst** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Mảnh của Tankbuster: giữ lại, nâng lên Tankbuster khoảng ~18′ (nâng cấp không tốn thêm ô). 100% người chơi lối này mua.
-- **Mystic Expansion** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Phù phép vào kỹ năng 1 (Dù Khai Huyền Kết Liễu). 70% người chơi lối này mua.
-- **Extra Stamina** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. 74% người chơi lối này mua.
-- **Grit** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. Mảnh của Spirit Shielding: giữ lại, nâng lên Spirit Shielding khoảng ~18′ (nâng cấp không tốn thêm ô). 65% người chơi lối này mua.
-- **Improved Spirit** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Nâng từ Extra Spirit mua trước đó. 74% người chơi lối này mua.
-- **Tankbuster** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Nâng từ Mystic Burst mua trước đó. 100% người chơi lối này mua.
-- **Spirit Shredder** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. 96% người chơi lối này mua.
-- **Spirit Shielding** (Cốt lõi giữa trận (10–22′)): Chống sát thương kỹ năng (+15% kháng phép) — mua khi địch nhiều tướng phép. Nâng từ Grit mua trước đó. 70% người chơi lối này mua.
-- **Dispel Magic** (Cốt lõi giữa trận (10–22′)): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. Món đặc trưng của lối AP Trâu — các lối khác hầu như không mua. 100% người chơi lối này mua.
-- **Reactive Barrier** (Cốt lõi giữa trận (10–22′)): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. Nâng từ Grit mua trước đó. 74% người chơi lối này mua.
-- **Spirit Lifesteal** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Mảnh của Spiritual Overflow: giữ lại, nâng lên Spiritual Overflow khoảng ~36′ (nâng cấp không tốn thêm ô). Thắng +2.0% so với món cùng giá mua cùng lúc.
-- **Debuff Reducer** (Cốt lõi giữa trận (10–22′)): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế. Món đặc trưng của lối AP Trâu — các lối khác hầu như không mua. Mảnh của Spellbreaker: giữ lại, nâng lên Spellbreaker khoảng ~37′ (nâng cấp không tốn thêm ô). Thắng +1.7% so với món cùng giá mua cùng lúc. 73% người chơi lối này mua.
-- **Ethereal Shift** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Thắng +4.1% so với món cùng giá mua cùng lúc. 74% người chơi lối này mua.
-- **Spiritual Overflow** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Nâng từ Spirit Lifesteal mua trước đó. Thắng +3.0% so với món cùng giá mua cùng lúc. 80% người chơi lối này mua.
-- **Spellbreaker** (Sức mạnh cuối trận (20′+)): Chống sát thương kỹ năng (+18% kháng phép) — mua khi địch nhiều tướng phép. Món đặc trưng của lối AP Trâu — các lối khác hầu như không mua. Nâng từ Debuff Reducer mua trước đó. 100% người chơi lối này mua.
-- **Cheat Death** (Sức mạnh cuối trận (20′+)): Cuối trận: giúp sống sót và giữ giao tranh lâu. Thắng +6.1% so với món cùng giá mua cùng lúc. 67% người chơi lối này mua.
-- **Diviner's Kevlar** (Sức mạnh cuối trận (20′+)): Cuối trận: giúp sống sót và giữ giao tranh lâu. Món đặc trưng của lối AP Trâu — các lối khác hầu như không mua. Thắng +5.5% so với món cùng giá mua cùng lúc. 95% người chơi lối này mua.
-- **Escalating Exposure** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Thắng +2.6% so với món cùng giá mua cùng lúc.
-- **Crippling Headshot** (Món mạnh thay thế): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +3.3% so với món cùng giá mua cùng lúc.
-- **Siphon Bullets** (Món mạnh thay thế): Thay thế: món trâu / tiện ích mạnh khác. Thắng +3.1% so với món cùng giá mua cùng lúc.
-- **Silencer** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +3.3% so với món cùng giá mua cùng lúc.
-- **Spirit Burn** (Chống hồi máu): Khắc chế hồi máu: giảm 70% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. 100% người chơi lối này mua.
-- **Toxic Bullets** (Chống hồi máu): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. 74% người chơi lối này mua.
-- **Indomitable** (Kháng phép): Chống sát thương kỹ năng (+10% kháng phép) — mua khi địch nhiều tướng phép. 60% người chơi lối này mua.
-- **Counterspell** (Kháng phép): Chống sát thương kỹ năng — mua khi địch nhiều tướng phép. 100% người chơi lối này mua.
-- **Witchmail** (Kháng phép): Chống sát thương kỹ năng (+22% kháng phép) — mua khi địch nhiều tướng phép. Thắng +2.5% so với món cùng giá mua cùng lúc.
-- **Juggernaut** (Kháng đạn): Chống sát thương súng — mua khi địch có tướng súng mạnh.
-- **Divine Barrier** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. Thắng +1.7% so với món cùng giá mua cùng lúc.
+- **Extra Spirit** (Đi đường (0–10′)): Món mua đầu tiên: Dù Khai Huyền Kết Liễu và cú cắn của Nụ Hôn Ma Cà Rồng đều đau hơn. Sau ghép Improved Spirit.
+- **Mystic Burst** (Đi đường (0–10′)): Cú chém dù đủ mạnh để kích món này, cứ sạc đầy là có thêm một đòn nổ. Farm rừng nhanh hơn, sau lên Tankbuster.
+- **Mystic Expansion** (Đi đường (0–10′)): Phù phép vào Dù Khai Huyền Kết Liễu để chém xa hơn, đứng chỗ an toàn hơn mà vẫn trúng. Sau lên Greater Expansion.
+- **Extra Stamina** (Đi đường (0–10′)): Mina chết khi không chạy được. Thêm một lượt lướt rẻ, sau lên Stamina Mastery.
+- **Grit** (Đi đường (0–10′)): Lá chắn rẻ để đỡ một đợt dồn, đổi máu ở lane có lợi hơn. Sau nâng lên Reactive Barrier hoặc đồ lá chắn. Sau này lên Spirit Shielding.
+- **Improved Spirit** (Cốt lõi giữa trận (10–22′)): Mua ngay sau Quicksilver Reload. Đạn của Mina có sát thương phép từ Nụ Hôn Ma Cà Rồng nên AP cũng là sát thương súng.
+- **Tankbuster** (Cốt lõi giữa trận (10–22′)): Cú chém dù sạc đầy vượt ngưỡng sát thương nên cứ vài giây lại có một đòn bỏ qua kháng phép. Cần cho lối dồn sát thương lăn cầu tuyết.
+- **Spirit Shredder** (Cốt lõi giữa trận (10–22′)): Đạn trừ kháng phép, cả đội được hút máu phép lên mục tiêu. Cú cắn của Nụ Hôn Ma Cà Rồng đau hơn hẳn, sau lên Spirit Rend.
+- **Spirit Shielding** (Cốt lõi giữa trận (10–22′)): Gặp lane phép dồn mạnh thì mua. Thay cho đồ di chuyển giữa game nếu đối thủ toàn tướng nổ phép.
+- **Dispel Magic** (Cốt lõi giữa trận (10–22′)): Bị Slowing Hex, đốt, tước vũ khí thì giải rồi bay đi. Phần lớn trận nên có, có thể thay Extra Stamina. Món riêng của lối AP Trâu, lối khác ít mua.
+- **Reactive Barrier** (Cốt lõi giữa trận (10–22′)): Có lá chắn miễn phí khi bị choáng hay câm lặng. Thường mua Dispel Magic trước, cái này để sau nếu đối thủ có chiêu khống chế khó đoán, rồi lên Indomitable.
+- **Spirit Lifesteal** (Cốt lõi giữa trận (10–22′)): Cú chém dù, đạn có Nụ Hôn Ma Cà Rồng và cú cắn đều là sát thương phép, làm gì cũng hồi máu. Sau lên Spiritual Overflow. Thắng nhiều hơn món cùng giá 2,0%.
+- **Debuff Reducer** (Cốt lõi giữa trận (10–22′)): Gặp nhiều tước vũ khí, nguyền hay hiệu ứng bất lợi thì mua, sau lên Dispel Magic, Spellbreaker hoặc Unstoppable. Món riêng của lối AP Trâu, lối khác ít mua. Thắng nhiều hơn món cùng giá 1,7%.
+- **Ethereal Shift** (Sức mạnh cuối trận (20′+)): Bất tử theo ý muốn: lao vào, khi bị quay lại đánh thì bật, ra ngoài bắn tiếp. Cũng dùng để câu giờ chờ chiêu hồi. Thắng nhiều hơn món cùng giá 4,1%.
+- **Spiritual Overflow** (Sức mạnh cuối trận (20′+)): Nụ Hôn Ma Cà Rồng khiến Mina bắn suốt trận nên tích món này nhanh. AP từ đây quay lại làm cú chém dù đau hơn. Thắng nhiều hơn món cùng giá 3,0%.
+- **Spellbreaker** (Sức mạnh cuối trận (20′+)): Mina rất mỏng khi Biến Ảnh Đàn Dơi đang hồi. Đòn phép lớn đầu tiên bị cắt bớt nên sống để bay tiếp. Món riêng của lối AP Trâu, lối khác ít mua.
+- **Cheat Death** (Sức mạnh cuối trận (20′+)): Mina luôn là người bị nhảy vào đầu tiên. Món này mua thêm thời gian để Biến Ảnh Đàn Dơi bay ra. Thắng nhiều hơn món cùng giá 6,1%.
+- **Diviner's Kevlar** (Sức mạnh cuối trận (20′+)): Mỗi lần thả Huyết Dạ Câm Lặng là có lá chắn và AP tạm thời, ult cũng hồi nhanh hơn. Món riêng của lối AP Trâu, lối khác ít mua. Thắng nhiều hơn món cùng giá 5,5%.
+- **Escalating Exposure** (Món mạnh thay thế): Dơi từ Huyết Dạ Câm Lặng trúng nhiều lần nên cộng dồn khuếch đại nhanh, ult đau hơn hẳn. Thắng nhiều hơn món cùng giá 2,6%.
+- **Crippling Headshot** (Món mạnh thay thế): Bắn đầu tốt thì mua khi gặp tướng hồi máu, hoặc khi cả đội đối thủ đều lên kháng phép. Thắng nhiều hơn món cùng giá 3,3%.
+- **Siphon Bullets** (Món mạnh thay thế): Cuối game gặp đội nhiều tướng trâu máu cao thì mua, bắn là hút máu tối đa của chúng. Thắng nhiều hơn món cùng giá 3,1%.
+- **Silencer** (Món mạnh thay thế): Đồ lăn cầu tuyết, chỉ mua khi đang thắng. Bắn trúng là đối thủ bị câm lặng và giảm sát thương phép. Thắng nhiều hơn món cùng giá 3,3%.
+- **Spirit Burn** (Chống hồi máu): Chém dù cộng một cú cắn là đốt được mục tiêu và cắt hồi máu. Mua trước Boundless Spirit, farm cũng nhanh.
+- **Toxic Bullets** (Chống hồi máu): Gặp đội nhiều tướng trâu hoặc tự hồi máu thì rất ngon: chảy máu theo máu tối đa và cắt hồi.
+- **Indomitable** (Kháng phép): Đỡ lần choáng hay ru ngủ kế tiếp để còn kịp Biến Ảnh Đàn Dơi. Bán Extra Health để lấy món này nếu cần.
+- **Counterspell** (Kháng phép): Gạt đúng chiêu khống chế hay bắt bạn giữa lúc bay. Rất mạnh khi gặp Lash hay Pocket.
+- **Witchmail** (Kháng phép): Giao tranh dài ăn phép nhiều thì chiêu hồi nhanh hơn. Có thể thay bằng Refresher. Thắng nhiều hơn món cùng giá 2,5%.
+- **Juggernaut** (Kháng đạn): Chống súng và làm chậm cho cuối game.
+- **Divine Barrier** (Giải khống chế): Giải ult của Pocket hay hiệu ứng bất lợi, kèm lá chắn. Thay cho Dispel Magic khi cần. Thắng nhiều hơn món cùng giá 1,7%.
 
 </details>
 
@@ -1766,34 +1766,34 @@ Kỹ năng: `3 3 1 2 3 4 3 4 4 2 2 2 1 1 1` · nâng tối đa 3. Dấu Ấn Th�
 
 <details><summary>Chú thích từng món</summary>
 
-- **Mystic Regeneration** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. 95% người chơi lối này mua.
-- **Monster Rounds** (Đi rừng & lên tiền): Farm: +25% sát thương lên lính và quái rừng — dọn rừng nhanh hơn. Món tạm: bán khi hết ô (thường quanh ~30′). 63% người chơi lối này mua.
-- **Healbane** (Cốt lõi giữa trận (10–22′)): Khắc chế hồi máu: giảm 35% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. 85% người chơi lối này mua.
-- **Extended Magazine** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Mảnh của Titanic Magazine: giữ lại, nâng lên Titanic Magazine khoảng ~16′ (nâng cấp không tốn thêm ô). Thắng +1.5% so với món cùng giá mua cùng lúc.
-- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Phù phép vào kỹ năng 3 (Dấu Ấn Thần Đèn). Mảnh của Superior Cooldown: giữ lại, nâng lên Superior Cooldown khoảng ~25′ (nâng cấp không tốn thêm ô). 88% người chơi lối này mua.
-- **Mystic Vulnerability** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. 82% người chơi lối này mua.
-- **Titanic Magazine** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Nâng từ Extended Magazine mua trước đó. 82% người chơi lối này mua.
-- **Dispel Magic** (Cốt lõi giữa trận (10–22′)): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. 80% người chơi lối này mua.
-- **Toxic Bullets** (Cốt lõi giữa trận (10–22′)): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. 91% người chơi lối này mua.
-- **Weakening Headshot** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Mảnh của Crippling Headshot: giữ lại, nâng lên Crippling Headshot khoảng ~40′ (nâng cấp không tốn thêm ô). Thắng +5.1% so với món cùng giá mua cùng lúc.
-- **Superior Cooldown** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Nâng từ Compress Cooldown mua trước đó. 98% người chơi lối này mua.
-- **Diviner's Kevlar** (Sức mạnh cuối trận (20′+)): Cuối trận: giúp sống sót và giữ giao tranh lâu. Thắng +6.2% so với món cùng giá mua cùng lúc.
-- **Inhibitor** (Sức mạnh cuối trận (20′+)): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +2.7% so với món cùng giá mua cùng lúc. 88% người chơi lối này mua.
-- **Silencer** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Thắng +4.4% so với món cùng giá mua cùng lúc. 86% người chơi lối này mua.
-- **Crippling Headshot** (Sức mạnh cuối trận (20′+)): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Nâng từ Weakening Headshot mua trước đó. Thắng +4.3% so với món cùng giá mua cùng lúc.
-- **Echo Shard** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Phù phép vào kỹ năng 2 (Lốc Cát). Thắng +2.7% so với món cùng giá mua cùng lúc.
-- **Spiritual Overflow** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +2.9% so với món cùng giá mua cùng lúc.
-- **Glass Cannon** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +2.5% so với món cùng giá mua cùng lúc.
-- **Siphon Bullets** (Món mạnh thay thế): Thay thế: món trâu / tiện ích mạnh khác. Thắng +3.6% so với món cùng giá mua cùng lúc.
-- **Spirit Burn** (Chống hồi máu): Khắc chế hồi máu: giảm 70% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +2.3% so với món cùng giá mua cùng lúc.
-- **Indomitable** (Kháng phép): Chống sát thương kỹ năng (+10% kháng phép) — mua khi địch nhiều tướng phép. 68% người chơi lối này mua.
-- **Counterspell** (Kháng phép): Chống sát thương kỹ năng — mua khi địch nhiều tướng phép. 73% người chơi lối này mua.
-- **Spirit Resilience** (Kháng phép): Chống sát thương kỹ năng (+30% kháng phép) — mua khi địch nhiều tướng phép. 65% người chơi lối này mua.
-- **Bullet Resilience** (Kháng đạn): Chống sát thương súng (+35% kháng đạn) — mua khi địch có tướng súng mạnh. Lưu ý: thắng −2.0% so với món cùng giá — giữ vì gần như bắt buộc với lối này.
-- **Battle Vest** (Kháng đạn): Chống sát thương súng (+18% kháng đạn) — mua khi địch có tướng súng mạnh. Lưu ý: thắng −2.0% so với món cùng giá — giữ vì gần như bắt buộc với lối này.
-- **Divine Barrier** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói.
-- **Reactive Barrier** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. 69% người chơi lối này mua.
-- **Debuff Reducer** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế.
+- **Mystic Regeneration** (Đi đường (0–10′)): Bọ Hung Lửa còn bám trên tướng địch là món này cứ hồi máu cho bạn. Hết ô thì bán, cùng lúc với Monster Rounds.
+- **Monster Rounds** (Đi rừng & lên tiền): Dọn lính và quái rừng nhanh đầu game. Hết ô thì bán món này hoặc Mystic Regeneration trước. Thường bán quanh phút 30.
+- **Healbane** (Cốt lõi giữa trận (10–22′)): Gặp Viscous, Abrams, Mo & Krill, Kelvin, Rem hay đối thủ có đồ hút máu thì mua sớm. Cuối game có thể bán lấy đồ trâu lớn.
+- **Extended Magazine** (Cốt lõi giữa trận (10–22′)): Thêm đạn và chút sát thương súng, mỗi băng tích được nhiều Dấu Ấn Thần Đèn hơn. Sau lên Titanic Magazine. Thắng nhiều hơn món cùng giá 1,5%.
+- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Phù phép vào Dấu Ấn Thần Đèn để tích dấu nhanh hơn, đầy dấu sớm hơn vài giây. Thực ra chỉ là bước đệm lên Superior Cooldown.
+- **Mystic Vulnerability** (Cốt lõi giữa trận (10–22′)): Kích nổ dấu là trừ kháng phép mục tiêu, cả đội ăn theo. Góp vào mốc đồ phép đầu tiên, sau lên Escalating Exposure.
+- **Titanic Magazine** (Cốt lõi giữa trận (10–22′)): Ricochet và Spiritual Overflow cho tốc bắn, món này cho đủ đạn để tích đầy Dấu Ấn Thần Đèn trong một băng.
+- **Dispel Magic** (Cốt lõi giữa trận (10–22′)): Món rất mạnh khi đối thủ nhiều hiệu ứng bất lợi, giải ngay gần như mọi thứ. Gặp Infernus là mua.
+- **Toxic Bullets** (Cốt lõi giữa trận (10–22′)): Thả Bọ Hung Lửa, bắn tích dấu và chảy máu cùng lúc: đối thủ mất máu đều, hồi kém, bạn thì hồi nhờ Mystic Regeneration.
+- **Weakening Headshot** (Cốt lõi giữa trận (10–22′)): Bắn đầu là trừ kháng đạn, chủ yếu để lên Crippling Headshot. Thắng nhiều hơn món cùng giá 5,1%.
+- **Superior Cooldown** (Sức mạnh cuối trận (20′+)): Nhiều Bọ Hung Lửa hơn, nhiều Lốc Cát hơn, kích nổ dấu nhanh hơn. Rất hợp Mirage.
+- **Diviner's Kevlar** (Sức mạnh cuối trận (20′+)): Nếu hay dùng Lữ Khách bay thẳng vào giao tranh thì mua: có lá chắn và AP còn nguyên lúc đáp xuống. Thắng nhiều hơn món cùng giá 6,2%.
+- **Inhibitor** (Sức mạnh cuối trận (20′+)): Gặp Victor, Mo & Krill, Abrams hay tướng trâu hồi máu thì mua, có thể sớm hơn. Đi cùng Healbane và Bọ Hung Lửa là đối thủ gần như không đánh lại. Thắng nhiều hơn món cùng giá 2,7%.
+- **Silencer** (Sức mạnh cuối trận (20′+)): Mirage bắn một mục tiêu suốt trận nên tích câm lặng dễ. Gặp tướng phép như Lady Geist, Pocket thì mua thay hoặc cùng Inhibitor. Thắng nhiều hơn món cùng giá 4,4%.
+- **Crippling Headshot** (Sức mạnh cuối trận (20′+)): Bắn đầu tốt và đội chưa ai có thì mua: trừ kháng cả hai loại và cắt hồi máu. Thắng nhiều hơn món cùng giá 4,3%.
+- **Echo Shard** (Món mạnh thay thế): Phù phép vào Lốc Cát để lao thêm lần nữa: thêm cơ động, thêm sát thương, thêm né. Mua khi hay không thoát được. Thắng nhiều hơn món cùng giá 2,7%.
+- **Spiritual Overflow** (Món mạnh thay thế): Chỉ cần bắn trúng tướng là có tốc bắn, AP và hút máu phép. Sát thương tăng gần như miễn phí. Thắng nhiều hơn món cùng giá 2,9%.
+- **Glass Cannon** (Món mạnh thay thế): Sát thương súng lớn nếu đang có mạng và đối thủ ít kháng đạn. Chết nhiều thì mất cộng dồn, mua khi thiếu sát thương. Thắng nhiều hơn món cùng giá 2,5%.
+- **Siphon Bullets** (Món mạnh thay thế): Thêm sát thương súng và hút máu tối đa trong giao tranh dài. Đi cùng Ricochet thì dính lên cả đám. Thắng nhiều hơn món cùng giá 3,6%.
+- **Spirit Burn** (Chống hồi máu): Kích nổ Dấu Ấn Thần Đèn khi đầy dấu là đủ đốt đối thủ, cắt hồi máu luôn. Mua khi trận đang thuận. Thắng nhiều hơn món cùng giá 2,3%.
+- **Indomitable** (Kháng phép): Bị choáng giữa lúc lao Lốc Cát lần hai là chết. Món này giải lần đó, cho lá chắn và giảm hồi chiêu, đỡ được ult của Mo & Krill hay Holliday.
+- **Counterspell** (Kháng phép): Gạt các chiêu dễ đoán như của Lash, Abrams, Billy, Apollo hay Knockdown. Ai canh gạt tốt thì rất đáng.
+- **Spirit Resilience** (Kháng phép): Đối thủ nhiều sát thương phép thì mua giữa game, sau đó có thể thêm Spellbreaker.
+- **Bullet Resilience** (Kháng đạn): Gặp súng dồn mạnh như Venator, Geist, Silver, Holliday thì mua. Thắng ít hơn món cùng giá 2,0% nhưng lối này gần như phải có.
+- **Battle Vest** (Kháng đạn): Kháng đạn đầu game khi đối thủ nhiều súng. Thắng ít hơn món cùng giá 2,0% nhưng lối này gần như phải có.
+- **Divine Barrier** (Giải khống chế): Khi ult của Pocket hay một hiệu ứng nặng đang lật trận thì mua. Thay Dispel Magic được.
+- **Reactive Barrier** (Giải khống chế): Bị Haze ném dao, Abrams húc, nhiều móc và choáng thì mua. Sau lên Indomitable.
+- **Debuff Reducer** (Giải khống chế): Chủ yếu để đỡ Shiv và Infernus, giảm thời gian mọi hiệu ứng bất lợi.
 
 </details>
 
@@ -1822,37 +1822,37 @@ Kỹ năng: `3 3 1 2 3 4 3 4 4 2 2 2 1 1 1` · nâng tối đa 3. Dấu Ấn Th�
 
 <details><summary>Chú thích từng món</summary>
 
-- **Mystic Regeneration** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. 100% người chơi lối này mua.
-- **Rusted Barrel** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Lưu ý: thắng −1.9% so với món cùng giá — giữ vì gần như bắt buộc với lối này.
-- **Opening Rounds** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu.
-- **Extra Stamina** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn.
-- **Grit** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn.
-- **Monster Rounds** (Đi rừng & lên tiền): Farm: +25% sát thương lên lính và quái rừng — dọn rừng nhanh hơn. Món tạm: bán khi hết ô (thường quanh ~30′). 85% người chơi lối này mua.
-- **Suppressor** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. 100% người chơi lối này mua.
-- **Healbane** (Cốt lõi giữa trận (10–22′)): Khắc chế hồi máu: giảm 35% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. 100% người chơi lối này mua.
-- **Extended Magazine** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Mảnh của Titanic Magazine: giữ lại, nâng lên Titanic Magazine khoảng ~16′ (nâng cấp không tốn thêm ô). Thắng +1.5% so với món cùng giá mua cùng lúc.
-- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Phù phép vào kỹ năng 3 (Dấu Ấn Thần Đèn). 100% người chơi lối này mua.
-- **Titanic Magazine** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Nâng từ Extended Magazine mua trước đó. 100% người chơi lối này mua.
-- **Dispel Magic** (Cốt lõi giữa trận (10–22′)): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. 100% người chơi lối này mua.
-- **Toxic Bullets** (Cốt lõi giữa trận (10–22′)): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. 100% người chơi lối này mua.
-- **Spirit Lifesteal** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Mảnh của Spiritual Overflow: giữ lại, nâng lên Spiritual Overflow khoảng ~36′ (nâng cấp không tốn thêm ô). Thắng +1.8% so với món cùng giá mua cùng lúc.
-- **Diviner's Kevlar** (Sức mạnh cuối trận (20′+)): Cuối trận: giúp sống sót và giữ giao tranh lâu. Món đặc trưng của lối Tank — các lối khác hầu như không mua. Thắng +6.2% so với món cùng giá mua cùng lúc. 100% người chơi lối này mua.
-- **Inhibitor** (Sức mạnh cuối trận (20′+)): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +2.7% so với món cùng giá mua cùng lúc. 100% người chơi lối này mua.
-- **Spiritual Overflow** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Nâng từ Spirit Lifesteal mua trước đó. Thắng +2.9% so với món cùng giá mua cùng lúc. 100% người chơi lối này mua.
-- **Silencer** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Thắng +4.4% so với món cùng giá mua cùng lúc. 100% người chơi lối này mua.
-- **Siphon Bullets** (Sức mạnh cuối trận (20′+)): Cuối trận: giúp sống sót và giữ giao tranh lâu. Thắng +3.6% so với món cùng giá mua cùng lúc. 100% người chơi lối này mua.
-- **Witchmail** (Món mạnh thay thế): Chống sát thương kỹ năng (+22% kháng phép) — mua khi địch nhiều tướng phép. Thắng +2.8% so với món cùng giá mua cùng lúc.
-- **Crippling Headshot** (Món mạnh thay thế): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +4.3% so với món cùng giá mua cùng lúc.
-- **Spirit Burn** (Chống hồi máu): Khắc chế hồi máu: giảm 70% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +2.3% so với món cùng giá mua cùng lúc.
-- **Indomitable** (Kháng phép): Chống sát thương kỹ năng (+10% kháng phép) — mua khi địch nhiều tướng phép. 100% người chơi lối này mua.
-- **Spirit Resilience** (Kháng phép): Chống sát thương kỹ năng (+30% kháng phép) — mua khi địch nhiều tướng phép. 100% người chơi lối này mua.
-- **Counterspell** (Kháng phép): Chống sát thương kỹ năng — mua khi địch nhiều tướng phép. 100% người chơi lối này mua.
-- **Juggernaut** (Kháng đạn): Chống sát thương súng — mua khi địch có tướng súng mạnh.
-- **Bullet Resilience** (Kháng đạn): Chống sát thương súng (+35% kháng đạn) — mua khi địch có tướng súng mạnh. Lưu ý: thắng −2.0% so với món cùng giá — giữ vì gần như bắt buộc với lối này. 100% người chơi lối này mua.
-- **Battle Vest** (Kháng đạn): Chống sát thương súng (+18% kháng đạn) — mua khi địch có tướng súng mạnh. Lưu ý: thắng −2.0% so với món cùng giá — giữ vì gần như bắt buộc với lối này.
-- **Debuff Reducer** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế. 85% người chơi lối này mua.
-- **Divine Barrier** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói.
-- **Reactive Barrier** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói.
+- **Mystic Regeneration** (Đi đường (0–10′)): Bọ Hung Lửa còn bám trên tướng địch là món này cứ hồi máu cho bạn. Hết ô thì bán, cùng lúc với Monster Rounds.
+- **Rusted Barrel** (Đi đường (0–10′)): Rất mạnh ở lane khi gặp tướng tốc bắn cao như Vyper: giảm tốc bắn và kháng đạn của nó. Lane hai súng khó thì thay Extra Spirit. Thắng ít hơn món cùng giá 1,9% nhưng lối này gần như phải có.
+- **Opening Rounds** (Đi đường (0–10′)): Món súng đầu game rất tốt: thêm sát thương lên ai còn trên nửa máu, kèm chút AP.
+- **Extra Stamina** (Đi đường (0–10′)): Thêm một lượt lướt, trước khi có Lốc Cát bạn gần như không có đường chạy.
+- **Grit** (Đi đường (0–10′)): Lá chắn rẻ để đỡ một đợt dồn, sau nâng lên Reactive Barrier hay đồ lá chắn.
+- **Monster Rounds** (Đi rừng & lên tiền): Dọn lính và quái rừng nhanh đầu game. Hết ô thì bán món này hoặc Mystic Regeneration trước. Thường bán quanh phút 30.
+- **Suppressor** (Cốt lõi giữa trận (10–22′)): Mỗi lần kích nổ Dấu Ấn Thần Đèn là giảm tốc bắn đối thủ, gần như liên tục. Rất khó chịu cho tướng súng, cuối game bán lấy đồ lớn.
+- **Healbane** (Cốt lõi giữa trận (10–22′)): Gặp Viscous, Abrams, Mo & Krill, Kelvin, Rem hay đối thủ có đồ hút máu thì mua sớm. Cuối game có thể bán lấy đồ trâu lớn.
+- **Extended Magazine** (Cốt lõi giữa trận (10–22′)): Thêm đạn và chút sát thương súng, mỗi băng tích được nhiều Dấu Ấn Thần Đèn hơn. Sau lên Titanic Magazine. Thắng nhiều hơn món cùng giá 1,5%.
+- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Phù phép vào Dấu Ấn Thần Đèn để tích dấu nhanh hơn, đầy dấu sớm hơn vài giây. Thực ra chỉ là bước đệm lên Superior Cooldown.
+- **Titanic Magazine** (Cốt lõi giữa trận (10–22′)): Ricochet và Spiritual Overflow cho tốc bắn, món này cho đủ đạn để tích đầy Dấu Ấn Thần Đèn trong một băng.
+- **Dispel Magic** (Cốt lõi giữa trận (10–22′)): Món rất mạnh khi đối thủ nhiều hiệu ứng bất lợi, giải ngay gần như mọi thứ. Gặp Infernus là mua.
+- **Toxic Bullets** (Cốt lõi giữa trận (10–22′)): Thả Bọ Hung Lửa, bắn tích dấu và chảy máu cùng lúc: đối thủ mất máu đều, hồi kém, bạn thì hồi nhờ Mystic Regeneration.
+- **Spirit Lifesteal** (Cốt lõi giữa trận (10–22′)): Hút máu bằng chiêu khi đang thua lane. Sau lên Spiritual Overflow. Thắng nhiều hơn món cùng giá 1,8%.
+- **Diviner's Kevlar** (Sức mạnh cuối trận (20′+)): Nếu hay dùng Lữ Khách bay thẳng vào giao tranh thì mua: có lá chắn và AP còn nguyên lúc đáp xuống. Món riêng của lối Tank, lối khác ít mua. Thắng nhiều hơn món cùng giá 6,2%.
+- **Inhibitor** (Sức mạnh cuối trận (20′+)): Gặp Victor, Mo & Krill, Abrams hay tướng trâu hồi máu thì mua, có thể sớm hơn. Đi cùng Healbane và Bọ Hung Lửa là đối thủ gần như không đánh lại. Thắng nhiều hơn món cùng giá 2,7%.
+- **Spiritual Overflow** (Sức mạnh cuối trận (20′+)): Chỉ cần bắn trúng tướng là có tốc bắn, AP và hút máu phép. Sát thương tăng gần như miễn phí. Thắng nhiều hơn món cùng giá 2,9%.
+- **Silencer** (Sức mạnh cuối trận (20′+)): Mirage bắn một mục tiêu suốt trận nên tích câm lặng dễ. Gặp tướng phép như Lady Geist, Pocket thì mua thay hoặc cùng Inhibitor. Thắng nhiều hơn món cùng giá 4,4%.
+- **Siphon Bullets** (Sức mạnh cuối trận (20′+)): Thêm sát thương súng và hút máu tối đa trong giao tranh dài. Đi cùng Ricochet thì dính lên cả đám. Thắng nhiều hơn món cùng giá 3,6%.
+- **Witchmail** (Món mạnh thay thế): Ăn phép là có thêm Lốc Cát và Bọ Hung Lửa sớm hơn. Mua khi đối thủ đánh phép đều. Thắng nhiều hơn món cùng giá 2,8%.
+- **Crippling Headshot** (Món mạnh thay thế): Bắn đầu tốt và đội chưa ai có thì mua: trừ kháng cả hai loại và cắt hồi máu. Thắng nhiều hơn món cùng giá 4,3%.
+- **Spirit Burn** (Chống hồi máu): Kích nổ Dấu Ấn Thần Đèn khi đầy dấu là đủ đốt đối thủ, cắt hồi máu luôn. Mua khi trận đang thuận. Thắng nhiều hơn món cùng giá 2,3%.
+- **Indomitable** (Kháng phép): Bị choáng giữa lúc lao Lốc Cát lần hai là chết. Món này giải lần đó, cho lá chắn và giảm hồi chiêu, đỡ được ult của Mo & Krill hay Holliday.
+- **Spirit Resilience** (Kháng phép): Đối thủ nhiều sát thương phép thì mua giữa game, sau đó có thể thêm Spellbreaker.
+- **Counterspell** (Kháng phép): Gạt các chiêu dễ đoán như của Lash, Abrams, Billy, Apollo hay Knockdown. Ai canh gạt tốt thì rất đáng.
+- **Juggernaut** (Kháng đạn): Gặp Haze, Infernus, Vindicta, Vyper, Wraith bắn nhanh thì mua: giảm tốc bắn của chúng và rũ làm chậm.
+- **Bullet Resilience** (Kháng đạn): Gặp súng dồn mạnh như Venator, Geist, Silver, Holliday thì mua. Thắng ít hơn món cùng giá 2,0% nhưng lối này gần như phải có.
+- **Battle Vest** (Kháng đạn): Kháng đạn đầu game khi đối thủ nhiều súng. Thắng ít hơn món cùng giá 2,0% nhưng lối này gần như phải có.
+- **Debuff Reducer** (Giải khống chế): Chủ yếu để đỡ Shiv và Infernus, giảm thời gian mọi hiệu ứng bất lợi.
+- **Divine Barrier** (Giải khống chế): Khi ult của Pocket hay một hiệu ứng nặng đang lật trận thì mua. Thay Dispel Magic được.
+- **Reactive Barrier** (Giải khống chế): Bị Haze ném dao, Abrams húc, nhiều móc và choáng thì mua. Sau lên Indomitable.
 
 </details>
 
@@ -1879,36 +1879,36 @@ Kỹ năng: `1 1 3 2 1 3 4 3 2 2 4 3 1 2 4` · nâng tối đa 3. Dấu Ấn Th�
 
 <details><summary>Chú thích từng món</summary>
 
-- **Mystic Regeneration** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. 96% người chơi lối này mua.
-- **Opening Rounds** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. 67% người chơi lối này mua.
-- **Monster Rounds** (Đi rừng & lên tiền): Farm: +25% sát thương lên lính và quái rừng — dọn rừng nhanh hơn. Món tạm: bán khi hết ô (thường quanh ~30′).
-- **Suppressor** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. 89% người chơi lối này mua.
-- **Healbane** (Cốt lõi giữa trận (10–22′)): Khắc chế hồi máu: giảm 35% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. 91% người chơi lối này mua.
-- **Extended Magazine** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Mảnh của Titanic Magazine: giữ lại, nâng lên Titanic Magazine khoảng ~16′ (nâng cấp không tốn thêm ô). Thắng +1.5% so với món cùng giá mua cùng lúc.
-- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Phù phép vào kỹ năng 3 (Dấu Ấn Thần Đèn). Mảnh của Superior Cooldown: giữ lại, nâng lên Superior Cooldown khoảng ~25′ (nâng cấp không tốn thêm ô).
-- **Mystic Vulnerability** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. 98% người chơi lối này mua.
-- **Titanic Magazine** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Nâng từ Extended Magazine mua trước đó. 97% người chơi lối này mua.
-- **Dispel Magic** (Cốt lõi giữa trận (10–22′)): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. 92% người chơi lối này mua.
-- **Toxic Bullets** (Cốt lõi giữa trận (10–22′)): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. 96% người chơi lối này mua.
-- **Spirit Lifesteal** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Mảnh của Spiritual Overflow: giữ lại, nâng lên Spiritual Overflow khoảng ~36′ (nâng cấp không tốn thêm ô). Thắng +1.8% so với món cùng giá mua cùng lúc.
-- **Superior Cooldown** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Nâng từ Compress Cooldown mua trước đó. 98% người chơi lối này mua.
-- **Diviner's Kevlar** (Sức mạnh cuối trận (20′+)): Cuối trận: giúp sống sót và giữ giao tranh lâu. Thắng +6.2% so với món cùng giá mua cùng lúc.
-- **Spiritual Overflow** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Nâng từ Spirit Lifesteal mua trước đó. Thắng +2.9% so với món cùng giá mua cùng lúc. 74% người chơi lối này mua.
-- **Silencer** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Thắng +4.4% so với món cùng giá mua cùng lúc. 90% người chơi lối này mua.
-- **Siphon Bullets** (Sức mạnh cuối trận (20′+)): Cuối trận: giúp sống sót và giữ giao tranh lâu. Thắng +3.6% so với món cùng giá mua cùng lúc. 73% người chơi lối này mua.
-- **Echo Shard** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Phù phép vào kỹ năng 2 (Lốc Cát). Thắng +2.7% so với món cùng giá mua cùng lúc.
-- **Inhibitor** (Món mạnh thay thế): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +2.7% so với món cùng giá mua cùng lúc.
-- **Spirit Burn** (Món mạnh thay thế): Khắc chế hồi máu: giảm 70% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +2.3% so với món cùng giá mua cùng lúc.
-- **Glass Cannon** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +2.5% so với món cùng giá mua cùng lúc.
-- **Crippling Headshot** (Chống hồi máu): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +4.3% so với món cùng giá mua cùng lúc.
-- **Spirit Resilience** (Kháng phép): Chống sát thương kỹ năng (+30% kháng phép) — mua khi địch nhiều tướng phép. 96% người chơi lối này mua.
-- **Indomitable** (Kháng phép): Chống sát thương kỹ năng (+10% kháng phép) — mua khi địch nhiều tướng phép.
-- **Spellbreaker** (Kháng phép): Chống sát thương kỹ năng (+18% kháng phép) — mua khi địch nhiều tướng phép.
-- **Juggernaut** (Kháng đạn): Chống sát thương súng — mua khi địch có tướng súng mạnh.
-- **Bullet Resilience** (Kháng đạn): Chống sát thương súng (+35% kháng đạn) — mua khi địch có tướng súng mạnh. Lưu ý: thắng −2.0% so với món cùng giá — giữ vì gần như bắt buộc với lối này.
-- **Battle Vest** (Kháng đạn): Chống sát thương súng (+18% kháng đạn) — mua khi địch có tướng súng mạnh. Lưu ý: thắng −2.0% so với món cùng giá — giữ vì gần như bắt buộc với lối này.
-- **Debuff Reducer** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế.
-- **Reactive Barrier** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói.
+- **Mystic Regeneration** (Đi đường (0–10′)): Bọ Hung Lửa còn bám trên tướng địch là món này cứ hồi máu cho bạn. Hết ô thì bán, cùng lúc với Monster Rounds.
+- **Opening Rounds** (Đi đường (0–10′)): Món súng đầu game rất tốt: thêm sát thương lên ai còn trên nửa máu, kèm chút AP.
+- **Monster Rounds** (Đi rừng & lên tiền): Dọn lính và quái rừng nhanh đầu game. Hết ô thì bán món này hoặc Mystic Regeneration trước. Thường bán quanh phút 30.
+- **Suppressor** (Cốt lõi giữa trận (10–22′)): Mỗi lần kích nổ Dấu Ấn Thần Đèn là giảm tốc bắn đối thủ, gần như liên tục. Rất khó chịu cho tướng súng, cuối game bán lấy đồ lớn.
+- **Healbane** (Cốt lõi giữa trận (10–22′)): Gặp Viscous, Abrams, Mo & Krill, Kelvin, Rem hay đối thủ có đồ hút máu thì mua sớm. Cuối game có thể bán lấy đồ trâu lớn.
+- **Extended Magazine** (Cốt lõi giữa trận (10–22′)): Thêm đạn và chút sát thương súng, mỗi băng tích được nhiều Dấu Ấn Thần Đèn hơn. Sau lên Titanic Magazine. Thắng nhiều hơn món cùng giá 1,5%.
+- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Phù phép vào Dấu Ấn Thần Đèn để tích dấu nhanh hơn, đầy dấu sớm hơn vài giây. Thực ra chỉ là bước đệm lên Superior Cooldown.
+- **Mystic Vulnerability** (Cốt lõi giữa trận (10–22′)): Kích nổ dấu là trừ kháng phép mục tiêu, cả đội ăn theo. Góp vào mốc đồ phép đầu tiên, sau lên Escalating Exposure.
+- **Titanic Magazine** (Cốt lõi giữa trận (10–22′)): Ricochet và Spiritual Overflow cho tốc bắn, món này cho đủ đạn để tích đầy Dấu Ấn Thần Đèn trong một băng.
+- **Dispel Magic** (Cốt lõi giữa trận (10–22′)): Món rất mạnh khi đối thủ nhiều hiệu ứng bất lợi, giải ngay gần như mọi thứ. Gặp Infernus là mua.
+- **Toxic Bullets** (Cốt lõi giữa trận (10–22′)): Thả Bọ Hung Lửa, bắn tích dấu và chảy máu cùng lúc: đối thủ mất máu đều, hồi kém, bạn thì hồi nhờ Mystic Regeneration.
+- **Spirit Lifesteal** (Cốt lõi giữa trận (10–22′)): Hút máu bằng chiêu khi đang thua lane. Sau lên Spiritual Overflow. Thắng nhiều hơn món cùng giá 1,8%.
+- **Superior Cooldown** (Sức mạnh cuối trận (20′+)): Nhiều Bọ Hung Lửa hơn, nhiều Lốc Cát hơn, kích nổ dấu nhanh hơn. Rất hợp Mirage.
+- **Diviner's Kevlar** (Sức mạnh cuối trận (20′+)): Nếu hay dùng Lữ Khách bay thẳng vào giao tranh thì mua: có lá chắn và AP còn nguyên lúc đáp xuống. Thắng nhiều hơn món cùng giá 6,2%.
+- **Spiritual Overflow** (Sức mạnh cuối trận (20′+)): Chỉ cần bắn trúng tướng là có tốc bắn, AP và hút máu phép. Sát thương tăng gần như miễn phí. Thắng nhiều hơn món cùng giá 2,9%.
+- **Silencer** (Sức mạnh cuối trận (20′+)): Mirage bắn một mục tiêu suốt trận nên tích câm lặng dễ. Gặp tướng phép như Lady Geist, Pocket thì mua thay hoặc cùng Inhibitor. Thắng nhiều hơn món cùng giá 4,4%.
+- **Siphon Bullets** (Sức mạnh cuối trận (20′+)): Thêm sát thương súng và hút máu tối đa trong giao tranh dài. Đi cùng Ricochet thì dính lên cả đám. Thắng nhiều hơn món cùng giá 3,6%.
+- **Echo Shard** (Món mạnh thay thế): Phù phép vào Lốc Cát để lao thêm lần nữa: thêm cơ động, thêm sát thương, thêm né. Mua khi hay không thoát được. Thắng nhiều hơn món cùng giá 2,7%.
+- **Inhibitor** (Món mạnh thay thế): Gặp Victor, Mo & Krill, Abrams hay tướng trâu hồi máu thì mua, có thể sớm hơn. Đi cùng Healbane và Bọ Hung Lửa là đối thủ gần như không đánh lại. Thắng nhiều hơn món cùng giá 2,7%.
+- **Spirit Burn** (Món mạnh thay thế): Kích nổ Dấu Ấn Thần Đèn khi đầy dấu là đủ đốt đối thủ, cắt hồi máu luôn. Mua khi trận đang thuận. Thắng nhiều hơn món cùng giá 2,3%.
+- **Glass Cannon** (Món mạnh thay thế): Sát thương súng lớn nếu đang có mạng và đối thủ ít kháng đạn. Chết nhiều thì mất cộng dồn, mua khi thiếu sát thương. Thắng nhiều hơn món cùng giá 2,5%.
+- **Crippling Headshot** (Chống hồi máu): Bắn đầu tốt và đội chưa ai có thì mua: trừ kháng cả hai loại và cắt hồi máu. Thắng nhiều hơn món cùng giá 4,3%.
+- **Spirit Resilience** (Kháng phép): Đối thủ nhiều sát thương phép thì mua giữa game, sau đó có thể thêm Spellbreaker.
+- **Indomitable** (Kháng phép): Bị choáng giữa lúc lao Lốc Cát lần hai là chết. Món này giải lần đó, cho lá chắn và giảm hồi chiêu, đỡ được ult của Mo & Krill hay Holliday.
+- **Spellbreaker** (Kháng phép): Cuối game nếu đối thủ dồn phép nhiều thì mua, đòn phép lớn đầu tiên bị giảm.
+- **Juggernaut** (Kháng đạn): Gặp Haze, Infernus, Vindicta, Vyper, Wraith bắn nhanh thì mua: giảm tốc bắn của chúng và rũ làm chậm.
+- **Bullet Resilience** (Kháng đạn): Gặp súng dồn mạnh như Venator, Geist, Silver, Holliday thì mua. Thắng ít hơn món cùng giá 2,0% nhưng lối này gần như phải có.
+- **Battle Vest** (Kháng đạn): Kháng đạn đầu game khi đối thủ nhiều súng. Thắng ít hơn món cùng giá 2,0% nhưng lối này gần như phải có.
+- **Debuff Reducer** (Giải khống chế): Chủ yếu để đỡ Shiv và Infernus, giảm thời gian mọi hiệu ứng bất lợi.
+- **Reactive Barrier** (Giải khống chế): Bị Haze ném dao, Abrams húc, nhiều móc và choáng thì mua. Sau lên Indomitable.
 
 </details>
 
@@ -2043,7 +2043,7 @@ Kỹ năng: `1 3 3 1 2 1 4 3 3 4 2 1 2 2 4` · nâng tối đa 3. Mũi Tiêm H�
 |---|---|---|
 | Đi đường (0–10′) | Extra Regen (~3′, ⚠ Δ −1.6, bán sau) · Extended Magazine (~5′) · Extra Stamina (~8′) · Extra Spirit (~11′) · Extra Charge (~12′) · Grit (~15′, Δ +1.5) | Mua lần lượt từ trái sang phải. Extra Regen, Extra Stamina, Grit để trụ lane. Extended Magazine, Extra Spirit, Extra Charge để đánh lính và cấu máu. Món có giỏ đỏ là đồ tạm, hết ô thì bán. Món khác giữ lại để ghép đồ lớn. |
 | Đi rừng & lên tiền | Monster Rounds (~4′, bán sau) | Đẩy lane xong hoặc lúc đổi lane thì vào rừng farm. Món này đánh quái rừng và lính nhanh hơn, lên tiền sớm. |
-| Cốt lõi giữa trận (10–22′) | Titanic Magazine (~9′) · Arcane Surge (~12′) · Quicksilver Reload (~14′, phù phép 1) · Improved Spirit (~18′) · Toxic Bullets (~19′) · Duration Extender (~20′, phù phép 4, Δ +2.0) · Spirit Lifesteal (~24′, Δ +2.9) | Mấy món làm nên sức mạnh của lối AP, cố có đủ trước phút 22. Lên đồ: Extended Magazine (~5′) → Titanic Magazine (~9′), Extra Stamina (~8′) → Arcane Surge (~12′), Extra Spirit (~11′) → Improved Spirit (~18′). |
+| Cốt lõi giữa trận (10–22′) | Titanic Magazine (~9′) · Arcane Surge (~12′) · Quicksilver Reload (~14′, phù phép 1) · Improved Spirit (~18′) · Toxic Bullets (~19′) · Duration Extender (~20′, phù phép 2, Δ +2.0) · Spirit Lifesteal (~24′, Δ +2.9) | Mấy món làm nên sức mạnh của lối AP, cố có đủ trước phút 22. Lên đồ: Extended Magazine (~5′) → Titanic Magazine (~9′), Extra Stamina (~8′) → Arcane Surge (~12′), Extra Spirit (~11′) → Improved Spirit (~18′). |
 | Sức mạnh cuối trận (20′+) | Superior Duration (~25′, Δ +2.4) · Cheat Death (~32′, Δ +2.8) · Spiritual Overflow (~35′, Δ +2.6) · Scourge (~36′, Δ +4.2) · Silencer (~39′, Δ +3.1) | Đồ lớn khi trận kéo dài, đủ tiền thì mua từ trái sang. Lên đồ: Duration Extender (~20′) → Superior Duration (~25′), Spirit Lifesteal (~24′) → Spiritual Overflow (~35′). Hết ô thì bán theo thứ tự: Monster Rounds, Extra Regen. |
 | Món mạnh thay thế | Blood Tribute (~25′, Δ +2.7) · Spirit Burn (~31′, Δ +5.6) · Ethereal Shift (~34′, Δ +3.6) · Diviner's Kevlar (~38′, Δ +4.8) | Cùng giá nhưng thắng nhiều hơn. Đủ đồ chính rồi thì có thể đổi vào thay một món cuối trận. |
 | Chống hồi máu | Inhibitor (~37′) · Healbane (~16′) | Đối thủ hồi máu nhiều (tướng tự hồi, đồ hút máu, có người hồi cho cả đội) thì mua. Trúng đòn là nó hồi ít hẳn, dễ hạ hơn. |
@@ -2053,39 +2053,39 @@ Kỹ năng: `1 3 3 1 2 1 4 3 3 4 2 1 2 2 4` · nâng tối đa 3. Mũi Tiêm H�
 
 <details><summary>Chú thích từng món</summary>
 
-- **Extra Regen** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. Món tạm: bán khi hết ô (thường quanh ~29′). Lưu ý: thắng −1.6% so với món cùng giá — giữ vì gần như bắt buộc với lối này. 70% người chơi lối này mua.
-- **Extended Magazine** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. Mảnh của Titanic Magazine: giữ lại, nâng lên Titanic Magazine khoảng ~9′ (nâng cấp không tốn thêm ô). 90% người chơi lối này mua.
-- **Extra Stamina** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. Mảnh của Arcane Surge: giữ lại, nâng lên Arcane Surge khoảng ~12′ (nâng cấp không tốn thêm ô).
-- **Extra Spirit** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Mảnh của Improved Spirit: giữ lại, nâng lên Improved Spirit khoảng ~18′ (nâng cấp không tốn thêm ô). 63% người chơi lối này mua.
-- **Extra Charge** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. 64% người chơi lối này mua.
-- **Grit** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. Thắng +1.5% so với món cùng giá mua cùng lúc.
-- **Monster Rounds** (Đi rừng & lên tiền): Farm: +25% sát thương lên lính và quái rừng — dọn rừng nhanh hơn. Món tạm: bán khi hết ô (thường quanh ~28′).
-- **Titanic Magazine** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Nâng từ Extended Magazine mua trước đó. 99% người chơi lối này mua.
-- **Arcane Surge** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Nâng từ Extra Stamina mua trước đó. 76% người chơi lối này mua.
-- **Quicksilver Reload** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Phù phép vào kỹ năng 1 (Phác Đồ Rút Máu). 76% người chơi lối này mua.
-- **Improved Spirit** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Món đặc trưng của lối AP — các lối khác hầu như không mua. Nâng từ Extra Spirit mua trước đó. 67% người chơi lối này mua.
-- **Toxic Bullets** (Cốt lõi giữa trận (10–22′)): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. 76% người chơi lối này mua.
-- **Duration Extender** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Phù phép vào kỹ năng 4 (Nỗi Kinh Hoàng Rình Rập). Mảnh của Superior Duration: giữ lại, nâng lên Superior Duration khoảng ~25′ (nâng cấp không tốn thêm ô). Thắng +2.0% so với món cùng giá mua cùng lúc. 79% người chơi lối này mua.
-- **Spirit Lifesteal** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Mảnh của Spiritual Overflow: giữ lại, nâng lên Spiritual Overflow khoảng ~35′ (nâng cấp không tốn thêm ô). Thắng +2.9% so với món cùng giá mua cùng lúc.
-- **Superior Duration** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Nâng từ Duration Extender mua trước đó. Thắng +2.4% so với món cùng giá mua cùng lúc. 93% người chơi lối này mua.
-- **Cheat Death** (Sức mạnh cuối trận (20′+)): Cuối trận: giúp sống sót và giữ giao tranh lâu. Thắng +2.8% so với món cùng giá mua cùng lúc. 78% người chơi lối này mua.
-- **Spiritual Overflow** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Nâng từ Spirit Lifesteal mua trước đó. Thắng +2.6% so với món cùng giá mua cùng lúc. 70% người chơi lối này mua.
-- **Scourge** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Thắng +4.2% so với món cùng giá mua cùng lúc.
-- **Silencer** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Món đặc trưng của lối AP — các lối khác hầu như không mua. Thắng +3.1% so với món cùng giá mua cùng lúc. 62% người chơi lối này mua.
-- **Blood Tribute** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +2.7% so với món cùng giá mua cùng lúc.
-- **Spirit Burn** (Món mạnh thay thế): Khắc chế hồi máu: giảm 70% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +5.6% so với món cùng giá mua cùng lúc.
-- **Ethereal Shift** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Thắng +3.6% so với món cùng giá mua cùng lúc.
-- **Diviner's Kevlar** (Món mạnh thay thế): Thay thế: món trâu / tiện ích mạnh khác. Thắng +4.8% so với món cùng giá mua cùng lúc.
-- **Inhibitor** (Chống hồi máu): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu.
-- **Healbane** (Chống hồi máu): Khắc chế hồi máu: giảm 35% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu.
-- **Indomitable** (Kháng phép): Chống sát thương kỹ năng (+10% kháng phép) — mua khi địch nhiều tướng phép.
-- **Spirit Shielding** (Kháng phép): Chống sát thương kỹ năng (+15% kháng phép) — mua khi địch nhiều tướng phép. 63% người chơi lối này mua.
-- **Spellbreaker** (Kháng phép): Chống sát thương kỹ năng (+18% kháng phép) — mua khi địch nhiều tướng phép. Lưu ý: thắng −1.6% so với món cùng giá — giữ vì gần như bắt buộc với lối này.
-- **Juggernaut** (Kháng đạn): Chống sát thương súng — mua khi địch có tướng súng mạnh.
-- **Weapon Shielding** (Kháng đạn): Chống sát thương súng (+18% kháng đạn) — mua khi địch có tướng súng mạnh. Lưu ý: thắng −2.0% so với món cùng giá — giữ vì gần như bắt buộc với lối này.
-- **Reactive Barrier** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói.
-- **Debuff Reducer** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế. Thắng +3.5% so với món cùng giá mua cùng lúc.
-- **Unstoppable** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế. 65% người chơi lối này mua.
+- **Extra Regen** (Đi đường (0–10′)): Lane của Nurse kéo dài, chút hồi máu để khỏi phải về nhà. Không bị cấu nhiều thì bỏ, cần ô thì bán đầu tiên. Thường bán quanh phút 29. Thắng ít hơn món cùng giá 1,6% nhưng lối này gần như phải có.
+- **Extended Magazine** (Đi đường (0–10′)): Mũi Tiêm Hồi Phục nạp nguyên một băng, băng to hơn là mỗi lượt dùng ra nhiều mũi hồi hơn. Rẻ, lên Titanic Magazine sau.
+- **Extra Stamina** (Đi đường (0–10′)): Nurse không có chiêu chạy, thêm một lần lướt là toàn bộ kế hoạch khi bị lao vào. Mảnh để lên Arcane Surge hoặc Stamina Mastery.
+- **Extra Spirit** (Đi đường (0–10′)): Đỉa, kim hồi máu và Nỗi Kinh Hoàng Rình Rập đều ăn AP. Mua rẻ cho đủ mốc, sau ghép lên Improved Spirit.
+- **Extra Charge** (Đi đường (0–10′)): Thêm một lượt Mũi Tiêm Hồi Phục, tức thêm nguyên một băng kim trước khi phải đánh để hồi lượt. Muốn hồi máu nhiều thì lấy.
+- **Grit** (Đi đường (0–10′)): Bật lá chắn khi bị lao vào dồn trước. Lane gặp tướng burst thì mua, sau nâng lên lá chắn chuyên dụng. Thắng nhiều hơn món cùng giá 1,5%.
+- **Monster Rounds** (Đi rừng & lên tiền): Dọn lính nhanh và farm quái trên đường đi. Lên sớm rồi bán khi cần ô. Thường bán quanh phút 28.
+- **Titanic Magazine** (Cốt lõi giữa trận (10–22′)): Gấp đôi băng đạn là gấp đôi số kim hồi máu mỗi lượt, bắn lâu hơn mới phải nạp. Không cần kích gì, lại làm Quicksilver Reload ngon hơn.
+- **Arcane Surge** (Cốt lõi giữa trận (10–22′)): Lướt nhảy rồi ném Phác Đồ Rút Máu hoặc Hơi Thuốc Quỷ Ám để chiêu đó xa hơn, lâu hơn, mạnh hơn. Cuối trận dùng cho chiêu cuối để mở túi từ xa.
+- **Quicksilver Reload** (Cốt lõi giữa trận (10–22′)): Phù phép vào Phác Đồ Rút Máu: bắn gần hết băng kim cho đồng đội rồi ném đỉa là nạp đầy lại. Đầu trận đỉa đánh đau hơn mọi món cùng giá.
+- **Improved Spirit** (Cốt lõi giữa trận (10–22′)): Thêm AP để đỉa đánh đau và kim hồi to hơn. Giữ lại để lên Boundless Spirit. Món riêng của lối AP, lối khác ít mua.
+- **Toxic Bullets** (Cốt lõi giữa trận (10–22′)): Món chống hồi máu tốt nhất cho Nurse, sát thương lại cao. Đánh chủ yếu vào 1-2 đứa nên cắt hồi từ đạn là đủ, khỏi cần Healbane.
+- **Duration Extender** (Cốt lõi giữa trận (10–22′)): Phù phép vào Hơi Thuốc Quỷ Ám để carry được hưng phấn lâu hơn. Tiêm kim cho nó trước khi cơn kiệt sức tới. Sau này lên Superior Duration. Thắng nhiều hơn món cùng giá 2,0%.
+- **Spirit Lifesteal** (Cốt lõi giữa trận (10–22′)): Hút máu từ phép, đứng niệm chiêu cuối đỡ chết hơn. Rẻ và gọn ô, sau lên Spiritual Overflow. Thắng nhiều hơn món cùng giá 2,9%.
+- **Superior Duration** (Sức mạnh cuối trận (20′+)): Hưng phấn lâu hơn, đỉa bám lâu hơn, chiêu cuối cũng kéo dài. Mốc tăng sức mạnh lớn cho Nurse. Thắng nhiều hơn món cùng giá 2,4%.
+- **Cheat Death** (Sức mạnh cuối trận (20′+)): Chỉ mua khi cứ bị cả đội lao vào hoặc hay chết lúc đang niệm chiêu cuối. Nhớ dùng Hơi Thuốc Quỷ Ám lên chính mình. Thắng nhiều hơn món cùng giá 2,8%.
+- **Spiritual Overflow** (Sức mạnh cuối trận (20′+)): Bắn trúng tướng để tích tốc bắn, AP và hút máu phép, đỉa cũng đau theo. Chỉ hợp khi bắn địch nhiều hơn bắn kim cho đồng đội. Thắng nhiều hơn món cùng giá 2,6%.
+- **Scourge** (Sức mạnh cuối trận (20′+)): Bật lên tank hoặc carry để họ có kháng phép và hào quang đốt máu. Dùng Mũi Tiêm Hồi Phục kéo dài thêm hiệu ứng. Thắng nhiều hơn món cùng giá 4,2%.
+- **Silencer** (Sức mạnh cuối trận (20′+)): Đạn tích dần câm lặng, khóa chiêu của đứa đang lao vào. Nurse bắn nhiều kim nên mua khi gặp tướng dựa vào chiêu. Món riêng của lối AP, lối khác ít mua. Thắng nhiều hơn món cùng giá 3,1%.
+- **Blood Tribute** (Món mạnh thay thế): Đổi máu lấy sức mạnh, chỉ ổn khi Nurse có nhiều đỉa và hồi máu dày. Chưa nhặt được bao nhiêu đỉa thì đi Toxic Bullets. Thắng nhiều hơn món cùng giá 2,7%.
+- **Spirit Burn** (Món mạnh thay thế): Burst cuối trận và cắt hồi máu cả đám khi mở chiêu cuối. Địch kháng phép cao thì khó kích, có khi phải lên Boundless Spirit trước. Thắng nhiều hơn món cùng giá 5,6%.
+- **Ethereal Shift** (Món mạnh thay thế): Bấm để né cú dồn hoặc chờ chiêu hồi lại khi bị cả đội đè. Món sống sót cho lúc tuyệt vọng. Thắng nhiều hơn món cùng giá 3,6%.
+- **Diviner's Kevlar** (Món mạnh thay thế): Mỗi lần mở chiêu cuối là có lá chắn và thêm AP. Chỉ đáng mua khi chơi xoay quanh Nỗi Kinh Hoàng Rình Rập. Thắng nhiều hơn món cùng giá 4,8%.
+- **Inhibitor** (Chống hồi máu): Giảm sát thương và cắt hồi máu bằng đạn. Trận kéo dài, đã có Ricochet thì đạn nảy ra cả đám, hoặc khi chỉ 1-2 đứa hay lao vào mình.
+- **Healbane** (Chống hồi máu): Chống hồi máu giữa trận rẻ và chắc. Cuối trận cần ô thì bán.
+- **Indomitable** (Kháng phép): Giữ được Nỗi Kinh Hoàng Rình Rập qua cú choáng đầu tiên. Địch nhiều khống chế thì lên sớm, tùy trận có thể đi cùng Unstoppable.
+- **Spirit Shielding** (Kháng phép): Seven hay Infernus nhắm vào Nurse thay vì carry thì món này đỡ cú dồn đầu. Hết ô thì bán.
+- **Spellbreaker** (Kháng phép): Giảm mạnh cú phép lớn kế tiếp. Gặp đội burst phép nặng thì mua. Thắng ít hơn món cùng giá 1,6% nhưng lối này gần như phải có.
+- **Juggernaut** (Kháng đạn): Chủ yếu là đường nâng cấp từ món giày đầu trận, cuối trận không nên mua thẳng.
+- **Weapon Shielding** (Kháng đạn): Tướng súng lao vào hoặc lane bị bắn nhiều thì lấy, bị dồn là có lá chắn ngay. Đội súng không quá nặng thì Spirit Shielding đáng hơn. Thắng ít hơn món cùng giá 2,0% nhưng lối này gần như phải có.
+- **Reactive Barrier** (Giải khống chế): Lane gặp nhiều khống chế thì có lá chắn mỗi lần dính choáng. Sau lên Indomitable.
+- **Debuff Reducer** (Giải khống chế): Bị choáng trước khi mở túi là thua pha đó, món này rút ngắn choáng và làm chậm để kịp mở. Gặp lane nhiều khống chế hay đốt máu thì lấy. Thắng nhiều hơn món cùng giá 3,5%.
+- **Unstoppable** (Giải khống chế): Bật trước khi mở Nỗi Kinh Hoàng Rình Rập để không bị ngắt. Địch không quá nhiều khống chế thì Indomitable rẻ hơn.
 
 </details>
 
@@ -2113,38 +2113,38 @@ Kỹ năng: `1 1 3 2 1 3 4 1 3 2 3 2 2 4 4` · nâng tối đa 1. Phác Đồ R�
 
 <details><summary>Chú thích từng món</summary>
 
-- **Restorative Shot** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. Món tạm: bán khi hết ô (thường quanh ~31′). 89% người chơi lối này mua.
-- **Extended Magazine** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. Mảnh của Titanic Magazine: giữ lại, nâng lên Titanic Magazine khoảng ~9′ (nâng cấp không tốn thêm ô).
-- **Extra Stamina** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. Mảnh của Kinetic Dash: giữ lại, nâng lên Kinetic Dash khoảng ~10′ (nâng cấp không tốn thêm ô).
-- **Mystic Expansion** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Phù phép vào kỹ năng 1 (Phác Đồ Rút Máu). 99% người chơi lối này mua.
-- **Rapid Rounds** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu.
-- **Titanic Magazine** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Nâng từ Extended Magazine mua trước đó. 100% người chơi lối này mua.
-- **Kinetic Dash** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Nâng từ Extra Stamina mua trước đó. 100% người chơi lối này mua.
-- **Arcane Surge** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Nâng từ Extra Stamina mua trước đó. 99% người chơi lối này mua.
-- **Healing Booster** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. 90% người chơi lối này mua.
-- **Toxic Bullets** (Cốt lõi giữa trận (10–22′)): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. 100% người chơi lối này mua.
-- **Duration Extender** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Phù phép vào kỹ năng 2 (Hơi Thuốc Quỷ Ám). Mảnh của Superior Duration: giữ lại, nâng lên Superior Duration khoảng ~25′ (nâng cấp không tốn thêm ô). Thắng +2.0% so với món cùng giá mua cùng lúc. 99% người chơi lối này mua.
-- **Spirit Lifesteal** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Mảnh của Spiritual Overflow: giữ lại, nâng lên Spiritual Overflow khoảng ~35′ (nâng cấp không tốn thêm ô). Thắng +2.9% so với món cùng giá mua cùng lúc.
-- **Superior Duration** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Nâng từ Duration Extender mua trước đó. Thắng +2.4% so với món cùng giá mua cùng lúc. 100% người chơi lối này mua.
-- **Spirit Burn** (Sức mạnh cuối trận (20′+)): Khắc chế hồi máu: giảm 70% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Món đặc trưng của lối Gun-AP — các lối khác hầu như không mua. Thắng +5.6% so với món cùng giá mua cùng lúc.
-- **Cheat Death** (Sức mạnh cuối trận (20′+)): Cuối trận: giúp sống sót và giữ giao tranh lâu. Thắng +2.8% so với món cùng giá mua cùng lúc. 88% người chơi lối này mua.
-- **Spiritual Overflow** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Món đặc trưng của lối Gun-AP — các lối khác hầu như không mua. Nâng từ Spirit Lifesteal mua trước đó. Thắng +2.6% so với món cùng giá mua cùng lúc. 100% người chơi lối này mua.
-- **Diviner's Kevlar** (Sức mạnh cuối trận (20′+)): Cuối trận: giúp sống sót và giữ giao tranh lâu. Thắng +4.8% so với món cùng giá mua cùng lúc.
-- **Magic Carpet** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Thắng +3.8% so với món cùng giá mua cùng lúc.
-- **Lightning Scroll** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Thắng +2.9% so với món cùng giá mua cùng lúc.
-- **Scourge** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Thắng +4.2% so với món cùng giá mua cùng lúc.
-- **Silencer** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +3.1% so với món cùng giá mua cùng lúc.
-- **Crippling Headshot** (Chống hồi máu): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +3.1% so với món cùng giá mua cùng lúc.
-- **Healbane** (Chống hồi máu): Khắc chế hồi máu: giảm 35% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu.
-- **Inhibitor** (Chống hồi máu): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu.
-- **Indomitable** (Kháng phép): Chống sát thương kỹ năng (+10% kháng phép) — mua khi địch nhiều tướng phép. 97% người chơi lối này mua.
-- **Spirit Shielding** (Kháng phép): Chống sát thương kỹ năng (+15% kháng phép) — mua khi địch nhiều tướng phép.
-- **Spellbreaker** (Kháng phép): Chống sát thương kỹ năng (+18% kháng phép) — mua khi địch nhiều tướng phép. Lưu ý: thắng −1.6% so với món cùng giá — giữ vì gần như bắt buộc với lối này.
-- **Juggernaut** (Kháng đạn): Chống sát thương súng — mua khi địch có tướng súng mạnh.
-- **Weapon Shielding** (Kháng đạn): Chống sát thương súng (+18% kháng đạn) — mua khi địch có tướng súng mạnh. Lưu ý: thắng −2.0% so với món cùng giá — giữ vì gần như bắt buộc với lối này.
-- **Unstoppable** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế. 77% người chơi lối này mua.
-- **Debuff Reducer** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế. Thắng +3.5% so với món cùng giá mua cùng lúc.
-- **Reactive Barrier** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói.
+- **Restorative Shot** (Đi đường (0–10′)): Viên đạn kế tiếp hồi máu cho mình. Mua khi lane khó, về sau còn kích được Healing Tempo lên chính Nurse. Thường bán quanh phút 31.
+- **Extended Magazine** (Đi đường (0–10′)): Mũi Tiêm Hồi Phục nạp nguyên một băng, băng to hơn là mỗi lượt dùng ra nhiều mũi hồi hơn. Rẻ, lên Titanic Magazine sau.
+- **Extra Stamina** (Đi đường (0–10′)): Nurse không có chiêu chạy, thêm một lần lướt là toàn bộ kế hoạch khi bị lao vào. Mảnh để lên Arcane Surge hoặc Stamina Mastery. Sau này lên Kinetic Dash.
+- **Mystic Expansion** (Đi đường (0–10′)): Phù phép vào Phác Đồ Rút Máu: vùng nổ rộng, đỉa bám được nhiều người hơn để farm ở lane. Bán cuối trận nếu không lên Greater Expansion.
+- **Rapid Rounds** (Đi đường (0–10′)): Tốc bắn rẻ, kim bắn ra nhanh hơn cho đồng đội. Mảnh để lên Swift Striker hoặc Burst Fire.
+- **Titanic Magazine** (Cốt lõi giữa trận (10–22′)): Gấp đôi băng đạn là gấp đôi số kim hồi máu mỗi lượt, bắn lâu hơn mới phải nạp. Không cần kích gì, lại làm Quicksilver Reload ngon hơn.
+- **Kinetic Dash** (Cốt lõi giữa trận (10–22′)): Lướt nhảy là có tốc bắn và thêm đạn tới lần nạp sau, băng kim dùng được lâu hơn. Vừa cơ động vừa là món súng đầu tiên hợp lý.
+- **Arcane Surge** (Cốt lõi giữa trận (10–22′)): Lướt nhảy rồi ném Phác Đồ Rút Máu hoặc Hơi Thuốc Quỷ Ám để chiêu đó xa hơn, lâu hơn, mạnh hơn. Cuối trận dùng cho chiêu cuối để mở túi từ xa.
+- **Healing Booster** (Cốt lõi giữa trận (10–22′)): Mỗi mũi kim hồi nhiều hơn, nên lên sớm. Sau ghép thành Healing Tempo.
+- **Toxic Bullets** (Cốt lõi giữa trận (10–22′)): Món chống hồi máu tốt nhất cho Nurse, sát thương lại cao. Đánh chủ yếu vào 1-2 đứa nên cắt hồi từ đạn là đủ, khỏi cần Healbane.
+- **Duration Extender** (Cốt lõi giữa trận (10–22′)): Phù phép vào Hơi Thuốc Quỷ Ám để carry được hưng phấn lâu hơn. Tiêm kim cho nó trước khi cơn kiệt sức tới. Sau này lên Superior Duration. Thắng nhiều hơn món cùng giá 2,0%.
+- **Spirit Lifesteal** (Cốt lõi giữa trận (10–22′)): Hút máu từ phép, đứng niệm chiêu cuối đỡ chết hơn. Rẻ và gọn ô, sau lên Spiritual Overflow. Thắng nhiều hơn món cùng giá 2,9%.
+- **Superior Duration** (Sức mạnh cuối trận (20′+)): Hưng phấn lâu hơn, đỉa bám lâu hơn, chiêu cuối cũng kéo dài. Mốc tăng sức mạnh lớn cho Nurse. Thắng nhiều hơn món cùng giá 2,4%.
+- **Spirit Burn** (Sức mạnh cuối trận (20′+)): Burst cuối trận và cắt hồi máu cả đám khi mở chiêu cuối. Địch kháng phép cao thì khó kích, có khi phải lên Boundless Spirit trước. Món riêng của lối Gun-AP, lối khác ít mua. Thắng nhiều hơn món cùng giá 5,6%.
+- **Cheat Death** (Sức mạnh cuối trận (20′+)): Chỉ mua khi cứ bị cả đội lao vào hoặc hay chết lúc đang niệm chiêu cuối. Nhớ dùng Hơi Thuốc Quỷ Ám lên chính mình. Thắng nhiều hơn món cùng giá 2,8%.
+- **Spiritual Overflow** (Sức mạnh cuối trận (20′+)): Bắn trúng tướng để tích tốc bắn, AP và hút máu phép, đỉa cũng đau theo. Chỉ hợp khi bắn địch nhiều hơn bắn kim cho đồng đội. Món riêng của lối Gun-AP, lối khác ít mua. Thắng nhiều hơn món cùng giá 2,6%.
+- **Diviner's Kevlar** (Sức mạnh cuối trận (20′+)): Mỗi lần mở chiêu cuối là có lá chắn và thêm AP. Chỉ đáng mua khi chơi xoay quanh Nỗi Kinh Hoàng Rình Rập. Thắng nhiều hơn món cùng giá 4,8%.
+- **Magic Carpet** (Món mạnh thay thế): Bay đi khỏi giao tranh và miễn làm chậm. Nurse không có chiêu chạy nên đây là đường thoát, nhưng lúc gọi thảm không bấm chiêu được. Thắng nhiều hơn món cùng giá 3,8%.
+- **Lightning Scroll** (Món mạnh thay thế): Ai dính Nỗi Kinh Hoàng Rình Rập cũng bị choáng sau vài giây kèm thêm sát thương. Cần Mystic Slow trước, và đi lối chiêu cuối thì coi chừng thành bia đỡ đạn. Thắng nhiều hơn món cùng giá 2,9%.
+- **Scourge** (Món mạnh thay thế): Bật lên tank hoặc carry để họ có kháng phép và hào quang đốt máu. Dùng Mũi Tiêm Hồi Phục kéo dài thêm hiệu ứng. Thắng nhiều hơn món cùng giá 4,2%.
+- **Silencer** (Món mạnh thay thế): Đạn tích dần câm lặng, khóa chiêu của đứa đang lao vào. Nurse bắn nhiều kim nên mua khi gặp tướng dựa vào chiêu. Thắng nhiều hơn món cùng giá 3,1%.
+- **Crippling Headshot** (Chống hồi máu): Bắn trúng đầu giảm kháng và cắt hồi máu. Nurse đi Gun-AP bắn chuẩn thì lấy, không thì Toxic Bullets dễ hơn. Thắng nhiều hơn món cùng giá 3,1%.
+- **Healbane** (Chống hồi máu): Chống hồi máu giữa trận rẻ và chắc. Cuối trận cần ô thì bán.
+- **Inhibitor** (Chống hồi máu): Giảm sát thương và cắt hồi máu bằng đạn. Trận kéo dài, đã có Ricochet thì đạn nảy ra cả đám, hoặc khi chỉ 1-2 đứa hay lao vào mình.
+- **Indomitable** (Kháng phép): Giữ được Nỗi Kinh Hoàng Rình Rập qua cú choáng đầu tiên. Địch nhiều khống chế thì lên sớm, tùy trận có thể đi cùng Unstoppable.
+- **Spirit Shielding** (Kháng phép): Seven hay Infernus nhắm vào Nurse thay vì carry thì món này đỡ cú dồn đầu. Hết ô thì bán.
+- **Spellbreaker** (Kháng phép): Giảm mạnh cú phép lớn kế tiếp. Gặp đội burst phép nặng thì mua. Thắng ít hơn món cùng giá 1,6% nhưng lối này gần như phải có.
+- **Juggernaut** (Kháng đạn): Chủ yếu là đường nâng cấp từ món giày đầu trận, cuối trận không nên mua thẳng.
+- **Weapon Shielding** (Kháng đạn): Tướng súng lao vào hoặc lane bị bắn nhiều thì lấy, bị dồn là có lá chắn ngay. Đội súng không quá nặng thì Spirit Shielding đáng hơn. Thắng ít hơn món cùng giá 2,0% nhưng lối này gần như phải có.
+- **Unstoppable** (Giải khống chế): Bật trước khi mở Nỗi Kinh Hoàng Rình Rập để không bị ngắt. Địch không quá nhiều khống chế thì Indomitable rẻ hơn.
+- **Debuff Reducer** (Giải khống chế): Bị choáng trước khi mở túi là thua pha đó, món này rút ngắn choáng và làm chậm để kịp mở. Gặp lane nhiều khống chế hay đốt máu thì lấy. Thắng nhiều hơn món cùng giá 3,5%.
+- **Reactive Barrier** (Giải khống chế): Lane gặp nhiều khống chế thì có lá chắn mỗi lần dính choáng. Sau lên Indomitable.
 
 </details>
 
@@ -2172,38 +2172,38 @@ Kỹ năng: `1 3 3 1 2 1 4 3 3 4 2 1 2 2 4` · nâng tối đa 3. Mũi Tiêm H�
 
 <details><summary>Chú thích từng món</summary>
 
-- **Restorative Shot** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. Món tạm: bán khi hết ô (thường quanh ~31′). 65% người chơi lối này mua.
-- **Extended Magazine** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. Mảnh của Titanic Magazine: giữ lại, nâng lên Titanic Magazine khoảng ~9′ (nâng cấp không tốn thêm ô).
-- **Extra Stamina** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. Mảnh của Arcane Surge: giữ lại, nâng lên Arcane Surge khoảng ~12′ (nâng cấp không tốn thêm ô).
-- **Mystic Expansion** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Phù phép vào kỹ năng 1 (Phác Đồ Rút Máu). 77% người chơi lối này mua.
-- **Titanic Magazine** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Nâng từ Extended Magazine mua trước đó. 100% người chơi lối này mua.
-- **Kinetic Dash** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Nâng từ Extra Stamina mua trước đó. 85% người chơi lối này mua.
-- **Arcane Surge** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Nâng từ Extra Stamina mua trước đó. 68% người chơi lối này mua.
-- **Healing Booster** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. 100% người chơi lối này mua.
-- **Quicksilver Reload** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Phù phép vào kỹ năng 1 (Phác Đồ Rút Máu). 78% người chơi lối này mua.
-- **Improved Spirit** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Mảnh của Boundless Spirit: giữ lại, nâng lên Boundless Spirit khoảng ~33′ (nâng cấp không tốn thêm ô).
-- **Duration Extender** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Phù phép vào kỹ năng 2 (Hơi Thuốc Quỷ Ám). Mảnh của Superior Duration: giữ lại, nâng lên Superior Duration khoảng ~25′ (nâng cấp không tốn thêm ô). Thắng +2.0% so với món cùng giá mua cùng lúc.
-- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Món đặc trưng của lối Tank — các lối khác hầu như không mua. Phù phép vào kỹ năng 1 (Phác Đồ Rút Máu). Mảnh của Superior Cooldown: giữ lại, nâng lên Superior Cooldown khoảng ~25′ (nâng cấp không tốn thêm ô). 95% người chơi lối này mua.
-- **Superior Duration** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Nâng từ Duration Extender mua trước đó. Thắng +2.4% so với món cùng giá mua cùng lúc. 84% người chơi lối này mua.
-- **Superior Cooldown** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Nâng từ Compress Cooldown mua trước đó. 98% người chơi lối này mua.
-- **Cheat Death** (Sức mạnh cuối trận (20′+)): Cuối trận: giúp sống sót và giữ giao tranh lâu. Thắng +2.8% so với món cùng giá mua cùng lúc. 96% người chơi lối này mua.
-- **Boundless Spirit** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Nâng từ Improved Spirit mua trước đó. 100% người chơi lối này mua.
-- **Diviner's Kevlar** (Sức mạnh cuối trận (20′+)): Cuối trận: giúp sống sót và giữ giao tranh lâu. Món đặc trưng của lối Tank — các lối khác hầu như không mua. Thắng +4.8% so với món cùng giá mua cùng lúc. 76% người chơi lối này mua.
-- **Spirit Burn** (Món mạnh thay thế): Khắc chế hồi máu: giảm 70% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +5.6% so với món cùng giá mua cùng lúc.
-- **Ethereal Shift** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Thắng +3.6% so với món cùng giá mua cùng lúc.
-- **Scourge** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Thắng +4.2% so với món cùng giá mua cùng lúc.
-- **Mystic Reverb** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Thắng +3.7% so với món cùng giá mua cùng lúc.
-- **Toxic Bullets** (Chống hồi máu): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. 73% người chơi lối này mua.
-- **Healbane** (Chống hồi máu): Khắc chế hồi máu: giảm 35% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu.
-- **Inhibitor** (Chống hồi máu): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu.
-- **Indomitable** (Kháng phép): Chống sát thương kỹ năng (+10% kháng phép) — mua khi địch nhiều tướng phép.
-- **Spellbreaker** (Kháng phép): Chống sát thương kỹ năng (+18% kháng phép) — mua khi địch nhiều tướng phép. Lưu ý: thắng −1.6% so với món cùng giá — giữ vì gần như bắt buộc với lối này. 76% người chơi lối này mua.
-- **Witchmail** (Kháng phép): Chống sát thương kỹ năng (+22% kháng phép) — mua khi địch nhiều tướng phép.
-- **Juggernaut** (Kháng đạn): Chống sát thương súng — mua khi địch có tướng súng mạnh. 76% người chơi lối này mua.
-- **Weapon Shielding** (Kháng đạn): Chống sát thương súng (+18% kháng đạn) — mua khi địch có tướng súng mạnh. Lưu ý: thắng −2.0% so với món cùng giá — giữ vì gần như bắt buộc với lối này.
-- **Debuff Reducer** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế. Thắng +3.5% so với món cùng giá mua cùng lúc.
-- **Reactive Barrier** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói.
-- **Unstoppable** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế.
+- **Restorative Shot** (Đi đường (0–10′)): Viên đạn kế tiếp hồi máu cho mình. Mua khi lane khó, về sau còn kích được Healing Tempo lên chính Nurse. Thường bán quanh phút 31.
+- **Extended Magazine** (Đi đường (0–10′)): Mũi Tiêm Hồi Phục nạp nguyên một băng, băng to hơn là mỗi lượt dùng ra nhiều mũi hồi hơn. Rẻ, lên Titanic Magazine sau.
+- **Extra Stamina** (Đi đường (0–10′)): Nurse không có chiêu chạy, thêm một lần lướt là toàn bộ kế hoạch khi bị lao vào. Mảnh để lên Arcane Surge hoặc Stamina Mastery.
+- **Mystic Expansion** (Đi đường (0–10′)): Phù phép vào Phác Đồ Rút Máu: vùng nổ rộng, đỉa bám được nhiều người hơn để farm ở lane. Bán cuối trận nếu không lên Greater Expansion.
+- **Titanic Magazine** (Cốt lõi giữa trận (10–22′)): Gấp đôi băng đạn là gấp đôi số kim hồi máu mỗi lượt, bắn lâu hơn mới phải nạp. Không cần kích gì, lại làm Quicksilver Reload ngon hơn.
+- **Kinetic Dash** (Cốt lõi giữa trận (10–22′)): Lướt nhảy là có tốc bắn và thêm đạn tới lần nạp sau, băng kim dùng được lâu hơn. Vừa cơ động vừa là món súng đầu tiên hợp lý.
+- **Arcane Surge** (Cốt lõi giữa trận (10–22′)): Lướt nhảy rồi ném Phác Đồ Rút Máu hoặc Hơi Thuốc Quỷ Ám để chiêu đó xa hơn, lâu hơn, mạnh hơn. Cuối trận dùng cho chiêu cuối để mở túi từ xa.
+- **Healing Booster** (Cốt lõi giữa trận (10–22′)): Mỗi mũi kim hồi nhiều hơn, nên lên sớm. Sau ghép thành Healing Tempo.
+- **Quicksilver Reload** (Cốt lõi giữa trận (10–22′)): Phù phép vào Phác Đồ Rút Máu: bắn gần hết băng kim cho đồng đội rồi ném đỉa là nạp đầy lại. Đầu trận đỉa đánh đau hơn mọi món cùng giá.
+- **Improved Spirit** (Cốt lõi giữa trận (10–22′)): Thêm AP để đỉa đánh đau và kim hồi to hơn. Giữ lại để lên Boundless Spirit.
+- **Duration Extender** (Cốt lõi giữa trận (10–22′)): Phù phép vào Hơi Thuốc Quỷ Ám để carry được hưng phấn lâu hơn. Tiêm kim cho nó trước khi cơn kiệt sức tới. Sau này lên Superior Duration. Thắng nhiều hơn món cùng giá 2,0%.
+- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Phù phép vào Phác Đồ Rút Máu để ném hũ đỉa nhiều hơn, nhặt đỉa nhiều để nạp kim và kéo dài hoảng sợ. Có thể đặt vào chiêu cuối tùy trận. Sau này lên Superior Cooldown. Món riêng của lối Tank, lối khác ít mua.
+- **Superior Duration** (Sức mạnh cuối trận (20′+)): Hưng phấn lâu hơn, đỉa bám lâu hơn, chiêu cuối cũng kéo dài. Mốc tăng sức mạnh lớn cho Nurse. Thắng nhiều hơn món cùng giá 2,4%.
+- **Superior Cooldown** (Sức mạnh cuối trận (20′+)): Đỉa và Hơi Thuốc Quỷ Ám lên lại sớm hơn, chiêu cuối hồi chiêu gốc rất dài nên cũng hưởng nhiều. Nối từ Compress Cooldown.
+- **Cheat Death** (Sức mạnh cuối trận (20′+)): Chỉ mua khi cứ bị cả đội lao vào hoặc hay chết lúc đang niệm chiêu cuối. Nhớ dùng Hơi Thuốc Quỷ Ám lên chính mình. Thắng nhiều hơn món cùng giá 2,8%.
+- **Boundless Spirit** (Sức mạnh cuối trận (20′+)): Một trong mấy món chủ lực của Nurse, đẩy AP lên rất cao. Mua khi đã nhặt đỉa đủ nhiều để sát thương và hồi máu bật lên.
+- **Diviner's Kevlar** (Sức mạnh cuối trận (20′+)): Mỗi lần mở chiêu cuối là có lá chắn và thêm AP. Chỉ đáng mua khi chơi xoay quanh Nỗi Kinh Hoàng Rình Rập. Món riêng của lối Tank, lối khác ít mua. Thắng nhiều hơn món cùng giá 4,8%.
+- **Spirit Burn** (Món mạnh thay thế): Burst cuối trận và cắt hồi máu cả đám khi mở chiêu cuối. Địch kháng phép cao thì khó kích, có khi phải lên Boundless Spirit trước. Thắng nhiều hơn món cùng giá 5,6%.
+- **Ethereal Shift** (Món mạnh thay thế): Bấm để né cú dồn hoặc chờ chiêu hồi lại khi bị cả đội đè. Món sống sót cho lúc tuyệt vọng. Thắng nhiều hơn món cùng giá 3,6%.
+- **Scourge** (Món mạnh thay thế): Bật lên tank hoặc carry để họ có kháng phép và hào quang đốt máu. Dùng Mũi Tiêm Hồi Phục kéo dài thêm hiệu ứng. Thắng nhiều hơn món cùng giá 4,2%.
+- **Mystic Reverb** (Món mạnh thay thế): Món phép cuối trận để tăng sức nổ chiêu. Mua khi đồ chính đã đủ và đang đi build AP. Thắng nhiều hơn món cùng giá 3,7%.
+- **Toxic Bullets** (Chống hồi máu): Món chống hồi máu tốt nhất cho Nurse, sát thương lại cao. Đánh chủ yếu vào 1-2 đứa nên cắt hồi từ đạn là đủ, khỏi cần Healbane.
+- **Healbane** (Chống hồi máu): Chống hồi máu giữa trận rẻ và chắc. Cuối trận cần ô thì bán.
+- **Inhibitor** (Chống hồi máu): Giảm sát thương và cắt hồi máu bằng đạn. Trận kéo dài, đã có Ricochet thì đạn nảy ra cả đám, hoặc khi chỉ 1-2 đứa hay lao vào mình.
+- **Indomitable** (Kháng phép): Giữ được Nỗi Kinh Hoàng Rình Rập qua cú choáng đầu tiên. Địch nhiều khống chế thì lên sớm, tùy trận có thể đi cùng Unstoppable.
+- **Spellbreaker** (Kháng phép): Giảm mạnh cú phép lớn kế tiếp. Gặp đội burst phép nặng thì mua. Thắng ít hơn món cùng giá 1,6% nhưng lối này gần như phải có.
+- **Witchmail** (Kháng phép): Bị đánh phép nặng là một kỹ năng hồi chiêu nhanh hơn. Gặp đội phép gây sát thương đều thì lấy để xả đỉa và kim liên tục.
+- **Juggernaut** (Kháng đạn): Chủ yếu là đường nâng cấp từ món giày đầu trận, cuối trận không nên mua thẳng.
+- **Weapon Shielding** (Kháng đạn): Tướng súng lao vào hoặc lane bị bắn nhiều thì lấy, bị dồn là có lá chắn ngay. Đội súng không quá nặng thì Spirit Shielding đáng hơn. Thắng ít hơn món cùng giá 2,0% nhưng lối này gần như phải có.
+- **Debuff Reducer** (Giải khống chế): Bị choáng trước khi mở túi là thua pha đó, món này rút ngắn choáng và làm chậm để kịp mở. Gặp lane nhiều khống chế hay đốt máu thì lấy. Thắng nhiều hơn món cùng giá 3,5%.
+- **Reactive Barrier** (Giải khống chế): Lane gặp nhiều khống chế thì có lá chắn mỗi lần dính choáng. Sau lên Indomitable.
+- **Unstoppable** (Giải khống chế): Bật trước khi mở Nỗi Kinh Hoàng Rình Rập để không bị ngắt. Địch không quá nhiều khống chế thì Indomitable rẻ hơn.
 
 </details>
 
@@ -2223,7 +2223,7 @@ Kỹ năng: `3 3 1 1 2 4 4 3 3 4 2 2 1 2 1` · nâng tối đa 3. Súng Tỉa Đ
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
 | Đi đường (0–10′) | Restorative Shot (~2′, bán sau) · High-Velocity Rounds (~5′) · Opening Rounds (~8′) · Mystic Burst (~12′) · Extra Health (~13′) | Mua lần lượt từ trái sang phải. Extra Health để trụ lane. Restorative Shot, High-Velocity Rounds, Opening Rounds, Mystic Burst để đánh lính và cấu máu. Món có giỏ đỏ là đồ tạm, hết ô thì bán. Món khác giữ lại để ghép đồ lớn. |
-| Cốt lõi giữa trận (10–22′) | Long Range (~8′) · Battle Vest (~11′) · Fortitude (~18′) · Express Shot (~20′) · Tankbuster (~20′) · Compress Cooldown (~21′, phù phép 3) | Mấy món làm nên sức mạnh của lối Gun-AP, cố có đủ trước phút 22. Lên đồ: High-Velocity Rounds (~5′) → Express Shot (~20′), Mystic Burst (~12′) → Tankbuster (~20′), Extra Health (~13′) → Fortitude (~18′). |
+| Cốt lõi giữa trận (10–22′) | Long Range (~8′) · Battle Vest (~11′) · Fortitude (~18′) · Express Shot (~20′) · Tankbuster (~20′) · Compress Cooldown (~21′, phù phép 4) | Mấy món làm nên sức mạnh của lối Gun-AP, cố có đủ trước phút 22. Lên đồ: High-Velocity Rounds (~5′) → Express Shot (~20′), Mystic Burst (~12′) → Tankbuster (~20′), Extra Health (~13′) → Fortitude (~18′). |
 | Sức mạnh cuối trận (20′+) | Hollow Point (~24′) · Superior Cooldown (~27′) · Spirit Burn (~34′, Δ +1.7) · Diviner's Kevlar (~37′, Δ +6.0) · Lucky Shot (~41′, Δ +4.6) | Đồ lớn khi trận kéo dài, đủ tiền thì mua từ trái sang. Lên đồ: Compress Cooldown (~21′) → Superior Cooldown (~27′). Hết ô thì bán theo thứ tự: Restorative Shot. |
 | Món mạnh thay thế | Crippling Headshot (~37′, Δ +2.7) · Divine Barrier (~40′, Δ +3.4) · Ethereal Shift (~42′, Δ +3.3) · Cheat Death (~44′, Δ +4.2) | Cùng giá nhưng thắng nhiều hơn. Đủ đồ chính rồi thì có thể đổi vào thay một món cuối trận. |
 | Kháng phép | Indomitable (~39′) · Counterspell (~26′) · Spellbreaker (~40′) | Đối thủ có từ 2 tướng phép trở lên, hoặc bạn toàn chết vì chiêu, thì mua. Món rẻ lên sớm cho đỡ bị nổ chiêu. |
@@ -2231,32 +2231,32 @@ Kỹ năng: `3 3 1 1 2 4 4 3 3 4 2 2 1 2 1` · nâng tối đa 3. Súng Tỉa Đ
 
 <details><summary>Chú thích từng món</summary>
 
-- **Restorative Shot** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. Món tạm: bán khi hết ô (thường quanh ~34′). 93% người chơi lối này mua.
-- **High-Velocity Rounds** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. Mảnh của Express Shot: giữ lại, nâng lên Express Shot khoảng ~20′ (nâng cấp không tốn thêm ô). 92% người chơi lối này mua.
-- **Opening Rounds** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. 63% người chơi lối này mua.
-- **Mystic Burst** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Mảnh của Tankbuster: giữ lại, nâng lên Tankbuster khoảng ~20′ (nâng cấp không tốn thêm ô). 86% người chơi lối này mua.
-- **Extra Health** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. Mảnh của Fortitude: giữ lại, nâng lên Fortitude khoảng ~18′ (nâng cấp không tốn thêm ô). 63% người chơi lối này mua.
-- **Long Range** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. 88% người chơi lối này mua.
-- **Battle Vest** (Cốt lõi giữa trận (10–22′)): Chống sát thương súng (+18% kháng đạn) — mua khi địch có tướng súng mạnh. 88% người chơi lối này mua.
-- **Fortitude** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Nâng từ Extra Health mua trước đó. 85% người chơi lối này mua.
-- **Express Shot** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Nâng từ High-Velocity Rounds mua trước đó. 100% người chơi lối này mua.
-- **Tankbuster** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Nâng từ Mystic Burst mua trước đó. 100% người chơi lối này mua.
-- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Phù phép vào kỹ năng 3 (Súng Tỉa Động Năng). Mảnh của Superior Cooldown: giữ lại, nâng lên Superior Cooldown khoảng ~27′ (nâng cấp không tốn thêm ô). 84% người chơi lối này mua.
-- **Hollow Point** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. 94% người chơi lối này mua.
-- **Superior Cooldown** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Nâng từ Compress Cooldown mua trước đó. 98% người chơi lối này mua.
-- **Spirit Burn** (Sức mạnh cuối trận (20′+)): Khắc chế hồi máu: giảm 70% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +1.7% so với món cùng giá mua cùng lúc. 100% người chơi lối này mua.
-- **Diviner's Kevlar** (Sức mạnh cuối trận (20′+)): Cuối trận: giúp sống sót và giữ giao tranh lâu. Thắng +6.0% so với món cùng giá mua cùng lúc.
-- **Lucky Shot** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Thắng +4.6% so với món cùng giá mua cùng lúc.
-- **Crippling Headshot** (Món mạnh thay thế): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +2.7% so với món cùng giá mua cùng lúc.
-- **Divine Barrier** (Món mạnh thay thế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. Thắng +3.4% so với món cùng giá mua cùng lúc.
-- **Ethereal Shift** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Thắng +3.3% so với món cùng giá mua cùng lúc.
-- **Cheat Death** (Món mạnh thay thế): Thay thế: món trâu / tiện ích mạnh khác. Thắng +4.2% so với món cùng giá mua cùng lúc.
-- **Indomitable** (Kháng phép): Chống sát thương kỹ năng (+10% kháng phép) — mua khi địch nhiều tướng phép. 65% người chơi lối này mua.
-- **Counterspell** (Kháng phép): Chống sát thương kỹ năng — mua khi địch nhiều tướng phép. 73% người chơi lối này mua.
-- **Spellbreaker** (Kháng phép): Chống sát thương kỹ năng (+18% kháng phép) — mua khi địch nhiều tướng phép.
-- **Dispel Magic** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. 74% người chơi lối này mua.
-- **Reactive Barrier** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói.
-- **Debuff Reducer** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế.
+- **Restorative Shot** (Đi đường (0–10′)): Bị cấu ngay pha đổi máu đầu thì mua trước. Hồi máu đều ở lane, sau này bán đầu tiên cũng được. Thường bán quanh phút 34.
+- **High-Velocity Rounds** (Đi đường (0–10′)): Sát thương rẻ kèm tốc đạn, phát Súng Tỉa Động Năng cũng có thời gian bay nên bay nhanh hơn dễ trúng hơn. Sau lên Sharpshooter hoặc Express Shot.
+- **Opening Rounds** (Đi đường (0–10′)): Đánh mạnh lên đứa còn nhiều máu, hợp với phát mở màn bằng Súng Tỉa Động Năng. Có thể thay Headhunter, cuối trận bán lấy ô.
+- **Mystic Burst** (Đi đường (0–10′)): Phát Súng Tỉa Động Năng kích được món này, lane có thêm cú nổ khá đau. Cuối trận yếu dần, sau ghép lên Tankbuster.
+- **Extra Health** (Đi đường (0–10′)): Thêm máu rẻ, lên sớm khi gặp lane cận chiến hoặc lane nguy hiểm. Giữ lại vì sẽ ghép thành Fortitude.
+- **Long Range** (Cốt lõi giữa trận (10–22′)): Đứng xa là ăn thêm sát thương súng, mà Paradox vốn đánh từ xa nên gần như lúc nào cũng có. Súng thường lẫn phát tỉa đều được cộng, sau lên Sharpshooter.
+- **Battle Vest** (Cốt lõi giữa trận (10–22′)): Còn khỏe là có thêm sát thương, hồi máu và kháng đạn, cùng điều kiện với Hollow Point. Món xanh mặc định nếu chưa biết lấy gì.
+- **Fortitude** (Cốt lõi giữa trận (10–22′)): Nhiều máu, thoát giao tranh là hồi nhanh, Paradox chơi kéo dài khoảng cách nên rất dễ kích. Có thể thay cho Stamina Mastery.
+- **Express Shot** (Cốt lõi giữa trận (10–22′)): Chờ hồi xong rồi dùng cho phát Súng Tỉa Động Năng, bắn đôi với sát thương tăng mạnh. Mua cùng lúc nâng tỉa tối đa là đi săn được.
+- **Tankbuster** (Cốt lõi giữa trận (10–22′)): Phát Súng Tỉa Động Năng nổ thêm sát thương xuyên kháng phép. Hồi chiêu tỉa chạy từ lúc bắt đầu tụ lực, nên tính nhịp để giữ tụ tới cuối.
+- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Phù phép vào Nghịch Lý Tráo Đổi để đổi chỗ thường hơn. Rẻ, cũng góp vào mốc AP đầu tiên. Sau này lên Superior Cooldown.
+- **Hollow Point** (Sức mạnh cuối trận (20′+)): Còn khỏe là bắn đau hơn và giảm kháng đạn của mục tiêu, kích được bằng phát tỉa. Hợp lối chơi an toàn đứng xa của Paradox.
+- **Superior Cooldown** (Sức mạnh cuối trận (20′+)): Giảm hồi chiêu mọi kỹ năng, nhưng thứ cần nhất là Súng Tỉa Động Năng. Đừng ưu tiên, dư tiền hẵng mua.
+- **Spirit Burn** (Sức mạnh cuối trận (20′+)): Phát tỉa cộng Lựu Đạn Xung là đủ kích, nổ thêm và cắt hồi máu. Đội địch không có healer thì cân nhắc Crippling Headshot. Thắng nhiều hơn món cùng giá 1,7%.
+- **Diviner's Kevlar** (Sức mạnh cuối trận (20′+)): Mỗi lần Nghịch Lý Tráo Đổi là có lá chắn và AP, đổi chỗ lao vào giữa địch đỡ chết hơn. Mua khi muốn chơi đổi chỗ hổ báo. Thắng nhiều hơn món cùng giá 6,0%.
+- **Lucky Shot** (Sức mạnh cuối trận (20′+)): Tăng sát thương đạn thường đều tay cuối trận, ngang Glass Cannon mà không bị mất cộng dồn khi chết. Món chốt build súng. Thắng nhiều hơn món cùng giá 4,6%.
+- **Crippling Headshot** (Món mạnh thay thế): Trúng đầu là giảm kháng và cắt hồi máu, mạnh trong giao tranh dài. Trong đội đã có người mua thì đổi sang Lucky Shot hoặc Glass Cannon. Thắng nhiều hơn món cùng giá 2,7%.
+- **Divine Barrier** (Món mạnh thay thế): Xóa được chiêu cuối của Pocket, cho lá chắn và tốc chạy. Cũng dùng để cứu carry của đội. Thắng nhiều hơn món cùng giá 3,4%.
+- **Ethereal Shift** (Món mạnh thay thế): Bị nhắm bằng chiêu trò gì cuối trận thì bấm để miễn sát thương một nhịp. Paradox bắn tầm xa nên sống sót là còn kéo được trận. Thắng nhiều hơn món cùng giá 3,3%.
+- **Cheat Death** (Món mạnh thay thế): Chết một lần không chết, rồi chạy. Đồ sống cuối trận khi hay bị lao vào dồn. Thắng nhiều hơn món cùng giá 4,2%.
+- **Indomitable** (Kháng phép): Chặn khống chế cứng như Holliday, Mo, Phantom Strike, Abrams. Cuối trận gặp nhiều choáng thì rất đáng mua.
+- **Counterspell** (Kháng phép): Gạt chiêu đúng lúc để chặn trọn, nhất là chiêu cuối diện rộng hay khóa mục tiêu như Lash, Mo. Gạt thành công còn được hồi máu nên đừng ngại gạt giữa giao tranh.
+- **Spellbreaker** (Kháng phép): Lash hay một tướng phép đang feed dồn một phát là chết thì đây là món khắc chế số một.
+- **Dispel Magic** (Giải khống chế): Xóa sạch hiệu ứng bất lợi, kể cả trói chân tầm xa kiểu Vindicta. Gặp Infernus, Mirage, Haze, Venator nhiều đốt máu thì lấy.
+- **Reactive Barrier** (Giải khống chế): Có lá chắn mỗi lần dính choáng hay câm lặng, chủ yếu chống Bebop. Địch nhiều khống chế thì nâng lên Indomitable.
+- **Debuff Reducer** (Giải khống chế): Rút ngắn mọi hiệu ứng bất lợi. Lane bị dính nhiều hiệu ứng khó chịu thì mua.
 
 </details>
 
@@ -2273,7 +2273,7 @@ Kỹ năng: `1 1 3 3 2 3 4 2 2 4 4 3 4 2 1` · nâng tối đa 3. Súng Tỉa Đ
 |---|---|---|
 | Đi đường (0–10′) | Restorative Shot (~2′, bán sau) · High-Velocity Rounds (~5′) · Opening Rounds (~8′) · Sprint Boots (~13′) · Extra Stamina (~15′) | Mua lần lượt từ trái sang phải. Sprint Boots, Extra Stamina để trụ lane. Restorative Shot, High-Velocity Rounds, Opening Rounds để đánh lính và cấu máu. Món có giỏ đỏ là đồ tạm, hết ô thì bán. Món khác giữ lại để ghép đồ lớn. |
 | Đi rừng & lên tiền | Monster Rounds (~5′) | Đẩy lane xong hoặc lúc đổi lane thì vào rừng farm. Món này đánh quái rừng và lính nhanh hơn, lên tiền sớm. |
-| Cốt lõi giữa trận (10–22′) | Long Range (~8′) · Mystic Burst (~12′) · Sharpshooter (~12′, ⚠ Δ −1.6) · Duration Extender (~16′, phù phép 1) · Slowing Hex (~17′) · Express Shot (~20′) · Tankbuster (~20′) · Compress Cooldown (~21′, phù phép 3) · Guardian Ward (~21′) | Mấy món làm nên sức mạnh của lối AP, cố có đủ trước phút 22. Lên đồ: High-Velocity Rounds (~5′) → Express Shot (~20′), Mystic Burst (~12′) → Tankbuster (~20′), Long Range (~8′) → Sharpshooter (~12′), High-Velocity Rounds (~5′) → Sharpshooter (~12′). |
+| Cốt lõi giữa trận (10–22′) | Long Range (~8′) · Mystic Burst (~12′) · Sharpshooter (~12′, ⚠ Δ −1.6) · Duration Extender (~16′, phù phép 1) · Slowing Hex (~17′) · Express Shot (~20′) · Tankbuster (~20′) · Compress Cooldown (~21′, phù phép 4) · Guardian Ward (~21′) | Mấy món làm nên sức mạnh của lối AP, cố có đủ trước phút 22. Lên đồ: High-Velocity Rounds (~5′) → Express Shot (~20′), Mystic Burst (~12′) → Tankbuster (~20′), Long Range (~8′) → Sharpshooter (~12′), High-Velocity Rounds (~5′) → Sharpshooter (~12′). |
 | Sức mạnh cuối trận (20′+) | Superior Duration (~26′, Δ +2.2) · Spirit Burn (~34′, Δ +1.7) · Diviner's Kevlar (~37′, Δ +6.0) · Divine Barrier (~40′, Δ +3.4) · Spellslinger (~45′, Δ +7.4) | Đồ lớn khi trận kéo dài, đủ tiền thì mua từ trái sang. Lên đồ: Guardian Ward (~21′) → Divine Barrier (~40′), Duration Extender (~16′) → Superior Duration (~26′). Hết ô thì bán theo thứ tự: Restorative Shot. |
 | Món mạnh thay thế | Magic Carpet (~34′, Δ +3.8) · Escalating Exposure (~36′, Δ +2.2) · Ethereal Shift (~42′, Δ +3.3) · Cheat Death (~44′, Δ +4.2) | Cùng giá nhưng thắng nhiều hơn. Đủ đồ chính rồi thì có thể đổi vào thay một món cuối trận. |
 | Chống hồi máu | Crippling Headshot (~37′, Δ +2.7) | Đối thủ hồi máu nhiều (tướng tự hồi, đồ hút máu, có người hồi cho cả đội) thì mua. Trúng đòn là nó hồi ít hẳn, dễ hạ hơn. |
@@ -2283,39 +2283,39 @@ Kỹ năng: `1 1 3 3 2 3 4 2 2 4 4 3 4 2 1` · nâng tối đa 3. Súng Tỉa Đ
 
 <details><summary>Chú thích từng món</summary>
 
-- **Restorative Shot** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. Món tạm: bán khi hết ô (thường quanh ~34′).
-- **High-Velocity Rounds** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. Mảnh của Sharpshooter: giữ lại, nâng lên Sharpshooter khoảng ~12′ (nâng cấp không tốn thêm ô). 65% người chơi lối này mua.
-- **Opening Rounds** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu.
-- **Sprint Boots** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn.
-- **Extra Stamina** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn.
-- **Monster Rounds** (Đi rừng & lên tiền): Farm: +25% sát thương lên lính và quái rừng — dọn rừng nhanh hơn.
-- **Long Range** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Mảnh của Sharpshooter: giữ lại, nâng lên Sharpshooter khoảng ~12′ (nâng cấp không tốn thêm ô). 63% người chơi lối này mua.
-- **Mystic Burst** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Mảnh của Tankbuster: giữ lại, nâng lên Tankbuster khoảng ~20′ (nâng cấp không tốn thêm ô).
-- **Sharpshooter** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Nâng từ High-Velocity Rounds mua trước đó. Lưu ý: thắng −1.6% so với món cùng giá — giữ vì gần như bắt buộc với lối này. 80% người chơi lối này mua.
-- **Duration Extender** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Phù phép vào kỹ năng 1 (Lựu Đạn Xung). Mảnh của Superior Duration: giữ lại, nâng lên Superior Duration khoảng ~26′ (nâng cấp không tốn thêm ô).
-- **Slowing Hex** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. 81% người chơi lối này mua.
-- **Express Shot** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Nâng từ High-Velocity Rounds mua trước đó. 78% người chơi lối này mua.
-- **Tankbuster** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Nâng từ Mystic Burst mua trước đó. 75% người chơi lối này mua.
-- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Phù phép vào kỹ năng 3 (Súng Tỉa Động Năng). 63% người chơi lối này mua.
-- **Guardian Ward** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Mảnh của Divine Barrier: giữ lại, nâng lên Divine Barrier khoảng ~40′ (nâng cấp không tốn thêm ô).
-- **Superior Duration** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Nâng từ Duration Extender mua trước đó. Thắng +2.2% so với món cùng giá mua cùng lúc. 83% người chơi lối này mua.
-- **Spirit Burn** (Sức mạnh cuối trận (20′+)): Khắc chế hồi máu: giảm 70% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +1.7% so với món cùng giá mua cùng lúc. 81% người chơi lối này mua.
-- **Diviner's Kevlar** (Sức mạnh cuối trận (20′+)): Cuối trận: giúp sống sót và giữ giao tranh lâu. Thắng +6.0% so với món cùng giá mua cùng lúc. 66% người chơi lối này mua.
-- **Divine Barrier** (Sức mạnh cuối trận (20′+)): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. Nâng từ Guardian Ward mua trước đó. Thắng +3.4% so với món cùng giá mua cùng lúc. 66% người chơi lối này mua.
-- **Spellslinger** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Thắng +7.4% so với món cùng giá mua cùng lúc.
-- **Magic Carpet** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Thắng +3.8% so với món cùng giá mua cùng lúc.
-- **Escalating Exposure** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Thắng +2.2% so với món cùng giá mua cùng lúc.
-- **Ethereal Shift** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Thắng +3.3% so với món cùng giá mua cùng lúc.
-- **Cheat Death** (Món mạnh thay thế): Thay thế: món trâu / tiện ích mạnh khác. Thắng +4.2% so với món cùng giá mua cùng lúc.
-- **Crippling Headshot** (Chống hồi máu): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +2.7% so với món cùng giá mua cùng lúc.
-- **Spellbreaker** (Kháng phép): Chống sát thương kỹ năng (+18% kháng phép) — mua khi địch nhiều tướng phép. 73% người chơi lối này mua.
-- **Witchmail** (Kháng phép): Chống sát thương kỹ năng (+22% kháng phép) — mua khi địch nhiều tướng phép. Thắng +2.2% so với món cùng giá mua cùng lúc.
-- **Indomitable** (Kháng phép): Chống sát thương kỹ năng (+10% kháng phép) — mua khi địch nhiều tướng phép.
-- **Battle Vest** (Kháng đạn): Chống sát thương súng (+18% kháng đạn) — mua khi địch có tướng súng mạnh.
-- **Juggernaut** (Kháng đạn): Chống sát thương súng — mua khi địch có tướng súng mạnh.
-- **Dispel Magic** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói.
-- **Reactive Barrier** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói.
-- **Debuff Reducer** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế.
+- **Restorative Shot** (Đi đường (0–10′)): Bị cấu ngay pha đổi máu đầu thì mua trước. Hồi máu đều ở lane, sau này bán đầu tiên cũng được. Thường bán quanh phút 34.
+- **High-Velocity Rounds** (Đi đường (0–10′)): Sát thương rẻ kèm tốc đạn, phát Súng Tỉa Động Năng cũng có thời gian bay nên bay nhanh hơn dễ trúng hơn. Sau lên Sharpshooter hoặc Express Shot.
+- **Opening Rounds** (Đi đường (0–10′)): Đánh mạnh lên đứa còn nhiều máu, hợp với phát mở màn bằng Súng Tỉa Động Năng. Có thể thay Headhunter, cuối trận bán lấy ô.
+- **Sprint Boots** (Đi đường (0–10′)): Tốc chạy và chút hồi máu, tiện đi nhặt hộp, farm quái giữa các đợt lính. Sau lên Shadow Weave.
+- **Extra Stamina** (Đi đường (0–10′)): Thêm thể lực để giữ khoảng cách, không bị kéo vào tầm của tướng khác. Không bị đánh trúng thì khỏi cần đồ thủ.
+- **Monster Rounds** (Đi rừng & lên tiền): Cần đẩy lính mạnh hơn hoặc muốn lao trụ thì mua, đỡ sát thương từ lính và trụ.
+- **Long Range** (Cốt lõi giữa trận (10–22′)): Đứng xa là ăn thêm sát thương súng, mà Paradox vốn đánh từ xa nên gần như lúc nào cũng có. Súng thường lẫn phát tỉa đều được cộng, sau lên Sharpshooter.
+- **Mystic Burst** (Cốt lõi giữa trận (10–22′)): Phát Súng Tỉa Động Năng kích được món này, lane có thêm cú nổ khá đau. Cuối trận yếu dần, sau ghép lên Tankbuster.
+- **Sharpshooter** (Cốt lõi giữa trận (10–22′)): Một trong mấy cú tăng sát thương lớn nhất cho Súng Tỉa Động Năng. Đứng xa là đánh rất đau, đổi lại hơi mất tốc chạy. Thắng ít hơn món cùng giá 1,6% nhưng lối này gần như phải có.
+- **Duration Extender** (Cốt lõi giữa trận (10–22′)): Phù phép vào Lựu Đạn Xung: xung kéo dài, làm chậm lâu hơn, một trái dọn được cả bãi quái cấp 2. Sau này lên Superior Duration.
+- **Slowing Hex** (Cốt lõi giữa trận (10–22′)): Làm chậm và câm lặng kỹ năng di chuyển, bắt người rất tốt. Gặp Mina, Mirage, Apollo, Calico hay tướng cơ động thì lấy.
+- **Express Shot** (Cốt lõi giữa trận (10–22′)): Chờ hồi xong rồi dùng cho phát Súng Tỉa Động Năng, bắn đôi với sát thương tăng mạnh. Mua cùng lúc nâng tỉa tối đa là đi săn được.
+- **Tankbuster** (Cốt lõi giữa trận (10–22′)): Phát Súng Tỉa Động Năng nổ thêm sát thương xuyên kháng phép. Hồi chiêu tỉa chạy từ lúc bắt đầu tụ lực, nên tính nhịp để giữ tụ tới cuối.
+- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Phù phép vào Nghịch Lý Tráo Đổi để đổi chỗ thường hơn. Rẻ, cũng góp vào mốc AP đầu tiên.
+- **Guardian Ward** (Cốt lõi giữa trận (10–22′)): Lá chắn cho bản thân hoặc đồng đội. Lane khó thì mua, sau lên Divine Barrier nếu địch nhiều hiệu ứng.
+- **Superior Duration** (Sức mạnh cuối trận (20′+)): Mọi chiêu lẫn trang bị kéo dài hơn: Lựu Đạn Xung xung lâu, Tường Thời Gian đứng lâu. Mua khi đi build AP. Thắng nhiều hơn món cùng giá 2,2%.
+- **Spirit Burn** (Sức mạnh cuối trận (20′+)): Phát tỉa cộng Lựu Đạn Xung là đủ kích, nổ thêm và cắt hồi máu. Đội địch không có healer thì cân nhắc Crippling Headshot. Thắng nhiều hơn món cùng giá 1,7%.
+- **Diviner's Kevlar** (Sức mạnh cuối trận (20′+)): Mỗi lần Nghịch Lý Tráo Đổi là có lá chắn và AP, đổi chỗ lao vào giữa địch đỡ chết hơn. Mua khi muốn chơi đổi chỗ hổ báo. Thắng nhiều hơn món cùng giá 6,0%.
+- **Divine Barrier** (Sức mạnh cuối trận (20′+)): Xóa được chiêu cuối của Pocket, cho lá chắn và tốc chạy. Cũng dùng để cứu carry của đội. Thắng nhiều hơn món cùng giá 3,4%.
+- **Spellslinger** (Sức mạnh cuối trận (20′+)): Mỗi lần bấm chiêu hay trang bị là bắn và nạp đạn nhanh hơn. Hợp lối Gun-AP xen chiêu với bắn. Thắng nhiều hơn món cùng giá 7,4%.
+- **Magic Carpet** (Món mạnh thay thế): Bay đi khỏi giao tranh, miễn làm chậm. Dùng để chạy hoặc đổi vị trí bắn, lúc gọi thảm không bấm chiêu được. Thắng nhiều hơn món cùng giá 3,8%.
+- **Escalating Exposure** (Món mạnh thay thế): Mỗi lần gây phép là tăng sát thương phép lên mục tiêu, Lựu Đạn Xung đánh nhiều nhịp nên cộng dồn nhanh. Ngang ngửa Crippling Headshot, chọn một. Thắng nhiều hơn món cùng giá 2,2%.
+- **Ethereal Shift** (Món mạnh thay thế): Bị nhắm bằng chiêu trò gì cuối trận thì bấm để miễn sát thương một nhịp. Paradox bắn tầm xa nên sống sót là còn kéo được trận. Thắng nhiều hơn món cùng giá 3,3%.
+- **Cheat Death** (Món mạnh thay thế): Chết một lần không chết, rồi chạy. Đồ sống cuối trận khi hay bị lao vào dồn. Thắng nhiều hơn món cùng giá 4,2%.
+- **Crippling Headshot** (Chống hồi máu): Trúng đầu là giảm kháng và cắt hồi máu, mạnh trong giao tranh dài. Trong đội đã có người mua thì đổi sang Lucky Shot hoặc Glass Cannon. Thắng nhiều hơn món cùng giá 2,7%.
+- **Spellbreaker** (Kháng phép): Lash hay một tướng phép đang feed dồn một phát là chết thì đây là món khắc chế số một.
+- **Witchmail** (Kháng phép): Bị đánh phép nặng là một kỹ năng hồi chiêu nhanh hơn. Gặp đội phép thì đáng thử. Thắng nhiều hơn món cùng giá 2,2%.
+- **Indomitable** (Kháng phép): Chặn khống chế cứng như Holliday, Mo, Phantom Strike, Abrams. Cuối trận gặp nhiều choáng thì rất đáng mua.
+- **Battle Vest** (Kháng đạn): Còn khỏe là có thêm sát thương, hồi máu và kháng đạn, cùng điều kiện với Hollow Point. Món xanh mặc định nếu chưa biết lấy gì.
+- **Juggernaut** (Kháng đạn): Khắc chế súng mạnh, đi cùng Plated Armor thì carry địch rất khó hạ bạn.
+- **Dispel Magic** (Giải khống chế): Xóa sạch hiệu ứng bất lợi, kể cả trói chân tầm xa kiểu Vindicta. Gặp Infernus, Mirage, Haze, Venator nhiều đốt máu thì lấy.
+- **Reactive Barrier** (Giải khống chế): Có lá chắn mỗi lần dính choáng hay câm lặng, chủ yếu chống Bebop. Địch nhiều khống chế thì nâng lên Indomitable.
+- **Debuff Reducer** (Giải khống chế): Rút ngắn mọi hiệu ứng bất lợi. Lane bị dính nhiều hiệu ứng khó chịu thì mua.
 
 </details>
 
@@ -2332,7 +2332,7 @@ Kỹ năng: `1 1 3 2 1 3 4 3 4 4 2 2 1 3 4` · nâng tối đa 1. Lựu Đạn X
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi đường (0–10′) | High-Velocity Rounds (~5′) · Close Quarters (~5′, bán sau) · Mystic Expansion (~12′) · Mystic Burst (~12′) · Grit (~19′) | Mua lần lượt từ trái sang phải. Grit để trụ lane. High-Velocity Rounds, Close Quarters, Mystic Expansion, Mystic Burst để đánh lính và cấu máu. Món có giỏ đỏ là đồ tạm, hết ô thì bán. Món khác giữ lại để ghép đồ lớn. |
+| Đi đường (0–10′) | High-Velocity Rounds (~5′) · Close Quarters (~5′, bán sau) · Mystic Expansion (~12′, phù phép 1) · Mystic Burst (~12′) · Grit (~19′) | Mua lần lượt từ trái sang phải. Grit để trụ lane. High-Velocity Rounds, Close Quarters, Mystic Expansion, Mystic Burst để đánh lính và cấu máu. Món có giỏ đỏ là đồ tạm, hết ô thì bán. Món khác giữ lại để ghép đồ lớn. |
 | Đi rừng & lên tiền | Monster Rounds (~5′) | Đẩy lane xong hoặc lúc đổi lane thì vào rừng farm. Món này đánh quái rừng và lính nhanh hơn, lên tiền sớm. |
 | Cốt lõi giữa trận (10–22′) | Extra Health (~13′) · Duration Extender (~16′, phù phép 1) · Cold Front (~16′) · Enchanter's Emblem (~16′) · Compress Cooldown (~21′, phù phép 4) · Alchemical Fire (~21′) · Guardian Ward (~21′) · Mystic Slow (~21′, Δ +1.8) | Mấy món làm nên sức mạnh của lối Melee, cố có đủ trước phút 22. |
 | Sức mạnh cuối trận (20′+) | Diviner's Kevlar (~37′, Δ +6.0) · Colossus (~39′, Δ +3.5) · Divine Barrier (~40′, Δ +3.4) · Lucky Shot (~41′, Δ +4.6) · Cheat Death (~44′, Δ +4.2) | Đồ lớn khi trận kéo dài, đủ tiền thì mua từ trái sang. Lên đồ: Extra Health (~13′) → Colossus (~39′), Guardian Ward (~21′) → Divine Barrier (~40′). Hết ô thì bán theo thứ tự: Close Quarters. |
@@ -2344,39 +2344,39 @@ Kỹ năng: `1 1 3 2 1 3 4 3 4 4 2 2 1 3 4` · nâng tối đa 1. Lựu Đạn X
 
 <details><summary>Chú thích từng món</summary>
 
-- **High-Velocity Rounds** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. 100% người chơi lối này mua.
-- **Close Quarters** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. Món tạm: bán khi hết ô (thường quanh ~28′). 100% người chơi lối này mua.
-- **Mystic Expansion** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. 100% người chơi lối này mua.
-- **Mystic Burst** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. 100% người chơi lối này mua.
-- **Grit** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. 100% người chơi lối này mua.
-- **Monster Rounds** (Đi rừng & lên tiền): Farm: +25% sát thương lên lính và quái rừng — dọn rừng nhanh hơn. 100% người chơi lối này mua.
-- **Extra Health** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Mảnh của Colossus: giữ lại, nâng lên Colossus khoảng ~39′ (nâng cấp không tốn thêm ô).
-- **Duration Extender** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Phù phép vào kỹ năng 1 (Lựu Đạn Xung). 100% người chơi lối này mua.
-- **Cold Front** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Món đặc trưng của lối Melee — các lối khác hầu như không mua. 100% người chơi lối này mua.
-- **Enchanter's Emblem** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Món đặc trưng của lối Melee — các lối khác hầu như không mua. 100% người chơi lối này mua.
-- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Phù phép vào kỹ năng 4 (Nghịch Lý Tráo Đổi). 100% người chơi lối này mua.
-- **Alchemical Fire** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. 100% người chơi lối này mua.
-- **Guardian Ward** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Mảnh của Divine Barrier: giữ lại, nâng lên Divine Barrier khoảng ~40′ (nâng cấp không tốn thêm ô). 100% người chơi lối này mua.
-- **Mystic Slow** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Món đặc trưng của lối Melee — các lối khác hầu như không mua. Thắng +1.8% so với món cùng giá mua cùng lúc. 100% người chơi lối này mua.
-- **Diviner's Kevlar** (Sức mạnh cuối trận (20′+)): Cuối trận: giúp sống sót và giữ giao tranh lâu. Thắng +6.0% so với món cùng giá mua cùng lúc. 100% người chơi lối này mua.
-- **Colossus** (Sức mạnh cuối trận (20′+)): Cuối trận: giúp sống sót và giữ giao tranh lâu. Món đặc trưng của lối Melee — các lối khác hầu như không mua. Nâng từ Extra Health mua trước đó. Thắng +3.5% so với món cùng giá mua cùng lúc. 100% người chơi lối này mua.
-- **Divine Barrier** (Sức mạnh cuối trận (20′+)): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. Nâng từ Guardian Ward mua trước đó. Thắng +3.4% so với món cùng giá mua cùng lúc. 100% người chơi lối này mua.
-- **Lucky Shot** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Thắng +4.6% so với món cùng giá mua cùng lúc. 100% người chơi lối này mua.
-- **Cheat Death** (Sức mạnh cuối trận (20′+)): Cuối trận: giúp sống sót và giữ giao tranh lâu. Thắng +4.2% so với món cùng giá mua cùng lúc. 100% người chơi lối này mua.
-- **Crippling Headshot** (Món mạnh thay thế): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +2.7% so với món cùng giá mua cùng lúc.
-- **Siphon Bullets** (Món mạnh thay thế): Thay thế: món trâu / tiện ích mạnh khác. Thắng +3.2% so với món cùng giá mua cùng lúc.
-- **Silencer** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +3.3% so với món cùng giá mua cùng lúc.
-- **Ethereal Shift** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Thắng +3.3% so với món cùng giá mua cùng lúc.
-- **Spirit Burn** (Chống hồi máu): Khắc chế hồi máu: giảm 70% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +1.7% so với món cùng giá mua cùng lúc. 100% người chơi lối này mua.
-- **Inhibitor** (Chống hồi máu): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. 100% người chơi lối này mua.
-- **Indomitable** (Kháng phép): Chống sát thương kỹ năng (+10% kháng phép) — mua khi địch nhiều tướng phép. 100% người chơi lối này mua.
-- **Spellbreaker** (Kháng phép): Chống sát thương kỹ năng (+18% kháng phép) — mua khi địch nhiều tướng phép. 100% người chơi lối này mua.
-- **Counterspell** (Kháng phép): Chống sát thương kỹ năng — mua khi địch nhiều tướng phép. 100% người chơi lối này mua.
-- **Juggernaut** (Kháng đạn): Chống sát thương súng — mua khi địch có tướng súng mạnh. 100% người chơi lối này mua.
-- **Battle Vest** (Kháng đạn): Chống sát thương súng (+18% kháng đạn) — mua khi địch có tướng súng mạnh. 100% người chơi lối này mua.
-- **Debuff Reducer** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế. 100% người chơi lối này mua.
-- **Reactive Barrier** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. 100% người chơi lối này mua.
-- **Dispel Magic** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. 100% người chơi lối này mua.
+- **High-Velocity Rounds** (Đi đường (0–10′)): Sát thương rẻ kèm tốc đạn, phát Súng Tỉa Động Năng cũng có thời gian bay nên bay nhanh hơn dễ trúng hơn. Sau lên Sharpshooter hoặc Express Shot.
+- **Close Quarters** (Đi đường (0–10′)): Thay Monster Rounds khi hay đánh gần, nhất là đi build Melee. Sau lên Point Blank. Thường bán quanh phút 28.
+- **Mystic Expansion** (Đi đường (0–10′)): Phù phép vào Lựu Đạn Xung để vùng xung rộng, địch khó đi ra khỏi. Mảnh lên Greater Expansion.
+- **Mystic Burst** (Đi đường (0–10′)): Phát Súng Tỉa Động Năng kích được món này, lane có thêm cú nổ khá đau. Cuối trận yếu dần, sau ghép lên Tankbuster.
+- **Grit** (Đi đường (0–10′)): Lá chắn nhanh để gồng đổi máu ở lane. Sau bán hoặc nâng lên lá chắn chuyên dụng.
+- **Monster Rounds** (Đi rừng & lên tiền): Cần đẩy lính mạnh hơn hoặc muốn lao trụ thì mua, đỡ sát thương từ lính và trụ.
+- **Extra Health** (Cốt lõi giữa trận (10–22′)): Thêm máu rẻ, lên sớm khi gặp lane cận chiến hoặc lane nguy hiểm. Giữ lại vì sẽ ghép thành Fortitude. Sau này lên Colossus.
+- **Duration Extender** (Cốt lõi giữa trận (10–22′)): Phù phép vào Lựu Đạn Xung: xung kéo dài, làm chậm lâu hơn, một trái dọn được cả bãi quái cấp 2.
+- **Cold Front** (Cốt lõi giữa trận (10–22′)): Burst kèm làm chậm rất nặng, dọn lính và bãi quái nhanh. Sau ghép lên Arctic Blast. Món riêng của lối Melee, lối khác ít mua.
+- **Enchanter's Emblem** (Cốt lõi giữa trận (10–22′)): Giảm hồi chiêu kèm kháng phép khi còn khỏe. Rẻ cho build phép. Món riêng của lối Melee, lối khác ít mua.
+- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Phù phép vào Nghịch Lý Tráo Đổi để đổi chỗ thường hơn. Rẻ, cũng góp vào mốc AP đầu tiên.
+- **Alchemical Fire** (Cốt lõi giữa trận (10–22′)): Ném cùng Lựu Đạn Xung vào giao tranh: đốt máu và giảm kháng đạn để cả đội bắn đau hơn.
+- **Guardian Ward** (Cốt lõi giữa trận (10–22′)): Lá chắn cho bản thân hoặc đồng đội. Lane khó thì mua, sau lên Divine Barrier nếu địch nhiều hiệu ứng.
+- **Mystic Slow** (Cốt lõi giữa trận (10–22′)): Dính phép là bị chậm, Lựu Đạn Xung trúng là địch khó chạy. Sau lên Lightning Scroll. Món riêng của lối Melee, lối khác ít mua. Thắng nhiều hơn món cùng giá 1,8%.
+- **Diviner's Kevlar** (Sức mạnh cuối trận (20′+)): Mỗi lần Nghịch Lý Tráo Đổi là có lá chắn và AP, đổi chỗ lao vào giữa địch đỡ chết hơn. Mua khi muốn chơi đổi chỗ hổ báo. Thắng nhiều hơn món cùng giá 6,0%.
+- **Colossus** (Sức mạnh cuối trận (20′+)): Hóa to, lì và làm chậm xung quanh. Hợp khi hay Nghịch Lý Tráo Đổi lao vào giữa địch. Món riêng của lối Melee, lối khác ít mua. Thắng nhiều hơn món cùng giá 3,5%.
+- **Divine Barrier** (Sức mạnh cuối trận (20′+)): Xóa được chiêu cuối của Pocket, cho lá chắn và tốc chạy. Cũng dùng để cứu carry của đội. Thắng nhiều hơn món cùng giá 3,4%.
+- **Lucky Shot** (Sức mạnh cuối trận (20′+)): Tăng sát thương đạn thường đều tay cuối trận, ngang Glass Cannon mà không bị mất cộng dồn khi chết. Món chốt build súng. Thắng nhiều hơn món cùng giá 4,6%.
+- **Cheat Death** (Sức mạnh cuối trận (20′+)): Chết một lần không chết, rồi chạy. Đồ sống cuối trận khi hay bị lao vào dồn. Thắng nhiều hơn món cùng giá 4,2%.
+- **Crippling Headshot** (Món mạnh thay thế): Trúng đầu là giảm kháng và cắt hồi máu, mạnh trong giao tranh dài. Trong đội đã có người mua thì đổi sang Lucky Shot hoặc Glass Cannon. Thắng nhiều hơn món cùng giá 2,7%.
+- **Siphon Bullets** (Món mạnh thay thế): Bắn ăn cắp máu tối đa, mua sớm thì cuối trận máu rất dày. Gặp đội tank nhiều máu thì gần như bắt buộc. Thắng nhiều hơn món cùng giá 3,2%.
+- **Silencer** (Món mạnh thay thế): Đạn tích câm lặng, lại giảm sát thương phép của địch. Gặp đội sống nhờ chiêu thì cực mạnh, còn phá được Indomitable. Thắng nhiều hơn món cùng giá 3,3%.
+- **Ethereal Shift** (Món mạnh thay thế): Bị nhắm bằng chiêu trò gì cuối trận thì bấm để miễn sát thương một nhịp. Paradox bắn tầm xa nên sống sót là còn kéo được trận. Thắng nhiều hơn món cùng giá 3,3%.
+- **Spirit Burn** (Chống hồi máu): Phát tỉa cộng Lựu Đạn Xung là đủ kích, nổ thêm và cắt hồi máu. Đội địch không có healer thì cân nhắc Crippling Headshot. Thắng nhiều hơn món cùng giá 1,7%.
+- **Inhibitor** (Chống hồi máu): Giảm sát thương và cắt hồi máu bằng đạn. Đa số trận lấy món này hoặc Silencer.
+- **Indomitable** (Kháng phép): Chặn khống chế cứng như Holliday, Mo, Phantom Strike, Abrams. Cuối trận gặp nhiều choáng thì rất đáng mua.
+- **Spellbreaker** (Kháng phép): Lash hay một tướng phép đang feed dồn một phát là chết thì đây là món khắc chế số một.
+- **Counterspell** (Kháng phép): Gạt chiêu đúng lúc để chặn trọn, nhất là chiêu cuối diện rộng hay khóa mục tiêu như Lash, Mo. Gạt thành công còn được hồi máu nên đừng ngại gạt giữa giao tranh.
+- **Juggernaut** (Kháng đạn): Khắc chế súng mạnh, đi cùng Plated Armor thì carry địch rất khó hạ bạn.
+- **Battle Vest** (Kháng đạn): Còn khỏe là có thêm sát thương, hồi máu và kháng đạn, cùng điều kiện với Hollow Point. Món xanh mặc định nếu chưa biết lấy gì.
+- **Debuff Reducer** (Giải khống chế): Rút ngắn mọi hiệu ứng bất lợi. Lane bị dính nhiều hiệu ứng khó chịu thì mua.
+- **Reactive Barrier** (Giải khống chế): Có lá chắn mỗi lần dính choáng hay câm lặng, chủ yếu chống Bebop. Địch nhiều khống chế thì nâng lên Indomitable.
+- **Dispel Magic** (Giải khống chế): Xóa sạch hiệu ứng bất lợi, kể cả trói chân tầm xa kiểu Vindicta. Gặp Infernus, Mirage, Haze, Venator nhiều đốt máu thì lấy.
 
 </details>
 
@@ -2406,33 +2406,33 @@ Kỹ năng: `2 2 3 3 1 3 4 2 2 1 1 1 3 4 4` · nâng tối đa 2. Áo Choàng Ba
 
 <details><summary>Chú thích từng món</summary>
 
-- **Restorative Shot** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. Món tạm: bán khi hết ô (thường quanh ~29′).
-- **Extra Regen** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. Món tạm: bán khi hết ô (thường quanh ~29′). 68% người chơi lối này mua.
-- **Mystic Burst** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Mảnh của Tankbuster: giữ lại, nâng lên Tankbuster khoảng ~19′ (nâng cấp không tốn thêm ô). 100% người chơi lối này mua.
-- **Close Quarters** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. Món tạm: bán khi hết ô (thường quanh ~28′).
-- **Mystic Expansion** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Phù phép vào kỹ năng 1 (Mưa Đạn). Mảnh của Greater Expansion: giữ lại, nâng lên Greater Expansion khoảng ~27′ (nâng cấp không tốn thêm ô). 97% người chơi lối này mua.
-- **Monster Rounds** (Đi rừng & lên tiền): Farm: +25% sát thương lên lính và quái rừng — dọn rừng nhanh hơn. 97% người chơi lối này mua.
-- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Phù phép vào kỹ năng 2 (Áo Choàng Bay). Mảnh của Superior Cooldown: giữ lại, nâng lên Superior Cooldown khoảng ~22′ (nâng cấp không tốn thêm ô). 99% người chơi lối này mua.
-- **Tankbuster** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Nâng từ Mystic Burst mua trước đó. 100% người chơi lối này mua.
-- **Warp Stone** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. 96% người chơi lối này mua.
-- **Majestic Leap** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. 81% người chơi lối này mua.
-- **Duration Extender** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Phù phép vào kỹ năng 2 (Áo Choàng Bay). Mảnh của Superior Duration: giữ lại, nâng lên Superior Duration khoảng ~25′ (nâng cấp không tốn thêm ô). 81% người chơi lối này mua.
-- **Superior Cooldown** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Nâng từ Compress Cooldown mua trước đó. 100% người chơi lối này mua.
-- **Superior Duration** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Nâng từ Duration Extender mua trước đó. 97% người chơi lối này mua.
-- **Greater Expansion** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Nâng từ Mystic Expansion mua trước đó. Thắng +2.0% so với món cùng giá mua cùng lúc. 99% người chơi lối này mua.
-- **Ethereal Shift** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Thắng +3.9% so với món cùng giá mua cùng lúc. 100% người chơi lối này mua.
-- **Diviner's Kevlar** (Sức mạnh cuối trận (20′+)): Cuối trận: giúp sống sót và giữ giao tranh lâu. Thắng +4.2% so với món cùng giá mua cùng lúc.
-- **Cheat Death** (Sức mạnh cuối trận (20′+)): Cuối trận: giúp sống sót và giữ giao tranh lâu. Thắng +5.4% so với món cùng giá mua cùng lúc. 94% người chơi lối này mua.
-- **Spiritual Overflow** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +3.2% so với món cùng giá mua cùng lúc.
-- **Indomitable** (Món mạnh thay thế): Chống sát thương kỹ năng (+10% kháng phép) — mua khi địch nhiều tướng phép. Nâng từ Reactive Barrier mua trước đó. Thắng +2.0% so với món cùng giá mua cùng lúc.
-- **Divine Barrier** (Món mạnh thay thế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. Thắng +2.3% so với món cùng giá mua cùng lúc.
-- **Spirit Burn** (Chống hồi máu): Khắc chế hồi máu: giảm 70% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Lưu ý: thắng −1.9% so với món cùng giá — giữ vì gần như bắt buộc với lối này. 100% người chơi lối này mua.
-- **Crippling Headshot** (Chống hồi máu): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu.
-- **Spellbreaker** (Kháng phép): Chống sát thương kỹ năng (+18% kháng phép) — mua khi địch nhiều tướng phép.
-- **Counterspell** (Kháng phép): Chống sát thương kỹ năng — mua khi địch nhiều tướng phép.
-- **Reactive Barrier** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. Mảnh của Indomitable: giữ lại, nâng lên Indomitable khoảng ~39′ (nâng cấp không tốn thêm ô).
-- **Dispel Magic** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói.
-- **Debuff Reducer** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế.
+- **Restorative Shot** (Đi đường (0–10′)): Hồi máu ở lane mà vẫn đánh hổ được, gặp tướng to con thì hồi càng nhiều. Sau bán lấy ô. Thường bán quanh phút 29.
+- **Extra Regen** (Đi đường (0–10′)): Hồi máu rẻ và an toàn nhất ở lane. Cần ô thì bán, nhưng nhớ nâng Grit lên một món lá chắn trước. Thường bán quanh phút 29.
+- **Mystic Burst** (Đi đường (0–10′)): Thêm cú nổ sớm để cướp quái và cấu máu, Áo Choàng Bay lần nào cũng kích được. Sau ghép lên Tankbuster.
+- **Close Quarters** (Đi đường (0–10′)): Pocket hay áp sát nên ăn thêm sát thương súng ở tầm gần. Đi Restorative Shot thì lấy món này để chạm mốc sớm. Thường bán quanh phút 28.
+- **Mystic Expansion** (Đi đường (0–10′)): Phù phép vào Mưa Đạn cho vùng nổ rộng ra, ngắm dễ hơn hẳn. Mảnh lên Greater Expansion.
+- **Monster Rounds** (Đi rừng & lên tiền): Đẩy lính và dọn quái đầu trận nhanh hơn. Giữ lại để lên Cultist Sacrifice.
+- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Phù phép vào Áo Choàng Bay để có thêm lượt dịch chuyển đánh và chạy. Sau lên Superior Cooldown.
+- **Tankbuster** (Cốt lõi giữa trận (10–22′)): Cú mở đầu nổ mạnh, xuyên kháng phép mà không tốn nhiều tiền. Lưu ý cộng dồn khuếch đại của Mưa Đạn không tăng phần sát thương này.
+- **Warp Stone** (Cốt lõi giữa trận (10–22′)): Lướt thẳng ra khỏi giao tranh kèm kháng đạn. Hợp khi Pocket đánh nhau liên tục và cần thêm đường thoát.
+- **Majestic Leap** (Cốt lõi giữa trận (10–22′)): Bay lên cao rồi đáp vào giữa địch để mở Đọa Đày và cả combo. Hồi chiêu dài nên đừng phí để chạy lung tung.
+- **Duration Extender** (Cốt lõi giữa trận (10–22′)): Phù phép vào Áo Choàng Bay để áo bay lâu hơn, dịch chuyển ra xa hơn khi cần thoát. Sau này lên Superior Duration.
+- **Superior Cooldown** (Cốt lõi giữa trận (10–22′)): Pocket đánh theo vòng hồi chiêu, chiêu lên lại nhanh là giao tranh liên tục được. Nối từ Compress Cooldown.
+- **Superior Duration** (Sức mạnh cuối trận (20′+)): Đọa Đày lâu hơn, Áo Choàng Bay và buff súng của nó cũng lâu hơn, các món như Spirit Burn kéo dài theo. Có thể lấy sớm.
+- **Greater Expansion** (Sức mạnh cuối trận (20′+)): Tăng tầm mọi chiêu, Đọa Đày phủ được nhiều người hơn. Thêm chút kháng phép, siêu cuối trận cần ô thì bán. Thắng nhiều hơn món cùng giá 2,0%.
+- **Ethereal Shift** (Sức mạnh cuối trận (20′+)): Bấm để né cú dồn, chờ nạp đạn hoặc chờ chiêu hồi. Có món này Pocket rất khó chết. Thắng nhiều hơn món cùng giá 3,9%.
+- **Diviner's Kevlar** (Sức mạnh cuối trận (20′+)): Mỗi lần mở Đọa Đày là có lá chắn và thêm AP. Món giao tranh tổng cuối trận. Thắng nhiều hơn món cùng giá 4,2%.
+- **Cheat Death** (Sức mạnh cuối trận (20′+)): Sống qua cú dồn chí mạng khi lao vào cuối trận, rồi dùng Áo Choàng Bay hay Va Li Phù Thủy chạy về. Có thể lấy sớm nếu hay bị bắt. Thắng nhiều hơn món cùng giá 5,4%.
+- **Spiritual Overflow** (Món mạnh thay thế): Bắn trúng tướng để có tốc bắn, AP và hút máu phép, chỉ tốn một ô. Thay được Spellslinger, stat đi kèm còn tốt hơn. Thắng nhiều hơn món cùng giá 3,2%.
+- **Indomitable** (Món mạnh thay thế): Tự giải khống chế cứng. Gặp Mo & Krill hay chiêu khóa người nặng thì lấy. Thắng nhiều hơn món cùng giá 2,0%.
+- **Divine Barrier** (Món mạnh thay thế): Lá chắn khi lao vào, kèm xóa hiệu ứng bất lợi. Siêu cuối trận thay cho Dispel Magic. Thắng nhiều hơn món cùng giá 2,3%.
+- **Spirit Burn** (Chống hồi máu): Đọa Đày và Mưa Đạn dễ kích lên nhiều đứa cùng lúc, đốt thêm và cắt hồi máu. Kích được cả đám là gần như thắng giao tranh. Có rồi thì bán Healbane. Thắng ít hơn món cùng giá 1,9% nhưng lối này gần như phải có.
+- **Crippling Headshot** (Chống hồi máu): Trúng đầu là giảm kháng và cắt hồi máu. Gặp đội nhiều kháng hay nhiều tank thì lấy.
+- **Spellbreaker** (Kháng phép): Giảm mạnh cú dồn phép lớn tiếp theo. Gặp Holliday, Talon hay tướng burst phép thì lấy.
+- **Counterspell** (Kháng phép): Va Li Phù Thủy là đường thoát, lúc nó đang hồi thì gạt chiêu địch ném vào mình. Chặn được cả choáng có thể đoán trước.
+- **Reactive Barrier** (Giải khống chế): Có lá chắn mỗi lần dính choáng. Lane gặp nhiều choáng thì thay Battle Vest bằng món này. Sau này lên Indomitable.
+- **Dispel Magic** (Giải khống chế): Bị câm lặng hay Slowing Hex mà không chui va li được là chết. Món này xóa hết, gần như trận nào cũng đáng.
+- **Debuff Reducer** (Giải khống chế): Làm chậm, câm lặng, choáng đều ngắn lại, sớm chui được vào Va Li Phù Thủy. Gặp Paradox, Lady Geist thì lấy, sau lên Unstoppable.
 
 </details>
 
@@ -2460,36 +2460,36 @@ Kỹ năng: `2 2 3 3 1 3 4 2 2 1 1 1 3 4 4` · nâng tối đa 2. Áo Choàng Ba
 
 <details><summary>Chú thích từng món</summary>
 
-- **Restorative Shot** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. Món tạm: bán khi hết ô (thường quanh ~29′). 73% người chơi lối này mua.
-- **Extra Regen** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. Món tạm: bán khi hết ô (thường quanh ~29′). 65% người chơi lối này mua.
-- **Mystic Burst** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Mảnh của Tankbuster: giữ lại, nâng lên Tankbuster khoảng ~19′ (nâng cấp không tốn thêm ô). 88% người chơi lối này mua.
-- **Mystic Expansion** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Phù phép vào kỹ năng 1 (Mưa Đạn). Mảnh của Greater Expansion: giữ lại, nâng lên Greater Expansion khoảng ~27′ (nâng cấp không tốn thêm ô). 98% người chơi lối này mua.
-- **Grit** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. Thắng +2.0% so với món cùng giá mua cùng lúc.
-- **Monster Rounds** (Đi rừng & lên tiền): Farm: +25% sát thương lên lính và quái rừng — dọn rừng nhanh hơn. 69% người chơi lối này mua.
-- **Enchanter's Emblem** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Món đặc trưng của lối AP Trâu — các lối khác hầu như không mua. 84% người chơi lối này mua.
-- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Phù phép vào kỹ năng 2 (Áo Choàng Bay). Mảnh của Superior Cooldown: giữ lại, nâng lên Superior Cooldown khoảng ~22′ (nâng cấp không tốn thêm ô). 72% người chơi lối này mua.
-- **Tankbuster** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Nâng từ Mystic Burst mua trước đó. 99% người chơi lối này mua.
-- **Warp Stone** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. 87% người chơi lối này mua.
-- **Majestic Leap** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. 99% người chơi lối này mua.
-- **Duration Extender** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Phù phép vào kỹ năng 2 (Áo Choàng Bay). Mảnh của Superior Duration: giữ lại, nâng lên Superior Duration khoảng ~25′ (nâng cấp không tốn thêm ô). 80% người chơi lối này mua.
-- **Superior Cooldown** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Nâng từ Compress Cooldown mua trước đó. 88% người chơi lối này mua.
-- **Superior Duration** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Nâng từ Duration Extender mua trước đó. 99% người chơi lối này mua.
-- **Greater Expansion** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Nâng từ Mystic Expansion mua trước đó. Thắng +2.0% so với món cùng giá mua cùng lúc. 88% người chơi lối này mua.
-- **Ethereal Shift** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Thắng +3.9% so với món cùng giá mua cùng lúc. 95% người chơi lối này mua.
-- **Diviner's Kevlar** (Sức mạnh cuối trận (20′+)): Cuối trận: giúp sống sót và giữ giao tranh lâu. Thắng +4.2% so với món cùng giá mua cùng lúc. 74% người chơi lối này mua.
-- **Cheat Death** (Sức mạnh cuối trận (20′+)): Cuối trận: giúp sống sót và giữ giao tranh lâu. Thắng +5.4% so với món cùng giá mua cùng lúc. 83% người chơi lối này mua.
-- **Torment Pulse** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Thắng +3.4% so với món cùng giá mua cùng lúc.
-- **Phantom Strike** (Món mạnh thay thế): Thay thế: món trâu / tiện ích mạnh khác. Thắng +2.8% so với món cùng giá mua cùng lúc.
-- **Spiritual Overflow** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +3.2% so với món cùng giá mua cùng lúc.
-- **Indomitable** (Món mạnh thay thế): Chống sát thương kỹ năng (+10% kháng phép) — mua khi địch nhiều tướng phép. Nâng từ Reactive Barrier mua trước đó. Thắng +2.0% so với món cùng giá mua cùng lúc.
-- **Crippling Headshot** (Chống hồi máu): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu.
-- **Spirit Burn** (Chống hồi máu): Khắc chế hồi máu: giảm 70% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Lưu ý: thắng −1.9% so với món cùng giá — giữ vì gần như bắt buộc với lối này. 88% người chơi lối này mua.
-- **Witchmail** (Kháng phép): Chống sát thương kỹ năng (+22% kháng phép) — mua khi địch nhiều tướng phép. Thắng +2.7% so với món cùng giá mua cùng lúc.
-- **Spellbreaker** (Kháng phép): Chống sát thương kỹ năng (+18% kháng phép) — mua khi địch nhiều tướng phép.
-- **Counterspell** (Kháng phép): Chống sát thương kỹ năng — mua khi địch nhiều tướng phép. 63% người chơi lối này mua.
-- **Reactive Barrier** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. Mảnh của Indomitable: giữ lại, nâng lên Indomitable khoảng ~39′ (nâng cấp không tốn thêm ô). 79% người chơi lối này mua.
-- **Dispel Magic** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. 96% người chơi lối này mua.
-- **Divine Barrier** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. Thắng +2.3% so với món cùng giá mua cùng lúc.
+- **Restorative Shot** (Đi đường (0–10′)): Hồi máu ở lane mà vẫn đánh hổ được, gặp tướng to con thì hồi càng nhiều. Sau bán lấy ô. Thường bán quanh phút 29.
+- **Extra Regen** (Đi đường (0–10′)): Hồi máu rẻ và an toàn nhất ở lane. Cần ô thì bán, nhưng nhớ nâng Grit lên một món lá chắn trước. Thường bán quanh phút 29.
+- **Mystic Burst** (Đi đường (0–10′)): Thêm cú nổ sớm để cướp quái và cấu máu, Áo Choàng Bay lần nào cũng kích được. Sau ghép lên Tankbuster.
+- **Mystic Expansion** (Đi đường (0–10′)): Phù phép vào Mưa Đạn cho vùng nổ rộng ra, ngắm dễ hơn hẳn. Mảnh lên Greater Expansion.
+- **Grit** (Đi đường (0–10′)): Lá chắn để đổi máu và đỡ bị lao vào khi va li đang hồi. Sau nâng lên món lá chắn hợp trận. Thắng nhiều hơn món cùng giá 2,0%.
+- **Monster Rounds** (Đi rừng & lên tiền): Đẩy lính và dọn quái đầu trận nhanh hơn. Giữ lại để lên Cultist Sacrifice.
+- **Enchanter's Emblem** (Cốt lõi giữa trận (10–22′)): Pocket sẵn kháng phép thấp, món này bù lại khi còn khỏe. Lane gặp tướng phép thì thay Battle Vest. Món riêng của lối AP Trâu, lối khác ít mua.
+- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Phù phép vào Áo Choàng Bay để có thêm lượt dịch chuyển đánh và chạy. Sau lên Superior Cooldown.
+- **Tankbuster** (Cốt lõi giữa trận (10–22′)): Cú mở đầu nổ mạnh, xuyên kháng phép mà không tốn nhiều tiền. Lưu ý cộng dồn khuếch đại của Mưa Đạn không tăng phần sát thương này.
+- **Warp Stone** (Cốt lõi giữa trận (10–22′)): Lướt thẳng ra khỏi giao tranh kèm kháng đạn. Hợp khi Pocket đánh nhau liên tục và cần thêm đường thoát.
+- **Majestic Leap** (Cốt lõi giữa trận (10–22′)): Bay lên cao rồi đáp vào giữa địch để mở Đọa Đày và cả combo. Hồi chiêu dài nên đừng phí để chạy lung tung.
+- **Duration Extender** (Cốt lõi giữa trận (10–22′)): Phù phép vào Áo Choàng Bay để áo bay lâu hơn, dịch chuyển ra xa hơn khi cần thoát. Sau này lên Superior Duration.
+- **Superior Cooldown** (Cốt lõi giữa trận (10–22′)): Pocket đánh theo vòng hồi chiêu, chiêu lên lại nhanh là giao tranh liên tục được. Nối từ Compress Cooldown.
+- **Superior Duration** (Sức mạnh cuối trận (20′+)): Đọa Đày lâu hơn, Áo Choàng Bay và buff súng của nó cũng lâu hơn, các món như Spirit Burn kéo dài theo. Có thể lấy sớm.
+- **Greater Expansion** (Sức mạnh cuối trận (20′+)): Tăng tầm mọi chiêu, Đọa Đày phủ được nhiều người hơn. Thêm chút kháng phép, siêu cuối trận cần ô thì bán. Thắng nhiều hơn món cùng giá 2,0%.
+- **Ethereal Shift** (Sức mạnh cuối trận (20′+)): Bấm để né cú dồn, chờ nạp đạn hoặc chờ chiêu hồi. Có món này Pocket rất khó chết. Thắng nhiều hơn món cùng giá 3,9%.
+- **Diviner's Kevlar** (Sức mạnh cuối trận (20′+)): Mỗi lần mở Đọa Đày là có lá chắn và thêm AP. Món giao tranh tổng cuối trận. Thắng nhiều hơn món cùng giá 4,2%.
+- **Cheat Death** (Sức mạnh cuối trận (20′+)): Sống qua cú dồn chí mạng khi lao vào cuối trận, rồi dùng Áo Choàng Bay hay Va Li Phù Thủy chạy về. Có thể lấy sớm nếu hay bị bắt. Thắng nhiều hơn món cùng giá 5,4%.
+- **Torment Pulse** (Món mạnh thay thế): Tự đánh hai đứa gần nhất, bắt người và dọn lính khá ổn. Thích thì mua, không phải đồ chính. Thắng nhiều hơn món cùng giá 3,4%.
+- **Phantom Strike** (Món mạnh thay thế): Kéo đứa đang bay xuống và tước vũ khí. Cuối trận gặp tướng bay hay carry súng thì thay Cultist Sacrifice. Thắng nhiều hơn món cùng giá 2,8%.
+- **Spiritual Overflow** (Món mạnh thay thế): Bắn trúng tướng để có tốc bắn, AP và hút máu phép, chỉ tốn một ô. Thay được Spellslinger, stat đi kèm còn tốt hơn. Thắng nhiều hơn món cùng giá 3,2%.
+- **Indomitable** (Món mạnh thay thế): Tự giải khống chế cứng. Gặp Mo & Krill hay chiêu khóa người nặng thì lấy. Thắng nhiều hơn món cùng giá 2,0%.
+- **Crippling Headshot** (Chống hồi máu): Trúng đầu là giảm kháng và cắt hồi máu. Gặp đội nhiều kháng hay nhiều tank thì lấy.
+- **Spirit Burn** (Chống hồi máu): Đọa Đày và Mưa Đạn dễ kích lên nhiều đứa cùng lúc, đốt thêm và cắt hồi máu. Kích được cả đám là gần như thắng giao tranh. Có rồi thì bán Healbane. Thắng ít hơn món cùng giá 1,9% nhưng lối này gần như phải có.
+- **Witchmail** (Kháng phép): Bị đánh phép nặng là chiêu hồi nhanh hơn. Chỉ ổn cuối trận khi đi lối AP Trâu. Thắng nhiều hơn món cùng giá 2,7%.
+- **Spellbreaker** (Kháng phép): Giảm mạnh cú dồn phép lớn tiếp theo. Gặp Holliday, Talon hay tướng burst phép thì lấy.
+- **Counterspell** (Kháng phép): Va Li Phù Thủy là đường thoát, lúc nó đang hồi thì gạt chiêu địch ném vào mình. Chặn được cả choáng có thể đoán trước.
+- **Reactive Barrier** (Giải khống chế): Có lá chắn mỗi lần dính choáng. Lane gặp nhiều choáng thì thay Battle Vest bằng món này. Sau này lên Indomitable.
+- **Dispel Magic** (Giải khống chế): Bị câm lặng hay Slowing Hex mà không chui va li được là chết. Món này xóa hết, gần như trận nào cũng đáng.
+- **Divine Barrier** (Giải khống chế): Lá chắn khi lao vào, kèm xóa hiệu ứng bất lợi. Siêu cuối trận thay cho Dispel Magic. Thắng nhiều hơn món cùng giá 2,3%.
 
 </details>
 
@@ -2510,7 +2510,7 @@ Kỹ năng: `1 1 3 2 1 3 4 3 2 3 2 1 2 4 4` · nâng tối đa 3. Giáp Chuột 
 |---|---|---|
 | Đi đường (0–10′) | High-Velocity Rounds (~4′) · Extra Regen (~6′, bán sau) · Extra Health (~7′) · Opening Rounds (~8′) · Rapid Rounds (~9′) · Sprint Boots (~9′) | Mua lần lượt từ trái sang phải. Extra Regen, Extra Health, Sprint Boots để trụ lane. High-Velocity Rounds, Opening Rounds, Rapid Rounds để đánh lính và cấu máu. Món có giỏ đỏ là đồ tạm, hết ô thì bán. Món khác giữ lại để ghép đồ lớn. |
 | Đi rừng & lên tiền | Monster Rounds (~4′) | Đẩy lane xong hoặc lúc đổi lane thì vào rừng farm. Món này đánh quái rừng và lính nhanh hơn, lên tiền sớm. |
-| Cốt lõi giữa trận (10–22′) | Swift Striker (~12′) · Mystic Expansion (~13′, phù phép 1, Δ +1.9) · Battle Vest (~13′) · Enduring Speed (~15′) · Fortitude (~16′) · Fleetfoot (~17′) · Compress Cooldown (~19′, Δ +2.3) · Ballistic Enchantment (~21′, phù phép 1) | Mấy món làm nên sức mạnh của lối Tank, cố có đủ trước phút 22. Lên đồ: Mystic Expansion (~13′) → Ballistic Enchantment (~21′), Sprint Boots (~9′) → Enduring Speed (~15′), Extra Health (~7′) → Fortitude (~16′), Rapid Rounds (~9′) → Swift Striker (~12′). |
+| Cốt lõi giữa trận (10–22′) | Swift Striker (~12′) · Mystic Expansion (~13′, phù phép 1, Δ +1.9) · Battle Vest (~13′) · Enduring Speed (~15′) · Fortitude (~16′) · Fleetfoot (~17′) · Compress Cooldown (~19′, phù phép 3, Δ +2.3) · Ballistic Enchantment (~21′, phù phép 1) | Mấy món làm nên sức mạnh của lối Tank, cố có đủ trước phút 22. Lên đồ: Mystic Expansion (~13′) → Ballistic Enchantment (~21′), Sprint Boots (~9′) → Enduring Speed (~15′), Extra Health (~7′) → Fortitude (~16′), Rapid Rounds (~9′) → Swift Striker (~12′). |
 | Sức mạnh cuối trận (20′+) | Superior Cooldown (~25′, Δ +1.9) · Spirit Resilience (~26′) · Siphon Bullets (~32′) · Spellslinger (~34′, Δ +2.8) · Frenzy (~38′, Δ +4.2) | Đồ lớn khi trận kéo dài, đủ tiền thì mua từ trái sang. Lên đồ: Compress Cooldown (~19′) → Superior Cooldown (~25′). Hết ô thì bán theo thứ tự: Extra Regen. |
 | Món mạnh thay thế | Greater Expansion (~23′, Δ +3.4) · Hollow Point (~27′, Δ +4.2) · Lucky Shot (~37′, Δ +3.7) · Silencer (~39′, Δ +2.7) | Cùng giá nhưng thắng nhiều hơn. Đủ đồ chính rồi thì có thể đổi vào thay một món cuối trận. |
 | Chống hồi máu | Inhibitor (~37′) | Đối thủ hồi máu nhiều (tướng tự hồi, đồ hút máu, có người hồi cho cả đội) thì mua. Trúng đòn là nó hồi ít hẳn, dễ hạ hơn. |
@@ -2520,38 +2520,38 @@ Kỹ năng: `1 1 3 2 1 3 4 3 2 3 2 1 2 4 4` · nâng tối đa 3. Giáp Chuột 
 
 <details><summary>Chú thích từng món</summary>
 
-- **High-Velocity Rounds** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. 86% người chơi lối này mua.
-- **Extra Regen** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. Món tạm: bán khi hết ô (thường quanh ~30′). 73% người chơi lối này mua.
-- **Extra Health** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. Mảnh của Fortitude: giữ lại, nâng lên Fortitude khoảng ~16′ (nâng cấp không tốn thêm ô). 100% người chơi lối này mua.
-- **Opening Rounds** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. 84% người chơi lối này mua.
-- **Rapid Rounds** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. Mảnh của Swift Striker: giữ lại, nâng lên Swift Striker khoảng ~12′ (nâng cấp không tốn thêm ô).
-- **Sprint Boots** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. Mảnh của Enduring Speed: giữ lại, nâng lên Enduring Speed khoảng ~15′ (nâng cấp không tốn thêm ô).
-- **Monster Rounds** (Đi rừng & lên tiền): Farm: +25% sát thương lên lính và quái rừng — dọn rừng nhanh hơn. 80% người chơi lối này mua.
-- **Swift Striker** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Nâng từ Rapid Rounds mua trước đó. 68% người chơi lối này mua.
-- **Mystic Expansion** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Phù phép vào kỹ năng 1 (Lựu Đạn Phế Liệu). Mảnh của Greater Expansion: giữ lại, nâng lên Greater Expansion khoảng ~23′ (nâng cấp không tốn thêm ô). Thắng +1.9% so với món cùng giá mua cùng lúc.
-- **Battle Vest** (Cốt lõi giữa trận (10–22′)): Chống sát thương súng (+18% kháng đạn) — mua khi địch có tướng súng mạnh.
-- **Enduring Speed** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Nâng từ Sprint Boots mua trước đó. 90% người chơi lối này mua.
-- **Fortitude** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Nâng từ Extra Health mua trước đó. 95% người chơi lối này mua.
-- **Fleetfoot** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. 74% người chơi lối này mua.
-- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Mảnh của Superior Cooldown: giữ lại, nâng lên Superior Cooldown khoảng ~25′ (nâng cấp không tốn thêm ô). Thắng +2.3% so với món cùng giá mua cùng lúc.
-- **Ballistic Enchantment** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Phù phép vào kỹ năng 1 (Lựu Đạn Phế Liệu). Nâng từ Mystic Expansion mua trước đó. 90% người chơi lối này mua.
-- **Superior Cooldown** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Nâng từ Compress Cooldown mua trước đó. Thắng +1.9% so với món cùng giá mua cùng lúc. 89% người chơi lối này mua.
-- **Spirit Resilience** (Sức mạnh cuối trận (20′+)): Chống sát thương kỹ năng (+30% kháng phép) — mua khi địch nhiều tướng phép. 98% người chơi lối này mua.
-- **Siphon Bullets** (Sức mạnh cuối trận (20′+)): Cuối trận: giúp sống sót và giữ giao tranh lâu. 95% người chơi lối này mua.
-- **Spellslinger** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Thắng +2.8% so với món cùng giá mua cùng lúc. 79% người chơi lối này mua.
-- **Frenzy** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Thắng +4.2% so với món cùng giá mua cùng lúc.
-- **Greater Expansion** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Nâng từ Mystic Expansion mua trước đó. Thắng +3.4% so với món cùng giá mua cùng lúc.
-- **Hollow Point** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +4.2% so với món cùng giá mua cùng lúc.
-- **Lucky Shot** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +3.7% so với món cùng giá mua cùng lúc.
-- **Silencer** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +2.7% so với món cùng giá mua cùng lúc.
-- **Inhibitor** (Chống hồi máu): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. 60% người chơi lối này mua.
-- **Witchmail** (Kháng phép): Chống sát thương kỹ năng (+22% kháng phép) — mua khi địch nhiều tướng phép. 69% người chơi lối này mua.
-- **Spellbreaker** (Kháng phép): Chống sát thương kỹ năng (+18% kháng phép) — mua khi địch nhiều tướng phép. Lưu ý: thắng −1.5% so với món cùng giá — giữ vì gần như bắt buộc với lối này. 71% người chơi lối này mua.
-- **Indomitable** (Kháng phép): Chống sát thương kỹ năng (+10% kháng phép) — mua khi địch nhiều tướng phép.
-- **Juggernaut** (Kháng đạn): Chống sát thương súng — mua khi địch có tướng súng mạnh. Lưu ý: thắng −2.0% so với món cùng giá — giữ vì gần như bắt buộc với lối này. 86% người chơi lối này mua.
-- **Debuff Reducer** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế.
-- **Divine Barrier** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói.
-- **Dispel Magic** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. Lưu ý: thắng −2.0% so với món cùng giá — giữ vì gần như bắt buộc với lối này. 66% người chơi lối này mua.
+- **High-Velocity Rounds** (Đi đường (0–10′)): Đạn Rat King bay chậm, có món này bắn trúng dễ hơn hẳn và cấu lane tốt hơn. Sau bán hoặc lên Opening Rounds.
+- **Extra Regen** (Đi đường (0–10′)): Giáp Chuột Hoàng Gia chỉ hứng đạn, không đỡ được mấy cú cấu lặt vặt. Lane bị ép thì mua, cần ô thì bán đầu tiên. Thường bán quanh phút 30.
+- **Extra Health** (Đi đường (0–10′)): Giáp Chuột Hoàng Gia cho lá chắn theo máu tối đa, máu càng nhiều giáp càng dày. Rẻ và luôn đáng, sau lên Fortitude.
+- **Opening Rounds** (Đi đường (0–10′)): Bắn đau hơn lên đứa còn nhiều máu, cấu lane rất tốt. Hết ô thì bán.
+- **Rapid Rounds** (Đi đường (0–10′)): Rat King bắn khá chậm, thêm chút tốc bắn là cảm giác khác hẳn. Sau lên Burst Fire hoặc Swift Striker.
+- **Sprint Boots** (Đi đường (0–10′)): Rat King đi chậm, cần tốc chạy để quay lại lane và đi đường hầm. Sau lên Enduring Speed.
+- **Monster Rounds** (Đi rừng & lên tiền): Dọn lính nhanh và chịu ít sát thương từ lính hơn. Hết ô thì bán, không cần lên Cultist Sacrifice.
+- **Swift Striker** (Cốt lõi giữa trận (10–22′)): Thêm tốc bắn ở lane. Đang feed đi hướng súng thì giữ, không thì cuối trận bán.
+- **Mystic Expansion** (Cốt lõi giữa trận (10–22′)): Phù phép vào Lựu Đạn Phế Liệu cho vùng nổ rộng ra, địch khó né và farm dễ hơn. Sau lên Ballistic Enchantment. Sau này lên Greater Expansion. Thắng nhiều hơn món cùng giá 1,9%.
+- **Battle Vest** (Cốt lõi giữa trận (10–22′)): Còn khỏe là có kháng đạn và thêm sát thương, gặp lane súng thì lấy. Cuối trận bán khi thiếu ô.
+- **Enduring Speed** (Cốt lõi giữa trận (10–22′)): Địch thoát khỏi Lựu Đạn Phế Liệu bằng cách làm chậm bạn. Món này cho tốc chạy và chống làm chậm, sau lên Juggernaut.
+- **Fortitude** (Cốt lõi giữa trận (10–22′)): Thêm máu là giáp mỗi lần bật dày hơn, lại hồi máu giữa các pha. Đi roam và giao tranh liên tục rất sướng.
+- **Fleetfoot** (Cốt lõi giữa trận (10–22′)): Bắn không bị chậm, trượt xa hơn, bấm lên để đuổi theo mục tiêu. Món súng hợp nhất sau mốc đồ xanh.
+- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Phù phép vào Giáp Chuột Hoàng Gia để bật giáp thường hơn, dội đạn ngược nhiều hơn. Mua sau Fortitude để trụ map lâu. Sau này lên Superior Cooldown. Thắng nhiều hơn món cùng giá 2,3%.
+- **Ballistic Enchantment** (Cốt lõi giữa trận (10–22′)): Phù phép vào Lựu Đạn Phế Liệu: mỗi tướng bị nổ trúng cộng thêm sát thương súng một lúc. Thích Bầy Chuột hơn thì đặt vào đó cũng được.
+- **Superior Cooldown** (Sức mạnh cuối trận (20′+)): Lựu đạn, chuột và giáp đều lên lại sớm hơn, giáp bật nhiều thì dội đạn nhiều. Lấy giữa trận, chiêu cuối cũng quay vòng nhanh. Thắng nhiều hơn món cùng giá 1,9%.
+- **Spirit Resilience** (Sức mạnh cuối trận (20′+)): Giáp chỉ dội đạn, không chặn phép. Gặp từ hai tướng phép trở lên hoặc đồ đốt máu kiểu Decay, Scourge thì lấy.
+- **Siphon Bullets** (Sức mạnh cuối trận (20′+)): Món mạnh nhất của Rat King cho giao tranh tuyến đầu kéo dài. Bắn vào tank là hút máu tối đa của nó, có thể mua sớm.
+- **Spellslinger** (Sức mạnh cuối trận (20′+)): Lựu đạn, chuột, giáp hồi chiêu ngắn nên bấm xen giữa các loạt bắn để giữ cộng dồn tốc bắn và nạp đạn. Rat King nạp đạn chậm nên rất dễ chịu. Thắng nhiều hơn món cùng giá 2,8%.
+- **Frenzy** (Sức mạnh cuối trận (20′+)): Dưới nửa máu thì bùng chỉ số và hiệu ứng bất lợi hết nhanh hơn. Hợp kiểu đứng trước gồng đòn. Thắng nhiều hơn món cùng giá 4,2%.
+- **Greater Expansion** (Món mạnh thay thế): Lựu đạn to hơn, vùng cờ rộng hơn, chuột chạy xa hơn. Dư tiền hoặc hay dùng Lựu Đạn Phế Liệu thì lên. Thắng nhiều hơn món cùng giá 3,4%.
+- **Hollow Point** (Món mạnh thay thế): Bắn đau hơn khi còn khỏe và giảm kháng đạn của địch. Món súng cho lối Build Gun. Thắng nhiều hơn món cùng giá 4,2%.
+- **Lucky Shot** (Món mạnh thay thế): Thêm sát thương súng đều tay. Mua khi đã đủ đồ chính và không biết lấy gì nữa. Thắng nhiều hơn món cùng giá 3,7%.
+- **Silencer** (Món mạnh thay thế): Đạn tích câm lặng, khóa chiêu đứa đang dồn mình. Gặp đội toàn tướng phép thì rất ngon. Thắng nhiều hơn món cùng giá 2,7%.
+- **Inhibitor** (Chống hồi máu): Đứa đang bị bạn bắn đánh yếu đi và hồi ít hơn. Gặp carry đang feed hoặc đội hồi nhiều như Victor thì lấy.
+- **Witchmail** (Kháng phép): Lá chắn từ giáp không ăn kháng nên máu phía sau cần kháng phép. Bị dồn phép là hồi chiêu ngẫu nhiên, cứ xả Giáp Chuột Hoàng Gia liên tục.
+- **Spellbreaker** (Kháng phép): Giáp không đỡ phép, món này cắt mạnh cú phép lớn kế tiếp. Gặp tướng nổ phép thì lấy. Thắng ít hơn món cùng giá 1,5% nhưng lối này gần như phải có.
+- **Indomitable** (Kháng phép): Chặn khống chế nhắm thẳng vào mình. Gặp Lash hay một đứa chuyên khóa bạn thì lấy.
+- **Juggernaut** (Kháng đạn): Món chống súng tốt nhất cho Rat King vì bạn muốn địch bắn vào giáp để dội đạn, không cần Plated Armor làm lệch đi. Thắng ít hơn món cùng giá 2,0% nhưng lối này gần như phải có.
+- **Debuff Reducer** (Giải khống chế): Rút ngắn khống chế và đốt máu. Gặp đội nhiều hiệu ứng thì lấy, sau lên Unstoppable.
+- **Divine Barrier** (Giải khống chế): Rat King đứng cạnh carry để che, ném cái này xóa hiệu ứng và cho lá chắn, dùng cho đồng đội còn hồi nhanh. Gặp Pocket thì lấy.
+- **Dispel Magic** (Giải khống chế): Bị làm chậm văng khỏi tầm cờ thì xóa hiệu ứng rồi chạy về đứng dưới cờ. Không biết lấy món giải gì thì lấy món này. Thắng ít hơn món cùng giá 2,0% nhưng lối này gần như phải có.
 
 </details>
 
@@ -2570,7 +2570,7 @@ Kỹ năng: `1 1 2 3 1 3 4 3 2 2 2 4 4 4 3` · nâng tối đa 2. Bầy Chuột 
 |---|---|---|
 | Đi đường (0–10′) | High-Velocity Rounds (~4′) · Extra Regen (~6′, bán sau) · Extra Health (~7′) · Opening Rounds (~8′) · Sprint Boots (~9′) | Mua lần lượt từ trái sang phải. Extra Regen, Extra Health, Sprint Boots để trụ lane. High-Velocity Rounds, Opening Rounds để đánh lính và cấu máu. Món có giỏ đỏ là đồ tạm, hết ô thì bán. Món khác giữ lại để ghép đồ lớn. |
 | Đi rừng & lên tiền | Monster Rounds (~4′) | Đẩy lane xong hoặc lúc đổi lane thì vào rừng farm. Món này đánh quái rừng và lính nhanh hơn, lên tiền sớm. |
-| Cốt lõi giữa trận (10–22′) | Mystic Expansion (~13′, phù phép 1, Δ +1.9) · Battle Vest (~13′) · Enduring Speed (~15′) · Fortitude (~16′) · Fleetfoot (~17′) · Compress Cooldown (~19′, phù phép 4, Δ +2.3) · Ballistic Enchantment (~21′, phù phép 1) | Mấy món làm nên sức mạnh của lối Gun-AP, cố có đủ trước phút 22. Lên đồ: Sprint Boots (~9′) → Enduring Speed (~15′), Extra Health (~7′) → Fortitude (~16′), Mystic Expansion (~13′) → Ballistic Enchantment (~21′). |
+| Cốt lõi giữa trận (10–22′) | Mystic Expansion (~13′, phù phép 1, Δ +1.9) · Battle Vest (~13′) · Enduring Speed (~15′) · Fortitude (~16′) · Fleetfoot (~17′) · Compress Cooldown (~19′, phù phép 3, Δ +2.3) · Ballistic Enchantment (~21′, phù phép 1) | Mấy món làm nên sức mạnh của lối Gun-AP, cố có đủ trước phút 22. Lên đồ: Sprint Boots (~9′) → Enduring Speed (~15′), Extra Health (~7′) → Fortitude (~16′), Mystic Expansion (~13′) → Ballistic Enchantment (~21′). |
 | Sức mạnh cuối trận (20′+) | Berserker (~23′) · Superior Cooldown (~25′, Δ +1.9) · Spellslinger (~34′, Δ +2.8) · Colossus (~35′) · Frenzy (~38′, Δ +4.2) | Đồ lớn khi trận kéo dài, đủ tiền thì mua từ trái sang. Lên đồ: Compress Cooldown (~19′) → Superior Cooldown (~25′), Extra Health (~7′) → Colossus (~35′). Hết ô thì bán theo thứ tự: Extra Regen. |
 | Món mạnh thay thế | Greater Expansion (~23′, Δ +3.4) · Mystic Reverb (~33′, phù phép 1, Δ +3.5) · Lucky Shot (~37′, Δ +3.7) · Silencer (~39′, Δ +2.7) | Cùng giá nhưng thắng nhiều hơn. Đủ đồ chính rồi thì có thể đổi vào thay một món cuối trận. |
 | Chống hồi máu | Crippling Headshot (~37′) · Spirit Burn (~37′) · Inhibitor (~37′) | Đối thủ hồi máu nhiều (tướng tự hồi, đồ hút máu, có người hồi cho cả đội) thì mua. Trúng đòn là nó hồi ít hẳn, dễ hạ hơn. |
@@ -2580,38 +2580,38 @@ Kỹ năng: `1 1 2 3 1 3 4 3 2 2 2 4 4 4 3` · nâng tối đa 2. Bầy Chuột 
 
 <details><summary>Chú thích từng món</summary>
 
-- **High-Velocity Rounds** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. 82% người chơi lối này mua.
-- **Extra Regen** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. Món tạm: bán khi hết ô (thường quanh ~30′). 97% người chơi lối này mua.
-- **Extra Health** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. Mảnh của Colossus: giữ lại, nâng lên Colossus khoảng ~35′ (nâng cấp không tốn thêm ô). 97% người chơi lối này mua.
-- **Opening Rounds** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. 100% người chơi lối này mua.
-- **Sprint Boots** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. Mảnh của Enduring Speed: giữ lại, nâng lên Enduring Speed khoảng ~15′ (nâng cấp không tốn thêm ô). 79% người chơi lối này mua.
-- **Monster Rounds** (Đi rừng & lên tiền): Farm: +25% sát thương lên lính và quái rừng — dọn rừng nhanh hơn. 76% người chơi lối này mua.
-- **Mystic Expansion** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Phù phép vào kỹ năng 1 (Lựu Đạn Phế Liệu). Mảnh của Greater Expansion: giữ lại, nâng lên Greater Expansion khoảng ~23′ (nâng cấp không tốn thêm ô). Thắng +1.9% so với món cùng giá mua cùng lúc.
-- **Battle Vest** (Cốt lõi giữa trận (10–22′)): Chống sát thương súng (+18% kháng đạn) — mua khi địch có tướng súng mạnh. Món đặc trưng của lối Gun-AP — các lối khác hầu như không mua. 97% người chơi lối này mua.
-- **Enduring Speed** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Nâng từ Sprint Boots mua trước đó. 100% người chơi lối này mua.
-- **Fortitude** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Nâng từ Extra Health mua trước đó. 100% người chơi lối này mua.
-- **Fleetfoot** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối.
-- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Phù phép vào kỹ năng 4 (Chuột Quốc Muôn Năm!). Mảnh của Superior Cooldown: giữ lại, nâng lên Superior Cooldown khoảng ~25′ (nâng cấp không tốn thêm ô). Thắng +2.3% so với món cùng giá mua cùng lúc. 74% người chơi lối này mua.
-- **Ballistic Enchantment** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Phù phép vào kỹ năng 1 (Lựu Đạn Phế Liệu). Nâng từ Mystic Expansion mua trước đó.
-- **Berserker** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. 100% người chơi lối này mua.
-- **Superior Cooldown** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Nâng từ Compress Cooldown mua trước đó. Thắng +1.9% so với món cùng giá mua cùng lúc. 98% người chơi lối này mua.
-- **Spellslinger** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Thắng +2.8% so với món cùng giá mua cùng lúc. 82% người chơi lối này mua.
-- **Colossus** (Sức mạnh cuối trận (20′+)): Cuối trận: giúp sống sót và giữ giao tranh lâu. Nâng từ Extra Health mua trước đó. 100% người chơi lối này mua.
-- **Frenzy** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Thắng +4.2% so với món cùng giá mua cùng lúc. 74% người chơi lối này mua.
-- **Greater Expansion** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Nâng từ Mystic Expansion mua trước đó. Thắng +3.4% so với món cùng giá mua cùng lúc.
-- **Mystic Reverb** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Phù phép vào kỹ năng 1 (Lựu Đạn Phế Liệu). Thắng +3.5% so với món cùng giá mua cùng lúc.
-- **Lucky Shot** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +3.7% so với món cùng giá mua cùng lúc.
-- **Silencer** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +2.7% so với món cùng giá mua cùng lúc.
-- **Crippling Headshot** (Chống hồi máu): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu.
-- **Spirit Burn** (Chống hồi máu): Khắc chế hồi máu: giảm 70% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu.
-- **Inhibitor** (Chống hồi máu): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu.
-- **Witchmail** (Kháng phép): Chống sát thương kỹ năng (+22% kháng phép) — mua khi địch nhiều tướng phép.
-- **Spirit Resilience** (Kháng phép): Chống sát thương kỹ năng (+30% kháng phép) — mua khi địch nhiều tướng phép.
-- **Indomitable** (Kháng phép): Chống sát thương kỹ năng (+10% kháng phép) — mua khi địch nhiều tướng phép.
-- **Juggernaut** (Kháng đạn): Chống sát thương súng — mua khi địch có tướng súng mạnh. Lưu ý: thắng −2.0% so với món cùng giá — giữ vì gần như bắt buộc với lối này.
-- **Debuff Reducer** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế.
-- **Reactive Barrier** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói.
-- **Dispel Magic** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. Lưu ý: thắng −2.0% so với món cùng giá — giữ vì gần như bắt buộc với lối này.
+- **High-Velocity Rounds** (Đi đường (0–10′)): Đạn Rat King bay chậm, có món này bắn trúng dễ hơn hẳn và cấu lane tốt hơn. Sau bán hoặc lên Opening Rounds.
+- **Extra Regen** (Đi đường (0–10′)): Giáp Chuột Hoàng Gia chỉ hứng đạn, không đỡ được mấy cú cấu lặt vặt. Lane bị ép thì mua, cần ô thì bán đầu tiên. Thường bán quanh phút 30.
+- **Extra Health** (Đi đường (0–10′)): Giáp Chuột Hoàng Gia cho lá chắn theo máu tối đa, máu càng nhiều giáp càng dày. Rẻ và luôn đáng, sau lên Fortitude. Sau này lên Colossus.
+- **Opening Rounds** (Đi đường (0–10′)): Bắn đau hơn lên đứa còn nhiều máu, cấu lane rất tốt. Hết ô thì bán.
+- **Sprint Boots** (Đi đường (0–10′)): Rat King đi chậm, cần tốc chạy để quay lại lane và đi đường hầm. Sau lên Enduring Speed.
+- **Monster Rounds** (Đi rừng & lên tiền): Dọn lính nhanh và chịu ít sát thương từ lính hơn. Hết ô thì bán, không cần lên Cultist Sacrifice.
+- **Mystic Expansion** (Cốt lõi giữa trận (10–22′)): Phù phép vào Lựu Đạn Phế Liệu cho vùng nổ rộng ra, địch khó né và farm dễ hơn. Sau lên Ballistic Enchantment. Sau này lên Greater Expansion. Thắng nhiều hơn món cùng giá 1,9%.
+- **Battle Vest** (Cốt lõi giữa trận (10–22′)): Còn khỏe là có kháng đạn và thêm sát thương, gặp lane súng thì lấy. Cuối trận bán khi thiếu ô. Món riêng của lối Gun-AP, lối khác ít mua.
+- **Enduring Speed** (Cốt lõi giữa trận (10–22′)): Địch thoát khỏi Lựu Đạn Phế Liệu bằng cách làm chậm bạn. Món này cho tốc chạy và chống làm chậm, sau lên Juggernaut.
+- **Fortitude** (Cốt lõi giữa trận (10–22′)): Thêm máu là giáp mỗi lần bật dày hơn, lại hồi máu giữa các pha. Đi roam và giao tranh liên tục rất sướng.
+- **Fleetfoot** (Cốt lõi giữa trận (10–22′)): Bắn không bị chậm, trượt xa hơn, bấm lên để đuổi theo mục tiêu. Món súng hợp nhất sau mốc đồ xanh.
+- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Phù phép vào Giáp Chuột Hoàng Gia để bật giáp thường hơn, dội đạn ngược nhiều hơn. Mua sau Fortitude để trụ map lâu. Sau này lên Superior Cooldown. Thắng nhiều hơn món cùng giá 2,3%.
+- **Ballistic Enchantment** (Cốt lõi giữa trận (10–22′)): Phù phép vào Lựu Đạn Phế Liệu: mỗi tướng bị nổ trúng cộng thêm sát thương súng một lúc. Thích Bầy Chuột hơn thì đặt vào đó cũng được.
+- **Berserker** (Sức mạnh cuối trận (20′+)): Bạn đứng trước hứng đòn, mỗi đòn nhận vào thành sát thương súng. Đi cùng Ballistic Enchantment trong giao tranh dài là bắn rất đau.
+- **Superior Cooldown** (Sức mạnh cuối trận (20′+)): Lựu đạn, chuột và giáp đều lên lại sớm hơn, giáp bật nhiều thì dội đạn nhiều. Lấy giữa trận, chiêu cuối cũng quay vòng nhanh. Thắng nhiều hơn món cùng giá 1,9%.
+- **Spellslinger** (Sức mạnh cuối trận (20′+)): Lựu đạn, chuột, giáp hồi chiêu ngắn nên bấm xen giữa các loạt bắn để giữ cộng dồn tốc bắn và nạp đạn. Rat King nạp đạn chậm nên rất dễ chịu. Thắng nhiều hơn món cùng giá 2,8%.
+- **Colossus** (Sức mạnh cuối trận (20′+)): Bật lúc lao vào để gồng khi bị dồn, làm chậm cả đám quanh mình. Máu tăng thì Giáp Chuột Hoàng Gia cũng dày theo.
+- **Frenzy** (Sức mạnh cuối trận (20′+)): Dưới nửa máu thì bùng chỉ số và hiệu ứng bất lợi hết nhanh hơn. Hợp kiểu đứng trước gồng đòn. Thắng nhiều hơn món cùng giá 4,2%.
+- **Greater Expansion** (Món mạnh thay thế): Lựu đạn to hơn, vùng cờ rộng hơn, chuột chạy xa hơn. Dư tiền hoặc hay dùng Lựu Đạn Phế Liệu thì lên. Thắng nhiều hơn món cùng giá 3,4%.
+- **Mystic Reverb** (Món mạnh thay thế): Phù phép vào Lựu Đạn Phế Liệu: thêm sát thương, làm chậm và hồi máu cho mỗi lần nổ. Thắng nhiều hơn món cùng giá 3,5%.
+- **Lucky Shot** (Món mạnh thay thế): Thêm sát thương súng đều tay. Mua khi đã đủ đồ chính và không biết lấy gì nữa. Thắng nhiều hơn món cùng giá 3,7%.
+- **Silencer** (Món mạnh thay thế): Đạn tích câm lặng, khóa chiêu đứa đang dồn mình. Gặp đội toàn tướng phép thì rất ngon. Thắng nhiều hơn món cùng giá 2,7%.
+- **Crippling Headshot** (Chống hồi máu): Cuối trận địch có đủ kháng thì xuyên luôn bằng trúng đầu, kèm cắt hồi máu. Không có thì bạn thành túi máu cho đội địch.
+- **Spirit Burn** (Chống hồi máu): Gây đủ phép là nổ và đốt kèm cắt hồi máu. Hợp lối Gun-AP khi Bầy Chuột với lựu đạn đánh đều.
+- **Inhibitor** (Chống hồi máu): Đứa đang bị bạn bắn đánh yếu đi và hồi ít hơn. Gặp carry đang feed hoặc đội hồi nhiều như Victor thì lấy.
+- **Witchmail** (Kháng phép): Lá chắn từ giáp không ăn kháng nên máu phía sau cần kháng phép. Bị dồn phép là hồi chiêu ngẫu nhiên, cứ xả Giáp Chuột Hoàng Gia liên tục.
+- **Spirit Resilience** (Kháng phép): Giáp chỉ dội đạn, không chặn phép. Gặp từ hai tướng phép trở lên hoặc đồ đốt máu kiểu Decay, Scourge thì lấy.
+- **Indomitable** (Kháng phép): Chặn khống chế nhắm thẳng vào mình. Gặp Lash hay một đứa chuyên khóa bạn thì lấy.
+- **Juggernaut** (Kháng đạn): Món chống súng tốt nhất cho Rat King vì bạn muốn địch bắn vào giáp để dội đạn, không cần Plated Armor làm lệch đi. Thắng ít hơn món cùng giá 2,0% nhưng lối này gần như phải có.
+- **Debuff Reducer** (Giải khống chế): Rút ngắn khống chế và đốt máu. Gặp đội nhiều hiệu ứng thì lấy, sau lên Unstoppable.
+- **Reactive Barrier** (Giải khống chế): Dính choáng là có lá chắn. Lane gặp nhiều choáng thì lấy, sau lên Indomitable.
+- **Dispel Magic** (Giải khống chế): Bị làm chậm văng khỏi tầm cờ thì xóa hiệu ứng rồi chạy về đứng dưới cờ. Không biết lấy món giải gì thì lấy món này. Thắng ít hơn món cùng giá 2,0% nhưng lối này gần như phải có.
 
 </details>
 
@@ -2640,40 +2640,40 @@ Kỹ năng: `3 3 1 2 3 1 4 2 2 2 4 3 4 4 1` · nâng tối đa 2. Bầy Chuột 
 
 <details><summary>Chú thích từng món</summary>
 
-- **High-Velocity Rounds** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. 60% người chơi lối này mua.
-- **Close Quarters** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. 77% người chơi lối này mua.
-- **Extra Health** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. Mảnh của Colossus: giữ lại, nâng lên Colossus khoảng ~35′ (nâng cấp không tốn thêm ô). 61% người chơi lối này mua.
-- **Opening Rounds** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. 97% người chơi lối này mua.
-- **Rapid Rounds** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. Mảnh của Swift Striker: giữ lại, nâng lên Swift Striker khoảng ~12′ (nâng cấp không tốn thêm ô).
-- **Extended Magazine** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. 62% người chơi lối này mua.
-- **Sprint Boots** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. Mảnh của Enduring Speed: giữ lại, nâng lên Enduring Speed khoảng ~15′ (nâng cấp không tốn thêm ô).
-- **Monster Rounds** (Đi rừng & lên tiền): Farm: +25% sát thương lên lính và quái rừng — dọn rừng nhanh hơn. 100% người chơi lối này mua.
-- **Swift Striker** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Món đặc trưng của lối Gun — các lối khác hầu như không mua. Nâng từ Rapid Rounds mua trước đó. 98% người chơi lối này mua.
-- **Mystic Expansion** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Phù phép vào kỹ năng 1 (Lựu Đạn Phế Liệu). Mảnh của Ballistic Enchantment: giữ lại, nâng lên Ballistic Enchantment khoảng ~21′ (nâng cấp không tốn thêm ô). Thắng +1.9% so với món cùng giá mua cùng lúc.
-- **Enduring Speed** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Nâng từ Sprint Boots mua trước đó. 79% người chơi lối này mua.
-- **Fortitude** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Nâng từ Extra Health mua trước đó. 98% người chơi lối này mua.
-- **Fleetfoot** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. 79% người chơi lối này mua.
-- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Phù phép vào kỹ năng 3 (Giáp Chuột Hoàng Gia). Mảnh của Superior Cooldown: giữ lại, nâng lên Superior Cooldown khoảng ~25′ (nâng cấp không tốn thêm ô). Thắng +2.3% so với món cùng giá mua cùng lúc.
-- **Ballistic Enchantment** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Phù phép vào kỹ năng 1 (Lựu Đạn Phế Liệu). Nâng từ Mystic Expansion mua trước đó. 62% người chơi lối này mua.
-- **Berserker** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. 99% người chơi lối này mua.
-- **Superior Cooldown** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Nâng từ Compress Cooldown mua trước đó. Thắng +1.9% so với món cùng giá mua cùng lúc. 78% người chơi lối này mua.
-- **Spellslinger** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Thắng +2.8% so với món cùng giá mua cùng lúc. 60% người chơi lối này mua.
-- **Colossus** (Sức mạnh cuối trận (20′+)): Cuối trận: giúp sống sót và giữ giao tranh lâu. Nâng từ Extra Health mua trước đó. 96% người chơi lối này mua.
-- **Frenzy** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Thắng +4.2% so với món cùng giá mua cùng lúc. 75% người chơi lối này mua.
-- **Hunter's Aura** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +2.1% so với món cùng giá mua cùng lúc.
-- **Heroic Aura** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +2.3% so với món cùng giá mua cùng lúc.
-- **Warp Stone** (Món mạnh thay thế): Thay thế: món trâu / tiện ích mạnh khác. Thắng +2.2% so với món cùng giá mua cùng lúc.
-- **Silencer** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +2.7% so với món cùng giá mua cùng lúc.
-- **Crippling Headshot** (Chống hồi máu): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. 77% người chơi lối này mua.
-- **Inhibitor** (Chống hồi máu): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu.
-- **Witchmail** (Kháng phép): Chống sát thương kỹ năng (+22% kháng phép) — mua khi địch nhiều tướng phép. 79% người chơi lối này mua.
-- **Spirit Resilience** (Kháng phép): Chống sát thương kỹ năng (+30% kháng phép) — mua khi địch nhiều tướng phép. 77% người chơi lối này mua.
-- **Spellbreaker** (Kháng phép): Chống sát thương kỹ năng (+18% kháng phép) — mua khi địch nhiều tướng phép. Lưu ý: thắng −1.5% so với món cùng giá — giữ vì gần như bắt buộc với lối này.
-- **Battle Vest** (Kháng đạn): Chống sát thương súng (+18% kháng đạn) — mua khi địch có tướng súng mạnh.
-- **Juggernaut** (Kháng đạn): Chống sát thương súng — mua khi địch có tướng súng mạnh. Lưu ý: thắng −2.0% so với món cùng giá — giữ vì gần như bắt buộc với lối này. 98% người chơi lối này mua.
-- **Debuff Reducer** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế. 75% người chơi lối này mua.
-- **Dispel Magic** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. Lưu ý: thắng −2.0% so với món cùng giá — giữ vì gần như bắt buộc với lối này. 77% người chơi lối này mua.
-- **Reactive Barrier** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói.
+- **High-Velocity Rounds** (Đi đường (0–10′)): Đạn Rat King bay chậm, có món này bắn trúng dễ hơn hẳn và cấu lane tốt hơn. Sau bán hoặc lên Opening Rounds.
+- **Close Quarters** (Đi đường (0–10′)): Đánh lane cận chiến rất ổn, kèm chút kháng cận chiến vì Rat King hay đứng sát. Mua cùng Restorative Shot thì bỏ qua Cultist.
+- **Extra Health** (Đi đường (0–10′)): Giáp Chuột Hoàng Gia cho lá chắn theo máu tối đa, máu càng nhiều giáp càng dày. Rẻ và luôn đáng, sau lên Fortitude. Sau này lên Colossus.
+- **Opening Rounds** (Đi đường (0–10′)): Bắn đau hơn lên đứa còn nhiều máu, cấu lane rất tốt. Hết ô thì bán.
+- **Rapid Rounds** (Đi đường (0–10′)): Rat King bắn khá chậm, thêm chút tốc bắn là cảm giác khác hẳn. Sau lên Burst Fire hoặc Swift Striker.
+- **Extended Magazine** (Đi đường (0–10′)): Rat King là tướng súng, cần băng đạn dài. Sau lên Titanic Magazine, gặp đội nhiều súng thì lên Escalating Resilience.
+- **Sprint Boots** (Đi đường (0–10′)): Rat King đi chậm, cần tốc chạy để quay lại lane và đi đường hầm. Sau lên Enduring Speed.
+- **Monster Rounds** (Đi rừng & lên tiền): Dọn lính nhanh và chịu ít sát thương từ lính hơn. Hết ô thì bán, không cần lên Cultist Sacrifice.
+- **Swift Striker** (Cốt lõi giữa trận (10–22′)): Thêm tốc bắn ở lane. Đang feed đi hướng súng thì giữ, không thì cuối trận bán. Món riêng của lối Gun, lối khác ít mua.
+- **Mystic Expansion** (Cốt lõi giữa trận (10–22′)): Phù phép vào Lựu Đạn Phế Liệu cho vùng nổ rộng ra, địch khó né và farm dễ hơn. Sau lên Ballistic Enchantment. Thắng nhiều hơn món cùng giá 1,9%.
+- **Enduring Speed** (Cốt lõi giữa trận (10–22′)): Địch thoát khỏi Lựu Đạn Phế Liệu bằng cách làm chậm bạn. Món này cho tốc chạy và chống làm chậm, sau lên Juggernaut.
+- **Fortitude** (Cốt lõi giữa trận (10–22′)): Thêm máu là giáp mỗi lần bật dày hơn, lại hồi máu giữa các pha. Đi roam và giao tranh liên tục rất sướng.
+- **Fleetfoot** (Cốt lõi giữa trận (10–22′)): Bắn không bị chậm, trượt xa hơn, bấm lên để đuổi theo mục tiêu. Món súng hợp nhất sau mốc đồ xanh.
+- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Phù phép vào Giáp Chuột Hoàng Gia để bật giáp thường hơn, dội đạn ngược nhiều hơn. Mua sau Fortitude để trụ map lâu. Sau này lên Superior Cooldown. Thắng nhiều hơn món cùng giá 2,3%.
+- **Ballistic Enchantment** (Cốt lõi giữa trận (10–22′)): Phù phép vào Lựu Đạn Phế Liệu: mỗi tướng bị nổ trúng cộng thêm sát thương súng một lúc. Thích Bầy Chuột hơn thì đặt vào đó cũng được.
+- **Berserker** (Sức mạnh cuối trận (20′+)): Bạn đứng trước hứng đòn, mỗi đòn nhận vào thành sát thương súng. Đi cùng Ballistic Enchantment trong giao tranh dài là bắn rất đau.
+- **Superior Cooldown** (Sức mạnh cuối trận (20′+)): Lựu đạn, chuột và giáp đều lên lại sớm hơn, giáp bật nhiều thì dội đạn nhiều. Lấy giữa trận, chiêu cuối cũng quay vòng nhanh. Thắng nhiều hơn món cùng giá 1,9%.
+- **Spellslinger** (Sức mạnh cuối trận (20′+)): Lựu đạn, chuột, giáp hồi chiêu ngắn nên bấm xen giữa các loạt bắn để giữ cộng dồn tốc bắn và nạp đạn. Rat King nạp đạn chậm nên rất dễ chịu. Thắng nhiều hơn món cùng giá 2,8%.
+- **Colossus** (Sức mạnh cuối trận (20′+)): Bật lúc lao vào để gồng khi bị dồn, làm chậm cả đám quanh mình. Máu tăng thì Giáp Chuột Hoàng Gia cũng dày theo.
+- **Frenzy** (Sức mạnh cuối trận (20′+)): Dưới nửa máu thì bùng chỉ số và hiệu ứng bất lợi hết nhanh hơn. Hợp kiểu đứng trước gồng đòn. Thắng nhiều hơn món cùng giá 4,2%.
+- **Hunter's Aura** (Món mạnh thay thế): Tướng súng đứng trong vùng dội đạn bị giảm kháng và bắn chậm đi, đấu tay đôi thì nhân đôi. Gặp từ ba tướng súng thì lấy. Thắng nhiều hơn món cùng giá 2,1%.
+- **Heroic Aura** (Món mạnh thay thế): Bạn đằng nào cũng đứng trước, thêm kháng đạn cho cả đội. Bấm mỗi pha để có tốc bắn và tốc chạy, lấy khi không feed. Thắng nhiều hơn món cùng giá 2,3%.
+- **Warp Stone** (Món mạnh thay thế): Lướt vào hoặc ra khỏi giao tranh, kèm kháng đạn. Món cơ động để luôn có mặt trong các pha. Thắng nhiều hơn món cùng giá 2,2%.
+- **Silencer** (Món mạnh thay thế): Đạn tích câm lặng, khóa chiêu đứa đang dồn mình. Gặp đội toàn tướng phép thì rất ngon. Thắng nhiều hơn món cùng giá 2,7%.
+- **Crippling Headshot** (Chống hồi máu): Cuối trận địch có đủ kháng thì xuyên luôn bằng trúng đầu, kèm cắt hồi máu. Không có thì bạn thành túi máu cho đội địch.
+- **Inhibitor** (Chống hồi máu): Đứa đang bị bạn bắn đánh yếu đi và hồi ít hơn. Gặp carry đang feed hoặc đội hồi nhiều như Victor thì lấy.
+- **Witchmail** (Kháng phép): Lá chắn từ giáp không ăn kháng nên máu phía sau cần kháng phép. Bị dồn phép là hồi chiêu ngẫu nhiên, cứ xả Giáp Chuột Hoàng Gia liên tục.
+- **Spirit Resilience** (Kháng phép): Giáp chỉ dội đạn, không chặn phép. Gặp từ hai tướng phép trở lên hoặc đồ đốt máu kiểu Decay, Scourge thì lấy.
+- **Spellbreaker** (Kháng phép): Giáp không đỡ phép, món này cắt mạnh cú phép lớn kế tiếp. Gặp tướng nổ phép thì lấy. Thắng ít hơn món cùng giá 1,5% nhưng lối này gần như phải có.
+- **Battle Vest** (Kháng đạn): Còn khỏe là có kháng đạn và thêm sát thương, gặp lane súng thì lấy. Cuối trận bán khi thiếu ô.
+- **Juggernaut** (Kháng đạn): Món chống súng tốt nhất cho Rat King vì bạn muốn địch bắn vào giáp để dội đạn, không cần Plated Armor làm lệch đi. Thắng ít hơn món cùng giá 2,0% nhưng lối này gần như phải có.
+- **Debuff Reducer** (Giải khống chế): Rút ngắn khống chế và đốt máu. Gặp đội nhiều hiệu ứng thì lấy, sau lên Unstoppable.
+- **Dispel Magic** (Giải khống chế): Bị làm chậm văng khỏi tầm cờ thì xóa hiệu ứng rồi chạy về đứng dưới cờ. Không biết lấy món giải gì thì lấy món này. Thắng ít hơn món cùng giá 2,0% nhưng lối này gần như phải có.
+- **Reactive Barrier** (Giải khống chế): Dính choáng là có lá chắn. Lane gặp nhiều choáng thì lấy, sau lên Indomitable.
 
 </details>
 
@@ -2706,38 +2706,38 @@ Kỹ năng: `1 1 2 3 1 4 1 4 4 2 2 2 4 3 3` · nâng tối đa 1. Dao Găm Răng
 
 <details><summary>Chú thích từng món</summary>
 
-- **Restorative Shot** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. Món tạm: bán khi hết ô (thường quanh ~29′). 75% người chơi lối này mua.
-- **Close Quarters** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. Món tạm: bán khi hết ô (thường quanh ~28′).
-- **Extra Charge** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính.
-- **Mystic Burst** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Thắng +1.8% so với món cùng giá mua cùng lúc.
-- **Monster Rounds** (Đi rừng & lên tiền): Farm: +25% sát thương lên lính và quái rừng — dọn rừng nhanh hơn. Món tạm: bán khi hết ô (thường quanh ~24′).
-- **Battle Vest** (Cốt lõi giữa trận (10–22′)): Chống sát thương súng (+18% kháng đạn) — mua khi địch có tướng súng mạnh. Món đặc trưng của lối Tank — các lối khác hầu như không mua. Lưu ý: thắng −1.9% so với món cùng giá — giữ vì gần như bắt buộc với lối này. 74% người chơi lối này mua.
-- **Cold Front** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Món đặc trưng của lối Tank — các lối khác hầu như không mua. 86% người chơi lối này mua.
-- **Enchanter's Emblem** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. 67% người chơi lối này mua.
-- **Healbane** (Cốt lõi giữa trận (10–22′)): Khắc chế hồi máu: giảm 35% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. 99% người chơi lối này mua.
-- **Torment Pulse** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Thắng +1.7% so với món cùng giá mua cùng lúc.
-- **Dispel Magic** (Cốt lõi giữa trận (10–22′)): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. 98% người chơi lối này mua.
-- **Enduring Speed** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Mảnh của Juggernaut: giữ lại, nâng lên Juggernaut khoảng ~35′ (nâng cấp không tốn thêm ô). Thắng +2.0% so với món cùng giá mua cùng lúc.
-- **Spirit Resilience** (Sức mạnh cuối trận (20′+)): Chống sát thương kỹ năng (+30% kháng phép) — mua khi địch nhiều tướng phép. Món đặc trưng của lối Tank — các lối khác hầu như không mua. 100% người chơi lối này mua.
-- **Ethereal Shift** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Thắng +3.5% so với món cùng giá mua cùng lúc. 87% người chơi lối này mua.
-- **Juggernaut** (Sức mạnh cuối trận (20′+)): Chống sát thương súng — mua khi địch có tướng súng mạnh. Món đặc trưng của lối Tank — các lối khác hầu như không mua. Nâng từ Enduring Speed mua trước đó. 78% người chơi lối này mua.
-- **Witchmail** (Sức mạnh cuối trận (20′+)): Chống sát thương kỹ năng (+22% kháng phép) — mua khi địch nhiều tướng phép. Thắng +2.7% so với món cùng giá mua cùng lúc. 67% người chơi lối này mua.
-- **Frenzy** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Thắng +3.5% so với món cùng giá mua cùng lúc.
-- **Greater Expansion** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Thắng +6.0% so với món cùng giá mua cùng lúc.
-- **Spirit Burn** (Món mạnh thay thế): Khắc chế hồi máu: giảm 70% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +4.2% so với món cùng giá mua cùng lúc.
-- **Scourge** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Thắng +4.4% so với món cùng giá mua cùng lúc.
-- **Divine Barrier** (Món mạnh thay thế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. Thắng +4.1% so với món cùng giá mua cùng lúc.
-- **Crippling Headshot** (Chống hồi máu): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +2.5% so với món cùng giá mua cùng lúc.
-- **Decay** (Chống hồi máu): Khắc chế hồi máu: giảm 55% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. 60% người chơi lối này mua.
-- **Inhibitor** (Chống hồi máu): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu.
-- **Counterspell** (Kháng phép): Chống sát thương kỹ năng — mua khi địch nhiều tướng phép. 82% người chơi lối này mua.
-- **Spellbreaker** (Kháng phép): Chống sát thương kỹ năng (+18% kháng phép) — mua khi địch nhiều tướng phép. 75% người chơi lối này mua.
-- **Indomitable** (Kháng phép): Chống sát thương kỹ năng (+10% kháng phép) — mua khi địch nhiều tướng phép.
-- **Bullet Resilience** (Kháng đạn): Chống sát thương súng (+35% kháng đạn) — mua khi địch có tướng súng mạnh. 74% người chơi lối này mua.
-- **Weapon Shielding** (Kháng đạn): Chống sát thương súng (+18% kháng đạn) — mua khi địch có tướng súng mạnh. Lưu ý: thắng −1.7% so với món cùng giá — giữ vì gần như bắt buộc với lối này.
-- **Debuff Reducer** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế. Thắng +2.3% so với món cùng giá mua cùng lúc. 64% người chơi lối này mua.
-- **Unstoppable** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế. 73% người chơi lối này mua.
-- **Reactive Barrier** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói.
+- **Restorative Shot** (Đi đường (0–10′)): Shiv lúc nào cũng muốn đánh nhau, bắn đúng lúc hồi chiêu là hồi máu đều. Ngắm không chắc tay thì lấy Extra Regen, lane êm thì bỏ. Thường bán quanh phút 29.
+- **Close Quarters** (Đi đường (0–10′)): Lướt Chém kết thúc ngay sát mặt địch, bắn từ đó là ăn thêm sát thương tầm gần. Kèm chút kháng cận chiến ở lane. Thường bán quanh phút 28.
+- **Extra Charge** (Đi đường (0–10′)): Thêm một con dao để cấu lane. Canh lúc ném hết dao rồi Lướt Chém vào all-in, sau lên Rapid Recharge.
+- **Mystic Burst** (Đi đường (0–10′)): Cú Lướt Chém đổi máu đau hơn hẳn đầu trận. Sau ghép lên Tankbuster. Thắng nhiều hơn món cùng giá 1,8%.
+- **Monster Rounds** (Đi rừng & lên tiền): Shiv farm chậm thì lấy thay Close Quarters, quái chết nhanh và lính đánh mình nhẹ hơn. Hợp khi đồng đội lane cũng dọn lính kém. Thường bán quanh phút 24.
+- **Battle Vest** (Cốt lõi giữa trận (10–22′)): Đầu trận phần lớn sát thương là đạn, giữ trên ngưỡng máu là có thêm kháng và sát thương. Lane súng thì lấy thay Enchanter's Emblem. Món riêng của lối Tank, lối khác ít mua. Thắng ít hơn món cùng giá 1,9% nhưng lối này gần như phải có.
+- **Cold Front** (Cốt lõi giữa trận (10–22′)): Sát thương thẳng để tích Cuồng Nộ kèm làm chậm. Cùng Lướt Chém nâng cấp 2 là mốc mạnh ở lane, sau lên Arctic Blast. Món riêng của lối Tank, lối khác ít mua.
+- **Enchanter's Emblem** (Cốt lõi giữa trận (10–22′)): Món xanh nhiều chỉ số: kháng phép, AP, giảm hồi chiêu khi còn khỏe. Lấy sớm, gặp lane phép càng nên.
+- **Healbane** (Cốt lõi giữa trận (10–22′)): Cắt hồi máu, hạ được đứa đang dính thì hồi máu lớn, đi cùng Đòn Kết Liễu rất hợp. Gặp Mo, Abrams, Kelvin hay Geist thì lên sớm.
+- **Torment Pulse** (Cốt lõi giữa trận (10–22′)): Đứng gần là đánh liên tục, giữ Cuồng Nộ luôn đầy và càng đau khi có Cuồng Nộ. Hợp giao tranh dài với tướng cận chiến. Thắng nhiều hơn món cùng giá 1,7%.
+- **Dispel Magic** (Cốt lõi giữa trận (10–22′)): Xóa Decay, Slowing Hex, câm lặng và các cộng dồn hiệu ứng, kèm kháng phép. Địch mua đồ khống chế để bắt Shiv thì lấy.
+- **Enduring Speed** (Cốt lõi giữa trận (10–22′)): Giảm tác dụng làm chậm để bám mục tiêu. Gặp đội nhiều làm chậm thì lấy, sau lên Juggernaut. Thắng nhiều hơn món cùng giá 2,0%.
+- **Spirit Resilience** (Sức mạnh cuối trận (20′+)): Kháng phép mặc định khi gặp đội phép, hợp với gần như mọi đội hình. Đã có nhiều kháng phép từ đồ khác thì bỏ. Món riêng của lối Tank, lối khác ít mua.
+- **Ethereal Shift** (Sức mạnh cuối trận (20′+)): Bấm để miễn sát thương và xóa phần sát thương đang hoãn từ Trì Hoãn Sát Thương. Lúc hoãn đầy thì món này cứu mạng, xong quay lại đánh tiếp. Thắng nhiều hơn món cùng giá 3,5%.
+- **Juggernaut** (Sức mạnh cuối trận (20′+)): Kháng đạn, chống làm chậm, thêm hồi máu khi giao tranh. Giờ mặc định trước Plated Armor, trừ khi cần chặn hiệu ứng trên đạn. Món riêng của lối Tank, lối khác ít mua.
+- **Witchmail** (Sức mạnh cuối trận (20′+)): Bị dồn phép là một chiêu hồi nhanh hơn, có thêm dao và Lướt Chém. Hợp đội địch gây phép đều tay chứ không burst một phát. Thắng nhiều hơn món cùng giá 2,7%.
+- **Frenzy** (Sức mạnh cuối trận (20′+)): Thêm sát thương và kháng hiệu ứng bất lợi khi máu thấp, bị khống chế ngắn hơn. Thắng nhiều hơn món cùng giá 3,5%.
+- **Greater Expansion** (Món mạnh thay thế): Lướt Chém xa hơn, Scourge và Torment Pulse rộng hơn, chiêu cuối cũng xa hơn để làm đường thoát. Mua cùng Scourge. Thắng nhiều hơn món cùng giá 6,0%.
+- **Spirit Burn** (Món mạnh thay thế): Gặp đội hồi máu khủng cuối trận thì lấy thay Healbane. Riêng gặp Victor thì cứ giữ Healbane. Thắng nhiều hơn món cùng giá 4,2%.
+- **Scourge** (Món mạnh thay thế): Ăn theo Cuồng Nộ nên đốt mạnh. Shiv là tank duy nhất phải lao vào đội nhiều choáng và phép thì lấy. Thắng nhiều hơn món cùng giá 4,4%.
+- **Divine Barrier** (Món mạnh thay thế): Bản nâng của Dispel Magic. Lấy khi gặp Pocket hoặc siêu cuối trận cần giải mạnh hơn. Thắng nhiều hơn món cùng giá 4,1%.
+- **Crippling Headshot** (Chống hồi máu): Trúng đầu là giảm kháng và cắt hồi máu. Lấy khi cần hạ một tướng kháng dày. Thắng nhiều hơn món cùng giá 2,5%.
+- **Decay** (Chống hồi máu): Tích Cuồng Nộ đều và chắc, kể cả khi ném dao trượt. Món phép phổ biến nhất của Shiv, hay lấy sớm.
+- **Inhibitor** (Chống hồi máu): Đạn làm địch đánh yếu và hồi ít. Gặp carry súng hồi máu nhiều thì lấy.
+- **Counterspell** (Kháng phép): Chặn gần như mọi thứ nếu gạt đúng lúc. Gặp Lash hay tướng phép có chiêu nhắm thẳng thì rất đáng.
+- **Spellbreaker** (Kháng phép): Cắt cú phép lớn kế tiếp. Gặp tướng nổ phép như Pocket, Paradox, Lady Geist đi phép thì lấy.
+- **Indomitable** (Kháng phép): Một cú choáng hay ru ngủ trên đường lao vào là hỏng combo Lướt Chém. Món này giải cú đầu, kèm kháng.
+- **Bullet Resilience** (Kháng đạn): Tụt máu là kháng đạn tăng, ổn định hơn Warp Stone. Có thể thay bằng Metal Skin.
+- **Weapon Shielding** (Kháng đạn): Bị dồn đạn là có lá chắn kèm kháng đạn. Lane gặp tướng súng thì lấy. Thắng ít hơn món cùng giá 1,7% nhưng lối này gần như phải có.
+- **Debuff Reducer** (Giải khống chế): Kháng hiệu ứng lúc nào cũng có ích. Gặp nhiều Slowing Hex, Mo & Krill hay Infernus thì lấy ngay, sau lên Unstoppable hoặc Spellbreaker. Thắng nhiều hơn món cùng giá 2,3%.
+- **Unstoppable** (Giải khống chế): Miễn khống chế khi lao vào, cũng dùng để tranh Mid Boss. Bị nhắm bằng nhiều Slowing Hex, câm lặng hay khống chế thì lấy.
+- **Reactive Barrier** (Giải khống chế): Dính khống chế cứng là có lá chắn. Đầu trận bị choáng nhiều thì lấy, sau lên Indomitable.
 
 </details>
 
@@ -2765,36 +2765,36 @@ Kỹ năng: `1 1 2 3 1 4 1 4 4 2 2 2 4 3 3` · nâng tối đa 1. Dao Găm Răng
 
 <details><summary>Chú thích từng món</summary>
 
-- **Restorative Shot** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. Món tạm: bán khi hết ô (thường quanh ~29′). 90% người chơi lối này mua.
-- **Close Quarters** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. Món tạm: bán khi hết ô (thường quanh ~28′).
-- **Extra Charge** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. 97% người chơi lối này mua.
-- **Mystic Regeneration** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính.
-- **Enchanter's Emblem** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. 89% người chơi lối này mua.
-- **Healbane** (Cốt lõi giữa trận (10–22′)): Khắc chế hồi máu: giảm 35% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. 94% người chơi lối này mua.
-- **Mystic Vulnerability** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Món đặc trưng của lối AP — các lối khác hầu như không mua. 92% người chơi lối này mua.
-- **Mystic Expansion** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Phù phép vào kỹ năng 2 (Lướt Chém). Mảnh của Greater Expansion: giữ lại, nâng lên Greater Expansion khoảng ~32′ (nâng cấp không tốn thêm ô). Thắng +1.5% so với món cùng giá mua cùng lúc.
-- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Món đặc trưng của lối AP — các lối khác hầu như không mua. Phù phép vào kỹ năng 1 (Dao Găm Răng Cưa). Mảnh của Superior Cooldown: giữ lại, nâng lên Superior Cooldown khoảng ~26′ (nâng cấp không tốn thêm ô). Thắng +1.6% so với món cùng giá mua cùng lúc. 87% người chơi lối này mua.
-- **Torment Pulse** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Thắng +1.7% so với món cùng giá mua cùng lúc. 93% người chơi lối này mua.
-- **Dispel Magic** (Cốt lõi giữa trận (10–22′)): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. 86% người chơi lối này mua.
-- **Greater Expansion** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Món đặc trưng của lối AP — các lối khác hầu như không mua. Nâng từ Mystic Expansion mua trước đó. Thắng +6.0% so với món cùng giá mua cùng lúc. 60% người chơi lối này mua.
-- **Mystic Reverb** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Phù phép vào kỹ năng 2 (Lướt Chém). Thắng +2.8% so với món cùng giá mua cùng lúc. 84% người chơi lối này mua.
-- **Ethereal Shift** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Thắng +3.5% so với món cùng giá mua cùng lúc. 87% người chơi lối này mua.
-- **Witchmail** (Sức mạnh cuối trận (20′+)): Chống sát thương kỹ năng (+22% kháng phép) — mua khi địch nhiều tướng phép. Thắng +2.7% so với món cùng giá mua cùng lúc. 93% người chơi lối này mua.
-- **Scourge** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Món đặc trưng của lối AP — các lối khác hầu như không mua. Thắng +4.4% so với món cùng giá mua cùng lúc. 84% người chơi lối này mua.
-- **Superior Cooldown** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Nâng từ Compress Cooldown mua trước đó. Thắng +2.5% so với món cùng giá mua cùng lúc.
-- **Frenzy** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +3.5% so với món cùng giá mua cùng lúc.
-- **Spirit Burn** (Món mạnh thay thế): Khắc chế hồi máu: giảm 70% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +4.2% so với món cùng giá mua cùng lúc.
-- **Divine Barrier** (Món mạnh thay thế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. Thắng +4.1% so với món cùng giá mua cùng lúc.
-- **Decay** (Chống hồi máu): Khắc chế hồi máu: giảm 55% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. 83% người chơi lối này mua.
-- **Counterspell** (Kháng phép): Chống sát thương kỹ năng — mua khi địch nhiều tướng phép. 84% người chơi lối này mua.
-- **Spellbreaker** (Kháng phép): Chống sát thương kỹ năng (+18% kháng phép) — mua khi địch nhiều tướng phép. 81% người chơi lối này mua.
-- **Spirit Resilience** (Kháng phép): Chống sát thương kỹ năng (+30% kháng phép) — mua khi địch nhiều tướng phép.
-- **Juggernaut** (Kháng đạn): Chống sát thương súng — mua khi địch có tướng súng mạnh.
-- **Battle Vest** (Kháng đạn): Chống sát thương súng (+18% kháng đạn) — mua khi địch có tướng súng mạnh. Lưu ý: thắng −1.9% so với món cùng giá — giữ vì gần như bắt buộc với lối này.
-- **Bullet Resilience** (Kháng đạn): Chống sát thương súng (+35% kháng đạn) — mua khi địch có tướng súng mạnh.
-- **Debuff Reducer** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế. Thắng +2.3% so với món cùng giá mua cùng lúc.
-- **Unstoppable** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế. 84% người chơi lối này mua.
-- **Reactive Barrier** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói.
+- **Restorative Shot** (Đi đường (0–10′)): Shiv lúc nào cũng muốn đánh nhau, bắn đúng lúc hồi chiêu là hồi máu đều. Ngắm không chắc tay thì lấy Extra Regen, lane êm thì bỏ. Thường bán quanh phút 29.
+- **Close Quarters** (Đi đường (0–10′)): Lướt Chém kết thúc ngay sát mặt địch, bắn từ đó là ăn thêm sát thương tầm gần. Kèm chút kháng cận chiến ở lane. Thường bán quanh phút 28.
+- **Extra Charge** (Đi đường (0–10′)): Thêm một con dao để cấu lane. Canh lúc ném hết dao rồi Lướt Chém vào all-in, sau lên Rapid Recharge.
+- **Mystic Regeneration** (Đi đường (0–10′)): Dao trúng tướng là hồi máu, trúng nhiều đứa càng nhiều. Sau lên Radiant Regeneration, món rất hợp Shiv.
+- **Enchanter's Emblem** (Cốt lõi giữa trận (10–22′)): Món xanh nhiều chỉ số: kháng phép, AP, giảm hồi chiêu khi còn khỏe. Lấy sớm, gặp lane phép càng nên.
+- **Healbane** (Cốt lõi giữa trận (10–22′)): Cắt hồi máu, hạ được đứa đang dính thì hồi máu lớn, đi cùng Đòn Kết Liễu rất hợp. Gặp Mo, Abrams, Kelvin hay Geist thì lên sớm.
+- **Mystic Vulnerability** (Cốt lõi giữa trận (10–22′)): Giảm kháng phép của địch kèm kháng phép cho mình. Sau lên Escalating Exposure, món sát thương mạnh nhất cuối trận. Món riêng của lối AP, lối khác ít mua.
+- **Mystic Expansion** (Cốt lõi giữa trận (10–22′)): Phù phép vào Lướt Chém để lướt xa hơn. Thay được Extra Charge. Sau này lên Greater Expansion. Thắng nhiều hơn món cùng giá 1,5%.
+- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Phù phép vào Dao Găm Răng Cưa để có thêm dao, ném liên tục giữ chảy máu. Sau lên Superior Cooldown. Món riêng của lối AP, lối khác ít mua. Thắng nhiều hơn món cùng giá 1,6%.
+- **Torment Pulse** (Cốt lõi giữa trận (10–22′)): Đứng gần là đánh liên tục, giữ Cuồng Nộ luôn đầy và càng đau khi có Cuồng Nộ. Hợp giao tranh dài với tướng cận chiến. Thắng nhiều hơn món cùng giá 1,7%.
+- **Dispel Magic** (Cốt lõi giữa trận (10–22′)): Xóa Decay, Slowing Hex, câm lặng và các cộng dồn hiệu ứng, kèm kháng phép. Địch mua đồ khống chế để bắt Shiv thì lấy.
+- **Greater Expansion** (Sức mạnh cuối trận (20′+)): Lướt Chém xa hơn, Scourge và Torment Pulse rộng hơn, chiêu cuối cũng xa hơn để làm đường thoát. Mua cùng Scourge. Món riêng của lối AP, lối khác ít mua. Thắng nhiều hơn món cùng giá 6,0%.
+- **Mystic Reverb** (Sức mạnh cuối trận (20′+)): Phù phép vào Lướt Chém: thêm sát thương, làm chậm, tích Cuồng Nộ nhanh hơn và hồi nhiều máu hơn nếu có hút máu. Thắng nhiều hơn món cùng giá 2,8%.
+- **Ethereal Shift** (Sức mạnh cuối trận (20′+)): Bấm để miễn sát thương và xóa phần sát thương đang hoãn từ Trì Hoãn Sát Thương. Lúc hoãn đầy thì món này cứu mạng, xong quay lại đánh tiếp. Thắng nhiều hơn món cùng giá 3,5%.
+- **Witchmail** (Sức mạnh cuối trận (20′+)): Bị dồn phép là một chiêu hồi nhanh hơn, có thêm dao và Lướt Chém. Hợp đội địch gây phép đều tay chứ không burst một phát. Thắng nhiều hơn món cùng giá 2,7%.
+- **Scourge** (Sức mạnh cuối trận (20′+)): Ăn theo Cuồng Nộ nên đốt mạnh. Shiv là tank duy nhất phải lao vào đội nhiều choáng và phép thì lấy. Món riêng của lối AP, lối khác ít mua. Thắng nhiều hơn món cùng giá 4,4%.
+- **Superior Cooldown** (Món mạnh thay thế): Thêm dao, Lướt Chém hồi nhanh và nhiều cơ hội dùng Đòn Kết Liễu. Thường mua cuối để lên Transcendent Cooldown. Thắng nhiều hơn món cùng giá 2,5%.
+- **Frenzy** (Món mạnh thay thế): Thêm sát thương và kháng hiệu ứng bất lợi khi máu thấp, bị khống chế ngắn hơn. Thắng nhiều hơn món cùng giá 3,5%.
+- **Spirit Burn** (Món mạnh thay thế): Gặp đội hồi máu khủng cuối trận thì lấy thay Healbane. Riêng gặp Victor thì cứ giữ Healbane. Thắng nhiều hơn món cùng giá 4,2%.
+- **Divine Barrier** (Món mạnh thay thế): Bản nâng của Dispel Magic. Lấy khi gặp Pocket hoặc siêu cuối trận cần giải mạnh hơn. Thắng nhiều hơn món cùng giá 4,1%.
+- **Decay** (Chống hồi máu): Tích Cuồng Nộ đều và chắc, kể cả khi ném dao trượt. Món phép phổ biến nhất của Shiv, hay lấy sớm.
+- **Counterspell** (Kháng phép): Chặn gần như mọi thứ nếu gạt đúng lúc. Gặp Lash hay tướng phép có chiêu nhắm thẳng thì rất đáng.
+- **Spellbreaker** (Kháng phép): Cắt cú phép lớn kế tiếp. Gặp tướng nổ phép như Pocket, Paradox, Lady Geist đi phép thì lấy.
+- **Spirit Resilience** (Kháng phép): Kháng phép mặc định khi gặp đội phép, hợp với gần như mọi đội hình. Đã có nhiều kháng phép từ đồ khác thì bỏ.
+- **Juggernaut** (Kháng đạn): Kháng đạn, chống làm chậm, thêm hồi máu khi giao tranh. Giờ mặc định trước Plated Armor, trừ khi cần chặn hiệu ứng trên đạn.
+- **Battle Vest** (Kháng đạn): Đầu trận phần lớn sát thương là đạn, giữ trên ngưỡng máu là có thêm kháng và sát thương. Lane súng thì lấy thay Enchanter's Emblem. Thắng ít hơn món cùng giá 1,9% nhưng lối này gần như phải có.
+- **Bullet Resilience** (Kháng đạn): Tụt máu là kháng đạn tăng, ổn định hơn Warp Stone. Có thể thay bằng Metal Skin.
+- **Debuff Reducer** (Giải khống chế): Kháng hiệu ứng lúc nào cũng có ích. Gặp nhiều Slowing Hex, Mo & Krill hay Infernus thì lấy ngay, sau lên Unstoppable hoặc Spellbreaker. Thắng nhiều hơn món cùng giá 2,3%.
+- **Unstoppable** (Giải khống chế): Miễn khống chế khi lao vào, cũng dùng để tranh Mid Boss. Bị nhắm bằng nhiều Slowing Hex, câm lặng hay khống chế thì lấy.
+- **Reactive Barrier** (Giải khống chế): Dính khống chế cứng là có lá chắn. Đầu trận bị choáng nhiều thì lấy, sau lên Indomitable.
 
 </details>
 
@@ -2824,37 +2824,37 @@ Kỹ năng: `1 1 2 3 1 2 4 4 2 4 4 1 2 3 3` · nâng tối đa 4. Lời Nguyền
 
 <details><summary>Chú thích từng món</summary>
 
-- **Restorative Shot** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. Món tạm: bán khi hết ô (thường quanh ~30′). 87% người chơi lối này mua.
-- **Melee Lifesteal** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. 75% người chơi lối này mua.
-- **Close Quarters** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. Mảnh của Point Blank: giữ lại, nâng lên Point Blank khoảng ~18′ (nâng cấp không tốn thêm ô). 98% người chơi lối này mua.
-- **Stalker** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. 100% người chơi lối này mua.
-- **Grit** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn.
-- **Battle Vest** (Cốt lõi giữa trận (10–22′)): Chống sát thương súng (+18% kháng đạn) — mua khi địch có tướng súng mạnh. 76% người chơi lối này mua.
-- **Slowing Bullets** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Mảnh của Weighted Shots: giữ lại, nâng lên Weighted Shots khoảng ~20′ (nâng cấp không tốn thêm ô). 66% người chơi lối này mua.
-- **Healbane** (Cốt lõi giữa trận (10–22′)): Khắc chế hồi máu: giảm 35% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu.
-- **Point Blank** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Nâng từ Close Quarters mua trước đó. 74% người chơi lối này mua.
-- **Hunter's Aura** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. 100% người chơi lối này mua.
-- **Weighted Shots** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Nâng từ Slowing Bullets mua trước đó. 94% người chơi lối này mua.
-- **Duration Extender** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Phù phép vào kỹ năng 4 (Lời Nguyền Người Sói). Mảnh của Superior Duration: giữ lại, nâng lên Superior Duration khoảng ~26′ (nâng cấp không tốn thêm ô). Thắng +2.8% so với món cùng giá mua cùng lúc.
-- **Berserker** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Thắng +2.3% so với món cùng giá mua cùng lúc. 97% người chơi lối này mua.
-- **Spirit Resilience** (Sức mạnh cuối trận (20′+)): Chống sát thương kỹ năng (+30% kháng phép) — mua khi địch nhiều tướng phép. 83% người chơi lối này mua.
-- **Superior Duration** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Nâng từ Duration Extender mua trước đó. Thắng +3.3% so với món cùng giá mua cùng lúc.
-- **Frenzy** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Thắng +2.6% so với món cùng giá mua cùng lúc.
-- **Silencer** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Thắng +4.4% so với món cùng giá mua cùng lúc. 62% người chơi lối này mua.
-- **Superior Cooldown** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Thắng +3.4% so với món cùng giá mua cùng lúc.
-- **Heroic Aura** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +2.9% so với món cùng giá mua cùng lúc.
-- **Spellslinger** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +3.4% so với món cùng giá mua cùng lúc.
-- **Ricochet** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +2.8% so với món cùng giá mua cùng lúc.
-- **Inhibitor** (Chống hồi máu): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +2.1% so với món cùng giá mua cùng lúc.
-- **Toxic Bullets** (Chống hồi máu): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu.
-- **Spellbreaker** (Kháng phép): Chống sát thương kỹ năng (+18% kháng phép) — mua khi địch nhiều tướng phép. 70% người chơi lối này mua.
-- **Spirit Shielding** (Kháng phép): Chống sát thương kỹ năng (+15% kháng phép) — mua khi địch nhiều tướng phép. 60% người chơi lối này mua.
-- **Counterspell** (Kháng phép): Chống sát thương kỹ năng — mua khi địch nhiều tướng phép.
-- **Juggernaut** (Kháng đạn): Chống sát thương súng — mua khi địch có tướng súng mạnh. 60% người chơi lối này mua.
-- **Bullet Resilience** (Kháng đạn): Chống sát thương súng (+35% kháng đạn) — mua khi địch có tướng súng mạnh. Lưu ý: thắng −1.7% so với món cùng giá — giữ vì gần như bắt buộc với lối này.
-- **Debuff Reducer** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế. Thắng +3.2% so với món cùng giá mua cùng lúc. 83% người chơi lối này mua.
-- **Dispel Magic** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. 72% người chơi lối này mua.
-- **Unstoppable** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế. Lưu ý: thắng −1.9% so với món cùng giá — giữ vì gần như bắt buộc với lối này. 85% người chơi lối này mua.
+- **Restorative Shot** (Đi đường (0–10′)): Súng của Silver làm món này hồi rất tốt, gần như luôn mua đầu tiên. Nhớ bắn trúng tướng, cuối trận bán lấy ô. Thường bán quanh phút 30.
+- **Melee Lifesteal** (Đi đường (0–10′)): Đòn cận chiến kế tiếp hồi một cục máu, kích được bằng Cú Đá Bốt. Rẻ, sau lên Lifestrike.
+- **Close Quarters** (Đi đường (0–10′)): Silver lúc nào cũng đánh gần, sát thương rẻ mà chắc. Gặp lane cận chiến như Billy, Abrams, Apollo, Calico thì lên trước Stalker. Sau này lên Point Blank.
+- **Stalker** (Đi đường (0–10′)): Đánh gần là gây vết thương, địch bị lộ xuyên tường và bạn được tốc chạy. Cú Đá Bốt kích dễ, vào dạng sói bám người rất chặt.
+- **Grit** (Đi đường (0–10′)): Thêm chút trụ lane. Lane dễ thì bỏ, còn không thì giữ để lên Spirit Shielding.
+- **Battle Vest** (Cốt lõi giữa trận (10–22′)): Còn khỏe là có kháng đạn và sát thương. Gặp lane súng thì lấy, cuối trận bán khi thiếu ô.
+- **Slowing Bullets** (Cốt lõi giữa trận (10–22′)): Đạn tích làm chậm, vào dạng sói địch khó chạy thoát. Sau lên Weighted Shots.
+- **Healbane** (Cốt lõi giữa trận (10–22′)): Gặp lane hồi máu nhiều thì lấy, đồng đội đã có thì bỏ. Hạ được đứa đang dính còn được hồi máu lớn.
+- **Point Blank** (Cốt lõi giữa trận (10–22′)): Nguồn sát thương súng chính của build cận chiến, đạn còn làm chậm. Dạng sói đánh gần nên gần như lúc nào cũng có.
+- **Hunter's Aura** (Cốt lõi giữa trận (10–22′)): Mốc giữa trận cho lối đánh gần: địch quanh mình giảm kháng đạn và bắn chậm, tay đôi còn nhân đôi. Có rồi thì đi bắt lẻ bằng chiêu cuối.
+- **Weighted Shots** (Cốt lõi giữa trận (10–22′)): Làm chậm nặng hơn. Chỉ lấy khi đã có giày tốc chạy, vì đi chậm sẵn mà lấy món này thì khó đuổi.
+- **Duration Extender** (Cốt lõi giữa trận (10–22′)): Phù phép vào Lời Nguyền Người Sói để ở dạng sói lâu hơn. Mua khi Superior Duration còn xa. Thắng nhiều hơn món cùng giá 2,8%.
+- **Berserker** (Sức mạnh cuối trận (20′+)): Dạng sói to xác, lao vào đầu nên ăn đòn liên tục, mỗi đòn thành sát thương súng. Kèm kháng đạn, rất hợp. Thắng nhiều hơn món cùng giá 2,3%.
+- **Spirit Resilience** (Sức mạnh cuối trận (20′+)): Chỉ lấy khi đội địch toàn tướng phép, vì build chính đã có khá nhiều kháng phép.
+- **Superior Duration** (Sức mạnh cuối trận (20′+)): Dạng sói lâu hơn, hiệu ứng bất lợi lẫn mọi món đều kéo dài. Một trong những món ngon nhất của Silver. Thắng nhiều hơn món cùng giá 3,3%.
+- **Frenzy** (Sức mạnh cuối trận (20′+)): Dưới nửa máu thì bùng chỉ số, đi cùng Lời Nguyền Người Sói vì ít máu là khát máu tích nhanh. Đội địch không quá nhiều khống chế thì lấy trước Unstoppable. Thắng nhiều hơn món cùng giá 2,6%.
+- **Silencer** (Sức mạnh cuối trận (20′+)): Đạn tích câm lặng. Gặp Lady Geist, Pocket, Shiv, Mina, Victor hay tướng sống nhờ chiêu thì rất mạnh. Thắng nhiều hơn món cùng giá 4,4%.
+- **Superior Cooldown** (Món mạnh thay thế): Chiêu hồi nhanh hơn, giao tranh liên tục và đuổi người tốt hơn mà không cần hạ gục để làm mới. Thắng nhiều hơn món cùng giá 3,4%.
+- **Heroic Aura** (Món mạnh thay thế): Kháng đạn cho cả đội, bấm lên để có tốc bắn và tốc chạy. Lấy khi chơi Silver giao tranh tổng. Thắng nhiều hơn món cùng giá 2,9%.
+- **Spellslinger** (Món mạnh thay thế): Mỗi lần bấm chiêu hay món là bắn nhanh hơn, dạng sói xả nhanh cực kỳ. Giao tranh càng dài càng mạnh. Thắng nhiều hơn món cùng giá 3,4%.
+- **Ricochet** (Món mạnh thay thế): Đòn nảy sang đứa bên cạnh mang theo mọi hiệu ứng trên đạn. Đội có Lash hay Dynamo gom địch thì rất đáng, nhưng để cuối cùng. Thắng nhiều hơn món cùng giá 2,8%.
+- **Inhibitor** (Chống hồi máu): Cắt hồi máu và làm địch đánh yếu đi. Gặp Victor, Lady Geist, Nurse Harrow khó chịu thì lấy. Thắng nhiều hơn món cùng giá 2,1%.
+- **Toxic Bullets** (Chống hồi máu): Chống hồi máu kèm thêm sát thương lên tank, khát máu cũng tích nhanh hơn.
+- **Spellbreaker** (Kháng phép): Chặn cú phép lớn kế tiếp, gần như trận nào cũng đáng mua. Gặp tướng burst phép thì càng phải có.
+- **Spirit Shielding** (Kháng phép): Bị dồn phép là có lá chắn kèm kháng phép. Lane gặp tướng phép burst thì nâng Grit lên món này.
+- **Counterspell** (Kháng phép): Gạt các chiêu có độ trễ hoặc chiêu cuối lớn như của Lash, Infernus, Talon, Pocket, Billy. Gạt đúng là chặn trọn.
+- **Juggernaut** (Kháng đạn): Chống làm chậm, chống cận chiến và carry bắn nhanh. Đi cùng Plated Armor khi gặp đội nhiều súng.
+- **Bullet Resilience** (Kháng đạn): Tụt máu là kháng đạn tăng. Gặp Venator, Vindicta hay tướng súng burst thì đi kèm Plated Armor. Thắng ít hơn món cùng giá 1,7% nhưng lối này gần như phải có.
+- **Debuff Reducer** (Giải khống chế): Rút ngắn mọi hiệu ứng bất lợi, rất đáng tiền. Gặp Paradox, Lady Geist thì lấy, sau lên Unstoppable hoặc Spellbreaker. Thắng nhiều hơn món cùng giá 3,2%.
+- **Dispel Magic** (Giải khống chế): Xóa khống chế và các cộng dồn như lửa của Infernus, dấu của Mirage. Món giải đa năng.
+- **Unstoppable** (Giải khống chế): Bật trước khi lao vào ở dạng sói khi đội địch nhiều khống chế. Quá nhiều choáng thì lấy trước Frenzy, cuối cùng nên có cả hai. Thắng ít hơn món cùng giá 1,9% nhưng lối này gần như phải có.
 
 </details>
 
@@ -2882,39 +2882,39 @@ Kỹ năng: `1 1 2 3 1 4 4 4 2 2 2 4 1 3 3` · nâng tối đa 2. Cú Đá Bốt
 
 <details><summary>Chú thích từng món</summary>
 
-- **Restorative Shot** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. Món tạm: bán khi hết ô (thường quanh ~30′). 80% người chơi lối này mua.
-- **Melee Lifesteal** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. 100% người chơi lối này mua.
-- **Close Quarters** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. Mảnh của Point Blank: giữ lại, nâng lên Point Blank khoảng ~18′ (nâng cấp không tốn thêm ô). 93% người chơi lối này mua.
-- **Stalker** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. 77% người chơi lối này mua.
-- **Grit** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. Mảnh của Spirit Shielding: giữ lại, nâng lên Spirit Shielding khoảng ~15′ (nâng cấp không tốn thêm ô).
-- **Spirit Strike** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính.
-- **Spirit Shielding** (Cốt lõi giữa trận (10–22′)): Chống sát thương kỹ năng (+15% kháng phép) — mua khi địch nhiều tướng phép. Món đặc trưng của lối Melee — các lối khác hầu như không mua. Nâng từ Grit mua trước đó. 100% người chơi lối này mua.
-- **Slowing Hex** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. 85% người chơi lối này mua.
-- **Bullet Resist Shredder** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Món đặc trưng của lối Melee — các lối khác hầu như không mua. 81% người chơi lối này mua.
-- **Healbane** (Cốt lõi giữa trận (10–22′)): Khắc chế hồi máu: giảm 35% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. 87% người chơi lối này mua.
-- **Point Blank** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Nâng từ Close Quarters mua trước đó. 99% người chơi lối này mua.
-- **Hunter's Aura** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. 94% người chơi lối này mua.
-- **Duration Extender** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Phù phép vào kỹ năng 4 (Lời Nguyền Người Sói). Mảnh của Superior Duration: giữ lại, nâng lên Superior Duration khoảng ~26′ (nâng cấp không tốn thêm ô). Thắng +2.8% so với món cùng giá mua cùng lúc.
-- **Berserker** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Thắng +2.3% so với món cùng giá mua cùng lúc. 79% người chơi lối này mua.
-- **Superior Duration** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Nâng từ Duration Extender mua trước đó. Thắng +3.3% so với món cùng giá mua cùng lúc. 81% người chơi lối này mua.
-- **Blood Tribute** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Thắng +5.1% so với món cùng giá mua cùng lúc.
-- **Spellslinger** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Món đặc trưng của lối Melee — các lối khác hầu như không mua. Thắng +3.4% so với món cùng giá mua cùng lúc.
-- **Silencer** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Thắng +4.4% so với món cùng giá mua cùng lúc.
-- **Greater Expansion** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Thắng +4.7% so với món cùng giá mua cùng lúc.
-- **Superior Cooldown** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Thắng +3.4% so với món cùng giá mua cùng lúc.
-- **Frenzy** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +2.6% so với món cùng giá mua cùng lúc.
-- **Inhibitor** (Món mạnh thay thế): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +2.1% so với món cùng giá mua cùng lúc.
-- **Toxic Bullets** (Chống hồi máu): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu.
-- **Spirit Burn** (Chống hồi máu): Khắc chế hồi máu: giảm 70% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +1.9% so với món cùng giá mua cùng lúc.
-- **Spirit Resilience** (Kháng phép): Chống sát thương kỹ năng (+30% kháng phép) — mua khi địch nhiều tướng phép. 78% người chơi lối này mua.
-- **Counterspell** (Kháng phép): Chống sát thương kỹ năng — mua khi địch nhiều tướng phép. 76% người chơi lối này mua.
-- **Spellbreaker** (Kháng phép): Chống sát thương kỹ năng (+18% kháng phép) — mua khi địch nhiều tướng phép. 77% người chơi lối này mua.
-- **Juggernaut** (Kháng đạn): Chống sát thương súng — mua khi địch có tướng súng mạnh. 82% người chơi lối này mua.
-- **Battle Vest** (Kháng đạn): Chống sát thương súng (+18% kháng đạn) — mua khi địch có tướng súng mạnh. 64% người chơi lối này mua.
-- **Bullet Resilience** (Kháng đạn): Chống sát thương súng (+35% kháng đạn) — mua khi địch có tướng súng mạnh. Lưu ý: thắng −1.7% so với món cùng giá — giữ vì gần như bắt buộc với lối này.
-- **Debuff Reducer** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế. Thắng +3.2% so với món cùng giá mua cùng lúc.
-- **Dispel Magic** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. 73% người chơi lối này mua.
-- **Reactive Barrier** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. 73% người chơi lối này mua.
+- **Restorative Shot** (Đi đường (0–10′)): Súng của Silver làm món này hồi rất tốt, gần như luôn mua đầu tiên. Nhớ bắn trúng tướng, cuối trận bán lấy ô. Thường bán quanh phút 30.
+- **Melee Lifesteal** (Đi đường (0–10′)): Đòn cận chiến kế tiếp hồi một cục máu, kích được bằng Cú Đá Bốt. Rẻ, sau lên Lifestrike.
+- **Close Quarters** (Đi đường (0–10′)): Silver lúc nào cũng đánh gần, sát thương rẻ mà chắc. Gặp lane cận chiến như Billy, Abrams, Apollo, Calico thì lên trước Stalker. Sau này lên Point Blank.
+- **Stalker** (Đi đường (0–10′)): Đánh gần là gây vết thương, địch bị lộ xuyên tường và bạn được tốc chạy. Cú Đá Bốt kích dễ, vào dạng sói bám người rất chặt.
+- **Grit** (Đi đường (0–10′)): Thêm chút trụ lane. Lane dễ thì bỏ, còn không thì giữ để lên Spirit Shielding.
+- **Spirit Strike** (Đi đường (0–10′)): Cận chiến thêm sát thương phép và giảm kháng phép, hợp Cú Đá Bốt và tốc đánh ở dạng sói. Bán hoặc lên Spirit Snatch.
+- **Spirit Shielding** (Cốt lõi giữa trận (10–22′)): Bị dồn phép là có lá chắn kèm kháng phép. Lane gặp tướng phép burst thì nâng Grit lên món này. Món riêng của lối Melee, lối khác ít mua.
+- **Slowing Hex** (Cốt lõi giữa trận (10–22′)): Làm chậm và câm lặng chiêu di chuyển, địch không chạy được. Gặp đội cơ động thì gần như món tốt nhất.
+- **Bullet Resist Shredder** (Cốt lõi giữa trận (10–22′)): Gây phép là địch giảm kháng đạn, kèm kháng đạn cho mình. Không đi Hunter's Aura thì cần món này để xuyên giáp. Món riêng của lối Melee, lối khác ít mua.
+- **Healbane** (Cốt lõi giữa trận (10–22′)): Gặp lane hồi máu nhiều thì lấy, đồng đội đã có thì bỏ. Hạ được đứa đang dính còn được hồi máu lớn.
+- **Point Blank** (Cốt lõi giữa trận (10–22′)): Nguồn sát thương súng chính của build cận chiến, đạn còn làm chậm. Dạng sói đánh gần nên gần như lúc nào cũng có.
+- **Hunter's Aura** (Cốt lõi giữa trận (10–22′)): Mốc giữa trận cho lối đánh gần: địch quanh mình giảm kháng đạn và bắn chậm, tay đôi còn nhân đôi. Có rồi thì đi bắt lẻ bằng chiêu cuối.
+- **Duration Extender** (Cốt lõi giữa trận (10–22′)): Phù phép vào Lời Nguyền Người Sói để ở dạng sói lâu hơn. Mua khi Superior Duration còn xa. Thắng nhiều hơn món cùng giá 2,8%.
+- **Berserker** (Sức mạnh cuối trận (20′+)): Dạng sói to xác, lao vào đầu nên ăn đòn liên tục, mỗi đòn thành sát thương súng. Kèm kháng đạn, rất hợp. Thắng nhiều hơn món cùng giá 2,3%.
+- **Superior Duration** (Sức mạnh cuối trận (20′+)): Dạng sói lâu hơn, hiệu ứng bất lợi lẫn mọi món đều kéo dài. Một trong những món ngon nhất của Silver. Thắng nhiều hơn món cùng giá 3,3%.
+- **Blood Tribute** (Sức mạnh cuối trận (20′+)): Bật lên khi ở dạng sói để tăng tốc đánh, kháng hiệu ứng và tốc chạy. Đi cùng Healing Booster và Frenzy thì gần như không chết, miễn là cắn trúng người. Thắng nhiều hơn món cùng giá 5,1%.
+- **Spellslinger** (Sức mạnh cuối trận (20′+)): Mỗi lần bấm chiêu hay món là bắn nhanh hơn, dạng sói xả nhanh cực kỳ. Giao tranh càng dài càng mạnh. Món riêng của lối Melee, lối khác ít mua. Thắng nhiều hơn món cùng giá 3,4%.
+- **Silencer** (Sức mạnh cuối trận (20′+)): Đạn tích câm lặng. Gặp Lady Geist, Pocket, Shiv, Mina, Victor hay tướng sống nhờ chiêu thì rất mạnh. Thắng nhiều hơn món cùng giá 4,4%.
+- **Greater Expansion** (Món mạnh thay thế): Cú Đá Bốt lướt xa hơn, các đòn diện rộng to hơn. Bay khắp map rất sướng. Thắng nhiều hơn món cùng giá 4,7%.
+- **Superior Cooldown** (Món mạnh thay thế): Chiêu hồi nhanh hơn, giao tranh liên tục và đuổi người tốt hơn mà không cần hạ gục để làm mới. Thắng nhiều hơn món cùng giá 3,4%.
+- **Frenzy** (Món mạnh thay thế): Dưới nửa máu thì bùng chỉ số, đi cùng Lời Nguyền Người Sói vì ít máu là khát máu tích nhanh. Đội địch không quá nhiều khống chế thì lấy trước Unstoppable. Thắng nhiều hơn món cùng giá 2,6%.
+- **Inhibitor** (Món mạnh thay thế): Cắt hồi máu và làm địch đánh yếu đi. Gặp Victor, Lady Geist, Nurse Harrow khó chịu thì lấy. Thắng nhiều hơn món cùng giá 2,1%.
+- **Toxic Bullets** (Chống hồi máu): Chống hồi máu kèm thêm sát thương lên tank, khát máu cũng tích nhanh hơn.
+- **Spirit Burn** (Chống hồi máu): Gây đủ phép là nổ và đốt kèm cắt hồi máu. Hợp lối Gun-AP. Thắng nhiều hơn món cùng giá 1,9%.
+- **Spirit Resilience** (Kháng phép): Chỉ lấy khi đội địch toàn tướng phép, vì build chính đã có khá nhiều kháng phép.
+- **Counterspell** (Kháng phép): Gạt các chiêu có độ trễ hoặc chiêu cuối lớn như của Lash, Infernus, Talon, Pocket, Billy. Gạt đúng là chặn trọn.
+- **Spellbreaker** (Kháng phép): Chặn cú phép lớn kế tiếp, gần như trận nào cũng đáng mua. Gặp tướng burst phép thì càng phải có.
+- **Juggernaut** (Kháng đạn): Chống làm chậm, chống cận chiến và carry bắn nhanh. Đi cùng Plated Armor khi gặp đội nhiều súng.
+- **Battle Vest** (Kháng đạn): Còn khỏe là có kháng đạn và sát thương. Gặp lane súng thì lấy, cuối trận bán khi thiếu ô.
+- **Bullet Resilience** (Kháng đạn): Tụt máu là kháng đạn tăng. Gặp Venator, Vindicta hay tướng súng burst thì đi kèm Plated Armor. Thắng ít hơn món cùng giá 1,7% nhưng lối này gần như phải có.
+- **Debuff Reducer** (Giải khống chế): Rút ngắn mọi hiệu ứng bất lợi, rất đáng tiền. Gặp Paradox, Lady Geist thì lấy, sau lên Unstoppable hoặc Spellbreaker. Thắng nhiều hơn món cùng giá 3,2%.
+- **Dispel Magic** (Giải khống chế): Xóa khống chế và các cộng dồn như lửa của Infernus, dấu của Mirage. Món giải đa năng.
+- **Reactive Barrier** (Giải khống chế): Dính khống chế là có lá chắn dày. Biến sói trước khi lá chắn hết là lời to.
 
 </details>
 
@@ -2942,37 +2942,37 @@ Kỹ năng: `1 1 2 3 1 2 4 4 2 4 4 1 2 3 3` · nâng tối đa 4. Lời Nguyền
 
 <details><summary>Chú thích từng món</summary>
 
-- **Restorative Shot** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. Món tạm: bán khi hết ô (thường quanh ~30′). 100% người chơi lối này mua.
-- **Melee Lifesteal** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. 94% người chơi lối này mua.
-- **Close Quarters** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. Mảnh của Point Blank: giữ lại, nâng lên Point Blank khoảng ~18′ (nâng cấp không tốn thêm ô). 100% người chơi lối này mua.
-- **Stalker** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. 100% người chơi lối này mua.
-- **Slowing Bullets** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Mảnh của Weighted Shots: giữ lại, nâng lên Weighted Shots khoảng ~20′ (nâng cấp không tốn thêm ô).
-- **Slowing Hex** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. 100% người chơi lối này mua.
-- **Healbane** (Cốt lõi giữa trận (10–22′)): Khắc chế hồi máu: giảm 35% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. 94% người chơi lối này mua.
-- **Point Blank** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Nâng từ Close Quarters mua trước đó. 100% người chơi lối này mua.
-- **Hunter's Aura** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. 94% người chơi lối này mua.
-- **Weighted Shots** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Nâng từ Slowing Bullets mua trước đó. 94% người chơi lối này mua.
-- **Duration Extender** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Món đặc trưng của lối Gun-AP — các lối khác hầu như không mua. Phù phép vào kỹ năng 4 (Lời Nguyền Người Sói). Mảnh của Superior Duration: giữ lại, nâng lên Superior Duration khoảng ~26′ (nâng cấp không tốn thêm ô). Thắng +2.8% so với món cùng giá mua cùng lúc. 94% người chơi lối này mua.
-- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Mảnh của Superior Cooldown: giữ lại, nâng lên Superior Cooldown khoảng ~29′ (nâng cấp không tốn thêm ô). Thắng +2.4% so với món cùng giá mua cùng lúc.
-- **Berserker** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Thắng +2.3% so với món cùng giá mua cùng lúc. 100% người chơi lối này mua.
-- **Superior Duration** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Nâng từ Duration Extender mua trước đó. Thắng +3.3% so với món cùng giá mua cùng lúc. 94% người chơi lối này mua.
-- **Superior Cooldown** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Món đặc trưng của lối Gun-AP — các lối khác hầu như không mua. Nâng từ Compress Cooldown mua trước đó. Thắng +3.4% so với món cùng giá mua cùng lúc. 100% người chơi lối này mua.
-- **Heroic Aura** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Món đặc trưng của lối Gun-AP — các lối khác hầu như không mua. Thắng +2.9% so với món cùng giá mua cùng lúc. 94% người chơi lối này mua.
-- **Silencer** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Món đặc trưng của lối Gun-AP — các lối khác hầu như không mua. Thắng +4.4% so với món cùng giá mua cùng lúc. 100% người chơi lối này mua.
-- **Blood Tribute** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +5.1% so với món cùng giá mua cùng lúc.
-- **Frenzy** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +2.6% so với món cùng giá mua cùng lúc.
-- **Inhibitor** (Món mạnh thay thế): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +2.1% so với món cùng giá mua cùng lúc.
-- **Scourge** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Thắng +2.1% so với món cùng giá mua cùng lúc.
-- **Toxic Bullets** (Chống hồi máu): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu.
-- **Spirit Resilience** (Kháng phép): Chống sát thương kỹ năng (+30% kháng phép) — mua khi địch nhiều tướng phép. 100% người chơi lối này mua.
-- **Witchmail** (Kháng phép): Chống sát thương kỹ năng (+22% kháng phép) — mua khi địch nhiều tướng phép.
-- **Spirit Shielding** (Kháng phép): Chống sát thương kỹ năng (+15% kháng phép) — mua khi địch nhiều tướng phép.
-- **Juggernaut** (Kháng đạn): Chống sát thương súng — mua khi địch có tướng súng mạnh. 100% người chơi lối này mua.
-- **Battle Vest** (Kháng đạn): Chống sát thương súng (+18% kháng đạn) — mua khi địch có tướng súng mạnh.
-- **Bullet Resilience** (Kháng đạn): Chống sát thương súng (+35% kháng đạn) — mua khi địch có tướng súng mạnh. Lưu ý: thắng −1.7% so với món cùng giá — giữ vì gần như bắt buộc với lối này.
-- **Divine Barrier** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. 94% người chơi lối này mua.
-- **Debuff Reducer** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế. Thắng +3.2% so với món cùng giá mua cùng lúc.
-- **Unstoppable** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế. Lưu ý: thắng −1.9% so với món cùng giá — giữ vì gần như bắt buộc với lối này. 100% người chơi lối này mua.
+- **Restorative Shot** (Đi đường (0–10′)): Súng của Silver làm món này hồi rất tốt, gần như luôn mua đầu tiên. Nhớ bắn trúng tướng, cuối trận bán lấy ô. Thường bán quanh phút 30.
+- **Melee Lifesteal** (Đi đường (0–10′)): Đòn cận chiến kế tiếp hồi một cục máu, kích được bằng Cú Đá Bốt. Rẻ, sau lên Lifestrike.
+- **Close Quarters** (Đi đường (0–10′)): Silver lúc nào cũng đánh gần, sát thương rẻ mà chắc. Gặp lane cận chiến như Billy, Abrams, Apollo, Calico thì lên trước Stalker. Sau này lên Point Blank.
+- **Stalker** (Đi đường (0–10′)): Đánh gần là gây vết thương, địch bị lộ xuyên tường và bạn được tốc chạy. Cú Đá Bốt kích dễ, vào dạng sói bám người rất chặt.
+- **Slowing Bullets** (Cốt lõi giữa trận (10–22′)): Đạn tích làm chậm, vào dạng sói địch khó chạy thoát. Sau lên Weighted Shots.
+- **Slowing Hex** (Cốt lõi giữa trận (10–22′)): Làm chậm và câm lặng chiêu di chuyển, địch không chạy được. Gặp đội cơ động thì gần như món tốt nhất.
+- **Healbane** (Cốt lõi giữa trận (10–22′)): Gặp lane hồi máu nhiều thì lấy, đồng đội đã có thì bỏ. Hạ được đứa đang dính còn được hồi máu lớn.
+- **Point Blank** (Cốt lõi giữa trận (10–22′)): Nguồn sát thương súng chính của build cận chiến, đạn còn làm chậm. Dạng sói đánh gần nên gần như lúc nào cũng có.
+- **Hunter's Aura** (Cốt lõi giữa trận (10–22′)): Mốc giữa trận cho lối đánh gần: địch quanh mình giảm kháng đạn và bắn chậm, tay đôi còn nhân đôi. Có rồi thì đi bắt lẻ bằng chiêu cuối.
+- **Weighted Shots** (Cốt lõi giữa trận (10–22′)): Làm chậm nặng hơn. Chỉ lấy khi đã có giày tốc chạy, vì đi chậm sẵn mà lấy món này thì khó đuổi.
+- **Duration Extender** (Cốt lõi giữa trận (10–22′)): Phù phép vào Lời Nguyền Người Sói để ở dạng sói lâu hơn. Mua khi Superior Duration còn xa. Món riêng của lối Gun-AP, lối khác ít mua. Thắng nhiều hơn món cùng giá 2,8%.
+- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Phù phép vào chiêu cuối để vào dạng sói thường hơn. Hợp khi đội giao tranh liên tục và bạn đi bắt người nhiều. Sau này lên Superior Cooldown. Thắng nhiều hơn món cùng giá 2,4%.
+- **Berserker** (Sức mạnh cuối trận (20′+)): Dạng sói to xác, lao vào đầu nên ăn đòn liên tục, mỗi đòn thành sát thương súng. Kèm kháng đạn, rất hợp. Thắng nhiều hơn món cùng giá 2,3%.
+- **Superior Duration** (Sức mạnh cuối trận (20′+)): Dạng sói lâu hơn, hiệu ứng bất lợi lẫn mọi món đều kéo dài. Một trong những món ngon nhất của Silver. Thắng nhiều hơn món cùng giá 3,3%.
+- **Superior Cooldown** (Sức mạnh cuối trận (20′+)): Chiêu hồi nhanh hơn, giao tranh liên tục và đuổi người tốt hơn mà không cần hạ gục để làm mới. Món riêng của lối Gun-AP, lối khác ít mua. Thắng nhiều hơn món cùng giá 3,4%.
+- **Heroic Aura** (Sức mạnh cuối trận (20′+)): Kháng đạn cho cả đội, bấm lên để có tốc bắn và tốc chạy. Lấy khi chơi Silver giao tranh tổng. Món riêng của lối Gun-AP, lối khác ít mua. Thắng nhiều hơn món cùng giá 2,9%.
+- **Silencer** (Sức mạnh cuối trận (20′+)): Đạn tích câm lặng. Gặp Lady Geist, Pocket, Shiv, Mina, Victor hay tướng sống nhờ chiêu thì rất mạnh. Món riêng của lối Gun-AP, lối khác ít mua. Thắng nhiều hơn món cùng giá 4,4%.
+- **Blood Tribute** (Món mạnh thay thế): Bật lên khi ở dạng sói để tăng tốc đánh, kháng hiệu ứng và tốc chạy. Đi cùng Healing Booster và Frenzy thì gần như không chết, miễn là cắn trúng người. Thắng nhiều hơn món cùng giá 5,1%.
+- **Frenzy** (Món mạnh thay thế): Dưới nửa máu thì bùng chỉ số, đi cùng Lời Nguyền Người Sói vì ít máu là khát máu tích nhanh. Đội địch không quá nhiều khống chế thì lấy trước Unstoppable. Thắng nhiều hơn món cùng giá 2,6%.
+- **Inhibitor** (Món mạnh thay thế): Cắt hồi máu và làm địch đánh yếu đi. Gặp Victor, Lady Geist, Nurse Harrow khó chịu thì lấy. Thắng nhiều hơn món cùng giá 2,1%.
+- **Scourge** (Món mạnh thay thế): Tự bật lên mình trong giao tranh để có kháng phép, kháng hiệu ứng và hào quang đốt theo máu tối đa. Hợp gặp đội nhiều máu. Thắng nhiều hơn món cùng giá 2,1%.
+- **Toxic Bullets** (Chống hồi máu): Chống hồi máu kèm thêm sát thương lên tank, khát máu cũng tích nhanh hơn.
+- **Spirit Resilience** (Kháng phép): Chỉ lấy khi đội địch toàn tướng phép, vì build chính đã có khá nhiều kháng phép.
+- **Witchmail** (Kháng phép): Gặp tướng đốt máu theo thời gian thì ổn, bị đánh phép là chiêu hồi nhanh hơn. Chiêu cuối đã cho kháng nên không phải lúc nào cũng cần.
+- **Spirit Shielding** (Kháng phép): Bị dồn phép là có lá chắn kèm kháng phép. Lane gặp tướng phép burst thì nâng Grit lên món này.
+- **Juggernaut** (Kháng đạn): Chống làm chậm, chống cận chiến và carry bắn nhanh. Đi cùng Plated Armor khi gặp đội nhiều súng.
+- **Battle Vest** (Kháng đạn): Còn khỏe là có kháng đạn và sát thương. Gặp lane súng thì lấy, cuối trận bán khi thiếu ô.
+- **Bullet Resilience** (Kháng đạn): Tụt máu là kháng đạn tăng. Gặp Venator, Vindicta hay tướng súng burst thì đi kèm Plated Armor. Thắng ít hơn món cùng giá 1,7% nhưng lối này gần như phải có.
+- **Divine Barrier** (Giải khống chế): Tự bật để xóa làm chậm và Slowing Hex đang cản bạn áp sát, kèm lá chắn và tốc chạy. Gặp Pocket thì lấy.
+- **Debuff Reducer** (Giải khống chế): Rút ngắn mọi hiệu ứng bất lợi, rất đáng tiền. Gặp Paradox, Lady Geist thì lấy, sau lên Unstoppable hoặc Spellbreaker. Thắng nhiều hơn món cùng giá 3,2%.
+- **Unstoppable** (Giải khống chế): Bật trước khi lao vào ở dạng sói khi đội địch nhiều khống chế. Quá nhiều choáng thì lấy trước Frenzy, cuối cùng nên có cả hai. Thắng ít hơn món cùng giá 1,9% nhưng lối này gần như phải có.
 
 </details>
 
@@ -3161,7 +3161,7 @@ Kỹ năng: `1 1 3 3 2 1 4 1 4 4 4 3 3 2 2` · nâng tối đa 1. Mực Sống �
 | Đi đường (0–10′) | Extra Spirit (~6′) · Extra Charge (~6′) · Mystic Regeneration (~6′) · Grit (~6′) · High-Velocity Rounds (~7′) | Mua lần lượt từ trái sang phải. Grit để trụ lane. High-Velocity Rounds, Extra Spirit, Extra Charge, Mystic Regeneration để đánh lính và cấu máu. Món có giỏ đỏ là đồ tạm, hết ô thì bán. Món khác giữ lại để ghép đồ lớn. |
 | Cốt lõi giữa trận (10–22′) | Mystic Shot (~12′) · Spirit Shielding (~13′) · Healbane (~15′) · Enchanter's Emblem (~16′, Δ +2.1) · Spirit Lifesteal (~18′) · Rapid Recharge (~18′) · Mystic Vulnerability (~23′, Δ +2.9) | Mấy món làm nên sức mạnh của lối Tank, cố có đủ trước phút 22. Lên đồ: Extra Charge (~6′) → Rapid Recharge (~18′), Grit (~6′) → Spirit Shielding (~13′). |
 | Sức mạnh cuối trận (20′+) | Spiritual Overflow (~32′) · Escalating Exposure (~33′, Δ +2.2) · Spirit Burn (~34′, Δ +3.3) · Diviner's Kevlar (~35′, Δ +4.4) · Ethereal Shift (~36′, Δ +3.8) | Đồ lớn khi trận kéo dài, đủ tiền thì mua từ trái sang. Lên đồ: Mystic Vulnerability (~23′) → Escalating Exposure (~33′), Spirit Lifesteal (~18′) → Spiritual Overflow (~32′). |
-| Món mạnh thay thế | Superior Duration (~28′, Δ +3.6) · Mystic Reverb (~36′, Δ +4.6) · Witchmail (~39′, Δ +3.5) · Cheat Death (~42′, Δ +3.6) | Cùng giá nhưng thắng nhiều hơn. Đủ đồ chính rồi thì có thể đổi vào thay một món cuối trận. |
+| Món mạnh thay thế | Superior Duration (~28′, Δ +3.6) · Mystic Reverb (~36′, phù phép 1, Δ +4.6) · Witchmail (~39′, Δ +3.5) · Cheat Death (~42′, Δ +3.6) | Cùng giá nhưng thắng nhiều hơn. Đủ đồ chính rồi thì có thể đổi vào thay một món cuối trận. |
 | Chống hồi máu | Toxic Bullets (~26′) | Đối thủ hồi máu nhiều (tướng tự hồi, đồ hút máu, có người hồi cho cả đội) thì mua. Trúng đòn là nó hồi ít hẳn, dễ hạ hơn. |
 | Kháng phép | Indomitable (~36′) · Spellbreaker (~38′) · Spirit Resilience (~29′) | Đối thủ có từ 2 tướng phép trở lên, hoặc bạn toàn chết vì chiêu, thì mua. Món rẻ lên sớm cho đỡ bị nổ chiêu. |
 | Kháng đạn | Weapon Shielding (~15′) · Juggernaut (~36′) | Bạn toàn chết vì đạn, đối thủ có tướng súng đang giàu, thì mua. Giữa trận dùng món rẻ, cuối trận lên món bậc IV. |
@@ -3230,35 +3230,35 @@ Kỹ năng: `1 1 2 3 1 4 4 4 1 4 3 3 3 2 2` · nâng tối đa 1. Bắn Tóe Ch�
 
 <details><summary>Chú thích từng món</summary>
 
-- **Mystic Burst** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Mảnh của Tankbuster: giữ lại, nâng lên Tankbuster khoảng ~22′ (nâng cấp không tốn thêm ô). 87% người chơi lối này mua.
-- **High-Velocity Rounds** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. 82% người chơi lối này mua.
-- **Mystic Expansion** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Phù phép vào kỹ năng 1 (Bắn Tóe Chất Nhầy). Mảnh của Greater Expansion: giữ lại, nâng lên Greater Expansion khoảng ~26′ (nâng cấp không tốn thêm ô). 70% người chơi lối này mua.
-- **Spirit Strike** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Mảnh của Spirit Snatch: giữ lại, nâng lên Spirit Snatch khoảng ~21′ (nâng cấp không tốn thêm ô).
-- **Extra Spirit** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Mảnh của Improved Spirit: giữ lại, nâng lên Improved Spirit khoảng ~17′ (nâng cấp không tốn thêm ô).
-- **Enchanter's Emblem** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh.
-- **Improved Spirit** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Món đặc trưng của lối AP — các lối khác hầu như không mua. Nâng từ Extra Spirit mua trước đó. 68% người chơi lối này mua.
-- **Warp Stone** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. 62% người chơi lối này mua.
-- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Phù phép vào kỹ năng 4 (Linh Thạch Ma Cầu). Mảnh của Superior Cooldown: giữ lại, nâng lên Superior Cooldown khoảng ~26′ (nâng cấp không tốn thêm ô).
-- **Spirit Snatch** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Nâng từ Spirit Strike mua trước đó. 88% người chơi lối này mua.
-- **Tankbuster** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Nâng từ Mystic Burst mua trước đó. 90% người chơi lối này mua.
-- **Superior Cooldown** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Nâng từ Compress Cooldown mua trước đó. 92% người chơi lối này mua.
-- **Greater Expansion** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Nâng từ Mystic Expansion mua trước đó. 89% người chơi lối này mua.
-- **Spirit Burn** (Sức mạnh cuối trận (20′+)): Khắc chế hồi máu: giảm 70% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +1.7% so với món cùng giá mua cùng lúc. 83% người chơi lối này mua.
-- **Diviner's Kevlar** (Sức mạnh cuối trận (20′+)): Cuối trận: giúp sống sót và giữ giao tranh lâu. Thắng +3.4% so với món cùng giá mua cùng lúc.
-- **Scourge** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Thắng +4.4% so với món cùng giá mua cùng lúc.
-- **Torment Pulse** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Thắng +2.6% so với món cùng giá mua cùng lúc.
-- **Mystic Reverb** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Phù phép vào kỹ năng 1 (Bắn Tóe Chất Nhầy). Thắng +3.3% so với món cùng giá mua cùng lúc.
-- **Witchmail** (Món mạnh thay thế): Chống sát thương kỹ năng (+22% kháng phép) — mua khi địch nhiều tướng phép. Thắng +4.5% so với món cùng giá mua cùng lúc.
-- **Escalating Exposure** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Thắng +2.9% so với món cùng giá mua cùng lúc.
-- **Healbane** (Chống hồi máu): Khắc chế hồi máu: giảm 35% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu.
-- **Spirit Shielding** (Kháng phép): Chống sát thương kỹ năng (+15% kháng phép) — mua khi địch nhiều tướng phép.
-- **Spirit Resilience** (Kháng phép): Chống sát thương kỹ năng (+30% kháng phép) — mua khi địch nhiều tướng phép.
-- **Indomitable** (Kháng phép): Chống sát thương kỹ năng (+10% kháng phép) — mua khi địch nhiều tướng phép.
-- **Juggernaut** (Kháng đạn): Chống sát thương súng — mua khi địch có tướng súng mạnh.
-- **Battle Vest** (Kháng đạn): Chống sát thương súng (+18% kháng đạn) — mua khi địch có tướng súng mạnh. Lưu ý: thắng −1.9% so với món cùng giá — giữ vì gần như bắt buộc với lối này.
-- **Debuff Reducer** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế.
-- **Reactive Barrier** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói.
-- **Divine Barrier** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. Lưu ý: thắng −1.6% so với món cùng giá — giữ vì gần như bắt buộc với lối này.
+- **Mystic Burst** (Đi đường (0–10′)): Thêm dame cho Bắn Tóe Chất Nhầy khi cấu ở lane, cần chiêu có ít nhất một điểm nâng cấp. Sau ghép lên Tankbuster.
+- **High-Velocity Rounds** (Đi đường (0–10′)): Đạn bay nhanh, dễ ăn và cướp linh hồn ở lane. Sau ghép lên Express Shot.
+- **Mystic Expansion** (Đi đường (0–10′)): Phù phép vào Bắn Tóe Chất Nhầy cho cục nhớt nảy trúng nhiều hơn. Hay hụt Khối Lập Phương Hộ Vệ vì thiếu tầm thì đặt vào đó. Sau này lên Greater Expansion.
+- **Spirit Strike** (Cốt lõi giữa trận (10–22′)): Thủy Thạch Thần Chưởng kích được món này. Đấm trước rồi mới ném Bắn Tóe Chất Nhầy để ăn trọn phần giảm kháng phép. Sau này lên Spirit Snatch.
+- **Extra Spirit** (Cốt lõi giữa trận (10–22′)): AP rẻ, vừa tăng dame vừa tăng hồi máu của Khối Lập Phương Hộ Vệ. Sau ghép lên Improved Spirit.
+- **Enchanter's Emblem** (Cốt lõi giữa trận (10–22′)): Kháng phép, AP và giảm hồi chiêu khi còn nhiều máu. Giữ tới khi cần ô cho đồ kháng mạnh hơn, gặp đội phép thì càng hợp.
+- **Improved Spirit** (Cốt lõi giữa trận (10–22′)): Thêm AP cho dame và hồi máu từ khối. Bậc giữa trước Boundless Spirit. Món riêng của lối AP, lối khác ít mua.
+- **Warp Stone** (Cốt lõi giữa trận (10–22′)): Vào hoặc thoát giao tranh, có thêm kháng đạn. Dịch chuyển lên cao để chạy dễ hơn, hay lăn Linh Thạch Ma Cầu thì gần như phải có.
+- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Phù phép vào Khối Lập Phương Hộ Vệ để nhốt cứu đồng đội hoặc tự cứu dày hơn. Muốn đấm nhiều thì đặt vào Thủy Thạch Thần Chưởng. Sau này lên Superior Cooldown.
+- **Spirit Snatch** (Cốt lõi giữa trận (10–22′)): Thủy Thạch Thần Chưởng kích được: cướp kháng phép và AP của đối thủ. Đồng đội phép cũng ăn theo, đừng bán.
+- **Tankbuster** (Cốt lõi giữa trận (10–22′)): Thêm cú dame xuyên kháng phép, Bắn Tóe Chất Nhầy hoặc Linh Thạch Ma Cầu kích rất dễ. Mốc AP mạnh giữa trận.
+- **Superior Cooldown** (Sức mạnh cuối trận (20′+)): Giảm hồi chiêu cả bộ, khối và banh quay lại nhanh hơn. Sau ghép lên Transcendent Cooldown.
+- **Greater Expansion** (Sức mạnh cuối trận (20′+)): Tăng tầm cả bộ chiêu, cú đấm to hẳn, khối cũng đủ tầm cứu người. Gặp Bebop, Krill, Lash thì lên sớm, đừng bán.
+- **Spirit Burn** (Sức mạnh cuối trận (20′+)): Dame dồn của Viscous kích nổ dễ, kèm giảm hồi máu. Cuối trận thay vai trò của Healbane. Thắng nhiều hơn món cùng giá 1,7%.
+- **Diviner's Kevlar** (Sức mạnh cuối trận (20′+)): Hay lăn Linh Thạch Ma Cầu vào giữa trận thì mua cho khiên và AP. Đồ ngách, chủ yếu cho lối trâu. Thắng nhiều hơn món cùng giá 3,4%.
+- **Scourge** (Sức mạnh cuối trận (20′+)): Lăn vào giữa đội địch mà muốn có dame thì tự bật lên người. Đồng đội tank cần thì ném cho họ. Thắng nhiều hơn món cùng giá 4,4%.
+- **Torment Pulse** (Món mạnh thay thế): Đốt đều hai kẻ địch gần nhất trong lúc bạn lăn banh câu giờ. Thường Scourge vẫn mạnh hơn. Thắng nhiều hơn món cùng giá 2,6%.
+- **Mystic Reverb** (Món mạnh thay thế): Phù phép vào Bắn Tóe Chất Nhầy: thêm burst, làm chậm mạnh và hút máu. Đi lối AP thì rất ổn. Thắng nhiều hơn món cùng giá 3,3%.
+- **Witchmail** (Món mạnh thay thế): Cuối trận ăn dame phép nhiều nên giảm hồi chiêu liên tục, spam khối và đấm thoải mái. Đồ trâu tốt nếu chưa cần kháng đạn. Thắng nhiều hơn món cùng giá 4,5%.
+- **Escalating Exposure** (Món mạnh thay thế): Chỉ mua sau khi đã có Spirit Burn. Cộng dồn dame của chính bạn lên mục tiêu, không phải của đồng đội. Thắng nhiều hơn món cùng giá 2,9%.
+- **Healbane** (Chống hồi máu): Gặp đội hồi máu nhiều thì lên, dễ kích. Đồng đội có rồi thì có thể bỏ, cuối trận bán lấy ô.
+- **Spirit Shielding** (Kháng phép): Có khiên khi bị dồn dame phép. Không bị phép ép thì chọn đồ xanh bậc 2 khác.
+- **Spirit Resilience** (Kháng phép): Kháng phép khi máu thấp, hữu ích lúc không có banh. Bấm TAB thấy đội địch toàn phép thì mua.
+- **Indomitable** (Kháng phép): Tự chặn khống chế, kể cả chiêu cuối của Lash. Gặp quá nhiều khống chế thì Unstoppable hợp hơn.
+- **Juggernaut** (Kháng đạn): Gặp Haze, Drifter, Wraith, Vyper hay tướng sống bằng súng thì mua. Vừa chạy nhanh vừa làm yếu đạn của họ.
+- **Battle Vest** (Kháng đạn): Kháng đạn, tốc bắn và dame khi máu còn nhiều. Lane gặp súng thì mua, giữa trận bán đổi kháng mạnh hơn. Thắng ít hơn món cùng giá 1,9% nhưng lối này gần như phải có.
+- **Debuff Reducer** (Giải khống chế): Rút ngắn choáng, câm lặng và đốt của Infernus. Hợp khi bị khóa không lăn banh được, sau lên Spellbreaker hoặc Unstoppable.
+- **Reactive Barrier** (Giải khống chế): Bị choáng, móc, trói là có khiên. Gặp lane Mo & Krill với Bebop thì gần như phải có, sau ghép Indomitable.
+- **Divine Barrier** (Giải khống chế): Mạnh hơn Dispel Magic và dùng được cho đồng đội, gỡ cả hiệu ứng chiêu cuối như của Drifter, Pocket. Thắng ít hơn món cùng giá 1,6% nhưng lối này gần như phải có.
 
 </details>
 
@@ -3286,39 +3286,39 @@ Kỹ năng: `1 1 2 3 1 3 4 3 3 2 2 2 4 4 4` · nâng tối đa 3. Thủy Thạch
 
 <details><summary>Chú thích từng món</summary>
 
-- **Mystic Burst** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Mảnh của Tankbuster: giữ lại, nâng lên Tankbuster khoảng ~22′ (nâng cấp không tốn thêm ô). 88% người chơi lối này mua.
-- **Melee Lifesteal** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. Mảnh của Lifestrike: giữ lại, nâng lên Lifestrike khoảng ~20′ (nâng cấp không tốn thêm ô). Thắng +1.7% so với món cùng giá mua cùng lúc. 79% người chơi lối này mua.
-- **Close Quarters** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. Mảnh của Point Blank: giữ lại, nâng lên Point Blank khoảng ~20′ (nâng cấp không tốn thêm ô). Thắng +1.6% so với món cùng giá mua cùng lúc. 64% người chơi lối này mua.
-- **Extra Charge** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. 80% người chơi lối này mua.
-- **Spirit Strike** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Mảnh của Spirit Snatch: giữ lại, nâng lên Spirit Snatch khoảng ~21′ (nâng cấp không tốn thêm ô). 100% người chơi lối này mua.
-- **Mystic Expansion** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Phù phép vào kỹ năng 3 (Thủy Thạch Thần Chưởng). Mảnh của Greater Expansion: giữ lại, nâng lên Greater Expansion khoảng ~26′ (nâng cấp không tốn thêm ô). 98% người chơi lối này mua.
-- **Melee Charge** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Món đặc trưng của lối Melee — các lối khác hầu như không mua. Thắng +2.6% so với món cùng giá mua cùng lúc. 98% người chơi lối này mua.
-- **Extra Health** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Mảnh của Colossus: giữ lại, nâng lên Colossus khoảng ~38′ (nâng cấp không tốn thêm ô).
-- **Lifestrike** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Món đặc trưng của lối Melee — các lối khác hầu như không mua. Nâng từ Melee Lifesteal mua trước đó. Thắng +1.9% so với món cùng giá mua cùng lúc. 80% người chơi lối này mua.
-- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Phù phép vào kỹ năng 3 (Thủy Thạch Thần Chưởng). 74% người chơi lối này mua.
-- **Point Blank** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Món đặc trưng của lối Melee — các lối khác hầu như không mua. Nâng từ Close Quarters mua trước đó. Thắng +2.9% so với món cùng giá mua cùng lúc. 60% người chơi lối này mua.
-- **Spirit Snatch** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Nâng từ Spirit Strike mua trước đó. 100% người chơi lối này mua.
-- **Tankbuster** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Nâng từ Mystic Burst mua trước đó. 91% người chơi lối này mua.
-- **Greater Expansion** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Nâng từ Mystic Expansion mua trước đó. 98% người chơi lối này mua.
-- **Colossus** (Sức mạnh cuối trận (20′+)): Cuối trận: giúp sống sót và giữ giao tranh lâu. Món đặc trưng của lối Melee — các lối khác hầu như không mua. Nâng từ Extra Health mua trước đó. Thắng +4.8% so với món cùng giá mua cùng lúc. 62% người chơi lối này mua.
-- **Witchmail** (Sức mạnh cuối trận (20′+)): Chống sát thương kỹ năng (+22% kháng phép) — mua khi địch nhiều tướng phép. Thắng +4.5% so với món cùng giá mua cùng lúc. 66% người chơi lối này mua.
-- **Silencer** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Thắng +5.3% so với món cùng giá mua cùng lúc.
-- **Scourge** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Thắng +4.4% so với món cùng giá mua cùng lúc. 76% người chơi lối này mua.
-- **Diviner's Kevlar** (Món mạnh thay thế): Thay thế: món trâu / tiện ích mạnh khác. Thắng +3.4% so với món cùng giá mua cùng lúc.
-- **Spellslinger** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +5.4% so với món cùng giá mua cùng lúc.
-- **Crippling Headshot** (Món mạnh thay thế): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +3.7% so với món cùng giá mua cùng lúc.
-- **Frenzy** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +5.4% so với món cùng giá mua cùng lúc.
-- **Healbane** (Chống hồi máu): Khắc chế hồi máu: giảm 35% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. 61% người chơi lối này mua.
-- **Spirit Burn** (Chống hồi máu): Khắc chế hồi máu: giảm 70% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +1.7% so với món cùng giá mua cùng lúc.
-- **Inhibitor** (Chống hồi máu): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu.
-- **Spellbreaker** (Kháng phép): Chống sát thương kỹ năng (+18% kháng phép) — mua khi địch nhiều tướng phép. 64% người chơi lối này mua.
-- **Indomitable** (Kháng phép): Chống sát thương kỹ năng (+10% kháng phép) — mua khi địch nhiều tướng phép. 63% người chơi lối này mua.
-- **Spirit Resilience** (Kháng phép): Chống sát thương kỹ năng (+30% kháng phép) — mua khi địch nhiều tướng phép. 65% người chơi lối này mua.
-- **Juggernaut** (Kháng đạn): Chống sát thương súng — mua khi địch có tướng súng mạnh.
-- **Battle Vest** (Kháng đạn): Chống sát thương súng (+18% kháng đạn) — mua khi địch có tướng súng mạnh. Lưu ý: thắng −1.9% so với món cùng giá — giữ vì gần như bắt buộc với lối này. 64% người chơi lối này mua.
-- **Reactive Barrier** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói.
-- **Divine Barrier** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. Lưu ý: thắng −1.6% so với món cùng giá — giữ vì gần như bắt buộc với lối này. 61% người chơi lối này mua.
-- **Debuff Reducer** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế.
+- **Mystic Burst** (Đi đường (0–10′)): Thêm dame cho Bắn Tóe Chất Nhầy khi cấu ở lane, cần chiêu có ít nhất một điểm nâng cấp. Sau ghép lên Tankbuster.
+- **Melee Lifesteal** (Đi đường (0–10′)): Thủy Thạch Thần Chưởng trúng tướng là hồi máu. Hồi máu đầu trận ngon, sau lên Lifestrike. Thắng nhiều hơn món cùng giá 1,7%.
+- **Close Quarters** (Đi đường (0–10′)): Thêm dame khi đứng gần, lane đánh gần nhiều nên dùng tốt. Cú đấm cũng ăn theo, sau ghép lên Point Blank. Thắng nhiều hơn món cùng giá 1,6%.
+- **Extra Charge** (Đi đường (0–10′)): Thêm một lượt Thủy Thạch Thần Chưởng để hất đối thủ hoặc tự đấm mình di chuyển. Sau ghép lên Rapid Recharge.
+- **Spirit Strike** (Đi đường (0–10′)): Thủy Thạch Thần Chưởng kích được món này. Đấm trước rồi mới ném Bắn Tóe Chất Nhầy để ăn trọn phần giảm kháng phép. Sau này lên Spirit Snatch.
+- **Mystic Expansion** (Đi đường (0–10′)): Phù phép vào Bắn Tóe Chất Nhầy cho cục nhớt nảy trúng nhiều hơn. Hay hụt Khối Lập Phương Hộ Vệ vì thiếu tầm thì đặt vào đó. Sau này lên Greater Expansion.
+- **Melee Charge** (Cốt lõi giữa trận (10–22′)): Khi Thủy Thạch Thần Chưởng đủ nâng cấp gây Đánh Cận Chiến Mạnh thì kích món này. Đồ chủ lực lối đấm, sau lên Crushing Fists. Món riêng của lối Melee, lối khác ít mua. Thắng nhiều hơn món cùng giá 2,6%.
+- **Extra Health** (Cốt lõi giữa trận (10–22′)): Viscous khá mỏng trước khi có banh. Gặp lane cấu nhiều thì thêm máu, máu nhiều cũng ăn với kháng của Linh Thạch Ma Cầu. Sau này lên Colossus.
+- **Lifestrike** (Cốt lõi giữa trận (10–22′)): Cú đấm thêm hồi máu và làm chậm. Đồ trâu hàng đầu cho lối đấm tay. Món riêng của lối Melee, lối khác ít mua. Thắng nhiều hơn món cùng giá 1,9%.
+- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Phù phép vào Khối Lập Phương Hộ Vệ để nhốt cứu đồng đội hoặc tự cứu dày hơn. Muốn đấm nhiều thì đặt vào Thủy Thạch Thần Chưởng.
+- **Point Blank** (Cốt lõi giữa trận (10–22′)): Đứng gần là súng và Thủy Thạch Thần Chưởng đau hơn, kèm làm chậm. Lối đấm tay cần áp sát nên rất hợp. Món riêng của lối Melee, lối khác ít mua. Thắng nhiều hơn món cùng giá 2,9%.
+- **Spirit Snatch** (Cốt lõi giữa trận (10–22′)): Thủy Thạch Thần Chưởng kích được: cướp kháng phép và AP của đối thủ. Đồng đội phép cũng ăn theo, đừng bán.
+- **Tankbuster** (Cốt lõi giữa trận (10–22′)): Thêm cú dame xuyên kháng phép, Bắn Tóe Chất Nhầy hoặc Linh Thạch Ma Cầu kích rất dễ. Mốc AP mạnh giữa trận.
+- **Greater Expansion** (Sức mạnh cuối trận (20′+)): Tăng tầm cả bộ chiêu, cú đấm to hẳn, khối cũng đủ tầm cứu người. Gặp Bebop, Krill, Lash thì lên sớm, đừng bán.
+- **Colossus** (Sức mạnh cuối trận (20′+)): Hóa khổng lồ cực trâu, làm chậm kẻ địch xung quanh. Hợp lúc lao vào cận chiến, cùng Linh Thạch Ma Cầu thì khó chết. Món riêng của lối Melee, lối khác ít mua. Thắng nhiều hơn món cùng giá 4,8%.
+- **Witchmail** (Sức mạnh cuối trận (20′+)): Cuối trận ăn dame phép nhiều nên giảm hồi chiêu liên tục, spam khối và đấm thoải mái. Đồ trâu tốt nếu chưa cần kháng đạn. Thắng nhiều hơn món cùng giá 4,5%.
+- **Silencer** (Sức mạnh cuối trận (20′+)): Đạn tích dần câm lặng, cú đấm cũng tính. Gặp đội nhiều tướng phép thì rất khó chịu cho họ. Thắng nhiều hơn món cùng giá 5,3%.
+- **Scourge** (Sức mạnh cuối trận (20′+)): Lăn vào giữa đội địch mà muốn có dame thì tự bật lên người. Đồng đội tank cần thì ném cho họ. Thắng nhiều hơn món cùng giá 4,4%.
+- **Diviner's Kevlar** (Món mạnh thay thế): Hay lăn Linh Thạch Ma Cầu vào giữa trận thì mua cho khiên và AP. Đồ ngách, chủ yếu cho lối trâu. Thắng nhiều hơn món cùng giá 3,4%.
+- **Spellslinger** (Món mạnh thay thế): Mỗi lần dùng chiêu là cộng tốc bắn và tốc nạp. Viscous dùng chiêu liên tục, đấm vài cú là đầy cộng dồn. Thắng nhiều hơn món cùng giá 5,4%.
+- **Crippling Headshot** (Món mạnh thay thế): Trúng đầu là giảm kháng và hồi máu. Gặp Victor hoặc đội lì đòn thì bắn đầu trước rồi mới ném Bắn Tóe Chất Nhầy. Thắng nhiều hơn món cùng giá 3,7%.
+- **Frenzy** (Món mạnh thay thế): Lao vào giữa trận, nhất là ngay khi hết Linh Thạch Ma Cầu. Đối thủ nhiều hiệu ứng xấu thì đáng. Thắng nhiều hơn món cùng giá 5,4%.
+- **Healbane** (Chống hồi máu): Gặp đội hồi máu nhiều thì lên, dễ kích. Đồng đội có rồi thì có thể bỏ, cuối trận bán lấy ô.
+- **Spirit Burn** (Chống hồi máu): Dame dồn của Viscous kích nổ dễ, kèm giảm hồi máu. Cuối trận thay vai trò của Healbane. Thắng nhiều hơn món cùng giá 1,7%.
+- **Inhibitor** (Chống hồi máu): Bắn vào là giảm dame và hồi máu đối thủ. Gặp Victor rất hiệu nghiệm.
+- **Spellbreaker** (Kháng phép): Chặn một cú burst phép lớn. Gặp Apollo, Bebop, Grey Talon, Lash, Mirage hay Paradox xây railgun thì mua.
+- **Indomitable** (Kháng phép): Tự chặn khống chế, kể cả chiêu cuối của Lash. Gặp quá nhiều khống chế thì Unstoppable hợp hơn.
+- **Spirit Resilience** (Kháng phép): Kháng phép khi máu thấp, hữu ích lúc không có banh. Bấm TAB thấy đội địch toàn phép thì mua.
+- **Juggernaut** (Kháng đạn): Gặp Haze, Drifter, Wraith, Vyper hay tướng sống bằng súng thì mua. Vừa chạy nhanh vừa làm yếu đạn của họ.
+- **Battle Vest** (Kháng đạn): Kháng đạn, tốc bắn và dame khi máu còn nhiều. Lane gặp súng thì mua, giữa trận bán đổi kháng mạnh hơn. Thắng ít hơn món cùng giá 1,9% nhưng lối này gần như phải có.
+- **Reactive Barrier** (Giải khống chế): Bị choáng, móc, trói là có khiên. Gặp lane Mo & Krill với Bebop thì gần như phải có, sau ghép Indomitable.
+- **Divine Barrier** (Giải khống chế): Mạnh hơn Dispel Magic và dùng được cho đồng đội, gỡ cả hiệu ứng chiêu cuối như của Drifter, Pocket. Thắng ít hơn món cùng giá 1,6% nhưng lối này gần như phải có.
+- **Debuff Reducer** (Giải khống chế): Rút ngắn choáng, câm lặng và đốt của Infernus. Hợp khi bị khóa không lăn banh được, sau lên Spellbreaker hoặc Unstoppable.
 
 </details>
 
@@ -3345,33 +3345,33 @@ Kỹ năng: `3 3 2 2 1 2 4 2 1 4 3 3 4 4 1` · nâng tối đa 2. Khối Lập P
 
 <details><summary>Chú thích từng món</summary>
 
-- **Mystic Burst** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Mảnh của Tankbuster: giữ lại, nâng lên Tankbuster khoảng ~22′ (nâng cấp không tốn thêm ô). 93% người chơi lối này mua.
-- **Close Quarters** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. Thắng +1.6% so với món cùng giá mua cùng lúc.
-- **Grit** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. 64% người chơi lối này mua.
-- **Spirit Strike** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Mảnh của Spirit Snatch: giữ lại, nâng lên Spirit Snatch khoảng ~21′ (nâng cấp không tốn thêm ô).
-- **Mystic Expansion** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Phù phép vào kỹ năng 1 (Bắn Tóe Chất Nhầy). Mảnh của Greater Expansion: giữ lại, nâng lên Greater Expansion khoảng ~26′ (nâng cấp không tốn thêm ô). 94% người chơi lối này mua.
-- **Extra Charge** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Mảnh của Rapid Recharge: giữ lại, nâng lên Rapid Recharge khoảng ~24′ (nâng cấp không tốn thêm ô).
-- **Enchanter's Emblem** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. 64% người chơi lối này mua.
-- **Healing Booster** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Món đặc trưng của lối Tank — các lối khác hầu như không mua. 72% người chơi lối này mua.
-- **Healbane** (Cốt lõi giữa trận (10–22′)): Khắc chế hồi máu: giảm 35% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. 66% người chơi lối này mua.
-- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Phù phép vào kỹ năng 2 (Khối Lập Phương Hộ Vệ). 73% người chơi lối này mua.
-- **Spirit Snatch** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Nâng từ Spirit Strike mua trước đó. 62% người chơi lối này mua.
-- **Tankbuster** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Nâng từ Mystic Burst mua trước đó. 93% người chơi lối này mua.
-- **Rapid Recharge** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Nâng từ Extra Charge mua trước đó. Thắng +1.7% so với món cùng giá mua cùng lúc. 75% người chơi lối này mua.
-- **Greater Expansion** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Nâng từ Mystic Expansion mua trước đó. 100% người chơi lối này mua.
-- **Spirit Burn** (Sức mạnh cuối trận (20′+)): Khắc chế hồi máu: giảm 70% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +1.7% so với món cùng giá mua cùng lúc. 92% người chơi lối này mua.
-- **Diviner's Kevlar** (Sức mạnh cuối trận (20′+)): Cuối trận: giúp sống sót và giữ giao tranh lâu. Thắng +3.4% so với món cùng giá mua cùng lúc.
-- **Witchmail** (Sức mạnh cuối trận (20′+)): Chống sát thương kỹ năng (+22% kháng phép) — mua khi địch nhiều tướng phép. Thắng +4.5% so với món cùng giá mua cùng lúc. 73% người chơi lối này mua.
-- **Phantom Strike** (Món mạnh thay thế): Thay thế: món trâu / tiện ích mạnh khác. Thắng +2.3% so với món cùng giá mua cùng lúc.
-- **Mystic Reverb** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Phù phép vào kỹ năng 1 (Bắn Tóe Chất Nhầy). Thắng +3.3% so với món cùng giá mua cùng lúc.
-- **Spirit Resilience** (Kháng phép): Chống sát thương kỹ năng (+30% kháng phép) — mua khi địch nhiều tướng phép. 100% người chơi lối này mua.
-- **Indomitable** (Kháng phép): Chống sát thương kỹ năng (+10% kháng phép) — mua khi địch nhiều tướng phép. 75% người chơi lối này mua.
-- **Spellbreaker** (Kháng phép): Chống sát thương kỹ năng (+18% kháng phép) — mua khi địch nhiều tướng phép. 73% người chơi lối này mua.
-- **Juggernaut** (Kháng đạn): Chống sát thương súng — mua khi địch có tướng súng mạnh. 73% người chơi lối này mua.
-- **Battle Vest** (Kháng đạn): Chống sát thương súng (+18% kháng đạn) — mua khi địch có tướng súng mạnh. Lưu ý: thắng −1.9% so với món cùng giá — giữ vì gần như bắt buộc với lối này.
-- **Reactive Barrier** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. 66% người chơi lối này mua.
-- **Debuff Reducer** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế.
-- **Divine Barrier** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. Lưu ý: thắng −1.6% so với món cùng giá — giữ vì gần như bắt buộc với lối này.
+- **Mystic Burst** (Đi đường (0–10′)): Thêm dame cho Bắn Tóe Chất Nhầy khi cấu ở lane, cần chiêu có ít nhất một điểm nâng cấp. Sau ghép lên Tankbuster.
+- **Close Quarters** (Đi đường (0–10′)): Thêm dame khi đứng gần, lane đánh gần nhiều nên dùng tốt. Cú đấm cũng ăn theo, sau ghép lên Point Blank. Thắng nhiều hơn món cùng giá 1,6%.
+- **Grit** (Đi đường (0–10′)): Khiên bấm tay để lao vào hoặc rút ra. Không định ghép lên đồ khiên thì bỏ qua.
+- **Spirit Strike** (Đi đường (0–10′)): Thủy Thạch Thần Chưởng kích được món này. Đấm trước rồi mới ném Bắn Tóe Chất Nhầy để ăn trọn phần giảm kháng phép. Sau này lên Spirit Snatch.
+- **Mystic Expansion** (Đi đường (0–10′)): Phù phép vào Bắn Tóe Chất Nhầy cho cục nhớt nảy trúng nhiều hơn. Hay hụt Khối Lập Phương Hộ Vệ vì thiếu tầm thì đặt vào đó. Sau này lên Greater Expansion.
+- **Extra Charge** (Cốt lõi giữa trận (10–22′)): Thêm một lượt Thủy Thạch Thần Chưởng để hất đối thủ hoặc tự đấm mình di chuyển. Sau ghép lên Rapid Recharge.
+- **Enchanter's Emblem** (Cốt lõi giữa trận (10–22′)): Kháng phép, AP và giảm hồi chiêu khi còn nhiều máu. Giữ tới khi cần ô cho đồ kháng mạnh hơn, gặp đội phép thì càng hợp.
+- **Healing Booster** (Cốt lõi giữa trận (10–22′)): Tăng hồi máu của Khối Lập Phương Hộ Vệ, cú đấm và Lifestrike. Viscous không hẳn là healer nên không bắt buộc. Món riêng của lối Tank, lối khác ít mua.
+- **Healbane** (Cốt lõi giữa trận (10–22′)): Gặp đội hồi máu nhiều thì lên, dễ kích. Đồng đội có rồi thì có thể bỏ, cuối trận bán lấy ô.
+- **Compress Cooldown** (Cốt lõi giữa trận (10–22′)): Phù phép vào Khối Lập Phương Hộ Vệ để nhốt cứu đồng đội hoặc tự cứu dày hơn. Muốn đấm nhiều thì đặt vào Thủy Thạch Thần Chưởng.
+- **Spirit Snatch** (Cốt lõi giữa trận (10–22′)): Thủy Thạch Thần Chưởng kích được: cướp kháng phép và AP của đối thủ. Đồng đội phép cũng ăn theo, đừng bán.
+- **Tankbuster** (Cốt lõi giữa trận (10–22′)): Thêm cú dame xuyên kháng phép, Bắn Tóe Chất Nhầy hoặc Linh Thạch Ma Cầu kích rất dễ. Mốc AP mạnh giữa trận.
+- **Rapid Recharge** (Sức mạnh cuối trận (20′+)): Thêm nhiều lượt Thủy Thạch Thần Chưởng, nghĩa là thêm dame, thêm hất và thêm cơ động. Thắng nhiều hơn món cùng giá 1,7%.
+- **Greater Expansion** (Sức mạnh cuối trận (20′+)): Tăng tầm cả bộ chiêu, cú đấm to hẳn, khối cũng đủ tầm cứu người. Gặp Bebop, Krill, Lash thì lên sớm, đừng bán.
+- **Spirit Burn** (Sức mạnh cuối trận (20′+)): Dame dồn của Viscous kích nổ dễ, kèm giảm hồi máu. Cuối trận thay vai trò của Healbane. Thắng nhiều hơn món cùng giá 1,7%.
+- **Diviner's Kevlar** (Sức mạnh cuối trận (20′+)): Hay lăn Linh Thạch Ma Cầu vào giữa trận thì mua cho khiên và AP. Đồ ngách, chủ yếu cho lối trâu. Thắng nhiều hơn món cùng giá 3,4%.
+- **Witchmail** (Sức mạnh cuối trận (20′+)): Cuối trận ăn dame phép nhiều nên giảm hồi chiêu liên tục, spam khối và đấm thoải mái. Đồ trâu tốt nếu chưa cần kháng đạn. Thắng nhiều hơn món cùng giá 4,5%.
+- **Phantom Strike** (Món mạnh thay thế): Gặp tướng bay như Vindicta thì ưu tiên mua, đấm không tới thì kéo xuống mà đấm. Thắng nhiều hơn món cùng giá 2,3%.
+- **Mystic Reverb** (Món mạnh thay thế): Phù phép vào Bắn Tóe Chất Nhầy: thêm burst, làm chậm mạnh và hút máu. Đi lối AP thì rất ổn. Thắng nhiều hơn món cùng giá 3,3%.
+- **Spirit Resilience** (Kháng phép): Kháng phép khi máu thấp, hữu ích lúc không có banh. Bấm TAB thấy đội địch toàn phép thì mua.
+- **Indomitable** (Kháng phép): Tự chặn khống chế, kể cả chiêu cuối của Lash. Gặp quá nhiều khống chế thì Unstoppable hợp hơn.
+- **Spellbreaker** (Kháng phép): Chặn một cú burst phép lớn. Gặp Apollo, Bebop, Grey Talon, Lash, Mirage hay Paradox xây railgun thì mua.
+- **Juggernaut** (Kháng đạn): Gặp Haze, Drifter, Wraith, Vyper hay tướng sống bằng súng thì mua. Vừa chạy nhanh vừa làm yếu đạn của họ.
+- **Battle Vest** (Kháng đạn): Kháng đạn, tốc bắn và dame khi máu còn nhiều. Lane gặp súng thì mua, giữa trận bán đổi kháng mạnh hơn. Thắng ít hơn món cùng giá 1,9% nhưng lối này gần như phải có.
+- **Reactive Barrier** (Giải khống chế): Bị choáng, móc, trói là có khiên. Gặp lane Mo & Krill với Bebop thì gần như phải có, sau ghép Indomitable.
+- **Debuff Reducer** (Giải khống chế): Rút ngắn choáng, câm lặng và đốt của Infernus. Hợp khi bị khóa không lăn banh được, sau lên Spellbreaker hoặc Unstoppable.
+- **Divine Barrier** (Giải khống chế): Mạnh hơn Dispel Magic và dùng được cho đồng đội, gỡ cả hiệu ứng chiêu cuối như của Drifter, Pocket. Thắng ít hơn món cùng giá 1,6% nhưng lối này gần như phải có.
 
 </details>
 
@@ -3402,36 +3402,36 @@ Kỹ năng: `1 2 2 3 2 3 4 4 3 3 2 4 4 1 1` · nâng tối đa 3. Trườn Bò C
 
 <details><summary>Chú thích từng món</summary>
 
-- **Close Quarters** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. 94% người chơi lối này mua.
-- **Extra Spirit** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. 66% người chơi lối này mua.
-- **Grit** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. Mảnh của Spirit Shielding: giữ lại, nâng lên Spirit Shielding khoảng ~15′ (nâng cấp không tốn thêm ô).
-- **Rapid Rounds** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. Mảnh của Burst Fire: giữ lại, nâng lên Burst Fire khoảng ~17′ (nâng cấp không tốn thêm ô). 83% người chơi lối này mua.
-- **Extra Health** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn.
-- **Battle Vest** (Cốt lõi giữa trận (10–22′)): Chống sát thương súng (+18% kháng đạn) — mua khi địch có tướng súng mạnh.
-- **Quicksilver Reload** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Phù phép vào kỹ năng 1 (Dao Găm Vặn Xoắn). 78% người chơi lối này mua.
-- **High-Velocity Rounds** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Mảnh của Armor Piercer: giữ lại, nâng lên Armor Piercer khoảng ~37′ (nâng cấp không tốn thêm ô).
-- **Extra Stamina** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Mảnh của Stamina Mastery: giữ lại, nâng lên Stamina Mastery khoảng ~22′ (nâng cấp không tốn thêm ô).
-- **Spirit Shielding** (Cốt lõi giữa trận (10–22′)): Chống sát thương kỹ năng (+15% kháng phép) — mua khi địch nhiều tướng phép. Nâng từ Grit mua trước đó.
-- **Split Shot** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. 98% người chơi lối này mua.
-- **Burst Fire** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Nâng từ Rapid Rounds mua trước đó. 100% người chơi lối này mua.
-- **Stamina Mastery** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Nâng từ Extra Stamina mua trước đó. 65% người chơi lối này mua.
-- **Lucky Shot** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Món đặc trưng của lối Gun — các lối khác hầu như không mua. Thắng +4.4% so với món cùng giá mua cùng lúc.
-- **Silencer** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Món đặc trưng của lối Gun — các lối khác hầu như không mua. Thắng +4.8% so với món cùng giá mua cùng lúc. 93% người chơi lối này mua.
-- **Armor Piercer** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Món đặc trưng của lối Gun — các lối khác hầu như không mua. Nâng từ High-Velocity Rounds mua trước đó. Thắng +2.9% so với món cùng giá mua cùng lúc. 86% người chơi lối này mua.
-- **Frenzy** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Thắng +8.5% so với món cùng giá mua cùng lúc.
-- **Spellslinger** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Thắng +7.8% so với món cùng giá mua cùng lúc.
-- **Blood Tribute** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +6.4% so với món cùng giá mua cùng lúc.
-- **Glass Cannon** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +4.0% so với món cùng giá mua cùng lúc.
-- **Spiritual Overflow** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +3.9% so với món cùng giá mua cùng lúc.
-- **Inhibitor** (Món mạnh thay thế): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +3.2% so với món cùng giá mua cùng lúc.
-- **Crippling Headshot** (Chống hồi máu): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +2.8% so với món cùng giá mua cùng lúc. 66% người chơi lối này mua.
-- **Toxic Bullets** (Chống hồi máu): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Lưu ý: thắng −1.7% so với món cùng giá — giữ vì gần như bắt buộc với lối này.
-- **Spirit Resilience** (Kháng phép): Chống sát thương kỹ năng (+30% kháng phép) — mua khi địch nhiều tướng phép. Thắng +2.2% so với món cùng giá mua cùng lúc. 64% người chơi lối này mua.
-- **Indomitable** (Kháng phép): Chống sát thương kỹ năng (+10% kháng phép) — mua khi địch nhiều tướng phép. 60% người chơi lối này mua.
-- **Spellbreaker** (Kháng phép): Chống sát thương kỹ năng (+18% kháng phép) — mua khi địch nhiều tướng phép. 79% người chơi lối này mua.
-- **Unstoppable** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế. Thắng +1.7% so với món cùng giá mua cùng lúc. 84% người chơi lối này mua.
-- **Debuff Reducer** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế. Thắng +4.5% so với món cùng giá mua cùng lúc.
-- **Dispel Magic** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. Thắng +1.9% so với món cùng giá mua cùng lúc.
+- **Close Quarters** (Đi đường (0–10′)): Thêm dame khi đứng gần, hợp lane hay lao vào đánh nhau. Đừng áp sát quá, lane không đánh gần được thì bỏ, đi thẳng AP.
+- **Extra Spirit** (Đi đường (0–10′)): Dao Găm Vặn Xoắn và Nọc Độc Kết Liễu đều đau hơn, burst độc ở lane ngon. Cần ô thì bán.
+- **Grit** (Đi đường (0–10′)): Khiên bấm tay khi bị dồn. Sau nâng lên loại khiên hợp với đối thủ lane và đội địch. Sau này lên Spirit Shielding.
+- **Rapid Rounds** (Đi đường (0–10′)): Tốc bắn rẻ, mảnh để lên Burst Fire.
+- **Extra Health** (Đi đường (0–10′)): Thêm máu rẻ, hợp khi đang thắng lane. Sau ghép lên Fortitude.
+- **Battle Vest** (Cốt lõi giữa trận (10–22′)): Vừa hồi máu ở lane vừa tăng dame súng khi máu cao. Đáng mua, có thể thay Enduring Speed.
+- **Quicksilver Reload** (Cốt lõi giữa trận (10–22′)): Phù phép vào Dao Găm Vặn Xoắn: ném dao là nạp đầy đạn, dame dao cũng to hơn. Ném trúng rồi chơi quanh Nọc Độc Kết Liễu, sau lên Mercurial Magnum.
+- **High-Velocity Rounds** (Cốt lõi giữa trận (10–22′)): Đạn bay nhanh, hợp khi đánh lane từ xa. Sau này lên Armor Piercer.
+- **Extra Stamina** (Cốt lõi giữa trận (10–22′)): Thêm thể lực để né, mảnh cho Stamina Mastery. Có người mua cái này rồi lên thẳng Unstoppable.
+- **Spirit Shielding** (Cốt lõi giữa trận (10–22′)): Gặp Mina, Viscous, Apollo hay đội phép cấu nhiều thì mua. Có khiên khi bị dồn dame phép.
+- **Split Shot** (Cốt lõi giữa trận (10–22′)): Bắn chùm trúng nhiều tướng để cộng dồn dame, farm quái di chuyển cũng dễ. Hay mua sau Tesla Bullets khi giao tranh tổng nhiều.
+- **Burst Fire** (Cốt lõi giữa trận (10–22′)): Bắn trúng tướng là tăng tốc bắn và tốc chạy, Vyper trơn hơn hẳn. Thiên về đi map, không giúp farm, giàu thì lên Mercurial Magnum trước.
+- **Stamina Mastery** (Cốt lõi giữa trận (10–22′)): Thêm lướt và thể lực, Vyper rất thích món này. Đi lane đơn gặp Shiv, Mirage, Infernus thì Dispel Magic hợp hơn.
+- **Lucky Shot** (Sức mạnh cuối trận (20′+)): Đạn có tỉ lệ nổ thêm dame. Cùng Glass Cannon thì gần như bắn một phát chết, nhưng đối thủ sẽ mua Metal Skin chống lại. Món riêng của lối Gun, lối khác ít mua. Thắng nhiều hơn món cùng giá 4,4%.
+- **Silencer** (Sức mạnh cuối trận (20′+)): Đạn tích câm lặng, gặp Lady Geist, Pocket hay tướng phép thì cực khó chịu cho họ. Cùng Ricochet thì câm lặng cả nhóm. Món riêng của lối Gun, lối khác ít mua. Thắng nhiều hơn món cùng giá 4,8%.
+- **Armor Piercer** (Sức mạnh cuối trận (20′+)): Đạn có lúc xuyên kháng đạn và xuyên người, farm nhanh hơn. Gặp đối thủ chất kháng đạn, Plated Armor thì mua, nhưng không chống được Metal Skin. Món riêng của lối Gun, lối khác ít mua. Thắng nhiều hơn món cùng giá 2,9%.
+- **Frenzy** (Sức mạnh cuối trận (20′+)): Hút máu, tốc bắn và mạnh hơn khi dưới nửa máu, kháng hiệu ứng tốt. Chỉ mua khi đã khá trâu, gặp Pocket, Holliday, Mo & Krill. Thắng nhiều hơn món cùng giá 8,5%.
+- **Spellslinger** (Sức mạnh cuối trận (20′+)): Mỗi lần dùng chiêu hay đồ là cộng tốc bắn và tốc nạp. Đủ cộng dồn thì dps rất cao, hợp khi hay bị hất lên phải nạp đạn nhiều. Thắng nhiều hơn món cùng giá 7,8%.
+- **Blood Tribute** (Món mạnh thay thế): Bật lên là đốt máu đổi tốc bắn, kháng hiệu ứng và tốc chạy. Phải có đồ hồi máu đi kèm, chú ý thanh máu. Thắng nhiều hơn món cùng giá 6,4%.
+- **Glass Cannon** (Món mạnh thay thế): Món dame mạnh nhất của Vyper nhưng chết là mất cộng dồn. Chỉ mua khi đang rất giàu và chắc chắn đè được trận. Thắng nhiều hơn món cùng giá 4,0%.
+- **Spiritual Overflow** (Món mạnh thay thế): Tốc bắn, AP và hút máu phép, ăn chung với Mercurial Magnum và Nọc Độc Kết Liễu. Có thể để sau nếu đang cần Unstoppable. Thắng nhiều hơn món cùng giá 3,9%.
+- **Inhibitor** (Món mạnh thay thế): Giảm dame và hồi máu kẻ địch qua đạn. Gặp Victor, Warden, Celeste, Wraith hay ai tự hồi máu thì mua, đồng đội có rồi thì không cộng dồn. Thắng nhiều hơn món cùng giá 3,2%.
+- **Crippling Headshot** (Chống hồi máu): Trúng đầu là giảm kháng và hồi máu đối thủ. Chỉ mua khi đội chưa ai có, không cộng dồn. Thắng nhiều hơn món cùng giá 2,8%.
+- **Toxic Bullets** (Chống hồi máu): Đạn gây chảy máu theo máu tối đa, kèm giảm hồi máu. Gặp đội nhiều tank như Abrams thì mua. Thắng ít hơn món cùng giá 1,7% nhưng lối này gần như phải có.
+- **Spirit Resilience** (Kháng phép): Kháng phép khi máu thấp, đội địch thiên phép thì mua. Thường Spirit Shielding vẫn hợp hơn. Thắng nhiều hơn món cùng giá 2,2%.
+- **Indomitable** (Kháng phép): Chặn hẳn một lần khống chế. Hợp khi chỉ có một tướng địch hay bắt bạn, mạnh hơn Unstoppable trong kèo một chọi một.
+- **Spellbreaker** (Kháng phép): Chặn một cú burst phép lớn. Gặp Paradox, Grey Talon, Mina, Mirage thì mua.
+- **Unstoppable** (Giải khống chế): Gần như phải có. Bị hất tung là Vyper không trượt được nữa, nên đối thủ càng nhiều khống chế càng phải lên sớm. Thắng nhiều hơn món cùng giá 1,7%.
+- **Debuff Reducer** (Giải khống chế): Bỏ qua mấy hiệu ứng lặt vặt của đối thủ. Có thể để sau, mua trước khi lên Unstoppable. Thắng nhiều hơn món cùng giá 4,5%.
+- **Dispel Magic** (Giải khống chế): Gặp Shiv, Mirage, Infernus, Celeste hay đội nhiều hiệu ứng xấu thì mua. Hay bị gank sớm thì lên sớm. Thắng nhiều hơn món cùng giá 1,9%.
 
 </details>
 
@@ -3460,37 +3460,37 @@ Kỹ năng: `1 1 2 3 3 1 4 3 3 4 4 4 2 2 1` · nâng tối đa 3. Trườn Bò C
 
 <details><summary>Chú thích từng món</summary>
 
-- **Close Quarters** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. 100% người chơi lối này mua.
-- **Extra Regen** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. Món tạm: bán khi hết ô (thường quanh ~28′).
-- **Extra Spirit** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. 75% người chơi lối này mua.
-- **Grit** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. Mảnh của Reactive Barrier: giữ lại, nâng lên Reactive Barrier khoảng ~20′ (nâng cấp không tốn thêm ô). 66% người chơi lối này mua.
-- **Rapid Rounds** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. Mảnh của Burst Fire: giữ lại, nâng lên Burst Fire khoảng ~17′ (nâng cấp không tốn thêm ô). 75% người chơi lối này mua.
-- **Monster Rounds** (Đi rừng & lên tiền): Farm: +25% sát thương lên lính và quái rừng — dọn rừng nhanh hơn. Món tạm: bán khi hết ô (thường quanh ~27′).
-- **Extra Stamina** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Mảnh của Stamina Mastery: giữ lại, nâng lên Stamina Mastery khoảng ~22′ (nâng cấp không tốn thêm ô).
-- **Spirit Shielding** (Cốt lõi giữa trận (10–22′)): Chống sát thương kỹ năng (+15% kháng phép) — mua khi địch nhiều tướng phép. Nâng từ Grit mua trước đó. 82% người chơi lối này mua.
-- **Split Shot** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. 88% người chơi lối này mua.
-- **Burst Fire** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Nâng từ Rapid Rounds mua trước đó. 84% người chơi lối này mua.
-- **Bullet Lifesteal** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Món đặc trưng của lối Tank — các lối khác hầu như không mua. 72% người chơi lối này mua.
-- **Reactive Barrier** (Cốt lõi giữa trận (10–22′)): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. Nâng từ Grit mua trước đó. 62% người chơi lối này mua.
-- **Stamina Mastery** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Nâng từ Extra Stamina mua trước đó. 74% người chơi lối này mua.
-- **Dispel Magic** (Sức mạnh cuối trận (20′+)): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. Món đặc trưng của lối Tank — các lối khác hầu như không mua. Thắng +1.9% so với món cùng giá mua cùng lúc. 98% người chơi lối này mua.
-- **Blood Tribute** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Thắng +6.4% so với món cùng giá mua cùng lúc.
-- **Spirit Resilience** (Sức mạnh cuối trận (20′+)): Chống sát thương kỹ năng (+30% kháng phép) — mua khi địch nhiều tướng phép. Thắng +2.2% so với món cùng giá mua cùng lúc. 84% người chơi lối này mua.
-- **Silencer** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Thắng +4.8% so với món cùng giá mua cùng lúc.
-- **Frenzy** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Thắng +8.5% so với món cùng giá mua cùng lúc.
-- **Glass Cannon** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +4.0% so với món cùng giá mua cùng lúc.
-- **Lucky Shot** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +4.4% so với món cùng giá mua cùng lúc.
-- **Spiritual Overflow** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +3.9% so với món cùng giá mua cùng lúc.
-- **Inhibitor** (Món mạnh thay thế): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +3.2% so với món cùng giá mua cùng lúc.
-- **Crippling Headshot** (Chống hồi máu): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +2.8% so với món cùng giá mua cùng lúc.
-- **Toxic Bullets** (Chống hồi máu): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Lưu ý: thắng −1.7% so với món cùng giá — giữ vì gần như bắt buộc với lối này.
-- **Counterspell** (Kháng phép): Chống sát thương kỹ năng — mua khi địch nhiều tướng phép. 93% người chơi lối này mua.
-- **Spellbreaker** (Kháng phép): Chống sát thương kỹ năng (+18% kháng phép) — mua khi địch nhiều tướng phép. 74% người chơi lối này mua.
-- **Indomitable** (Kháng phép): Chống sát thương kỹ năng (+10% kháng phép) — mua khi địch nhiều tướng phép.
-- **Battle Vest** (Kháng đạn): Chống sát thương súng (+18% kháng đạn) — mua khi địch có tướng súng mạnh.
-- **Unstoppable** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế. Thắng +1.7% so với món cùng giá mua cùng lúc. 78% người chơi lối này mua.
-- **Debuff Reducer** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế. Thắng +4.5% so với món cùng giá mua cùng lúc.
-- **Divine Barrier** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói.
+- **Close Quarters** (Đi đường (0–10′)): Thêm dame khi đứng gần, hợp lane hay lao vào đánh nhau. Đừng áp sát quá, lane không đánh gần được thì bỏ, đi thẳng AP.
+- **Extra Regen** (Đi đường (0–10′)): Hồi máu cho lane khó. Lane êm thì bỏ. Thường bán quanh phút 28.
+- **Extra Spirit** (Đi đường (0–10′)): Dao Găm Vặn Xoắn và Nọc Độc Kết Liễu đều đau hơn, burst độc ở lane ngon. Cần ô thì bán.
+- **Grit** (Đi đường (0–10′)): Khiên bấm tay khi bị dồn. Sau nâng lên loại khiên hợp với đối thủ lane và đội địch. Sau này lên Reactive Barrier.
+- **Rapid Rounds** (Đi đường (0–10′)): Tốc bắn rẻ, mảnh để lên Burst Fire.
+- **Monster Rounds** (Đi rừng & lên tiền): Lane thụ động, ít đánh nhau thì mua thay Close Quarters để dọn lính. Thường bán quanh phút 27.
+- **Extra Stamina** (Cốt lõi giữa trận (10–22′)): Thêm thể lực để né, mảnh cho Stamina Mastery. Có người mua cái này rồi lên thẳng Unstoppable.
+- **Spirit Shielding** (Cốt lõi giữa trận (10–22′)): Gặp Mina, Viscous, Apollo hay đội phép cấu nhiều thì mua. Có khiên khi bị dồn dame phép.
+- **Split Shot** (Cốt lõi giữa trận (10–22′)): Bắn chùm trúng nhiều tướng để cộng dồn dame, farm quái di chuyển cũng dễ. Hay mua sau Tesla Bullets khi giao tranh tổng nhiều.
+- **Burst Fire** (Cốt lõi giữa trận (10–22′)): Bắn trúng tướng là tăng tốc bắn và tốc chạy, Vyper trơn hơn hẳn. Thiên về đi map, không giúp farm, giàu thì lên Mercurial Magnum trước.
+- **Bullet Lifesteal** (Cốt lõi giữa trận (10–22′)): Hút máu bằng đạn, mua khi đang thua lane. Sau ghép lên Vampiric Burst hoặc Leech. Món riêng của lối Tank, lối khác ít mua.
+- **Reactive Barrier** (Cốt lõi giữa trận (10–22′)): Đội địch nhiều choáng như Abrams, Rem, Haze thì mua để có khiên lúc bị khóa. Sau ghép Indomitable.
+- **Stamina Mastery** (Cốt lõi giữa trận (10–22′)): Thêm lướt và thể lực, Vyper rất thích món này. Đi lane đơn gặp Shiv, Mirage, Infernus thì Dispel Magic hợp hơn.
+- **Dispel Magic** (Sức mạnh cuối trận (20′+)): Gặp Shiv, Mirage, Infernus, Celeste hay đội nhiều hiệu ứng xấu thì mua. Hay bị gank sớm thì lên sớm. Món riêng của lối Tank, lối khác ít mua. Thắng nhiều hơn món cùng giá 1,9%.
+- **Blood Tribute** (Sức mạnh cuối trận (20′+)): Bật lên là đốt máu đổi tốc bắn, kháng hiệu ứng và tốc chạy. Phải có đồ hồi máu đi kèm, chú ý thanh máu. Thắng nhiều hơn món cùng giá 6,4%.
+- **Spirit Resilience** (Sức mạnh cuối trận (20′+)): Kháng phép khi máu thấp, đội địch thiên phép thì mua. Thường Spirit Shielding vẫn hợp hơn. Thắng nhiều hơn món cùng giá 2,2%.
+- **Silencer** (Sức mạnh cuối trận (20′+)): Đạn tích câm lặng, gặp Lady Geist, Pocket hay tướng phép thì cực khó chịu cho họ. Cùng Ricochet thì câm lặng cả nhóm. Thắng nhiều hơn món cùng giá 4,8%.
+- **Frenzy** (Sức mạnh cuối trận (20′+)): Hút máu, tốc bắn và mạnh hơn khi dưới nửa máu, kháng hiệu ứng tốt. Chỉ mua khi đã khá trâu, gặp Pocket, Holliday, Mo & Krill. Thắng nhiều hơn món cùng giá 8,5%.
+- **Glass Cannon** (Món mạnh thay thế): Món dame mạnh nhất của Vyper nhưng chết là mất cộng dồn. Chỉ mua khi đang rất giàu và chắc chắn đè được trận. Thắng nhiều hơn món cùng giá 4,0%.
+- **Lucky Shot** (Món mạnh thay thế): Đạn có tỉ lệ nổ thêm dame. Cùng Glass Cannon thì gần như bắn một phát chết, nhưng đối thủ sẽ mua Metal Skin chống lại. Thắng nhiều hơn món cùng giá 4,4%.
+- **Spiritual Overflow** (Món mạnh thay thế): Tốc bắn, AP và hút máu phép, ăn chung với Mercurial Magnum và Nọc Độc Kết Liễu. Có thể để sau nếu đang cần Unstoppable. Thắng nhiều hơn món cùng giá 3,9%.
+- **Inhibitor** (Món mạnh thay thế): Giảm dame và hồi máu kẻ địch qua đạn. Gặp Victor, Warden, Celeste, Wraith hay ai tự hồi máu thì mua, đồng đội có rồi thì không cộng dồn. Thắng nhiều hơn món cùng giá 3,2%.
+- **Crippling Headshot** (Chống hồi máu): Trúng đầu là giảm kháng và hồi máu đối thủ. Chỉ mua khi đội chưa ai có, không cộng dồn. Thắng nhiều hơn món cùng giá 2,8%.
+- **Toxic Bullets** (Chống hồi máu): Đạn gây chảy máu theo máu tối đa, kèm giảm hồi máu. Gặp đội nhiều tank như Abrams thì mua. Thắng ít hơn món cùng giá 1,7% nhưng lối này gần như phải có.
+- **Counterspell** (Kháng phép): Gạt đúng lúc là chặn trọn chiêu của Lash, Paige, Infernus, Yamato. Mua rồi thì nhớ mà dùng, thường Unstoppable vẫn hơn.
+- **Spellbreaker** (Kháng phép): Chặn một cú burst phép lớn. Gặp Paradox, Grey Talon, Mina, Mirage thì mua.
+- **Indomitable** (Kháng phép): Chặn hẳn một lần khống chế. Hợp khi chỉ có một tướng địch hay bắt bạn, mạnh hơn Unstoppable trong kèo một chọi một.
+- **Battle Vest** (Kháng đạn): Vừa hồi máu ở lane vừa tăng dame súng khi máu cao. Đáng mua, có thể thay Enduring Speed.
+- **Unstoppable** (Giải khống chế): Gần như phải có. Bị hất tung là Vyper không trượt được nữa, nên đối thủ càng nhiều khống chế càng phải lên sớm. Thắng nhiều hơn món cùng giá 1,7%.
+- **Debuff Reducer** (Giải khống chế): Bỏ qua mấy hiệu ứng lặt vặt của đối thủ. Có thể để sau, mua trước khi lên Unstoppable. Thắng nhiều hơn món cùng giá 4,5%.
+- **Divine Barrier** (Giải khống chế): Gỡ chiêu cuối của Pocket hay Wraith khỏi mình hoặc đồng đội, kèm khiên và tốc chạy.
 
 </details>
 
@@ -3523,38 +3523,38 @@ Kỹ năng: `1 1 2 3 1 4 1 2 2 4 4 4 2 3 3` · nâng tối đa 1. Bình Thuốc 
 
 <details><summary>Chú thích từng món</summary>
 
-- **High-Velocity Rounds** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. Mảnh của Armor Piercer: giữ lại, nâng lên Armor Piercer khoảng ~38′ (nâng cấp không tốn thêm ô). 87% người chơi lối này mua.
-- **Opening Rounds** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. 90% người chơi lối này mua.
-- **Extended Magazine** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. Mảnh của Titanic Magazine: giữ lại, nâng lên Titanic Magazine khoảng ~10′ (nâng cấp không tốn thêm ô).
-- **Rapid Rounds** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. Mảnh của Swift Striker: giữ lại, nâng lên Swift Striker khoảng ~10′ (nâng cấp không tốn thêm ô).
-- **Sprint Boots** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. Mảnh của Enduring Speed: giữ lại, nâng lên Enduring Speed khoảng ~15′ (nâng cấp không tốn thêm ô). Thắng +1.6% so với món cùng giá mua cùng lúc.
-- **Monster Rounds** (Đi rừng & lên tiền): Farm: +25% sát thương lên lính và quái rừng — dọn rừng nhanh hơn. Món tạm: bán khi hết ô (thường quanh ~24′).
-- **Titanic Magazine** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Nâng từ Extended Magazine mua trước đó. 99% người chơi lối này mua.
-- **Swift Striker** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Nâng từ Rapid Rounds mua trước đó. 82% người chơi lối này mua.
-- **Quicksilver Reload** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Phù phép vào kỹ năng 1 (Bình Thuốc Giả Kim). 92% người chơi lối này mua.
-- **Enduring Speed** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Nâng từ Sprint Boots mua trước đó. 91% người chơi lối này mua.
-- **Fleetfoot** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. 87% người chơi lối này mua.
-- **Bullet Resist Shredder** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Món đặc trưng của lối Gun — các lối khác hầu như không mua. Thắng +1.6% so với món cùng giá mua cùng lúc. 82% người chơi lối này mua.
-- **Mystic Vulnerability** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Mảnh của Escalating Exposure: giữ lại, nâng lên Escalating Exposure khoảng ~34′ (nâng cấp không tốn thêm ô). Thắng +7.3% so với món cùng giá mua cùng lúc.
-- **Blood Tribute** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Thắng +6.9% so với món cùng giá mua cùng lúc.
-- **Escalating Exposure** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Nâng từ Mystic Vulnerability mua trước đó. Thắng +6.4% so với món cùng giá mua cùng lúc.
-- **Silencer** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Món đặc trưng của lối Gun — các lối khác hầu như không mua. Thắng +5.2% so với món cùng giá mua cùng lúc. 81% người chơi lối này mua.
-- **Frenzy** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Món đặc trưng của lối Gun — các lối khác hầu như không mua. Thắng +6.8% so với món cùng giá mua cùng lúc. 86% người chơi lối này mua.
-- **Armor Piercer** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Món đặc trưng của lối Gun — các lối khác hầu như không mua. Nâng từ High-Velocity Rounds mua trước đó. Thắng +3.5% so với món cùng giá mua cùng lúc. 88% người chơi lối này mua.
-- **Toxic Bullets** (Món mạnh thay thế): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +4.5% so với món cùng giá mua cùng lúc.
-- **Diviner's Kevlar** (Món mạnh thay thế): Thay thế: món trâu / tiện ích mạnh khác. Thắng +5.4% so với món cùng giá mua cùng lúc.
-- **Siphon Bullets** (Món mạnh thay thế): Thay thế: món trâu / tiện ích mạnh khác. Thắng +3.5% so với món cùng giá mua cùng lúc.
-- **Crippling Headshot** (Món mạnh thay thế): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +4.7% so với món cùng giá mua cùng lúc.
-- **Healbane** (Chống hồi máu): Khắc chế hồi máu: giảm 35% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu.
-- **Inhibitor** (Chống hồi máu): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu.
-- **Spirit Resilience** (Kháng phép): Chống sát thương kỹ năng (+30% kháng phép) — mua khi địch nhiều tướng phép. Thắng +2.0% so với món cùng giá mua cùng lúc. 98% người chơi lối này mua.
-- **Witchmail** (Kháng phép): Chống sát thương kỹ năng (+22% kháng phép) — mua khi địch nhiều tướng phép. Thắng +4.2% so với món cùng giá mua cùng lúc.
-- **Spellbreaker** (Kháng phép): Chống sát thương kỹ năng (+18% kháng phép) — mua khi địch nhiều tướng phép. 69% người chơi lối này mua.
-- **Juggernaut** (Kháng đạn): Chống sát thương súng — mua khi địch có tướng súng mạnh. 83% người chơi lối này mua.
-- **Battle Vest** (Kháng đạn): Chống sát thương súng (+18% kháng đạn) — mua khi địch có tướng súng mạnh. 67% người chơi lối này mua.
-- **Unstoppable** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế. 80% người chơi lối này mua.
-- **Dispel Magic** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. 63% người chơi lối này mua.
-- **Debuff Reducer** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế.
+- **High-Velocity Rounds** (Đi đường (0–10′)): Đạn Warden bay chậm, món này giúp bắn trúng từ xa hơn. Mua đầu tiên rồi ghép lên Opening Rounds. Sau này lên Armor Piercer.
+- **Opening Rounds** (Đi đường (0–10′)): Thêm dame súng lên mục tiêu trên nửa máu, đúng lúc cấu lane và mở giao tranh. Cuối trận bán đổi Armor Piercer.
+- **Extended Magazine** (Đi đường (0–10′)): Thêm đạn, sau này mỗi lần nạp bằng Mercurial Magnum là thêm đạn phép. Ghép lên Titanic Magazine.
+- **Rapid Rounds** (Đi đường (0–10′)): Tốc bắn rẻ, mảnh để lên Swift Striker.
+- **Sprint Boots** (Đi đường (0–10′)): Xoay lane nhanh khi hết giai đoạn lane. Sau ghép Enduring Speed, hay hạ người thì đi Trophy Collector. Thắng nhiều hơn món cùng giá 1,6%.
+- **Monster Rounds** (Đi rừng & lên tiền): Dọn lính, farm rừng và đẩy trụ nhanh hơn. Lúc nào mua cũng không phí. Thường bán quanh phút 24.
+- **Titanic Magazine** (Cốt lõi giữa trận (10–22′)): Gấp đôi băng đạn, mốc sức mạnh súng đầu tiên. Ném Bình Thuốc Giả Kim nạp lại là đầy cả băng đạn phép, gần như không bán.
+- **Swift Striker** (Cốt lõi giữa trận (10–22′)): Tốc bắn quan trọng với Warden. Giữ tới cuối trận rồi đổi lấy Ricochet hay đồ bậc 4 khác.
+- **Quicksilver Reload** (Cốt lõi giữa trận (10–22′)): Phù phép vào Bình Thuốc Giả Kim: ném bình là nạp đầy đạn, kèm dame phép. Lane dễ thì mua sớm, sau lên Mercurial Magnum và đừng bán.
+- **Enduring Speed** (Cốt lõi giữa trận (10–22′)): Ý Chí Sắt Đá là cách duy nhất để áp sát. Món này giúp bám người và không sợ làm chậm.
+- **Fleetfoot** (Cốt lõi giữa trận (10–22′)): Bắn không bị chậm, bật lên kèm Ý Chí Sắt Đá để đuổi tới hàng sau. Mua rồi giữ luôn.
+- **Bullet Resist Shredder** (Cốt lõi giữa trận (10–22′)): Bình Thuốc Giả Kim gây dame phép nên giảm kháng đạn ngay trước khi xả băng đạn. Gặp tank thì rất đáng, tham thì bỏ được. Món riêng của lối Gun, lối khác ít mua. Thắng nhiều hơn món cùng giá 1,6%.
+- **Mystic Vulnerability** (Cốt lõi giữa trận (10–22′)): Giảm kháng phép mục tiêu khi trúng dame phép. Chỉ đáng nếu đi lối nhiều AP. Sau này lên Escalating Exposure. Thắng nhiều hơn món cùng giá 7,3%.
+- **Blood Tribute** (Sức mạnh cuối trận (20′+)): Bật lên đốt máu đổi kháng hiệu ứng, tốc bắn và tốc chạy. Có thể thay Cultist Sacrifice, nhưng có đủ đồ dame rồi thì không cần. Thắng nhiều hơn món cùng giá 6,9%.
+- **Escalating Exposure** (Sức mạnh cuối trận (20′+)): Chỉ mua khi đã có Toxic Bullets hay nguồn dame phép liên tục, không thì gần như vô dụng. Bán Swift Striker lấy ô. Thắng nhiều hơn món cùng giá 6,4%.
+- **Silencer** (Sức mạnh cuối trận (20′+)): Lời Thề Ràng Buộc cộng câm lặng từ đạn là Seven hay Bebop không dùng chiêu thoát được. Gặp Lady Geist, Pocket thì mua. Món riêng của lối Gun, lối khác ít mua. Thắng nhiều hơn món cùng giá 5,2%.
+- **Frenzy** (Sức mạnh cuối trận (20′+)): Warden hay kết thúc giao tranh dưới nửa máu, món này cho chỉ số và rút ngắn hiệu ứng xấu đúng lúc đó. Gặp chiêu cuối Pocket, Decay thì mua. Món riêng của lối Gun, lối khác ít mua. Thắng nhiều hơn món cùng giá 6,8%.
+- **Armor Piercer** (Sức mạnh cuối trận (20′+)): Đạn có lúc bỏ qua kháng đạn. Đối thủ chất nhiều kháng đạn thì bán Opening Rounds lấy món này. Món riêng của lối Gun, lối khác ít mua. Thắng nhiều hơn món cùng giá 3,5%.
+- **Toxic Bullets** (Món mạnh thay thế): Đạn chảy máu theo máu tối đa và giảm hồi máu. Gặp đội nhiều tướng béo có hồi máu thì lên, rẻ hơn Inhibitor. Thắng nhiều hơn món cùng giá 4,5%.
+- **Diviner's Kevlar** (Món mạnh thay thế): Tung Trận Chiến Cuối Cùng là có khiên và AP, chiêu cuối cũng mạnh và lâu hơn. Thắng nhiều hơn món cùng giá 5,4%.
+- **Siphon Bullets** (Món mạnh thay thế): Bị tướng cận chiến đổi máu thì mua. Đạn cướp máu tối đa của họ trong lúc Trận Chiến Cuối Cùng đang chạy. Thắng nhiều hơn món cùng giá 3,5%.
+- **Crippling Headshot** (Món mạnh thay thế): Trúng đầu là giảm kháng và hồi máu. Lời Thề Ràng Buộc giữ mục tiêu đứng yên nên bắn đầu rất dễ. Thắng nhiều hơn món cùng giá 4,7%.
+- **Healbane** (Chống hồi máu): Đội địch hồi máu nhiều thì mua giữa trận. Có Toxic Bullets rồi thì bán, đồng đội có rồi thì bỏ.
+- **Inhibitor** (Chống hồi máu): Giảm dame và hồi máu đối thủ. Cùng Bình Thuốc Giả Kim giảm dame vũ khí nữa thì một chọi một gần như không thua.
+- **Spirit Resilience** (Kháng phép): Trận Chiến Cuối Cùng chỉ cho kháng mấy giây, đội địch có hai tướng phép thì cần thêm kháng phép. Sau đổi lấy Witchmail hoặc Spellbreaker. Thắng nhiều hơn món cùng giá 2,0%.
+- **Witchmail** (Kháng phép): Lao vào đội phép bằng Trận Chiến Cuối Cùng, mỗi đòn phép trúng là giảm hồi chiêu. Hợp kèo dame theo thời gian như dao Shiv, lửa Infernus. Thắng nhiều hơn món cùng giá 4,2%.
+- **Spellbreaker** (Kháng phép): Chặn một cú phép lớn như súng Paradox, bom Lady Geist. Thay Spirit Resilience cuối trận.
+- **Juggernaut** (Kháng đạn): Lên từ Enduring Speed, chống làm chậm và đạn. Gặp Vyper hay đội nhiều súng thì nâng sớm.
+- **Battle Vest** (Kháng đạn): Lane gặp Haze, Wraith thì mua: kháng đạn, khi còn nhiều máu xả băng đạn nhanh hơn. Bước đệm cho mốc đồ trâu, có thể thay bằng Fortitude.
+- **Unstoppable** (Giải khống chế): Gặp Infernus gần như bắt buộc, cũng tốt khi gặp Dynamo, Mo & Krill. Bật trước khi niệm Trận Chiến Cuối Cùng nếu chiêu chưa nâng cấp cuối.
+- **Dispel Magic** (Giải khống chế): Gỡ đốt, chảy máu, làm chậm, tước súng để tiếp tục đuổi. Không dùng được khi bị choáng nên bấm sớm.
+- **Debuff Reducer** (Giải khống chế): Gặp đội nhiều khống chế hoặc dame theo thời gian như Shiv thì mua. Sau lên Unstoppable.
 
 </details>
 
@@ -3583,36 +3583,36 @@ Kỹ năng: `1 1 2 3 1 4 1 2 2 4 4 4 2 3 3` · nâng tối đa 1. Bình Thuốc 
 
 <details><summary>Chú thích từng món</summary>
 
-- **High-Velocity Rounds** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. 98% người chơi lối này mua.
-- **Opening Rounds** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. 99% người chơi lối này mua.
-- **Extended Magazine** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. Mảnh của Titanic Magazine: giữ lại, nâng lên Titanic Magazine khoảng ~10′ (nâng cấp không tốn thêm ô). 93% người chơi lối này mua.
-- **Rapid Rounds** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. Mảnh của Swift Striker: giữ lại, nâng lên Swift Striker khoảng ~10′ (nâng cấp không tốn thêm ô). 77% người chơi lối này mua.
-- **Extra Health** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. Mảnh của Fortitude: giữ lại, nâng lên Fortitude khoảng ~16′ (nâng cấp không tốn thêm ô). 61% người chơi lối này mua.
-- **Monster Rounds** (Đi rừng & lên tiền): Farm: +25% sát thương lên lính và quái rừng — dọn rừng nhanh hơn. Món tạm: bán khi hết ô (thường quanh ~24′). 76% người chơi lối này mua.
-- **Battle Vest** (Cốt lõi giữa trận (10–22′)): Chống sát thương súng (+18% kháng đạn) — mua khi địch có tướng súng mạnh. 96% người chơi lối này mua.
-- **Titanic Magazine** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Nâng từ Extended Magazine mua trước đó. 96% người chơi lối này mua.
-- **Swift Striker** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Nâng từ Rapid Rounds mua trước đó. 79% người chơi lối này mua.
-- **Quicksilver Reload** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Phù phép vào kỹ năng 1 (Bình Thuốc Giả Kim). 99% người chơi lối này mua.
-- **Fortitude** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Nâng từ Extra Health mua trước đó. 78% người chơi lối này mua.
-- **Fleetfoot** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. 97% người chơi lối này mua.
-- **Improved Spirit** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Mảnh của Boundless Spirit: giữ lại, nâng lên Boundless Spirit khoảng ~31′ (nâng cấp không tốn thêm ô). Thắng +2.5% so với món cùng giá mua cùng lúc.
-- **Spirit Resilience** (Sức mạnh cuối trận (20′+)): Chống sát thương kỹ năng (+30% kháng phép) — mua khi địch nhiều tướng phép. Thắng +2.0% so với món cùng giá mua cùng lúc. 96% người chơi lối này mua.
-- **Boundless Spirit** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Nâng từ Improved Spirit mua trước đó. Thắng +1.8% so với món cùng giá mua cùng lúc. 94% người chơi lối này mua.
-- **Diviner's Kevlar** (Sức mạnh cuối trận (20′+)): Cuối trận: giúp sống sót và giữ giao tranh lâu. Món đặc trưng của lối Tank — các lối khác hầu như không mua. Thắng +5.4% so với món cùng giá mua cùng lúc. 94% người chơi lối này mua.
-- **Witchmail** (Sức mạnh cuối trận (20′+)): Chống sát thương kỹ năng (+22% kháng phép) — mua khi địch nhiều tướng phép. Món đặc trưng của lối Tank — các lối khác hầu như không mua. Thắng +4.2% so với món cùng giá mua cùng lúc. 96% người chơi lối này mua.
-- **Frenzy** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Thắng +6.8% so với món cùng giá mua cùng lúc.
-- **Toxic Bullets** (Món mạnh thay thế): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +4.5% so với món cùng giá mua cùng lúc.
-- **Siphon Bullets** (Món mạnh thay thế): Thay thế: món trâu / tiện ích mạnh khác. Thắng +3.5% so với món cùng giá mua cùng lúc.
-- **Crippling Headshot** (Món mạnh thay thế): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +4.7% so với món cùng giá mua cùng lúc.
-- **Silencer** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +5.2% so với món cùng giá mua cùng lúc.
-- **Healbane** (Chống hồi máu): Khắc chế hồi máu: giảm 35% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu.
-- **Inhibitor** (Chống hồi máu): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu.
-- **Spellbreaker** (Kháng phép): Chống sát thương kỹ năng (+18% kháng phép) — mua khi địch nhiều tướng phép. 82% người chơi lối này mua.
-- **Indomitable** (Kháng phép): Chống sát thương kỹ năng (+10% kháng phép) — mua khi địch nhiều tướng phép.
-- **Juggernaut** (Kháng đạn): Chống sát thương súng — mua khi địch có tướng súng mạnh. 82% người chơi lối này mua.
-- **Dispel Magic** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. 100% người chơi lối này mua.
-- **Unstoppable** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế.
-- **Debuff Reducer** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế.
+- **High-Velocity Rounds** (Đi đường (0–10′)): Đạn Warden bay chậm, món này giúp bắn trúng từ xa hơn. Mua đầu tiên rồi ghép lên Opening Rounds.
+- **Opening Rounds** (Đi đường (0–10′)): Thêm dame súng lên mục tiêu trên nửa máu, đúng lúc cấu lane và mở giao tranh. Cuối trận bán đổi Armor Piercer.
+- **Extended Magazine** (Đi đường (0–10′)): Thêm đạn, sau này mỗi lần nạp bằng Mercurial Magnum là thêm đạn phép. Ghép lên Titanic Magazine.
+- **Rapid Rounds** (Đi đường (0–10′)): Tốc bắn rẻ, mảnh để lên Swift Striker.
+- **Extra Health** (Đi đường (0–10′)): Thêm máu cho lane bị cấu, cũng góp vào mốc đồ trâu. Trận kéo dài thì ghép Fortitude.
+- **Monster Rounds** (Đi rừng & lên tiền): Dọn lính, farm rừng và đẩy trụ nhanh hơn. Lúc nào mua cũng không phí. Thường bán quanh phút 24.
+- **Battle Vest** (Cốt lõi giữa trận (10–22′)): Lane gặp Haze, Wraith thì mua: kháng đạn, khi còn nhiều máu xả băng đạn nhanh hơn. Bước đệm cho mốc đồ trâu, có thể thay bằng Fortitude.
+- **Titanic Magazine** (Cốt lõi giữa trận (10–22′)): Gấp đôi băng đạn, mốc sức mạnh súng đầu tiên. Ném Bình Thuốc Giả Kim nạp lại là đầy cả băng đạn phép, gần như không bán.
+- **Swift Striker** (Cốt lõi giữa trận (10–22′)): Tốc bắn quan trọng với Warden. Giữ tới cuối trận rồi đổi lấy Ricochet hay đồ bậc 4 khác.
+- **Quicksilver Reload** (Cốt lõi giữa trận (10–22′)): Phù phép vào Bình Thuốc Giả Kim: ném bình là nạp đầy đạn, kèm dame phép. Lane dễ thì mua sớm, sau lên Mercurial Magnum và đừng bán.
+- **Fortitude** (Cốt lõi giữa trận (10–22′)): Đồ trâu bậc 3 được chọn nhiều nhất, hồi máu khi ra khỏi giao tranh. Có thể thay Battle Vest.
+- **Fleetfoot** (Cốt lõi giữa trận (10–22′)): Bắn không bị chậm, bật lên kèm Ý Chí Sắt Đá để đuổi tới hàng sau. Mua rồi giữ luôn.
+- **Improved Spirit** (Cốt lõi giữa trận (10–22′)): AP rẻ, đạn của Mercurial Magnum, bình thuốc và khiên Ý Chí Sắt Đá đều to hơn. Sau này lên Boundless Spirit. Thắng nhiều hơn món cùng giá 2,5%.
+- **Spirit Resilience** (Sức mạnh cuối trận (20′+)): Trận Chiến Cuối Cùng chỉ cho kháng mấy giây, đội địch có hai tướng phép thì cần thêm kháng phép. Sau đổi lấy Witchmail hoặc Spellbreaker. Thắng nhiều hơn món cùng giá 2,0%.
+- **Boundless Spirit** (Sức mạnh cuối trận (20′+)): AP là chỉ số ngon nhất của Warden: đạn Mercurial Magnum, bình, khiên và chiêu cuối đều ăn theo. Thường là món lớn đầu tiên. Thắng nhiều hơn món cùng giá 1,8%.
+- **Diviner's Kevlar** (Sức mạnh cuối trận (20′+)): Tung Trận Chiến Cuối Cùng là có khiên và AP, chiêu cuối cũng mạnh và lâu hơn. Món riêng của lối Tank, lối khác ít mua. Thắng nhiều hơn món cùng giá 5,4%.
+- **Witchmail** (Sức mạnh cuối trận (20′+)): Lao vào đội phép bằng Trận Chiến Cuối Cùng, mỗi đòn phép trúng là giảm hồi chiêu. Hợp kèo dame theo thời gian như dao Shiv, lửa Infernus. Món riêng của lối Tank, lối khác ít mua. Thắng nhiều hơn món cùng giá 4,2%.
+- **Frenzy** (Sức mạnh cuối trận (20′+)): Warden hay kết thúc giao tranh dưới nửa máu, món này cho chỉ số và rút ngắn hiệu ứng xấu đúng lúc đó. Gặp chiêu cuối Pocket, Decay thì mua. Thắng nhiều hơn món cùng giá 6,8%.
+- **Toxic Bullets** (Món mạnh thay thế): Đạn chảy máu theo máu tối đa và giảm hồi máu. Gặp đội nhiều tướng béo có hồi máu thì lên, rẻ hơn Inhibitor. Thắng nhiều hơn món cùng giá 4,5%.
+- **Siphon Bullets** (Món mạnh thay thế): Bị tướng cận chiến đổi máu thì mua. Đạn cướp máu tối đa của họ trong lúc Trận Chiến Cuối Cùng đang chạy. Thắng nhiều hơn món cùng giá 3,5%.
+- **Crippling Headshot** (Món mạnh thay thế): Trúng đầu là giảm kháng và hồi máu. Lời Thề Ràng Buộc giữ mục tiêu đứng yên nên bắn đầu rất dễ. Thắng nhiều hơn món cùng giá 4,7%.
+- **Silencer** (Món mạnh thay thế): Lời Thề Ràng Buộc cộng câm lặng từ đạn là Seven hay Bebop không dùng chiêu thoát được. Gặp Lady Geist, Pocket thì mua. Thắng nhiều hơn món cùng giá 5,2%.
+- **Healbane** (Chống hồi máu): Đội địch hồi máu nhiều thì mua giữa trận. Có Toxic Bullets rồi thì bán, đồng đội có rồi thì bỏ.
+- **Inhibitor** (Chống hồi máu): Giảm dame và hồi máu đối thủ. Cùng Bình Thuốc Giả Kim giảm dame vũ khí nữa thì một chọi một gần như không thua.
+- **Spellbreaker** (Kháng phép): Chặn một cú phép lớn như súng Paradox, bom Lady Geist. Thay Spirit Resilience cuối trận.
+- **Indomitable** (Kháng phép): Bị choáng, câm lặng, ru ngủ liên tục thì mua. Chặn hẳn một lần khống chế.
+- **Juggernaut** (Kháng đạn): Lên từ Enduring Speed, chống làm chậm và đạn. Gặp Vyper hay đội nhiều súng thì nâng sớm.
+- **Dispel Magic** (Giải khống chế): Gỡ đốt, chảy máu, làm chậm, tước súng để tiếp tục đuổi. Không dùng được khi bị choáng nên bấm sớm.
+- **Unstoppable** (Giải khống chế): Gặp Infernus gần như bắt buộc, cũng tốt khi gặp Dynamo, Mo & Krill. Bật trước khi niệm Trận Chiến Cuối Cùng nếu chiêu chưa nâng cấp cuối.
+- **Debuff Reducer** (Giải khống chế): Gặp đội nhiều khống chế hoặc dame theo thời gian như Shiv thì mua. Sau lên Unstoppable.
 
 </details>
 
@@ -3644,39 +3644,39 @@ Kỹ năng: `1 1 3 2 1 3 4 3 3 2 1 2 2 4 4` · nâng tối đa 3. Đụng Là S�
 
 <details><summary>Chú thích từng món</summary>
 
-- **Extra Regen** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. Món tạm: bán khi hết ô (thường quanh ~31′). 68% người chơi lối này mua.
-- **Quicksilver Reload** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Phù phép vào kỹ năng 1 (Phi Bài Ma Thuật). 89% người chơi lối này mua.
-- **Rapid Rounds** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. Mảnh của Swift Striker: giữ lại, nâng lên Swift Striker khoảng ~13′ (nâng cấp không tốn thêm ô). 88% người chơi lối này mua.
-- **Extra Health** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. Mảnh của Fortitude: giữ lại, nâng lên Fortitude khoảng ~20′ (nâng cấp không tốn thêm ô).
-- **Extra Spirit** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Mảnh của Surge of Power: giữ lại, nâng lên Surge of Power khoảng ~17′ (nâng cấp không tốn thêm ô). 71% người chơi lối này mua.
-- **Monster Rounds** (Đi rừng & lên tiền): Farm: +25% sát thương lên lính và quái rừng — dọn rừng nhanh hơn. Món tạm: bán khi hết ô (thường quanh ~29′). 87% người chơi lối này mua.
-- **Swift Striker** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Nâng từ Rapid Rounds mua trước đó. 98% người chơi lối này mua.
-- **Tesla Bullets** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Lưu ý: thắng −1.7% so với món cùng giá — giữ vì gần như bắt buộc với lối này. 84% người chơi lối này mua.
-- **Sprint Boots** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Mảnh của Enduring Speed: giữ lại, nâng lên Enduring Speed khoảng ~18′ (nâng cấp không tốn thêm ô). Thắng +1.7% so với món cùng giá mua cùng lúc.
-- **Surge of Power** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Phù phép vào kỹ năng 1 (Phi Bài Ma Thuật). Nâng từ Extra Spirit mua trước đó. 97% người chơi lối này mua.
-- **Enduring Speed** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Nâng từ Sprint Boots mua trước đó. 67% người chơi lối này mua.
-- **Fortitude** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Nâng từ Extra Health mua trước đó.
-- **Dispel Magic** (Cốt lõi giữa trận (10–22′)): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. 100% người chơi lối này mua.
-- **Weakening Headshot** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Mảnh của Crippling Headshot: giữ lại, nâng lên Crippling Headshot khoảng ~37′ (nâng cấp không tốn thêm ô). Thắng +2.3% so với món cùng giá mua cùng lúc.
-- **Spirit Shredder** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Mảnh của Spirit Rend: giữ lại, nâng lên Spirit Rend khoảng ~30′ (nâng cấp không tốn thêm ô). Thắng +2.4% so với món cùng giá mua cùng lúc.
-- **Spirit Rend** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Nâng từ Spirit Shredder mua trước đó. Thắng +3.5% so với món cùng giá mua cùng lúc. 68% người chơi lối này mua.
-- **Cheat Death** (Sức mạnh cuối trận (20′+)): Cuối trận: giúp sống sót và giữ giao tranh lâu. Thắng +6.0% so với món cùng giá mua cùng lúc. 87% người chơi lối này mua.
-- **Silencer** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Thắng +5.3% so với món cùng giá mua cùng lúc. 89% người chơi lối này mua.
-- **Crippling Headshot** (Sức mạnh cuối trận (20′+)): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Nâng từ Weakening Headshot mua trước đó. Thắng +3.9% so với món cùng giá mua cùng lúc.
-- **Spellslinger** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Món đặc trưng của lối Gun — các lối khác hầu như không mua. Thắng +7.8% so với món cùng giá mua cùng lúc. 60% người chơi lối này mua.
-- **Toxic Bullets** (Món mạnh thay thế): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +2.5% so với món cùng giá mua cùng lúc.
-- **Escalating Exposure** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Thắng +3.8% so với món cùng giá mua cùng lúc.
-- **Inhibitor** (Món mạnh thay thế): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +2.7% so với món cùng giá mua cùng lúc.
-- **Frenzy** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +6.5% so với món cùng giá mua cùng lúc.
-- **Spellbreaker** (Kháng phép): Chống sát thương kỹ năng (+18% kháng phép) — mua khi địch nhiều tướng phép. 61% người chơi lối này mua.
-- **Spirit Resilience** (Kháng phép): Chống sát thương kỹ năng (+30% kháng phép) — mua khi địch nhiều tướng phép. 73% người chơi lối này mua.
-- **Spirit Shielding** (Kháng phép): Chống sát thương kỹ năng (+15% kháng phép) — mua khi địch nhiều tướng phép.
-- **Juggernaut** (Kháng đạn): Chống sát thương súng — mua khi địch có tướng súng mạnh. Thắng +1.5% so với món cùng giá mua cùng lúc.
-- **Battle Vest** (Kháng đạn): Chống sát thương súng (+18% kháng đạn) — mua khi địch có tướng súng mạnh.
-- **Weapon Shielding** (Kháng đạn): Chống sát thương súng (+18% kháng đạn) — mua khi địch có tướng súng mạnh.
-- **Unstoppable** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế. Thắng +2.3% so với món cùng giá mua cùng lúc.
-- **Debuff Reducer** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế. Thắng +2.8% so với món cùng giá mua cùng lúc.
-- **Reactive Barrier** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói.
+- **Extra Regen** (Đi đường (0–10′)): Hồi máu chậm cho lane khó, hợp khi bạn không bị dồn liên tục. Có thể thay Extra Health. Thường bán quanh phút 31.
+- **Quicksilver Reload** (Đi đường (0–10′)): Phù phép vào Phi Bài Ma Thuật: ném bài là đầy băng đạn. Ở lane giữ bài lại để xả cả chồng vào tướng, dọn lính thì dùng Đụng Là Sấy.
+- **Rapid Rounds** (Đi đường (0–10′)): Wraith sống nhờ tốc bắn: bắn nhanh hơn là ra bài nhanh hơn. Lane thắng rồi thì lên Tesla Bullets trước. Sau này lên Swift Striker.
+- **Extra Health** (Đi đường (0–10′)): Wraith ít máu, món này giúp trụ lane. Giữ tới cuối hoặc ghép lên Fortitude.
+- **Extra Spirit** (Đi đường (0–10′)): Bài và Đụng Là Sấy đau hơn. Thắng lane rồi thì ưu tiên Tesla Bullets trước, sau ghép Surge of Power.
+- **Monster Rounds** (Đi rừng & lên tiền): Món đầu tiên ngon nhất: dọn lính, đánh quái nhanh. Cuối trận chật ô thì bán sau Extra Health. Thường bán quanh phút 29.
+- **Swift Striker** (Cốt lõi giữa trận (10–22′)): Bắn nhanh hơn là ra bài nhiều hơn, Tesla Bullets kích dày hơn. Thay được cho Burst Fire.
+- **Tesla Bullets** (Cốt lõi giữa trận (10–22′)): Vừa farm vừa đánh nhau, một trong những nguồn dame lớn nhất của Wraith. Gặp Lash, Celeste, Vyper, Infernus thì nâng lên Capacitor. Thắng ít hơn món cùng giá 1,7% nhưng lối này gần như phải có.
+- **Sprint Boots** (Cốt lõi giữa trận (10–22′)): Chạy map và farm nhanh hơn. Bắt đầu đánh nhau nhiều thì nâng lên Enduring Speed. Thắng nhiều hơn món cùng giá 1,7%.
+- **Surge of Power** (Cốt lõi giữa trận (10–22′)): Phù phép vào Phi Bài Ma Thuật: bài đau hơn, ném xong là tăng tốc chạy. Bắn, ném bài, trượt rồi lặp lại, từ đây Wraith hết yếu.
+- **Enduring Speed** (Cốt lõi giữa trận (10–22′)): Chống làm chậm, chạy nhanh cộng dồn với Surge of Power. Chủ yếu mua cho mốc đồ trâu.
+- **Fortitude** (Cốt lõi giữa trận (10–22′)): Hồi máu khi ra khỏi giao tranh, farm rừng không phải lo máu thấp. Không ăn mạng nhiều thì bỏ được.
+- **Dispel Magic** (Cốt lõi giữa trận (10–22′)): Gỡ dame theo thời gian của Shiv, Infernus, Mirage và các hiệu ứng khóa. Có nó là Tốc Biến Săn Mồi lúc nào cũng dùng được để thoát.
+- **Weakening Headshot** (Cốt lõi giữa trận (10–22′)): Trúng đầu giảm kháng đạn mục tiêu. Thường không cần, mua đồ kháng đạn còn có ích hơn. Sau này lên Crippling Headshot. Thắng nhiều hơn món cùng giá 2,3%.
+- **Spirit Shredder** (Cốt lõi giữa trận (10–22′)): Đạn giảm kháng phép, bài ném sau đó đau hơn, cả đội hút máu phép lên mục tiêu. Sau nâng Spirit Rend hoặc đi Spiritual Overflow. Thắng nhiều hơn món cùng giá 2,4%.
+- **Spirit Rend** (Sức mạnh cuối trận (20′+)): Xóa mạnh kháng phép của mục tiêu cho cả đội. Mua khi dư tiền hoặc đối thủ chất Spirit Resilience. Thắng nhiều hơn món cùng giá 3,5%.
+- **Cheat Death** (Sức mạnh cuối trận (20′+)): Đồ trâu tốt nhất của Wraith khi đang thắng. Đợi nó kích xong rồi Tốc Biến Săn Mồi chạy. Thắng nhiều hơn món cùng giá 6,0%.
+- **Silencer** (Sức mạnh cuối trận (20′+)): Tốc bắn Wraith cao nên câm lặng rất nhanh, đối thủ không dùng chiêu chạy được. Gặp Lady Geist, Pocket thì lên. Thắng nhiều hơn món cùng giá 5,3%.
+- **Crippling Headshot** (Sức mạnh cuối trận (20′+)): Một phát vào đầu là giảm kháng và hồi máu, không cần cộng dồn. Gặp Abrams, Billy, Mo & Krill, Victor thì mua, đồng đội có rồi thì thôi. Thắng nhiều hơn món cùng giá 3,9%.
+- **Spellslinger** (Sức mạnh cuối trận (20′+)): Bắn, ném bài, bắn nhanh hơn. Cùng Ricochet thì spam bài liên tục, cuối trận bán Burst Fire lấy món này. Món riêng của lối Gun, lối khác ít mua. Thắng nhiều hơn món cùng giá 7,8%.
+- **Toxic Bullets** (Món mạnh thay thế): Đối thủ hồi máu nhiều, nhất là Rat King, thì gần như luôn mua. Đạn chảy máu kèm giảm hồi máu. Thắng nhiều hơn món cùng giá 2,5%.
+- **Escalating Exposure** (Món mạnh thay thế): Đồ dame xa xỉ cuối trận, cộng dồn khuếch đại phép trong giao tranh dài. Hợp khi đối thủ chất kháng phép. Thắng nhiều hơn món cùng giá 3,8%.
+- **Inhibitor** (Món mạnh thay thế): Giảm dame và hồi máu đối thủ. Gặp Lady Geist, Shiv, Victor, Abrams thì có thể mua sớm. Thắng nhiều hơn món cùng giá 2,7%.
+- **Frenzy** (Món mạnh thay thế): Mạnh hơn khi dưới nửa máu và rút ngắn hiệu ứng xấu. Có thể thay Surge of Power cuối trận. Thắng nhiều hơn món cùng giá 6,5%.
+- **Spellbreaker** (Kháng phép): Chặn một cú burst phép lớn. Gặp Grey Talon, Sinclair, Yamato dame phép nhiều thì mua.
+- **Spirit Resilience** (Kháng phép): Thêm kháng phép khi máu thấp. Bị dame phép đè quá thì mua.
+- **Spirit Shielding** (Kháng phép): Đồ xanh hàng đầu khi gặp đội phép. Lane gặp tướng burst phép mạnh như Mina thì lên sớm.
+- **Juggernaut** (Kháng đạn): Gặp Haze, Seven súng, Vindicta thì có thể nâng từ Enduring Speed. Tốn một ô quý nên ít khi cần. Thắng nhiều hơn món cùng giá 1,5%.
+- **Battle Vest** (Kháng đạn): Thêm tốc bắn và dame khi còn nhiều máu, kèm kháng đạn. Lane gặp tướng súng thì rất mạnh.
+- **Weapon Shielding** (Kháng đạn): Có khiên khi bị bắn dồn. Gặp đội nhiều súng thì mua.
+- **Unstoppable** (Giải khống chế): Đội địch nhiều khống chế, nhất là Dynamo, thì mua. Có thể thay Cultist Sacrifice. Thắng nhiều hơn món cùng giá 2,3%.
+- **Debuff Reducer** (Giải khống chế): Choáng và làm chậm cắt nhịp ra bài của bạn. Món này rút ngắn chúng, sau lên Unstoppable. Thắng nhiều hơn món cùng giá 2,8%.
+- **Reactive Barrier** (Giải khống chế): Wraith chủ yếu chết vì bị khóa, món này như thêm cả đống máu lúc bị choáng. Sau lên Indomitable.
 
 </details>
 
@@ -3703,37 +3703,37 @@ Kỹ năng: `1 1 3 2 1 4 1 3 3 4 2 3 2 2 4` · nâng tối đa 1. Phi Bài Ma Th
 
 <details><summary>Chú thích từng món</summary>
 
-- **Extra Regen** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. Món tạm: bán khi hết ô (thường quanh ~31′). 65% người chơi lối này mua.
-- **Quicksilver Reload** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Phù phép vào kỹ năng 1 (Phi Bài Ma Thuật). 100% người chơi lối này mua.
-- **Rapid Rounds** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. Mảnh của Swift Striker: giữ lại, nâng lên Swift Striker khoảng ~13′ (nâng cấp không tốn thêm ô). 71% người chơi lối này mua.
-- **Extra Health** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. Mảnh của Fortitude: giữ lại, nâng lên Fortitude khoảng ~20′ (nâng cấp không tốn thêm ô). 94% người chơi lối này mua.
-- **Extra Spirit** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Mảnh của Surge of Power: giữ lại, nâng lên Surge of Power khoảng ~17′ (nâng cấp không tốn thêm ô). 96% người chơi lối này mua.
-- **Monster Rounds** (Đi rừng & lên tiền): Farm: +25% sát thương lên lính và quái rừng — dọn rừng nhanh hơn. Món tạm: bán khi hết ô (thường quanh ~29′). 100% người chơi lối này mua.
-- **Swift Striker** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Nâng từ Rapid Rounds mua trước đó. 100% người chơi lối này mua.
-- **Battle Vest** (Cốt lõi giữa trận (10–22′)): Chống sát thương súng (+18% kháng đạn) — mua khi địch có tướng súng mạnh. 94% người chơi lối này mua.
-- **Surge of Power** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Phù phép vào kỹ năng 1 (Phi Bài Ma Thuật). Nâng từ Extra Spirit mua trước đó. 100% người chơi lối này mua.
-- **Enchanter's Emblem** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. 91% người chơi lối này mua.
-- **Fortitude** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Nâng từ Extra Health mua trước đó.
-- **Dispel Magic** (Cốt lõi giữa trận (10–22′)): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. 71% người chơi lối này mua.
-- **Weakening Headshot** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Mảnh của Crippling Headshot: giữ lại, nâng lên Crippling Headshot khoảng ~37′ (nâng cấp không tốn thêm ô). Thắng +2.3% so với món cùng giá mua cùng lúc.
-- **Toxic Bullets** (Sức mạnh cuối trận (20′+)): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +2.5% so với món cùng giá mua cùng lúc. 96% người chơi lối này mua.
-- **Cheat Death** (Sức mạnh cuối trận (20′+)): Cuối trận: giúp sống sót và giữ giao tranh lâu. Thắng +6.0% so với món cùng giá mua cùng lúc. 96% người chơi lối này mua.
-- **Silencer** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Thắng +5.3% so với món cùng giá mua cùng lúc. 96% người chơi lối này mua.
-- **Crippling Headshot** (Sức mạnh cuối trận (20′+)): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Nâng từ Weakening Headshot mua trước đó. Thắng +3.9% so với món cùng giá mua cùng lúc. 96% người chơi lối này mua.
-- **Spellslinger** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Thắng +7.8% so với món cùng giá mua cùng lúc.
-- **Spirit Rend** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +3.5% so với món cùng giá mua cùng lúc.
-- **Escalating Exposure** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Thắng +3.8% so với món cùng giá mua cùng lúc.
-- **Inhibitor** (Món mạnh thay thế): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +2.7% so với món cùng giá mua cùng lúc.
-- **Frenzy** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +6.5% so với món cùng giá mua cùng lúc.
-- **Spirit Burn** (Chống hồi máu): Khắc chế hồi máu: giảm 70% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu.
-- **Spellbreaker** (Kháng phép): Chống sát thương kỹ năng (+18% kháng phép) — mua khi địch nhiều tướng phép. 63% người chơi lối này mua.
-- **Spirit Resilience** (Kháng phép): Chống sát thương kỹ năng (+30% kháng phép) — mua khi địch nhiều tướng phép. 69% người chơi lối này mua.
-- **Counterspell** (Kháng phép): Chống sát thương kỹ năng — mua khi địch nhiều tướng phép. 67% người chơi lối này mua.
-- **Juggernaut** (Kháng đạn): Chống sát thương súng — mua khi địch có tướng súng mạnh. Thắng +1.5% so với món cùng giá mua cùng lúc.
-- **Weapon Shielding** (Kháng đạn): Chống sát thương súng (+18% kháng đạn) — mua khi địch có tướng súng mạnh.
-- **Unstoppable** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế. Thắng +2.3% so với món cùng giá mua cùng lúc. 98% người chơi lối này mua.
-- **Divine Barrier** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. Thắng +2.6% so với món cùng giá mua cùng lúc.
-- **Debuff Reducer** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế. Thắng +2.8% so với món cùng giá mua cùng lúc.
+- **Extra Regen** (Đi đường (0–10′)): Hồi máu chậm cho lane khó, hợp khi bạn không bị dồn liên tục. Có thể thay Extra Health. Thường bán quanh phút 31.
+- **Quicksilver Reload** (Đi đường (0–10′)): Phù phép vào Phi Bài Ma Thuật: ném bài là đầy băng đạn. Ở lane giữ bài lại để xả cả chồng vào tướng, dọn lính thì dùng Đụng Là Sấy.
+- **Rapid Rounds** (Đi đường (0–10′)): Wraith sống nhờ tốc bắn: bắn nhanh hơn là ra bài nhanh hơn. Lane thắng rồi thì lên Tesla Bullets trước. Sau này lên Swift Striker.
+- **Extra Health** (Đi đường (0–10′)): Wraith ít máu, món này giúp trụ lane. Giữ tới cuối hoặc ghép lên Fortitude.
+- **Extra Spirit** (Đi đường (0–10′)): Bài và Đụng Là Sấy đau hơn. Thắng lane rồi thì ưu tiên Tesla Bullets trước, sau ghép Surge of Power.
+- **Monster Rounds** (Đi rừng & lên tiền): Món đầu tiên ngon nhất: dọn lính, đánh quái nhanh. Cuối trận chật ô thì bán sau Extra Health. Thường bán quanh phút 29.
+- **Swift Striker** (Cốt lõi giữa trận (10–22′)): Bắn nhanh hơn là ra bài nhiều hơn, Tesla Bullets kích dày hơn. Thay được cho Burst Fire.
+- **Battle Vest** (Cốt lõi giữa trận (10–22′)): Thêm tốc bắn và dame khi còn nhiều máu, kèm kháng đạn. Lane gặp tướng súng thì rất mạnh.
+- **Surge of Power** (Cốt lõi giữa trận (10–22′)): Phù phép vào Phi Bài Ma Thuật: bài đau hơn, ném xong là tăng tốc chạy. Bắn, ném bài, trượt rồi lặp lại, từ đây Wraith hết yếu.
+- **Enchanter's Emblem** (Cốt lõi giữa trận (10–22′)): Gặp lane phép thì có thể mua cho kháng phép và AP. Ít khi nằm trong build chính.
+- **Fortitude** (Cốt lõi giữa trận (10–22′)): Hồi máu khi ra khỏi giao tranh, farm rừng không phải lo máu thấp. Không ăn mạng nhiều thì bỏ được.
+- **Dispel Magic** (Cốt lõi giữa trận (10–22′)): Gỡ dame theo thời gian của Shiv, Infernus, Mirage và các hiệu ứng khóa. Có nó là Tốc Biến Săn Mồi lúc nào cũng dùng được để thoát.
+- **Weakening Headshot** (Cốt lõi giữa trận (10–22′)): Trúng đầu giảm kháng đạn mục tiêu. Thường không cần, mua đồ kháng đạn còn có ích hơn. Sau này lên Crippling Headshot. Thắng nhiều hơn món cùng giá 2,3%.
+- **Toxic Bullets** (Sức mạnh cuối trận (20′+)): Đối thủ hồi máu nhiều, nhất là Rat King, thì gần như luôn mua. Đạn chảy máu kèm giảm hồi máu. Thắng nhiều hơn món cùng giá 2,5%.
+- **Cheat Death** (Sức mạnh cuối trận (20′+)): Đồ trâu tốt nhất của Wraith khi đang thắng. Đợi nó kích xong rồi Tốc Biến Săn Mồi chạy. Thắng nhiều hơn món cùng giá 6,0%.
+- **Silencer** (Sức mạnh cuối trận (20′+)): Tốc bắn Wraith cao nên câm lặng rất nhanh, đối thủ không dùng chiêu chạy được. Gặp Lady Geist, Pocket thì lên. Thắng nhiều hơn món cùng giá 5,3%.
+- **Crippling Headshot** (Sức mạnh cuối trận (20′+)): Một phát vào đầu là giảm kháng và hồi máu, không cần cộng dồn. Gặp Abrams, Billy, Mo & Krill, Victor thì mua, đồng đội có rồi thì thôi. Thắng nhiều hơn món cùng giá 3,9%.
+- **Spellslinger** (Sức mạnh cuối trận (20′+)): Bắn, ném bài, bắn nhanh hơn. Cùng Ricochet thì spam bài liên tục, cuối trận bán Burst Fire lấy món này. Thắng nhiều hơn món cùng giá 7,8%.
+- **Spirit Rend** (Món mạnh thay thế): Xóa mạnh kháng phép của mục tiêu cho cả đội. Mua khi dư tiền hoặc đối thủ chất Spirit Resilience. Thắng nhiều hơn món cùng giá 3,5%.
+- **Escalating Exposure** (Món mạnh thay thế): Đồ dame xa xỉ cuối trận, cộng dồn khuếch đại phép trong giao tranh dài. Hợp khi đối thủ chất kháng phép. Thắng nhiều hơn món cùng giá 3,8%.
+- **Inhibitor** (Món mạnh thay thế): Giảm dame và hồi máu đối thủ. Gặp Lady Geist, Shiv, Victor, Abrams thì có thể mua sớm. Thắng nhiều hơn món cùng giá 2,7%.
+- **Frenzy** (Món mạnh thay thế): Mạnh hơn khi dưới nửa máu và rút ngắn hiệu ứng xấu. Có thể thay Surge of Power cuối trận. Thắng nhiều hơn món cùng giá 6,5%.
+- **Spirit Burn** (Chống hồi máu): Thêm chống hồi máu bằng phép. Wraith có lựa chọn chống hồi máu bằng súng mạnh hơn.
+- **Spellbreaker** (Kháng phép): Chặn một cú burst phép lớn. Gặp Grey Talon, Sinclair, Yamato dame phép nhiều thì mua.
+- **Spirit Resilience** (Kháng phép): Thêm kháng phép khi máu thấp. Bị dame phép đè quá thì mua.
+- **Counterspell** (Kháng phép): Gạt đúng lúc là chặn trọn một chiêu, nhất là chiêu cuối Lash. Thường Unstoppable hay Indomitable dễ dùng hơn.
+- **Juggernaut** (Kháng đạn): Gặp Haze, Seven súng, Vindicta thì có thể nâng từ Enduring Speed. Tốn một ô quý nên ít khi cần. Thắng nhiều hơn món cùng giá 1,5%.
+- **Weapon Shielding** (Kháng đạn): Có khiên khi bị bắn dồn. Gặp đội nhiều súng thì mua.
+- **Unstoppable** (Giải khống chế): Đội địch nhiều khống chế, nhất là Dynamo, thì mua. Có thể thay Cultist Sacrifice. Thắng nhiều hơn món cùng giá 2,3%.
+- **Divine Barrier** (Giải khống chế): Đồ rất xa xỉ. Chỉ mua khi gặp Pocket, Drifter mà đội không có tướng hỗ trợ giải. Thắng nhiều hơn món cùng giá 2,6%.
+- **Debuff Reducer** (Giải khống chế): Choáng và làm chậm cắt nhịp ra bài của bạn. Món này rút ngắn chúng, sau lên Unstoppable. Thắng nhiều hơn món cùng giá 2,8%.
 
 </details>
 
@@ -3761,36 +3761,36 @@ Kỹ năng: `1 1 3 2 1 3 4 3 3 2 1 2 2 4 4` · nâng tối đa 3. Đụng Là S�
 
 <details><summary>Chú thích từng món</summary>
 
-- **Quicksilver Reload** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Phù phép vào kỹ năng 1 (Phi Bài Ma Thuật). 100% người chơi lối này mua.
-- **Rapid Rounds** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. Mảnh của Swift Striker: giữ lại, nâng lên Swift Striker khoảng ~13′ (nâng cấp không tốn thêm ô). 95% người chơi lối này mua.
-- **Extra Health** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. Mảnh của Fortitude: giữ lại, nâng lên Fortitude khoảng ~20′ (nâng cấp không tốn thêm ô). 92% người chơi lối này mua.
-- **Extra Spirit** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Mảnh của Surge of Power: giữ lại, nâng lên Surge of Power khoảng ~17′ (nâng cấp không tốn thêm ô). 83% người chơi lối này mua.
-- **Grit** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. Mảnh của Spirit Shielding: giữ lại, nâng lên Spirit Shielding khoảng ~16′ (nâng cấp không tốn thêm ô). Thắng +2.2% so với món cùng giá mua cùng lúc. 89% người chơi lối này mua.
-- **Monster Rounds** (Đi rừng & lên tiền): Farm: +25% sát thương lên lính và quái rừng — dọn rừng nhanh hơn. Món tạm: bán khi hết ô (thường quanh ~29′). 100% người chơi lối này mua.
-- **Swift Striker** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Nâng từ Rapid Rounds mua trước đó. 100% người chơi lối này mua.
-- **Spirit Shielding** (Cốt lõi giữa trận (10–22′)): Chống sát thương kỹ năng (+15% kháng phép) — mua khi địch nhiều tướng phép. Món đặc trưng của lối Tank — các lối khác hầu như không mua. Nâng từ Grit mua trước đó. 94% người chơi lối này mua.
-- **Surge of Power** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Phù phép vào kỹ năng 1 (Phi Bài Ma Thuật). Nâng từ Extra Spirit mua trước đó. 95% người chơi lối này mua.
-- **Enchanter's Emblem** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. 80% người chơi lối này mua.
-- **Fortitude** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Nâng từ Extra Health mua trước đó. 84% người chơi lối này mua.
-- **Dispel Magic** (Cốt lõi giữa trận (10–22′)): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. 100% người chơi lối này mua.
-- **Toxic Bullets** (Sức mạnh cuối trận (20′+)): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +2.5% so với món cùng giá mua cùng lúc. 92% người chơi lối này mua.
-- **Cheat Death** (Sức mạnh cuối trận (20′+)): Cuối trận: giúp sống sót và giữ giao tranh lâu. Thắng +6.0% so với món cùng giá mua cùng lúc. 68% người chơi lối này mua.
-- **Silencer** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Thắng +5.3% so với món cùng giá mua cùng lúc. 100% người chơi lối này mua.
-- **Spellslinger** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương súng. Thắng +7.8% so với món cùng giá mua cùng lúc.
-- **Inhibitor** (Sức mạnh cuối trận (20′+)): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +2.7% so với món cùng giá mua cùng lúc. 97% người chơi lối này mua.
-- **Spirit Rend** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +3.5% so với món cùng giá mua cùng lúc.
-- **Escalating Exposure** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Thắng +3.8% so với món cùng giá mua cùng lúc.
-- **Crippling Headshot** (Món mạnh thay thế): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +3.9% so với món cùng giá mua cùng lúc.
-- **Divine Barrier** (Món mạnh thay thế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. Thắng +2.6% so với món cùng giá mua cùng lúc.
-- **Indomitable** (Kháng phép): Chống sát thương kỹ năng (+10% kháng phép) — mua khi địch nhiều tướng phép. Thắng +1.6% so với món cùng giá mua cùng lúc. 100% người chơi lối này mua.
-- **Spellbreaker** (Kháng phép): Chống sát thương kỹ năng (+18% kháng phép) — mua khi địch nhiều tướng phép. 100% người chơi lối này mua.
-- **Spirit Resilience** (Kháng phép): Chống sát thương kỹ năng (+30% kháng phép) — mua khi địch nhiều tướng phép. 95% người chơi lối này mua.
-- **Battle Vest** (Kháng đạn): Chống sát thương súng (+18% kháng đạn) — mua khi địch có tướng súng mạnh. 83% người chơi lối này mua.
-- **Juggernaut** (Kháng đạn): Chống sát thương súng — mua khi địch có tướng súng mạnh. Thắng +1.5% so với món cùng giá mua cùng lúc.
-- **Weapon Shielding** (Kháng đạn): Chống sát thương súng (+18% kháng đạn) — mua khi địch có tướng súng mạnh.
-- **Unstoppable** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế. Thắng +2.3% so với món cùng giá mua cùng lúc. 68% người chơi lối này mua.
-- **Reactive Barrier** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. 92% người chơi lối này mua.
-- **Debuff Reducer** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế. Thắng +2.8% so với món cùng giá mua cùng lúc.
+- **Quicksilver Reload** (Đi đường (0–10′)): Phù phép vào Phi Bài Ma Thuật: ném bài là đầy băng đạn. Ở lane giữ bài lại để xả cả chồng vào tướng, dọn lính thì dùng Đụng Là Sấy.
+- **Rapid Rounds** (Đi đường (0–10′)): Wraith sống nhờ tốc bắn: bắn nhanh hơn là ra bài nhanh hơn. Lane thắng rồi thì lên Tesla Bullets trước. Sau này lên Swift Striker.
+- **Extra Health** (Đi đường (0–10′)): Wraith ít máu, món này giúp trụ lane. Giữ tới cuối hoặc ghép lên Fortitude.
+- **Extra Spirit** (Đi đường (0–10′)): Bài và Đụng Là Sấy đau hơn. Thắng lane rồi thì ưu tiên Tesla Bullets trước, sau ghép Surge of Power.
+- **Grit** (Đi đường (0–10′)): Khiên bấm tay khi bị lao vào lúc Tốc Biến Săn Mồi đang hồi. Sau lên Reactive Barrier để ghép Indomitable. Sau này lên Spirit Shielding. Thắng nhiều hơn món cùng giá 2,2%.
+- **Monster Rounds** (Đi rừng & lên tiền): Món đầu tiên ngon nhất: dọn lính, đánh quái nhanh. Cuối trận chật ô thì bán sau Extra Health. Thường bán quanh phút 29.
+- **Swift Striker** (Cốt lõi giữa trận (10–22′)): Bắn nhanh hơn là ra bài nhiều hơn, Tesla Bullets kích dày hơn. Thay được cho Burst Fire.
+- **Spirit Shielding** (Cốt lõi giữa trận (10–22′)): Đồ xanh hàng đầu khi gặp đội phép. Lane gặp tướng burst phép mạnh như Mina thì lên sớm. Món riêng của lối Tank, lối khác ít mua.
+- **Surge of Power** (Cốt lõi giữa trận (10–22′)): Phù phép vào Phi Bài Ma Thuật: bài đau hơn, ném xong là tăng tốc chạy. Bắn, ném bài, trượt rồi lặp lại, từ đây Wraith hết yếu.
+- **Enchanter's Emblem** (Cốt lõi giữa trận (10–22′)): Gặp lane phép thì có thể mua cho kháng phép và AP. Ít khi nằm trong build chính.
+- **Fortitude** (Cốt lõi giữa trận (10–22′)): Hồi máu khi ra khỏi giao tranh, farm rừng không phải lo máu thấp. Không ăn mạng nhiều thì bỏ được.
+- **Dispel Magic** (Cốt lõi giữa trận (10–22′)): Gỡ dame theo thời gian của Shiv, Infernus, Mirage và các hiệu ứng khóa. Có nó là Tốc Biến Săn Mồi lúc nào cũng dùng được để thoát.
+- **Toxic Bullets** (Sức mạnh cuối trận (20′+)): Đối thủ hồi máu nhiều, nhất là Rat King, thì gần như luôn mua. Đạn chảy máu kèm giảm hồi máu. Thắng nhiều hơn món cùng giá 2,5%.
+- **Cheat Death** (Sức mạnh cuối trận (20′+)): Đồ trâu tốt nhất của Wraith khi đang thắng. Đợi nó kích xong rồi Tốc Biến Săn Mồi chạy. Thắng nhiều hơn món cùng giá 6,0%.
+- **Silencer** (Sức mạnh cuối trận (20′+)): Tốc bắn Wraith cao nên câm lặng rất nhanh, đối thủ không dùng chiêu chạy được. Gặp Lady Geist, Pocket thì lên. Thắng nhiều hơn món cùng giá 5,3%.
+- **Spellslinger** (Sức mạnh cuối trận (20′+)): Bắn, ném bài, bắn nhanh hơn. Cùng Ricochet thì spam bài liên tục, cuối trận bán Burst Fire lấy món này. Thắng nhiều hơn món cùng giá 7,8%.
+- **Inhibitor** (Sức mạnh cuối trận (20′+)): Giảm dame và hồi máu đối thủ. Gặp Lady Geist, Shiv, Victor, Abrams thì có thể mua sớm. Thắng nhiều hơn món cùng giá 2,7%.
+- **Spirit Rend** (Món mạnh thay thế): Xóa mạnh kháng phép của mục tiêu cho cả đội. Mua khi dư tiền hoặc đối thủ chất Spirit Resilience. Thắng nhiều hơn món cùng giá 3,5%.
+- **Escalating Exposure** (Món mạnh thay thế): Đồ dame xa xỉ cuối trận, cộng dồn khuếch đại phép trong giao tranh dài. Hợp khi đối thủ chất kháng phép. Thắng nhiều hơn món cùng giá 3,8%.
+- **Crippling Headshot** (Món mạnh thay thế): Một phát vào đầu là giảm kháng và hồi máu, không cần cộng dồn. Gặp Abrams, Billy, Mo & Krill, Victor thì mua, đồng đội có rồi thì thôi. Thắng nhiều hơn món cùng giá 3,9%.
+- **Divine Barrier** (Món mạnh thay thế): Đồ rất xa xỉ. Chỉ mua khi gặp Pocket, Drifter mà đội không có tướng hỗ trợ giải. Thắng nhiều hơn món cùng giá 2,6%.
+- **Indomitable** (Kháng phép): Tự chặn một lần khống chế. Gặp Holliday, Bebop, Doorman, Mo & Krill thì mua. Đối thủ nhiều khống chế liên tục thì Unstoppable hơn. Thắng nhiều hơn món cùng giá 1,6%.
+- **Spellbreaker** (Kháng phép): Chặn một cú burst phép lớn. Gặp Grey Talon, Sinclair, Yamato dame phép nhiều thì mua.
+- **Spirit Resilience** (Kháng phép): Thêm kháng phép khi máu thấp. Bị dame phép đè quá thì mua.
+- **Battle Vest** (Kháng đạn): Thêm tốc bắn và dame khi còn nhiều máu, kèm kháng đạn. Lane gặp tướng súng thì rất mạnh.
+- **Juggernaut** (Kháng đạn): Gặp Haze, Seven súng, Vindicta thì có thể nâng từ Enduring Speed. Tốn một ô quý nên ít khi cần. Thắng nhiều hơn món cùng giá 1,5%.
+- **Weapon Shielding** (Kháng đạn): Có khiên khi bị bắn dồn. Gặp đội nhiều súng thì mua.
+- **Unstoppable** (Giải khống chế): Đội địch nhiều khống chế, nhất là Dynamo, thì mua. Có thể thay Cultist Sacrifice. Thắng nhiều hơn món cùng giá 2,3%.
+- **Reactive Barrier** (Giải khống chế): Wraith chủ yếu chết vì bị khóa, món này như thêm cả đống máu lúc bị choáng. Sau lên Indomitable.
+- **Debuff Reducer** (Giải khống chế): Choáng và làm chậm cắt nhịp ra bài của bạn. Món này rút ngắn chúng, sau lên Unstoppable. Thắng nhiều hơn món cùng giá 2,8%.
 
 </details>
 
@@ -3822,36 +3822,36 @@ Kỹ năng: `3 2 2 1 2 1 4 1 1 3 3 3 4 4 4` · nâng tối đa 1. Tuyệt Kỹ R
 
 <details><summary>Chú thích từng món</summary>
 
-- **Restorative Shot** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. Món tạm: bán khi hết ô (thường quanh ~28′). 86% người chơi lối này mua.
-- **Melee Lifesteal** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. Mảnh của Lifestrike: giữ lại, nâng lên Lifestrike khoảng ~19′ (nâng cấp không tốn thêm ô). 100% người chơi lối này mua.
-- **Spirit Strike** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Mảnh của Spirit Snatch: giữ lại, nâng lên Spirit Snatch khoảng ~15′ (nâng cấp không tốn thêm ô). 88% người chơi lối này mua.
-- **Stalker** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. 87% người chơi lối này mua.
-- **Extra Spirit** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính.
-- **Mystic Shot** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. 82% người chơi lối này mua.
-- **Spirit Snatch** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Nâng từ Spirit Strike mua trước đó. 99% người chơi lối này mua.
-- **Healbane** (Cốt lõi giữa trận (10–22′)): Khắc chế hồi máu: giảm 35% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. 89% người chơi lối này mua.
-- **Spirit Lifesteal** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. 78% người chơi lối này mua.
-- **Healing Booster** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. 65% người chơi lối này mua.
-- **Lifestrike** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Món đặc trưng của lối Melee — các lối khác hầu như không mua. Nâng từ Melee Lifesteal mua trước đó. 77% người chơi lối này mua.
-- **Mystic Reverb** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Phù phép vào kỹ năng 1 (Tuyệt Kỹ Rút Kiếm). Thắng +2.3% so với món cùng giá mua cùng lúc. 82% người chơi lối này mua.
-- **Spirit Burn** (Sức mạnh cuối trận (20′+)): Khắc chế hồi máu: giảm 70% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +3.5% so với món cùng giá mua cùng lúc. 74% người chơi lối này mua.
-- **Witchmail** (Sức mạnh cuối trận (20′+)): Chống sát thương kỹ năng (+22% kháng phép) — mua khi địch nhiều tướng phép. Thắng +3.4% so với món cùng giá mua cùng lúc. 74% người chơi lối này mua.
-- **Refresher** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Thắng +5.2% so với món cùng giá mua cùng lúc. 82% người chơi lối này mua.
-- **Diviner's Kevlar** (Sức mạnh cuối trận (20′+)): Cuối trận: giúp sống sót và giữ giao tranh lâu. Thắng +4.6% so với món cùng giá mua cùng lúc. 76% người chơi lối này mua.
-- **Escalating Exposure** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Thắng +3.2% so với món cùng giá mua cùng lúc.
-- **Frenzy** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +8.8% so với món cùng giá mua cùng lúc.
-- **Echo Shard** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Phù phép vào kỹ năng 1 (Tuyệt Kỹ Rút Kiếm). Thắng +4.5% so với món cùng giá mua cùng lúc.
-- **Scourge** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Thắng +3.2% so với món cùng giá mua cùng lúc.
-- **Crippling Headshot** (Chống hồi máu): Khắc chế hồi máu: giảm 40% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu.
-- **Spellbreaker** (Kháng phép): Chống sát thương kỹ năng (+18% kháng phép) — mua khi địch nhiều tướng phép. 68% người chơi lối này mua.
-- **Spirit Resilience** (Kháng phép): Chống sát thương kỹ năng (+30% kháng phép) — mua khi địch nhiều tướng phép. 62% người chơi lối này mua.
-- **Counterspell** (Kháng phép): Chống sát thương kỹ năng — mua khi địch nhiều tướng phép. 60% người chơi lối này mua.
-- **Juggernaut** (Kháng đạn): Chống sát thương súng — mua khi địch có tướng súng mạnh.
-- **Bullet Resilience** (Kháng đạn): Chống sát thương súng (+35% kháng đạn) — mua khi địch có tướng súng mạnh. Lưu ý: thắng −1.8% so với món cùng giá — giữ vì gần như bắt buộc với lối này.
-- **Battle Vest** (Kháng đạn): Chống sát thương súng (+18% kháng đạn) — mua khi địch có tướng súng mạnh.
-- **Dispel Magic** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. 63% người chơi lối này mua.
-- **Debuff Reducer** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế. Thắng +2.5% so với món cùng giá mua cùng lúc.
-- **Divine Barrier** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói.
+- **Restorative Shot** (Đi đường (0–10′)): Hồi máu khi bắn, giờ bắn lính cũng hồi. Sau khi Đu Dây Tiếp Cận tới nơi thì bấm ngay chuột phải vào tướng. Thường bán quanh phút 28.
+- **Melee Lifesteal** (Đi đường (0–10′)): Đu Dây Tiếp Cận gây dame cận chiến nên kích được món này, đổi máu ở lane có lời. Sau ghép Lifestrike.
+- **Spirit Strike** (Đi đường (0–10′)): Đu Dây Tiếp Cận tính là cận chiến, nên kéo tới là ăn luôn dame phép và giảm kháng phép. Burst lane rất tốt, sau lên Spirit Snatch.
+- **Stalker** (Đi đường (0–10′)): Đánh gần là tạo vết thương, kẻ địch lộ diện và chịu thêm dame, bạn chạy nhanh hơn. Ít dùng súng thì có thể bán.
+- **Extra Spirit** (Đi đường (0–10′)): AP là dame chính của Yamato, ba chiêu đầu đều ăn theo. Gặp tướng cận chiến như Abrams, Billy thì Spirit Strike trước.
+- **Mystic Shot** (Cốt lõi giữa trận (10–22′)): Đu Dây Tiếp Cận tới nơi rồi bấm chuột phải là combo chuẩn. Dame phép của nó cũng kích Healbane.
+- **Spirit Snatch** (Cốt lõi giữa trận (10–22′)): Đồ chủ lực: Đu Dây Tiếp Cận trúng là cướp kháng phép và AP của đối thủ. Đánh cận chiến nhẹ thì hiệu ứng yếu hơn.
+- **Healbane** (Cốt lõi giữa trận (10–22′)): Đồ trâu mạnh nhất đầu và giữa trận. Đu Dây Tiếp Cận kèm Spirit Strike là đối thủ dính giảm hồi máu ngay.
+- **Spirit Lifesteal** (Cốt lõi giữa trận (10–22′)): Hút máu từ dame chiêu, mặc định rất ổn. Mua giữa trận hoặc bỏ nếu đã đủ hồi máu.
+- **Healing Booster** (Cốt lõi giữa trận (10–22′)): Tăng hồi máu từ Huyết Long Trảm và đồ hút máu. Không thấy hồi đủ thì mua.
+- **Lifestrike** (Cốt lõi giữa trận (10–22′)): Cận chiến hồi máu và làm chậm, Yamato đánh gần nên rất hợp. Không thích thì đổi sang Dispel Magic hoặc Spirit Resilience. Món riêng của lối Melee, lối khác ít mua.
+- **Mystic Reverb** (Sức mạnh cuối trận (20′+)): Phù phép vào Tuyệt Kỹ Rút Kiếm: vận chiêu mất máu, chém trúng là nổ thêm dame và hồi lại máu. Món chính cho lối AP. Thắng nhiều hơn món cùng giá 2,3%.
+- **Spirit Burn** (Sức mạnh cuối trận (20′+)): Chống hồi máu mạnh, cuối trận thay Healbane. Dame dồn của Yamato kích rất dễ. Thắng nhiều hơn món cùng giá 3,5%.
+- **Witchmail** (Sức mạnh cuối trận (20′+)): Gặp dame phép đều đều không đủ giết bạn thì mua, mỗi lần ăn đòn là giảm hồi chiêu. Có thể thay bằng Refresher. Thắng nhiều hơn món cùng giá 3,4%.
+- **Refresher** (Sức mạnh cuối trận (20′+)): Làm mới mọi chiêu, nhất là Hóa Thân Bóng Tối để miễn hiệu ứng thêm một lần. Gặp Dynamo, Pocket rất đáng. Thắng nhiều hơn món cùng giá 5,2%.
+- **Diviner's Kevlar** (Sức mạnh cuối trận (20′+)): Tung Hóa Thân Bóng Tối là có khiên và AP, trâu hơn mà dame cũng to hơn khi đang biến hình. Thắng nhiều hơn món cùng giá 4,6%.
+- **Escalating Exposure** (Món mạnh thay thế): Chỉ mua sau Spirit Burn. Gặp đội nhiều tank thì cộng dồn khuếch đại phép rất to. Thắng nhiều hơn món cùng giá 3,2%.
+- **Frenzy** (Món mạnh thay thế): Yamato hay đánh khi máu thấp, món này mạnh lên đúng lúc đó và rút ngắn hiệu ứng xấu. Thắng nhiều hơn món cùng giá 8,8%.
+- **Echo Shard** (Món mạnh thay thế): Phù phép vào Tuyệt Kỹ Rút Kiếm để có thêm một nhát chém. Chém xa trước rồi lao vào dọn dẹp, kèm chiêu cuối và Refresher là chém liền mấy phát. Thắng nhiều hơn món cùng giá 4,5%.
+- **Scourge** (Món mạnh thay thế): Tự bật lên khi phải đứng giữa trận: kháng phép, kháng hiệu ứng và đốt kẻ địch xung quanh. Hợp với Witchmail, Colossus. Thắng nhiều hơn món cùng giá 3,2%.
+- **Crippling Headshot** (Chống hồi máu): Trúng đầu là giảm kháng và hồi máu. Càng đi lai súng càng đáng.
+- **Spellbreaker** (Kháng phép): Chặn một cú burst phép lớn. Gặp Paradox, Lady Geist rất cần.
+- **Spirit Resilience** (Kháng phép): Thêm kháng phép khi máu thấp. Gặp đội burst phép thì mua, Yamato hay xuống máu nên kích thường xuyên.
+- **Counterspell** (Kháng phép): Gạt đúng lúc là chặn trọn chiêu lớn hay khống chế. Gặp Lash, Pocket, Rem thì rất mạnh.
+- **Juggernaut** (Kháng đạn): Gặp Haze, Vyper, Wraith hay tướng đấm tay thì mua. Chống làm chậm, chống súng, không ai giữ được bạn.
+- **Bullet Resilience** (Kháng đạn): Kháng đạn khi máu thấp. Thường kém ưu tiên hơn Metal Skin, nhưng gặp khống chế cứng thì kháng luôn có sẵn lại tốt. Thắng ít hơn món cùng giá 1,8% nhưng lối này gần như phải có.
+- **Battle Vest** (Kháng đạn): Đầu trận nhiều tướng phép vẫn bắn súng đau, món này đỡ được. Đi Stalker thì mua kèm.
+- **Dispel Magic** (Giải khống chế): Gỡ câm lặng, dame theo thời gian và hiệu ứng xấu. Gặp Infernus, Mirage hay đội ép bạn phải bật chiêu cuối sớm thì mua.
+- **Debuff Reducer** (Giải khống chế): Rút ngắn dame theo thời gian và khống chế. Gặp Shiv, Mirage, Haze thì mua sớm. Thắng nhiều hơn món cùng giá 2,5%.
+- **Divine Barrier** (Giải khống chế): Gỡ hiệu ứng xấu cho mình hoặc đồng đội, thêm khiên và tốc chạy. Thay Diviner's Kevlar khi cần.
 
 </details>
 
@@ -3878,32 +3878,32 @@ Kỹ năng: `3 2 2 1 2 1 4 1 1 3 3 3 4 4 4` · nâng tối đa 1. Tuyệt Kỹ R
 
 <details><summary>Chú thích từng món</summary>
 
-- **Restorative Shot** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. Món tạm: bán khi hết ô (thường quanh ~28′). 100% người chơi lối này mua.
-- **Melee Lifesteal** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. 100% người chơi lối này mua.
-- **Spirit Strike** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. 100% người chơi lối này mua.
-- **Stalker** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. 99% người chơi lối này mua.
-- **Extra Spirit** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính.
-- **Grit** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Mảnh của Reactive Barrier: giữ lại, nâng lên Reactive Barrier khoảng ~21′ (nâng cấp không tốn thêm ô).
-- **Mystic Shot** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. 100% người chơi lối này mua.
-- **Healbane** (Cốt lõi giữa trận (10–22′)): Khắc chế hồi máu: giảm 35% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. 100% người chơi lối này mua.
-- **Spirit Lifesteal** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. 100% người chơi lối này mua.
-- **Enchanter's Emblem** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. Món đặc trưng của lối Tank — các lối khác hầu như không mua. 98% người chơi lối này mua.
-- **Healing Booster** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. 99% người chơi lối này mua.
-- **Reactive Barrier** (Cốt lõi giữa trận (10–22′)): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. Nâng từ Grit mua trước đó. 98% người chơi lối này mua.
-- **Mystic Reverb** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Phù phép vào kỹ năng 1 (Tuyệt Kỹ Rút Kiếm). Thắng +2.3% so với món cùng giá mua cùng lúc. 100% người chơi lối này mua.
-- **Spirit Burn** (Sức mạnh cuối trận (20′+)): Khắc chế hồi máu: giảm 70% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +3.5% so với món cùng giá mua cùng lúc. 100% người chơi lối này mua.
-- **Witchmail** (Sức mạnh cuối trận (20′+)): Chống sát thương kỹ năng (+22% kháng phép) — mua khi địch nhiều tướng phép. Thắng +3.4% so với món cùng giá mua cùng lúc. 100% người chơi lối này mua.
-- **Refresher** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Thắng +5.2% so với món cùng giá mua cùng lúc. 100% người chơi lối này mua.
-- **Diviner's Kevlar** (Sức mạnh cuối trận (20′+)): Cuối trận: giúp sống sót và giữ giao tranh lâu. Thắng +4.6% so với món cùng giá mua cùng lúc. 100% người chơi lối này mua.
-- **Escalating Exposure** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Thắng +3.2% so với món cùng giá mua cùng lúc.
-- **Spellbreaker** (Kháng phép): Chống sát thương kỹ năng (+18% kháng phép) — mua khi địch nhiều tướng phép. 100% người chơi lối này mua.
-- **Spirit Resilience** (Kháng phép): Chống sát thương kỹ năng (+30% kháng phép) — mua khi địch nhiều tướng phép. 100% người chơi lối này mua.
-- **Counterspell** (Kháng phép): Chống sát thương kỹ năng — mua khi địch nhiều tướng phép. 98% người chơi lối này mua.
-- **Bullet Resilience** (Kháng đạn): Chống sát thương súng (+35% kháng đạn) — mua khi địch có tướng súng mạnh. Lưu ý: thắng −1.8% so với món cùng giá — giữ vì gần như bắt buộc với lối này. 100% người chơi lối này mua.
-- **Juggernaut** (Kháng đạn): Chống sát thương súng — mua khi địch có tướng súng mạnh.
-- **Battle Vest** (Kháng đạn): Chống sát thương súng (+18% kháng đạn) — mua khi địch có tướng súng mạnh.
-- **Dispel Magic** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. 100% người chơi lối này mua.
-- **Debuff Reducer** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế. Thắng +2.5% so với món cùng giá mua cùng lúc.
+- **Restorative Shot** (Đi đường (0–10′)): Hồi máu khi bắn, giờ bắn lính cũng hồi. Sau khi Đu Dây Tiếp Cận tới nơi thì bấm ngay chuột phải vào tướng. Thường bán quanh phút 28.
+- **Melee Lifesteal** (Đi đường (0–10′)): Đu Dây Tiếp Cận gây dame cận chiến nên kích được món này, đổi máu ở lane có lời. Sau ghép Lifestrike.
+- **Spirit Strike** (Đi đường (0–10′)): Đu Dây Tiếp Cận tính là cận chiến, nên kéo tới là ăn luôn dame phép và giảm kháng phép. Burst lane rất tốt, sau lên Spirit Snatch.
+- **Stalker** (Đi đường (0–10′)): Đánh gần là tạo vết thương, kẻ địch lộ diện và chịu thêm dame, bạn chạy nhanh hơn. Ít dùng súng thì có thể bán.
+- **Extra Spirit** (Đi đường (0–10′)): AP là dame chính của Yamato, ba chiêu đầu đều ăn theo. Gặp tướng cận chiến như Abrams, Billy thì Spirit Strike trước.
+- **Grit** (Cốt lõi giữa trận (10–22′)): Khiên bấm tay khi Đu Dây Tiếp Cận lao vào đầu trận. Lựa chọn đầu trận duy nhất dùng được lâu dài ngoài Debuff Reducer. Sau này lên Reactive Barrier.
+- **Mystic Shot** (Cốt lõi giữa trận (10–22′)): Đu Dây Tiếp Cận tới nơi rồi bấm chuột phải là combo chuẩn. Dame phép của nó cũng kích Healbane.
+- **Healbane** (Cốt lõi giữa trận (10–22′)): Đồ trâu mạnh nhất đầu và giữa trận. Đu Dây Tiếp Cận kèm Spirit Strike là đối thủ dính giảm hồi máu ngay.
+- **Spirit Lifesteal** (Cốt lõi giữa trận (10–22′)): Hút máu từ dame chiêu, mặc định rất ổn. Mua giữa trận hoặc bỏ nếu đã đủ hồi máu.
+- **Enchanter's Emblem** (Cốt lõi giữa trận (10–22′)): Gặp đội phép thì mua sớm cho kháng phép, AP và giảm hồi chiêu khi còn nhiều máu. Món riêng của lối Tank, lối khác ít mua.
+- **Healing Booster** (Cốt lõi giữa trận (10–22′)): Tăng hồi máu từ Huyết Long Trảm và đồ hút máu. Không thấy hồi đủ thì mua.
+- **Reactive Barrier** (Cốt lõi giữa trận (10–22′)): Gặp Bebop, Haze, Abrams nhiều khống chế cứng thì mua. Tính lên Indomitable thì đi đường này.
+- **Mystic Reverb** (Sức mạnh cuối trận (20′+)): Phù phép vào Tuyệt Kỹ Rút Kiếm: vận chiêu mất máu, chém trúng là nổ thêm dame và hồi lại máu. Món chính cho lối AP. Thắng nhiều hơn món cùng giá 2,3%.
+- **Spirit Burn** (Sức mạnh cuối trận (20′+)): Chống hồi máu mạnh, cuối trận thay Healbane. Dame dồn của Yamato kích rất dễ. Thắng nhiều hơn món cùng giá 3,5%.
+- **Witchmail** (Sức mạnh cuối trận (20′+)): Gặp dame phép đều đều không đủ giết bạn thì mua, mỗi lần ăn đòn là giảm hồi chiêu. Có thể thay bằng Refresher. Thắng nhiều hơn món cùng giá 3,4%.
+- **Refresher** (Sức mạnh cuối trận (20′+)): Làm mới mọi chiêu, nhất là Hóa Thân Bóng Tối để miễn hiệu ứng thêm một lần. Gặp Dynamo, Pocket rất đáng. Thắng nhiều hơn món cùng giá 5,2%.
+- **Diviner's Kevlar** (Sức mạnh cuối trận (20′+)): Tung Hóa Thân Bóng Tối là có khiên và AP, trâu hơn mà dame cũng to hơn khi đang biến hình. Thắng nhiều hơn món cùng giá 4,6%.
+- **Escalating Exposure** (Món mạnh thay thế): Chỉ mua sau Spirit Burn. Gặp đội nhiều tank thì cộng dồn khuếch đại phép rất to. Thắng nhiều hơn món cùng giá 3,2%.
+- **Spellbreaker** (Kháng phép): Chặn một cú burst phép lớn. Gặp Paradox, Lady Geist rất cần.
+- **Spirit Resilience** (Kháng phép): Thêm kháng phép khi máu thấp. Gặp đội burst phép thì mua, Yamato hay xuống máu nên kích thường xuyên.
+- **Counterspell** (Kháng phép): Gạt đúng lúc là chặn trọn chiêu lớn hay khống chế. Gặp Lash, Pocket, Rem thì rất mạnh.
+- **Bullet Resilience** (Kháng đạn): Kháng đạn khi máu thấp. Thường kém ưu tiên hơn Metal Skin, nhưng gặp khống chế cứng thì kháng luôn có sẵn lại tốt. Thắng ít hơn món cùng giá 1,8% nhưng lối này gần như phải có.
+- **Juggernaut** (Kháng đạn): Gặp Haze, Vyper, Wraith hay tướng đấm tay thì mua. Chống làm chậm, chống súng, không ai giữ được bạn.
+- **Battle Vest** (Kháng đạn): Đầu trận nhiều tướng phép vẫn bắn súng đau, món này đỡ được. Đi Stalker thì mua kèm.
+- **Dispel Magic** (Giải khống chế): Gỡ câm lặng, dame theo thời gian và hiệu ứng xấu. Gặp Infernus, Mirage hay đội ép bạn phải bật chiêu cuối sớm thì mua.
+- **Debuff Reducer** (Giải khống chế): Rút ngắn dame theo thời gian và khống chế. Gặp Shiv, Mirage, Haze thì mua sớm. Thắng nhiều hơn món cùng giá 2,5%.
 
 </details>
 
@@ -3930,34 +3930,34 @@ Kỹ năng: `3 2 2 1 2 1 4 1 1 3 3 3 4 4 4` · nâng tối đa 1. Tuyệt Kỹ R
 
 <details><summary>Chú thích từng món</summary>
 
-- **Restorative Shot** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. Món tạm: bán khi hết ô (thường quanh ~28′). 90% người chơi lối này mua.
-- **Melee Lifesteal** (Đi đường (0–10′)): Đi đường: thêm máu / hồi phục để trụ lane lâu hơn. 85% người chơi lối này mua.
-- **Spirit Strike** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Mảnh của Spirit Snatch: giữ lại, nâng lên Spirit Snatch khoảng ~15′ (nâng cấp không tốn thêm ô). 97% người chơi lối này mua.
-- **Stalker** (Đi đường (0–10′)): Đi đường: tăng sát thương súng để farm lính và đổi máu. 83% người chơi lối này mua.
-- **Extra Spirit** (Đi đường (0–10′)): Đi đường: tăng sát thương chiêu để cấu máu, dọn lính. Mảnh của Improved Spirit: giữ lại, nâng lên Improved Spirit khoảng ~13′ (nâng cấp không tốn thêm ô). 87% người chơi lối này mua.
-- **Improved Spirit** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Nâng từ Extra Spirit mua trước đó. 97% người chơi lối này mua.
-- **Mystic Shot** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. 100% người chơi lối này mua.
-- **Spirit Snatch** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Nâng từ Spirit Strike mua trước đó. 100% người chơi lối này mua.
-- **Healbane** (Cốt lõi giữa trận (10–22′)): Khắc chế hồi máu: giảm 35% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. 100% người chơi lối này mua.
-- **Healing Booster** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng độ trâu / tiện ích để vào giao tranh. 88% người chơi lối này mua.
-- **Spirit Shredder** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sát thương súng — nền tảng của lối. Món đặc trưng của lối AP — các lối khác hầu như không mua. Thắng +2.1% so với món cùng giá mua cùng lúc. 82% người chơi lối này mua.
-- **Mystic Vulnerability** (Cốt lõi giữa trận (10–22′)): Giữa trận: tăng sức mạnh / hồi chiêu kỹ năng — nền tảng của lối. Món đặc trưng của lối AP — các lối khác hầu như không mua. Mảnh của Escalating Exposure: giữ lại, nâng lên Escalating Exposure khoảng ~36′ (nâng cấp không tốn thêm ô). Thắng +2.3% so với món cùng giá mua cùng lúc. 82% người chơi lối này mua.
-- **Spirit Burn** (Sức mạnh cuối trận (20′+)): Khắc chế hồi máu: giảm 70% hồi máu của mục tiêu trúng đòn — mua khi địch có tướng/đồ hồi máu. Thắng +3.5% so với món cùng giá mua cùng lúc. 90% người chơi lối này mua.
-- **Escalating Exposure** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Món đặc trưng của lối AP — các lối khác hầu như không mua. Nâng từ Mystic Vulnerability mua trước đó. Thắng +3.2% so với món cùng giá mua cùng lúc. 90% người chơi lối này mua.
-- **Witchmail** (Sức mạnh cuối trận (20′+)): Chống sát thương kỹ năng (+22% kháng phép) — mua khi địch nhiều tướng phép. Thắng +3.4% so với món cùng giá mua cùng lúc. 91% người chơi lối này mua.
-- **Refresher** (Sức mạnh cuối trận (20′+)): Cuối trận: đồ chủ lực tăng sát thương kỹ năng. Thắng +5.2% so với món cùng giá mua cùng lúc. 92% người chơi lối này mua.
-- **Diviner's Kevlar** (Sức mạnh cuối trận (20′+)): Cuối trận: giúp sống sót và giữ giao tranh lâu. Thắng +4.6% so với món cùng giá mua cùng lúc. 87% người chơi lối này mua.
-- **Hunter's Aura** (Món mạnh thay thế): Thay thế: món súng mạnh khác. Thắng +2.7% so với món cùng giá mua cùng lúc.
-- **Mystic Reverb** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Phù phép vào kỹ năng 1 (Tuyệt Kỹ Rút Kiếm). Thắng +2.3% so với món cùng giá mua cùng lúc.
-- **Scourge** (Món mạnh thay thế): Thay thế: món phép mạnh khác. Thắng +3.2% so với món cùng giá mua cùng lúc.
-- **Indomitable** (Kháng phép): Chống sát thương kỹ năng (+10% kháng phép) — mua khi địch nhiều tướng phép. 88% người chơi lối này mua.
-- **Spirit Resilience** (Kháng phép): Chống sát thương kỹ năng (+30% kháng phép) — mua khi địch nhiều tướng phép.
-- **Spellbreaker** (Kháng phép): Chống sát thương kỹ năng (+18% kháng phép) — mua khi địch nhiều tướng phép.
-- **Juggernaut** (Kháng đạn): Chống sát thương súng — mua khi địch có tướng súng mạnh.
-- **Battle Vest** (Kháng đạn): Chống sát thương súng (+18% kháng đạn) — mua khi địch có tướng súng mạnh.
-- **Bullet Resilience** (Kháng đạn): Chống sát thương súng (+35% kháng đạn) — mua khi địch có tướng súng mạnh. Lưu ý: thắng −1.8% so với món cùng giá — giữ vì gần như bắt buộc với lối này.
-- **Reactive Barrier** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói. 81% người chơi lối này mua.
-- **Debuff Reducer** (Giải khống chế): Giảm 25% thời gian hiệu ứng xấu (choáng, làm chậm, câm lặng…) — mua khi địch nhiều khống chế. Thắng +2.5% so với món cùng giá mua cùng lúc.
-- **Dispel Magic** (Giải khống chế): Giải hoặc miễn khống chế khi kích hoạt — bấm ngay lúc dính choáng/trói.
+- **Restorative Shot** (Đi đường (0–10′)): Hồi máu khi bắn, giờ bắn lính cũng hồi. Sau khi Đu Dây Tiếp Cận tới nơi thì bấm ngay chuột phải vào tướng. Thường bán quanh phút 28.
+- **Melee Lifesteal** (Đi đường (0–10′)): Đu Dây Tiếp Cận gây dame cận chiến nên kích được món này, đổi máu ở lane có lời. Sau ghép Lifestrike.
+- **Spirit Strike** (Đi đường (0–10′)): Đu Dây Tiếp Cận tính là cận chiến, nên kéo tới là ăn luôn dame phép và giảm kháng phép. Burst lane rất tốt, sau lên Spirit Snatch.
+- **Stalker** (Đi đường (0–10′)): Đánh gần là tạo vết thương, kẻ địch lộ diện và chịu thêm dame, bạn chạy nhanh hơn. Ít dùng súng thì có thể bán.
+- **Extra Spirit** (Đi đường (0–10′)): AP là dame chính của Yamato, ba chiêu đầu đều ăn theo. Gặp tướng cận chiến như Abrams, Billy thì Spirit Strike trước. Sau này lên Improved Spirit.
+- **Improved Spirit** (Cốt lõi giữa trận (10–22′)): Mốc AP giữa trận, cả ba chiêu đầu đều mạnh lên.
+- **Mystic Shot** (Cốt lõi giữa trận (10–22′)): Đu Dây Tiếp Cận tới nơi rồi bấm chuột phải là combo chuẩn. Dame phép của nó cũng kích Healbane.
+- **Spirit Snatch** (Cốt lõi giữa trận (10–22′)): Đồ chủ lực: Đu Dây Tiếp Cận trúng là cướp kháng phép và AP của đối thủ. Đánh cận chiến nhẹ thì hiệu ứng yếu hơn.
+- **Healbane** (Cốt lõi giữa trận (10–22′)): Đồ trâu mạnh nhất đầu và giữa trận. Đu Dây Tiếp Cận kèm Spirit Strike là đối thủ dính giảm hồi máu ngay.
+- **Healing Booster** (Cốt lõi giữa trận (10–22′)): Tăng hồi máu từ Huyết Long Trảm và đồ hút máu. Không thấy hồi đủ thì mua.
+- **Spirit Shredder** (Cốt lõi giữa trận (10–22′)): Đạn giảm kháng phép, cả đội hút máu phép lên mục tiêu. Hợp khi đi lai súng. Món riêng của lối AP, lối khác ít mua. Thắng nhiều hơn món cùng giá 2,1%.
+- **Mystic Vulnerability** (Cốt lõi giữa trận (10–22′)): Đối thủ chất kháng phép thì mua để giảm liên tục. Sau ghép Escalating Exposure. Món riêng của lối AP, lối khác ít mua. Thắng nhiều hơn món cùng giá 2,3%.
+- **Spirit Burn** (Sức mạnh cuối trận (20′+)): Chống hồi máu mạnh, cuối trận thay Healbane. Dame dồn của Yamato kích rất dễ. Thắng nhiều hơn món cùng giá 3,5%.
+- **Escalating Exposure** (Sức mạnh cuối trận (20′+)): Chỉ mua sau Spirit Burn. Gặp đội nhiều tank thì cộng dồn khuếch đại phép rất to. Món riêng của lối AP, lối khác ít mua. Thắng nhiều hơn món cùng giá 3,2%.
+- **Witchmail** (Sức mạnh cuối trận (20′+)): Gặp dame phép đều đều không đủ giết bạn thì mua, mỗi lần ăn đòn là giảm hồi chiêu. Có thể thay bằng Refresher. Thắng nhiều hơn món cùng giá 3,4%.
+- **Refresher** (Sức mạnh cuối trận (20′+)): Làm mới mọi chiêu, nhất là Hóa Thân Bóng Tối để miễn hiệu ứng thêm một lần. Gặp Dynamo, Pocket rất đáng. Thắng nhiều hơn món cùng giá 5,2%.
+- **Diviner's Kevlar** (Sức mạnh cuối trận (20′+)): Tung Hóa Thân Bóng Tối là có khiên và AP, trâu hơn mà dame cũng to hơn khi đang biến hình. Thắng nhiều hơn món cùng giá 4,6%.
+- **Hunter's Aura** (Món mạnh thay thế): Yamato toàn đánh gần và đơn lẻ, gặp một người thì món này giảm kháng đạn và tốc bắn gấp đôi. Đồng đội có rồi thì bỏ. Thắng nhiều hơn món cùng giá 2,7%.
+- **Mystic Reverb** (Món mạnh thay thế): Phù phép vào Tuyệt Kỹ Rút Kiếm: vận chiêu mất máu, chém trúng là nổ thêm dame và hồi lại máu. Món chính cho lối AP. Thắng nhiều hơn món cùng giá 2,3%.
+- **Scourge** (Món mạnh thay thế): Tự bật lên khi phải đứng giữa trận: kháng phép, kháng hiệu ứng và đốt kẻ địch xung quanh. Hợp với Witchmail, Colossus. Thắng nhiều hơn món cùng giá 3,2%.
+- **Indomitable** (Kháng phép): Tự chặn một lần khống chế, nhất là khống chế tầm xa khó né. Mạnh với vài đội hình, gặp đội nhiều khống chế liên tục thì thôi.
+- **Spirit Resilience** (Kháng phép): Thêm kháng phép khi máu thấp. Gặp đội burst phép thì mua, Yamato hay xuống máu nên kích thường xuyên.
+- **Spellbreaker** (Kháng phép): Chặn một cú burst phép lớn. Gặp Paradox, Lady Geist rất cần.
+- **Juggernaut** (Kháng đạn): Gặp Haze, Vyper, Wraith hay tướng đấm tay thì mua. Chống làm chậm, chống súng, không ai giữ được bạn.
+- **Battle Vest** (Kháng đạn): Đầu trận nhiều tướng phép vẫn bắn súng đau, món này đỡ được. Đi Stalker thì mua kèm.
+- **Bullet Resilience** (Kháng đạn): Kháng đạn khi máu thấp. Thường kém ưu tiên hơn Metal Skin, nhưng gặp khống chế cứng thì kháng luôn có sẵn lại tốt. Thắng ít hơn món cùng giá 1,8% nhưng lối này gần như phải có.
+- **Reactive Barrier** (Giải khống chế): Gặp Bebop, Haze, Abrams nhiều khống chế cứng thì mua. Tính lên Indomitable thì đi đường này.
+- **Debuff Reducer** (Giải khống chế): Rút ngắn dame theo thời gian và khống chế. Gặp Shiv, Mirage, Haze thì mua sớm. Thắng nhiều hơn món cùng giá 2,5%.
+- **Dispel Magic** (Giải khống chế): Gỡ câm lặng, dame theo thời gian và hiệu ứng xấu. Gặp Infernus, Mirage hay đội ép bạn phải bật chiêu cuối sớm thì mua.
 
 </details>
