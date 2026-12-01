@@ -279,12 +279,22 @@ async function getAnalytics(path: string): Promise<unknown> {
 
 /** Tỉ lệ mua / thắng của từng trang bị, toàn bộ hoặc theo tướng */
 export const getItemUsage = cache(async (heroId?: number): Promise<Map<number, UsageStat>> => {
-  const [items, heroStats] = await Promise.all([
+  const [items, heroStats, shop] = await Promise.all([
     getAnalytics(`/item-stats${heroId ? `?hero_id=${heroId}` : ""}`),
     getAnalytics("/hero-stats"),
+    getShopItems(),
   ]);
   const usage = new Map<number, UsageStat>();
   if (!Array.isArray(items) || !Array.isArray(heroStats)) return usage;
+  // API đếm cả lần ghép lên món cha là "bán": trừ số lượt mua các món cha để còn số lần bán thật
+  const idByName = new Map(shop.map((i) => [i.name, i.id]));
+  const parents = new Map<number, number[]>();
+  for (const it of shop)
+    for (const c of it.tooltip?.components ?? []) {
+      const cid = idByName.get(c.name);
+      if (cid != null) parents.set(cid, [...(parents.get(cid) ?? []), it.id]);
+    }
+  const bought = new Map(items.map((it) => [num(obj(it).item_id), num(obj(it).matches) ?? 0]));
   // Mẫu số: số lượt chơi (người-trận) của tướng đó, hoặc của mọi tướng
   const pool = heroStats.filter((h) => !heroId || num(obj(h).hero_id) === heroId);
   const total = pool.reduce((s, h) => s + (num(obj(h).matches) ?? 0), 0);
@@ -296,13 +306,17 @@ export const getItemUsage = cache(async (heroId?: number): Promise<Map<number, U
     const id = num(o.item_id);
     const matches = num(o.matches) ?? 0;
     if (id == null || !matches) continue;
+    const soldRaw = num(o.sold);
+    const upgraded = (parents.get(id) ?? []).reduce((s, p) => s + (bought.get(p) ?? 0), 0);
+    const sold = soldRaw != null ? Math.max(0, soldRaw - upgraded) : null;
     usage.set(id, {
       pick: matches / total,
       win: (num(o.wins) ?? 0) / matches,
-      // Thời gian mua / bán trung bình (giây) và tỉ lệ trận bán lại
+      // Thời gian mua / bán trung bình (giây) và tỉ lệ trận bán lại.
+      // Giờ bán trung bình lẫn cả giờ ghép đồ: chỉ tin khi phần lớn "bán" là bán thật
       buy: num(o.avg_buy_time_s),
-      sell: num(o.avg_sell_time_s),
-      sold: num(o.sold) != null ? num(o.sold)! / matches : null,
+      sell: sold && soldRaw && sold / soldRaw >= 0.5 ? num(o.avg_sell_time_s) : null,
+      sold: sold != null ? sold / matches : null,
       // (thắng của tướng − thắng khi mua) ÷ (trận của tướng − trận có mua); bỏ qua khi mẫu "không mua" quá nhỏ
       winNo: heroId && total - matches >= 100 ? (totalWins - (num(o.wins) ?? 0)) / (total - matches) : null,
     });

@@ -358,7 +358,7 @@ function Usage({ usage }: { usage: ItemUsage }) {
           {usage.buy && usage.sold && " · "}
           {usage.sold && (
             <>
-              Bán ở {usage.sold} số trận{usage.sell && <> (trung bình lúc ~{usage.sell})</>}
+              Bán ở {usage.sold} số trận{usage.sell && <> (trung bình lúc ~{usage.sell})</>}, không tính lần ghép lên đồ lớn
             </>
           )}
         </span>

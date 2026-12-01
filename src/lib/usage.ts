@@ -26,7 +26,8 @@ export function withUsage(items: Item[], usage: UsageMap, scope: string): Item[]
         winN: u.win,
         buy: clock(u.buy),
         sell: u.sold ? clock(u.sell) : undefined,
-        sold: u.sold != null ? pct(u.sold) : undefined,
+        // Dưới 1% coi như không ai bán (lần ghép lên đồ lớn đã được trừ ra)
+        sold: u.sold != null && u.sold >= 0.01 ? pct(u.sold) : undefined,
         winNo: u.winNo != null ? pct(u.winNo) : undefined,
       },
     };
