@@ -111,12 +111,16 @@ export async function saveBuild(input: BuildInput): Promise<Result> {
   return { ok: true, id: data.id };
 }
 
+/** Tên lối build đề xuất (Build Gun · …, Gun-AP · …, AP Burst · …) */
+const SUGGESTED_TITLE = /^(Build (Gun|AP|Tank|Melee) · |Gun-AP · |AP (Burst|Trâu) · |Lối )/;
+
 /**
  * Nhập các lối build đề xuất (src/data/de-xuat-build.json, sinh từ số liệu deadlock-api) dưới dạng bản nháp.
- * Bỏ qua tướng đã có build nên bấm lại nhiều lần cũng không tạo trùng.
+ * Bản nháp đề xuất cũ CHƯA ai sửa thì được thay bằng bản mới; build đã công khai hoặc đã sửa tay giữ nguyên,
+ * tướng còn build như vậy thì bỏ qua (không tạo trùng).
  */
 export async function importSuggestedBuilds(): Promise<
-  { ok: true; created: number; heroes: number; skipped: string[] } | { ok: false; error: string }
+  { ok: true; created: number; replaced: number; heroes: number; skipped: string[] } | { ok: false; error: string }
 > {
   const supabase = await createClient();
   const {
@@ -128,9 +132,22 @@ export async function importSuggestedBuilds(): Promise<
     string,
     { hero: string; builds: (Omit<BuildInput, "hero_id" | "is_published" | "notes"> & { notes?: string })[] }
   >;
-  const { data: existing, error: readErr } = await supabase.from("builds").select("hero_id");
+  const { data: existing, error: readErr } = await supabase.from("builds").select("id, hero_id, title, is_published, created_at, updated_at");
   if (readErr) return { ok: false, error: readErr.message };
-  const has = new Set((existing ?? []).map((r) => r.hero_id as number));
+  // Bản nháp đề xuất chưa sửa (updated_at gần như bằng created_at) → thay được
+  const stale = (existing ?? []).filter(
+    (r) =>
+      !r.is_published &&
+      SUGGESTED_TITLE.test(String(r.title)) &&
+      String(r.hero_id) in data &&
+      Math.abs(new Date(r.updated_at as string).getTime() - new Date(r.created_at as string).getTime()) < 5000,
+  );
+  const staleIds = new Set(stale.map((r) => r.id as string));
+  const has = new Set((existing ?? []).filter((r) => !staleIds.has(r.id as string)).map((r) => r.hero_id as number));
+  if (stale.length) {
+    const { error } = await supabase.from("builds").delete().in("id", [...staleIds]);
+    if (error) return { ok: false, error: `Không xoá được bản nháp cũ: ${error.message}` };
+  }
 
   const rows = [];
   const skipped: string[] = [];
@@ -148,7 +165,7 @@ export async function importSuggestedBuilds(): Promise<
   revalidatePath("/");
   revalidatePath("/heroes/[id]", "page");
   revalidatePath("/admin");
-  return { ok: true, created: rows.length, heroes: Object.keys(data).length - skipped.length, skipped };
+  return { ok: true, created: rows.length, replaced: stale.length, heroes: Object.keys(data).length - skipped.length, skipped };
 }
 
 export async function deleteBuild(id: string): Promise<Result> {

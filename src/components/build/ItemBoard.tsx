@@ -375,6 +375,74 @@ function phaseCosts(groups: ItemGroup[], itemMap: Map<number, Item>) {
   return out;
 }
 
+/** Khung tuỳ chọn / khắc chế: không tính vào tiền của lối build */
+const OPTIONAL_BOX = new Set(["alt", "antiheal", "spiritres", "bulletres", "cleanse"]);
+const SPLIT_MAX = 30000;
+const SPLIT: { slot: Slot; label: string; color: string }[] = [
+  { slot: "weapon", label: "Súng", color: "#f0a55a" },
+  { slot: "vitality", label: "Trâu", color: "#8fd35f" },
+  { slot: "spirit", label: "Phép", color: "#c79bff" },
+];
+
+/** Tiền đổ vào từng loại đồ (món ghép từ mảnh chỉ tính phần chênh, mảnh đã tính khi mua) */
+function spendBySlot(groups: ItemGroup[], itemMap: Map<number, Item>) {
+  const byName = new Map([...itemMap.values()].map((i) => [i.name, i]));
+  const owned = new Set<number>();
+  const sum: Record<Slot, number> = { weapon: 0, vitality: 0, spirit: 0 };
+  for (const g of [...groups].sort((a, b) => a.y - b.y || a.x - b.x)) {
+    if (OPTIONAL_BOX.has(g.id)) continue;
+    for (const id of g.items) {
+      const it = itemMap.get(id);
+      if (!it?.slot) continue;
+      let c = it.cost ?? 0;
+      for (const comp of it.tooltip?.components ?? []) {
+        const part = byName.get(comp.name);
+        if (part && owned.delete(part.id)) c -= part.cost ?? 0;
+      }
+      owned.add(id);
+      sum[it.slot] += Math.max(0, c);
+    }
+  }
+  return sum;
+}
+
+/** Thanh chi tiêu theo loại đồ của build (giống "Damage Split" trong game), tối đa 30k mỗi thanh */
+function SpendSplit({ groups, itemMap }: { groups: ItemGroup[]; itemMap: Map<number, Item> }) {
+  const sum = spendBySlot(groups, itemMap);
+  const total = sum.weapon + sum.vitality + sum.spirit;
+  if (!total) return null;
+  return (
+    <div
+      className="mb-3 w-full max-w-sm rounded-lg border border-white/10 bg-[#141716] px-3 py-2.5"
+      title="Tiền đổ vào từng loại đồ của lối build (không tính khung tuỳ chọn và khắc chế). Thanh đầy = 30.000"
+    >
+      <div className="mb-1.5 flex items-baseline justify-between text-sm">
+        <span className="font-bold text-text/80">Chi tiêu theo loại đồ</span>
+        <span className="flex items-center gap-1 text-xs font-bold text-[#8ff5d2]">
+          <SoulIcon className="h-3 w-3" />
+          {total.toLocaleString("vi-VN")}
+        </span>
+      </div>
+      <div className="space-y-1.5">
+        {SPLIT.map((s) => (
+          <div key={s.slot} className="flex items-center gap-2 text-xs">
+            <span className="w-9 shrink-0 font-semibold" style={{ color: s.color }}>
+              {s.label}
+            </span>
+            <span className="h-2 flex-1 overflow-hidden rounded-full bg-[#2a2550]">
+              <span
+                className="block h-full rounded-full"
+                style={{ width: `${Math.min(100, (sum[s.slot] / SPLIT_MAX) * 100)}%`, background: s.color }}
+              />
+            </span>
+            <span className="w-12 shrink-0 text-right tabular-nums text-text/70">{(sum[s.slot] / 1000).toFixed(1).replace(".", ",")}k</span>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 const overlap = (a: ItemGroup, b: ItemGroup) => a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h;
 
 /**
@@ -554,6 +622,7 @@ export function ItemBoard({
       )}
 
       {groups.length === 0 && !edit && <p className="text-sm text-muted">Chưa có trang bị.</p>}
+      {items && <SpendSplit groups={groups} itemMap={itemMap} />}
 
       <div
         ref={boardRef}
