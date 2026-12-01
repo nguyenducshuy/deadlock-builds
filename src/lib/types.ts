@@ -163,6 +163,8 @@ export type ItemGroup = {
   times?: Record<string, string>;
   /** Trang bị nên bán khi hết ô trang bị */
   sell?: number[];
+  /** Chú thích riêng cho từng trang bị (id → lý do mua, khi nào mua, khắc chế gì…) */
+  itemNotes?: Record<string, string>;
   x: number;
   y: number;
   w: number;

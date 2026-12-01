@@ -24,6 +24,7 @@ export function withLayout(groups: Partial<ItemGroup>[]): ItemGroup[] {
     imbue: g.imbue ?? {},
     times: g.times ?? {},
     sell: g.sell ?? [],
+    itemNotes: g.itemNotes ?? {},
     x: g.x ?? (i % 3) * 4,
     y: g.y ?? Math.floor(i / 3) * 5,
     w: g.w ?? 4,
@@ -159,9 +160,11 @@ function ItemTile({
   heroColor,
   time,
   sell,
+  note,
   onRemove,
   onTime,
   onToggleSell,
+  onNote,
   dnd,
 }: {
   /** Admin: kéo icon để đổi thứ tự / chuyển khung; thả lên ô này = chèn trước nó */
@@ -175,7 +178,10 @@ function ItemTile({
   time?: string;
   /** Bán khi hết ô trang bị */
   sell?: boolean;
+  /** Chú thích của người làm build cho món này */
+  note?: string;
   onRemove?: () => void;
+  onNote?: (v: string) => void;
   onTime?: (v: string) => void;
   onToggleSell?: () => void;
 }) {
@@ -264,6 +270,27 @@ function ItemTile({
             <CartIcon />
           </button>
         )}
+        {/* Góc trên phải: có chú thích (admin bấm để sửa) */}
+        {(note || onNote) && (
+          <button
+            type="button"
+            disabled={!onNote}
+            onClick={(e) => {
+              stop(e);
+              if (!onNote) return;
+              const v = window.prompt(`Chú thích cho ${item.name} (để trống = xoá):`, note ?? "");
+              if (v != null) onNote(v.trim());
+            }}
+            onPointerDown={stop}
+            title={note ? "Có chú thích — di chuột để xem" : "Thêm chú thích cho món này"}
+            aria-label={note ? `Chú thích: ${note}` : `Thêm chú thích cho ${item.name}`}
+            className={`absolute -right-1.5 -top-1.5 grid h-[18px] w-[18px] place-items-center rounded-full text-[11px] font-black ring-2 ring-black/70 ${
+              note ? "bg-gold text-[#17130b]" : "hidden bg-black/75 text-text/60 hover:text-white group-hover/tile:grid"
+            } ${onNote ? "cursor-pointer" : "cursor-default"}`}
+          >
+            i
+          </button>
+        )}
       </div>
       <span className="line-clamp-2 w-full text-center text-[11px] leading-tight text-text/80 [overflow-wrap:anywhere]">{item.name}</span>
       {/* Thời gian mua: admin nhập, người xem chỉ thấy khi có */}
@@ -291,9 +318,15 @@ function ItemTile({
   return (
     <Hover
       content={
-        imbueBanner || time || sell ? (
+        imbueBanner || time || sell || note ? (
           <div className="w-[460px] max-w-[calc(100vw-16px)]">
             {imbueBanner && <ImbueBanner ability={ability} slot={imbueSlot} heroColor={heroColor} />}
+            {note && (
+              <div className="mb-1.5 rounded-lg border border-gold/40 bg-[#1d1a12] px-3 py-2 text-sm leading-snug text-text shadow-lg">
+                <span className="mr-1.5 inline-grid h-4 w-4 place-items-center rounded-full bg-gold text-[10px] font-black text-[#17130b]">i</span>
+                {note}
+              </div>
+            )}
             {(time || sell) && (
               <div className="mb-1.5 flex flex-wrap items-center gap-x-4 gap-y-1 rounded-lg border border-white/15 bg-[#171b1a] px-3 py-2 text-sm font-semibold shadow-lg">
                 {time && <span className="text-[#8ff5d2]">⏱ {formatBuyTime(time).long}</span>}
@@ -469,13 +502,21 @@ export function ItemBoard({
     onChange?.(
       groups.map((g) =>
         g.id === from.id
-          ? { ...g, items: g.items.filter((x) => x !== d.id), times: omit(g.times), imbue: omit(g.imbue), sell: g.sell?.filter((x) => x !== d.id) }
+          ? {
+              ...g,
+              items: g.items.filter((x) => x !== d.id),
+              times: omit(g.times),
+              imbue: omit(g.imbue),
+              itemNotes: omit(g.itemNotes),
+              sell: g.sell?.filter((x) => x !== d.id),
+            }
           : g.id === to.id
             ? {
                 ...g,
                 items: insert(g.items),
                 times: carry(from.times, g.times),
                 imbue: carry(from.imbue, g.imbue),
+                itemNotes: carry(from.itemNotes, g.itemNotes),
                 sell: sold ? [...(g.sell ?? []), d.id] : g.sell,
               }
             : g,
@@ -632,6 +673,8 @@ export function ItemBoard({
                           : undefined
                       }
                       onRemove={edit ? () => update(g.id, { items: g.items.filter((id) => id !== item.id) }) : undefined}
+                      note={g.itemNotes?.[item.id]}
+                      onNote={edit ? (v) => update(g.id, { itemNotes: { ...g.itemNotes, [item.id]: v } }) : undefined}
                       onTime={edit ? (v) => update(g.id, { times: { ...g.times, [item.id]: v } }) : undefined}
                       onToggleSell={
                         edit

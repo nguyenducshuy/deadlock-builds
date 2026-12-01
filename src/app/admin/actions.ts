@@ -35,6 +35,11 @@ function sanitize(input: BuildInput) {
           .map(([k, v]) => [k, String(v ?? "").trim().slice(0, 8)] as const)
           .filter(([k, v]) => items.includes(Number(k)) && v),
       );
+      const itemNotes = Object.fromEntries(
+        Object.entries(g.itemNotes && typeof g.itemNotes === "object" ? g.itemNotes : {})
+          .map(([k, v]) => [k, String(v ?? "").trim().slice(0, 400)] as const)
+          .filter(([k, v]) => items.includes(Number(k)) && v),
+      );
       const sell = (Array.isArray(g.sell) ? g.sell : []).map(Number).filter((n) => items.includes(n));
       return {
         id: String(g.id || `g${i}`).slice(0, 32),
@@ -44,6 +49,7 @@ function sanitize(input: BuildInput) {
         imbue,
         times,
         sell: Array.from(new Set(sell)),
+        itemNotes,
         x: int(g.x, 0, BOARD_COLS - w, 0),
         y: int(g.y, 0, 200, 0),
         w,
