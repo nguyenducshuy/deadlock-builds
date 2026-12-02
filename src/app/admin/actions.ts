@@ -146,11 +146,12 @@ export async function importSuggestedBuilds(): Promise<
       Math.abs(new Date(r.updated_at as string).getTime() - new Date(r.created_at as string).getTime()) < 5000,
   );
   const staleIds = new Set(stale.map((r) => r.id as string));
-  // Chỉ bỏ qua tướng còn build ĐỀ XUẤT đã sửa / công khai (tránh trùng); build admin tự làm không tính
+  // Chỉ bỏ qua lối trùng tên với build ĐỀ XUẤT đã sửa / công khai (tránh trùng); build admin tự làm không tính
+  const baseTitle = (t: unknown) => String(t).replace(/^★\s*/, "").split(" · ")[0].trim().toLowerCase();
   const has = new Set(
     (existing ?? [])
       .filter((r) => !staleIds.has(r.id as string) && isSuggested(r))
-      .map((r) => r.hero_id as number),
+      .map((r) => `${r.hero_id}|${baseTitle(r.title)}`),
   );
   if (stale.length) {
     const { error } = await supabase.from("builds").delete().in("id", [...staleIds]);
@@ -160,11 +161,15 @@ export async function importSuggestedBuilds(): Promise<
   const rows = [];
   const skipped: string[] = [];
   for (const [heroId, h] of Object.entries(data)) {
-    if (has.has(Number(heroId))) {
-      skipped.push(h.hero);
-      continue;
+    let skip = 0;
+    for (const b of h.builds) {
+      if (has.has(`${heroId}|${baseTitle(b.title)}`)) {
+        skip++;
+        continue;
+      }
+      rows.push(sanitize({ notes: "", ...b, hero_id: Number(heroId), is_published: false }));
     }
-    for (const b of h.builds) rows.push(sanitize({ notes: "", ...b, hero_id: Number(heroId), is_published: false }));
+    if (skip === h.builds.length) skipped.push(h.hero);
   }
   if (rows.length) {
     const { error } = await supabase.from("builds").insert(rows);
