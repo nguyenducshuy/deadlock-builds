@@ -19,7 +19,9 @@ const prep = (b: Build): Build => ({ ...b, item_groups: withLayout(b.item_groups
 
 /** Lối "Khuyên dùng" đánh dấu bằng "★ " đầu tên → đưa lên đầu (giữ nguyên thứ tự các lối còn lại) */
 const isRec = (b: Build) => b.title.startsWith("★");
-const sortBuilds = (l: Build[]) => [...l].sort((a, b) => Number(isRec(b)) - Number(isRec(a)));
+// Ẩn build "… mặc định" (bản cũ trước khi có build đề xuất)
+const isDefault = (b: Build) => /mặc định\s*$/i.test(b.title.replace(/^★\s*/, ""));
+const sortBuilds = (l: Build[]) => l.filter((b) => !isDefault(b)).sort((a, b) => Number(isRec(b)) - Number(isRec(a)));
 
 /** Giải thích thuật ngữ loại lối cho người mới */
 const TERMS: Record<string, string> = {
@@ -48,7 +50,7 @@ function KindChip({ kind }: { kind: string }) {
   if (!text.length) return chip;
   return (
     <Hover content={<div className="max-w-[300px] rounded-lg border border-white/15 bg-[#171b1a] px-3 py-2 text-sm leading-snug text-text shadow-lg">{text.map((x) => <p key={x}>{x}</p>)}</div>}>
-      <span className="cursor-help underline decoration-dotted underline-offset-2">{chip}</span>
+      <span className="cursor-help">{chip}</span>
     </Hover>
   );
 }
