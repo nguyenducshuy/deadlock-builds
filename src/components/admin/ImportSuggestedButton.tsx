@@ -2,7 +2,7 @@
 
 import { useRouter } from "next/navigation";
 import { useState, useTransition } from "react";
-import { importSuggestedBuilds } from "@/app/admin/actions";
+import { importSuggestedBuilds, publishSuggestedDrafts } from "@/app/admin/actions";
 
 /** Nhập các lối build đề xuất theo số liệu (bản nháp) cho các tướng chưa có build */
 export function ImportSuggestedButton() {
@@ -30,6 +30,21 @@ export function ImportSuggestedButton() {
         }}
       >
         {pending ? "Đang nhập…" : "Nhập / cập nhật build đề xuất"}
+      </button>
+      <button
+        type="button"
+        className="btn"
+        disabled={pending}
+        onClick={() => {
+          if (!confirm("Công khai mọi bản nháp build đề xuất? (build bạn tự làm không đụng)")) return;
+          startTransition(async () => {
+            const res = await publishSuggestedDrafts();
+            setMsg(res.ok ? `Đã công khai ${res.published} build đề xuất.` : `Lỗi: ${res.error}`);
+            router.refresh();
+          });
+        }}
+      >
+        Công khai build đề xuất
       </button>
       {msg && <span className="text-sm text-muted">{msg}</span>}
     </div>

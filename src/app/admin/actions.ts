@@ -181,6 +181,22 @@ export async function importSuggestedBuilds(): Promise<
   return { ok: true, created: rows.length, replaced: stale.length, heroes: Object.keys(data).length - skipped.length, skipped };
 }
 
+/** Công khai mọi bản nháp đề xuất (ghi chú có dòng số liệu của bộ sinh build); build admin tự làm không đụng */
+export async function publishSuggestedDrafts(): Promise<{ ok: true; published: number } | { ok: false; error: string }> {
+  const supabase = await createClient();
+  const { data, error } = await supabase
+    .from("builds")
+    .update({ is_published: true })
+    .eq("is_published", false)
+    .ilike("notes", "%Số liệu 30 ngày%")
+    .select("id");
+  if (error) return { ok: false, error: error.message };
+  revalidatePath("/");
+  revalidatePath("/heroes/[id]", "page");
+  revalidatePath("/admin");
+  return { ok: true, published: data?.length ?? 0 };
+}
+
 export async function deleteBuild(id: string): Promise<Result> {
   const supabase = await createClient();
   const { data, error } = await supabase.from("builds").delete().eq("id", id).select("id, hero_id").maybeSingle();
