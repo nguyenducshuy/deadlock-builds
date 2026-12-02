@@ -230,6 +230,32 @@ export async function setRecommended(heroId: number, id: string, on: boolean): P
   return { ok: true, id };
 }
 
+/** Viết hoa chữ cái đầu mỗi từ trong tên build (giữ nguyên chữ đã viết hoa sẵn) */
+// Chỉ viết hoa phần tên, giữ nguyên loại lối sau " · " (vd "Hỗ trợ" để khớp chú giải thuật ngữ)
+const titleCase = (t: string) => {
+  const i = t.lastIndexOf(" · ");
+  const name = i < 0 ? t : t.slice(0, i);
+  return name.replace(/(^|[\s("“/\-])(\p{Ll})/gu, (_, p: string, c: string) => p + c.toUpperCase()) + (i < 0 ? "" : t.slice(i));
+};
+
+export async function titleCaseBuilds(): Promise<{ ok: true; changed: number } | { ok: false; error: string }> {
+  const supabase = await createClient();
+  const { data, error } = await supabase.from("builds").select("id, title");
+  if (error) return { ok: false, error: error.message };
+  let changed = 0;
+  for (const b of data ?? []) {
+    const want = titleCase(b.title);
+    if (want === b.title) continue;
+    const { error: e } = await supabase.from("builds").update({ title: want }).eq("id", b.id);
+    if (e) return { ok: false, error: e.message };
+    changed++;
+  }
+  revalidatePath("/");
+  revalidatePath("/heroes/[id]", "page");
+  revalidatePath("/admin");
+  return { ok: true, changed };
+}
+
 export async function deleteBuild(id: string): Promise<Result> {
   const supabase = await createClient();
   const { data, error } = await supabase.from("builds").delete().eq("id", id).select("id, hero_id").maybeSingle();

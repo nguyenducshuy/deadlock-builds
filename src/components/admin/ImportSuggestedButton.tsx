@@ -2,7 +2,7 @@
 
 import { useRouter } from "next/navigation";
 import { useState, useTransition } from "react";
-import { importSuggestedBuilds, publishSuggestedDrafts } from "@/app/admin/actions";
+import { importSuggestedBuilds, publishSuggestedDrafts, titleCaseBuilds } from "@/app/admin/actions";
 
 /** Nhập các lối build đề xuất theo số liệu (bản nháp) cho các tướng chưa có build */
 export function ImportSuggestedButton() {
@@ -45,6 +45,21 @@ export function ImportSuggestedButton() {
         }}
       >
         Công khai build đề xuất
+      </button>
+      <button
+        type="button"
+        className="btn"
+        disabled={pending}
+        onClick={() => {
+          if (!confirm("Viết hoa chữ cái đầu mỗi từ trong tên của mọi build?")) return;
+          startTransition(async () => {
+            const res = await titleCaseBuilds();
+            setMsg(res.ok ? `Đã viết hoa tên ${res.changed} build.` : `Lỗi: ${res.error}`);
+            router.refresh();
+          });
+        }}
+      >
+        Viết hoa tên build
       </button>
       {msg && <span className="text-sm text-muted">{msg}</span>}
     </div>
