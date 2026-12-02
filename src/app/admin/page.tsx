@@ -1,5 +1,6 @@
 import { img } from "@/lib/img";
 import Link from "next/link";
+import { BackupButtons } from "@/components/admin/BackupButtons";
 import { DeleteBuildButton } from "@/components/admin/DeleteBuildButton";
 import { ImportSuggestedButton } from "@/components/admin/ImportSuggestedButton";
 import { PublishToggle } from "@/components/admin/PublishToggle";
@@ -39,6 +40,13 @@ export default async function AdminPage() {
           Dữ liệu đề xuất vừa được sửa (hướng dẫn, khung đồ…)? Đẩy bản mới vào build đề xuất đã nhập, kể cả build đã công khai.
         </p>
         <SyncSuggestedButton heroes={builtHeroes} />
+      </div>
+
+      <div className="mb-4 rounded-lg border border-line bg-panel p-3">
+        <p className="mb-2 text-sm text-muted">
+          Sao lưu toàn bộ build (cả bản nháp) thành file JSON trước khi cập nhật hàng loạt; cần thì khôi phục lại từ file đó.
+        </p>
+        <BackupButtons />
       </div>
 
       {error && <p className="mb-4 text-sm text-danger">Lỗi đọc database: {error.message}</p>}

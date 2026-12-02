@@ -12,6 +12,8 @@ const nextConfig: NextConfig = {
     qualities: [60, 75],
   },
   compress: true,
+  // Khôi phục bản sao lưu gửi cả bộ build (~2–3MB) qua server action (mặc định chỉ 1MB; Vercel cho tối đa 4,5MB)
+  experimental: { serverActions: { bodySizeLimit: "4mb" } },
 };
 
 export default nextConfig;

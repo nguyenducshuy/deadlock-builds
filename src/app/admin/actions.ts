@@ -324,6 +324,50 @@ export async function titleCaseBuilds(): Promise<{ ok: true; changed: number } |
   return { ok: true, changed };
 }
 
+/** Sao lưu: toàn bộ build (cả bản nháp) để admin tải về thành file JSON */
+export async function exportBuilds(): Promise<{ ok: true; builds: Record<string, unknown>[] } | { ok: false; error: string }> {
+  const supabase = await createClient();
+  const {
+    data: { user },
+  } = await supabase.auth.getUser();
+  if (!user) return { ok: false, error: "Phiên đăng nhập đã hết hạn, hãy đăng nhập lại." };
+  const { data, error } = await supabase.from("builds").select("*").order("hero_id").order("created_at");
+  if (error) return { ok: false, error: error.message };
+  return { ok: true, builds: data ?? [] };
+}
+
+/**
+ * Khôi phục từ file sao lưu: ghi lại từng build theo id (build có trong file → về đúng nội dung trong file,
+ * build bị xoá → tạo lại cùng id). Build tạo sau lần sao lưu không có trong file thì giữ nguyên.
+ */
+export async function restoreBuilds(
+  rows: (BuildInput & { id?: string })[],
+): Promise<{ ok: true; restored: number } | { ok: false; error: string }> {
+  const supabase = await createClient();
+  const {
+    data: { user },
+  } = await supabase.auth.getUser();
+  if (!user) return { ok: false, error: "Phiên đăng nhập đã hết hạn, hãy đăng nhập lại." };
+  if (!Array.isArray(rows) || !rows.length) return { ok: false, error: "File không có build nào." };
+  const uuid = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+  let clean;
+  try {
+    clean = rows.map((r) => {
+      if (!uuid.test(String(r.id))) throw new Error(`Build "${r.title}" thiếu id hợp lệ.`);
+      return { id: String(r.id), ...sanitize(r) };
+    });
+  } catch (e) {
+    return { ok: false, error: (e as Error).message };
+  }
+  const { error } = await supabase.from("builds").upsert(clean, { onConflict: "id" });
+  if (error) return { ok: false, error: `${error.message} (kiểm tra quyền admin trong bảng admins)` };
+  revalidatePath("/");
+  revalidatePath("/heroes/[id]", "page");
+  for (const id of new Set(clean.map((r) => r.hero_id))) revalidatePath(`/api/heroes/${id}`);
+  revalidatePath("/admin");
+  return { ok: true, restored: clean.length };
+}
+
 export async function deleteBuild(id: string): Promise<Result> {
   const supabase = await createClient();
   const { data, error } = await supabase.from("builds").delete().eq("id", id).select("id, hero_id").maybeSingle();
