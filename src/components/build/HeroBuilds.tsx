@@ -59,6 +59,7 @@ export function HeroBuilds({
   heroName,
   heroColor,
   abilities,
+  unlockAt,
   published,
   items,
 }: {
@@ -67,6 +68,8 @@ export function HeroBuilds({
   /** Màu tướng: tooltip nằm ngoài màn tướng (portal) nên phải truyền tay cho icon kỹ năng */
   heroColor: string | null;
   abilities: Item[];
+  /** Các mốc Ân Huệ được một lượt mở chiêu (vd [0, 2, 4, 7]) */
+  unlockAt?: number[];
   published: Build[];
   items: Item[] | null;
 }) {
@@ -332,6 +335,7 @@ export function HeroBuilds({
             <SkillPath
               abilities={abilities}
               imbued={imbued}
+              unlockAt={unlockAt}
               order={active.ability_order}
               onChange={isAdmin ? (ability_order) => patch({ ability_order }) : undefined}
             />

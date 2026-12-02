@@ -7,6 +7,32 @@ import { AbilityTooltipCard, ItemTooltipCard } from "../tooltips";
 
 const COLS = ABILITY_COUNT * MAX_STEPS_PER_ABILITY;
 const DEFAULT_COST = [1, 2, 5];
+/** Ân Huệ có lượt mở chiêu (cấp 1, 3, 5, 8 trong game); các Ân Huệ khác cho 1 điểm nâng */
+const DEFAULT_UNLOCK_AT = [0, 2, 4, 7];
+
+/**
+ * Mốc Ân Huệ sớm nhất đủ điểm cho từng lượt nâng: mở chiêu tốn 1 lượt mở,
+ * nâng tốn điểm theo bậc (1/2/5). Số lượt vì thế luôn ít hơn số Ân Huệ.
+ */
+function boonSchedule(order: number[], costs: number[][], unlockAt: number[]): number[] {
+  const unlocks = new Set(unlockAt.length ? unlockAt : DEFAULT_UNLOCK_AT);
+  const seen = [0, 0, 0, 0];
+  let boon = -1;
+  let u = 0;
+  let p = 0;
+  return order.map((slot) => {
+    const tier = seen[slot]++;
+    const cost = tier === 0 ? 0 : (costs[slot]?.[tier - 1] ?? DEFAULT_COST[tier - 1] ?? 1);
+    while ((tier === 0 ? u < 1 : p < cost) && boon < 99) {
+      boon++;
+      if (unlocks.has(boon)) u++;
+      else p++;
+    }
+    if (tier === 0) u--;
+    else p -= cost;
+    return boon;
+  });
+}
 
 function Unlock() {
   return (
@@ -24,17 +50,22 @@ function Unlock() {
 export function SkillPath({
   abilities,
   imbued,
+  unlockAt = DEFAULT_UNLOCK_AT,
   order,
   onChange,
 }: {
   abilities: Item[];
   /** Trang bị phù phép cho từng kỹ năng (theo ô 0–3), hiện icon cạnh tên kỹ năng */
   imbued?: Item[][];
+  /** Các mốc Ân Huệ có lượt mở chiêu của tướng */
+  unlockAt?: number[];
   order: number[];
   onChange?: (order: number[]) => void;
 }) {
   const seen = [0, 0, 0, 0];
-  const steps = order.map((slot) => ({ slot, level: seen[slot]++ }));
+  const costsOf = (slot: number) => abilities[slot]?.abilityTooltip?.tiers?.map((t) => t.cost) ?? DEFAULT_COST;
+  const boons = boonSchedule(order, [0, 1, 2, 3].map(costsOf), unlockAt);
+  const steps = order.map((slot, i) => ({ slot, level: seen[slot]++, boon: boons[i] }));
 
   const click = (slot: number, col: number) => {
     if (!onChange) return;
@@ -95,11 +126,13 @@ export function SkillPath({
         {steps.map((st, col) => (
           <li key={col} className="flex flex-col items-center gap-0.5">
             {icon(st.slot, `h-8 w-8 ${st.level === MAX_STEPS_PER_ABILITY - 1 ? "ring-2 ring-[#4d84e8]" : st.level === 0 ? "ring-1 ring-[#8d7dd8]" : ""}`)}
-            <span className="text-[10px] leading-none text-text/45">{col + 1}</span>
+            <span className="text-[10px] leading-none text-gold/80">{st.boon}</span>
           </li>
         ))}
       </ol>
-      <p className="text-[11px] text-text/45">Số dưới icon là lượt nâng thứ mấy · viền tím: mở chiêu · viền xanh: chiêu đã max.</p>
+      <p className="text-[11px] text-text/45">
+        Thứ tự từ trái sang phải · số dưới icon là Ân Huệ sớm nhất đủ điểm cho lượt đó · viền tím: mở chiêu · viền xanh: chiêu đã max.
+      </p>
     </div>
   );
 
@@ -111,7 +144,7 @@ export function SkillPath({
         <tbody>
           {[0, 1, 2, 3].map((slot) => {
             const a = abilities[slot];
-            const costs = a?.abilityTooltip?.tiers?.map((t) => t.cost) ?? DEFAULT_COST;
+            const costs = costsOf(slot);
             const label = (
               <div className="flex items-center gap-2 whitespace-nowrap pr-2">
                 <span className="relative grid h-8 w-8 shrink-0 place-items-center rounded-full ability-dot">
@@ -182,13 +215,23 @@ export function SkillPath({
               </tr>
             );
           })}
+          {/* Mốc Ân Huệ: lượt nâng ≠ cấp, vì nâng bậc 2/3 phải chờ đủ 2/5 điểm */}
+          <tr>
+            <td className="sticky left-0 z-10 bg-[#1b1f1e] pr-2 text-right text-xs font-semibold text-gold/80" title="Ân Huệ sớm nhất đủ điểm cho lượt nâng này">
+              Ân Huệ
+            </td>
+            {Array.from({ length: COLS }, (_, col) => (
+              <td key={col} className="p-0 text-center text-xs leading-none text-gold/80">
+                {steps[col]?.boon ?? ""}
+              </td>
+            ))}
+          </tr>
         </tbody>
       </table>
-      {onChange && (
-        <p className="mt-2 text-xs text-text/50">
-          Bấm ô ở cột kế tiếp để thêm lượt nâng · bấm ô đã có để bỏ (các lượt sau dồn lên) · đổi kỹ năng của một lượt: bấm ô khác cùng cột.
-        </p>
-      )}
+      <p className="mt-2 text-xs text-text/50">
+        Hàng Ân Huệ: mốc sớm nhất đủ điểm cho lượt nâng đó (nâng bậc tốn 1/2/5 điểm, nên số lượt luôn ít hơn số Ân Huệ).
+        {onChange && " Bấm ô ở cột kế tiếp để thêm lượt nâng · bấm ô đã có để bỏ (các lượt sau dồn lên) · đổi kỹ năng của một lượt: bấm ô khác cùng cột."}
+      </p>
     </div>
     </>
   );
