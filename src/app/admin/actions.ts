@@ -197,6 +197,22 @@ export async function publishSuggestedDrafts(): Promise<{ ok: true; published: n
   return { ok: true, published: data?.length ?? 0 };
 }
 
+/** Bật / tắt công khai một build (bấm nhãn trạng thái ở trang admin) */
+export async function setPublished(id: string, published: boolean): Promise<Result> {
+  const supabase = await createClient();
+  const { data, error } = await supabase
+    .from("builds")
+    .update({ is_published: published })
+    .eq("id", id)
+    .select("id, hero_id")
+    .maybeSingle();
+  if (error) return { ok: false, error: error.message };
+  if (!data) return { ok: false, error: "Không tìm thấy build hoặc không có quyền sửa." };
+  revalidateBuild(id, data.hero_id);
+  revalidatePath("/admin");
+  return { ok: true, id };
+}
+
 export async function deleteBuild(id: string): Promise<Result> {
   const supabase = await createClient();
   const { data, error } = await supabase.from("builds").delete().eq("id", id).select("id, hero_id").maybeSingle();

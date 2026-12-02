@@ -2,6 +2,7 @@ import { img } from "@/lib/img";
 import Link from "next/link";
 import { DeleteBuildButton } from "@/components/admin/DeleteBuildButton";
 import { ImportSuggestedButton } from "@/components/admin/ImportSuggestedButton";
+import { PublishToggle } from "@/components/admin/PublishToggle";
 import { getHeroes } from "@/lib/deadlock";
 import { heroPath } from "@/lib/slug";
 import { createClient } from "@/lib/supabase/server";
@@ -50,13 +51,7 @@ export default async function AdminPage() {
                     {hero?.name ?? `Hero #${b.hero_id}`} · {new Date(b.updated_at).toLocaleString("vi-VN")}
                   </div>
                 </div>
-                <span
-                  className={`rounded px-2 py-0.5 text-xs ${
-                    b.is_published ? "bg-vitality/15 text-vitality" : "bg-panel-2 text-muted"
-                  }`}
-                >
-                  {b.is_published ? "Công khai" : "Bản nháp"}
-                </span>
+                <PublishToggle id={b.id} published={b.is_published} />
                 <div className="flex gap-2">
                   <Link href={`${hero ? heroPath(hero.name) : `/heroes/${b.hero_id}`}#hero-builds`} className="btn">
                     Sửa

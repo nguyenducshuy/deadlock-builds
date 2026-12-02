@@ -19,9 +19,7 @@ const prep = (b: Build): Build => ({ ...b, item_groups: withLayout(b.item_groups
 
 /** Lối "Khuyên dùng" đánh dấu bằng "★ " đầu tên → đưa lên đầu (giữ nguyên thứ tự các lối còn lại) */
 const isRec = (b: Build) => b.title.startsWith("★");
-// Ẩn build "… mặc định" (bản cũ trước khi có build đề xuất)
-const isDefault = (b: Build) => /mặc định\s*$/i.test(b.title.replace(/^★\s*/, ""));
-const sortBuilds = (l: Build[]) => l.filter((b) => !isDefault(b)).sort((a, b) => Number(isRec(b)) - Number(isRec(a)));
+const sortBuilds = (l: Build[]) => [...l].sort((a, b) => Number(isRec(b)) - Number(isRec(a)));
 
 /** Giải thích thuật ngữ loại lối cho người mới */
 const TERMS: Record<string, string> = {
