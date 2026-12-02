@@ -485,6 +485,9 @@ const ACCENT: Record<string, string> = {
 const accentOf = (g: ItemGroup) => ACCENT[g.id] ?? ACCENT[g.id.split("-")[0]] ?? "rgb(255 255 255 / 0.12)";
 
 /** base: bảng lúc bắt đầu kéo — mỗi lần chuột di chuyển xếp lại từ đây nên khung bị đẩy sẽ về chỗ cũ khi kéo lui */
+/** Nguồn kéo: bảng chọn trang bị bên phải (không phải một khung) */
+const PICKER = "__picker__";
+
 type Drag = { id: string; mode: "move" | "resize"; sx: number; sy: number; g: ItemGroup; base: ItemGroup[]; colW: number };
 
 /**
@@ -562,9 +565,16 @@ export function ItemBoard({
     itemDrag.current = null;
     setDropAt(null);
     if (!d || d.id === beforeId) return;
-    const from = groups.find((g) => g.id === d.from);
     const to = groups.find((g) => g.id === toId);
-    if (!from || !to || (from !== to && to.items.includes(d.id))) return;
+    if (!to) return;
+    // Kéo từ bảng chọn đồ: thêm món mới vào khung (khung có sẵn món đó thì chỉ đổi chỗ)
+    const from = d.from === PICKER ? (to.items.includes(d.id) ? to : null) : groups.find((g) => g.id === d.from);
+    if (!from) {
+      const rest = to.items;
+      const at = beforeId == null ? -1 : rest.indexOf(beforeId);
+      return update(to.id, { items: at < 0 ? [...rest, d.id] : [...rest.slice(0, at), d.id, ...rest.slice(at)] });
+    }
+    if (from !== to && to.items.includes(d.id)) return;
     const insert = (list: number[]) => {
       const rest = list.filter((x) => x !== d.id);
       const at = beforeId == null ? -1 : rest.indexOf(beforeId);
@@ -620,7 +630,7 @@ export function ItemBoard({
             + Thêm khung
           </button>
           <span className="text-xs text-text/50">
-            <span className="hidden md:inline">Kéo tiêu đề để dời · kéo góc ◢ để đổi cỡ · </span>Bấm khung để lắp trang bị
+            <span className="hidden md:inline">Kéo tiêu đề để dời · kéo góc ◢ để đổi cỡ · kéo món (cả từ bảng chọn) thả vào khung bất kỳ · </span>Bấm khung để lắp trang bị
             <span className="md:hidden"> · sắp xếp khung trên máy tính</span>
           </span>
         </div>
@@ -654,11 +664,39 @@ export function ItemBoard({
                   if (dragged.current) dragged.current = false;
                   else if (edit) setSelected(g.id);
                 }}
+                // Thả trang bị ở bất kỳ đâu trong khung (tiêu đề, chú thích, chỗ trống) = thêm vào cuối khung
+                onDragOver={
+                  edit
+                    ? (e) => {
+                        if (!itemDrag.current) return;
+                        e.preventDefault();
+                        setDropAt(`${g.id}:end`);
+                      }
+                    : undefined
+                }
+                onDragLeave={
+                  edit
+                    ? (e) => {
+                        if (e.currentTarget.contains(e.relatedTarget as Node | null)) return;
+                        setDropAt((v) => (v === `${g.id}:end` ? null : v));
+                      }
+                    : undefined
+                }
+                onDrop={
+                  edit
+                    ? (e) => {
+                        e.preventDefault();
+                        moveItem(g.id);
+                      }
+                    : undefined
+                }
                 className={`@container flex min-w-0 flex-col overflow-hidden rounded-lg border border-t-2 bg-[#141716] ${
                   edit
                     ? "md:absolute md:left-[calc(var(--x)*100%/12)] md:top-[calc(var(--y)*var(--row))] md:h-[calc(var(--h)*var(--row)-8px)] md:w-[calc(var(--w)*100%/12-8px)]"
                     : "md:[grid-column:var(--col)] md:[grid-row:var(--row-i)]"
-                } ${active ? "border-gold shadow-[0_0_0_1px_var(--color-gold)]" : "border-white/10"} ${edit ? "cursor-pointer" : ""}`}
+                } ${active ? "border-gold shadow-[0_0_0_1px_var(--color-gold)]" : "border-white/10"} ${edit ? "cursor-pointer" : ""} ${
+                  dropAt === `${g.id}:end` ? "outline-2 -outline-offset-2 outline-dashed outline-gold/70" : ""
+                }`}
                 style={
                   {
                     "--x": g.x,
@@ -733,27 +771,7 @@ export function ItemBoard({
                 <div
                   className={`flex flex-1 content-start gap-2 p-2.5 ${
                     edit ? "flex-wrap overflow-auto" : "flex-wrap"
-                  } ${
-                    dropAt === `${g.id}:end` ? "bg-gold/10 outline-1 -outline-offset-4 outline-dashed outline-gold/60" : ""
-                  }`}
-                  onDragOver={
-                    edit
-                      ? (e) => {
-                          if (!itemDrag.current) return;
-                          e.preventDefault();
-                          setDropAt(`${g.id}:end`);
-                        }
-                      : undefined
-                  }
-                  onDragLeave={edit ? () => setDropAt((v) => (v === `${g.id}:end` ? null : v)) : undefined}
-                  onDrop={
-                    edit
-                      ? (e) => {
-                          e.preventDefault();
-                          moveItem(g.id);
-                        }
-                      : undefined
-                  }
+                  } ${dropAt === `${g.id}:end` ? "bg-gold/10" : ""}`}
                 >
                   {list.map((item) => (
                     <ItemTile
@@ -838,6 +856,10 @@ export function ItemBoard({
             update(sel.id, { items: sel.items.includes(id) ? sel.items.filter((x) => x !== id) : [...sel.items, id] })
           }
           onImbue={(id, slot) => update(sel.id, { imbue: { ...sel.imbue, [id]: slot } })}
+          onDragItem={(id) => {
+            itemDrag.current = id == null ? null : { from: PICKER, id };
+            if (id == null) setDropAt(null);
+          }}
         />
       )}
     </div>
@@ -855,6 +877,7 @@ function ItemPicker({
   onToggle,
   onImbue,
   onClose,
+  onDragItem,
 }: {
   items: Item[] | null;
   itemMap: Map<number, Item>;
@@ -863,6 +886,8 @@ function ItemPicker({
   onToggle: (id: number) => void;
   onImbue: (itemId: number, slot: number) => void;
   onClose: () => void;
+  /** Bắt đầu (id) / kết thúc (null) kéo một món từ bảng sang khung bất kỳ */
+  onDragItem: (id: number | null) => void;
 }) {
   const imbued = group.items.map((id) => itemMap.get(id)).filter((i): i is Item => Boolean(i && isImbue(i)));
   const [slot, setSlot] = useState<Slot | "all">("all");
@@ -949,6 +974,14 @@ function ItemPicker({
                       <button
                         type="button"
                         onClick={() => onToggle(i.id)}
+                        draggable
+                        onDragStart={(e) => {
+                          e.dataTransfer.effectAllowed = "copyMove";
+                          e.dataTransfer.setData("text/plain", String(i.id));
+                          onDragItem(i.id);
+                        }}
+                        onDragEnd={() => onDragItem(null)}
+                        title="Bấm để lắp vào khung đang chọn · kéo thả vào khung bất kỳ"
                         className={`relative grid aspect-square w-full place-items-center rounded-md border ${st?.border ?? "border-line"} ${st?.bg ?? ""} ${
                           on ? "ring-2 ring-gold" : "opacity-85 hover:opacity-100"
                         }`}

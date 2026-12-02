@@ -58,8 +58,11 @@ export function Hover({
 
   // Ẩn trễ một chút để kịp rê chuột từ phần tử sang tooltip (cuộn tooltip dài)
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  // Đang bấm giữ chuột (có thể sắp kéo thả): không hiện tooltip cho tới khi nhả
+  const held = useRef(false);
   const show = () => {
     if (timer.current) clearTimeout(timer.current);
+    if (held.current) return;
     setOpen(true);
   };
   const hideNow = () => {
@@ -87,9 +90,12 @@ export function Hover({
       close();
     };
     window.addEventListener("keydown", onKey);
+    // Bắt đầu kéo thả ở bất kỳ đâu → tắt tooltip để không che chỗ thả
+    window.addEventListener("dragstart", close, true);
     if (!touch) window.addEventListener("scroll", onScroll, { passive: true, capture: true });
     return () => {
       window.removeEventListener("keydown", onKey);
+      window.removeEventListener("dragstart", close, true);
       window.removeEventListener("scroll", onScroll, { capture: true });
     };
   }, [open, touch]);
@@ -100,7 +106,27 @@ export function Hover({
           if (tapToOpen) setOpen(true);
         },
       }
-    : { onMouseEnter: show, onMouseLeave: hide, onFocus: show, onBlur: hide };
+    : {
+        onMouseEnter: show,
+        onMouseLeave: hide,
+        onFocus: show,
+        onBlur: hide,
+        // Bấm vào phần tử (để kéo, bấm nút…) → tắt tooltip ngay, nhả chuột mới cho hiện lại
+        onPointerDown: (e: React.PointerEvent) => {
+          if (e.pointerType !== "mouse" || e.button !== 0) return;
+          held.current = true;
+          hideNow();
+          const release = () => {
+            held.current = false;
+            window.removeEventListener("pointerup", release, true);
+            window.removeEventListener("dragend", release, true);
+            window.removeEventListener("pointercancel", release, true);
+          };
+          window.addEventListener("pointerup", release, true);
+          window.addEventListener("dragend", release, true);
+          window.addEventListener("pointercancel", release, true);
+        },
+      };
 
   return (
     <span ref={anchor} className={className} {...handlers}>
