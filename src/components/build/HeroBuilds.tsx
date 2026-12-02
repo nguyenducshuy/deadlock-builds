@@ -191,7 +191,9 @@ export function HeroBuilds({
           {builds.length > 1 && (
             <p className="mb-2 flex items-center gap-2 text-xs font-bold uppercase tracking-[0.14em] text-gold">
               <span className="rounded-full bg-gold px-2 py-0.5 text-[11px] tracking-normal text-[#17130b]">{builds.length}</span>
-              lối build · <span className="sm:hidden">vuốt ngang · </span>bấm để chuyển
+              <span>
+                lối build · <span className="sm:hidden">vuốt ngang · </span>bấm để chuyển
+              </span>
             </p>
           )}
           {/* Điện thoại: thẻ lối xếp một hàng cuộn ngang (thấy mép thẻ kế tiếp), khỏi chiếm cả màn hình */}
@@ -296,7 +298,17 @@ export function HeroBuilds({
               {error && <p className="basis-full text-sm text-danger">{error}</p>}
             </div>
           ) : (
-            active.summary && <p className="whitespace-pre-line text-text/80 [overflow-wrap:anywhere]">{active.summary}</p>
+            (active.summary || active.notes) && (
+              <div className="space-y-2">
+                {active.summary && <p className="whitespace-pre-line text-text/80 [overflow-wrap:anywhere]">{active.summary}</p>}
+                {/* Hướng dẫn nằm cuối trang (sau các khung đồ) → có lối tắt cho người mới */}
+                {active.notes && (
+                  <a href="#huong-dan" className="inline-flex items-center gap-1 text-sm font-semibold text-gold hover:underline">
+                    Đọc hướng dẫn chơi lối này ↓
+                  </a>
+                )}
+              </div>
+            )
           )}
 
           <div>
