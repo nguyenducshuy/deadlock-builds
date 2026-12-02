@@ -45,8 +45,68 @@ export function SkillPath({
     onChange(normalizeOrder(next));
   };
 
+  // Thứ tự max: kỹ năng nào lên cấp cuối (lượt thứ 4) trước
+  const maxOrder = steps.filter((x) => x.level === MAX_STEPS_PER_ABILITY - 1).map((x) => x.slot);
+  const icon = (slot: number, cls: string) => {
+    const a = abilities[slot];
+    return (
+      <span className={`relative grid shrink-0 place-items-center rounded-full ability-dot ${cls}`}>
+        {a?.image && <img src={img(a.image, 64)} alt="" className="h-[62%] w-[62%] object-contain" />}
+      </span>
+    );
+  };
+
+  // Điện thoại (chỉ xem): bảng 16 cột quá rộng → danh sách kỹ năng có tên + chuỗi lượt nâng xuống dòng
+  const compact = !onChange && (
+    <div className="space-y-3 sm:hidden">
+      <ul className="grid grid-cols-2 gap-2">
+        {[0, 1, 2, 3].map((slot) => {
+          const a = abilities[slot];
+          const row = (
+            <div className="flex items-center gap-2 rounded-lg bg-white/[0.04] p-1.5">
+              <span className="relative">
+                {icon(slot, "h-8 w-8")}
+                <span className="absolute -bottom-1 -right-1 rounded bg-black/80 px-1 text-[10px] font-bold text-white">{slot + 1}</span>
+              </span>
+              <span className="min-w-0 flex-1 text-[13px] leading-tight text-text/85 [overflow-wrap:anywhere]">{a?.name ?? `Kỹ năng ${slot + 1}`}</span>
+              {imbued?.[slot]?.map((it) => (
+                <span key={it.id} title={`Phù phép: ${it.name}`} className="grid h-5 w-5 shrink-0 place-items-center rounded bg-[#2c2550] ring-1 ring-[#8d7dd8]">
+                  {it.image && <img src={img(it.image, 64)} alt={it.name} className="h-3.5 w-3.5 object-contain" />}
+                </span>
+              ))}
+            </div>
+          );
+          return <li key={slot}>{a ? <Hover content={<AbilityTooltipCard ability={a} />}>{row}</Hover> : row}</li>;
+        })}
+      </ul>
+      {maxOrder.length > 0 && (
+        <p className="flex flex-wrap items-center gap-1.5 text-[13px] text-text/80">
+          <span className="font-semibold text-gold">Ưu tiên max:</span>
+          {maxOrder.map((slot, i) => (
+            <span key={slot} className="flex items-center gap-1.5">
+              {i > 0 && <span className="text-text/40">›</span>}
+              {icon(slot, "h-6 w-6")}
+              <span className="text-text/60">{slot + 1}</span>
+            </span>
+          ))}
+        </p>
+      )}
+      <ol className="grid grid-cols-8 gap-1.5">
+        {steps.map((st, col) => (
+          <li key={col} className="flex flex-col items-center gap-0.5">
+            {icon(st.slot, `h-8 w-8 ${st.level === MAX_STEPS_PER_ABILITY - 1 ? "ring-2 ring-[#4d84e8]" : st.level === 0 ? "ring-1 ring-[#8d7dd8]" : ""}`)}
+            <span className="text-[10px] leading-none text-text/45">{col + 1}</span>
+          </li>
+        ))}
+      </ol>
+      <p className="text-[11px] text-text/45">Số dưới icon là lượt nâng thứ mấy · viền tím: mở chiêu · viền xanh: chiêu đã max.</p>
+    </div>
+  );
+
   return (
-    <div className="overflow-x-auto pb-1">
+    <>
+    {compact}
+    <div className={`overflow-x-auto pb-1 ${compact ? "hidden sm:block" : ""}`}>
       <table className="border-separate border-spacing-1">
         <tbody>
           {[0, 1, 2, 3].map((slot) => {
@@ -130,5 +190,6 @@ export function SkillPath({
         </p>
       )}
     </div>
+    </>
   );
 }

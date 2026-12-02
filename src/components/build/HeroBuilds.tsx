@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState, useTransition } from "react";
+import { useEffect, useMemo, useRef, useState, useTransition } from "react";
 import { deleteBuild, saveBuild, setRecommended } from "@/app/admin/actions";
 import { createClient } from "@/lib/supabase/client";
 import type { Build, Item, ItemGroup } from "@/lib/types";
@@ -94,6 +94,9 @@ export function HeroBuilds({
   }, [isAdmin, heroId]);
 
   const active = builds.find((b) => b.id === activeId) ?? builds[0] ?? null;
+  // Hàng thẻ lối build cuộn ngang: nút mũi tên (máy tính) cuộn một nhịp ~ một thẻ
+  const strip = useRef<HTMLDivElement>(null);
+  const slide = (dir: number) => strip.current?.scrollBy({ left: dir * 280, behavior: "smooth" });
 
   // Trang bị phù phép theo từng kỹ năng (hiện cạnh tên kỹ năng ở bảng nâng kỹ năng)
   const imbued = useMemo(() => {
@@ -189,16 +192,26 @@ export function HeroBuilds({
       {(builds.length > 1 || isAdmin) && (
         <div>
           {builds.length > 1 && (
-            <p className="mb-2 flex items-center gap-2 text-xs font-bold uppercase tracking-[0.14em] text-gold">
+            <div className="mb-2 flex items-center gap-2 text-xs font-bold uppercase tracking-[0.14em] text-gold">
               <span className="rounded-full bg-gold px-2 py-0.5 text-[11px] tracking-normal text-[#17130b]">{builds.length}</span>
               <span>
-                lối build · <span className="sm:hidden">vuốt ngang · </span>bấm để chuyển
+                lối build · <span className="sm:hidden">vuốt ngang</span>
+                <span className="hidden sm:inline">cuộn ngang</span> · bấm để chuyển
               </span>
-            </p>
+              <span className="ml-auto hidden gap-1 sm:flex">
+                <button type="button" onClick={() => slide(-1)} aria-label="Lối trước" className="grid h-7 w-7 place-items-center rounded-full border border-white/15 text-base text-text/80 hover:border-gold/60 hover:text-white">
+                  ‹
+                </button>
+                <button type="button" onClick={() => slide(1)} aria-label="Lối sau" className="grid h-7 w-7 place-items-center rounded-full border border-white/15 text-base text-text/80 hover:border-gold/60 hover:text-white">
+                  ›
+                </button>
+              </span>
+            </div>
           )}
-          {/* Điện thoại: thẻ lối xếp một hàng cuộn ngang (thấy mép thẻ kế tiếp), khỏi chiếm cả màn hình */}
+          {/* Thẻ lối xếp một hàng cuộn ngang (thấy mép thẻ kế tiếp), khỏi chiếm cả màn hình */}
           <div
-            className="-mx-1 flex snap-x gap-2 overflow-x-auto overscroll-x-contain px-1 pb-1 sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0 sm:pb-0"
+            ref={strip}
+            className="-mx-1 flex snap-x gap-2 overflow-x-auto overscroll-x-contain px-1 pb-1.5"
             role="tablist"
             aria-label="Lối build"
           >
@@ -214,8 +227,11 @@ export function HeroBuilds({
                   type="button"
                   role="tab"
                   aria-selected={on}
-                  onClick={() => setActiveId(b.id)}
-                  className={`group flex w-[76vw] max-w-[300px] shrink-0 snap-start items-center gap-2.5 rounded-xl border-2 px-3.5 py-2.5 text-left transition sm:w-auto sm:min-w-[150px] sm:max-w-none ${
+                  onClick={(e) => {
+                    setActiveId(b.id);
+                    e.currentTarget.scrollIntoView({ behavior: "smooth", block: "nearest", inline: "nearest" });
+                  }}
+                  className={`group flex w-[76vw] max-w-[300px] shrink-0 snap-start items-center gap-2.5 rounded-xl border-2 px-3.5 py-2.5 text-left transition sm:w-[280px] ${
                     on
                       ? "border-gold bg-gold/15 shadow-[0_0_0_1px_rgba(0,0,0,0.4),0_6px_22px_-6px_rgba(214,170,84,0.55)]"
                       : "border-white/10 bg-white/[0.04] hover:border-gold/50 hover:bg-white/[0.07]"
