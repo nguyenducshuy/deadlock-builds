@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState, useTransition } from "react";
-import { deleteBuild, saveBuild } from "@/app/admin/actions";
+import { deleteBuild, saveBuild, setRecommended } from "@/app/admin/actions";
 import { createClient } from "@/lib/supabase/client";
 import type { Build, Item, ItemGroup } from "@/lib/types";
 import { useIsAdmin } from "@/lib/useIsAdmin";
@@ -161,6 +161,16 @@ export function HeroBuilds({
       setActiveId(res.id);
     });
 
+  // Chọn nhanh lối Khuyên dùng: lưu ngay chỉ phần ★ ở tên, không cần bấm Lưu từng build
+  const toggleRec = (b: Build) =>
+    run(async () => {
+      const on = !isRec(b);
+      const res = await setRecommended(heroId, b.id, on);
+      if (!res.ok) throw new Error(res.error);
+      const strip = (t: string) => t.replace(/^★\s*/, "");
+      setBuilds((list) => sortBuilds(list.map((x) => ({ ...x, title: on && x.id === b.id ? `★ ${strip(x.title)}` : strip(x.title) }))));
+    });
+
   const remove = (b: Build) => {
     if (!confirm(`Xoá vĩnh viễn build "${b.title}"? Không thể hoàn tác.`)) return;
     run(async () => {
@@ -256,6 +266,15 @@ export function HeroBuilds({
                 <input type="checkbox" checked={active.is_published} onChange={(e) => patch({ is_published: e.target.checked })} />
                 Công khai
               </label>
+              <button
+                type="button"
+                className={`btn ${isRec(active) ? "btn-primary" : ""}`}
+                disabled={pending}
+                title={isRec(active) ? "Bấm để bỏ Khuyên dùng" : "Đặt lối này làm Khuyên dùng (bỏ ★ ở lối khác)"}
+                onClick={() => toggleRec(active)}
+              >
+                {isRec(active) ? "★ Đang Khuyên dùng" : "☆ Đặt Khuyên dùng"}
+              </button>
               <button type="button" className="btn btn-primary" disabled={pending || !dirty.has(active.id)} onClick={() => save(active)}>
                 {pending ? "Đang lưu…" : dirty.has(active.id) ? "Lưu" : "Đã lưu"}
               </button>

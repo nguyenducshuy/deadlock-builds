@@ -213,6 +213,23 @@ export async function setPublished(id: string, published: boolean): Promise<Resu
   return { ok: true, id };
 }
 
+/** Đặt (hoặc bỏ) lối Khuyên dùng của một tướng: chỉ đổi dấu ★ ở đầu tên, mỗi tướng tối đa một lối */
+export async function setRecommended(heroId: number, id: string, on: boolean): Promise<Result> {
+  const supabase = await createClient();
+  const { data, error } = await supabase.from("builds").select("id, title").eq("hero_id", heroId);
+  if (error) return { ok: false, error: error.message };
+  const strip = (t: string) => t.replace(/^★\s*/, "");
+  for (const b of data ?? []) {
+    const want = on && b.id === id ? `★ ${strip(b.title)}` : strip(b.title);
+    if (want === b.title) continue;
+    const { error: e } = await supabase.from("builds").update({ title: want }).eq("id", b.id);
+    if (e) return { ok: false, error: e.message };
+  }
+  revalidateBuild(id, heroId);
+  revalidatePath("/admin");
+  return { ok: true, id };
+}
+
 export async function deleteBuild(id: string): Promise<Result> {
   const supabase = await createClient();
   const { data, error } = await supabase.from("builds").delete().eq("id", id).select("id, hero_id").maybeSingle();
