@@ -181,6 +181,74 @@ export async function importSuggestedBuilds(): Promise<
   return { ok: true, created: rows.length, replaced: stale.length, heroes: Object.keys(data).length - skipped.length, skipped };
 }
 
+/** JSON so sánh được: khoá sắp xếp (jsonb của Postgres không giữ thứ tự khoá) */
+const canon = (v: unknown): string =>
+  Array.isArray(v)
+    ? `[${v.map(canon).join(",")}]`
+    : v && typeof v === "object"
+      ? `{${Object.keys(v)
+          .sort()
+          .map((k) => `${JSON.stringify(k)}:${canon((v as Record<string, unknown>)[k])}`)
+          .join(",")}}`
+      : JSON.stringify(v ?? null);
+
+/**
+ * Cập nhật build đề xuất ĐÃ NHẬP (kể cả đã công khai) theo src/data/de-xuat-build.json:
+ * ghép theo tướng + tên lối (bỏ ★ và phần " · loại"), ghi đè mô tả, hướng dẫn, khung đồ và thứ tự nâng.
+ * Giữ nguyên tên, ★ Khuyên dùng và trạng thái công khai. Build admin tự làm không đụng.
+ */
+export async function syncSuggestedBuilds(
+  heroId?: number,
+): Promise<{ ok: true; updated: string[]; unchanged: number; unmatched: string[] } | { ok: false; error: string }> {
+  const supabase = await createClient();
+  const {
+    data: { user },
+  } = await supabase.auth.getUser();
+  if (!user) return { ok: false, error: "Phiên đăng nhập đã hết hạn, hãy đăng nhập lại." };
+
+  const data = (await import("@/data/de-xuat-build.json")).default as unknown as Record<
+    string,
+    { hero: string; builds: (Omit<BuildInput, "hero_id" | "is_published" | "notes"> & { notes?: string })[] }
+  >;
+  let query = supabase.from("builds").select("id, hero_id, title, summary, notes, item_groups, ability_order");
+  if (heroId) query = query.eq("hero_id", heroId);
+  const { data: rows, error } = await query;
+  if (error) return { ok: false, error: error.message };
+
+  const baseTitle = (t: unknown) => String(t).replace(/^★\s*/, "").split(" · ")[0].trim().toLowerCase();
+  const isSuggested = (r: { title?: unknown; notes?: unknown }) =>
+    SUGGESTED_TITLE.test(String(r.title)) || String(r.notes ?? "").includes("Số liệu 30 ngày");
+
+  const updated: string[] = [];
+  const heroIds = new Set<number>();
+  const unmatched: string[] = [];
+  let unchanged = 0;
+  for (const r of (rows ?? []).filter(isSuggested)) {
+    const src = data[String(r.hero_id)]?.builds.find((b) => baseTitle(b.title) === baseTitle(r.title));
+    if (!src) {
+      unmatched.push(String(r.title));
+      continue;
+    }
+    const s = sanitize({ notes: "", ...src, title: String(r.title), hero_id: Number(r.hero_id), is_published: false });
+    const patch = { summary: s.summary, notes: s.notes, item_groups: s.item_groups, ability_order: s.ability_order };
+    if (canon(patch) === canon({ summary: r.summary, notes: r.notes, item_groups: r.item_groups, ability_order: r.ability_order })) {
+      unchanged++;
+      continue;
+    }
+    const { error: e } = await supabase.from("builds").update(patch).eq("id", r.id);
+    if (e) return { ok: false, error: `${r.title}: ${e.message}` };
+    updated.push(String(r.title));
+    heroIds.add(Number(r.hero_id));
+  }
+  if (updated.length) {
+    revalidatePath("/");
+    revalidatePath("/heroes/[id]", "page");
+    for (const id of heroIds) revalidatePath(`/api/heroes/${id}`);
+    revalidatePath("/admin");
+  }
+  return { ok: true, updated, unchanged, unmatched };
+}
+
 /** Công khai mọi bản nháp đề xuất (ghi chú có dòng số liệu của bộ sinh build); build admin tự làm không đụng */
 export async function publishSuggestedDrafts(): Promise<{ ok: true; published: number } | { ok: false; error: string }> {
   const supabase = await createClient();

@@ -3,6 +3,7 @@ import Link from "next/link";
 import { DeleteBuildButton } from "@/components/admin/DeleteBuildButton";
 import { ImportSuggestedButton } from "@/components/admin/ImportSuggestedButton";
 import { PublishToggle } from "@/components/admin/PublishToggle";
+import { SyncSuggestedButton } from "@/components/admin/SyncSuggestedButton";
 import { getHeroes } from "@/lib/deadlock";
 import { heroPath } from "@/lib/slug";
 import { createClient } from "@/lib/supabase/server";
@@ -16,6 +17,10 @@ export default async function AdminPage() {
   ]);
   const builds = (data as Build[]) ?? [];
   const heroById = new Map(heroes.map((h) => [h.id, h]));
+  // Tướng đang có build (để chọn khi cập nhật build đề xuất)
+  const builtHeroes = [...new Set(builds.map((b) => b.hero_id))]
+    .map((id) => ({ id, name: heroById.get(id)?.name ?? `Hero #${id}` }))
+    .sort((a, b) => a.name.localeCompare(b.name));
 
   return (
     <div>
@@ -27,6 +32,13 @@ export default async function AdminPage() {
             + Tạo build (chọn tướng)
           </Link>
         </div>
+      </div>
+
+      <div className="mb-4 rounded-lg border border-line bg-panel p-3">
+        <p className="mb-2 text-sm text-muted">
+          Dữ liệu đề xuất vừa được sửa (hướng dẫn, khung đồ…)? Đẩy bản mới vào build đề xuất đã nhập, kể cả build đã công khai.
+        </p>
+        <SyncSuggestedButton heroes={builtHeroes} />
       </div>
 
       {error && <p className="mb-4 text-sm text-danger">Lỗi đọc database: {error.message}</p>}
