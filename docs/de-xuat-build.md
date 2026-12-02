@@ -7196,23 +7196,23 @@ Victor càng bị đánh càng nguy hiểm: ăn đòn để sạc pin Điện K�
 | Giữa trận: sát thương chiêu | Torment Pulse, Mystic Expansion, Mystic Vulnerability | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Spirit Lifesteal, Healing Booster | Đủ trâu để vào giao tranh. |
 | Giữa trận: cơ động | Sprint Boots, Enduring Speed | Chạy map, đuổi và thoát. |
-| Cuối trận | Infuser, Compress Cooldown, Escalating Exposure, Superior Cooldown, Greater Expansion, Transcendent Cooldown | Đủ tiền thì mua theo thứ tự. |
+| Cuối trận | Infuser, Compress Cooldown, Escalating Exposure, Superior Cooldown, Refresher, Greater Expansion, Transcendent Cooldown | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Spirit Burn, Healbane | Khi địch hồi máu nhiều. |
 | Kháng phép | Witchmail, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut, Plated Armor | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Debuff Reducer, Reactive Barrier | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Extra Charge, Warp Stone, Spirit Resilience, Ethereal Shift, Boundless Spirit, Refresher | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn của tác giả | Extra Charge, Warp Stone, Spirit Resilience, Ethereal Shift, Boundless Spirit | Món tác giả để sẵn, đổi theo trận. |
 
 ```
 Ý đồ: Lối AP chơi ở tầm gần. Điện Kích Phản Đòn được max trước, vì mọi sát thương Victor chịu đều nạp pin, kể cả tự gây bởi Hào Quang Đau Khổ hay Kích Điện. Đồ thì AP, hút máu phép và giảm hồi chiêu để cái vòng tự hành này quay mãi.
 
 Đi lane: Tác giả chốt Extra Spirit là món mua đầu ngon nhất, rồi Improved Spirit ngay sau. Nâng Điện Kích Phản Đòn hai điểm đầu để đổi máu, mở Kích Điện và Hào Quang Đau Khổ. Đừng đứng xa, Victor chỉ đau khi ở gần.
 
-Mốc sức mạnh: Torment Pulse và Spirit Lifesteal phút 10 là mốc sức mạnh đầu, cứ đi sát địch là chúng tự mất máu. Sprint Boots với Enduring Speed tầm phút 11 đến 13, vì tác giả nói phải nhanh mới giết được. Mystic Expansion phút 14 cho vùng đau rộng ra.
+Mốc sức mạnh: Torment Pulse và Spirit Lifesteal phút 10 là mốc sức mạnh đầu, cứ đi sát địch là chúng tự mất máu. Sprint Boots với Enduring Speed tầm phút 11 đến 13, vì tác giả nói phải nhanh mới giết được. Mystic Expansion phút 14 cho vùng đau rộng ra. Refresher tầm phút 28 là đồ IV thứ ba, ngay sau Infuser và Escalating Exposure: mỗi giao tranh Victor có thêm một lần hồi sinh.
 
 Giao tranh: Lao vào giữa, bật Hào Quang Đau Khổ, đứng càng lâu càng đau. Mục tiêu là tướng đang đứng gần nhất, nhất là kẻ máu giấy chạy chậm. Hết máu không sao, Xác Sống Trỗi Dậy sẽ cho bạn đứng dậy nổ thêm lần nữa. Đừng đuổi theo người đã chạy xa ngoài tầm hào quang.
 
-Combo & mẹo: Kích Điện tự cấu để nạp pin và tăng chỉ số, bật Hào Quang Đau Khổ, chờ pin đầy thì xả Điện Kích Phản Đòn. Healing Booster làm pin và Kích Điện hồi máu nhiều hơn theo lời tác giả. Mystic Expansion phù phép vào Hào Quang Đau Khổ, Compress Cooldown vào Xác Sống Trỗi Dậy. Mẹo vàng: bật Ethereal Shift thì hào quang vẫn chạy. Refresher dành cho trận cuối khi dư tiền. Đạn dồn quá thì Plated Armor, phép dồn quá thì Spirit Resilience.
+Combo & mẹo: Kích Điện tự cấu để nạp pin và tăng chỉ số, bật Hào Quang Đau Khổ, chờ pin đầy thì xả Điện Kích Phản Đòn. Healing Booster làm pin và Kích Điện hồi máu nhiều hơn theo lời tác giả. Mystic Expansion phù phép vào Hào Quang Đau Khổ, Compress Cooldown vào Xác Sống Trỗi Dậy. Mẹo vàng: bật Ethereal Shift thì hào quang vẫn chạy. Xác Sống Trỗi Dậy vừa dùng xong thì bấm Refresher để có lại ult và cả bộ chiêu, địch phải giết bạn thêm lần nữa. Đạn dồn quá thì Plated Armor, phép dồn quá thì Spirit Resilience.
 
 Nâng kỹ năng: max Điện Kích Phản Đòn, rồi Hào Quang Đau Khổ, rồi Kích Điện, rồi Xác Sống Trỗi Dậy.
 Không nên mua: Infuser, Escalating Exposure, Bullet Resilience, Magic Carpet (thắng thấp hơn món cùng giá).
@@ -7243,11 +7243,11 @@ Victor phép đứng giữa đám đông bật Hào Quang Đau Khổ, ăn đòn 
 
 Đi lane: Extra Spirit vì pin và hào quang đều ăn phép. Extra Regen bù máu vì hào quang và Kích Điện đều đốt cả mình, sau lên Healing Booster để hồi từ Kích Điện và hút máu nhiều hơn.
 
-Mốc sức mạnh: Spirit Lifesteal phút 10 là món sống còn, hào quang đốt cả trận nên máu cũng về cả trận. Extra Charge phút 11 cho thêm lượt Kích Điện, sát thương tự gây còn sạc pin. Mystic Expansion gắn vào Hào Quang Đau Khổ phút 12 cho vùng đốt rộng. Escalating Exposure và Greater Expansion phút 21 là mốc đi săn.
+Mốc sức mạnh: Spirit Lifesteal phút 10 là món sống còn, hào quang đốt cả trận nên máu cũng về cả trận. Extra Charge phút 11 cho thêm lượt Kích Điện, sát thương tự gây còn sạc pin. Mystic Expansion gắn vào Hào Quang Đau Khổ phút 12 cho vùng đốt rộng. Escalating Exposure và Greater Expansion phút 21 là mốc đi săn. Refresher phút 33 là đồ IV thứ tư, sau Transcendent Cooldown và Boundless Spirit.
 
 Giao tranh: Đi đầu, bật hào quang rồi đứng đè lên địch, hào quang chỉ ăn khi mình đứng trên chúng. Enduring Speed giúp bám người. Pin đầy thì bắn Điện Kích Phản Đòn vào đứa máu giấy. Bị dồn chết giữa đám đông là lời, vì Xác Sống Trỗi Dậy phát sóng rồi sống lại.
 
-Combo & mẹo: Kích Điện, bật Hào Quang Đau Khổ, lao vào cụm, đầy pin là bắn. Mystic Vulnerability giữ kháng phép địch thấp cho phát pin, sau lên Escalating Exposure. Gặp lane hút máu thì Healbane, hào quang đốt liên tục là cắt hồi liên tục. Refresher cuối trận làm mới cả bộ chiêu. Gặp đội súng thì Juggernaut hoặc Plated Armor.
+Combo & mẹo: Kích Điện, bật Hào Quang Đau Khổ, lao vào cụm, đầy pin là bắn. Mystic Vulnerability giữ kháng phép địch thấp cho phát pin, sau lên Escalating Exposure. Gặp lane hút máu thì Healbane, hào quang đốt liên tục là cắt hồi liên tục. Hồi sinh xong bấm Refresher để Xác Sống Trỗi Dậy sẵn sàng lại, giao tranh đó có thêm một mạng. Gặp đội súng thì Juggernaut hoặc Plated Armor.
 
 Nâng kỹ năng: max Điện Kích Phản Đòn, rồi Xác Sống Trỗi Dậy, rồi Kích Điện, rồi Hào Quang Đau Khổ.
 Hết ô thì bán theo thứ tự: Extra Spirit.
@@ -7280,11 +7280,11 @@ Victor phép kiểu tự hành xác: bật Hào Quang Đau Khổ đốt cả mì
 
 Đi lane: Extra Spirit cho chiêu đầu đau hơn, Extra Regen khi Kích Điện chưa đủ nuôi máu ở lane. Lane dài, nhất là đối mặt tank, thì Golden Goose Egg, nhưng tác giả dặn đừng giữ quá lâu. Mystic Regeneration vẫn ổn đầu game.
 
-Mốc sức mạnh: Torment Pulse phút 10 là món phải có sớm, vừa farm vừa cấu thêm khi đẩy lane bằng Hào Quang Đau Khổ. Healing Booster và Spirit Lifesteal phút 11 đến 12 là sống còn, vì cả chiêu 1 lẫn chiêu 3 đều hồi máu. Infuser phút 21 là món chìa khóa của lối.
+Mốc sức mạnh: Torment Pulse phút 10 là món phải có sớm, vừa farm vừa cấu thêm khi đẩy lane bằng Hào Quang Đau Khổ. Healing Booster và Spirit Lifesteal phút 11 đến 12 là sống còn, vì cả chiêu 1 lẫn chiêu 3 đều hồi máu. Infuser phút 21 là món chìa khóa của lối. Refresher phút 32 là đồ IV thứ ba, sau Infuser và Escalating Exposure.
 
 Giao tranh: Đi đầu, bật Hào Quang Đau Khổ rồi đi xuyên qua cụm địch. Enduring Speed và Fleetfoot để bám địch trong vùng hào quang. Chịu đòn càng nhiều pin Điện Kích Phản Đòn càng nhanh đầy. Bị dồn chết thì Xác Sống Trỗi Dậy phát sóng, đứng giữa đám đông mà chết là lời.
 
-Combo & mẹo: Kích Điện để có buff, bật Hào Quang Đau Khổ và đuổi theo, đầy pin thì bắn Điện Kích Phản Đòn, bật Infuser lúc giao tranh nóng nhất. Mystic Expansion gắn vào Hào Quang Đau Khổ cho vùng đốt rộng hơn. Refresher cuối trận làm mới cả bộ chiêu. Gặp Shiv hay Infernus thì Debuff Reducer, gặp đội súng thì Juggernaut hoặc Plated Armor.
+Combo & mẹo: Kích Điện để có buff, bật Hào Quang Đau Khổ và đuổi theo, đầy pin thì bắn Điện Kích Phản Đòn, bật Infuser lúc giao tranh nóng nhất. Mystic Expansion gắn vào Hào Quang Đau Khổ cho vùng đốt rộng hơn. Hồi sinh xong bấm Refresher để Xác Sống Trỗi Dậy và cả bộ chiêu sẵn sàng lại. Gặp Shiv hay Infernus thì Debuff Reducer, gặp đội súng thì Juggernaut hoặc Plated Armor.
 
 Nâng kỹ năng: max Điện Kích Phản Đòn, rồi Hào Quang Đau Khổ, rồi Kích Điện, rồi Xác Sống Trỗi Dậy.
 Hết ô thì bán theo thứ tự: Extra Regen.
@@ -7305,22 +7305,22 @@ Victor cứ lao vào giữa đám đông, tự đau để địch đau hơn, ch�
 | Giữa trận: hồi chiêu & tầm chiêu | Mystic Expansion, Compress Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
 | Giữa trận: trâu & hồi máu | Spirit Lifesteal, Healing Booster | Đủ trâu để vào giao tranh. |
 | Giữa trận: cơ động | Sprint Boots, Enduring Speed | Chạy map, đuổi và thoát. |
-| Cuối trận: đồ chủ lực | Greater Expansion, Escalating Exposure, Superior Cooldown, Transcendent Cooldown | Đủ tiền thì mua theo thứ tự. |
+| Cuối trận: đồ chủ lực | Greater Expansion, Escalating Exposure, Superior Cooldown, Refresher, Transcendent Cooldown | Đủ tiền thì mua theo thứ tự. |
 | Cuối trận: sống sót | Infuser, Warp Stone | Trận kéo dài thì lên để không bị bắt chết. |
 | Chống hồi máu | Spirit Burn, Healbane | Khi địch hồi máu nhiều. |
 | Kháng phép | Witchmail, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut, Plated Armor | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Debuff Reducer, Reactive Barrier | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Spirit Resilience, Rapid Recharge, Refresher, Boundless Spirit, Ethereal Shift | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn của tác giả | Spirit Resilience, Rapid Recharge, Boundless Spirit, Ethereal Shift | Món tác giả để sẵn, đổi theo trận. |
 
 ```
 Ý đồ: Victor sống bằng việc ăn đòn. Điện Kích Phản Đòn lấy điểm đầu vì chịu đòn là sạc pin, Xác Sống Trỗi Dậy được dồn điểm sớm để chết đi sống lại khoẻ hơn. Hào Quang Đau Khổ là nguồn sát thương liên tục quanh người, Kích Điện để tự cường hoá. Đồ dồn vào phép, hút máu phép và tầm chiêu.
 
 Đi lane: Extra Spirit, Improved Spirit lên rất sớm. Melee Lifesteal và Extra Charge đi cùng nhau, nếu lane phải đứng sau trụ cả buổi thì bỏ cả hai. Đánh cận chiến khi hồi chiêu sẵn để hồi máu.
 
-Mốc sức mạnh: Torment Pulse phút 12 là món gây sát thương top đầu mỗi trận, farm cũng nhanh. Mystic Expansion gắn vào Hào Quang Đau Khổ phút 14 cho vùng đau rộng hơn. Infuser phút 22 đúng nghĩa món của Victor, hút máu và phép cùng lúc. Escalating Exposure với Greater Expansion quanh phút 26 cho sát thương leo thang trong cả solo lẫn giao tranh.
+Mốc sức mạnh: Torment Pulse phút 12 là món gây sát thương top đầu mỗi trận, farm cũng nhanh. Mystic Expansion gắn vào Hào Quang Đau Khổ phút 14 cho vùng đau rộng hơn. Infuser phút 22 đúng nghĩa món của Victor, hút máu và phép cùng lúc. Escalating Exposure với Greater Expansion quanh phút 26 cho sát thương leo thang trong cả solo lẫn giao tranh. Refresher phút 31 là đồ IV thứ ba, trước Transcendent Cooldown.
 
-Giao tranh: Đứng ngay tuyến đầu, đi vào giữa đội địch để hào quang và Torment Pulse dính nhiều người. Không cần chọn mục tiêu, cứ đứng chỗ đông nhất. Bị hạ cũng không sao, Xác Sống Trỗi Dậy sẽ cho bạn thêm một hiệp.
+Giao tranh: Đứng ngay tuyến đầu, đi vào giữa đội địch để hào quang và Torment Pulse dính nhiều người. Không cần chọn mục tiêu, cứ đứng chỗ đông nhất. Bị hạ cũng không sao, Xác Sống Trỗi Dậy sẽ cho bạn thêm một hiệp, có Refresher thì bấm ngay sau khi hồi sinh để thêm hiệp nữa.
 
 Combo & mẹo: Kích Điện, bật Hào Quang Đau Khổ rồi lao vào, chịu đòn đủ thì bắn Điện Kích Phản Đòn. Cần sống sót thì mua Ethereal Shift trước Greater Expansion. Warp Stone đáng ưu tiên nếu súng đang mạnh. Gặp đội hồi máu thì một Healbane trước Infuser. Gặp carry súng thì Juggernaut, đồng đội có rồi thì Plated Armor. Đội toàn phép thì Witchmail.
 
