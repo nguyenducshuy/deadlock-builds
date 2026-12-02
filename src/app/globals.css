@@ -44,10 +44,10 @@ html {
   }
 }
 
-/* Điện thoại: nút đủ lớn để chạm */
+/* Điện thoại: nút đủ lớn để chạm (trừ nút icon đã đặt chiều cao cố định, vd giỏ hàng tròn, ✎, ×) */
 @media (pointer: coarse) {
   .btn,
-  button {
+  button:not([class^="h-"]):not([class*=" h-"]) {
     min-height: 40px;
   }
 }

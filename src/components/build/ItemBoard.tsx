@@ -189,7 +189,7 @@ function ItemTile({
   const ability = imbueSlot == null ? undefined : abilities[imbueSlot];
   const tile = (
     <div
-      className={`group/tile relative flex w-[76px] shrink-0 snap-start flex-col items-center gap-0.5 rounded-md ${
+      className={`group/tile relative flex w-[60px] shrink-0 snap-start sm:w-[76px] flex-col items-center gap-0.5 rounded-md ${
         dnd?.over ? "shadow-[-5px_0_0_-2px_var(--color-gold)]" : ""
       }`}
       onDragOver={
@@ -732,7 +732,7 @@ export function ItemBoard({
                 )}
                 <div
                   className={`flex flex-1 content-start gap-2 p-2.5 ${
-                    edit ? "flex-wrap overflow-auto" : "snap-x overflow-x-auto overscroll-x-contain md:flex-wrap md:overflow-visible"
+                    edit ? "flex-wrap overflow-auto" : "flex-wrap"
                   } ${
                     dropAt === `${g.id}:end` ? "bg-gold/10 outline-1 -outline-offset-4 outline-dashed outline-gold/60" : ""
                   }`}

@@ -191,10 +191,15 @@ export function HeroBuilds({
           {builds.length > 1 && (
             <p className="mb-2 flex items-center gap-2 text-xs font-bold uppercase tracking-[0.14em] text-gold">
               <span className="rounded-full bg-gold px-2 py-0.5 text-[11px] tracking-normal text-[#17130b]">{builds.length}</span>
-              lối build · bấm để chuyển
+              lối build · <span className="sm:hidden">vuốt ngang · </span>bấm để chuyển
             </p>
           )}
-          <div className="flex flex-wrap gap-2" role="tablist" aria-label="Lối build">
+          {/* Điện thoại: thẻ lối xếp một hàng cuộn ngang (thấy mép thẻ kế tiếp), khỏi chiếm cả màn hình */}
+          <div
+            className="-mx-1 flex snap-x gap-2 overflow-x-auto overscroll-x-contain px-1 pb-1 sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0 sm:pb-0"
+            role="tablist"
+            aria-label="Lối build"
+          >
             {builds.map((b, i) => {
               const on = b.id === active?.id;
               const t = splitTitle(b.title);
@@ -208,7 +213,7 @@ export function HeroBuilds({
                   role="tab"
                   aria-selected={on}
                   onClick={() => setActiveId(b.id)}
-                  className={`group flex min-w-[150px] items-center gap-2.5 rounded-xl border-2 px-3.5 py-2.5 text-left transition ${
+                  className={`group flex w-[76vw] max-w-[300px] shrink-0 snap-start items-center gap-2.5 rounded-xl border-2 px-3.5 py-2.5 text-left transition sm:w-auto sm:min-w-[150px] sm:max-w-none ${
                     on
                       ? "border-gold bg-gold/15 shadow-[0_0_0_1px_rgba(0,0,0,0.4),0_6px_22px_-6px_rgba(214,170,84,0.55)]"
                       : "border-white/10 bg-white/[0.04] hover:border-gold/50 hover:bg-white/[0.07]"
@@ -241,7 +246,7 @@ export function HeroBuilds({
                 type="button"
                 onClick={add}
                 disabled={pending}
-                className="rounded-xl border-2 border-dashed border-gold/40 px-4 py-2.5 text-sm font-bold text-gold hover:bg-gold/10"
+                className="shrink-0 rounded-xl border-2 border-dashed border-gold/40 px-4 py-2.5 text-sm font-bold text-gold hover:bg-gold/10"
               >
                 + Thêm build
               </button>
@@ -315,7 +320,28 @@ export function HeroBuilds({
             />
           </div>
 
-          {active.notes && <p className="whitespace-pre-wrap leading-relaxed text-text/80 [overflow-wrap:anywhere]">{active.notes}</p>}
+          {active.notes && (
+            <div id="huong-dan">
+              <h3 className="mb-2 font-display text-xl text-white">Hướng dẫn</h3>
+              <div className="space-y-3 rounded-lg border border-white/10 bg-white/[0.03] p-4 leading-relaxed text-text/80 [overflow-wrap:anywhere]">
+                {active.notes.split(/\n{2,}/).map((para, i) => {
+                  // "Tiêu đề: nội dung" → in đậm tiêu đề cho dễ dò
+                  const m = para.match(/^([^:\n]{2,30}):\s([\s\S]*)$/);
+                  return (
+                    <p key={i} className="whitespace-pre-wrap">
+                      {m ? (
+                        <>
+                          <strong className="text-gold">{m[1]}:</strong> {m[2]}
+                        </>
+                      ) : (
+                        para
+                      )}
+                    </p>
+                  );
+                })}
+              </div>
+            </div>
+          )}
         </div>
       )}
       {!active && isAdmin && <p className="text-sm text-muted">Chưa có build. Bấm “+ Thêm build” để tạo.</p>}
