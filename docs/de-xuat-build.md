@@ -4993,14 +4993,14 @@ Abrams thám tử đấm trước hỏi sau: húc người vào tường, hút m
 | Đi lane | Restorative Shot, Close Quarters, Melee Lifesteal, Spirit Strike | Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. |
 | Giữa trận: sát thương cận chiến | Melee Charge, Stalker, Bullet Resist Shredder, Lifestrike, Hunter's Aura, Spirit Snatch | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Extra Health, Healing Booster, Fortitude, Debuff Reducer | Đủ trâu để vào giao tranh. |
-| Giữa trận: cơ động | Sprint Boots, Enduring Speed | Chạy map, đuổi và thoát. |
+| Giữa trận: cơ động | Sprint Boots, Warp Stone, Enduring Speed, Phantom Strike | Chạy map, đuổi và thoát. |
 | Cuối trận: đồ chủ lực | Point Blank, Crushing Fists | Đủ tiền thì mua theo thứ tự. |
 | Cuối trận: sống sót | Spirit Resilience, Colossus, Juggernaut, Spellbreaker | Trận kéo dài thì lên để không bị bắt chết. |
 | Thay thế mạnh | Superior Duration | Thay thế tốt khi cuối trận. |
-| Kháng phép | Counterspell, Witchmail, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
-| Kháng đạn | Battle Vest, Plated Armor | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
-| Giải khống chế | Reactive Barrier, Dispel Magic, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Spirit Shielding, Warp Stone, Bullet Resilience, Phantom Strike, Scourge | Món tác giả để sẵn, đổi theo trận. |
+| Kháng phép | Spirit Shielding, Counterspell, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
+| Kháng đạn | Battle Vest, Bullet Resilience, Plated Armor | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
+| Giải khống chế | Reactive Barrier, Dispel Magic, Unstoppable, Counterspell | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
+| Tuỳ chọn của tác giả | Witchmail, Scourge | Món tác giả để sẵn, đổi theo trận. |
 
 ```
 Ý đồ: Bạn lao vào, đấm, hồi máu, lao tiếp. Gặp Là Tông để bắt người, Hút Sự Sống để hồi, Cú Đập Chấn Động để mở giao tranh, Kháng Cự Hơn Quỷ để lì. Mở Kháng Cự Hơn Quỷ, dồn Gặp Là Tông lên tối đa trước, Hút Sự Sống tiếp theo, Cú Đập Chấn Động sau đó, Kháng Cự Hơn Quỷ nâng cuối.
@@ -6303,21 +6303,23 @@ Thắng chung **56,3%** (hạng 2/44)
 
 ### Bảo Mẫu Quốc Dân · Hỗ trợ
 
-Paige bảo mẫu quốc dân: che khiên cho đồng đội, kéo người khỏi cửa tử bằng Rescue Beam và thả rồng hỗ trợ từ xa. Lối hỗ trợ đúng nghĩa, team sống thì bạn thắng.  
+Paige bảo mẫu quốc dân: che khiên cho đồng đội, kéo người khỏi cửa tử bằng Rescue Beam và khống chế bằng các trang bị kích hoạt. Lối hỗ trợ đúng nghĩa, team sống thì bạn thắng.  
 30,2% số trận · thắng 56,6%
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane | High-Velocity Rounds, Healing Rite, Grit, Extra Charge, Guardian Ward, Extra Spirit | Mua từ trái sang phải. |
-| Giữa trận: sức mạnh chiêu | Opening Rounds, Improved Spirit, Rescue Beam | Nguồn sát thương chính của lối. |
-| Giữa trận: hồi chiêu & tầm chiêu | Mystic Expansion, Arcane Surge, Compress Cooldown, Duration Extender, Superior Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
-| Giữa trận: cơ động | Sprint Boots, Trophy Collector, Extra Stamina | Chạy map, đuổi và thoát. |
+| Đi lane | High-Velocity Rounds, Opening Rounds, Healing Rite, Grit, Extra Charge, Guardian Ward | Mua từ trái sang phải. |
+| Giữa trận: sức mạnh chiêu | Extra Spirit, Improved Spirit, Arcane Surge | Nguồn sát thương chính của lối, có thể không lên nếu đi hướng buff |
+| Giữa trận: hồi chiêu & tầm chiêu | Mystic Expansion, Compress Cooldown, Duration Extender, Superior Cooldown | Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn. |
+| Giữa trận: cơ động | Sprint Boots, Trophy Collector, Extra Stamina | Chạy map, đuổi và thoát, lên nếu dư tiền. |
 | Cuối trận | Rapid Recharge, Greater Expansion, Superior Duration, Divine Barrier, Transcendent Cooldown, Boundless Spirit | Đủ tiền thì mua theo thứ tự. |
 | Chống hồi máu | Healbane, Spirit Burn | Khi địch hồi máu nhiều. |
 | Kháng phép | Spirit Shielding, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
-| Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
+| Kháng đạn | Weapon Shielding, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Slowing Hex, Knockdown, Spirit Resilience, Cursed Relic, Escalating Exposure, Refresher | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn của tác giả | Spirit Resilience, Escalating Exposure, Refresher | Món tác giả để sẵn, đổi theo trận. |
+| Khống chế kích hoạt | Slowing Hex, Knockdown, Cursed Relic | Đồ core của lối build này, lên để tăng CC lên địch |
+| Giữa trận: Buff | Rescue Beam, Healing Nova | Nâng lên từ Grit |
 
 ```
 Ý đồ: Bạn không đi giết người, bạn giữ cho cả team không chết. Hào Quang Nhân Vật Chính che khiên, đồ hồi máu và lá chắn để cứu đồng đội, rồng và bẫy phép để quấy rối. Mở Hào Quang Nhân Vật Chính hai cấp, dồn Sách Gọi Rồng lên tối đa trước, Giữ Chân Người Đọc tiếp, Binh Đoàn Trang Sách nâng dần tới cuối.
@@ -7192,7 +7194,7 @@ Victor càng bị đánh càng nguy hiểm: ăn đòn để sạc pin Điện K�
 
 | Khung | Trang bị | Ghi chú |
 |---|---|---|
-| Đi lane | Extra Spirit, Improved Spirit | Mua từ trái sang phải. |
+| Đi lane | Extra Regen, Extra Spirit, Improved Spirit | Mua từ trái sang phải. |
 | Giữa trận: sát thương chiêu | Torment Pulse, Mystic Expansion, Mystic Vulnerability | Nguồn sát thương chính của lối. |
 | Giữa trận: trâu & hồi máu | Spirit Lifesteal, Healing Booster | Đủ trâu để vào giao tranh. |
 | Giữa trận: cơ động | Sprint Boots, Enduring Speed | Chạy map, đuổi và thoát. |
