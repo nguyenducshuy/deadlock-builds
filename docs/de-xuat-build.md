@@ -8,7 +8,7 @@ Thắng chung **48,3%** (hạng 26/44)
 
 ### DOUBLE BOMB CARRY BEBOP · AP
 
-Max Cú Đấm Bộc Phá trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Bebop kiểu thợ dán bom: móc đối thủ về, dính hai quả Bom Dính liên tiếp nhờ Echo Shard, rồi đấm bay lên trời cho nổ cả đám. Lối AP gánh team, một pha móc trúng là đủ đổi cục diện.  
 35,7% số trận · thắng 47,3%
 
 | Khung | Trang bị | Ghi chú |
@@ -25,6 +25,16 @@ Max Cú Đấm Bộc Phá trước. Dồn sát thương bằng chiêu, lên đ�
 | Tuỳ chọn của tác giả | Healing Rite, Slowing Hex, Bullet Resilience, Mystic Reverb, Unstoppable | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Lên Cú Đấm Bộc Phá hai điểm đầu, rồi dồn Bom Dính. Bom trúng hoặc hạ gục tướng là được cộng thêm sức mạnh vĩnh viễn, nên càng dán càng to. Combo trứ danh của lối: Bom Dính, Echo Shard, thêm quả bom thứ hai. Đồ dồn AP, hồi chiêu và các món đánh tay kích bằng cú đấm.
+
+Đi lane: Mystic Burst làm cú nổ bom đầu tiên rất rát. Spirit Strike chèn một cú đấm cận chiến vào combo. Extra Spirit cho bom mạnh hơn, Extra Regen trụ lane khi bị ép. Sprint Boots lên Trophy Collector phút 8 để rời lane đi gank, mỗi lần hỗ trợ là thêm tốc chạy, tầm chiêu và hồn.
+
+Mốc sức mạnh: Improved Spirit phút 10 cho bom và ult đau thẳng. Enchanter's Emblem phút 13 rất mạnh khi còn khoẻ. Spirit Snatch phút 16 làm mỗi pha móc về đấm thêm là cướp chỉ số đối thủ. Echo Shard phút 25 mở ra combo hai bom, đây là lúc Bebop lên đồ là đi săn.
+
+Giao tranh: Đứng tầm trung, tìm góc móc đứa máu giấy hoặc carry đứng lạc. Móc về, dán bom rồi đấm hất lên. Móc Câu Gắp Địch và Cú Đấm Bộc Phá cũng dùng được lên đồng minh, kéo đồng đội bị bắt về là cứu một mạng. Tia Năng Lượng Tối Thượng dùng lúc địch dồn cụm và mình đứng an toàn.
+
+Combo & mẹo: Móc Câu Gắp Địch → Bom Dính → Echo Shard → Bom Dính lần hai → đấm cận chiến kích Spirit Snatch → Cú Đấm Bộc Phá. Compress Cooldown và Mystic Reverb đều đặt vào Bom Dính. Veil Walker cho tàng hình và hồi máu khi đi qua màn che. Đối thủ có Counterspell hay Dispel Magic thì đợi họ dùng rồi mới dán. Gặp làm chậm thì Juggernaut, bị khoá nhiều thì Unstoppable.
+
 Nâng kỹ năng: max Cú Đấm Bộc Phá, rồi Móc Câu Gắp Địch, rồi Bom Dính, rồi Tia Năng Lượng Tối Thượng.
 Hết ô thì bán theo thứ tự: Extra Regen.
 Không nên mua: Echo Shard, Metal Skin, Bullet Resilience, Boundless Spirit, Cursed Relic, Plated Armor, Unstoppable, Refresher, Arcane Surge (thắng thấp hơn món cùng giá).
@@ -34,7 +44,7 @@ Số liệu 30 ngày: 18,2% số trận của tướng dùng build này, thắng
 
 ### Gắp Gắp Gắp, Nổ Nổ Nổ · AP
 
-Max Móc Câu Gắp Địch trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Bebop đúng nghĩa gắp gắp nổ nổ: móc một đứa về, dán Bom Dính lên mặt nó rồi đấm bay vào đồng bọn. Lối phép đi gank khắp bản đồ, bom càng to càng vui.  
 32,8% số trận · thắng 50,6%
 
 | Khung | Trang bị | Ghi chú |
@@ -50,6 +60,16 @@ Max Móc Câu Gắp Địch trước. Dồn sát thương bằng chiêu, lên đ
 | Tuỳ chọn của tác giả | Extra Regen, Slowing Hex, Compress Cooldown, Veil Walker, Transcendent Cooldown, Escalating Exposure | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Bom Dính nâng max trước, mọi món phù phép quan trọng đều dồn vào nó. Móc Câu Gắp Địch là chiêu mở màn và nâng thứ hai sau ult. Bebop lối này không ngồi lane, mà chạy khắp nơi đi gank.
+
+Đi lane: Mystic Burst ngay từ đầu cho cú nổ bom đau hẳn. Sprint Boots rồi Trophy Collector để có tốc chạy và tầm chiêu mỗi lần hỗ trợ, không mất khi chết. Mua Trophy Collector rồi thì phải chịu khó đi đánh nhau. Extra Spirit cho bom to hơn.
+
+Mốc sức mạnh: Improved Spirit phút 10 và Enchanter's Emblem cho bom ra dày. Echo Shard phù phép vào Bom Dính phút 22 là ném bom đôi, địch phải mua đồ khắc chế. Mystic Reverb phút 31 cũng vào bom, nổ thêm dame và hút máu, ăn rất đậm lên tướng giấy.
+
+Giao tranh: Đứng ở rìa giao tranh hoặc rình trong bụi. Móc đứa máu giấy hoặc đứa đứng lẻ về phía team. Dán bom lên chính đồng đội đang lao vào cũng là một cách. Tia Năng Lượng Tối Thượng vận khi địch đang bận hoặc bị khống chế.
+
+Combo & mẹo: Móc Câu, Bom Dính, Cú Đấm Bộc Phá hất nó lên, đấm cận chiến kích Spirit Strike, rồi Tia Năng Lượng. Kéo về xong đấm là Spirit Snatch cướp kháng phép. Slowing Hex rất mạnh đầu game để địch không né được móc. Veil Walker để rình rồi móc bất ngờ. Đánh nhau kéo dài thì Spirit Burn thay Healbane.
+
 Nâng kỹ năng: max Móc Câu Gắp Địch, rồi Tia Năng Lượng Tối Thượng, rồi Bom Dính, rồi Cú Đấm Bộc Phá.
 Không nên mua: Echo Shard, Boundless Spirit, Cursed Relic, Plated Armor, Metal Skin, Headhunter, Refresher, Bullet Resilience (thắng thấp hơn món cùng giá).
 Build gốc: prez54 Bomba (247.358 trận).
@@ -93,7 +113,7 @@ Số liệu 30 ngày: 8,4% số trận của tướng dùng build này, thắng 
 
 ### AI cầm súng · Gun
 
-Max Cú Đấm Bộc Phá trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
+Bebop phiên bản xạ thủ: móc một đứa về, đấm hất lên, xả đạn trúng đầu cho đến khi nó thành phế liệu. Lối súng cho người thích bắt lẻ và tự tin vào tay bắn đầu.  
 15,0% số trận · thắng 49,5%
 
 | Khung | Trang bị | Ghi chú |
@@ -111,6 +131,16 @@ Max Cú Đấm Bộc Phá trước. Đứng tầm an toàn xả đạn liên t�
 | Tuỳ chọn của tác giả | Mystic Burst, Extra Health, Slowing Hex, Counterspell, Cursed Relic, Vampiric Burst | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Cú Đấm Bộc Phá được max trước để hất tung mục tiêu và gây sát thương lan khi nạn nhân tiếp đất. Bom Dính lên sớm để cấu, Móc Câu Gắp Địch là chiêu bắt người. Phần lớn sát thương sau đó đến từ súng và các món bắn đầu.
+
+Đi lane: Extra Regen để trụ khi lane khó, Headshot Booster cấu rẻ lúc móc đang hồi. Spirit Strike cho cú cận chiến chèn sau Cú Đấm Bộc Phá trừ kháng phép. Stalker phút 8 là món rất hợp: kéo người về sát mình là mở vết thương, trừ kháng và lộ vị trí.
+
+Mốc sức mạnh: Headhunter phút 11 là cú nhảy cho tay bắn đầu tốt. Veil Walker và Spirit Snatch quanh phút 15 đến 17 cho Bebop đi rình bắt lẻ cực khó chịu. Cuối game Weakening Headshot lên Crippling Headshot và Silencer biến mỗi phát móc thành án tử.
+
+Giao tranh: Đứng ở rìa giao tranh, chờ mục tiêu mỏng hoặc tướng phép đứng lộ. Móc về, đấm hất, xả đạn. Đừng móc tank vào giữa đội mình nếu đội chưa sẵn sàng. Tia Năng Lượng Tối Thượng dùng khi địch đứng thành hàng hoặc đang bị khống chế.
+
+Combo & mẹo: Bom Dính gắn lên mục tiêu, Móc Câu Gắp Địch kéo về, Cú Đấm Bộc Phá hất lên, chèn đòn cận chiến kích Spirit Snatch rồi bắn đầu. Hunter's Aura rất hợp vì kẻ bị móc thường đứng một mình. Mystic Reverb gắn vào Bom Dính cho bom nổ thêm sát thương. Gặp đội súng như Haze, Wraith thì Battle Vest lên Juggernaut, gặp khống chế thì Reactive Barrier lên Indomitable, gặp đội hồi máu thì Healbane hoặc Inhibitor.
+
 Nâng kỹ năng: max Cú Đấm Bộc Phá, rồi Móc Câu Gắp Địch, rồi Bom Dính, rồi Tia Năng Lượng Tối Thượng.
 Hết ô thì bán theo thứ tự: Extra Regen.
 Không nên mua: Headhunter, Cursed Relic, Restorative Shot, Disarming Hex, Knockdown, Plated Armor (thắng thấp hơn món cùng giá).
@@ -124,7 +154,7 @@ Thắng chung **49,0%** (hạng 21/44)
 
 ### Vừa Đấm Vừa Bắn Cho Vui · Melee
 
-Max Nện Gậy trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
+Billy đấm một phát nạp lại cả băng đạn: áp sát, đấm, nện gậy, xả súng tầm gần rồi xích cả đám lại cho đồng đội làm nốt. Bố láo nhưng rất bền.  
 27,5% số trận · thắng 48,5%
 
 | Khung | Trang bị | Ghi chú |
@@ -142,6 +172,16 @@ Max Nện Gậy trước. Áp sát đánh cận chiến, đấm lao vào rồi h
 | Tuỳ chọn của tác giả | Slowing Hex, Spirit Shielding, Berserker, Colossus, Scourge | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Quẩy Tung được nâng đầu tiên vì mỗi cú đấm hồi đạn và làm địch tơi tả, nên Billy cứ đấm xen bắn là không bao giờ hết đạn. Đồ chia đôi: nửa cận chiến để đấm đau và hồi máu, nửa súng tầm gần để xả sau mỗi cú đấm.
+
+Đi lane: Melee Lifesteal mở màn, Billy đấm suốt nên hồi máu đều. Close Quarters gần như miễn phí vì lúc nào cũng đứng sát mặt. Monster Rounds để đẩy lính, Grit cho lớp khiên rẻ. Húc Bay mở điểm sớm để lao vào đổi máu.
+
+Mốc sức mạnh: Stalker phút 9 là mốc đầu tiên, đánh gần gây vết thương và lộ vị trí địch, đi tìm mạng được rồi. Cultist Sacrifice tầm phút 9 đến 13 cho thêm hồn và buff mạnh. Lifestrike phút 15 và Spirit Snatch phút 20 là lúc Billy thành cục thịt không chết.
+
+Giao tranh: Billy là kẻ mở màn tầm gần. Chọn tướng máu giấy hoặc tướng cơ động, Húc Bay hất lên, tiếp đất là đấm. Xích Cả Đám dùng khi địch đứng gần nhau để không ai dùng được chiêu di chuyển. Máu dưới nửa mà chưa có ai chết thì lùi lại hồi, đừng tham.
+
+Combo & mẹo: Húc Bay, Nện Gậy khi vừa chạm đất, đấm mạnh kích Melee Charge, xả súng Point Blank, rồi Xích Cả Đám nếu còn ai trong tầm. Nện Gậy kích được Spirit Strike và Spirit Snatch theo vùng, trừ kháng phép cả cụm. Mystic Expansion phù phép vào Nện Gậy, sắp đánh lớn thì cân nhắc gắn vào Xích Cả Đám. Đối thủ nhiều choáng thì Reactive Barrier lên Indomitable hoặc Unstoppable. Đội toàn súng thì Plated Armor. Colossus bật khi lao vào là vừa to vừa trâu.
+
 Nâng kỹ năng: max Nện Gậy, rồi Quẩy Tung, rồi Húc Bay, rồi Xích Cả Đám.
 Không nên mua: Cultist Sacrifice, Crushing Fists, Spirit Shielding (thắng thấp hơn món cùng giá).
 Build gốc: Billy - Melee Gun Build [58% WR] [tracklock.gg] (215.833 trận).
@@ -150,7 +190,7 @@ Số liệu 30 ngày: 14,4% số trận của tướng dùng build này, thắng
 
 ### Billy Bíp Bíp Một Chấp Mười Một · AP
 
-Max Nện Gậy trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Billy bíp bíp lao vào đấm cả server: húc bay, nện gậy, xích cả đám về rồi đấm cho tới khi đối thủ tơi tả. Lối đánh sát người, vừa farm cho to vừa cướp phép bằng nắm đấm.  
 20,7% số trận · thắng 49,9%
 
 | Khung | Trang bị | Ghi chú |
@@ -168,6 +208,16 @@ Max Nện Gậy trước. Dồn sát thương bằng chiêu, lên đồ giảm h
 | Tuỳ chọn của tác giả | Extra Regen, Enchanter's Emblem, Colossus, Scourge | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Billy sống ở tầm cận chiến. Quẩy Tung được nâng sớm vì mỗi cú đấm hồi đạn và làm nạn nhân tơi tả. Húc Bay để áp sát, trúng là hồi chiêu giảm một nửa. Nện Gậy về sau thành nguồn sát thương lớn, còn Xích Cả Đám kéo cả cụm về cho bạn đấm.
+
+Đi lane: Close Quarters và Melee Lifesteal mua ngay, Billy suốt ngày đứng sát và đấm tay nên hai món này như cho không. Monster Rounds để đẩy lính, Grit làm khiên rẻ. Stalker quanh phút 8 là mốc đầu tiên: đánh gần là gây vết thương và lộ vị trí, từ đây bắt đầu đi tìm mạng.
+
+Mốc sức mạnh: Cultist Sacrifice phút 14 cho thêm cả đống linh hồn, máu và tầm chiêu. Spirit Snatch phút 18 là món cốt lõi, Nện Gậy kích theo vùng nên cướp kháng phép và sức mạnh phép của cả cụm. Crushing Fists cuối trận cho đấm hồi đạn, trừ kháng và đầy cộng dồn thì choáng.
+
+Giao tranh: Bạn là người mở pha. Bật Unstoppable hoặc Colossus trước khi lao, Húc Bay vào tướng máu giấy, Nện Gậy giữa cụm rồi Xích Cả Đám. Đừng lao khi đối thủ còn đủ choáng và câm lặng mà bạn chưa có đồ giải.
+
+Combo & mẹo: Melee Charge, Húc Bay, Nện Gậy, đấm mạnh, Xích Cả Đám, đấm tiếp. Melee Charge còn dùng như cú lướt hoặc để dụ đối thủ gạt hụt. Mystic Expansion gắn vào Nện Gậy cho trúng nhiều người, sắp có giao tranh lớn thì đổi sang Xích Cả Đám. Slowing Hex bắt buộc khi gặp tướng cơ động. Gặp đội phép thì Spirit Resilience sớm, gặp đội súng thì Plated Armor hoặc Bullet Resilience.
+
 Nâng kỹ năng: max Nện Gậy, rồi Húc Bay, rồi Quẩy Tung, rồi Xích Cả Đám.
 Hết ô thì bán theo thứ tự: Monster Rounds.
 Không nên mua: Cultist Sacrifice, Crushing Fists (thắng thấp hơn món cùng giá).
@@ -177,7 +227,7 @@ Số liệu 30 ngày: 10,8% số trận của tướng dùng build này, thắng
 
 ### Một Phát Bay Màu · Melee
 
-Max Húc Bay trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
+Billy cận chiến lao thẳng mặt: Húc Bay hất địch lên trời, đấm liên hoàn với Quẩy Tung để hồi đạn, rồi Xích Cả Đám trói cả lũ vào người. Lên đồ là đi đấm, đấm tới khi đối thủ bay màu.  
 20,0% số trận · thắng 49,3%
 
 | Khung | Trang bị | Ghi chú |
@@ -196,6 +246,16 @@ Max Húc Bay trước. Áp sát đánh cận chiến, đấm lao vào rồi hút
 | Tuỳ chọn của tác giả | Spirit Strike, Spirit Shielding, Frenzy, Colossus | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Max Quẩy Tung trước vì mỗi cú đấm vừa hồi đạn vừa làm nạn nhân tơi tả, Billy sống bằng tay không. Đồ đi theo hướng đánh gần, làm chậm để bám và hồi máu khi đấm.
+
+Đi lane: Close Quarters coi như sát thương miễn phí vì Billy lúc nào cũng đứng sát. Melee Lifesteal cho hồi máu từ cú đấm, Extra Regen khi lane khó. Stalker quanh phút 9 là mốc đầu ở lane. Monster Rounds đẩy lính rồi vào rừng.
+
+Mốc sức mạnh: Battle Vest phút 10 cho kháng đạn để sống mà vẫn đánh đau. Slowing Bullets phút 13, càng mua sớm càng dễ giết người. Lifestrike phút 15 là món cứu mạng, tác giả thắng không biết bao nhiêu pha chỉ còn chút máu nhờ nó. Point Blank và Melee Charge phút 16 cho Billy đủ sức đi đấm tank.
+
+Giao tranh: Vào sau tank của mình hoặc chọn đứa đứng lẻ. Húc Bay vào carry, đấm, rồi chờ địch dồn quanh để Xích Cả Đám. Spirit Resilience đừng vội, nhưng gặp đội phép thì đừng bỏ. Colossus bật lúc lao vào giữa để thêm trâu và làm chậm xung quanh.
+
+Combo & mẹo: Húc Bay trúng là hồi chiêu giảm, hất lên, Nện Gậy khi tiếp đất, đấm Melee Charge, rồi Xích Cả Đám khi có nhiều người. Mục tiêu cơ động thì Slowing Hex để cấm kỹ năng di chuyển. Hết ô thì bán Close Quarters trước rồi tới Monster Rounds. Gặp đội toàn súng thì Plated Armor, gặp nhiều choáng như ult Mo hay Doorman thì Unstoppable hoặc Reactive Barrier.
+
 Nâng kỹ năng: max Húc Bay, rồi Nện Gậy, rồi Xích Cả Đám, rồi Quẩy Tung.
 Hết ô thì bán theo thứ tự: Monster Rounds, Extra Regen, Stalker.
 Không nên mua: Extra Regen, Healing Rite, Rusted Barrel, Spirit Shielding, Crushing Fists, Cursed Relic, Silence Wave, Decay, Disarming Hex, Cultist Sacrifice, Toxic Bullets, Fleetfoot, Knockdown, Weapon Shielding (thắng thấp hơn món cùng giá).
@@ -205,7 +265,7 @@ Số liệu 30 ngày: 10,5% số trận của tướng dùng build này, thắng
 
 ### Đấm Như Lừa Đá · Melee
 
-Max Nện Gậy trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
+Billy đấm như lừa đá: lane thì hồi máu bằng nắm đấm, giữa trận hiến tế lính lấy tiền, cuối trận Nện Gậy cướp phép cả cụm rồi xích lại đấm tiếp.  
 18,9% số trận · thắng 51,0%
 
 | Khung | Trang bị | Ghi chú |
@@ -223,6 +283,16 @@ Max Nện Gậy trước. Áp sát đánh cận chiến, đấm lao vào rồi h
 | Tuỳ chọn của tác giả | Slowing Hex, Dispel Magic, Colossus | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Lối đấm thuần, lấy Quẩy Tung làm nền vì mỗi cú đấm vừa hồi đạn vừa làm địch tơi tả. Billy ở đây farm nhiều hơn bình thường nhờ Cultist Sacrifice, rồi lên một loạt đồ cận chiến để mỗi cú đấm vừa đau vừa hồi máu.
+
+Đi lane: Monster Rounds từ phút 2 để đẩy lính, Extra Regen và Melee Lifesteal để trụ lane bằng nắm đấm. Close Quarters gần như miễn phí với Billy. Stalker phút 8 là món chốt lane, đánh gần là gây vết thương và lộ vị trí địch. Tác giả dặn về sau bán Stalker khi cần ô.
+
+Mốc sức mạnh: Cultist Sacrifice phút 11 là cú bứt tiền, hiến tế lính để lấy thêm hồn và buff. Lifestrike phút 14 biến Billy thành cục máu biết đấm. Spirit Snatch phút 19 làm Nện Gậy cướp kháng phép và AP cả cụm. Melee Charge phút 24 cho cú đấm mạnh chốt hạ.
+
+Giao tranh: Lao vào sau khi địch xài chiêu khống chế, đừng mở màn khi họ còn đủ choáng. Ưu tiên tướng máu giấy và tướng cơ động, Slowing Hex giữ họ lại. Xích Cả Đám khi có từ hai người đứng gần. Máu xuống thấp thì đấm lính hồi máu hoặc lùi, đừng chết vì tham.
+
+Combo & mẹo: Húc Bay hất mục tiêu, tiếp đất Nện Gậy, đấm mạnh, đấm nhẹ để hồi đạn rồi bắn, Xích Cả Đám nếu còn người. Mystic Expansion phù phép vào Nện Gậy, giao tranh lớn thì cân nhắc đổi sang Xích Cả Đám. Rapid Recharge cho thêm cú nện, mà nện cuối game đau nên đây là món sát thương. Bị khống chế nhiều thì mua Dispel Magic trước cả Lifestrike. Đội toàn súng thì Plated Armor, gặp phép dồn thì Spirit Resilience sớm.
+
 Nâng kỹ năng: max Nện Gậy, rồi Quẩy Tung, rồi Húc Bay, rồi Xích Cả Đám.
 Hết ô thì bán theo thứ tự: Extra Regen, Close Quarters, Stalker, Battle Vest.
 Không nên mua: Extra Regen, Cultist Sacrifice, Crushing Fists, Metal Skin (thắng thấp hơn món cùng giá).
@@ -309,7 +379,7 @@ Calico lao vào bằng Nhảy Chém, đấm thêm vài phát cướp phép rồi
 
 Mốc sức mạnh: Cold Front phút 11 cho burst diện rộng và làm chậm. Spirit Snatch quanh phút 13 đến 14 là mốc lớn nhất: đấm sau Nhảy Chém để cướp kháng phép và AP. Hunter's Aura quanh phút 15 đến 21 nếu đồng đội chưa có. Arctic Blast cuối trận khóa cả vùng cho bom và ult.
 
-Giao tranh: Calico là sát thủ áp sát, nhắm vào hàng sau hoặc đứa vừa dùng hết chiêu. Vào bằng Nhảy Chém, đấm, khi bị dồn thì Về Về Với Bóng Tối để không thể bị chọn, rồi quay lại đánh tiếp hoặc rút. Đừng mở giao tranh khi ult đang hồi.
+Giao tranh: Calico là sát thủ áp sát, nhắm vào hàng sau hoặc đứa vừa dùng hết chiêu. Vào bằng Nhảy Chém, đấm, khi bị dồn thì Về Với Bóng Tối để không thể bị chọn, rồi quay lại đánh tiếp hoặc rút. Đừng mở giao tranh khi ult đang hồi.
 
 Combo & mẹo: Cold Front làm chậm, Nhảy Chém vào giữa, đấm kích Spirit Snatch, ném Bom U Ám xuống chân rồi bật Về Với Bóng Tối để nổ thêm lần nữa khi trở lại. Compress Cooldown tác giả muốn dùng cho Về Với Bóng Tối. Melee Charge và Crushing Fists chỉ hợp khi đã quen dụ đối thủ gạt hụt rồi mới đấm. Gặp Lash, Rem thì Counterspell, gặp Paradox, Lady Geist thì Debuff Reducer.
 
@@ -388,7 +458,7 @@ Số liệu 30 ngày: 7,3% số trận của tướng dùng build này, thắng 
 
 ### Maldox Calico SPIRIT · AP
 
-Max Về Với Bóng Tối trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Calico phép dồn hết vào Về Với Bóng Tối: chém vào, thả bom, hóa bóng đen nổ hai lần rồi biến mất. Lối sát thủ chiêu, một vòng combo là một đứa lên bảng.  
 11,9% số trận · thắng 48,8%
 
 | Khung | Trang bị | Ghi chú |
@@ -405,6 +475,16 @@ Max Về Với Bóng Tối trước. Dồn sát thương bằng chiêu, lên đ�
 | Tuỳ chọn của tác giả | Spirit Sap, Compress Cooldown, Focus Lens, Scourge, Escalating Exposure, Crushing Fists, Transcendent Cooldown | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Bản AP này lấy ult làm trung tâm. Về Với Bóng Tối vừa gây sát thương hai lần vừa làm bạn không thể bị chọn, nên đồ đi theo hướng AP, trừ kháng phép và giảm hồi chiêu. Nâng: Nhảy Chém và Bom U Ám mỗi chiêu một điểm, ba điểm cho chiêu 3, dồn Về Với Bóng Tối tới max, rồi Bom U Ám, cuối cùng Nhảy Chém.
+
+Đi lane: Melee Lifesteal để đấm lính hồi máu, lane khó thì có thể đổi sang món hồi máu khác. Stalker phút 5 cho sát thương, tốc chạy và lộ vị trí xuyên tường. Spirit Strike riêng nó khá yếu, chỉ mạnh khi cộng thêm các món trừ kháng phép. Cold Front phút 9 cùng Sprint Boots để bắt đầu đi gank.
+
+Mốc sức mạnh: Spirit Snatch quanh phút 13 là mốc chính, đấm sau Nhảy Chém để cướp AP. Arctic Blast phút 21 khóa cả vùng cho bom rơi trúng. Mystic Vulnerability và Improved Spirit quanh phút 22 làm bom và ult đau hẳn.
+
+Giao tranh: Bạn là sát thủ, chờ bên sườn tới khi địch dùng chiêu khống chế. Mục tiêu là tướng máu giấy hàng sau. Vào, dồn combo, rồi dùng Về Với Bóng Tối để né đợt phản đòn. Enduring Speed giúp đuổi theo, nhất là khi gặp đội làm chậm như Kelvin.
+
+Combo & mẹo: Nhảy Chém vào, Cold Front ngay sau để làm chậm, thả Bom U Ám xuống chân địch, đấm kích Spirit Snatch rồi bật Về Với Bóng Tối để nổ hai đợt. Compress Cooldown phù phép vào Về Với Bóng Tối cho ult ra dày hơn. Gặp đội ít máu có thể đi Spirit Sap lên Focus Lens để câm lặng rồi dồn. Bị Slowing Hex, câm lặng thì Dispel Magic, gặp Lash, Talon thì Spellbreaker.
+
 Nâng kỹ năng: max Về Với Bóng Tối, rồi Bom U Ám, rồi Kỹ năng 3, rồi Nhảy Chém.
 Không nên mua: Spirit Snatch, Arctic Blast, Boundless Spirit, Cursed Relic, Magic Carpet (thắng thấp hơn món cùng giá).
 Build gốc: Maldox Calico SPIRIT (40.489 trận).
@@ -417,7 +497,7 @@ Thắng chung **53,0%** (hạng 10/44)
 
 ### Bom nè né đi · AP
 
-Max Ba Lô Phản Lực trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Deadman Danny bom nè né đi: rải mưa tên lửa đánh dấu, bay ba lô phản lực rồi đáp thẳng xuống đầu địch, phun nhiên liệu và tóm người đem lên trời. Lối phép nổ to, ra vào bằng đường hàng không.  
 35,3% số trận · thắng 57,1%
 
 | Khung | Trang bị | Ghi chú |
@@ -433,6 +513,16 @@ Max Ba Lô Phản Lực trước. Dồn sát thương bằng chiêu, lên đồ 
 | Tuỳ chọn của tác giả | Extra Regen, Intensifying Magazine, Express Shot, Mystic Reverb, Diviner's Kevlar | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Danny bản phép sống nhờ cú bay lên và cú đáp xuống. Mưa Tên Lửa đánh dấu mục tiêu, Ba Lô Phản Lực đưa bạn vào trận, Xả Nhiên Liệu phụt ngược ra, Chốt Kèo tóm một đứa bay lên rồi đâm xuống. Mở Mưa Tên Lửa hai cấp, dồn Ba Lô Phản Lực lên tối đa trước, Mưa Tên Lửa và Chốt Kèo tiếp, Xả Nhiên Liệu nâng cuối.
+
+Đi lane: High-Velocity Rounds gần như bắt buộc vì đạn Danny bay chậm, phát bắn tích lực cần trúng dấu. Grit bật trước khi lao xuống để không tự ăn sát thương. Opening Rounds và Long Range ghép với nhau rất sướng ở lane: cấu từ xa đứa còn nhiều máu.
+
+Mốc sức mạnh: Extra Spirit, Improved Spirit, Mystic Burst rồi Tankbuster quanh phút mười bảy: đủ mốc phép đầu, cú đáp và cú phụt nổ rất đau. Superior Cooldown phút hai mươi lăm là mốc lớn, tên lửa và ba lô quay vòng nhanh. Boundless Spirit cuối trận.
+
+Giao tranh: Rải tên lửa đánh dấu trước, chờ đối thủ dồn cụm rồi bay lên đáp xuống. Danny bay nhiều nên hay bị choáng giữa trời, Reactive Barrier và Indomitable là bạn thân. Tóm đứa máu giấy hoặc carry bằng Chốt Kèo, xong rút bằng cú phụt ngược của Xả Nhiên Liệu. Đừng đáp vào giữa đám đứng chờ bạn với một đống khống chế.
+
+Combo & mẹo: Mưa Tên Lửa đánh dấu, Ba Lô Phản Lực bay lên, đáp xuống nổ, Xả Nhiên Liệu phụt, bắn phát tích lực vào dấu, rồi Chốt Kèo. Mystic Expansion và Compress Cooldown phù phép vào Mưa Tên Lửa để đánh dấu rộng và liên tục. Mystic Reverb phù phép vào Ba Lô Phản Lực: cú đáp nổ thêm lần nữa, làm chậm và hồi máu. Diviner's Kevlar cho khiên lúc tiếp đất sau ult.
+
 Nâng kỹ năng: max Ba Lô Phản Lực, rồi Mưa Tên Lửa, rồi Chốt Kèo, rồi Xả Nhiên Liệu.
 Hết ô thì bán theo thứ tự: Opening Rounds, Sharpshooter.
 Không nên mua: Monster Rounds, Boundless Spirit, Metal Skin (thắng thấp hơn món cùng giá).
@@ -492,7 +582,7 @@ Số liệu 30 ngày: 11,9% số trận của tướng dùng build này, thắng
 
 ### Cầm Hộ Cốc Bia Phát · Gun/AP
 
-Max Ba Lô Phản Lực trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
+Deadman Danny lai súng phép: rải Mưa Tên Lửa, bay Ba Lô Phản Lực rồi lao xuống, phun Xả Nhiên Liệu cho bật ngược, và Chốt Kèo tóm một đứa bay lên trời rồi cắm đầu xuống đất. Ồn ào, nổ to, cầm hộ cốc bia rồi xem pháo hoa.  
 16,9% số trận · thắng 55,9%
 
 | Khung | Trang bị | Ghi chú |
@@ -508,6 +598,16 @@ Max Ba Lô Phản Lực trước. Vừa bắn vừa dùng chiêu, đồ chia đ�
 | Tuỳ chọn của tác giả | Extra Regen, Stamina Mastery, Transcendent Cooldown, Spiritual Overflow, Mystic Reverb | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Max Mưa Tên Lửa trước để cấu máu và dọn lính, Ba Lô Phản Lực nâng thứ hai cho bay nhiều và lao xuống mạnh. Lối lai: chiêu ăn sức mạnh phép rất tốt, còn súng tầm xa và phát bắn đôi lo phần kết thúc.
+
+Đi lane: High-Velocity Rounds vì đạn Danny bay chậm. Opening Rounds đánh đau lên đứa còn nhiều máu. Extra Spirit và Improved Spirit cho tên lửa và cú lao đau hơn. Mystic Expansion gắn vào Ba Lô Phản Lực cho cú lao xuống phủ rộng. Lane khó thì Extra Regen.
+
+Mốc sức mạnh: Mystic Burst phút 12 rồi Tankbuster và Express Shot phút 16 là cú bật lớn đầu tiên: Xả Nhiên Liệu bào kháng đạn, rồi Express Shot bắn đôi. Sharpshooter phút 18 cho bắn xa rát. Greater Expansion phút 21 khi cần diện rộng hơn đánh đơn.
+
+Giao tranh: Đứng xa rải tên lửa vào cụm địch. Khi địch dồn lại, bay lên bằng Ba Lô Phản Lực rồi lao vào giữa. Bật Grit trước khi lao để khỏi tự ăn sát thương. Danny bay nhiều nên hay bị choáng giữa trời, có Reactive Barrier hay Indomitable thì yên tâm hơn. Chốt Kèo dành cho carry hoặc đứa máu giấy.
+
+Combo & mẹo: Mưa Tên Lửa, Xả Nhiên Liệu để bào kháng và bật ngược, Express Shot, rồi Chốt Kèo kết liễu. Compress Cooldown gắn vào chiêu hay dùng để rải tên lửa đều hơn. Mystic Reverb gắn vào Ba Lô Phản Lực cho cú lao nổ thêm lần nữa. Toxic Bullets được Xả Nhiên Liệu kích chảy máu ngay. Gặp Haze hay Seven thì Indomitable hoặc Spellbreaker.
+
 Nâng kỹ năng: max Ba Lô Phản Lực, rồi Mưa Tên Lửa, rồi Chốt Kèo, rồi Xả Nhiên Liệu.
 Không nên mua: Boundless Spirit, Bullet Resilience, Plated Armor, Weapon Shielding (thắng thấp hơn món cùng giá).
 Build gốc: SN|P3R : Hold My Beer ( Deadman Danny Hybrid ) (83.291 trận).
@@ -520,7 +620,7 @@ Thắng chung **46,0%** (hạng 36/44)
 
 ### Cửa Đâu Cũng Mở · AP
 
-Max Cửa Đa Không Gian trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Doorman ông lễ tân mở cửa khắp bản đồ: đặt cửa để gank, cướp mục tiêu và chạy thoát, ném chuông cấu máu rồi đẩy xe hành lý dập địch vào tường. Lối phép tinh quái, ăn nhờ cửa và tầm chiêu.  
 28,5% số trận · thắng 45,7%
 
 | Khung | Trang bị | Ghi chú |
@@ -536,6 +636,16 @@ Max Cửa Đa Không Gian trước. Dồn sát thương bằng chiêu, lên đ�
 | Tuỳ chọn của tác giả | Golden Goose Egg, Spirit Shielding, Compress Cooldown, Superior Cooldown, Boundless Spirit, Transcendent Cooldown | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Cửa Đa Không Gian là trái tim của lối. Max cửa trước để có cửa thường xuyên, đặt xa hơn nhờ Mystic Expansion. Có cửa thì gank lane khác, chạy về thủ, hay thoát khỏi pha đuổi đều dễ. Sát thương đến từ Chuông Gọi và Xe Đẩy Hành Lý, nên đồ dồn vào sức mạnh phép, thêm lượt và tầm.
+
+Đi lane: Chuông Gọi lên hai cấp đầu. Extra Charge cho thêm một lượt chuông, Mystic Burst làm cú chuông kế tiếp nổ đau. Ném chuông dọa người để giành linh hồn từ lính. Sprint Boots để xoay lane, Trophy Collector nếu bạn tự tin đi gank nhiều, thua lane nặng thì đừng mua.
+
+Mốc sức mạnh: Slowing Hex quanh phút 11 là món mở khóa ult. Vortex Web phút 19 bắt cả cụm đứng yên cho Xe Đẩy Hành Lý dập tường. Greater Expansion và Rapid Recharge quanh phút 23 đến 26 là mốc phép chính, chuông spam liên tục và cửa đặt cực xa.
+
+Giao tranh: Doorman hơi giấy, đừng đứng đầu. Đặt cửa sẵn sau lưng làm đường lui. Ném chuông vào cụm để giảm độ chính xác của chúng, chờ có người đứng sát tường thì đẩy xe. Bắt Cóc Khách dành cho carry địch hoặc kẻ đang lao vào đội bạn.
+
+Combo & mẹo: Slowing Hex rồi Bắt Cóc Khách, khách chạy chậm không kịp tới thang máy là ăn phí trả phòng trễ. Vortex Web, Xe Đẩy Hành Lý vào tường, chuông theo sau. Compress Cooldown nên gắn vào cửa vì cửa là chiêu thiếu hồi chiêu nhất. Cheat Death kích là chạy qua cửa ngay, đừng tham. Gặp đội hồi máu thì Healbane rồi Spirit Burn, bị khóa nhiều thì Reactive Barrier lên Indomitable.
+
 Nâng kỹ năng: max Cửa Đa Không Gian, rồi Xe Đẩy Hành Lý, rồi Chuông Gọi, rồi Bắt Cóc Khách.
 Không nên mua: Weapon Shielding, Vortex Web, Dispel Magic, Return Fire, Plated Armor, Metal Skin, Decay, Suppressor, Silence Wave, Disarming Hex, Sharpshooter, Golden Goose Egg (thắng thấp hơn món cùng giá).
 Build gốc: Joechuck's DOOR MAXING: Worst patch Ever Edition (100.724 trận).
@@ -567,7 +677,7 @@ Số liệu 30 ngày: 11,3% số trận của tướng dùng build này, thắng
 
 ### Mời Vào Rồi Mời Ra · AP
 
-Max Chuông Gọi trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+The Doorman spam Chuông Gọi khắp nơi, đẩy xe hành lý dập tường rồi tiễn khách sang khách sạn bằng Bắt Cóc Khách. Lối phép lễ tân tận tình: mời vào thì dễ, mời ra thì đau.  
 18,3% số trận · thắng 47,2%
 
 | Khung | Trang bị | Ghi chú |
@@ -585,6 +695,16 @@ Max Chuông Gọi trước. Dồn sát thương bằng chiêu, lên đồ giảm
 | Tuỳ chọn của tác giả | Enduring Speed, Slowing Hex, Knockdown, Spirit Resilience, Vortex Web, Mystic Reverb, Cheat Death, Cursed Relic | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Lối này lấy Chuông Gọi làm nguồn sát thương chính, ném liên tục để cấu và làm địch bắn trượt. Xe Đẩy Hành Lý lo phần dập tường, Cửa Đa Không Gian lo đi gank và thoát thân. Nâng: Chuông Gọi max sớm nhất, xen Xe Đẩy Hành Lý, Cửa Đa Không Gian và hai điểm Bắt Cóc Khách, rồi chia đều phần còn lại.
+
+Đi lane: High-Velocity Rounds phút 2 vì đạn Doorman bay chậm, last hit và bắn nổ chuông từ xa dễ hơn. Muốn đi Opening Rounds thì mua nó ngay đầu tiên. Extra Charge thêm lượt chuông, Mystic Burst cho chuông nổ đau hơn. Mystic Expansion phù phép vào Chuông Gọi phút 7.
+
+Mốc sức mạnh: Rapid Recharge phút 13 là lúc chuông gần như không bao giờ cạn. Trophy Collector quanh phút 13 nếu bạn đi cửa khắp bản đồ ăn mạng. Tankbuster phút 20 và Greater Expansion phút 22 biến mỗi pha dập tường thành cú đấm xuyên kháng.
+
+Giao tranh: Doorman khá giấy, nên đứng hàng giữa và ném chuông từ xa. Mục tiêu là carry địch hoặc đứa vừa lao vào: Bắt Cóc Khách gửi nó đi, cả đội đánh bốn chọi bốn. Luôn chừa sẵn cửa làm đường lui, đừng chạy xa khỏi cửa của mình.
+
+Combo & mẹo: Ném Chuông Gọi cho địch bắn trượt, đẩy Xe Đẩy Hành Lý dập tường, ném thêm chuông. Tác giả mách: dùng Slowing Hex ngay trước Bắt Cóc Khách để khách không kịp chạy tới thang máy, ăn trả phòng trễ, có thể lên sớm Vortex Web. Ballistic Enchantment và Mystic Reverb cũng phù phép vào Chuông Gọi. Compress Cooldown nên dành cho Cửa Đa Không Gian vì cửa thiếu hồi chiêu nhất. Gặp tướng nhiều choáng thì Reactive Barrier lên Indomitable.
+
 Nâng kỹ năng: max Chuông Gọi, rồi Bắt Cóc Khách, rồi Cửa Đa Không Gian, rồi Xe Đẩy Hành Lý.
 Không nên mua: Vortex Web, Plated Armor, Disarming Hex, Decay, Silence Wave, Bullet Resilience (thắng thấp hơn món cùng giá).
 Build gốc: SN|P3R : Doorman’s Welcome v2 (64.656 trận).
@@ -593,7 +713,7 @@ Số liệu 30 ngày: 9,8% số trận của tướng dùng build này, thắng 
 
 ### vô lượng không xứ · Gun/AP
 
-Max Chuông Gọi trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
+Doorman hóa Gojo: ném Chuông Gọi như mưa, mở cửa xuyên không gian đi gank khắp map. Chuông nổ liên hoàn là chiêu tím Hollow Purple phiên bản khách sạn.  
 16,2% số trận · thắng 47,8%
 
 | Khung | Trang bị | Ghi chú |
@@ -611,6 +731,16 @@ Max Chuông Gọi trước. Vừa bắn vừa dùng chiêu, đồ chia đều s�
 | Tuỳ chọn của tác giả | Extra Health, Opening Rounds, Guardian Ward, Improved Spirit, Fortitude, Knockdown, Vortex Web | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Tác giả lấy cảm hứng từ Gojo, nên ngôi sao là Chuông Gọi. Thêm lượt, nạp nhanh, phù phép lên chuông, để lúc nào cũng có chuông mà ném. Cửa Đa Không Gian là đường đi gank, cướp mục tiêu và thoát thân, nên nâng sớm ngay sau chuông.
+
+Đi lane: Monster Rounds phút 2 để ăn bãi quái sớm. Grit được tác giả khen là món hay nhất bộ, đỡ một pha cấu dồn. Mystic Expansion phù phép vào Cửa Đa Không Gian cho cửa đặt xa. Extra Spirit ngon trừ khi lane gặp Graves hay Rem. Mystic Burst làm chuông nổ to hơn.
+
+Mốc sức mạnh: Trophy Collector và Extra Charge phút 9, mua Trophy trước Rift đầu tiên, nhưng lane thảm thì bỏ. Rapid Recharge phút 15 là món tác giả gào lên bắt buộc, chuông bắt đầu spam. Compress Cooldown phù phép vào Chuông Gọi và Greater Expansion quanh phút 17 đến 19 hoàn tất bộ Hollow Purple.
+
+Giao tranh: Doorman giấy, đừng đứng đầu. Ném chuông từ tầm xa, giữ một cửa sau lưng làm lối thoát. Xe Đẩy Hành Lý đẩy địch vào tường hoặc dùng lên đồng đội để cứu họ. Bắt Cóc Khách nhắm carry địch đang gây đau nhất để tách họ khỏi trận. Bắt xong thường bị lao vào trả thù, chuẩn bị cửa mà chạy.
+
+Combo & mẹo: Ném hai ba Chuông Gọi chồng nhau, Xe Đẩy Hành Lý đẩy mục tiêu dính tường, rồi chuông tiếp. Mystic Reverb phù phép vào Chuông Gọi để mỗi cú chuông nổ thêm, làm chậm và hút máu. Vortex Web gom cả cụm rồi đẩy xe vào dập tường. Gặp đội choáng nhiều thì Reactive Barrier lên Indomitable. Cheat Death kích thì đừng tham, chạy qua cửa ngay.
+
 Nâng kỹ năng: max Chuông Gọi, rồi Cửa Đa Không Gian, rồi Bắt Cóc Khách, rồi Xe Đẩy Hành Lý.
 Hết ô thì bán theo thứ tự: Monster Rounds, Compress Cooldown.
 Không nên mua: Vortex Web, Weapon Shielding, Restorative Locket, Sharpshooter, Golden Goose Egg (thắng thấp hơn món cùng giá).
@@ -620,7 +750,7 @@ Số liệu 30 ngày: 8,7% số trận của tướng dùng build này, thắng 
 
 ### Cửa Đóng Then Cài · AP
 
-Max Chuông Gọi trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Ông gác cửa ném chuông liên tục, đẩy xe hành lý dập khách vào tường rồi mời luôn kẻ phiền nhất về khách sạn. Lối phép spam chuông, cấu máu dai và chơi cửa thần thánh.  
 15,9% số trận · thắng 46,8%
 
 | Khung | Trang bị | Ghi chú |
@@ -637,6 +767,16 @@ Max Chuông Gọi trước. Dồn sát thương bằng chiêu, lên đồ giảm
 | Tuỳ chọn của tác giả | Extra Regen, Restorative Shot, Enchanter's Emblem, Knockdown, Spirit Resilience, Cheat Death, Mystic Reverb | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Chuông Gọi được max trước, cả cú va chạm lẫn vụ nổ đều ăn sức mạnh phép. Xe Đẩy Hành Lý lấy điểm sớm để đẩy và gây sát thương, Cửa Đa Không Gian để đồng đội và đạn đi tắt, Bắt Cóc Khách để tách kẻ nguy hiểm khỏi giao tranh. Đồ dồn vào phép, lượt chuông và giảm hồi chiêu.
+
+Đi lane: High-Velocity Rounds rất cần vì đạn của Doorman bay chậm, giúp last hit và bắn nổ chuông từ xa. Extra Charge thêm một lượt chuông để cấu. Mystic Burst làm cú chuông đầu đau hơn, Opening Rounds thêm sát thương súng lên địch còn nhiều máu.
+
+Mốc sức mạnh: Mystic Expansion gắn vào Chuông Gọi phút 11 cho vùng nổ rộng. Tankbuster phút 15 là món cốt lõi, mua càng sớm càng tốt. Rapid Recharge phút 18 cho chuông nạp nhanh, spam không ngớt. Greater Expansion phút 23 có thể mua sớm hơn nếu đủ tiền.
+
+Giao tranh: Doorman khá giấy, đứng sau và cấu bằng chuông. Đặt cửa để đồng đội vào hoặc rút nhanh. Bắt Cóc Khách nhắm carry đang ăn hoặc kẻ vừa lao vào đội mình. Fortitude giúp đi rừng và đi gank mà không cần về nhà.
+
+Combo & mẹo: Chuông Gọi, Xe Đẩy Hành Lý dập mục tiêu vào tường, bắn viên Mystic Shot, ném tiếp chuông. Vortex Web giữ cả cụm đứng yên rồi đẩy xe vào là dập cả đám. Compress Cooldown gắn vào Cửa Đa Không Gian, Mystic Reverb gắn vào Chuông Gọi cho nổ thêm một lần. Spirit Burn thay Healbane khi cần cắt hồi cuối trận. Gặp nhiều hiệu ứng bất lợi thì Divine Barrier, gặp phép dồn thì Spirit Resilience, sợ bị dồn chết thì Cheat Death rồi chạy qua cửa.
+
 Nâng kỹ năng: max Chuông Gọi, rồi Xe Đẩy Hành Lý, rồi Bắt Cóc Khách, rồi Cửa Đa Không Gian.
 Không nên mua: Dispel Magic, Silence Wave, Bullet Resilience, Vortex Web (thắng thấp hơn món cùng giá).
 Build gốc: The Doorman - NO VACANCY - deadlocked.gg (56.031 trận).
@@ -718,7 +858,7 @@ Số liệu 30 ngày: 12,7% số trận của tướng dùng build này, thắng
 
 ### Thầy Giáo Dynamo Bụng Bự · Gun
 
-Max Xung Động Năng trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
+Dynamo bụng bự cầm súng: bắn trúng đầu để hồi lượt Xung Động Năng, dậm đất liên tục rồi hút cả team địch vào hố đen. Lai súng với phép, ăn đầu là có chiêu miễn phí.  
 21,1% số trận · thắng 53,7%
 
 | Khung | Trang bị | Ghi chú |
@@ -735,6 +875,16 @@ Max Xung Động Năng trước. Đứng tầm an toàn xả đạn liên tục,
 | Tuỳ chọn của tác giả | Extra Regen, Healing Rite, Arcane Surge, Healbane, Mystic Reverb | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Bản này dùng súng để nuôi chiêu. Bắn trúng đầu với Headhunter và Recharging Rush là có thêm lượt Xung Động Năng, dậm liên tục cấu máu cả lane. Hố Đen Trong Tay vẫn là chiêu quyết định giao tranh. Xung Động Năng max trước, sau đó Hố Đen Trong Tay, Hào Quang Hồi Phục, Hoá Lượng Tử để cuối.
+
+Đi lane: Headshot Booster là cú cấu đầu trận. Extra Charge thêm lượt dậm, nhưng phải chờ Xung Động Năng lên cấp cao mới đau thật. Mystic Expansion phù phép vào Xung Động Năng cho luồng xung dài và rộng hơn. Mystic Burst thêm cú nổ, Sprint Boots để xoay đi gank, sau đó Trophy Collector càng sớm càng tốt.
+
+Mốc sức mạnh: Headhunter với Recharging Rush quanh phút mười ba, mười bốn là mốc của lối: trúng đầu là gần như được lượt dậm miễn phí. Rapid Recharge phút mười sáu thêm lượt và nạp nhanh, món cốt lõi. Tankbuster sau đó gần như bắt buộc. Cuối trận Refresher để ult hai lần.
+
+Giao tranh: Đứng tầm vừa, bắn đầu và dậm cho địch tụt máu. Chờ địch dồn cụm rồi Hoá Lượng Tử vào bung hố. Gặp đội nhiều khống chế thì Unstoppable bật trước khi ult. Gặp đội phép mà ít khống chế thì Enchanter's Emblem, nặng phép hơn nữa thì bán nó lấy Spirit Resilience.
+
+Combo & mẹo: Bắn đầu kích Headhunter, Xung Động Năng, bắn tiếp hồi lượt, dậm tiếp. Lúc giao tranh: Hoá Lượng Tử, Hố Đen Trong Tay, Refresher, ult lần nữa. Compress Cooldown và Duration Extender phù phép vào Hố Đen Trong Tay để hố ra nhanh và giữ lâu. Mystic Reverb phù phép vào Xung Động Năng để mỗi cú dậm nổ thêm và làm chậm. Superior Duration là để có cái hố đen thật dàiiii.
+
 Nâng kỹ năng: max Xung Động Năng, rồi Hào Quang Hồi Phục, rồi Hố Đen Trong Tay, rồi Hoá Lượng Tử.
 Không nên mua: Transcendent Cooldown, Slowing Hex, Silence Wave, Knockdown, Disarming Hex, Cursed Relic, Suppressor (thắng thấp hơn món cùng giá).
 Build gốc: BIG BELLY DYNAMO DADDY STEPS ON HIS STUDENTS (104.273 trận).
@@ -743,7 +893,7 @@ Số liệu 30 ngày: 11,7% số trận của tướng dùng build này, thắng
 
 ### To Nhất, Bự Nhất · Gun/AP
 
-Max Hào Quang Hồi Phục trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
+Dynamo kiểu ông thầy vũ trụ: Hoá Lượng Tử chen vào giữa đội địch, mở Hố Đen Trong Tay hút cả đám lại, đồng đội chỉ việc xả. Lối tập trung làm cái hố to nhất, lâu nhất, ra nhiều nhất, xong còn đứng hồi máu cho cả đội.  
 14,5% số trận · thắng 52,1%
 
 | Khung | Trang bị | Ghi chú |
@@ -759,6 +909,16 @@ Max Hào Quang Hồi Phục trước. Vừa bắn vừa dùng chiêu, đồ chia
 | Tuỳ chọn của tác giả | Headshot Booster, High-Velocity Rounds, Rebuttal, Knockdown, Healing Tempo | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Lên Xung Động Năng hai điểm đầu để cấu lane, rồi đẩy Hào Quang Hồi Phục. Cả ba món phù phép giữa trận đều dồn vào Hố Đen Trong Tay: Compress Cooldown cho hố ra nhanh, Mystic Expansion cho hố to, Duration Extender cho đối thủ kẹt lâu. Nghe là biết đúng tên lối: to nhất, bự nhất.
+
+Đi lane: Extra Stamina rồi lên Arcane Surge, lướt nhảy xong mới hồi máu hay mở hố là chiêu mạnh hơn hẳn. Sprint Boots và Trophy Collector phút 7 để xoay đi gank mọi giao tranh mà không mất thu nhập, mỗi lần hỗ trợ là thêm tầm chiêu và tốc chạy.
+
+Mốc sức mạnh: Ba món phù phép vào hố ở phút 10 đến 12 là lúc mỗi giao tranh đều có một cái hố đáng sợ. Warp Stone phút 19 cho Dynamo vào hố bất ngờ không ai kịp phản ứng. Refresher phút 25 cho hai lần hố liên tiếp, đủ tiền mà chưa có giao tranh thì để dành mua món này.
+
+Giao tranh: Đứng hơi sau tuyến đầu, chờ đội địch dồn cụm. Hoá Lượng Tử hoặc Warp Stone lao vào giữa, mở Hố Đen Trong Tay. Đối thủ có nhiều cách cắt ult thì bật Unstoppable trước. Ra khỏi hố thì đứng giữa đồng đội bật Hào Quang Hồi Phục, vẫn lướt và đánh cận chiến được mà không bị ngắt.
+
+Combo & mẹo: Lướt nhảy → Hoá Lượng Tử vào giữa → Hố Đen Trong Tay → Refresher → hố thêm phát nữa. Greater Expansion lên sớm để hố phủ cả hố boss giữa, đứng giữa mà ult là giành được cả ba tinh thể. Gặp tướng đốt kiểu đứng trong lửa thì Witchmail làm ult hồi rất nhanh. Bị choáng trước khi kịp mở giao tranh thì Debuff Reducer hoặc Reactive Barrier.
+
 Nâng kỹ năng: max Hào Quang Hồi Phục, rồi Hố Đen Trong Tay, rồi Xung Động Năng, rồi Hoá Lượng Tử.
 Hết ô thì bán theo thứ tự: Extra Regen.
 Không nên mua: Close Quarters, Point Blank, Transcendent Cooldown (thắng thấp hơn món cùng giá).
@@ -808,7 +968,7 @@ Thắng chung **48,1%** (hạng 28/44)
 
 ### MikaelS Greentalon · AP
 
-Max Cú Săn Người trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Grey Talon kiểu thợ săn phép: đứng thật xa tụ Phát Bắn Tích Tụ xuyên cả hàng, rồi thả Cú Săn Người bay qua nửa bản đồ làm choáng con mồi. Lối AP bắn tỉa, ai đứng lộ là bị cú mổ.  
 29,4% số trận · thắng 50,1%
 
 | Khung | Trang bị | Ghi chú |
@@ -825,6 +985,16 @@ Max Cú Săn Người trước. Dồn sát thương bằng chiêu, lên đồ gi
 | Tuỳ chọn của tác giả | Restorative Shot, Healbane, Surge of Power, Spirit Resilience, Spiritual Overflow | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Lên Phát Bắn Tích Tụ hai điểm đầu để cấu lane, rồi dồn liền ba điểm vào Cú Săn Người khi mở được chiêu cuối. Phát tên to xuyên qua kẻ địch, cú mèo nổ và choáng. Đồ dồn AP, các món kích theo phát dame lớn như Mystic Burst và Tankbuster, kèm hồi chiêu.
+
+Đi lane: Mystic Burst mua ngay, đi với Phát Bắn Tích Tụ là chuẩn bài. Extra Charge thêm một phát tên để cấu, Extra Regen trụ lane. Opening Rounds với High-Velocity Rounds giúp đạn xen giữa các phát tên trúng và đau hơn. Extra Spirit làm cả tên lẫn cú mạnh lên.
+
+Mốc sức mạnh: Improved Spirit và Enchanter's Emblem phút 10 đến 11 là lúc tên bắt đầu cắn đau. Tankbuster phút 17 làm mỗi phát tên có thêm nhát xuyên kháng phép. Rapid Recharge và Compress Cooldown quanh phút 21 đến 22 cho tên bắn liên tục và cú thả dày hơn, cố có trước trận Rift đầu tiên.
+
+Giao tranh: Talon luôn đứng xa, sau đồng đội, Long Range và Sharpshooter thưởng cho chuyện đó. Bắn tên xuyên cả hàng địch, đặt Bẫy Trói Chân ở đường lao vào của sát thủ. Cú Săn Người thả vào đứa đang hồi máu ở xa hoặc cụm đông để choáng nhiều đứa. Bị áp sát thì lướt và dùng Mưa Tên bay lên cao.
+
+Combo & mẹo: Bẫy Trói Chân → Phát Bắn Tích Tụ vào mục tiêu bị trói → Cú Săn Người chốt hạ. Giữ phát tên chờ đúng lúc rồi mới thả. Mystic Reverb đặt vào Phát Bắn Tích Tụ để tên nổ thêm lần nữa quanh mục tiêu. Surge of Power cũng vào Phát Bắn Tích Tụ. Recharging Rush hồi thêm lượt tên khi đủ dame súng. Bị dí nhiều thì Stamina Mastery sớm, gặp hất ngã hay chiêu khoá thì Counterspell hoặc Indomitable.
+
 Nâng kỹ năng: max Cú Săn Người, rồi Phát Bắn Tích Tụ, rồi Bẫy Trói Chân, rồi Mưa Tên.
 Hết ô thì bán theo thứ tự: Extra Regen, Enchanter's Emblem.
 Không nên mua: Boundless Spirit, Weapon Shielding, Metal Skin, Plated Armor (thắng thấp hơn món cùng giá).
@@ -858,7 +1028,7 @@ Số liệu 30 ngày: 14,7% số trận của tướng dùng build này, thắng
 
 ### Chim? Máy Bay? Không, Bom Nguyên Tử! · AP
 
-Max Phát Bắn Tích Tụ trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Grey Talon thả bom nguyên tử: bay lượn trên trời bằng Mưa Tên, bắn những phát tên tích tụ to như tên lửa. Lối phép nhanh gọn, cấu từ xa và bắn tỉa từ trên cao.  
 15,6% số trận · thắng 48,2%
 
 | Khung | Trang bị | Ghi chú |
@@ -875,6 +1045,16 @@ Max Phát Bắn Tích Tụ trước. Dồn sát thương bằng chiêu, lên đ�
 | Tuỳ chọn của tác giả | Trophy Collector, Sharpshooter, Spirit Resilience, Spiritual Overflow | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Phát Bắn Tích Tụ nâng trước, rồi xen Mưa Tên sớm hơn lối thường để có chỗ lượn và tầm bắn từ trên cao. Mọi đồ phép phục vụ phát tên to: nhiều lượt hơn, nổ thêm, xuyên kháng.
+
+Đi lane: Extra Charge cho thêm một lượt tên trong lúc chưa mở cú. Mystic Burst cho dame sớm rất ngon, Extra Spirit và Improved Spirit làm mọi thứ đau hơn. Đứng xa, tích tên, bắn rồi lùi.
+
+Mốc sức mạnh: Compress Cooldown phù phép vào Phát Bắn Tích Tụ phút 10 là mốc đầu. Enchanter's Emblem phút 12 cho AP, kháng phép và giảm hồi chiêu. Tankbuster phút 17 cho tên xuyên kháng phép. Mystic Reverb phút 31 cho tên nổ thêm lần nữa.
+
+Giao tranh: Đứng hàng sau, lên trời bằng Mưa Tên khi giao tranh đã mở để bắn xuống. Bẫy Trói Chân đặt ở lối chạy. Cú Săn Người thả vào đứa đang chạy hoặc đang vận chiêu. Bị áp sát thì lướt bằng Extra Stamina hoặc Stamina Mastery.
+
+Combo & mẹo: Bẫy trói, tên tích đầy bắn xuyên hàng, Mưa Tên lên trời bắn tiếp, cú kết liễu. Tác giả nói phù phép Compress Cooldown vào tên hay cú cũng được, tuỳ tay. Trophy Collector không bắt buộc nhưng vui. Gặp tướng cận chiến dí lane thì đổi đồ trâu, gặp Lash, Rem thì Counterspell, gặp Shiv, Infernus, Mirage thì Dispel Magic.
+
 Nâng kỹ năng: max Phát Bắn Tích Tụ, rồi Cú Săn Người, rồi Bẫy Trói Chân, rồi Mưa Tên.
 Không nên mua: Boundless Spirit, Bullet Resilience, Metal Skin, Plated Armor (thắng thấp hơn món cùng giá).
 Build gốc: It's a bird It's a plane no wait IT'S A NUKE!!! (67.381 trận).
@@ -883,7 +1063,7 @@ Số liệu 30 ngày: 8,9% số trận của tướng dùng build này, thắng 
 
 ### Pháp sư bắn cung · AP
 
-Max Cú Săn Người trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Grey Talon hệ phép: đứng xa giương cung tích Phát Bắn Tích Tụ, thả Cú Săn Người như tên lửa tầm nhiệt. Mỗi phát tên to là một lần địch phải kiểm tra lại thanh máu.  
 14,8% số trận · thắng 48,3%
 
 | Khung | Trang bị | Ghi chú |
@@ -900,6 +1080,16 @@ Max Cú Săn Người trước. Dồn sát thương bằng chiêu, lên đồ gi
 | Tuỳ chọn của tác giả | Extra Regen, Rapid Rounds, Swift Striker, Healbane, Transcendent Cooldown | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Phát Bắn Tích Tụ nâng trước, rồi max Cú Săn Người sớm vì đây là chiêu cuối gây dame lớn và bắt lẻ. Đồ AP và hồi chiêu để tên to bắn liên tục, cú bay thường xuyên.
+
+Đi lane: Mystic Burst đi với tên tích đầy là cặp bài trùng, Extra Charge cho thêm một lượt tên để cấu. Extra Spirit làm tên và cú đau hơn. Đứng xa, bắn tên rồi lùi, đừng để bị áp sát vì Talon chưa có gì để chạy.
+
+Mốc sức mạnh: Compress Cooldown phù phép vào Cú Săn Người quanh phút 11 là mốc đầu tiên. Rapid Recharge phút 17 cho tên nạp nhanh, cố có trước trận rift đầu. Spirit Burn và Mystic Reverb cuối trận là bộ đôi cốt lõi.
+
+Giao tranh: Đứng hàng sau, bắn tên vào đứa trâu hoặc đứa đang bị kẹt. Đặt Bẫy Trói Chân ở lối chạy hoặc lối lao vào. Bị áp sát thì Mưa Tên bay lên lượn và bắn xuống, nhờ Extra Stamina, Stamina Mastery để lướt né. Thả cú vào đứa máu thấp đang chạy.
+
+Combo & mẹo: Bẫy trói, tên tích đầy, Mystic Shot cho viên đạn kế tiếp, rồi cú dọn dẹp. Mystic Reverb phù phép vào Phát Bắn Tích Tụ để tên nổ thêm lần nữa. Recharging Rush thưởng cho việc bắn súng xen giữa các phát tên. Gặp Lash, Rem thì Counterspell, gặp đội súng thì Battle Vest, gặp Shiv, Infernus, Mirage thì Dispel Magic.
+
 Nâng kỹ năng: max Cú Săn Người, rồi Phát Bắn Tích Tụ, rồi Bẫy Trói Chân, rồi Mưa Tên.
 Không nên mua: Boundless Spirit (thắng thấp hơn món cùng giá).
 Build gốc: Grey Talon - Spirit Build [50% WR] [tracklock.gg] (63.598 trận).
@@ -949,7 +1139,7 @@ Thắng chung **48,7%** (hạng 22/44)
 
 ### Luentii Gun Holliday ( NEW PATCH ) · Gun
 
-Max Thùng Thuốc Súng trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
+Holliday cao bồi bắn đầu: ném thùng thuốc súng hất địch lên trời, bắn trúng đầu bằng Tay Súng Cừ Khôi, rồi quăng thòng lọng kéo về. Đứng xa cấu máu, thấy thấp máu là lao vào kết liễu.  
 48,1% số trận · thắng 49,5%
 
 | Khung | Trang bị | Ghi chú |
@@ -965,6 +1155,16 @@ Max Thùng Thuốc Súng trước. Đứng tầm an toàn xả đạn liên tụ
 | Tuỳ chọn của tác giả | Quicksilver Reload, Surge of Power, Vampiric Burst, Mercurial Magnum, Spellslinger | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Holliday bản súng sống nhờ phát bắn đầu. Tay Súng Cừ Khôi cho mỗi phát trúng đầu thêm sát thương và làm chậm, Thùng Thuốc Súng hất địch lên để dễ ngắm, Bệ Bật Nhảy để đổi vị trí. Mở Tay Súng Cừ Khôi hai cấp, dồn Thùng Thuốc Súng lên tối đa trước, Tay Súng Cừ Khôi tiếp, Bệ Bật Nhảy sau đó, Thòng Lọng Phép nâng cuối.
+
+Đi lane: Headshot Booster đi với Tay Súng Cừ Khôi cấp một là cú cấu mạnh nhất đầu trận. Extra Charge thêm thùng để đổi máu, nhảy lên rồi đánh cận chiến vào thùng cho nó nổ ngay khi chạm. Long Range đứng xa là thêm sát thương: cấu cho đối thủ tụt máu rồi mới lao vào. Battle Vest là đồ kháng đầu trận ưng nhất.
+
+Mốc sức mạnh: Headhunter phút mười một là lúc trúng đầu thành đau thật, Tay Súng Cừ Khôi cấp hai với món này rất bá. Đừng bỏ mốc phép từ Bullet Resist Shredder và Rapid Recharge, vì Tay Súng Cừ Khôi ăn theo sức mạnh phép. Sharpshooter phút mười tám là mốc súng tầm xa, Glass Cannon cuối trận khi đang lăn cầu tuyết.
+
+Giao tranh: Đứng ở cánh hoặc phía sau, giữ khoảng cách cho Long Range và Sharpshooter. Lại gần là chết, nên có Stamina Mastery và Extra Stamina để nhảy lướt thoát. Ưu tiên bắn đầu đứa máu giấy, tank để cuối. Thấy đứa nào thấp máu thì Thòng Lọng Phép kéo về.
+
+Combo & mẹo: Ném Thùng Thuốc Súng, nổ hất đối thủ lên trời, bắn đầu khi nó đang bay. Đạp Bệ Bật Nhảy để kéo dài Thòng Lọng Phép. Surge of Power và Mercurial Magnum phù phép vào Thùng Thuốc Súng: ném thùng là có sức mạnh phép, tốc chạy và nạp lại đạn. Gặp tướng trâu hồi máu thì lên Crippling Headshot sớm. Bị dồn chết nhanh thì Vampiric Burst ngay sau Glass Cannon.
+
 Nâng kỹ năng: max Thùng Thuốc Súng, rồi Tay Súng Cừ Khôi, rồi Bệ Bật Nhảy, rồi Thòng Lọng Phép.
 Build gốc: Luentii Gun Holliday ( NEW PATCH ) (230.212 trận).
 Số liệu 30 ngày: 25,7% số trận của tướng dùng build này, thắng 49,5%.
@@ -997,7 +1197,7 @@ Số liệu 30 ngày: 9,7% số trận của tướng dùng build này, thắng 
 
 ### Holliday - Spirit Build · AP
 
-Max Thùng Thuốc Súng trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Holliday kiểu thợ mìn miền Tây: ném Thùng Thuốc Súng liên tục, bật Bệ Bật Nhảy rồi tiếp đất nổ tung, kết bằng Thòng Lọng Phép kéo con mồi về. Lối AP spam thùng, càng nhiều lượt càng vui.  
 17,2% số trận · thắng 46,8%
 
 | Khung | Trang bị | Ghi chú |
@@ -1015,6 +1215,16 @@ Max Thùng Thuốc Súng trước. Dồn sát thương bằng chiêu, lên đồ
 | Tuỳ chọn của tác giả | Trophy Collector, Enchanter's Emblem, Healbane, Compress Cooldown, Escalating Exposure | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Max Thùng Thuốc Súng trước, lên một điểm Tay Súng Cừ Khôi sớm để có cú bắn đầu đau, rồi đẩy Bệ Bật Nhảy và Thòng Lọng Phép. Đồ dồn vào số lượt và hồi chiêu để ném thùng như rải kẹo.
+
+Đi lane: Extra Charge cho thêm một thùng để cấu và đổi máu. Restorative Shot hồi máu khi lane khó. Headshot Booster đi cùng Tay Súng Cừ Khôi là cú cấu mạnh nhất đầu game, ai ngắm đầu tốt thì đừng bỏ. Ném thùng sao cho trúng cả lính lẫn tướng, Extra Spirit làm mỗi thùng đau thêm.
+
+Mốc sức mạnh: Rapid Recharge phút 12 là mốc lớn nhất, nhiều thùng để hất đối thủ, nhiều bệ để đổi vị trí. Improved Spirit với Mystic Burst quanh phút 11 đến 12 làm thùng nổ rát hơn. Tankbuster phút 23 thêm một nhát xuyên kháng phép mỗi lần thùng nổ.
+
+Giao tranh: Đứng xa, ném thùng vào chỗ địch tụ hoặc chặn đường rút. Thùng có thể nổ sớm khi bị bắn, nên canh thời điểm bắn vào thùng ngay lúc đối thủ đi qua. Đặt Bệ Bật Nhảy ngay giữa đám để bật lên rồi tiếp đất nổ. Thòng Lọng Phép nhắm đứa máu giấy hoặc đứa đang chạy.
+
+Combo & mẹo: Ném Thùng Thuốc Súng → nhảy lên đánh cận chiến vào thùng cho nổ sớm → Bệ Bật Nhảy → Thòng Lọng Phép. Dùng Bệ Bật Nhảy trong lúc kéo sẽ giữ thòng lọng lâu hơn. Recharging Rush hoàn lại một lượt thùng hoặc bệ khi dồn đủ dame súng, dùng bệ để thoát khi bị đuổi. Duration Extender đặt vào Thùng Thuốc Súng cho thùng cháy lâu. Gặp đội phép thì Spirit Resilience, nhiều khống chế thì Reactive Barrier hoặc Dispel Magic.
+
 Nâng kỹ năng: max Thùng Thuốc Súng, rồi Thòng Lọng Phép, rồi Bệ Bật Nhảy, rồi Tay Súng Cừ Khôi.
 Hết ô thì bán theo thứ tự: Restorative Shot.
 Không nên mua: Boundless Spirit, Transcendent Cooldown (thắng thấp hơn món cùng giá).
@@ -1024,7 +1234,7 @@ Số liệu 30 ngày: 9,2% số trận của tướng dùng build này, thắng 
 
 ### illaryaa \|/ · AP
 
-Max Thùng Thuốc Súng trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Holliday cao bồi chơi thuốc nổ: ném Thùng Thuốc Súng liên tục, nhảy bệ bay lên trời rồi quăng Thòng Lọng Phép lôi cả đám theo. Bùm trước, bắn sau.  
 16,6% số trận · thắng 48,7%
 
 | Khung | Trang bị | Ghi chú |
@@ -1042,6 +1252,16 @@ Max Thùng Thuốc Súng trước. Dồn sát thương bằng chiêu, lên đồ
 | Tuỳ chọn của tác giả | Slowing Hex, Counterspell, Superior Cooldown, Cursed Relic, Transcendent Cooldown | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Lối AP này max Thùng Thuốc Súng trước, rồi Thòng Lọng Phép. Thùng là nguồn sát thương và đốt cháy chính, nên mọi món đều hướng tới nhiều thùng hơn, thùng đau hơn, thùng cháy lâu hơn. Súng vẫn có chỗ: bắn để nổ thùng sớm và để hồi lượt chiêu qua Recharging Rush.
+
+Đi lane: Extra Charge phút 2 cho thêm một thùng, cấu và đổi máu thoải mái. Extra Spirit rồi Improved Spirit để thùng có lực. Cố ném thùng trúng cả lính lẫn tướng mỗi đợt. Battle Vest là món kháng đạn ngon nhất đầu game nếu lane gặp súng.
+
+Mốc sức mạnh: Recharging Rush phút 9 và Rapid Recharge phút 11 là mốc lớn, thùng và bệ gần như không bao giờ cạn. Extra Stamina cùng lúc để bay lên ném thùng từ trên cao. Surge of Power phút 21 phù phép vào Thùng Thuốc Súng cho AP vĩnh viễn, Tankbuster phút 24 làm mỗi cú nổ xuyên kháng.
+
+Giao tranh: Đứng xa, ném thùng vào chỗ địch tụ, bắn vào thùng cho nổ đúng lúc. Mục tiêu là cụm địch đang tranh mục tiêu. Bệ Bật Nhảy để đổi vị trí và thoát, không phải để lao vào giữa. Thòng Lọng Phép dành cho lúc bắt được người lạc hoặc kéo carry địch ra khỏi đội.
+
+Combo & mẹo: Đặt Bệ Bật Nhảy, ném hai thùng, nhảy lên bệ rồi quăng Thòng Lọng Phép, vì dùng bệ khi đang kéo sẽ kéo dài thời gian lasso, kéo nạn nhân qua đống thùng. Duration Extender phù phép vào Thòng Lọng Phép để giữ người lâu hơn. Tác giả dặn Suppressor chỉ đáng khi gặp tướng súng. Gặp Lash, Grey Talon dồn phép thì Spellbreaker, gặp nhiều khống chế ngắn thì Indomitable.
+
 Nâng kỹ năng: max Thùng Thuốc Súng, rồi Thòng Lọng Phép, rồi Bệ Bật Nhảy, rồi Tay Súng Cừ Khôi.
 Không nên mua: Healbane, Mystic Shot, Opening Rounds, Boundless Spirit, Cursed Relic, Transcendent Cooldown, Decay, Slowing Hex, Knockdown, Disarming Hex, Phantom Strike, Silence Wave, Suppressor (thắng thấp hơn món cùng giá).
 Build gốc: illaryaa \|/ (79.658 trận).
@@ -1054,7 +1274,7 @@ Thắng chung **51,5%** (hạng 13/44)
 
 ### Bảo Mẫu Có Răng · Hỗ trợ
 
-Max Tiếp Viện Không Quân trước. Đứng sau đồng đội, hồi máu, tạo khiên và cứu người; đồ thiên về giữ cả đội sống.  
+Ivy hỗ trợ nhưng có răng: nối dây hồi máu cho đồng đội, ôm họ bay lên thả bom, rồi vẫn xả Tesla Bullets kiếm mạng. Lối bảo mẫu biết cắn, cả đội sống mà địch cũng chết.  
 24,7% số trận · thắng 50,0%
 
 | Khung | Trang bị | Ghi chú |
@@ -1072,6 +1292,16 @@ Max Tiếp Viện Không Quân trước. Đứng sau đồng đội, hồi máu,
 | Tuỳ chọn của tác giả | Rusted Barrel, Rescue Beam, Healing Nova, Knockdown, Escalating Exposure, Transcendent Cooldown | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Lối này để Ivy vừa giữ đồng đội sống bằng hồi máu, vừa có súng đủ đau để không phải đứng nhìn. Tiếp Viện Không Quân được max trước để cú thả đồng đội vừa nổ to vừa tăng sát thương cho cả hai. Nâng: Gai Trói hai điểm, Hóa Đá hai điểm, Liên Kết Dây Leo, thêm Hóa Đá, rồi xen ult và Liên Kết, dồn Tiếp Viện Không Quân tới max.
+
+Đi lane: Extended Magazine và Titanic Magazine vì Ivy đầu game rất thiếu đạn. Monster Rounds phút 5 dọn lính và quái, gặp Rem càng nên có. Extra Regen cho lane khó. Mystic Expansion phù phép vào Gai Trói phút 9 cho gai trùm rộng.
+
+Mốc sức mạnh: Healing Rite phút 10 hồi máu cho mình hoặc bạn cùng lane. Tesla Bullets phút 13 là món súng mạnh nhất giữa game. Healing Booster phút 17 rồi Healing Tempo phút 30 là cốt lõi kiểu hỗ trợ: mỗi lần hồi cho đồng đội là họ bắn nhanh, chạy nhanh. Đi lane giữa thì tác giả khuyên lên Capacitor sớm.
+
+Giao tranh: Nối dây với carry súng nhà mình, đứng ngay sau họ. Mục tiêu bắn là đứa đang dính gai. Đồng đội sắp chết thì Rescue Beam kéo về, cả đội đuối thì Healing Nova. Bị lao vào thì Hóa Đá nện xuống để choáng và tự hồi.
+
+Combo & mẹo: Gai Trói làm chậm, Knockdown ném lên đứa đang bay hoặc đang vận ult, Tiếp Viện Không Quân ôm carry bay vào thả giữa cụm địch. Lightning Scroll khiến cú thả choáng thêm cả đám. Gặp lane bắn nhanh thì Rusted Barrel. Gặp Pocket thì Divine Barrier để giải cho đồng đội, gặp Holliday, Mo & Krill thì Debuff Reducer.
+
 Nâng kỹ năng: max Tiếp Viện Không Quân, rồi Hóa Đá, rồi Gai Trói, rồi Liên Kết Dây Leo.
 Hết ô thì bán theo thứ tự: Extra Regen.
 Không nên mua: Rusted Barrel, Rebuttal, Capacitor, Knockdown, Disarming Hex, Counterspell, Bullet Resilience, Cursed Relic (thắng thấp hơn món cùng giá).
@@ -1081,7 +1311,7 @@ Số liệu 30 ngày: 12,8% số trận của tướng dùng build này, thắng
 
 ### Tượng Đá Cầm Súng · Gun
 
-Max Liên Kết Dây Leo trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
+Ivy cầm súng xả đạn điện: Tesla Bullets lan điện khắp nơi, Liên Kết Dây Leo cho bắn khi chạy, Hóa Đá vừa choáng vừa hồi máu. Bắn là chính, chiêu để giữ mạng.  
 23,4% số trận · thắng 53,4%
 
 | Khung | Trang bị | Ghi chú |
@@ -1098,6 +1328,16 @@ Max Liên Kết Dây Leo trước. Đứng tầm an toàn xả đạn liên tụ
 | Tuỳ chọn của tác giả | Sprint Boots, Headshot Booster, Enduring Speed, Headhunter, Leech, Inhibitor, Silencer | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Ivy bản súng sống nhờ tốc bắn. Đạn càng nhiều, Tesla Bullets càng hay giật điện, Capacitor càng dễ kích. Hóa Đá được nâng đầu tiên vì vừa choáng vừa hồi máu, là nút thoát hiểm lẫn nút mở pha.
+
+Đi lane: Ivy băng đạn ít, nên Extended Magazine rồi Titanic Magazine là hai món đầu. Có băng to là dọn lính thoải mái, thỉnh thoảng đổi máu bằng súng được. Gai Trói dùng để dọn lính và làm chậm khi địch lao vào.
+
+Mốc sức mạnh: Tesla Bullets phút 9 là món làm lối này thức tỉnh, dọn rừng nhanh và giật điện liên tục. Capacitor sớm quanh phút 14 cực mạnh vì cần ít tốc bắn để kích hơn Tesla. Swift Striker phút 16 cộng với tốc bắn từ Liên Kết Dây Leo là lúc súng bắt đầu chảy máu như vòi nước.
+
+Giao tranh: Nối Liên Kết Dây Leo với đồng đội trâu, đứng sau họ mà xả. Mục tiêu là ai gần nhất trong tầm, điện sẽ tự lan sang người bên cạnh. Bị lao vào thì Hóa Đá nện xuống để choáng và hồi máu, rồi bắn tiếp. Tiếp Viện Không Quân dùng để ôm đồng đội rút hoặc thả họ vào giữa đám địch.
+
+Combo & mẹo: Gai Trói làm chậm, bắn phát Capacitor khóa thể lực, xả đạn, ai áp sát thì Hóa Đá. Tác giả nói khi ult mất cú hất tung, nút bấm của Capacitor là món thay thế khống chế rất ngon. Active Reload hợp Ivy vì nạp nhanh, canh nhịp dễ. Gặp hồi máu thì Healbane sớm hoặc Toxic Bullets, Crippling Headshot về sau. Đối thủ toàn tướng phép thì Spirit Resilience, Silencer.
+
 Nâng kỹ năng: max Liên Kết Dây Leo, rồi Hóa Đá, rồi Tiếp Viện Không Quân, rồi Gai Trói.
 Hết ô thì bán theo thứ tự: Bullet Resist Shredder, Active Reload.
 Không nên mua: Capacitor, Bullet Resilience, Plated Armor, Unstoppable, Metal Skin (thắng thấp hơn món cùng giá).
@@ -1107,7 +1347,7 @@ Số liệu 30 ngày: 12,1% số trận của tướng dùng build này, thắng
 
 ### Brazilian Chudzu Dealer 3 · Gun/AP
 
-Max Liên Kết Dây Leo trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
+Ivy móc dây leo vào đồng đội rồi xả Tesla Bullets như máy khâu, hóa đá nện xuống khi bị lao vào. Lối lai súng và phép, vừa gánh vừa bảo kê.  
 19,2% số trận · thắng 53,9%
 
 | Khung | Trang bị | Ghi chú |
@@ -1124,6 +1364,16 @@ Max Liên Kết Dây Leo trước. Vừa bắn vừa dùng chiêu, đồ chia đ
 | Tuỳ chọn của tác giả | Monster Rounds, Extra Charge, Healing Booster, Rapid Recharge, Superior Duration, Vortex Web, Healing Tempo | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Lối này cho Ivy bắn súng làm nguồn sát thương chính, Gai Trói và ult lo phần khống chế. Liên Kết Dây Leo nối với đồng đội để nhận chỉ số và nhân đôi hồi máu, nên được max sớm. Nâng: Hóa Đá hai điểm đầu, mở Gai Trói và Liên Kết Dây Leo, thêm Hóa Đá, hai điểm ult, rồi dồn Liên Kết Dây Leo tới max, sau đó Hóa Đá, ult và cuối cùng Gai Trói.
+
+Đi lane: Ivy đầu game rất ít đạn, nên Extended Magazine rồi Titanic Magazine là ưu tiên để đổi máu và dọn lính. Monster Rounds nếu cần đẩy lane nhanh hoặc gặp Rem. Lúc Gai Trói đang hồi, súng là thứ duy nhất bạn có.
+
+Mốc sức mạnh: Tesla Bullets phút 10 là món súng mạnh nhất đầu và giữa game, tốc bắn cao nên giật điện liên tục. Lane đang thua thì tác giả khuyên ưu tiên món khác trước. Active Reload phút 13 và Mystic Vulnerability phút 19 kéo sát thương lên tiếp. Capacitor phút 22 cho phát bắn làm chậm mạnh để bắt người.
+
+Giao tranh: Nối dây với carry súng hoặc tank đang lao lên, đứng sau họ mà bắn. Mục tiêu là đứa đang dính Gai Trói. Khi bị lao vào thì Hóa Đá nện xuống để choáng và tự hồi máu. Tiếp Viện Không Quân ôm đồng đội bay lên rồi thả vào giữa đám đông.
+
+Combo & mẹo: Slowing Hex hoặc Vortex Web giữ cụm địch, Gai Trói đè lên, xả Tesla Bullets. Lightning Scroll khiến ult thả xuống choáng thêm cả đám. Mystic Expansion phù phép vào Gai Trói cho vùng gai trùm rộng. Gặp Victor thì cứ bắn đầu bằng Crippling Headshot sau mỗi lần hắn giải. Gặp Pocket thì Divine Barrier, gặp Holliday, Mo & Krill thì Debuff Reducer.
+
 Nâng kỹ năng: max Liên Kết Dây Leo, rồi Hóa Đá, rồi Tiếp Viện Không Quân, rồi Gai Trói.
 Không nên mua: Rebuttal, Counterspell, Metal Skin, Capacitor, Knockdown, Disarming Hex, Cursed Relic, Spirit Shielding, Plated Armor (thắng thấp hơn món cùng giá).
 Build gốc: Brazilian Chudzu Dealer 3 (76.652 trận).
@@ -1132,7 +1382,7 @@ Số liệu 30 ngày: 9,9% số trận của tướng dùng build này, thắng 
 
 ### Ivy - Gun Build · Gun
 
-Max Liên Kết Dây Leo trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
+Ivy súng kiểu bền bỉ: Tesla Bullets lan điện, hút máu từ mọi ngả, Liên Kết Dây Leo nhân đôi lượng hồi. Đứng xả đạn cả pha mà máu vẫn đầy như chưa đánh.  
 16,5% số trận · thắng 51,2%
 
 | Khung | Trang bị | Ghi chú |
@@ -1151,6 +1401,16 @@ Max Liên Kết Dây Leo trước. Đứng tầm an toàn xả đạn liên tụ
 | Tuỳ chọn của tác giả | Golden Goose Egg, Extra Health, Suppressor, Improved Spirit, Escalating Resilience, Boundless Spirit, Silencer | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Bản này vẫn bắn là chính nhưng nặng về sống dai. Hút máu đạn, hút máu chiêu, Healing Booster, Leech, tất cả đều được Liên Kết Dây Leo nhân lên khi nối với đồng đội. Hóa Đá max sớm vừa là khống chế vừa là bình máu.
+
+Đi lane: Extended Magazine rồi Titanic Magazine để Ivy hết cảnh hết đạn giữa chừng. Monster Rounds cho dọn lính và quái nhanh, nhất là gặp Rem. Mở Gai Trói điểm đầu để dọn lính, sau đó dồn Hóa Đá. Golden Goose Egg sớm nếu tự tin không chết.
+
+Mốc sức mạnh: Tesla Bullets quanh phút 8 đến 11 là cú bật lớn nhất của lối. Capacitor phút 16 cho thêm khống chế bắt người. Swift Striker và Bullet Lifesteal phút 18 là lúc Ivy vừa bắn nhanh vừa hút máu đều tay.
+
+Giao tranh: Nối Liên Kết Dây Leo vào đồng đội đi đầu, đứng sau họ và xả vào mục tiêu gần nhất, điện sẽ tự lan. Bị lao vào thì Hóa Đá, choáng xong bắn tiếp. Tiếp Viện Không Quân để ôm đồng đội gần chết bay đi hoặc ném họ vào chỗ đông địch. Trận kéo dài thì Leech, Siphon Bullets, Healing Tempo cho cả đội cùng bền.
+
+Combo & mẹo: Gai Trói làm chậm, bắn Capacitor khóa thể lực, xả đạn, ai áp sát thì Hóa Đá nện xuống. Active Reload dễ canh vì Ivy nạp nhanh. Gặp hồi máu thì Healbane sớm, Toxic Bullets, Spirit Burn hay Crippling Headshot về sau. Gặp đội phép thì Spirit Resilience, Silencer. Gặp tướng súng thì Battle Vest hoặc Escalating Resilience, gặp Vyper thì Juggernaut.
+
 Nâng kỹ năng: max Liên Kết Dây Leo, rồi Tiếp Viện Không Quân, rồi Hóa Đá, rồi Gai Trói.
 Hết ô thì bán theo thứ tự: Monster Rounds.
 Không nên mua: Capacitor (thắng thấp hơn món cùng giá).
@@ -1160,7 +1420,7 @@ Số liệu 30 ngày: 8,5% số trận của tướng dùng build này, thắng 
 
 ### Piggy`s Support Ivy · Hỗ trợ
 
-Max Tiếp Viện Không Quân trước. Đứng sau đồng đội, hồi máu, tạo khiên và cứu người; đồ thiên về giữ cả đội sống.  
+Ivy hỗ trợ: Hóa Đá nện choáng cả cụm, Liên Kết Dây Leo buff và hồi máu cho carry, rồi ôm đồng đội bay lên thả bom bằng Tiếp Viện Không Quân. Bạn không cần gánh, chỉ cần làm cho người gánh không chết.  
 16,3% số trận · thắng 52,6%
 
 | Khung | Trang bị | Ghi chú |
@@ -1177,6 +1437,16 @@ Max Tiếp Viện Không Quân trước. Đứng sau đồng đội, hồi máu,
 | Tuỳ chọn của tác giả | Monster Rounds, Slowing Hex, Guardian Ward, Mystic Vulnerability, Knockdown, Siphon Bullets | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Mở Gai Trói rồi max Hóa Đá trước để có choáng và hồi máu. Ult nâng sớm và đều vì đây là cú mở giao tranh của cả đội. Liên Kết Dây Leo nâng sau, nối vào carry để cùng buff và nhân bản hồi máu. Đồ xoay quanh hồi máu, khống chế dài và ult không bao giờ trượt.
+
+Đi lane: Extended Magazine vì Ivy đầu game ít đạn. Rusted Barrel chủ yếu để có phép và thêm món bấm, Titanic Magazine khi đi lối nhịp nhanh. Healing Rite cho mình hoặc đồng đội hồi máu và chạy nhanh.
+
+Mốc sức mạnh: Tesla Bullets phút 11 là cú tăng sát thương, súng tốc bắn cao giật điện liên tục. Healing Nova và Healing Booster quanh phút 14 đến 15 biến Ivy thành trạm xá di động. Mystic Expansion và Duration Extender gắn vào Tiếp Viện Không Quân từ phút 16 để ult rộng và câm lặng lâu.
+
+Giao tranh: Đứng sau carry, nối dây vào người gánh. Khi địch dồn lên thì Hóa Đá nện vào giữa cho choáng. Chọn đồng đội cận chiến để ôm bay vào thả xuống giữa đám đông. Healing Tempo và Healing Nova dùng ngay khi đồng đội tụt máu.
+
+Combo & mẹo: Gai Trói làm chậm, Hóa Đá choáng, rồi Tiếp Viện Không Quân thả đồng đội xuống nổ. Lightning Scroll cho ult choáng thêm một nhịp sau. Không mua Healing Tempo thì đi Healbane thay Healing Booster. Siphon Bullets hút máu tối đa của địch, máu đó lại chia cho đồng đội qua dây. Gặp Pocket hay đội nhiều hiệu ứng xấu thì Divine Barrier cứu cả mình lẫn đồng minh.
+
 Nâng kỹ năng: max Tiếp Viện Không Quân, rồi Liên Kết Dây Leo, rồi Gai Trói, rồi Hóa Đá.
 Không nên mua: Rusted Barrel, Rebuttal, Disarming Hex, Knockdown, Silence Wave, Cursed Relic, Spirit Shielding, Counterspell, Bullet Resilience, Capacitor, Stalker (thắng thấp hơn món cùng giá).
 Build gốc: Piggy`s Support Ivy (twitch.tv/piggyxdd) (65.245 trận).
@@ -1214,7 +1484,7 @@ Số liệu 30 ngày: 15,6% số trận của tướng dùng build này, thắng
 
 ### Tủ Lạnh Gánh Team · AP
 
-Max Lựu Đạn Băng trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Kelvin tủ lạnh gánh team: ném lựu đạn băng hồi máu đồng đội và làm chậm địch, chiếu Tia Bắc Cực cho đối thủ đông cứng dần, dựng vòm băng cứu cả đội. Full phép, vừa đánh vừa nuôi.  
 25,0% số trận · thắng 57,3%
 
 | Khung | Trang bị | Ghi chú |
@@ -1232,6 +1502,16 @@ Max Lựu Đạn Băng trước. Dồn sát thương bằng chiêu, lên đồ g
 | Tuỳ chọn của tác giả | Healing Rite, Mystic Burst, Healing Booster, Spirit Resilience, Infuser, Leech, Healing Tempo | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Kelvin bản phép vừa gây sát thương vừa hồi máu. Lựu Đạn Băng là chiêu chính: đồng minh được hồi, kẻ địch bị chậm. Tia Bắc Cực dính lâu để cộng dồn mọi hiệu ứng, Lãnh Địa Băng Giá cứu team khỏi pha giao tranh xấu. Dồn Lựu Đạn Băng lên tối đa trước, Tia Bắc Cực tiếp, Tạo Đường Băng sau đó, Lãnh Địa Băng Giá nâng cuối.
+
+Đi lane: Extra Charge cho thêm một trái lựu đạn, Extra Spirit cho lựu đạn đau hơn và hồi nhiều hơn. Mystic Expansion phù phép vào Tia Bắc Cực để kẻ lùi ra vẫn dính. Kelvin chạy chậm khi không trên đường băng nên Sprint Boots, rồi Trophy Collector: lựu đạn ăn hỗ trợ rất nhiều.
+
+Mốc sức mạnh: Torment Pulse quanh phút mười sáu là món nên chạy sớm nhất, đang ăn thì mua ngay ở lane. Tia Bắc Cực tầm ngắn nên bạn luôn đủ gần để nó đốt đều. Cuối trận Superior Duration và Escalating Exposure: tia chiếu lâu, cộng dồn khuếch đại phép cực nhanh.
+
+Giao tranh: Đứng tuyến hai, ném lựu đạn vào chỗ đồng đội và địch chạm nhau để vừa hồi vừa làm chậm. Chiếu tia vào đứa đang lao vào team. Thấy giao tranh sắp vỡ thì dựng vòm lên đồng đội đang bị dồn. Chiếu tia làm bạn chạy chậm nên dễ bị bắt, đừng đứng quá lên trước.
+
+Combo & mẹo: Lựu Đạn Băng, chiếu Tia Bắc Cực, giữ tia cho tới khi đối thủ chậm hẳn, Lựu Đạn Băng lần nữa. Duration Extender phù phép vào Tia Bắc Cực để làm chậm và giảm tốc bắn cộng dồn sâu hơn. Compress Cooldown phù phép vào Lãnh Địa Băng Giá để có vòm thường xuyên. Healbane bán khi đã lên Spirit Burn. Gặp đội phép mà bạn bị ép ở lane thì Enchanter's Emblem hoặc Healing Rite.
+
 Nâng kỹ năng: max Lựu Đạn Băng, rồi Tia Bắc Cực, rồi Tạo Đường Băng, rồi Lãnh Địa Băng Giá.
 Hết ô thì bán theo thứ tự: Extra Regen.
 Không nên mua: Healing Rite, Dispel Magic, Counterspell, Spirit Resilience, Bullet Resilience, Metal Skin, Divine Barrier, Plated Armor (thắng thấp hơn món cùng giá).
@@ -1276,7 +1556,7 @@ Số liệu 30 ngày: 8,9% số trận của tướng dùng build này, thắng 
 
 ### Beam 'em Down! · AP
 
-Max Tia Bắc Cực trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Kelvin bắn tia tới đâu đối thủ đông cứng tới đó: lựu đạn hồi cho đồng đội, Tia Bắc Cực chiếu dài cho địch chậm và bắn yếu dần. Lối AP lì đòn, có hút máu để đứng trong giao tranh mà chiếu tới cùng.  
 16,1% số trận · thắng 54,4%
 
 | Khung | Trang bị | Ghi chú |
@@ -1293,6 +1573,16 @@ Max Tia Bắc Cực trước. Dồn sát thương bằng chiêu, lên đồ gi�
 | Tuỳ chọn của tác giả | Healing Booster, Tankbuster, Spirit Resilience, Greater Expansion, Transcendent Cooldown, Infuser, Mystic Reverb | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Lên Lựu Đạn Băng hai điểm đầu để hồi và cấu, sau đó dồn Tia Bắc Cực. Bản này thêm Trophy Collector sớm để tia dài ra theo mỗi lần hỗ trợ, cộng Duration Extender cho tia chiếu lâu. Đồ có thêm Spirit Lifesteal và Fortitude nên Kelvin đứng gần được lâu.
+
+Đi lane: Extra Charge thêm một trái lựu đạn, nhiều lựu đạn là nhiều hồi và nhiều dame. Extra Regen trụ lane khi bị ép, Extra Spirit cho lựu đạn mạnh hơn. Trophy Collector phút 9 vì Kelvin ăn hỗ trợ rất nhiều, càng nhiều cộng dồn tia càng xa. Extra Stamina để chạy và kích Arcane Surge.
+
+Mốc sức mạnh: Arcane Surge và Enchanter's Emblem phút 11 làm tia và lựu đạn đầu game rất khó chịu. Duration Extender phút 20 đặt vào Tia Bắc Cực là lúc tia chiếu dai như đỉa. Cụm Rapid Recharge, Escalating Exposure và Superior Cooldown phút 24 đến 27 biến Kelvin thành máy làm lạnh cả đội.
+
+Giao tranh: Đứng ngay sau tuyến đầu vì tia vẫn tầm ngắn. Chiếu tia vào đứa lao vào gần nhất, nó sẽ chậm dần và bắn yếu dần. Ném lựu đạn vào chỗ đồng đội đang bị dồn. Lãnh Địa Băng Giá để cứu người bị bắt, đừng úp nhầm lên đứa đang đánh ngon. Tạo Đường Băng mở đường cho đội đuổi hoặc chạy.
+
+Combo & mẹo: Lướt nhảy → Tia Bắc Cực ăn buff Arcane Surge → Lựu Đạn Băng dưới chân đối thủ đã chậm. Bật Infuser trước khi chiếu tia để hút máu nhiều hơn. Compress Cooldown đặt vào Tạo Đường Băng, Mystic Reverb vào Lựu Đạn Băng. Gặp đội phép đánh đều thì Witchmail, bị khoá nhiều thì Reactive Barrier, đội súng nhắm mình thì Juggernaut.
+
 Nâng kỹ năng: max Tia Bắc Cực, rồi Lựu Đạn Băng, rồi Tạo Đường Băng, rồi Lãnh Địa Băng Giá.
 Hết ô thì bán theo thứ tự: Extra Regen, Arcane Surge, Spirit Lifesteal.
 Không nên mua: Suppressor, Rusted Barrel, Disarming Hex, Knockdown, Metal Skin, Spirit Resilience, Dispel Magic, Bullet Resilience, Counterspell (thắng thấp hơn món cùng giá).
@@ -1341,7 +1631,7 @@ Thắng chung **51,5%** (hạng 12/44)
 
 ### Ông Chú Nhảy Lầu · AP
 
-Max Đạp Xuống Đất trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Ông chú Lash chuyên trèo lên nóc nhà rồi nhảy xuống đầu người khác, mỗi cú dậm là một lần cả team địch giật mình. Lối phép dậm thuần, ăn tiền nhờ độ cao và thời điểm.  
 27,6% số trận · thắng 53,7%
 
 | Khung | Trang bị | Ghi chú |
@@ -1358,6 +1648,16 @@ Max Đạp Xuống Đất trước. Dồn sát thương bằng chiêu, lên đ�
 | Tuỳ chọn của tác giả | Mystic Shot, Compress Cooldown, Dispel Magic, Superior Cooldown, Spirit Resilience, Transcendent Cooldown | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Đạp Xuống Đất được max trước, càng rơi từ cao càng đau. Quất Roi lấy điểm sớm để hồi máu theo sát thương gây ra, Móc Kéo để làm mới nhảy và lên cao, Cú Quật Tử Thần để dọn giao tranh. Đồ toàn phép kèm tầm chiêu.
+
+Đi lane: Mystic Burst là món đầu chuẩn cho lối dậm. Headshot Booster có thể bỏ hẳn nếu muốn dồn hết vào cú dậm. Quicksilver Reload gắn vào Quất Roi phút 7, roi đau nên hồi nhiều. Extra Charge thêm lượt Móc để bay cao gấp đôi.
+
+Mốc sức mạnh: Improved Spirit phút 10 là mốc phép đầu. Healbane phút 13 gặp lane hồi máu là phải mua ngay. Mystic Expansion gắn vào Cú Quật Tử Thần, cố có trước giao tranh Rift đầu tiên. Tankbuster phút 18 là món cực đáng tiền.
+
+Giao tranh: Leo lên chỗ cao, chờ địch tụ lại hoặc mải đánh đồng đội. Ult sẵn thì chủ động tìm pha, ult đang hồi thì cấu bằng dậm. Ưu tiên quật cả cụm hoặc tóm carry đứng sau. Unstoppable gần như bắt buộc ở món lớn thứ hai.
+
+Combo & mẹo: Móc Kéo lên cao, lướt thêm, Đạp Xuống Đất, bắn viên Mystic Shot, Quất Roi hồi máu, rồi Cú Quật Tử Thần. Bản đồ mới khó dậm trúng chuẩn nên Mystic Reverb để tuỳ trận. Refresher nên là món lớn thứ hai hoặc ba để có hai lượt combo. Gặp Holliday, Mo & Krill, Pocket thì Debuff Reducer, gặp Knockdown hay Infernus thì Dispel Magic, gặp phép dồn thì Spirit Resilience trước Spellbreaker.
+
 Nâng kỹ năng: max Đạp Xuống Đất, rồi Quất Roi, rồi Cú Quật Tử Thần, rồi Móc Kéo.
 Không nên mua: Boundless Spirit, Refresher, Bullet Resilience, Plated Armor, Metal Skin (thắng thấp hơn món cùng giá).
 Build gốc: AShires' E6 Spirit Slam Lash (204.295 trận).
@@ -1366,7 +1666,7 @@ Số liệu 30 ngày: 15,8% số trận của tướng dùng build này, thắng
 
 ### Ông Chú Cơ Bắp Dame To · AP
 
-Max Đạp Xuống Đất trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Lash bay lên trời rồi dậm xuống như thiên thạch: lối AP dồn hết vào Đạp Xuống Đất và Quất Roi, móc kéo liên tục để có độ cao, ra tay là cả team địch bay máu.  
 20,4% số trận · thắng 50,9%
 
 | Khung | Trang bị | Ghi chú |
@@ -1382,6 +1682,16 @@ Max Đạp Xuống Đất trước. Dồn sát thương bằng chiêu, lên đ�
 | Tuỳ chọn của tác giả | Extra Regen, Spirit Resilience, Magic Carpet, Mystic Reverb, Transcendent Cooldown, Refresher | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Đây là Lash chơi chiêu thuần. Sát thương nằm ở Đạp Xuống Đất từ trên cao và Quất Roi, còn Móc Kéo là cái thang để leo lên. Càng bay cao, cú dậm càng đau, nên mọi món cơ động ở đây đều là món sát thương trá hình.
+
+Đi lane: Nâng Quất Roi hai lần đầu để cấu và hồi máu, rồi mở Đạp Xuống Đất, Móc Kéo. Headshot Booster cho phát súng cấu rẻ khi chiêu đang hồi, Mystic Burst và Extra Spirit làm cú dậm đầu game đã đau. Phút 8 có Sprint Boots là bắt đầu đi dạo các lane khác.
+
+Mốc sức mạnh: Trophy Collector với Improved Spirit quanh phút 9 là lúc Lash bắt đầu đi săn thật sự. Extra Charge cho thêm một lượt móc, tức bay cao gấp đôi. Tankbuster phút 21 là cú hích lớn nhất, nhất là gặp tướng nhiều máu.
+
+Giao tranh: Đứng rìa, đừng mở màn bằng mặt. Chờ địch dồn cụm hoặc vừa dùng chiêu khống chế, móc lên cao, dậm xuống giữa đám đông rồi Cú Quật Tử Thần túm cả đám. Mục tiêu ưu tiên là tướng phép máu giấy đứng sau. Ult hồi thì móc ra ngoài, đợi vòng sau.
+
+Combo & mẹo: Móc Kéo lên cao, nhảy thêm bằng Extra Stamina, Đạp Xuống Đất, Cold Front ngay chỗ vừa dậm, Quất Roi hồi máu, bắn phát Mystic Shot rồi Cú Quật Tử Thần. Mystic Expansion và Compress Cooldown đều phù phép vào Cú Quật Tử Thần cho tầm túm rộng và ult về nhanh. Tác giả coi Trophy Collector là cứu cánh khi lane thua: ăn hỗ trợ liên tục là có tiền. Gặp lắm choáng thì Unstoppable bấm ngay trước khi ult, gặp hồi máu thì lên Healbane hoặc Spirit Burn.
+
 Nâng kỹ năng: max Đạp Xuống Đất, rồi Cú Quật Tử Thần, rồi Quất Roi, rồi Móc Kéo.
 Không nên mua: Monster Rounds, Restorative Shot, Boundless Spirit, Weapon Shielding, Spirit Shielding, Bullet Resilience, Refresher, Transcendent Cooldown (thắng thấp hơn món cùng giá).
 Build gốc: Big damage absolute chad lash, bebop sucks (151.010 trận).
@@ -1390,7 +1700,7 @@ Số liệu 30 ngày: 11,7% số trận của tướng dùng build này, thắng
 
 ### Quất Như Quất Ngựa · AP
 
-Max Đạp Xuống Đất trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Lash bản phép chuẩn sách giáo khoa: bay càng cao, dậm càng đau, roi để hồi máu và ult để quật cả đám. Hợp người thích chơi trên không và canh thời điểm từ trên trời rơi xuống.  
 18,2% số trận · thắng 50,3%
 
 | Khung | Trang bị | Ghi chú |
@@ -1406,6 +1716,16 @@ Max Đạp Xuống Đất trước. Dồn sát thương bằng chiêu, lên đ�
 | Tuỳ chọn của tác giả | Trophy Collector, Cold Front, Majestic Leap, Spirit Resilience, Mystic Reverb, Transcendent Cooldown | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Đạp Xuống Đất được max trước, đây là cú dồn chủ lực. Quất Roi lên sau để cấu và hồi máu, Móc Kéo vừa áp sát vừa làm mới nhảy trên không, Cú Quật Tử Thần để mở giao tranh. Đồ toàn phép, tầm chiêu và giảm hồi chiêu.
+
+Đi lane: Mystic Burst là món đầu cho lối dậm, cú dậm từ mái nhà hay roi đủ đau là nổ thêm. Headshot Booster để cấu bằng súng lúc dậm đang hồi. Quicksilver Reload gắn vào Quất Roi phút 9, quất xong là đầy đạn. Extra Charge cho thêm lượt Móc để bay cao gấp đôi.
+
+Mốc sức mạnh: Improved Spirit ngay phút 9 là mốc phép đầu tiên. Mystic Expansion gắn vào Cú Quật Tử Thần trước giao tranh lớn đầu tiên. Tankbuster phút 19 làm từng cú dậm đủ sức xé tank.
+
+Giao tranh: Lượn trên cao, đợi địch dồn cục hoặc chiêu khống chế của họ đã dùng. Ult sẵn thì đi tìm giao tranh, ult đang hồi thì cấu bằng dậm và roi. Mục tiêu là đám đứng cụm, hoặc carry đứng sau. Có Unstoppable thì bấm trước khi vận ult.
+
+Combo & mẹo: Móc Kéo lên trời, lướt thêm cho cao, Đạp Xuống Đất, Quất Roi hồi máu, rồi Cú Quật Tử Thần. Mystic Shot cho viên đạn ngay sau cú dậm. Cold Front thả sau khi dậm để giữ chân. Compress Cooldown cũng gắn vào ult cho nhiều lượt quật hơn. Gặp đội phép thì Enchanter's Emblem hoặc Spirit Resilience, gặp khống chế thì Reactive Barrier lên Indomitable hoặc Unstoppable, muốn ult hai lần thì Refresher.
+
 Nâng kỹ năng: max Đạp Xuống Đất, rồi Quất Roi, rồi Cú Quật Tử Thần, rồi Móc Kéo.
 Không nên mua: Boundless Spirit, Refresher, Transcendent Cooldown (thắng thấp hơn món cùng giá).
 Build gốc: Lash - Spirit Build [52% WR] [tracklock.gg] (134.730 trận).
@@ -1499,7 +1819,7 @@ Số liệu 30 ngày: 15,4% số trận của tướng dùng build này, thắng
 
 ### Trụ Trong Trụ Trong Trụ · AP
 
-Max Loạt Pháo Oanh Tạc trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+McGinnis trụ trong trụ: rải ụ súng khắp nơi, dựng tường chia đôi chiến trường rồi gọi mưa tên lửa lên đầu địch. Lối full phép, đứng sau trụ mà cấu máu cả team.  
 20,6% số trận · thắng 53,2%
 
 | Khung | Trang bị | Ghi chú |
@@ -1518,6 +1838,16 @@ Max Loạt Pháo Oanh Tạc trước. Dồn sát thương bằng chiêu, lên đ
 | Tuỳ chọn của tác giả | Suppressor, Spirit Lifesteal, Duration Extender, Heroic Aura, Transcendent Cooldown, Lightning Scroll, Boundless Spirit | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Bạn biến mọi chỗ mình đứng thành pháo đài. Trụ Súng Tí Hon bắn đều, Dựng Tường Tâm Linh chặn đường và tách đội hình, Trụ Y Tế hồi máu, Loạt Pháo Oanh Tạc dọn giao tranh. Mở Dựng Tường Tâm Linh, sau đó dồn Loạt Pháo Oanh Tạc lên tối đa trước, Trụ Súng Tí Hon tiếp, rồi Dựng Tường Tâm Linh, Trụ Y Tế nâng cuối.
+
+Đi lane: Monster Rounds đầu tiên vì trụ đánh lính yếu, súng cần lực để dọn lane. Extra Stamina gần như bắt buộc vì McGinnis có ít thanh thể lực. Extra Charge cho thêm một trụ sẵn sàng, Mystic Regeneration cho trụ bắn trúng tướng là bạn hồi máu.
+
+Mốc sức mạnh: Arcane Surge quanh phút chín: lướt trước rồi đặt trụ hay ult là mạnh hơn, xa hơn. Mystic Expansion phù phép vào Loạt Pháo Oanh Tạc phút mười hai để ult với tới đứa đang lùi ra. Compress Cooldown phù phép vào Trụ Súng Tí Hon phút mười lăm cho trụ ra nhanh. Rapid Recharge cuối trận là rải trụ khắp nơi, mua sớm để giành Rift.
+
+Giao tranh: Đứng sau trụ của mình, giữ máu cao để Enchanter's Emblem luôn có tác dụng. Địch lao vào thì dựng tường chặn rồi lướt ra. Khi ult bạn tự bị chậm, nên Enduring Speed gần như bắt buộc và Unstoppable bật trước để không bị choáng ngắt.
+
+Combo & mẹo: Lướt kích Arcane Surge, đặt trụ, dựng tường chia đội hình địch, rồi Loạt Pháo Oanh Tạc lên nửa bị nhốt. Duration Extender phù phép vào ult để bắn lâu hơn. Giấu trụ ở góc khuất để chúng chỉ bắn khi đối thủ bước vào. Healbane rất quan trọng vì trụ, tường và ult đều cắt hồi máu liên tục. Gặp ult phải vận thì Lightning Scroll cho thêm một lần choáng.
+
 Nâng kỹ năng: max Loạt Pháo Oanh Tạc, rồi Trụ Súng Tí Hon, rồi Dựng Tường Tâm Linh, rồi Trụ Y Tế.
 Hết ô thì bán theo thứ tự: Monster Rounds, Mystic Slow, Superior Cooldown.
 Không nên mua: Quicksilver Reload, Healing Rite, Metal Skin, Spirit Resilience, Dispel Magic (thắng thấp hơn món cùng giá).
@@ -1561,7 +1891,7 @@ Số liệu 30 ngày: 8,0% số trận của tướng dùng build này, thắng 
 
 ### Trụ Bê Tông Cốt Thép · Gun/AP
 
-Max Trụ Súng Tí Hon trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
+McGinnis kỹ sư công trường: rải Trụ Súng Tí Hon khắp nơi, đứng sau trụ mà bắn, biến mỗi góc giao tranh thành bãi mìn mà địch không dám bước vào.  
 13,2% số trận · thắng 50,5%
 
 | Khung | Trang bị | Ghi chú |
@@ -1579,6 +1909,16 @@ Max Trụ Súng Tí Hon trước. Vừa bắn vừa dùng chiêu, đồ chia đ�
 | Tuỳ chọn của tác giả | Monster Rounds, Radiant Regeneration, Bullet Resilience, Spirit Resilience, Healing Tempo, Echo Shard | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Lối này lấy trụ làm nòng cốt. Trụ Súng Tí Hon được nâng đầu tiên và max sớm, súng của bà lo phần còn lại. Mỗi món ở đây làm trụ nhiều hơn, xa hơn, bền hơn, hoặc làm cả đội bắn mạnh hơn khi đứng quanh trụ.
+
+Đi lane: Extra Charge để luôn có thêm một trụ sẵn, đặt dồn trụ ép Guardian. Intensifying Magazine hợp súng của bà vì bắn càng lâu càng nhanh. McGinnis chậm và hay bị đuổi, nên Sprint Boots phút 7. Gặp lane đẩy mạnh hoặc tướng triệu hồi thì thêm Monster Rounds.
+
+Mốc sức mạnh: Mystic Regeneration phút 10 cho trụ bắn trúng tướng là bà hồi máu. Heroic Aura phút 14 là món tác giả nhắn đừng bao giờ bỏ, trụ và đồng đội cùng bắn dữ hơn. Rapid Recharge phút 18 nâng lên tận năm trụ, đủ để giành Rift và thủ nhà.
+
+Giao tranh: Đặt trụ trước, đánh sau. Chọn góc có vật cản, giấu trụ để chỉ bắn khi địch lại gần. Đứng sau trụ, dùng Dựng Tường Tâm Linh chặn đường kẻ lao vào, Trụ Y Tế cho đồng đội đứng hồi. Mục tiêu là ai bước vào tầm trụ. Đừng đuổi xa khỏi trụ, đó là lúc bà yếu nhất.
+
+Combo & mẹo: Rải hai trụ, dựng tường chia cắt đội địch, kích nổ tường lúc chúng đi qua, rồi Loạt Pháo Oanh Tạc vào chỗ đứng chật. Bật Unstoppable trước khi ult vì bà tự bị chậm, Enduring Speed cũng chống kẹt chân lúc đó. Mystic Expansion, Compress Cooldown và Echo Shard đều phù phép vào Trụ Súng Tí Hon. Lightning Scroll biến mỗi lần ult thành thêm một nhịp choáng. Gặp Haze, Wraith thì Juggernaut, Suppressor, gặp phép dồn thì Witchmail.
+
 Nâng kỹ năng: max Trụ Súng Tí Hon, rồi Trụ Y Tế, rồi Loạt Pháo Oanh Tạc, rồi Dựng Tường Tâm Linh.
 Không nên mua: Rusted Barrel, Recharging Rush, Bullet Resilience, Spellbreaker, Spirit Resilience, Headshot Booster, Headhunter, Tesla Bullets, Capacitor, Melee Charge, Torment Pulse (thắng thấp hơn món cùng giá).
 Build gốc: Heavy Turret Focus (39.218 trận).
@@ -1587,7 +1927,7 @@ Số liệu 30 ngày: 7,5% số trận của tướng dùng build này, thắng 
 
 ### Kỹ Sư Tốt Nghiệp Hogwarts · AP
 
-Max Loạt Pháo Oanh Tạc trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+McGinnis bản phép: max Loạt Pháo Oanh Tạc thật sớm, trụ và tường ăn AP, mỗi lần ult là một trận mưa tên lửa phủ kín đầu đội địch.  
 12,7% số trận · thắng 54,2%
 
 | Khung | Trang bị | Ghi chú |
@@ -1606,6 +1946,16 @@ Max Loạt Pháo Oanh Tạc trước. Dồn sát thương bằng chiêu, lên đ
 | Tuỳ chọn của tác giả | Battle Vest, Enduring Speed, Spirit Resilience, Superior Duration, Lightning Scroll | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Khác bản trụ thuần, lối này đặt cược vào chiêu cuối. Thứ tự nâng mở Dựng Tường Tâm Linh, cho Trụ Y Tế hai điểm để trụ lane, rồi dồn liền bốn điểm vào Loạt Pháo Oanh Tạc. Trụ Súng Tí Hon vẫn là nguồn cấu đều, còn ult là cú kết liễu.
+
+Đi lane: Monster Rounds sớm vì trụ đánh lính yếu, súng phải tự dọn. Extra Charge cho thêm một trụ để ép Guardian, Intensifying Magazine cuối lane. Extra Stamina phút 9 rất đáng vì bà chỉ có hai thanh thể lực, thêm một lượt lướt là thoát được kẻ lao vào.
+
+Mốc sức mạnh: Arcane Surge và Mystic Expansion quanh phút 11 làm ult xa và rộng hẳn. Mystic Vulnerability tầm phút 15 đến 17 là cú hích AP đầu tiên. Compress Cooldown với Rapid Recharge phút 20 cho ult về nhanh và năm trụ trên sân.
+
+Giao tranh: Đứng sau, rải trụ ở góc khuất, tìm chỗ cao để nhìn thấy cả cụm địch. Mục tiêu của ult là nơi địch đứng chụm, nhất là đang tranh boss hay đẩy trụ. Kẻ lao vào thì dựng tường chặn và lướt đi, đừng đứng một chỗ chờ chết.
+
+Combo & mẹo: Lướt nhảy để kích Arcane Surge, ngay sau đó bấm Loạt Pháo Oanh Tạc cho ult xa và mạnh nhất. Dựng tường chặn đường lui trước khi ult để địch không chạy khỏi vùng nổ. Mystic Expansion và Compress Cooldown đều phù phép vào Loạt Pháo Oanh Tạc. Lightning Scroll biến ult thành choáng. Gặp đội phép thì Enchanter's Emblem, gặp đội súng thì Battle Vest. Gặp Dynamo hay Lash thì bật Unstoppable trước khi ult.
+
 Nâng kỹ năng: max Loạt Pháo Oanh Tạc, rồi Trụ Súng Tí Hon, rồi Dựng Tường Tâm Linh, rồi Trụ Y Tế.
 Hết ô thì bán theo thứ tự: Monster Rounds.
 Không nên mua: Battle Vest, Spirit Resilience, Dispel Magic (thắng thấp hơn món cùng giá).
@@ -1615,7 +1965,7 @@ Số liệu 30 ngày: 7,2% số trận của tướng dùng build này, thắng 
 
 ### Làm Ít Ăn Nhiều · AP
 
-Max Loạt Pháo Oanh Tạc trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+McGinnis làm ít ăn nhiều: rải trụ súng khắp nơi cho tụi nó làm việc, mình đứng sau trừ kháng rồi gọi mưa tên lửa. Lối phép thảnh thơi, trụ bắn đều là địch mỏng dần.  
 12,4% số trận · thắng 54,7%
 
 | Khung | Trang bị | Ghi chú |
@@ -1633,6 +1983,16 @@ Max Loạt Pháo Oanh Tạc trước. Dồn sát thương bằng chiêu, lên đ
 | Tuỳ chọn của tác giả | Grit, Enduring Speed, Superior Duration, Boundless Spirit, Transcendent Cooldown | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Lối này để trụ làm phần lớn công việc. Trụ Súng Tí Hon bắn sát thương phép đều đều, nên mọi món trừ kháng và cộng dồn phép kích liên tục. Loạt Pháo Oanh Tạc được max sớm vì đó là đòn quyết định giao tranh. Đồ đổ vào thêm lượt trụ, hồi chiêu, thời gian và tầm.
+
+Đi lane: Trụ Súng Tí Hon hai cấp đầu, Extra Charge để luôn có thêm một trụ sẵn, đặt dồn trụ để ép Guardian. Intensifying Magazine là món súng ngon nhất vì súng của bà vốn bắn càng lâu càng nhanh. McGinnis chỉ có hai thanh thể lực nên Extra Stamina giúp chạy thoát kẻ lao vào.
+
+Mốc sức mạnh: Heroic Aura và Mystic Vulnerability quanh phút 13 đến 14 cho đồng đội và trụ thêm kháng đạn, tốc bắn, còn kháng phép đối thủ bị trừ liên tục. Escalating Exposure phút 25 là món mạnh nhất của lối, trụ bắn đều nên cộng dồn khuếch đại rất nhanh, có thể nhảy lên sớm.
+
+Giao tranh: Đứng sau tuyến đầu, đặt trụ ở góc khuất chỉ bắn khi địch bước vào. Dựng Tường Tâm Linh để chặn đường rút hoặc chia cắt đội địch. Trụ Y Tế thả cạnh đồng đội đang đánh. Ult khi địch cụm lại, và nhớ bạn tự bị chậm khi bắn pháo nên đừng đứng chỗ lộ.
+
+Combo & mẹo: Bật Unstoppable, lướt nhảy cho Arcane Surge, rồi Loạt Pháo Oanh Tạc. Compress Cooldown gắn vào ult nên mua ngay sau khi vừa ult. Lightning Scroll cuối trận cho ai trúng pháo choáng thêm, rất hợp khi đối thủ có ult phải vận. Enduring Speed gần như bắt buộc để không kẹt lúc ult. Healbane gần như trận nào cũng cần.
+
 Nâng kỹ năng: max Loạt Pháo Oanh Tạc, rồi Dựng Tường Tâm Linh, rồi Trụ Súng Tí Hon, rồi Trụ Y Tế.
 Không nên mua: Rescue Beam (thắng thấp hơn món cùng giá).
 Build gốc: Chudginnus (36.718 trận).
@@ -1669,7 +2029,7 @@ Số liệu 30 ngày: 14,5% số trận của tướng dùng build này, thắng
 
 ### SPIRIT ASSASSIN MINA · AP
 
-Max Dù Khai Huyền Kết Liễu trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Mina sát thủ phép: chém Dù Khai Huyền Kết Liễu vào đứa thấp máu, tích Nụ Hôn Ma Cà Rồng thành cú cắn, rồi Biến Ảnh Đàn Dơi bay mất trước khi ai kịp phản ứng. Chém, cắn, biến, lặp lại.  
 17,8% số trận · thắng 44,0%
 
 | Khung | Trang bị | Ghi chú |
@@ -1685,6 +2045,16 @@ Max Dù Khai Huyền Kết Liễu trước. Dồn sát thương bằng chiêu, l
 | Tuỳ chọn của tác giả | Extra Regen, Rapid Rounds, Mercurial Magnum | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Mở Nụ Hôn Ma Cà Rồng rồi max Dù Khai Huyền Kết Liễu trước, cú chém càng đau khi mục tiêu đã mất nhiều máu. Đồ phép để chém và cắn đau, kèm hồi chiêu để bay nhiều lần. Mina rất mỏng, nên vào đúng lúc và ra đúng lúc là tất cả.
+
+Đi lane: Extra Spirit là món đầu tiên, rồi Mystic Burst để cú chém có đòn nổ thêm. Extra Health cho Mina bớt giấy, Extra Stamina thêm lượt lướt. Quicksilver Reload gắn vào Dù Khai Huyền Kết Liễu phút 9 để chém là nạp đạn kèm sát thương phép.
+
+Mốc sức mạnh: Improved Spirit và Mystic Expansion gắn vào Dù Khai Huyền Kết Liễu phút 10 cho chém xa và đau. Tankbuster phút 16 cho cú mở màn xuyên kháng phép. Compress Cooldown gắn vào Biến Ảnh Đàn Dơi cùng lúc, mua sớm nếu hay bị bắt. Superior Cooldown và Boundless Spirit từ phút 22 là lúc Mina đi săn thật sự.
+
+Giao tranh: Đứng ngoài tầm nhìn, chờ đồng đội cấu máu địch rồi lao vào chém đứa thấp máu nhất. Hạ được mục tiêu thì có thêm lợi thế, chém tiếp đứa kế. Đừng ở lại khi Biến Ảnh Đàn Dơi đang hồi.
+
+Combo & mẹo: Bắn vài phát cho Nụ Hôn tích, chém dù để kích cú cắn, thả Huyết Dạ Câm Lặng cho dơi tự tìm mục tiêu, rồi Biến Ảnh Đàn Dơi thoát. Spirit Shredder và Spirit Rend cắt kháng phép để cắn đau hơn. Gặp lane khống chế thì Reactive Barrier rồi lên Indomitable, bị Slowing Hex hay đốt thì Dispel Magic. Gặp đội tự hồi thì Toxic Bullets.
+
 Nâng kỹ năng: max Dù Khai Huyền Kết Liễu, rồi Biến Ảnh Đàn Dơi, rồi Nụ Hôn Ma Cà Rồng, rồi Huyết Dạ Câm Lặng.
 Không nên mua: Weapon Shielding, Boundless Spirit, Spirit Resilience, Bullet Resilience (thắng thấp hơn món cùng giá).
 Build gốc: SPIRIT ASSASSIN MINA - deadlocked.gg (132.487 trận).
@@ -1693,7 +2063,7 @@ Số liệu 30 ngày: 9,1% số trận của tướng dùng build này, thắng 
 
 ### Mina Của Cosmetical · AP
 
-Max Dù Khai Huyền Kết Liễu trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Mina bản Cosmetical: chém dù xa, bắn kích vết cắn, trừ kháng phép cho cả team rồi hóa dơi bay mất. Lối phép cơ động, thiên về bóc kháng và dọn dẹp đứa máu thấp.  
 17,2% số trận · thắng 46,5%
 
 | Khung | Trang bị | Ghi chú |
@@ -1708,6 +2078,16 @@ Max Dù Khai Huyền Kết Liễu trước. Dồn sát thương bằng chiêu, l
 | Tuỳ chọn của tác giả | Swift Striker, Ethereal Shift, Diviner's Kevlar, Spiritual Overflow | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Nụ Hôn Ma Cà Rồng lấy cấp một, rồi max Dù Khai Huyền Kết Liễu. Cú chém càng đau khi địch đã mất máu. Lối này có thêm Spirit Shredder và Spirit Rend khá sớm để bóc kháng phép, cả team cùng hưởng.
+
+Đi lane: Extra Spirit mở đầu, Mystic Burst cho cú chém sạc đầy nổ thêm. Improved Spirit rất sớm vì đạn Mina mang phép. Mystic Expansion và Quicksilver Reload cùng phù phép vào Dù Khai Huyền Kết Liễu: chém xa và chém xong là nạp đạn.
+
+Mốc sức mạnh: Extra Stamina phút 9 rồi Stamina Mastery phút 14 cho Mina khó bị bắt. Spirit Shredder phút 16 và Tankbuster phút 17 là lúc cú cắn và cú chém bắt đầu đau thật. Spirit Rend phút 21 bóc kháng sâu hơn.
+
+Giao tranh: Đứng ngoài rìa, bắn tích vết cắn rồi chém đứa máu thấp. Không bay vào nếu không còn đường bay ra. Bị Slowing Hex, đốt, tước vũ khí thì Dispel Magic rồi bay đi.
+
+Combo & mẹo: Bắn tích cú cắn, chém dù, Huyết Dạ Câm Lặng khi địch tụ, rồi Biến Ảnh Đàn Dơi thoát. Compress Cooldown phù phép vào Biến Ảnh Đàn Dơi. Ethereal Shift để lao vào, bị quay lại đánh thì bật, ra ngoài bắn tiếp. Diviner's Kevlar cho khiên và AP mỗi lần thả dơi. Gặp tank hay tướng tự hồi thì Toxic Bullets.
+
 Nâng kỹ năng: max Dù Khai Huyền Kết Liễu, rồi Biến Ảnh Đàn Dơi, rồi Nụ Hôn Ma Cà Rồng, rồi Huyết Dạ Câm Lặng.
 Không nên mua: Boundless Spirit (thắng thấp hơn món cùng giá).
 Build gốc: cosmetical (128.637 trận).
@@ -1716,7 +2096,7 @@ Số liệu 30 ngày: 8,8% số trận của tướng dùng build này, thắng 
 
 ### RANK 1 MINA TTV LORDNM · AP
 
-Max Dù Khai Huyền Kết Liễu trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Mina của top 1: chém dù cực đau, bắn đạn kích Nụ Hôn Ma Cà Rồng, rồi hóa đàn dơi bay mất trước khi ai kịp phản ứng. Lối phép cơ động, đánh nhanh rút nhanh.  
 14,5% số trận · thắng 46,4%
 
 | Khung | Trang bị | Ghi chú |
@@ -1732,6 +2112,16 @@ Max Dù Khai Huyền Kết Liễu trước. Dồn sát thương bằng chiêu, l
 | Tuỳ chọn của tác giả | Weapon Shielding, Compress Cooldown, Superior Cooldown, Mercurial Magnum, Transcendent Cooldown, Spiritual Overflow | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Nụ Hôn Ma Cà Rồng lấy cấp một, rồi max Dù Khai Huyền Kết Liễu. Cú chém dù càng đau khi mục tiêu đã mất máu, nên Mina là sát thủ dọn dẹp. Đạn mang theo phép nên AP cũng là dame súng.
+
+Đi lane: Extra Spirit là món đầu tiên. Mystic Burst phút 4 cho cú chém dù sạc đầy nổ thêm. Quicksilver Reload và Mystic Expansion đều phù phép vào Dù Khai Huyền Kết Liễu: chém xong là nạp đạn, chém xa hơn để đứng an toàn. Improved Spirit theo ngay sau.
+
+Mốc sức mạnh: Tankbuster phút 18 cho cú chém vượt ngưỡng xuyên kháng phép. Spirit Burn phút 30 kích bằng một cú chém cộng một cú cắn. Superior Cooldown và Boundless Spirit cuối game cho mọi thứ dày và đau.
+
+Giao tranh: Mina rất mỏng. Đứng ngoài rìa, đợi team mở giao tranh, rồi bay vào chém đứa máu thấp và bay ra. Không bao giờ dùng Biến Ảnh Đàn Dơi để vào nếu không còn đường ra. Extra Stamina và Stamina Mastery là đồ sống còn.
+
+Combo & mẹo: Bắn vài phát tích cú cắn, chém dù, Huyết Dạ Câm Lặng thả dơi khi địch tụ, rồi bay đi. Compress Cooldown phù phép vào Biến Ảnh Đàn Dơi nếu hay bị bắt. Mercurial Magnum vào cú chém dù. Bị Slowing Hex, đốt hay tước vũ khí thì Dispel Magic rồi bay. Gặp Lash, Pocket thì Counterspell.
+
 Nâng kỹ năng: max Dù Khai Huyền Kết Liễu, rồi Biến Ảnh Đàn Dơi, rồi Nụ Hôn Ma Cà Rồng, rồi Huyết Dạ Câm Lặng.
 Hết ô thì bán theo thứ tự: Extra Health.
 Không nên mua: Weapon Shielding, Boundless Spirit, Metal Skin, Healbane, Slowing Hex (thắng thấp hơn món cùng giá).
@@ -1745,7 +2135,7 @@ Thắng chung **43,5%** (hạng 44/44)
 
 ### Ước Gì Có Súng · Gun
 
-Max Dấu Ấn Thần Đèn trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
+Mirage thả bọ bám người, xả đạn để chồng Dấu Ấn Thần Đèn rồi kích nổ một phát cho đối thủ hoảng hồn. Lối súng có chất phép, càng bắn lâu càng cấu máu ra trò.  
 27,4% số trận · thắng 46,2%
 
 | Khung | Trang bị | Ghi chú |
@@ -1761,6 +2151,16 @@ Max Dấu Ấn Thần Đèn trước. Đứng tầm an toàn xả đạn liên t
 | Tuỳ chọn của tác giả | Spirit Shredder, Spirit Rend, Siphon Bullets, Boundless Spirit, Transcendent Cooldown, Spiritual Overflow, Silencer | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Bọ Hung Lửa được nâng sớm để bám địch hút máu và làm chúng yếu đi, Dấu Ấn Thần Đèn tích bằng đạn rồi kích nổ gây sát thương tức thì. Lốc Cát để vào và thoát, Lữ Khách để dịch chuyển khắp bản đồ. Đồ dồn vào băng đạn lớn, tốc bắn và các món trừ kháng.
+
+Đi lane: Mystic Regeneration mua đầu, miễn bọ còn bám trên tướng địch là bạn còn hồi máu. Opening Rounds là món súng đầu game cực ngon. Quicksilver Reload gắn vào Bọ Hung Lửa phút 9, thả bọ là nạp đạn, ít thời gian đứng nạp hơn.
+
+Mốc sức mạnh: Suppressor phút 13 là mốc phép đầu, mỗi lần nổ dấu là địch bắn chậm lại. Titanic Magazine phút 16 cho đủ đạn để tích đầy dấu trong một băng. Ricochet phút 23 cần mua càng sớm càng tốt, đạn nảy là dấu dính lên nhiều người cùng lúc.
+
+Giao tranh: Đứng tầm trung sau tuyến đầu, thả bọ lên mục tiêu nguy hiểm nhất rồi bắn đều. Chờ dấu chồng đầy thì kích nổ. Gặp đối thủ lao vào thì Lốc Cát cuốn lên rồi rút. Dùng Lữ Khách để có mặt ở giao tranh xa hoặc về nhà, nhớ trốn vì dính đòn là bị huỷ.
+
+Combo & mẹo: Bọ Hung Lửa, xả băng đạn để chồng dấu, kích nổ Dấu Ấn Thần Đèn, Lốc Cát kết thúc hoặc thoát thân. Recharging Rush giúp bọ hồi lượt liên tục. Escalating Exposure dễ chồng nhờ bọ và Toxic Bullets. Spirit Shredder lên Spirit Rend cực hợp Mirage. Dispel Magic là món hạng nhất khi đối thủ nhiều hiệu ứng. Gặp Shiv hay Infernus thì Debuff Reducer, gặp Tankbuster thì cân nhắc kháng phép.
+
 Nâng kỹ năng: max Dấu Ấn Thần Đèn, rồi Bọ Hung Lửa, rồi Lốc Cát, rồi Lữ Khách.
 Hết ô thì bán theo thứ tự: Superior Cooldown.
 Không nên mua: Ricochet (thắng thấp hơn món cùng giá).
@@ -1770,7 +2170,7 @@ Số liệu 30 ngày: 14,5% số trận của tướng dùng build này, thắng
 
 ### Thần đèn bắn phát chết luôn · Gun/AP
 
-Max Dấu Ấn Thần Đèn trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
+Mirage thần đèn tích dấu: bắn liên tục để chất Dấu Ấn Thần Đèn rồi kích nổ một phát là địch mất cả mảng máu. Lối lai súng phép, càng bắn lâu càng khó chịu cho đối thủ.  
 26,1% số trận · thắng 43,8%
 
 | Khung | Trang bị | Ghi chú |
@@ -1787,6 +2187,16 @@ Max Dấu Ấn Thần Đèn trước. Vừa bắn vừa dùng chiêu, đồ chia
 | Tuỳ chọn của tác giả | Swift Striker, Spirit Lifesteal, Spiritual Overflow, Boundless Spirit, Silencer, Siphon Bullets | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Mọi thứ xoay quanh Dấu Ấn Thần Đèn. Bắn trúng là tích dấu, đầy dấu thì kích nổ gây sát thương ngay lập tức. Đồ súng cho đủ đạn và tốc bắn để tích nhanh, đồ phép cho phát nổ đau và trừ kháng.
+
+Đi lane: Max Dấu Ấn Thần Đèn trước. Monster Rounds để farm, Mystic Regeneration để Bọ Hung Lửa bám trên tướng địch là bạn cứ hồi máu. Compress Cooldown gắn vào Dấu Ấn Thần Đèn cho dấu đầy sớm hơn. Suppressor mua sớm: mỗi lần nổ dấu là đối thủ bắn chậm lại, tướng súng ở lane sẽ rất cay.
+
+Mốc sức mạnh: Titanic Magazine quanh phút 14 cho đủ đạn để đầy dấu trong một băng. Toxic Bullets phút 20 thêm chảy máu và cắt hồi. Ricochet quanh phút 24 là cú nhảy lớn nhất, đạn nảy kéo dấu và hiệu ứng lên cả đám. Escalating Exposure ưu tiên hơn Boundless Spirit vì nổ dấu đau hơn.
+
+Giao tranh: Đứng tầm trung, bắn đều vào một mục tiêu cho tới khi đầy dấu. Thả Bọ Hung Lửa lên carry địch để chúng đánh yếu đi. Lốc Cát dùng để mở pha hoặc né đòn, thoát lốc là có thêm né đạn. Lữ Khách để xoay đường dài hoặc về đánh mục tiêu lớn.
+
+Combo & mẹo: Bọ Hung Lửa, bắn tích dấu, Lốc Cát cuốn mục tiêu lên, bắn tiếp cho đầy rồi kích nổ. Spirit Shredder lên Spirit Rend để mỗi phát nổ cắn sâu hơn. Gặp đội trâu hồi máu như Viscous, Abrams, Mo & Krill thì Healbane sớm, Inhibitor có thể lên trước. Bị choáng giữa lúc Lốc Cát là toang, nên Indomitable hoặc Reactive Barrier khi địch nhiều khóa.
+
 Nâng kỹ năng: max Dấu Ấn Thần Đèn, rồi Lốc Cát, rồi Bọ Hung Lửa, rồi Lữ Khách.
 Hết ô thì bán theo thứ tự: Monster Rounds, Mystic Regeneration.
 Không nên mua: Ricochet, Metal Skin, Unstoppable, Spirit Shielding (thắng thấp hơn món cùng giá).
@@ -1796,7 +2206,7 @@ Số liệu 30 ngày: 13,8% số trận của tướng dùng build này, thắng
 
 ### Thần Đèn Thuần Phép · AP
 
-Max Dấu Ấn Thần Đèn trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Mirage thần đèn thuần phép: bắn tích Dấu Ấn Thần Đèn, thả bọ hung hút máu, kích nổ dấu một phát cho địch giật mình. Có Lữ Khách để bay thẳng vào giao tranh từ bên kia bản đồ.  
 25,2% số trận · thắng 44,3%
 
 | Khung | Trang bị | Ghi chú |
@@ -1814,6 +2224,16 @@ Max Dấu Ấn Thần Đèn trước. Dồn sát thương bằng chiêu, lên đ
 | Tuỳ chọn của tác giả | Spirit Rend, Diviner's Kevlar, Boundless Spirit, Silencer, Spiritual Overflow | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Bạn bắn để tích dấu, chiêu để kích nổ. Bọ Hung Lửa bám vào địch làm nó yếu đi, Lốc Cát mở giao tranh hoặc thoát, Lữ Khách cho bạn có mặt ở mọi trận đánh. Dồn Dấu Ấn Thần Đèn lên tối đa trước, Lữ Khách tiếp theo, Lốc Cát sau đó, Bọ Hung Lửa nâng cuối.
+
+Đi lane: Mystic Regeneration đầu tiên, bọ hung còn bám trên tướng địch là bạn còn hồi máu. Monster Rounds để dọn lính và quái nhanh, đẩy lane xong vào rừng farm. Suppressor làm mỗi lần nổ dấu là đối thủ bắn chậm đi, tướng súng gặp bạn ở lane sẽ rất cay.
+
+Mốc sức mạnh: Compress Cooldown phù phép vào Dấu Ấn Thần Đèn quanh phút mười một cho dấu đầy nhanh hơn, kèm Mystic Vulnerability trừ kháng phép là mốc phép đầu tiên. Toxic Bullets và Titanic Magazine tầm phút hai mươi: đủ đạn tích đầy dấu trong một băng, địch vừa chảy máu vừa hồi kém. Cuối trận Escalating Exposure và Ricochet là cặp bài trùng.
+
+Giao tranh: Đứng tầm vừa, bắn một mục tiêu cho đầy dấu rồi kích nổ. Healbane mua sớm khi gặp tướng hồi máu dày. Lữ Khách dùng để vào giao tranh từ xa, nhưng bị đánh hay bị khống chế là hủy, nên chọn chỗ đáp an toàn. Bị nhảy vào thì Lốc Cát thoát.
+
+Combo & mẹo: Thả Bọ Hung Lửa, xả đạn tích dấu, kích nổ Dấu Ấn Thần Đèn, rồi Mystic Shot để kích thêm Spirit Burn. Muốn lên Ricochet sớm thì có thể dời Escalating Exposure lại. Thiếu ô thì bán Mystic Regeneration và Monster Rounds trước, Ricochet cần ô thì có Titanic Magazine là đủ đạn. Gặp tướng súng dồn mạnh thì Bullet Resilience, hay dùng Lữ Khách bay vào thì Diviner's Kevlar cho lá chắn lúc đáp.
+
 Nâng kỹ năng: max Dấu Ấn Thần Đèn, rồi Lốc Cát, rồi Bọ Hung Lửa, rồi Lữ Khách.
 Hết ô thì bán theo thứ tự: Monster Rounds, Mystic Regeneration.
 Không nên mua: Ricochet, Unstoppable, Plated Armor, Metal Skin (thắng thấp hơn món cùng giá).
@@ -1852,7 +2272,7 @@ Thắng chung **48,5%** (hạng 25/44)
 
 ### Mo has been Krilled · Gun
 
-Max Độn Thổ trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
+Mo & Krill chui đất, trồi lên giữa đám địch quay Khinh Bỉ như máy xay sinh tố, hút máu sống dai rồi Liên Hoàn Chưởng tóm đứa quan trọng nhất. Tank phiền phức, chết cũng không chịu chết.  
 32,8% số trận · thắng 50,8%
 
 | Khung | Trang bị | Ghi chú |
@@ -1869,6 +2289,16 @@ Max Độn Thổ trước. Đứng tầm an toàn xả đạn liên tục, đồ
 | Tuỳ chọn của tác giả | Extra Spirit, Enduring Speed, Mystic Vulnerability, Escalating Exposure, Arctic Blast | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Khinh Bỉ nâng trước và là chiêu được phù phép nhiều nhất: rộng hơn, đau hơn, hồi nhanh hơn. Đánh càng đau thì hồi máu càng nhiều. Độn Thổ nâng thứ hai, vừa là đường vào vừa là đường chạy.
+
+Đi lane: Mystic Expansion phù phép vào Khinh Bỉ ngay từ đầu để quét trúng cả đứa tưởng đứng ngoài tầm. Mystic Burst là thứ làm Khinh Bỉ thật sự đau và hồi được, trước đó đừng mong nhiều. Quicksilver Reload cũng vào Khinh Bỉ, chật ô thì bỏ nó trước. Sprint Boots để xoay lane.
+
+Mốc sức mạnh: Torment Pulse phút 14 là món cốt lõi, nguồn dame thụ động duy nhất và đánh đều khi đang giữ người. Healbane phút 15 gần như bắt buộc trong meta nhiều hồi máu. Tankbuster phút 27 và Scourge phút 30 đưa Mo thành lò đốt di động.
+
+Giao tranh: Độn Thổ vào giữa đám địch, trồi lên, Khinh Bỉ, rồi Liên Hoàn Chưởng carry địch để team dồn. Trophy Collector bắt bạn phải có mặt mọi pha, vì Mo ít khi tự kết liễu. Warp Stone để lao tới tóm người hoặc thoát khi Độn Thổ còn hồi.
+
+Combo & mẹo: Bật Scourge, Độn Thổ, thả Cold Front hoặc Arctic Blast giữ cả đám, trồi lên Khinh Bỉ, Liên Hoàn Chưởng. Compress Cooldown cũng phù phép vào Khinh Bỉ. Cuối trận trồi lên rồi Khinh Bỉ là đủ kích Spirit Burn. Gặp Seven, Bebop, Lash thì Indomitable, gặp Warden, Shiv, Infernus thì Dispel Magic.
+
 Nâng kỹ năng: max Độn Thổ, rồi Khinh Bỉ, rồi Liên Hoàn Chưởng, rồi Phun Cát.
 Hết ô thì bán theo thứ tự: Quicksilver Reload.
 Không nên mua: Transcendent Cooldown, Bullet Resilience, Decay, Plated Armor, Point Blank, Spirit Strike, Metal Skin (thắng thấp hơn món cùng giá).
@@ -1878,7 +2308,7 @@ Số liệu 30 ngày: 18,8% số trận của tướng dùng build này, thắng
 
 ### Mo & Krill - Spirit Build · AP
 
-Max Độn Thổ trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Mo & Krill khoan đất phép: chui xuống đất lao vào giữa cụm, trồi lên quét Khinh Bỉ hồi máu rồi giữ chặt một đứa bằng Liên Hoàn Chưởng. Lối phép trâu lì, đánh càng lâu càng khỏe.  
 24,5% số trận · thắng 48,1%
 
 | Khung | Trang bị | Ghi chú |
@@ -1895,6 +2325,16 @@ Max Độn Thổ trước. Dồn sát thương bằng chiêu, lên đồ giảm 
 | Tuỳ chọn của tác giả | Enchanter's Emblem, Enduring Speed, Greater Expansion, Phantom Strike, Scourge, Boundless Spirit, Escalating Exposure | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Lối này dồn sức mạnh phép vào Độn Thổ và Khinh Bỉ. Độn Thổ cho bạn chui vào giữa trận an toàn, trồi lên gây sát thương, rồi Khinh Bỉ quét quanh mình vừa đánh vừa hồi máu. Liên Hoàn Chưởng khóa chặt mục tiêu quan trọng nhất, hạ được nó là cộng máu tối đa vĩnh viễn.
+
+Đi lane: Khinh Bỉ hai cấp đầu, Mystic Burst mua ngay để Khinh Bỉ có lực. Quicksilver Reload gắn vào Khinh Bỉ, bấm là đầy đạn. Trophy Collector bắt bạn phải xuất hiện ở mọi pha giao tranh để cộng dồn tầm chiêu, đừng ngồi farm một chỗ.
+
+Mốc sức mạnh: Mystic Expansion gắn vào Khinh Bỉ quanh phút 10 làm vòng quét rộng ra hẳn. Torment Pulse phút 15 là mốc lớn đầu tiên, tự đánh hai đứa gần nhất kể cả khi bạn đang giữ người. Superior Cooldown và Superior Duration quanh phút 22 đến 24 cho Độn Thổ lâu và quay vòng nhanh.
+
+Giao tranh: Mo đứng tuyến đầu. Độn Thổ chui vào giữa cụm, thả Cold Front để làm chậm, trồi lên rồi Khinh Bỉ liên tục. Mục tiêu Liên Hoàn Chưởng là carry địch hoặc tướng phép đang nguy hiểm nhất. Tụt máu thì Độn Thổ rút ra, hồi bằng Khinh Bỉ rồi quay lại.
+
+Combo & mẹo: Warp Stone hoặc Phantom Strike lao tới, Phun Cát tước vũ khí, Liên Hoàn Chưởng giữ chặt trong lúc Torment Pulse đánh đều. Bật Scourge lên chính mình rồi Độn Thổ vào giữa địch cho hào quang đốt cả đám. Healbane gần như luôn cần, đang đè địch thì đổi sang Spirit Burn. Duration Extender vào Liên Hoàn Chưởng chỉ khi chắc sẽ lên Superior Duration. Gặp đội phép thì Enchanter's Emblem sớm, gặp khống chế dày thì Dispel Magic.
+
 Nâng kỹ năng: max Độn Thổ, rồi Khinh Bỉ, rồi Liên Hoàn Chưởng, rồi Phun Cát.
 Không nên mua: Transcendent Cooldown, Plated Armor (thắng thấp hơn món cùng giá).
 Build gốc: Mo & Krill - Spirit Build [54% WR] [tracklock.gg] (78.581 trận).
@@ -1903,7 +2343,7 @@ Số liệu 30 ngày: 14,0% số trận của tướng dùng build này, thắng
 
 ### CHONKY BOI MO · AP
 
-Max Độn Thổ trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Mo & Krill bản béo tròn: dồn AP và hồi máu để Khinh Bỉ vừa quét vừa hút, chui đất xoay vòng giữa đội địch rồi tóm đứa quan trọng. Càng đánh lâu càng khó giết.  
 23,6% số trận · thắng 46,5%
 
 | Khung | Trang bị | Ghi chú |
@@ -1920,6 +2360,16 @@ Max Độn Thổ trước. Dồn sát thương bằng chiêu, lên đồ giảm 
 | Tuỳ chọn của tác giả | Extra Regen, Warp Stone, Greater Expansion, Escalating Exposure, Scourge | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Khinh Bỉ là trái tim của lối, nâng trước và nhận gần hết phù phép. Đánh đau hơn là hồi máu nhiều hơn, nên AP ở đây cũng là máu. Độn Thổ nâng thứ hai để vào và thoát.
+
+Đi lane: Mystic Burst ngay từ đầu, Khinh Bỉ lên cấp hai là thấy rõ dame. Quicksilver Reload và Mystic Expansion cùng phù phép vào Khinh Bỉ: đau hơn, nạp đạn, quét rộng hơn. Sprint Boots để xoay lane.
+
+Mốc sức mạnh: Mystic Regeneration phút 11 cho Khinh Bỉ trúng tướng là hồi thêm. Torment Pulse phút 14 là món rất quan trọng, kích hồi máu liên tục và thêm dame khi đang giữ người. Superior Duration phút 26 cho Độn Thổ lâu hơn, xoay thêm vài nhịp giữa đám địch.
+
+Giao tranh: Độn Thổ vào giữa, quay vòng, trồi lên Khinh Bỉ. Liên Hoàn Chưởng tóm carry địch để team xử. Trophy Collector bắt bạn phải có mặt mọi pha. Healbane gần như bắt buộc trong meta nhiều hồi máu.
+
+Combo & mẹo: Bật Scourge, Độn Thổ, thả Cold Front hoặc Arctic Blast, trồi lên Khinh Bỉ, Liên Hoàn Chưởng. Compress Cooldown cũng phù phép vào Khinh Bỉ. Duration Extender vào Liên Hoàn Chưởng chỉ khi chắc chắn lên Superior Duration. Gặp Seven, Bebop, Lash thì Indomitable, gặp Warden, Shiv, Infernus thì Dispel Magic.
+
 Nâng kỹ năng: max Độn Thổ, rồi Khinh Bỉ, rồi Liên Hoàn Chưởng, rồi Phun Cát.
 Hết ô thì bán theo thứ tự: Quicksilver Reload, Mystic Expansion, Mystic Regeneration.
 Không nên mua: Rusted Barrel, Extra Regen, Rebuttal, Spirit Shielding, Metal Skin, Weapon Shielding, Counterspell, Transcendent Cooldown (thắng thấp hơn món cùng giá).
@@ -2046,7 +2496,7 @@ Số liệu 30 ngày: 7,5% số trận của tướng dùng build này, thắng 
 
 ### Y Tá Tận Tâm Có Tâm · Hỗ trợ
 
-Max Mũi Tiêm Hồi Phục trước. Đứng sau đồng đội, hồi máu, tạo khiên và cứu người; đồ thiên về giữ cả đội sống.  
+Nurse Harrow hỗ trợ: ném hũ đỉa gặm buff địch, bắn kim hồi máu cho đồng đội, bơm Hơi Thuốc Quỷ Ám cho carry hưng phấn, rồi mở túi Nỗi Kinh Hoàng Rình Rập dọa cả team địch. Y tá có tâm, nhưng cái túi thì không.  
 12,5% số trận · thắng 50,1%
 
 | Khung | Trang bị | Ghi chú |
@@ -2064,6 +2514,16 @@ Max Mũi Tiêm Hồi Phục trước. Đứng sau đồng đội, hồi máu, t�
 | Tuỳ chọn của tác giả | Mystic Slow, Spirit Lifesteal, Rapid Recharge, Greater Expansion, Spiritual Overflow, Lightning Scroll | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Max Phác Đồ Rút Máu trước để cấu máu và gặm hiệu ứng có lợi của địch. Mũi Tiêm Hồi Phục nâng thứ hai, cả băng kim là cả băng hồi máu cho đồng đội. Đồ chia đôi giữa băng đạn, hồi máu và phép, cuối trận dồn hồi chiêu cho chiêu cuối.
+
+Đi lane: Extended Magazine và Titanic Magazine để băng kim to hơn, hồi được nhiều hơn mỗi lượt. Sprint Boots để xoay lane, Extra Spirit cho đỉa và kim ăn phép. Trophy Collector phút 9 vì Nurse ăn rất nhiều hỗ trợ.
+
+Mốc sức mạnh: Swift Striker phút 13 bắn hết băng kim nhanh để hồi lượt. Healing Booster phút 15 làm mỗi mũi kim hồi nhiều hơn. Compress Cooldown và Mystic Expansion gắn vào Nỗi Kinh Hoàng Rình Rập quanh phút 19 đến 21 là lúc ult thành vũ khí giao tranh. Healing Tempo phút 28 cho đồng đội thêm buff mỗi lần được hồi.
+
+Giao tranh: Đứng sau carry, bơm kim vào người đang gánh. Ném đỉa vào đứa vừa bật buff. Khi địch quay mặt nhìn mình thì mở túi, càng nhìn càng sợ. Nurse không có chiêu chạy, Extra Stamina và Kinetic Dash là đường sống.
+
+Combo & mẹo: Hơi Thuốc Quỷ Ám lên carry, bắn băng kim, ném đỉa, rồi Nỗi Kinh Hoàng Rình Rập khi địch dồn vào. Duration Extender gắn vào Hơi Thuốc Quỷ Ám cho carry hưng phấn lâu, tác giả nói nếu ult chưa có hồi chiêu thì mua Duration Extender trước. Arcane Surge để lướt nhảy rồi ném đỉa xa hơn. Bật Unstoppable trước khi mở túi nếu đội địch nhiều khống chế. Lightning Scroll cho ai dính ult bị choáng thêm.
+
 Nâng kỹ năng: max Mũi Tiêm Hồi Phục, rồi Nỗi Kinh Hoàng Rình Rập, rồi Phác Đồ Rút Máu, rồi Hơi Thuốc Quỷ Ám.
 Không nên mua: Swift Striker, Healing Tempo, Transcendent Cooldown, Suppressor, Slowing Hex, Decay, Disarming Hex, Knockdown, Silence Wave, Cursed Relic, Surge of Power, Spirit Resilience, Bullet Resilience, Metal Skin, Plated Armor, Counterspell, Dispel Magic, High-Velocity Rounds, Opening Rounds, Headhunter, Active Reload, Cultist Sacrifice, Tesla Bullets, Capacitor, Rebuttal, Rescue Beam (thắng thấp hơn món cùng giá).
 Build gốc: Support/healer Harrow (57.515 trận).
@@ -2072,7 +2532,7 @@ Số liệu 30 ngày: 6,8% số trận của tướng dùng build này, thắng 
 
 ### Y Tá Số 1 Bắc Mỹ · AP
 
-Max Nỗi Kinh Hoàng Rình Rập trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Nurse Harrow y tá kinh dị: bắn kim hồi máu cho đồng đội, ném đỉa cấu địch, rồi mở túi đồ quái gở cho cả đám hoảng sợ bỏ chạy. Lối hỗ trợ phép, băng đạn to để kim nhiều, máu đội lúc nào cũng đầy.  
 11,1% số trận · thắng 50,5%
 
 | Khung | Trang bị | Ghi chú |
@@ -2091,6 +2551,16 @@ Max Nỗi Kinh Hoàng Rình Rập trước. Dồn sát thương bằng chiêu, l
 | Tuỳ chọn của tác giả | Grit, Blood Tribute, Ricochet, Escalating Exposure, Transcendent Cooldown | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Nurse vừa là bác sĩ vừa là nỗi ám ảnh. Mũi Tiêm Hồi Phục nạp cả băng kim hồi máu cho đồng minh, nên đồ băng đạn và tốc bắn làm mỗi lượt kim nhiều hơn. Phác Đồ Rút Máu ném đỉa cấu máu, thu đỉa thì kim hồi lượt và ult hoảng sợ lâu hơn. Nỗi Kinh Hoàng Rình Rập được max sớm, đó là đòn khóa cả đội địch.
+
+Đi lane: Phác Đồ Rút Máu hai cấp đầu, rồi Mũi Tiêm Hồi Phục. Extended Magazine và Titanic Magazine sớm vì băng to là kim nhiều gấp bội. Extra Charge thêm một băng kim. Nurse không có chiêu chạy, nên Extra Stamina là cả kế hoạch thoát thân khi bị lao vào.
+
+Mốc sức mạnh: Quicksilver Reload gắn vào Phác Đồ Rút Máu quanh phút 15: bắn gần hết kim cho đồng đội rồi ném đỉa là đầy băng lại. Healing Booster cùng lúc làm mỗi mũi kim hồi to hơn. Superior Duration phút 26 là mốc lớn, Healing Tempo phút 29 cho đồng đội nhận thêm buff mỗi lần bạn hồi.
+
+Giao tranh: Đứng sau carry, bắn kim vào người đang đỡ đòn. Ném đỉa vào kẻ địch đang có buff để gặm dần hiệu ứng có lợi. Hơi Thuốc Quỷ Ám dùng lên carry để nó hưng phấn và tạm tê liệt sát thương, nhớ tiêm kim cho nó trước khi cơn kiệt sức tới. Mở túi khi địch lao vào đội mình, đứa nào nhìn bạn sẽ hoảng sợ bỏ chạy.
+
+Combo & mẹo: Lướt nhảy cho Arcane Surge, mở Nỗi Kinh Hoàng Rình Rập từ xa, ném đỉa, bắn kim cho đồng đội. Bật Unstoppable trước khi mở túi để không bị choáng ngắt. Duration Extender gắn vào Hơi Thuốc Quỷ Ám, Compress Cooldown vào Phác Đồ Rút Máu để nhặt đỉa nhiều. Toxic Bullets là món cắt hồi ngon nhất cho Nurse, đi kèm Ricochet nếu muốn lai súng.
+
 Nâng kỹ năng: max Nỗi Kinh Hoàng Rình Rập, rồi Mũi Tiêm Hồi Phục, rồi Hơi Thuốc Quỷ Ám, rồi Phác Đồ Rút Máu.
 Hết ô thì bán theo thứ tự: Extra Regen, Extra Charge.
 Không nên mua: Swift Striker, Spirit Resilience, Healing Tempo, Transcendent Cooldown (thắng thấp hơn món cùng giá).
@@ -2104,7 +2574,7 @@ Thắng chung **46,8%** (hạng 33/44)
 
 ### Mẹ Bỉm Bắn Tỉa · Gun/AP
 
-Max Súng Tỉa Động Năng trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
+Paradox đứng tít xa tụ Súng Tỉa Động Năng, bắn trúng là địch đứng hình, rồi xả súng thường chen giữa các phát tỉa. Lối lai súng và phép kiểu xạ thủ kiên nhẫn, chơi xa là sống.  
 39,4% số trận · thắng 47,7%
 
 | Khung | Trang bị | Ghi chú |
@@ -2120,6 +2590,16 @@ Max Súng Tỉa Động Năng trước. Vừa bắn vừa dùng chiêu, đồ ch
 | Tuỳ chọn của tác giả | Restorative Shot, Sprint Boots, Shadow Weave, Transcendent Cooldown, Mercurial Magnum, Lucky Shot | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Lối này biến Súng Tỉa Động Năng thành vũ khí chính, mỗi phát đều được đồ súng lẫn đồ phép nhân lên. Đồ như Long Range, Sharpshooter thưởng cho việc đứng xa. Nâng: Súng Tỉa Động Năng hai điểm, Lựu Đạn Xung hai điểm, Tường Thời Gian, hai điểm Nghịch Lý Tráo Đổi, rồi max Súng Tỉa Động Năng trước, sau đó Tường Thời Gian và Lựu Đạn Xung.
+
+Đi lane: High-Velocity Rounds phút 2 vì phát tỉa có thời gian bay, đạn nhanh hơn dễ trúng hơn. Mystic Shot và Mystic Burst phút 6 cho mỗi phát tỉa nổ thêm, tác giả bảo giữ Mystic Shot tới rất muộn. Long Range phút 9 gần như lúc nào cũng kích vì Paradox vốn đứng xa. Bị cấu ngay pha đầu thì mua Restorative Shot trước.
+
+Mốc sức mạnh: Sharpshooter phút 11 là cú nhảy sức mạnh lớn đầu tiên. Tankbuster phút 14 làm phát tỉa nổ thêm xuyên kháng. Express Shot phút 21 cho phát tỉa bắn đôi, mua cùng lúc nâng tỉa tối đa thì rất đau.
+
+Giao tranh: Đứng xa nhất đội, có Tường Thời Gian che trước mặt. Mục tiêu là tướng máu giấy hoặc đứa đang chạy. Đứa nào lao vào thì Lựu Đạn Xung làm chậm, lướt giữ khoảng cách. Nghịch Lý Tráo Đổi dùng để kéo carry địch về phía đội mình hoặc cứu đồng đội.
+
+Combo & mẹo: Ném Lựu Đạn Xung, tụ Súng Tỉa Động Năng bắn vào đứa đang bị làm chậm, xả súng thường kích Mystic Shot. Hồi chiêu tỉa chạy ngay từ lúc bắt đầu tụ, nên có thể giữ tới giây cuối mà không mất nhịp. Compress Cooldown, Mystic Reverb và Mercurial Magnum đều phù phép vào Súng Tỉa Động Năng. Gặp Lash dồn phép thì Spellbreaker, gặp Infernus, Mirage, Haze thì Dispel Magic.
+
 Nâng kỹ năng: max Súng Tỉa Động Năng, rồi Tường Thời Gian, rồi Lựu Đạn Xung, rồi Nghịch Lý Tráo Đổi.
 Hết ô thì bán theo thứ tự: Mystic Shot.
 Không nên mua: Mystic Reverb, Rebuttal, Transcendent Cooldown (thắng thấp hơn món cùng giá).
@@ -2258,7 +2738,7 @@ Số liệu 30 ngày: 17,6% số trận của tướng dùng build này, thắng
 
 ### Giao Hàng Đặc Biệt · AP
 
-Max Áo Choàng Bay trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Pocket giao hàng tận nơi: phóng áo choàng bay vào, dịch chuyển theo, thả mưa đạn rồi bật Đọa Đày đốt cả đám. Lối phép đánh theo vòng hồi chiêu, vào nhanh ra nhanh, trốn va li khi nguy.  
 21,6% số trận · thắng 41,7%
 
 | Khung | Trang bị | Ghi chú |
@@ -2274,6 +2754,16 @@ Max Áo Choàng Bay trước. Dồn sát thương bằng chiêu, lên đồ gi�
 | Tuỳ chọn của tác giả | Improved Spirit, Majestic Leap, Stamina Mastery, Spirit Resilience, Arctic Blast, Boundless Spirit, Escalating Exposure | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Pocket ở lối này là sát thủ phép diện rộng. Áo Choàng Bay được max đầu vì nó vừa gây sát thương, vừa là cú dịch chuyển để vào và thoát. Va Li Phù Thủy lên sớm làm chỗ trốn. Mưa Đạn và Đọa Đày là hai nguồn sát thương diện rộng chính, đồ dồn vào hồi chiêu, thời gian và tầm.
+
+Đi lane: Monster Rounds để đẩy lính, Mystic Burst cho Áo Choàng Bay lần nào cũng nổ thêm. Extra Regen hồi máu an toàn, Rapid Rounds làm nền lên Swift Striker. Cold Front phút 8 thêm cú burst kèm làm chậm, dọn quái và lính rất nhanh.
+
+Mốc sức mạnh: Cultist Sacrifice phút 13, mua sớm để ăn các bãi quái lớn ngay khi hồi. Tankbuster phút 16 là cú mở đầu nổ mạnh xuyên kháng phép. Superior Cooldown phút 22 rồi Spirit Burn quanh phút 29 là lúc Pocket bắt đầu thắng giao tranh tổng, kích đốt lên nhiều đứa cùng lúc.
+
+Giao tranh: Đừng đứng giữa trận ăn đòn. Chờ địch cụm lại, vào bằng Áo Choàng Bay hoặc Majestic Leap, bật Đọa Đày rồi thả Mưa Đạn. Đọa Đày không kết liễu được nên cần đồng đội hoặc súng dọn. Bị dồn thì chui va li, hết va li thì Warp Stone chạy.
+
+Combo & mẹo: Cold Front, Áo Choàng Bay dịch chuyển vào, Đọa Đày, Mưa Đạn trên không cho lơ lửng. Lướt hay Áo Choàng Bay không hủy Mưa Đạn. Mystic Expansion gắn vào Mưa Đạn cho vùng nổ rộng, Duration Extender gắn vào Áo Choàng Bay để bay xa hơn khi thoát. Bị câm lặng hay Slowing Hex là toang, nên Dispel Magic gần như trận nào cũng đáng. Gạt được choáng đoán trước thì Counterspell.
+
 Nâng kỹ năng: max Áo Choàng Bay, rồi Mưa Đạn, rồi Va Li Phù Thủy, rồi Đọa Đày.
 Hết ô thì bán theo thứ tự: Extra Regen.
 Không nên mua: Cultist Sacrifice, Battle Vest, Healbane, Spirit Shielding, Spirit Resilience, Bullet Resilience, Metal Skin, Transcendent Cooldown, Refresher, Unstoppable (thắng thấp hơn món cùng giá).
@@ -2319,7 +2809,7 @@ Số liệu 30 ngày: 10,2% số trận của tướng dùng build này, thắng
 
 ### Pocket Của Cosmetical · AP
 
-Max Áo Choàng Bay trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Pocket lai súng phép: áp sát bằng Áo Choàng Bay, bắn súng ăn buff, nổ Mưa Đạn và Đọa Đày rồi chui Va Li Phù Thủy trốn. Trơn, lì, và cuối trận có Cheat Death là càng khó chết.  
 14,1% số trận · thắng 44,2%
 
 | Khung | Trang bị | Ghi chú |
@@ -2335,6 +2825,16 @@ Max Áo Choàng Bay trước. Dồn sát thương bằng chiêu, lên đồ gi�
 | Tuỳ chọn của tác giả | Extra Spirit, Enchanter's Emblem, Improved Spirit, Boundless Spirit, Ethereal Shift, Spiritual Overflow, Diviner's Kevlar | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Mở Va Li Phù Thủy để có đường thoát ngay từ đầu, rồi max Áo Choàng Bay. Lối này pha thêm súng tầm gần so với Pocket thuần phép: Close Quarters, Swift Striker ăn buff súng của Áo Choàng Bay, còn chiêu lo phần nổ.
+
+Đi lane: Extra Regen và Restorative Shot để hồi máu mà vẫn bắn đổi máu. Close Quarters vì Pocket hay áp sát. Mystic Burst cho mỗi phát áo nổ thêm, Battle Vest làm áo giáp mặc định. Đẩy lane xong thì Monster Rounds farm rừng rồi lên Cultist Sacrifice.
+
+Mốc sức mạnh: Swift Striker phút 13 làm súng đau khi có buff áo. Warp Stone và Duration Extender gắn vào Áo Choàng Bay quanh phút 17 đến 18. Tankbuster phút 19 rồi Compress Cooldown gắn vào Áo Choàng Bay phút 20 là lúc combo ra đều tay. Superior Cooldown và Majestic Leap phút 23 mở ra pha bay vào giữa giao tranh.
+
+Giao tranh: Đứng rìa, chờ địch tụ lại. Majestic Leap bay lên rồi đáp vào giữa để bật Đọa Đày, xả Mưa Đạn, bắn súng ăn buff, rồi chui va li khi bị dồn. Mục tiêu là tướng máu giấy hàng sau.
+
+Combo & mẹo: Áo Choàng Bay vào, bắn vài loạt, Mưa Đạn, Đọa Đày, Va Li Phù Thủy chờ hồi. Mystic Expansion gắn vào Mưa Đạn cho dễ trúng. Tác giả dặn Cheat Death có thể mua sớm hơn mốc ghi. Lúc va li đang hồi thì Counterspell để gạt chiêu. Bị câm lặng nhiều thì Dispel Magic, gặp Mo & Krill thì Indomitable.
+
 Nâng kỹ năng: max Áo Choàng Bay, rồi Va Li Phù Thủy, rồi Đọa Đày, rồi Mưa Đạn.
 Hết ô thì bán theo thứ tự: Extra Regen, Restorative Shot, Close Quarters.
 Không nên mua: Battle Vest, Cultist Sacrifice, Transcendent Cooldown (thắng thấp hơn món cùng giá).
@@ -2384,7 +2884,7 @@ Thắng chung **54,8%** (hạng 7/44)
 
 ### RATATATATA · Gun
 
-Max Giáp Chuột Hoàng Gia trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
+Vua Chuột khoác giáp phế liệu đứng tuyến đầu, dội đạn ngược lại kẻ bắn mình, rồi cắm cờ Chuột Quốc cho cả đội cùng xả. Lối súng trâu bò, càng bị bắn càng vui.  
 24,2% số trận · thắng 56,4%
 
 | Khung | Trang bị | Ghi chú |
@@ -2402,6 +2902,16 @@ Max Giáp Chuột Hoàng Gia trước. Đứng tầm an toàn xả đạn liên 
 | Tuỳ chọn của tác giả | Cultist Sacrifice, Escalating Resilience, Superior Cooldown, Plated Armor, Transcendent Cooldown, Vampiric Burst, Frenzy | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Giáp Chuột Hoàng Gia được max trước, giáp cho lá chắn theo máu và có thể dội đạn khi còn giáp. Lựu Đạn Phế Liệu lấy điểm đầu để cấu và mang phù phép, Bầy Chuột cắn mục tiêu và trừ chỉ số, Chuột Quốc Muôn Năm cắm cờ tăng sức cho đồng minh quanh đó. Đồ dồn vào súng, máu và chống đạn.
+
+Đi lane: Monster Rounds để dọn lính và chịu ít sát thương từ lính. High-Velocity Rounds rất cần vì đạn bay chậm. Extra Health làm giáp dày hơn, Extra Regen bù cho những cú cấu lặt vặt mà giáp không đỡ. Opening Rounds và Rapid Rounds làm súng có cảm giác hẳn.
+
+Mốc sức mạnh: Titanic Magazine phút 11 cho băng đạn gấp đôi. Ballistic Enchantment gắn vào Lựu Đạn Phế Liệu phút 21, ném lựu đạn trúng tướng là thêm sát thương súng. Berserker phút 24 là cú nhảy lớn vì bạn đứng trước ăn đòn suốt.
+
+Giao tranh: Đứng tuyến đầu, bật giáp và để địch bắn vào giáp. Bắn tank hoặc mục tiêu gần nhất. Cắm cờ khi cả đội đã vào trận, đứng dưới cờ mà đánh. Giáp không đỡ phép nên gặp đội phép thì cẩn thận.
+
+Combo & mẹo: Lựu Đạn Phế Liệu, Bầy Chuột bám mục tiêu, bật Giáp rồi xả đạn, cắm cờ khi giao tranh nổ ra. Ballistic cộng Berserker trong giao tranh, Rift hay Mid Boss là chồng sát thương súng rất nhanh. Siphon Bullets là món mạnh nhất cho giao tranh tuyến đầu kéo dài. Gặp đội súng thì Juggernaut rồi Plated Armor, gần như bất tử trước đạn. Gặp đội phép thì Spirit Resilience, Witchmail hoặc Spellbreaker sớm hơn.
+
 Nâng kỹ năng: max Giáp Chuột Hoàng Gia, rồi Lựu Đạn Phế Liệu, rồi Bầy Chuột, rồi Chuột Quốc Muôn Năm!.
 Hết ô thì bán theo thứ tự: Monster Rounds, Extra Regen, Opening Rounds, Swift Striker, High-Velocity Rounds.
 Không nên mua: Cultist Sacrifice, Plated Armor (thắng thấp hơn món cùng giá).
@@ -2411,7 +2921,7 @@ Số liệu 30 ngày: 12,9% số trận của tướng dùng build này, thắng
 
 ### Build Vua Chuột Chuẩn Không Cần Chỉnh · Tank
 
-Max Lựu Đạn Phế Liệu trước. Lên máu và kháng thật dày, lao vào trước giữ giao tranh.  
+Vua Chuột khoác giáp chắp vá đứng hàng đầu, ai bắn vào là ăn đạn dội ngược, trong khi lựu đạn phế liệu nổ liên hồi dưới chân địch. Lối tank lì, đứng dưới cờ Chuột Quốc là cả đội cùng trâu.  
 22,9% số trận · thắng 54,6%
 
 | Khung | Trang bị | Ghi chú |
@@ -2430,6 +2940,16 @@ Max Lựu Đạn Phế Liệu trước. Lên máu và kháng thật dày, lao v�
 | Tuỳ chọn của tác giả | Grit, Spirit Shielding, Healbane, Bullet Resilience, Superior Cooldown, Transcendent Cooldown | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Lối này cho Rat King làm tuyến đầu: Giáp Chuột Hoàng Gia cho lá chắn theo máu tối đa và dội đạn ngược về kẻ bắn. Vì vậy đồ ưu tiên máu, kháng và các món kiếm sát thương từ việc bị đánh. Nâng: Lựu Đạn Phế Liệu hai điểm, Giáp Chuột Hoàng Gia hai điểm, Bầy Chuột, rồi max Lựu Đạn Phế Liệu trước, sau đó Giáp Chuột Hoàng Gia, Chuột Quốc Muôn Năm! và Bầy Chuột.
+
+Đi lane: Đạn Rat King bay chậm nên High-Velocity Rounds lên trước. Extra Health là món luôn đáng vì máu càng nhiều giáp càng dày. Opening Rounds cấu đứa còn khỏe. Sprint Boots vì Rat King đi chậm. Lane bị ép thì Extra Regen. Monster Rounds giúp dọn lính, tác giả muốn lên sớm Cultist Sacrifice để ăn trại quái lớn ngay khi hồi.
+
+Mốc sức mạnh: Fortitude và Bullet Lifesteal phút 15 cho bạn đi roam và đánh liên tục. Ballistic Enchantment phù phép vào Lựu Đạn Phế Liệu phút 20, lựu đạn nổ trúng tướng nào là súng mạnh thêm. Berserker phút 23 biến mỗi đòn nhận vào thành sát thương súng. Siphon Bullets cuối trận là món mạnh nhất cho giao tranh kéo dài.
+
+Giao tranh: Đứng trước đội, chiếm chỗ cho đồng đội bắn. Cắm cờ Chuột Quốc Muôn Năm! ở chỗ đội mình đánh nhau, đồng minh gần cờ được tăng sức, miễn làm chậm và giảm sát thương phải chịu. Mục tiêu bắn là tank hoặc đứa gần nhất. Giáp chỉ dội đạn, không đỡ phép, nên gặp đội phép thì lấy Spirit Resilience hoặc Spellbreaker.
+
+Combo & mẹo: Bật Giáp Chuột Hoàng Gia, ném Lựu Đạn Phế Liệu vào cụm địch, có thể đấm cho lựu đạn văng tới đúng chỗ, thả Bầy Chuột bám đứa định chạy, xả súng. Spellslinger cuối trận: bấm chiêu xen giữa các loạt bắn để giữ cộng dồn. Juggernaut là món chống súng hợp nhất vì bạn muốn địch bắn vào giáp. Bị làm chậm văng khỏi cờ thì Dispel Magic rồi chạy về.
+
 Nâng kỹ năng: max Lựu Đạn Phế Liệu, rồi Giáp Chuột Hoàng Gia, rồi Chuột Quốc Muôn Năm!, rồi Bầy Chuột.
 Hết ô thì bán theo thứ tự: Extra Regen.
 Không nên mua: Cultist Sacrifice, Healbane, Spirit Shielding, Counterspell, Bullet Resilience, Metal Skin, Return Fire, Plated Armor, Unstoppable (thắng thấp hơn món cùng giá).
@@ -2465,7 +2985,7 @@ Số liệu 30 ngày: 8,9% số trận của tướng dùng build này, thắng 
 
 ### Vua Chuột Số 1 Bắc Mỹ · Gun
 
-Max Giáp Chuột Hoàng Gia trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
+Rat King cầm súng đứng mũi chịu sào: khoác giáp chuột dội đạn ngược lại, ném lựu đạn phế liệu, thả bầy chuột cắn và cắm cờ cho cả team xông lên. Càng bị bắn càng trả đòn đau.  
 14,4% số trận · thắng 55,8%
 
 | Khung | Trang bị | Ghi chú |
@@ -2485,6 +3005,16 @@ Max Giáp Chuột Hoàng Gia trước. Đứng tầm an toàn xả đạn liên 
 | Tuỳ chọn của tác giả | Extra Regen, Restorative Shot, Greater Expansion, Superior Duration, Transcendent Cooldown, Frenzy | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Đây là Rat King súng nhưng đứng trước. Giáp Chuột Hoàng Gia cho lá chắn theo máu tối đa và dội đạn ngược về kẻ bắn, nên bạn muốn địch bắn vào mình. Lựu Đạn Phế Liệu và Bầy Chuột cấu máu, Chuột Quốc Muôn Năm! cho team miễn làm chậm và giảm sát thương. Mở Lựu Đạn Phế Liệu hai cấp, dồn Giáp Chuột Hoàng Gia lên tối đa trước, Lựu Đạn Phế Liệu và Bầy Chuột tiếp theo, chiêu cuối nâng cuối.
+
+Đi lane: Monster Rounds dọn lính nhanh. High-Velocity Rounds vì đạn Rat King bay chậm. Opening Rounds bắn đau lên đứa còn nhiều máu. Extra Health rẻ mà luôn đáng: máu càng nhiều, giáp càng dày.
+
+Mốc sức mạnh: Fortitude quanh phút mười bốn cho giáp dày hơn và hồi máu giữa các pha. Ballistic Enchantment phù phép vào Lựu Đạn Phế Liệu phút mười chín: mỗi tướng dính nổ là cộng thêm sát thương súng một lúc. Cuối trận Berserker, rồi Siphon Bullets, món mạnh nhất cho giao tranh tuyến đầu kéo dài.
+
+Giao tranh: Bật giáp, đứng trước, cho địch bắn vào để đạn dội ngược. Ném lựu đạn vào cụm, thả chuột lên đứa đang chạy. Giáp không đỡ phép, nên gặp đội phép thì khung kháng phép là bắt buộc. Juggernaut tốt hơn Plated Armor vì bạn muốn đạn trúng giáp chứ không muốn làm lệch đi, trừ khi đội địch toàn súng và giáp đã max.
+
+Combo & mẹo: Bật giáp, Lựu Đạn Phế Liệu, đánh cận chiến để đẩy lựu đạn văng về phía địch, Bầy Chuột, xả đạn. Compress Cooldown phù phép vào Giáp Chuột Hoàng Gia để bật giáp thường hơn. Bị làm chậm văng khỏi tầm cờ thì Dispel Magic rồi chạy về đứng dưới cờ. Không chắc mua món giải gì thì cứ Dispel Magic.
+
 Nâng kỹ năng: max Giáp Chuột Hoàng Gia, rồi Lựu Đạn Phế Liệu, rồi Bầy Chuột, rồi Chuột Quốc Muôn Năm!.
 Không nên mua: Cultist Sacrifice, Plated Armor, Metal Skin, Counterspell, Unstoppable (thắng thấp hơn món cùng giá).
 Build gốc: NA #1 RAT KING - Shmuck (114.145 trận).
@@ -2493,7 +3023,7 @@ Số liệu 30 ngày: 7,7% số trận của tướng dùng build này, thắng 
 
 ### Vua Chuột Kiểu Oses · Gun
 
-Max Bầy Chuột trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
+Rat King đứng mũi chịu sào: khoác Giáp Chuột Hoàng Gia dội đạn ngược, sấy súng vào mặt rồi cắm cờ Chuột Quốc cho cả team. Lối súng trâu, càng bị bắn càng vui.  
 11,1% số trận · thắng 53,5%
 
 | Khung | Trang bị | Ghi chú |
@@ -2512,6 +3042,16 @@ Max Bầy Chuột trước. Đứng tầm an toàn xả đạn liên tục, đ�
 | Tuỳ chọn của tác giả | Close Quarters, Blood Tribute, Plated Armor, Frenzy | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Giáp Chuột Hoàng Gia nâng trước. Giáp dày theo máu tối đa và dội đạn ngược khi còn, nên đồ máu và đồ súng đi cùng nhau. Bầy Chuột nâng sau để cắn và bóc dần địch.
+
+Đi lane: Monster Rounds để dọn lính và đỡ dame lính. Opening Rounds cấu lane đau, Extra Health cho giáp dày. Sprint Boots vì Rat King đi chậm. Close Quarters là lựa chọn ổn khi lane đánh gần.
+
+Mốc sức mạnh: Rapid Rounds phút 11 và Swift Striker phút 12 làm Rat King bắn khác hẳn vì súng gốc khá chậm. Fortitude phút 17 cho giáp dày và hồi giữa các pha. Berserker phút 24 biến mọi đòn ăn vào thành dame súng.
+
+Giao tranh: Bạn đứng trước, bật giáp, để địch bắn vào giáp mà dội ngược. Cắm cờ Chuột Quốc Muôn Năm ở chỗ team sắp giao tranh, đồng đội đứng quanh cờ được buff. Bị làm chậm văng khỏi cờ thì Dispel Magic rồi quay về. Giáp chỉ đỡ đạn, không đỡ phép, nên đội phép thì cần kháng phép.
+
+Combo & mẹo: Giáp, Lựu Đạn Phế Liệu, đánh cận chiến để đẩy lựu đạn, Bầy Chuột, rồi sấy. Compress Cooldown phù phép vào Giáp Chuột Hoàng Gia để bật giáp thường hơn. Siphon Bullets mạnh nhất cho giao tranh tuyến đầu kéo dài. Juggernaut tốt hơn Plated Armor vì bạn muốn bị bắn vào giáp.
+
 Nâng kỹ năng: max Bầy Chuột, rồi Giáp Chuột Hoàng Gia, rồi Chuột Quốc Muôn Năm!, rồi Lựu Đạn Phế Liệu.
 Không nên mua: Plated Armor, Counterspell (thắng thấp hơn món cùng giá).
 Build gốc: twitch.tv/oses (88.480 trận).
@@ -2551,7 +3091,7 @@ Thắng chung **45,9%** (hạng 37/44)
 
 ### Săn Luôn Thằng Đi Săn · AP
 
-Max Dao Găm Răng Cưa trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Shiv phép rải dao chảy máu khắp nơi, lướt vào chém rồi chờ đối thủ tụt đủ máu là tung Đòn Kết Liễu. Lối này trâu nhờ hoãn sát thương và hồi máu từ chiêu, đánh càng lâu càng lì.  
 25,8% số trận · thắng 46,6%
 
 | Khung | Trang bị | Ghi chú |
@@ -2568,6 +3108,16 @@ Max Dao Găm Răng Cưa trước. Dồn sát thương bằng chiêu, lên đồ 
 | Tuỳ chọn của tác giả | Mystic Burst, Grit, Tankbuster, Spirit Snatch, Ethereal Shift, Leech, Plated Armor | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Dao Găm Răng Cưa được max trước, mỗi con dao trúng là thêm một lớp chảy máu. Lướt Chém để vào và giảm chỉ số địch, Trì Hoãn Sát Thương để chịu đòn lì hơn, Đòn Kết Liễu nâng sớm để dứt điểm. Đồ dồn vào phép, hồi máu từ chiêu và giảm hồi chiêu để dao bay liên tục.
+
+Đi lane: Restorative Shot nếu bạn bắn trúng đều, không thì Extra Regen. Extra Charge cho thêm một con dao để cấu, ném hết dao rồi Lướt Chém vào là đổi máu cực lời. Spirit Strike thêm sát thương cho cú đấm sau khi lướt.
+
+Mốc sức mạnh: Cold Front phút 11 cộng với Lướt Chém nâng cấp là mốc mạnh ở lane. Decay phút 16 cho sát thương đều đặn kể cả khi dao trượt. Radiant Regeneration phút 18 làm Shiv cứ bấm chiêu là hồi máu và chạy nhanh, đánh nhau dai như đỉa.
+
+Giao tranh: Đứng tuyến giữa, ném dao lên nhiều người để chồng chảy máu. Lướt Chém vào khi địch đã dùng khống chế. Ưu tiên kẻ máu thấp để kết liễu, có Trì Hoãn Sát Thương thì đừng ngại ăn đòn, nhưng nhớ kích hoạt để xoá phần đang hoãn trước khi nó trừ hết máu.
+
+Combo & mẹo: Ném dao, Cold Front làm chậm, Lướt Chém xuyên qua, đấm một cú, ném tiếp dao rồi Đòn Kết Liễu. Compress Cooldown gắn vào Dao Găm Răng Cưa để dao về nhanh. Ethereal Shift bấm lúc phần sát thương hoãn đầy là xoá sạch. Gặp đội hồi máu thì Healbane rồi Spirit Burn, gặp khống chế cứng thì Reactive Barrier lên Indomitable hoặc Unstoppable, gặp phép dồn thì Spellbreaker.
+
 Nâng kỹ năng: max Dao Găm Răng Cưa, rồi Lướt Chém, rồi Đòn Kết Liễu, rồi Trì Hoãn Sát Thương.
 Hết ô thì bán theo thứ tự: Extra Regen, Restorative Shot.
 Không nên mua: Metal Skin, Healing Rite (thắng thấp hơn món cùng giá).
@@ -2577,7 +3127,7 @@ Số liệu 30 ngày: 13,4% số trận của tướng dùng build này, thắng
 
 ### Đồ Tể Có Súng · Gun
 
-Max Dao Găm Răng Cưa trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
+Shiv đồ tể có súng: ném dao cho địch chảy máu, lướt chém sát mặt, xả đạn tầm gần rồi kết liễu đứa thấp máu. Vừa lì đòn vừa đau, kiểu đánh xáp lá cà.  
 22,4% số trận · thắng 46,2%
 
 | Khung | Trang bị | Ghi chú |
@@ -2595,6 +3145,16 @@ Max Dao Găm Răng Cưa trước. Đứng tầm an toàn xả đạn liên tục
 | Tuỳ chọn của tác giả | Rebuttal, Rapid Recharge, Torment Pulse, Arctic Blast, Spellbreaker, Frenzy | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Shiv sống bằng việc đánh nhau liên tục. Dao Găm Răng Cưa cho chảy máu, Lướt Chém áp sát, Trì Hoãn Sát Thương giữ mạng, Đòn Kết Liễu dọn đứa thấp máu. Dồn Dao Găm Răng Cưa lên tối đa trước, kế đó Đòn Kết Liễu, Trì Hoãn Sát Thương, Lướt Chém nâng cuối.
+
+Đi lane: Restorative Shot cho hồi máu đều khi bắn đúng lúc hồi chiêu. Close Quarters ăn thêm sát thương vì Lướt Chém luôn kết thúc sát mặt địch. Cold Front làm chậm và tích Cuồng Nộ, đi với Lướt Chém cấp hai là lane rất khỏe. Battle Vest giữ trên ngưỡng máu để có thêm kháng khi đầu trận toàn đạn bay.
+
+Mốc sức mạnh: Decay quanh phút mười ba tích Cuồng Nộ đều tay kể cả khi ném dao trượt. Healbane cùng lúc cắt hồi máu, hạ được đứa đang dính là hồi một cục, ăn khớp với Đòn Kết Liễu. Express Shot và Hunter's Aura tầm phút hai mươi là lúc Shiv bắt đầu bắt lẻ ai cũng thắng.
+
+Giao tranh: Đứng tuyến hai, chờ tank địch xả chiêu rồi lướt vào đứa máu giấy. Bị dồn thì kích Trì Hoãn Sát Thương để xóa bớt phần sát thương đang hoãn. Thấy ai thấp máu là Đòn Kết Liễu ngay. Bị khống chế nhiều thì nhìn khung giải khống chế, một cú choáng trên đường lao vào là hỏng combo.
+
+Combo & mẹo: Express Shot mở màn từ xa, Dao Găm Răng Cưa, Lướt Chém áp sát, bắn tầm gần cho Close Quarters ăn, Cold Front giữ chân, rồi Đòn Kết Liễu. Đội địch nhiều súng thì Metal Skin hoặc Bullet Resilience đều ổn, Juggernaut giờ mặc định trước Plated Armor. Mystic Reverb phù phép vào Lướt Chém để thêm sát thương, làm chậm và tích Cuồng Nộ nhanh hơn.
+
 Nâng kỹ năng: max Dao Găm Răng Cưa, rồi Đòn Kết Liễu, rồi Trì Hoãn Sát Thương, rồi Lướt Chém.
 Hết ô thì bán theo thứ tự: Restorative Shot, Close Quarters.
 Không nên mua: Arctic Blast, Plated Armor (thắng thấp hơn món cùng giá).
@@ -2640,7 +3200,7 @@ Số liệu 30 ngày: 9,7% số trận của tướng dùng build này, thắng 
 
 ### Một Dao Về Nhà Ngủ · AP
 
-Max Dao Găm Răng Cưa trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Shiv phép kiểu đồ tể: ném Dao Găm Răng Cưa cho chảy máu, Lướt Chém áp sát, gánh đòn bằng Trì Hoãn Sát Thương, rồi Đòn Kết Liễu tiễn đứa thấp máu về nhà ngủ. Lì đòn, lao vào, chém xong là đi.  
 17,4% số trận · thắng 44,0%
 
 | Khung | Trang bị | Ghi chú |
@@ -2657,6 +3217,16 @@ Max Dao Găm Răng Cưa trước. Dồn sát thương bằng chiêu, lên đồ 
 | Tuỳ chọn của tác giả | Cold Front, Spirit Shielding, Enduring Speed, Titanic Magazine, Arctic Blast, Ethereal Shift | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Max Dao Găm Răng Cưa trước để chảy máu cộng dồn và tích Cuồng Nộ đều đặn. Đòn Kết Liễu nâng sớm từ cấp 6 để mỗi lần chém đứa thấp máu thêm chắc. Trì Hoãn Sát Thương là bộ giáp, phần sát thương bị hoãn có thể xóa đi khi kích hoạt.
+
+Đi lane: Restorative Shot vì Shiv lúc nào cũng muốn đánh nhau. Close Quarters ăn thêm sát thương ngay sau Lướt Chém. Bullet Resist Shredder để dao và Lướt Chém cắt kháng đạn cho cả đội. Battle Vest vì đầu trận chủ yếu ăn đạn.
+
+Mốc sức mạnh: Cold Front phút 11 làm chậm và tích Cuồng Nộ. Decay phút 13 là món phép chủ chốt, tích Cuồng Nộ chắc kể cả khi dao trượt. Hunter's Aura phút 18 và Express Shot phút 20 cho pha đấu tay đôi gần như thắng chắc. Arctic Blast phút 29 đóng băng rồi làm chậm.
+
+Giao tranh: Vào sau tank, ném dao vào đứa đứng ngoài rồi Lướt Chém áp sát. Mục tiêu là carry và tướng máu giấy. Ăn đòn bằng Trì Hoãn Sát Thương, khi phần hoãn quá nhiều thì kích hoạt để xóa. Đầy Cuồng Nộ là Đòn Kết Liễu đứa thấp máu nhất.
+
+Combo & mẹo: Tác giả chốt chuỗi đơn giản: Lướt Chém, Arctic Blast, rồi bắn. Dao Găm Răng Cưa mở màn, Decay lên mục tiêu, Đòn Kết Liễu khi nó đủ thấp. Healbane đi cùng Đòn Kết Liễu, hạ được đứa đang dính là hồi máu lớn. Bị choáng giữa đường lao là hỏng combo, nên đội nhiều khống chế thì Indomitable hoặc Unstoppable. Ethereal Shift vừa miễn sát thương vừa xóa phần đang hoãn.
+
 Nâng kỹ năng: max Dao Găm Răng Cưa, rồi Đòn Kết Liễu, rồi Trì Hoãn Sát Thương, rồi Lướt Chém.
 Hết ô thì bán theo thứ tự: Restorative Shot, Close Quarters.
 Không nên mua: Arctic Blast, Plated Armor, Slowing Hex, Metal Skin, Titanic Magazine (thắng thấp hơn món cùng giá).
@@ -2666,7 +3236,7 @@ Số liệu 30 ngày: 9,0% số trận của tướng dùng build này, thắng 
 
 ### BLEEDING HEART · Gun
 
-Max Dao Găm Răng Cưa trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
+Shiv kiểu đồ tể chảy máu: ném dao cho đối thủ rỉ máu từng giọt, lướt chém vào cấu thêm, đủ Cuồng Nộ thì tung Đòn Kết Liễu dọn dẹp. Ăn đòn thì có Trì Hoãn Sát Thương lo, đau để mai tính.  
 15,8% số trận · thắng 47,1%
 
 | Khung | Trang bị | Ghi chú |
@@ -2684,6 +3254,16 @@ Max Dao Găm Răng Cưa trước. Đứng tầm an toàn xả đạn liên tục
 | Tuỳ chọn của tác giả | Tankbuster, Arctic Blast, Ethereal Shift, Leech, Infuser, Mystic Reverb, Plated Armor | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Max Dao Găm Răng Cưa trước. Mỗi con dao trúng thêm là cộng dồn chảy máu và làm mới thời gian, nên ném đều tay là đối thủ mất máu liên tục. Lướt Chém lo áp sát và giảm chỉ số đối thủ, Đòn Kết Liễu nâng sớm từ cấp 6. Đồ trộn món phép như Decay, Mystic Vulnerability với đồ lì để đứng giữa giao tranh.
+
+Đi lane: Restorative Shot hồi máu vì Shiv lúc nào cũng muốn đánh nhau. Extra Charge thêm một con dao, ném hết dao rồi Lướt Chém vào. Mystic Burst làm cú lướt đổi máu đau hơn. Cold Front phút 9 gây dame kèm làm chậm để tích Cuồng Nộ. Monster Rounds mua sớm để farm rừng nhanh.
+
+Mốc sức mạnh: Healbane hoặc Enchanter's Emblem mua đầu tiên giữa trận, tác giả ưu tiên hai món này. Decay phút 16 tích Cuồng Nộ đều kể cả khi ném dao trượt. Compress Cooldown và Torment Pulse quanh phút 23 đến 24 cho Shiv đứng gần mà tích nộ liên tục.
+
+Giao tranh: Đứng tầm trung ném dao cấu, khi đối thủ thấp máu thì Lướt Chém vào. Mục tiêu là đứa đang chảy máu nhiều nhất. Bật Trì Hoãn Sát Thương khi bị dồn để xoá bớt phần dame đang hoãn. Đủ Cuồng Nộ thì kết liễu đứa thấp máu rồi chọn đứa tiếp theo.
+
+Combo & mẹo: Dao Găm Răng Cưa vài lượt → Cold Front làm chậm → Lướt Chém → Đòn Kết Liễu → Trì Hoãn Sát Thương để xoá dame đang hoãn. Compress Cooldown đặt vào Lướt Chém cho lướt dày hơn. Ethereal Shift bấm để miễn sát thương khi phần dame hoãn đang dồn. Dispel Magic có thể đổi Counterspell tuỳ trận. Gặp đội súng thì Juggernaut, bị khoá nhiều thì Reactive Barrier hoặc Unstoppable.
+
 Nâng kỹ năng: max Dao Găm Răng Cưa, rồi Lướt Chém, rồi Đòn Kết Liễu, rồi Trì Hoãn Sát Thương.
 Hết ô thì bán theo thứ tự: Monster Rounds, Restorative Shot, Extra Charge.
 Không nên mua: Arctic Blast, Plated Armor, Metal Skin (thắng thấp hơn món cùng giá).
@@ -2697,7 +3277,7 @@ Thắng chung **46,6%** (hạng 35/44)
 
 ### À Hú, Săn em vào lúc tối nay · Tank
 
-Max Lời Nguyền Người Sói trước. Lên máu và kháng thật dày, lao vào trước giữ giao tranh.  
+Silver đi săn đêm: bắn sát mặt, đá bay, trói chân rồi hóa sói khi khát máu đầy. Lối tank đánh gần, càng ít máu càng hung dữ.  
 22,5% số trận · thắng 45,5%
 
 | Khung | Trang bị | Ghi chú |
@@ -2712,6 +3292,16 @@ Max Lời Nguyền Người Sói trước. Lên máu và kháng thật dày, lao
 | Tuỳ chọn của tác giả | Lifestrike, Frenzy, Phantom Strike, Silencer, Indomitable, Plated Armor | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Xả Trọn Băng nâng trước, nạp đạn tức thì và mấy phát bắn sau gây thêm dame theo máu mục tiêu. Từ cấp sáu thì đổ điểm vào Lời Nguyền Người Sói. Đồ thiên về đánh gần, làm chậm và sống dai để lao vào đầu.
+
+Đi lane: Restorative Shot gần như luôn mua đầu tiên, súng Silver hồi rất tốt khi bắn trúng tướng. Melee Lifesteal kích bằng Cú Đá Bốt. Close Quarters cho dame chắc vì Silver lúc nào cũng đứng sát.
+
+Mốc sức mạnh: Stalker phút 9 cho đuổi dai và nhìn xuyên tường. Hunter's Aura phút 19 là mốc giữa trận quan trọng nhất cho đánh gần. Point Blank phút 22 là nguồn dame súng chính, dạng sói gần như lúc nào cũng kích.
+
+Giao tranh: Đánh ở tuyến đầu, gây dame để tích khát máu, tụt máu càng tích nhanh. Khi đầy thì biến sói lao vào đứa máu giấy. Dây Ném Trói Chân khóa đứa định lướt chạy. Đội địch nhiều khống chế thì bật Unstoppable trước khi lao vào ở dạng sói.
+
+Combo & mẹo: Dây Ném Trói Chân, Cú Đá Bốt, Xả Trọn Băng xả sát mặt, rồi Lời Nguyền Người Sói. Frenzy đi cùng dạng sói vì dưới nửa máu là bùng chỉ số. Phantom Strike để bắt lẻ rồi biến sói. Gặp Lady Geist, Pocket, Shiv, Mina, Victor thì Silencer rất mạnh. Gặp Victor, Lady Geist hồi nhiều thì Inhibitor.
+
 Nâng kỹ năng: max Lời Nguyền Người Sói, rồi Xả Trọn Băng, rồi Cú Đá Bốt, rồi Dây Ném Trói Chân.
 Hết ô thì bán theo thứ tự: Restorative Shot.
 Không nên mua: Metal Skin, Plated Armor (thắng thấp hơn món cùng giá).
@@ -2721,7 +3311,7 @@ Số liệu 30 ngày: 12,2% số trận của tướng dùng build này, thắng
 
 ### Súng Dí Sát Mặt · Gun
 
-Max Lời Nguyền Người Sói trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
+Silver dí súng sát mặt: trói chân, đá bốt, xả trọn băng tầm gần rồi hóa sói khi khát máu đầy. Lối đánh gần, càng tụt máu càng hung.  
 19,8% số trận · thắng 45,9%
 
 | Khung | Trang bị | Ghi chú |
@@ -2738,6 +3328,16 @@ Max Lời Nguyền Người Sói trước. Đứng tầm an toàn xả đạn li
 | Tuỳ chọn của tác giả | Bullet Resist Shredder, Warp Stone, Phantom Strike, Plated Armor, Silencer | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Silver không đứng xa bắn tỉa. Bạn áp sát, giữ mục tiêu bằng làm chậm và trói chân, đánh cho Lời Nguyền Người Sói tích đầy rồi hóa sói dọn trận. Mở Xả Trọn Băng hai cấp và Cú Đá Bốt, sau đó dồn Lời Nguyền Người Sói lên tối đa sớm nhất, Cú Đá Bốt và Dây Ném Trói Chân nâng tiếp, Xả Trọn Băng lên cấp cuối.
+
+Đi lane: Restorative Shot gần như luôn mua đầu, súng Silver làm nó hồi rất tốt, nhớ bắn trúng tướng. Melee Lifesteal kích được bằng Cú Đá Bốt. Close Quarters là sát thương rẻ mà chắc cho kiểu đánh gần. Stalker làm địch lộ xuyên tường và cho bạn tốc chạy.
+
+Mốc sức mạnh: Slowing Hex và Slowing Bullets quanh phút mười bốn là lúc địch không còn chạy thoát. Point Blank và Hunter's Aura tầm phút mười tám, mười chín là mốc súng chính: đứng gần là đau, tay đôi còn đau gấp đôi. Cuối trận Superior Duration giữ dạng sói lâu hơn hẳn.
+
+Giao tranh: Đừng là người lao vào đầu tiên khi địch còn đủ chiêu. Chờ một đứa đứng lẻ hoặc lệch vị trí, trói chân nó, áp sát và bắn. Dạng sói to xác nên ăn đòn nhiều, Berserker biến mỗi đòn ăn vào thành sát thương súng. Gặp đội nhiều khống chế thì Unstoppable bật trước khi lao vào.
+
+Combo & mẹo: Slowing Hex, Dây Ném Trói Chân, áp sát, Cú Đá Bốt rồi Xả Trọn Băng. Khát máu tích nhanh hơn khi ít máu, đi cùng Frenzy dưới nửa máu là bùng chỉ số. Duration Extender phù phép vào Lời Nguyền Người Sói để làm sói lâu hơn. Weighted Shots chỉ nên lấy khi đã có giày tốc chạy. Reactive Barrier dính khống chế là có lá chắn, biến sói trước khi lá chắn hết là lời to. Gặp đội sống nhờ chiêu thì Silencer.
+
 Nâng kỹ năng: max Lời Nguyền Người Sói, rồi Cú Đá Bốt, rồi Dây Ném Trói Chân, rồi Xả Trọn Băng.
 Hết ô thì bán theo thứ tự: Restorative Shot.
 Không nên mua: Plated Armor (thắng thấp hơn món cùng giá).
@@ -2747,7 +3347,7 @@ Số liệu 30 ngày: 10,7% số trận của tướng dùng build này, thắng
 
 ### À Hú Hú Hú · Gun/AP
 
-Max Lời Nguyền Người Sói trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
+Silver đánh gần hóa sói: xả súng tầm ngắn, đá bốt, trói chân bằng dây ném, càng ít máu khát máu càng đầy để tự biến thành người sói. Lao vào đánh lộn, máu thấp mới là lúc nguy hiểm nhất.  
 18,2% số trận · thắng 48,7%
 
 | Khung | Trang bị | Ghi chú |
@@ -2763,6 +3363,16 @@ Max Lời Nguyền Người Sói trước. Vừa bắn vừa dùng chiêu, đồ
 | Tuỳ chọn của tác giả | Weighted Shots, Warp Stone, Superior Cooldown, Phantom Strike, Plated Armor, Diviner's Kevlar, Silencer | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Max Xả Trọn Băng trước để nạp đạn tức thì và gây thêm sát thương theo máu mục tiêu. Cú Đá Bốt nâng thứ hai, rồi Lời Nguyền Người Sói. Lối này đánh gần, hồi máu bằng cận chiến và kéo dài dạng sói càng lâu càng tốt.
+
+Đi lane: Restorative Shot gần như luôn mua đầu vì súng Silver hồi rất tốt. Melee Lifesteal kích bằng Cú Đá Bốt, Stalker và Close Quarters cho sát thương đánh gần, địch còn bị lộ xuyên tường.
+
+Mốc sức mạnh: Point Blank phút 12 là nguồn sát thương súng chính. Slowing Hex phút 13 làm chậm và câm chiêu di chuyển, tác giả xem là món tốt nhất trong hầu hết trận. Lifestrike phút 15 cho đấm hồi máu. Hunter's Aura phút 19 và Duration Extender gắn vào Lời Nguyền Người Sói phút 20 là lúc Silver ở dạng sói lâu và đánh rát.
+
+Giao tranh: Đứng tuyến giữa, chờ địch dùng khống chế rồi mới lao. Mục tiêu là tướng máu giấy hoặc carry. Ở dạng sói thì lao thẳng vào đầu, Berserker biến mỗi đòn ăn vào thành sát thương. Đội nhiều khống chế thì bật Unstoppable trước khi vào.
+
+Combo & mẹo: Dây Ném Trói Chân chặn chiêu di chuyển, Slowing Hex, Xả Trọn Băng nạp đầy rồi xả, Cú Đá Bốt kích Melee Lifesteal. Ít máu thì khát máu tích nhanh, Frenzy cũng bùng chỉ số đúng lúc đó. Diviner's Kevlar cho biến sói nhanh, sói lâu và khiên dày. Phantom Strike áp sát và tước súng để bắt lẻ. Gặp đội phép thì Silencer hoặc Spellbreaker, gặp Victor hay Lady Geist thì Inhibitor.
+
 Nâng kỹ năng: max Lời Nguyền Người Sói, rồi Xả Trọn Băng, rồi Cú Đá Bốt, rồi Dây Ném Trói Chân.
 Hết ô thì bán theo thứ tự: Restorative Shot.
 Không nên mua: Plated Armor (thắng thấp hơn món cùng giá).
@@ -2796,7 +3406,7 @@ Số liệu 30 ngày: 8,2% số trận của tướng dùng build này, thắng 
 
 ### Mari, Mother of Silver · AP
 
-Max Lời Nguyền Người Sói trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Silver đánh gần, trói chân, đá văng, rồi khi khát máu đầy thì hoá sói xé xác cả đám. Lối lai sát thủ, đi gank liên tục và càng ít máu càng nguy hiểm.  
 13,0% số trận · thắng 47,4%
 
 | Khung | Trang bị | Ghi chú |
@@ -2815,6 +3425,16 @@ Max Lời Nguyền Người Sói trước. Dồn sát thương bằng chiêu, l�
 | Tuỳ chọn của tác giả | Slowing Hex, Superior Duration, Plated Armor, Healing Tempo, Silencer | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Xả Trọn Băng lấy điểm đầu để nạp đạn tức thì và bắn đau theo máu mục tiêu. Cú Đá Bốt lên sớm, sau đó dồn hết vào Lời Nguyền Người Sói: gây sát thương là tích khát máu, ít máu tích càng nhanh, đầy là hoá sói. Dây Ném Trói Chân chặn kỹ năng di chuyển và thể lực, khoá mục tiêu không cho chạy.
+
+Đi lane: Close Quarters mua trước Stalker nếu lane gặp tướng cận chiến như Abrams, Apollo, Calico. Stalker là món lane ngon nhất, tốc chạy rất bị đánh giá thấp. Grit cho thêm khả năng trụ, lane dễ thì bỏ.
+
+Mốc sức mạnh: Cold Front phút 11 làm chậm và thêm sát thương. Spirit Snatch phút 15 cho thêm kháng và cú đá đau hơn. Point Blank phút 16 là nguồn sát thương súng chính, đạn còn làm chậm. Berserker phút 23 cực hợp vì dạng sói to xác, ăn đòn nhiều là súng càng đau.
+
+Giao tranh: Đi gank kiểu sát thủ, tìm mục tiêu lẻ. Dây Ném Trói Chân khoá chân, áp sát và xả. Khi khát máu đầy thì hoá sói lao vào giữa đội địch. Đừng ngại tụt máu một chút vì đó là lúc khát máu tích nhanh nhất, Frenzy cộng hưởng đúng chỗ này.
+
+Combo & mẹo: Dây Ném Trói Chân, áp sát, Xả Trọn Băng, chèn Cú Đá Bốt, đấm kích Spirit Snatch. Slowing Hex là món mạnh nhất nếu trận cần, đội địch ít kỹ năng di chuyển thì Cold Front hay Bullet Resist Shredder thay được. Diviner's Kevlar cho lá chắn mỗi lần hoá sói. Gặp đội làm chậm như McGinnis thì Enduring Speed. Gặp Infernus hay Mirage thì Dispel Magic. Gặp đội súng thì Juggernaut đi cùng Plated Armor.
+
 Nâng kỹ năng: max Lời Nguyền Người Sói, rồi Dây Ném Trói Chân, rồi Cú Đá Bốt, rồi Xả Trọn Băng.
 Không nên mua: Return Fire, Plated Armor, Decay (thắng thấp hơn món cùng giá).
 Build gốc: Mari, Mother of [regular] Silver (ANNOTATED) (79.115 trận).
@@ -2823,7 +3443,7 @@ Số liệu 30 ngày: 7,1% số trận của tướng dùng build này, thắng 
 
 ### Grrr gâu gâu à húuu · Gun
 
-Max Cú Đá Bốt trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
+Silver sói con hay cắn: áp sát bắn như vả, đá bốt hồi máu, ít máu là khát máu tích nhanh rồi biến sói lao vào xé xác. Lối súng tầm gần, càng đứng sát càng đau, càng thấp máu càng hung.  
 11,3% số trận · thắng 47,5%
 
 | Khung | Trang bị | Ghi chú |
@@ -2840,6 +3460,16 @@ Max Cú Đá Bốt trước. Đứng tầm an toàn xả đạn liên tục, đ�
 | Tuỳ chọn của tác giả | Extra Regen, Extra Health, Warp Stone, Silencer, Diviner's Kevlar | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Silver ở lối này là chiến binh tầm gần. Đồ súng tầm gần như Close Quarters, Stalker, Point Blank cho sát thương to khi bạn đứng sát mục tiêu. Lời Nguyền Người Sói tích khát máu khi gây sát thương, ít máu thì tích nhanh hơn, đầy là tự biến hình. Đồ làm chậm để bám người, đồ hút máu để trụ lại đủ lâu.
+
+Đi lane: Xả Trọn Băng hai cấp đầu để nạp đạn tức thì và cắn theo máu mục tiêu. Restorative Shot mua đầu tiên vì súng của Silver kích nó rất tốt. Melee Lifesteal kích được bằng Cú Đá Bốt, Close Quarters cho sát thương rẻ mà chắc. Stalker phút 8 làm địch lộ xuyên tường và cho bạn chạy nhanh.
+
+Mốc sức mạnh: Lifestrike và Point Blank quanh phút 16 đến 18 là lúc lối đánh gần thật sự có lực. Hunter's Aura phút 24 cho địch quanh bạn giảm kháng đạn và bắn chậm, tay đôi còn nhân đôi. Frenzy cuối trận bùng chỉ số khi dưới nửa máu, đúng lúc khát máu tích nhanh nhất.
+
+Giao tranh: Silver đi chậm, nên Sprint Boots và Enduring Speed để kịp áp sát. Mở pha bằng Dây Ném Trói Chân lên kẻ có kỹ năng chạy, rồi áp sát bắn. Biến sói khi đã ở giữa trận, Berserker biến mọi đòn bạn ăn thành sát thương súng. Địch nhiều khống chế thì bật Unstoppable trước khi lao.
+
+Combo & mẹo: Dây Ném Trói Chân, áp sát, Xả Trọn Băng, Cú Đá Bốt kích Lifestrike, xả tiếp rồi biến sói. Weighted Shots chỉ lấy khi đã có giày tốc chạy. Reactive Barrier cho khiên dày khi dính khống chế, biến sói trước khi khiên hết là lời. Gặp tướng sống nhờ chiêu thì Silencer, đội hồi máu thì Toxic Bullets hoặc Inhibitor.
+
 Nâng kỹ năng: max Cú Đá Bốt, rồi Lời Nguyền Người Sói, rồi Xả Trọn Băng, rồi Dây Ném Trói Chân.
 Hết ô thì bán theo thứ tự: Restorative Shot.
 Build gốc: Grrrr bark bark awoooo! :3 (68.309 trận).
@@ -2852,7 +3482,7 @@ Thắng chung **45,6%** (hạng 41/44)
 
 ### Tia Phép Nổ Bùm Bùm · AP
 
-Max Tia Phép Định Hướng trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Sinclair ảo thuật gia bắn tia: gọi Trợ Lý ra cùng bắn, mỗi lần xả là hai tia phép bay song song nổ bùm bùm. Lối phép dồn tia, thêm lượt và sức mạnh phép để một phát là lane đối diện về nhà.  
 56,7% số trận · thắng 45,5%
 
 | Khung | Trang bị | Ghi chú |
@@ -2867,6 +3497,16 @@ Max Tia Phép Định Hướng trước. Dồn sát thương bằng chiêu, lên
 | Tuỳ chọn của tác giả | Trophy Collector, Arcane Surge, Compress Cooldown, Mystic Vulnerability, Tankbuster, Escalating Exposure, Mystic Reverb, Transcendent Cooldown | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Tia Phép Định Hướng là cây súng thật sự của lối này, càng bay xa càng đau. Khi Trợ Lý Trọn Đời có mặt, trợ lý cũng bắn tia theo, nên mỗi lượt xả là hai tia. Đồ đổ vào sức mạnh phép, thêm lượt tia và kéo dài Trợ Lý.
+
+Đi lane: Extra Spirit là món đầu ngon nhất, Extra Charge cho thêm một lượt tia. Mẹo quan trọng: giữ đủ hai lượt tia, chờ có Trợ Lý rồi mới xả một lần, bắn lẻ là phí. Hồi máu gốc của Sinclair kém, lane bị ép thì Extra Regen.
+
+Mốc sức mạnh: Improved Spirit quanh phút 8 là mốc lớn đầu tiên, dọn được lane đối diện rồi nâng Gậy Ông Đập Lưng Ông và đi gank. Rapid Recharge phút 11 cho ba lượt tia nạp nhanh, đủ sức ép lane và xô trụ. Boundless Spirit phút 22 là lúc tia nổ to thật sự.
+
+Giao tranh: Đứng xa, sau Trợ Lý vài bước để hai tia trúng cùng lúc. Bắn tia từ xa vì tia càng bay xa càng đau. Úm Ba La Thỏ Xì Bùa ném vào cụm để biến chúng thành thỏ, thỏ chịu thêm sát thương và gần như không làm gì được. Bị lao vào thì đổi chỗ với Trợ Lý để thoát.
+
+Combo & mẹo: Gọi Trợ Lý, Úm Ba La Thỏ Xì Bùa, xả hết lượt tia. Gậy Ông Đập Lưng Ông sao chép ult của tướng địch rồi dùng ngược lại chúng, Superior Duration làm nhiều ult cướp được kéo dài hơn. Duration Extender gắn vào Trợ Lý cho trợ lý ở lâu, thêm tia và thêm đường thoát. Hay trượt tia thì Mystic Expansion trước Boundless. Một tia là đủ kích Spirit Burn. Bị khóa nhiều thì Reactive Barrier để sống tới lúc đổi chỗ.
+
 Nâng kỹ năng: max Tia Phép Định Hướng, rồi Gậy Ông Đập Lưng Ông, rồi Úm Ba La Thỏ Xì Bùa, rồi Trợ Lý Trọn Đời.
 Hết ô thì bán theo thứ tự: Extra Regen.
 Không nên mua: Boundless Spirit, Cursed Relic, Knockdown, Transcendent Cooldown, Disarming Hex, Plated Armor, Cultist Sacrifice (thắng thấp hơn món cùng giá).
@@ -2909,7 +3549,7 @@ Số liệu 30 ngày: 11,5% số trận của tướng dùng build này, thắng
 
 ### Ori's CF3 Rework (Fully, FULLY Annotated) · Melee
 
-Max Tia Phép Định Hướng trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
+Sinclair cùng Trợ Lý bắn tia phép đôi, biến địch thành thỏ rồi mượn luôn chiêu cuối của chúng mà đánh lại. Lối phép spam tia, dọn lane nhanh và đi gank sớm như ảo thuật gia ra tay.  
 21,4% số trận · thắng 45,8%
 
 | Khung | Trang bị | Ghi chú |
@@ -2925,6 +3565,16 @@ Max Tia Phép Định Hướng trước. Áp sát đánh cận chiến, đấm l
 | Tuỳ chọn của tác giả | Compress Cooldown, Duration Extender, Superior Duration, Mystic Reverb, Transcendent Cooldown | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Tia Phép Định Hướng được max sớm, đây là nguồn sát thương chính, có Trợ Lý thì trợ lý cũng bắn theo. Trợ Lý Trọn Đời lấy điểm đầu, Gậy Ông Đập Lưng Ông nâng sớm để cướp chiêu cuối địch. Úm Ba La Thỏ Xì Bùa biến cả đám thành thỏ để đồng đội dọn. Đồ dồn vào phép, lượt tia và giảm hồi chiêu.
+
+Đi lane: Extra Charge chỉ để có đủ hai lượt tia, giữ lại chờ lúc Trợ Lý đứng cạnh mới xả. Extra Spirit cho tia to hơn và súng của Trợ Lý bắt đầu có ích. Mystic Burst ăn quái nhỏ và cấu đau. Improved Spirit phút 9 là lúc dọn lane đối diện rồi đi gank ngay.
+
+Mốc sức mạnh: Improved Spirit phút 9 là cú nhảy đầu. Rapid Recharge phút 11 cho ba lượt tia nạp nhanh, quan trọng cả trận. Boundless Spirit phút 22 làm tia, Trợ Lý và chiêu cuối cướp được đều to theo.
+
+Giao tranh: Đứng sau, đặt Trợ Lý ở góc khác để bắn tia hai hướng. Tia càng bay xa càng đau nên đừng đứng quá gần. Khi địch dồn lại, Úm Ba La Thỏ Xì Bùa rồi cả đội dọn. Gậy Ông Đập Lưng Ông nhắm vào tướng có chiêu cuối mạnh nhất bên kia.
+
+Combo & mẹo: Đặt Trợ Lý, xả hết lượt tia, Úm Ba La biến thỏ, rồi dùng chiêu cuối vừa cướp. Compress Cooldown gắn vào Trợ Lý để spam tia, Duration Extender gắn vào Trợ Lý để dịch chuyển xa hơn. Mystic Reverb gắn vào Tia cho nổ thêm lần nữa. Enchanter's Emblem mua liền nếu thắng lane. Gặp Grey Talon, Lash, Mina thì Spirit Resilience, gặp Haze, Infernus thì Debuff Reducer.
+
 Nâng kỹ năng: max Tia Phép Định Hướng, rồi Trợ Lý Trọn Đời, rồi Gậy Ông Đập Lưng Ông, rồi Úm Ba La Thỏ Xì Bùa.
 Không nên mua: Spirit Sap, Restorative Locket, Boundless Spirit, Transcendent Cooldown, Knockdown, Refresher, Disarming Hex, Metal Skin, Bullet Resilience, Plated Armor, Suppressor (thắng thấp hơn món cùng giá).
 Build gốc: Ori's CF3 Rework (Fully, FULLY Annotated) (48.048 trận).
@@ -2963,7 +3613,7 @@ Số liệu 30 ngày: 15,5% số trận của tướng dùng build này, thắng
 
 ### AP · Mực Sống
 
-Max Mực Sống trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Violet lối Mực Sống: bắn mực như súng máy để chiêu và đồ hồi liên tục, đóng băng cả nhóm rồi vẽ choáng từng đứa. Lối phép khống chế, Warp Stone gần như không bao giờ hết hồi.  
 25,1% số trận · thắng 46,6%
 
 | Khung | Trang bị | Ghi chú |
@@ -2980,6 +3630,16 @@ Max Mực Sống trước. Dồn sát thương bằng chiêu, lên đồ giảm 
 | Tuỳ chọn của tác giả | Slowing Hex, Silence Wave, Tankbuster, Spirit Resilience, Ethereal Shift | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Mực Sống nâng trước, trúng là cắt hồi chiêu cả chiêu lẫn đồ bấm. Vì vậy lối này nhồi nhiều đồ bấm: khiên, Mystic Shot, Cold Front, Warp Stone, Disarming Hex. Mực càng trúng nhiều, các nút bấm càng về nhanh.
+
+Đi lane: Restorative Shot giữ máu, mực cũng kích được. Gặp tướng súng mạnh thì Rusted Barrel chĩa vào carry của họ. Grit là khiên rẻ, Extra Charge cho thêm lượt mực, Extra Spirit cho mọi thứ đau hơn.
+
+Mốc sức mạnh: Cold Front phút 10 làm chậm diện rộng nối vào Tranh Tĩnh Vật. Mystic Shot phút 13 là món đáng tiền nhất vì mực cắt hồi nên kích liên tục. Arctic Blast phút 24 là cú tăng dame lớn nhất, địch bị giữ chân nên mực dễ trúng.
+
+Giao tranh: Đứng tầm trung, mở bằng mực, đóng băng cụm địch, rồi vẽ đứa không thoát được. Cảnh Trừu Tượng thả cùng Arctic Blast là gần như không ai chạy được. Bị bắt lúc đang vẽ thì Warp Stone thoát, mực làm nó hồi rất nhanh.
+
+Combo & mẹo: Bắn mực trước khi giao tranh bắt đầu để có lượt bắn tiếp ngay sau khi vẽ choáng. Arctic Blast, Tranh Tĩnh Vật, Mystic Shot, mực, rồi Cảnh Trừu Tượng. Compress Cooldown phù phép vào Cảnh Trừu Tượng. Gặp đội súng mạnh thì giữ Disarming Hex, gặp tướng phép thì Silence Wave. Ethereal Shift né burst hay ult, mực giúp nó về kịp lần hai.
+
 Nâng kỹ năng: max Mực Sống, rồi Cảnh Trừu Tượng, rồi Tranh Tĩnh Vật, rồi Nhập Tâm.
 Hết ô thì bán theo thứ tự: Restorative Shot.
 Không nên mua: Arctic Blast, Slowing Hex, Disarming Hex, Decay (thắng thấp hơn món cùng giá).
@@ -2989,7 +3649,7 @@ Số liệu 30 ngày: 13,2% số trận của tướng dùng build này, thắng
 
 ### Họa Sĩ số 1 Bắc Mỹ · AP
 
-Max Mực Sống trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Violet họa sĩ: bắn Mực Sống liên tục để cắt hồi chiêu, vẽ Tranh Tĩnh Vật lên mặt địch rồi phủ cả trận đánh bằng Cảnh Trừu Tượng. Lối phép sống dai nhờ hồi máu theo mỗi nét cọ.  
 17,3% số trận · thắng 50,6%
 
 | Khung | Trang bị | Ghi chú |
@@ -3007,6 +3667,16 @@ Max Mực Sống trước. Dồn sát thương bằng chiêu, lên đồ giảm 
 | Tuỳ chọn của tác giả | Extra Regen, Spirit Resilience, Bullet Resilience, Greater Expansion, Transcendent Cooldown | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Mực Sống nâng trước vì trúng là giảm hồi chiêu cả chiêu lẫn đồ, càng bắn nhiều càng có nhiều thứ để bấm. Tranh Tĩnh Vật nâng thứ hai, gây dame liên tục khi bạn còn nhìn vào người mẫu. Lối này nghiêng về hồi máu bằng chiêu để đứng vẽ lâu.
+
+Đi lane: Extra Charge cho thêm lượt mực để cấu, Extra Spirit và Improved Spirit cho mọi nét vẽ đau hơn. High-Velocity Rounds giúp mực dễ trúng. Grit là khiên rẻ, mà mực trúng còn làm khiên về nhanh.
+
+Mốc sức mạnh: Mystic Regeneration phút 12 cho Tranh Tĩnh Vật hồi máu liên tục. Radiant Regeneration phút 16 hồi máu và tăng tốc mỗi lần bấm chiêu, Violet bấm suốt nên hồi đều. Rapid Recharge phút 17 cho mực gần như vô hạn.
+
+Giao tranh: Đứng tầm trung, vẽ người mẫu là đứa không né được. Cảnh Trừu Tượng thả giữa giao tranh để che tầm nhìn địch và buff đồng đội. Nhập Tâm kéo vệt mực cho team trượt vào hoặc rút ra. Bị dồn khi đang vẽ thì Spirit Shielding, Weapon Shielding đỡ.
+
+Combo & mẹo: Bắn trước một phát mực mở giao tranh, vẽ Tranh Tĩnh Vật đến khi choáng, lượt mực đã hồi thì bắn tiếp ngay. Compress Cooldown phù phép vào Cảnh Trừu Tượng. Tác giả gợi ý: khó kích Radiant Regeneration thì mua Torment Pulse. Gặp Rem, Abrams thì Healbane, gặp Grey Talon, Lash thì Spellbreaker.
+
 Nâng kỹ năng: max Mực Sống, rồi Cảnh Trừu Tượng, rồi Tranh Tĩnh Vật, rồi Nhập Tâm.
 Build gốc: NA #1 ARTIST - SHMUCK (65.705 trận).
 Số liệu 30 ngày: 9,1% số trận của tướng dùng build này, thắng 50,6%.
@@ -3014,7 +3684,7 @@ Số liệu 30 ngày: 9,1% số trận của tướng dùng build này, thắng 
 
 ### Build Hứa Hẹn 3000 Năm · AP
 
-Max Mực Sống trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Violet vẩy Mực Sống liên tục, trúng phát nào là chiêu với đồ hồi nhanh phát đó, rồi vẽ chân dung đối thủ cho tới khi họ choáng váng. Lối phép họa sĩ, cọ không lúc nào ngơi tay.  
 14,6% số trận · thắng 46,7%
 
 | Khung | Trang bị | Ghi chú |
@@ -3032,6 +3702,16 @@ Max Mực Sống trước. Dồn sát thương bằng chiêu, lên đồ giảm 
 | Tuỳ chọn của tác giả | High-Velocity Rounds, Mystic Vulnerability, Spirit Resilience, Escalating Exposure, Spiritual Overflow | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Lối này xây quanh Mực Sống: bắn trúng là giảm hồi chiêu cả kỹ năng lẫn trang bị. Vì vậy Violet mua nhiều đồ kích hoạt như khiên, Guardian Ward, Divine Barrier để cứ thế bấm liên tục. Nâng: Mực Sống hai điểm, Tranh Tĩnh Vật hai điểm, Nhập Tâm, rồi max Mực Sống, tiếp theo Cảnh Trừu Tượng, Tranh Tĩnh Vật, cuối cùng Nhập Tâm.
+
+Đi lane: Restorative Shot cho chút hồi máu, Mực Sống cũng kích được. Grit là món rẻ ghép lên hai món xanh chính. Extra Charge thêm lượt mực, Extra Spirit cho mọi chiêu và cả lượng hồi từ Tranh Tĩnh Vật. Bị ép mới cần Extra Regen.
+
+Mốc sức mạnh: Mystic Shot phút 12 kích gần như liên tục nhờ Mực Sống giảm hồi, món vàng đáng tiền nhất. Spirit Shielding phút 13 hợp Violet bậc nhất. Rapid Recharge phút 14 cho đủ lượt mực vừa cấu vừa vẽ chặn đường. Tankbuster phút 22 thêm sát thương xuyên kháng.
+
+Giao tranh: Đứng hàng giữa, bắn mực mở giao tranh rồi chọn người mẫu cho Tranh Tĩnh Vật, cứ nhìn là họ chịu sát thương. Mục tiêu là carry địch. Cảnh Trừu Tượng che tầm nhìn và buff đồng minh, kẻ địch rời vòng sẽ bị phạt. Bị bắt lúc đang vẽ thì Warp Stone thoát.
+
+Combo & mẹo: Bắn Mực Sống mở đầu, Tranh Tĩnh Vật lên mục tiêu để vẽ xong là choáng, thả Cảnh Trừu Tượng, rồi bắn mực tiếp để các món hồi lại. Tác giả mách: ném Guardian Ward liên tục mỗi khi hồi xong, mực trúng là nó lại sẵn. Compress Cooldown nên dành cho Cảnh Trừu Tượng. Gặp carry súng như Paige thì Rusted Barrel lên Disarming Hex, gặp Rem, Abrams thì Healbane.
+
 Nâng kỹ năng: max Mực Sống, rồi Cảnh Trừu Tượng, rồi Tranh Tĩnh Vật, rồi Nhập Tâm.
 Hết ô thì bán theo thứ tự: Extra Regen, Restorative Shot.
 Không nên mua: Disarming Hex, Metal Skin, Bullet Resilience, Arctic Blast, Unstoppable, Plated Armor (thắng thấp hơn món cùng giá).
@@ -3071,7 +3751,7 @@ Thắng chung **45,7%** (hạng 39/44)
 
 ### Viscous - Spirit Build · AP
 
-Max Bắn Tóe Chất Nhầy trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Viscous phép thuần: tạt Bắn Tóe Chất Nhầy cho cả đám chậm chân, rồi hoá banh lăn vào làm choáng như quả bowling biết cười. Lối AP max nhớt rồi max banh, dame và hồi máu cùng lên theo sức mạnh phép.  
 23,5% số trận · thắng 44,0%
 
 | Khung | Trang bị | Ghi chú |
@@ -3089,6 +3769,16 @@ Max Bắn Tóe Chất Nhầy trước. Dồn sát thương bằng chiêu, lên �
 | Tuỳ chọn của tác giả | Grit, Trophy Collector, Spirit Shielding, Rescue Beam, Superior Duration, Spirit Resilience, Phantom Strike, Mystic Reverb | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Max Bắn Tóe Chất Nhầy trước, sau đó dồn ngay Linh Thạch Ma Cầu, cuối cùng mới tới cú đấm và khối. Lối này sống bằng AP: nhớt đau, banh đau, khối hồi nhiều. Đồ dồn sức mạnh phép, hồi chiêu và tầm.
+
+Đi lane: Mystic Burst làm cục nhớt cấu rát ngay từ đầu. High-Velocity Rounds để ăn linh hồn dễ, sau lên Express Shot. Ném nhớt khi đối thủ đứng ăn lính, họ chậm lại thì bắn bồi vài phát.
+
+Mốc sức mạnh: Mystic Expansion phút 11 đặt vào Bắn Tóe Chất Nhầy cho vũng nhớt rộng, Arcane Surge phút 12 làm chiêu sau cú lướt to và xa hơn. Tankbuster phút 20 là mốc lớn: mỗi cục nhớt hay cú lăn banh đều có thêm một nhát xuyên kháng phép. Superior Cooldown phút 23 cho banh quay lại nhanh.
+
+Giao tranh: Viscous đứng trên nhưng không cần lao đầu tiên. Ném nhớt làm chậm cả nhóm, rồi lăn Linh Thạch Ma Cầu vào chỗ đông nhất để choáng nhiều đứa. Đồng đội bị bắt thì nhốt họ vào Khối Lập Phương Hộ Vệ, mình bị dồn thì tự nhốt. Warp Stone để vào hoặc thoát nhanh kèm kháng đạn.
+
+Combo & mẹo: Lướt nhảy → Bắn Tóe Chất Nhầy ăn buff Arcane Surge → lăn banh vào vũng nhớt → bung ra đấm và kích Spirit Strike. Mystic Shot với Express Shot chung hồi chiêu nên bắn cùng nhau bằng chuột phải. Compress Cooldown đặt vào khối để cứu người dày hơn. Mystic Reverb vào Bắn Tóe Chất Nhầy thêm làm chậm và hút máu. Gặp đội súng thì Juggernaut, nhiều khống chế thì Reactive Barrier, tướng bay thì Phantom Strike kéo xuống.
+
 Nâng kỹ năng: max Bắn Tóe Chất Nhầy, rồi Linh Thạch Ma Cầu, rồi Thủy Thạch Thần Chưởng, rồi Khối Lập Phương Hộ Vệ.
 Không nên mua: Express Shot, Mystic Shot, Weapon Shielding (thắng thấp hơn món cùng giá).
 Build gốc: Viscous - Spirit Build [51% WR] [tracklock.gg] (62.950 trận).
@@ -3097,7 +3787,7 @@ Số liệu 30 ngày: 12,9% số trận của tướng dùng build này, thắng
 
 ### Concerns of The Deep? I'm Punchin' · Tank
 
-Max Thủy Thạch Thần Chưởng trước. Lên máu và kháng thật dày, lao vào trước giữ giao tranh.  
+Viscous cục nhớt mê đấm: dùng Thủy Thạch Thần Chưởng đấm cả đám, hút máu bằng đòn cận chiến, lăn banh choáng người rồi nhốt đồng đội vào khối cứu mạng. Tank lì mà tay vẫn nặng.  
 22,3% số trận · thắng 50,6%
 
 | Khung | Trang bị | Ghi chú |
@@ -3113,6 +3803,16 @@ Max Thủy Thạch Thần Chưởng trước. Lên máu và kháng thật dày, 
 | Tuỳ chọn của tác giả | Extra Regen, High-Velocity Rounds, Healing Rite, Spirit Shielding, Spirit Resilience, Transcendent Cooldown | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Lối này biến cú đấm thành vũ khí chính. Thủy Thạch Thần Chưởng tính là đòn cận chiến, nên mọi món đánh gần đều kích theo: hồi máu, cướp kháng phép, thêm sát thương. Mở Bắn Tóe Chất Nhầy hai cấp, dồn Thủy Thạch Thần Chưởng lên tối đa trước, kế đó Khối Lập Phương Hộ Vệ, Linh Thạch Ma Cầu, Bắn Tóe Chất Nhầy lên cấp cuối.
+
+Đi lane: Mystic Burst thêm sát thương cho cục nhớt khi đã có điểm nâng. Close Quarters vì lane đánh gần nhiều. Melee Lifesteal cho mỗi cú đấm trúng tướng hồi một cục máu. Spirit Strike thì đấm trước rồi mới ném nhớt để ăn trọn phần giảm kháng phép. Grit là lá chắn bấm tay khi lao vào hay rút.
+
+Mốc sức mạnh: Melee Charge quanh phút mười một là đồ chủ lực: khi cú đấm đủ cấp để thành đòn cận chiến mạnh thì nó kích món này. Spirit Snatch phút mười lăm cướp kháng phép và sức mạnh phép mỗi cú đấm. Cuối trận Crushing Fists chồng cộng dồn giảm kháng đạn rất nhanh, đủ cộng dồn là choáng.
+
+Giao tranh: Bạn đứng đầu. Lăn Linh Thạch Ma Cầu vào giữa cụm để choáng, trồi ra đấm, đồng đội nào bị dồn thì nhốt vào Khối Lập Phương Hộ Vệ. Đừng đuổi quá sâu một mình, khối cũng tự nhốt được bạn khi máu thấp.
+
+Combo & mẹo: Linh Thạch Ma Cầu choáng, Thủy Thạch Thần Chưởng, Bắn Tóe Chất Nhầy cho vũng nhớt làm chậm, đấm tiếp. Mystic Expansion và Compress Cooldown phù phép vào Thủy Thạch Thần Chưởng để cú đấm rộng hơn và ra nhiều hơn. Extra Charge thêm lượt đấm, kể cả tự đấm mình để di chuyển. Gặp đội nhiều móc, kéo thì Greater Expansion sớm để khối đủ tầm cứu người. Healing Rite dùng ngoài giao tranh, nhớ nấp kỹ vì bị đánh là mất.
+
 Nâng kỹ năng: max Thủy Thạch Thần Chưởng, rồi Khối Lập Phương Hộ Vệ, rồi Linh Thạch Ma Cầu, rồi Bắn Tóe Chất Nhầy.
 Hết ô thì bán theo thứ tự: Grit.
 Không nên mua: Weapon Shielding, Restorative Locket, Metal Skin, Cursed Relic, Unstoppable, Plated Armor, Ethereal Shift, Echo Shard (thắng thấp hơn món cùng giá).
@@ -3122,7 +3822,7 @@ Số liệu 30 ngày: 12,3% số trận của tướng dùng build này, thắng
 
 ### Viscous Của Lomein · Melee
 
-Max Bắn Tóe Chất Nhầy trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
+Viscous đi lối cấu súng rồi đấm: ném nhớt, bắn Express Shot, đấm Thủy Thạch Thần Chưởng to hơn bình thường, còn đồng đội thì có khối và tia cứu người lo. Lối cận chiến lai hỗ trợ, đi đâu cũng có quà.  
 18,7% số trận · thắng 44,6%
 
 | Khung | Trang bị | Ghi chú |
@@ -3142,6 +3842,16 @@ Max Bắn Tóe Chất Nhầy trước. Áp sát đánh cận chiến, đấm lao
 | Tuỳ chọn của tác giả | Enchanter's Emblem, Spirit Shielding, Knockdown, Rapid Recharge, Mystic Reverb, Escalating Exposure | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Max Bắn Tóe Chất Nhầy trước, sau đó dồn Khối Lập Phương Hộ Vệ rồi mới tới cú đấm và banh. Lối này vừa đánh vừa cứu: khối nhốt đồng đội hồi máu, Healing Rite và Rescue Beam kéo người về. Cú đấm được phù phép Mystic Expansion cho to hẳn.
+
+Đi lane: Headshot Booster cho cú cấu đầu ổn định, Mystic Burst làm nhớt đau hơn. Monster Rounds khi bạn cùng lane không dọn được lính. High-Velocity Rounds với Mystic Shot cho đạn cấu xen giữa các cục nhớt. Bắn đầu rồi ném nhớt, đối thủ chậm lại là ăn đủ.
+
+Mốc sức mạnh: Express Shot phút 11 là cú súng đôi cấu cực rát. Cụm Improved Spirit và Tankbuster phút 16 đến 19 làm nhớt có thêm nhát xuyên kháng phép. Spirit Snatch phút 23 là mốc lớn thứ hai, rồi Boundless Spirit phút 27 là mốc thứ ba.
+
+Giao tranh: Đứng hàng trên nhưng để mắt tới đồng đội. Ném nhớt làm chậm cả nhóm, đấm hất đứa lao vào. Đồng đội bị bắt thì nhốt vào khối hoặc kéo về bằng Rescue Beam. Lăn Linh Thạch Ma Cầu vào chỗ đông để choáng. Khối bị giảm tầm, nên gặp đội hay kéo người thì lên Greater Expansion sớm để còn với tới.
+
+Combo & mẹo: Đấm Thủy Thạch Thần Chưởng kích Spirit Strike → Bắn Tóe Chất Nhầy → Express Shot với Mystic Shot → banh vào dọn. Compress Cooldown đặt vào khối để cứu người dày hơn, Mystic Reverb đặt vào Bắn Tóe Chất Nhầy. Escalating Exposure chỉ mua sau khi có Spirit Burn. Gặp đội súng thì Juggernaut, gặp nhiều khống chế thì Reactive Barrier hoặc Divine Barrier.
+
 Nâng kỹ năng: max Bắn Tóe Chất Nhầy, rồi Khối Lập Phương Hộ Vệ, rồi Thủy Thạch Thần Chưởng, rồi Linh Thạch Ma Cầu.
 Hết ô thì bán theo thứ tự: Monster Rounds, Headshot Booster.
 Không nên mua: Mystic Shot, Express Shot, Rescue Beam, Ethereal Shift (thắng thấp hơn món cùng giá).
@@ -3185,7 +3895,7 @@ Số liệu 30 ngày: 7,3% số trận của tướng dùng build này, thắng 
 
 ### Nắm Đấm Thạch Nhầy · Melee
 
-Max Thủy Thạch Thần Chưởng trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
+Viscous đấm tay không bằng nắm đấm thạch khổng lồ: Thủy Thạch Thần Chưởng kích đủ loại đồ cận chiến, đấm liên hoàn, vừa đau vừa hồi máu, vừa tự hất mình bay khắp map.  
 11,3% số trận · thắng 49,6%
 
 | Khung | Trang bị | Ghi chú |
@@ -3201,6 +3911,16 @@ Max Thủy Thạch Thần Chưởng trước. Áp sát đánh cận chiến, đ�
 | Tuỳ chọn của tác giả | Recharging Rush, Dispel Magic, Bullet Resilience, Stamina Mastery, Spellslinger, Cursed Relic, Scourge | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Ở bản này, Thủy Thạch Thần Chưởng là trung tâm. Cú đấm được tính như đòn cận chiến, nên kích Spirit Strike, Melee Charge, Lifestrike, Crushing Fists. Mua thêm lượt đấm là thêm sát thương, thêm hất người, thêm đường chạy.
+
+Đi lane: Close Quarters và Melee Lifesteal ngay đầu, cú đấm trúng tướng là hồi máu. High-Velocity Rounds giúp ăn hồn dễ hơn, Mystic Burst thêm đau cho Bắn Tóe Chất Nhầy khi cấu. Nâng Bắn Tóe Chất Nhầy hai lần đầu rồi dồn vào cú đấm.
+
+Mốc sức mạnh: Trophy Collector và Extra Charge phút 9, tác giả gọi Trophy là nguồn tiền chính của cả trận. Melee Charge phút 15 là món cốt lõi, Lifestrike phút 19 lo phần trâu. Crushing Fists phút 26 là lúc mỗi cú đấm có thể làm choáng.
+
+Giao tranh: Viscous đứng tuyến đầu nhưng không lao bừa. Chọn tướng máu giấy đứng sau, đấm cho chúng bay lên, áp sát bắn tiếp. Khối Lập Phương Hộ Vệ để cứu đồng đội đang bị dồn hoặc cứu chính mình. Linh Thạch Ma Cầu để vào cụm hoặc lăn ra khi đã hết lượt đấm.
+
+Combo & mẹo: Đấm trước để kích Spirit Strike rồi mới ném Bắn Tóe Chất Nhầy để ăn trọn sát thương. Mystic Expansion phù phép vào Thủy Thạch Thần Chưởng cho nắm đấm to hơn, dễ trúng nhiều người. Rapid Recharge là đấm không ngừng, tác giả hét lên vì quá nhiều đấm. Gặp đội phép thì Witchmail, Spellbreaker, gặp Mo & Krill hay Bebop thì Reactive Barrier. Lăn vào giữa đội địch thì tự bật Scourge lên người để có thêm sát thương.
+
 Nâng kỹ năng: max Thủy Thạch Thần Chưởng, rồi Khối Lập Phương Hộ Vệ, rồi Linh Thạch Ma Cầu, rồi Bắn Tóe Chất Nhầy.
 Không nên mua: Cursed Relic (thắng thấp hơn món cùng giá).
 Build gốc: AndrewChicken's NEW Fistcous Build (Annotated) (30.171 trận).
@@ -3209,7 +3929,7 @@ Số liệu 30 ngày: 6,2% số trận của tướng dùng build này, thắng 
 
 ### Concerns of The Deep? I'm Cubin' · Tank
 
-Max Khối Lập Phương Hộ Vệ trước. Lên máu và kháng thật dày, lao vào trước giữ giao tranh.  
+Viscous làm cục thạch bảo kê: nhốt đồng đội vào khối hồi máu, đấm bay địch, cuối cùng lăn banh nhớt vào giữa trận cho cả đám choáng. Lối tank kiêm hỗ trợ, gánh team bằng sự lì và lòng tốt.  
 10,9% số trận · thắng 44,9%
 
 | Khung | Trang bị | Ghi chú |
@@ -3229,6 +3949,16 @@ Max Khối Lập Phương Hộ Vệ trước. Lên máu và kháng thật dày, 
 | Tuỳ chọn của tác giả | High-Velocity Rounds, Extra Charge, Improved Spirit, Rapid Recharge, Superior Duration, Healing Tempo, Boundless Spirit | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Đây là Viscous lo cho đồng đội trước, đánh người sau. Bắn Tóe Chất Nhầy lấy điểm đầu để cấu và làm chậm, Khối Lập Phương Hộ Vệ được max sớm để cứu người, Thủy Thạch Thần Chưởng để hất và cơ động, Linh Thạch Ma Cầu để mở giao tranh. Đồ thiên về hồi máu, lá chắn cho đồng đội và giảm hồi chiêu.
+
+Đi lane: Mystic Burst làm Bắn Tóe Chất Nhầy đau hơn, Close Quarters thêm sát thương lúc đánh gần. Grit là khiên bấm tay để vào hay rút. Healing Rite hồi đậm nhưng nhớ trốn khi dùng vì dính sát thương từ tướng là mất. Monster Rounds để dọn lính khi lane bị đẩy.
+
+Mốc sức mạnh: Arcane Surge phút 9 và Guardian Ward phút 11 là lúc bắt đầu bảo kê thật sự. Healing Nova với Rescue Beam quanh phút 16 đến 18 biến bạn thành trạm y tế di động, giao tranh Rift cực mạnh. Divine Barrier phút 28 giải hiệu ứng và cho lá chắn cho đồng đội.
+
+Giao tranh: Đứng ngay sau tuyến đầu, mắt luôn để ý đồng đội đang tụt máu. Ai sắp chết thì nhốt vào khối hoặc kéo bằng Rescue Beam. Linh Thạch Ma Cầu dùng để lăn vào khi địch đứng cụm, banh rất trâu nên cứ mạnh dạn.
+
+Combo & mẹo: Lướt Nhảy rồi tung Khối để Arcane Surge kéo dài khối, hoặc lướt rồi Bắn Tóe cho đau hơn. Thủy Thạch Thần Chưởng kích được Spirit Strike và Spirit Snatch. Compress Cooldown gắn vào Khối, Mystic Expansion gắn vào Bắn Tóe. Heroic Aura rất mạnh khi đội nhiều súng. Gặp tướng bay thì Phantom Strike, gặp súng như Haze hay Wraith thì Juggernaut, gặp phép dồn thì Spellbreaker.
+
 Nâng kỹ năng: max Khối Lập Phương Hộ Vệ, rồi Thủy Thạch Thần Chưởng, rồi Bắn Tóe Chất Nhầy, rồi Linh Thạch Ma Cầu.
 Hết ô thì bán theo thứ tự: Healing Nova, Monster Rounds, Heroic Aura, Arcane Surge.
 Không nên mua: Monster Rounds, Healing Nova, Weapon Shielding, Metal Skin, Unstoppable, Plated Armor, Echo Shard (thắng thấp hơn món cùng giá).
@@ -3242,7 +3972,7 @@ Thắng chung **46,6%** (hạng 34/44)
 
 ### Trườn Bò Bắn Súng · Gun
 
-Max Trườn Bò Cơ Động trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
+Vyper trườn khắp bản đồ như rắn trên băng, ném dao nạp đạn rồi xả súng, kết bằng Nọc Độc Kết Liễu cho đứa nào còn thoi thóp. Lối súng trơn tuột, đánh xong là trượt mất.  
 30,5% số trận · thắng 44,1%
 
 | Khung | Trang bị | Ghi chú |
@@ -3260,6 +3990,16 @@ Max Trườn Bò Cơ Động trước. Đứng tầm an toàn xả đạn liên 
 | Tuỳ chọn của tác giả | Monster Rounds, Extra Health, Lucky Shot | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Lối này lấy súng làm nguồn sát thương chính, dùng dao và độc để trừ kháng và kết liễu. Trườn Bò Cơ Động được max sớm để Vyper luôn chọn được góc bắn và thoát thân. Nâng: Dao Găm Vặn Xoắn một điểm, Nọc Độc Kết Liễu ba điểm, Trườn Bò Cơ Động tới max, rồi Nọc Độc Kết Liễu, Dây Ném Hóa Đá và cuối cùng Dao Găm Vặn Xoắn.
+
+Đi lane: Close Quarters nếu lane hay lao vào đánh nhau, lane thụ động thì đổi Monster Rounds. Extra Spirit cho dao và độc đau hơn. Rapid Rounds là mảnh lên Burst Fire, Grit làm khiên khi bị dồn. Đang thắng lane thì thêm Extra Health.
+
+Mốc sức mạnh: Quicksilver Reload phù phép vào Dao Găm Vặn Xoắn quanh phút 12, ném dao là đầy băng. Tesla Bullets quanh phút 11 đến 16 là mốc súng lớn theo tác giả. Mercurial Magnum phút 27, cũng phù phép vào Dao Găm Vặn Xoắn, là cú nhảy sức mạnh lớn nhất của lối.
+
+Giao tranh: Đứng tầm trung, trượt ra cạnh sườn để bắn chéo. Mục tiêu là đứa đã dính dao, kháng đạn đang bị trừ. Bị hất tung là hết trượt, nên đối thủ càng nhiều khống chế càng phải có Unstoppable sớm. Thấy đuối máu thì trượt ra, đừng cố.
+
+Combo & mẹo: Ném Dao Găm Vặn Xoắn để nạp đạn và trừ kháng, xả súng, Dây Ném Hóa Đá làm chậm rồi hóa đá, cuối cùng Nọc Độc Kết Liễu lên đứa đã mất nhiều máu. Capacitor nối với Dây Ném Hóa Đá thì đối thủ gần như đứng im. Silencer cực khó chịu cho Lady Geist, Pocket. Gặp Victor, Warden, Wraith thì Inhibitor, đội nhiều tank thì Toxic Bullets.
+
 Nâng kỹ năng: max Trườn Bò Cơ Động, rồi Nọc Độc Kết Liễu, rồi Dây Ném Hóa Đá, rồi Dao Găm Vặn Xoắn.
 Không nên mua: Mercurial Magnum (thắng thấp hơn món cùng giá).
 Build gốc: Vyper - Gun Build [60% WR] [tracklock.gg] (81.152 trận).
@@ -3268,7 +4008,7 @@ Số liệu 30 ngày: 16,4% số trận của tướng dùng build này, thắng
 
 ### Càng Về Sau Càng Độc · AP
 
-Max Trườn Bò Cơ Động trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Vyper trườn như rắn, tiêm Nọc Độc Kết Liễu rồi ném Dao Găm Vặn Xoắn để nạp đạn và xả súng. Đầu game cấu độc, cuối game Mercurial Magnum vào tay là càng về sau càng độc.  
 22,8% số trận · thắng 48,0%
 
 | Khung | Trang bị | Ghi chú |
@@ -3285,6 +4025,16 @@ Max Trườn Bò Cơ Động trước. Dồn sát thương bằng chiêu, lên �
 | Tuỳ chọn của tác giả | Swift Striker, Healbane, Vampiric Burst, Leech, Armor Piercer, Spellslinger | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Mở Dao Găm Vặn Xoắn rồi max Nọc Độc Kết Liễu trước để có cú nổ độc trễ cực rát. Trườn Bò Cơ Động nâng thứ hai cho Vyper trượt xa, khó bắt. Dao là nút nạp đạn từ giữa trận, nên lối này chơi lai: chiêu mở màn, súng dọn dẹp.
+
+Đi lane: Close Quarters nếu lane cho áp sát được, không thì bỏ và đi phép luôn như tác giả dặn. Extra Spirit và Improved Spirit cho dao với độc đau hơn, Battle Vest để trụ lane.
+
+Mốc sức mạnh: Quicksilver Reload gắn vào dao từ phút 9, ném dao là đầy băng. Tesla Bullets quanh phút 14, gần đủ tiền thì mua ngay, rồi Split Shot là giao tranh tổng điện giật lan khắp nơi. Mercurial Magnum gắn vào dao phút 25 là cú bật mạnh lớn nhất.
+
+Giao tranh: Trượt quanh rìa, tiêm độc vào đứa máu giấy, ném dao rồi xả súng. Đừng đứng một chỗ, Vyper sống nhờ di chuyển. Bị hất tung là hết trượt, nên đội địch nhiều khống chế thì Unstoppable phải có, ít khống chế thì không cần vội.
+
+Combo & mẹo: Nọc Độc Kết Liễu, ném Dao Găm Vặn Xoắn để nạp đạn, xả băng cho tới khi độc nổ, Dây Ném Hóa Đá làm chậm cả cụm. Bullet Resist Shredder để phép từ dao và độc cắt kháng đạn trước khi bắn. Tác giả gần như trận nào cũng mua Silencer, đi cùng Ricochet thì câm lặng lan cả đám. Đi lane đơn gặp Shiv, Mirage hay Infernus thì Dispel Magic thay Stamina Mastery. Healbane giờ cộng dồn và kích được bằng Tesla Bullets.
+
 Nâng kỹ năng: max Trườn Bò Cơ Động, rồi Nọc Độc Kết Liễu, rồi Dây Ném Hóa Đá, rồi Dao Găm Vặn Xoắn.
 Hết ô thì bán theo thứ tự: Close Quarters.
 Không nên mua: Mercurial Magnum, Capacitor, Plated Armor (thắng thấp hơn món cùng giá).
@@ -3294,7 +4044,7 @@ Số liệu 30 ngày: 12,3% số trận của tướng dùng build này, thắng
 
 ### Tui Là Viên Gạch Tên Vyper · Gun
 
-Max Trườn Bò Cơ Động trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
+Vyper thiên súng: ném dao để nạp đạn, tiêm độc rồi trượt quanh đối thủ mà xả. Có Fleetfoot với Enduring Speed là trượt gần như cả trận, đối thủ chỉ biết nhìn viên gạch lướt qua.  
 15,8% số trận · thắng 48,8%
 
 | Khung | Trang bị | Ghi chú |
@@ -3311,6 +4061,16 @@ Max Trườn Bò Cơ Động trước. Đứng tầm an toàn xả đạn liên 
 | Tuỳ chọn của tác giả | Vampiric Burst, Juggernaut, Boundless Spirit, Siphon Bullets | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Mở Dao Găm Vặn Xoắn rồi max Nọc Độc Kết Liễu, Trườn Bò Cơ Động thứ hai. Lối này lấy súng làm nguồn sát thương chính: dao và độc cắt kháng đạn, nạp đạn, rồi súng làm nốt phần còn lại.
+
+Đi lane: Close Quarters chỉ lấy khi lane hay đánh lộn, tác giả hay bỏ qua. Extra Spirit cho dao và độc đau hơn, Extra Regen khi lane khó. Quicksilver Reload gắn vào dao phút 7 là cú nâng cấp cấu máu lớn, ném dao trúng rồi chơi quanh cú độc. Improved Spirit chủ yếu để đủ mốc mà tiết kiệm ô.
+
+Mốc sức mạnh: Bullet Resist Shredder phút 10 làm mỗi viên đạn sau dao và độc đau hơn. Tesla Bullets phút 14 đắt nhưng farm và ăn mạng dễ hẳn. Fortitude phút 19 thì gần như không cần về nhà. Mercurial Magnum gắn vào dao phút 25 là cú bật lớn cuối trận.
+
+Giao tranh: Trượt quanh rìa, đừng đứng yên. Fleetfoot cộng Enduring Speed là trượt liên tục. Tiêm độc vào carry, ném dao, xả súng. Bị hất tung là hết trượt nên đội nhiều khống chế thì Unstoppable phải có.
+
+Combo & mẹo: Nọc Độc Kết Liễu, Dao Găm Vặn Xoắn nạp đạn, bắn cho tới khi độc nổ, Dây Ném Hóa Đá làm chậm cả cụm. Split Shot cộng Ricochet cho đạn lan khắp giao tranh tổng, thêm Silencer là câm cả đám. Fortitude có hồi chiêu, chơi quanh nó để bắt người. Gặp Mina hay Apollo thì Spirit Shielding, gặp tank tự hồi thì Toxic Bullets.
+
 Nâng kỹ năng: max Trườn Bò Cơ Động, rồi Nọc Độc Kết Liễu, rồi Dây Ném Hóa Đá, rồi Dao Găm Vặn Xoắn.
 Hết ô thì bán theo thứ tự: Extra Regen, Close Quarters.
 Không nên mua: Greater Expansion, Mercurial Magnum (thắng thấp hơn món cùng giá).
@@ -3320,7 +4080,7 @@ Số liệu 30 ngày: 8,5% số trận của tướng dùng build này, thắng 
 
 ### I got a gun. This baby writes itself. · Gun
 
-Max Trườn Bò Cơ Động trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
+Vyper rắn trườn xả đạn: trượt khắp nơi như bôi mỡ, ném dao nạp đạn rồi xả băng, kết liễu bằng Nọc Độc khi mục tiêu đã mất máu. Lối súng trơn tuột, cực khó bắt.  
 15,5% số trận · thắng 45,4%
 
 | Khung | Trang bị | Ghi chú |
@@ -3338,6 +4098,16 @@ Max Trườn Bò Cơ Động trước. Đứng tầm an toàn xả đạn liên 
 | Tuỳ chọn của tác giả | Weapon Shielding, Fortitude, Capacitor, Silencer, Spiritual Overflow | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Vyper ở đây là carry súng di động. Trườn Bò Cơ Động được max đầu để trượt xa, trượt lên dốc và xoay người nhanh, vừa né vừa bắn. Nọc Độc Kết Liễu lên sớm làm đòn kết liễu, càng mất máu nọc càng đau. Dao Găm Vặn Xoắn ít cấp nhưng là chỗ gắn đồ nạp đạn.
+
+Đi lane: Close Quarters cho sát thương thêm khi đứng gần, nhưng đừng áp quá sát. Rapid Rounds làm nền lên Burst Fire, Grit là khiên bấm tay khi bị dồn. Lane không đánh gần được thì bỏ Close Quarters. Tùy đối thủ mà nâng Grit lên Spirit Shielding, Reactive Barrier hay Weapon Shielding.
+
+Mốc sức mạnh: Burst Fire và Split Shot quanh phút 15 cho Vyper trơn hơn và bắn chùm cộng dồn. Quicksilver Reload gắn vào Dao Găm Vặn Xoắn phút 18 là bước đệm. Mercurial Magnum phút 25 là mốc lớn nhất: ném dao nạp đạn, cả băng sau đó kèm sát thương phép.
+
+Giao tranh: Đứng tầm trung, trượt quanh rìa giao tranh, đừng đứng yên. Ném dao vào mục tiêu chính để cộng dồn rồi xả băng. Khi mục tiêu xuống máu thì tiêm Nọc Độc Kết Liễu. Dây Ném Hóa Đá dùng để làm chậm cả cụm, trúng trực tiếp thì hóa đá kẻ đang lao vào bạn.
+
+Combo & mẹo: Dao Găm Vặn Xoắn, xả băng, Nọc Độc Kết Liễu khi địch thấp máu. Nọc bỏ qua được khả năng chặn sát thương của Hóa Đá. Capacitor bắn khóa thể lực rồi nối Dây Ném Hóa Đá là hết đường chạy. Unstoppable gần như bắt buộc vì bị hất tung là không trượt được. Gặp đội hồi máu thì Inhibitor hoặc Toxic Bullets, gặp tướng phép hay chạy thì Silencer.
+
 Nâng kỹ năng: max Trườn Bò Cơ Động, rồi Nọc Độc Kết Liễu, rồi Dây Ném Hóa Đá, rồi Dao Găm Vặn Xoắn.
 Không nên mua: Weapon Shielding, Slowing Hex, Mercurial Magnum, Capacitor, Healbane, Juggernaut, Plated Armor, Disarming Hex, Knockdown, Silence Wave, Rapid Recharge, Cursed Relic (thắng thấp hơn món cùng giá).
 Build gốc: I got a gun. This baby writes itself. (41.301 trận).
@@ -3346,7 +4116,7 @@ Số liệu 30 ngày: 8,4% số trận của tướng dùng build này, thắng 
 
 ### Bóp Cò Đến Gãy Ngón · Gun
 
-Max Trườn Bò Cơ Động trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
+Vyper trườn trượt khắp nơi như rắn, tiêm độc rồi bắn chùm đến gãy ngón tay. Lối súng tốc bắn cao, đánh tay đôi ai cũng dám, đập trụ cũng nhanh.  
 15,3% số trận · thắng 45,7%
 
 | Khung | Trang bị | Ghi chú |
@@ -3363,6 +4133,16 @@ Max Trườn Bò Cơ Động trước. Đứng tầm an toàn xả đạn liên 
 | Tuỳ chọn của tác giả | Extra Regen, Weapon Shielding, Reactive Barrier, Intensifying Magazine, Fortitude, Ricochet, Silencer | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Súng là chính, chiêu là gia vị. Nọc Độc Kết Liễu được dồn điểm sớm để kết liễu mục tiêu, Trườn Bò Cơ Động cho bạn trượt xa và xoay người nhanh để vừa chạy vừa bắn. Dây Ném Hóa Đá làm chậm cả vùng, Dao Găm Vặn Xoắn là món để phù phép và cộng dồn lên một mục tiêu.
+
+Đi lane: Close Quarters cho lane hay lao vào, Grit là khiên bấm tay, sau nâng lên loại khiên hợp với đối thủ lane. Rapid Rounds là mảnh cho Burst Fire. Lane khó thì thêm Extra Regen, gặp lane súng thì Weapon Shielding, lane phép thì Spirit Shielding.
+
+Mốc sức mạnh: Split Shot phút 10 làm Vyper dễ ngắm hẳn. Burst Fire phút 13 là món không được bỏ, không được bán. Mercurial Magnum gắn vào Dao Găm Vặn Xoắn phút 23 là món gánh tới cuối game, solo ai cũng được, đập trụ trong nháy mắt.
+
+Giao tranh: Đứng tầm gần đến trung, trượt liên tục để khó bị ngắm. Chọn mục tiêu yếu hoặc carry, tiêm độc rồi xả đạn. Bạn sẽ bị khống chế rất nhiều, nên Unstoppable gần như là món cốt lõi, có thể hoãn Spiritual Overflow để lên trước.
+
+Combo & mẹo: Ném Dao Găm để nạp đạn nhờ Mercurial Magnum, Dây Ném Hóa Đá làm chậm, Nọc Độc Kết Liễu, rồi trượt bắn. Point Blank làm chậm thêm, giúp dao cộng dồn dễ hơn. Spiritual Overflow là cú nhảy sát thương lớn thứ hai. Gặp đội phép thì Silencer, gặp tướng hồi máu hay carry thì Inhibitor. Gặp Shiv, Mirage, Infernus đi lane thì Dispel Magic đáng hơn Stamina Mastery.
+
 Nâng kỹ năng: max Trườn Bò Cơ Động, rồi Nọc Độc Kết Liễu, rồi Dây Ném Hóa Đá, rồi Dao Găm Vặn Xoắn.
 Không nên mua: Weapon Shielding, Mercurial Magnum, Cursed Relic, Plated Armor (thắng thấp hơn món cùng giá).
 Build gốc: MAXINE FIRERATE OBLITERATION (40.594 trận).
@@ -3375,7 +4155,7 @@ Thắng chung **51,9%** (hạng 11/44)
 
 ### Quản Giáo Xả Đạn · Gun
 
-Max Bình Thuốc Giả Kim trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
+Warden thuần súng: ném Bình Thuốc Giả Kim để nạp đầy băng đạn và làm chậm địch, rồi Ý Chí Sắt Đá áp sát xả đạn tới khi đối thủ bay màu. Trận Chiến Cuối Cùng là cú chốt hạ giữa đám đông.  
 28,1% số trận · thắng 51,6%
 
 | Khung | Trang bị | Ghi chú |
@@ -3393,6 +4173,16 @@ Max Bình Thuốc Giả Kim trước. Đứng tầm an toàn xả đạn liên t
 | Tuỳ chọn của tác giả | Extra Health, Bullet Resist Shredder, Improved Spirit, Cultist Sacrifice, Fortitude, Boundless Spirit, Diviner's Kevlar, Silencer | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Max Bình Thuốc Giả Kim trước, vì bình vừa cấu máu, vừa làm địch yếu súng và chạy chậm. Từ giữa trận, bình còn là nút nạp đạn nhờ Quicksilver Reload rồi Mercurial Magnum. Ý Chí Sắt Đá là cách duy nhất để áp sát nên nâng thứ hai.
+
+Đi lane: High-Velocity Rounds trước vì đạn Warden bay chậm, rồi Opening Rounds cấu mạnh lên đứa còn nhiều máu. Extended Magazine, Rapid Rounds cho đủ đạn và tốc bắn. Gặp Haze hay Wraith thì Battle Vest. Monster Rounds để farm rừng và đẩy trụ.
+
+Mốc sức mạnh: Titanic Magazine và Swift Striker quanh phút 11 là mốc súng đầu tiên. Quicksilver Reload gắn vào bình phút 13 cho nạp đầy đạn kèm sát thương phép. Mercurial Magnum phút 22 là món chủ lực, mỗi băng đạn sau khi ném bình đều đau thêm.
+
+Giao tranh: Đứng tầm trung, ném bình vào carry súng địch để nó bắn yếu đi. Mục tiêu là hàng sau. Ý Chí Sắt Đá cộng Fleetfoot để đuổi vào sâu. Khi địch dồn cụm và mình còn máu thì tụ Trận Chiến Cuối Cùng, xung vừa đánh vừa hồi máu.
+
+Combo & mẹo: Lời Thề Ràng Buộc lên mục tiêu, ném bình làm chậm để nó khó thoát khỏi vòng, bật Ý Chí Sắt Đá áp sát rồi xả cả băng. Mục tiêu đứng yên nên bắn đầu rất dễ, có Crippling Headshot càng ngon. Fortitude thay được Battle Vest. Gặp Infernus thì Unstoppable gần như bắt buộc, bật trước khi tụ ult. Gặp Vyper thì Juggernaut sớm, đội phép thì Spirit Resilience hoặc Witchmail.
+
 Nâng kỹ năng: max Bình Thuốc Giả Kim, rồi Trận Chiến Cuối Cùng, rồi Ý Chí Sắt Đá, rồi Lời Thề Ràng Buộc.
 Hết ô thì bán theo thứ tự: Monster Rounds.
 Không nên mua: Mercurial Magnum, Plated Armor, Metal Skin, Return Fire (thắng thấp hơn món cùng giá).
@@ -3402,7 +4192,7 @@ Số liệu 30 ngày: 15,9% số trận của tướng dùng build này, thắng
 
 ### Cai Ngục Kiểu Oses · Gun/AP
 
-Max Bình Thuốc Giả Kim trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
+Warden lai súng phép: Bình Thuốc Giả Kim vừa nạp đạn vừa nổ phép, Ý Chí Sắt Đá áp sát, và Boundless Spirit làm mọi thứ to lên. Đi lane chắc như cai ngục, cuối trận vừa bắn vừa nướng.  
 23,1% số trận · thắng 54,6%
 
 | Khung | Trang bị | Ghi chú |
@@ -3421,6 +4211,16 @@ Max Bình Thuốc Giả Kim trước. Vừa bắn vừa dùng chiêu, đồ chia
 | Tuỳ chọn của tác giả | Arcane Surge | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Max Bình Thuốc Giả Kim trước, nâng Ý Chí Sắt Đá thứ hai để có khiên và tốc chạy áp sát. Khác lối thuần súng, lối này nhồi thêm sức mạnh phép từ giữa trận, vì đạn phép, bình, khiên và cả ult đều ăn theo phép.
+
+Đi lane: High-Velocity Rounds cho đạn bay nhanh, Opening Rounds cấu đứa còn nhiều máu, Battle Vest khi gặp lane súng. Extended Magazine và Rapid Rounds để đủ đạn, Monster Rounds farm rừng giữa các đợt lính.
+
+Mốc sức mạnh: Titanic Magazine và Swift Striker phút 10 là mốc súng đầu. Quicksilver Reload phút 13 biến bình thành nút nạp đạn. Fortitude và Fleetfoot quanh phút 16 cho đủ trâu và đủ chân. Mercurial Magnum phút 22, rồi Boundless Spirit phút 30 là lúc Warden thật sự đi săn.
+
+Giao tranh: Ném bình vào carry súng của địch để nó bắn yếu và chạy chậm, rồi Ý Chí Sắt Đá áp sát hàng sau. Còn máu và địch dồn cụm thì tụ Trận Chiến Cuối Cùng, xung trúng càng nhiều càng hồi nhiều. Hết khiên và máu thấp thì lùi để Fortitude hồi.
+
+Combo & mẹo: Lời Thề Ràng Buộc, ném bình làm chậm, bật Ý Chí Sắt Đá, xả băng đạn phép. Bình nên ném ngay khi băng sắp cạn để nạp lại. Arcane Surge trong khung tùy chọn tăng sức chiêu kế tiếp sau khi lướt nhảy, hợp để ném bình to hơn. Gặp Infernus thì Unstoppable, gặp đội súng thì Juggernaut, đội phép thì Spirit Resilience hoặc Witchmail. Muốn khóa chiêu thoát của Seven hay Bebop thì Silencer.
+
 Nâng kỹ năng: max Bình Thuốc Giả Kim, rồi Trận Chiến Cuối Cùng, rồi Ý Chí Sắt Đá, rồi Lời Thề Ràng Buộc.
 Hết ô thì bán theo thứ tự: Monster Rounds, Battle Vest.
 Không nên mua: Return Fire, Mercurial Magnum, Bullet Resilience, Plated Armor (thắng thấp hơn món cùng giá).
@@ -3466,7 +4266,7 @@ Số liệu 30 ngày: 11,2% số trận của tướng dùng build này, thắng
 
 ### Cai Ngục Của FaxFox · Gun
 
-Max Bình Thuốc Giả Kim trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
+Warden đi farm rừng rồi ra trận xả đạn: ném Bình Thuốc Giả Kim nạp băng, bắn tới khi đối thủ xin tha. Lối súng có Titanic Magazine sớm, kết bằng Mercurial Magnum để băng đạn nào cũng có vị phép.  
 15,2% số trận · thắng 54,1%
 
 | Khung | Trang bị | Ghi chú |
@@ -3484,6 +4284,16 @@ Max Bình Thuốc Giả Kim trước. Đứng tầm an toàn xả đạn liên t
 | Tuỳ chọn của tác giả | Fortitude, Berserker, Spellslinger, Escalating Exposure, Siphon Bullets, Leech, Silencer | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Max Bình Thuốc Giả Kim trước, phù phép Quicksilver Reload rồi lên Mercurial Magnum vào bình. Mỗi lần ném là nạp đạn, cả băng sau đó thêm dame phép. Khác bản thường ở chỗ có Monster Rounds để farm rừng và Titanic Magazine lên sớm từ phút 11.
+
+Đi lane: High-Velocity Rounds mua đầu cho đạn bay nhanh, Opening Rounds thêm dame lên đối thủ còn nhiều máu. Monster Rounds phút 4 để dọn lính và rừng, đẩy lane xong là vào rừng kiếm hồn. Battle Vest khi gặp lane súng.
+
+Mốc sức mạnh: Cụm Swift Striker, Titanic Magazine và Quicksilver Reload ở phút 10 đến 12 là lúc Warden xả băng đạn to và nạp lại tức thì. Fleetfoot phút 18 cho vừa chạy vừa bắn. Mercurial Magnum phút 22 là mốc lớn nhất, sau đó Spiritual Overflow cho thêm tốc bắn, AP và hút máu phép.
+
+Giao tranh: Đứng tầm trung, ném bình vào đứa gần nhất để giảm sức súng và tốc chạy của nó rồi xả. Bật Ý Chí Sắt Đá để đuổi tới hàng sau hoặc rút khi bị lao vào. Trận Chiến Cuối Cùng dùng khi địch đã tụ quanh mình, bật Unstoppable trước để không bị ngắt.
+
+Combo & mẹo: Lời Thề Ràng Buộc → Bình Thuốc Giả Kim → xả băng đạn phép, bắn đầu lúc đối thủ đứng yên. Có Crippling Headshot thì combo này còn xé kháng và cắt hồi máu. Silencer cộng với lời thề là đối thủ không có chiêu thoát. Gặp đội phép thì Spirit Resilience rồi đổi Witchmail hoặc Spellbreaker; gặp đội hồi máu thì Toxic Bullets hoặc Inhibitor.
+
 Nâng kỹ năng: max Bình Thuốc Giả Kim, rồi Trận Chiến Cuối Cùng, rồi Ý Chí Sắt Đá, rồi Lời Thề Ràng Buộc.
 Hết ô thì bán theo thứ tự: Monster Rounds.
 Không nên mua: Mercurial Magnum, Reactive Barrier, Spirit Shielding, Weapon Shielding, Plated Armor, Counterspell, Bullet Resilience, Metal Skin (thắng thấp hơn món cùng giá).
@@ -3493,7 +4303,7 @@ Số liệu 30 ngày: 8,6% số trận của tướng dùng build này, thắng 
 
 ### Build Gánh Team Của Crayon · Gun
 
-Max Bình Thuốc Giả Kim trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
+Warden ném bình thuốc là đầy băng đạn phép, xả súng tới tấp rồi trói chân đứa định chạy. Lối carry súng của ông cai ngục, vào giao tranh là bắn không nghỉ.  
 13,8% số trận · thắng 54,0%
 
 | Khung | Trang bị | Ghi chú |
@@ -3512,6 +4322,16 @@ Max Bình Thuốc Giả Kim trước. Đứng tầm an toàn xả đạn liên t
 | Tuỳ chọn của tác giả | Boundless Spirit, Siphon Bullets, Armor Piercer, Vampiric Burst, Silencer | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Lối này biến Bình Thuốc Giả Kim thành nút nạp đạn: phù phép Quicksilver Reload rồi Mercurial Magnum, mỗi lần ném bình là đầy băng và đạn thêm phép. Phần còn lại là tốc bắn và băng đạn. Nâng: Bình Thuốc Giả Kim max trước, xen Ý Chí Sắt Đá, Lời Thề Ràng Buộc và mở ult, sau đó dồn Trận Chiến Cuối Cùng, Ý Chí Sắt Đá, cuối cùng Lời Thề Ràng Buộc.
+
+Đi lane: Đạn Warden bay chậm nên High-Velocity Rounds mua đầu tiên. Opening Rounds phút 4 để cấu lên đứa còn trên nửa máu. Extra Health cho lane bị cấu, Rapid Rounds và Extended Magazine là mảnh súng. Gặp Haze, Wraith thì thêm Battle Vest.
+
+Mốc sức mạnh: Titanic Magazine và Swift Striker phút 9 là mốc súng đầu tiên. Quicksilver Reload phù phép vào Bình Thuốc Giả Kim phút 11, lane dễ thì lên sớm hơn. Mercurial Magnum phút 23, cũng vào Bình Thuốc Giả Kim, là món chủ lực khiến Warden bắn như vòi rồng.
+
+Giao tranh: Ý Chí Sắt Đá là cách duy nhất để áp sát, nên Fleetfoot và Enduring Speed giúp bám tới hàng sau. Mục tiêu là carry hoặc đứa máu giấy. Lời Thề Ràng Buộc ép đối thủ phải chạy, không chạy thì bất động, lúc đó bắn đầu rất dễ. Trận Chiến Cuối Cùng dùng khi đã vào giữa đội địch, bật Unstoppable trước nếu sợ bị ngắt.
+
+Combo & mẹo: Ném Bình Thuốc Giả Kim để nạp đầy đạn phép và làm địch bắn yếu, Lời Thề Ràng Buộc lên carry, Ý Chí Sắt Đá lao tới, xả băng, rồi Trận Chiến Cuối Cùng để hồi máu. Bullet Resist Shredder kích bằng bình ngay trước khi xả đạn. Tác giả khuyên bán Opening Rounds lấy Armor Piercer cuối trận. Gặp Infernus gần như phải có Unstoppable.
+
 Nâng kỹ năng: max Bình Thuốc Giả Kim, rồi Trận Chiến Cuối Cùng, rồi Ý Chí Sắt Đá, rồi Lời Thề Ràng Buộc.
 Không nên mua: Mercurial Magnum, Vampiric Burst, Counterspell, Grit, Spirit Shielding (thắng thấp hơn món cùng giá).
 Build gốc: ttvcrayon_fps carry build (53.129 trận).
@@ -3524,7 +4344,7 @@ Thắng chung **48,7%** (hạng 23/44)
 
 ### Điện Xèo Xèo, Đạn Vèo Vèo · Gun
 
-Max Đụng Là Sấy trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
+Wraith điện giật xèo xèo: đạn Tesla lan điện sang người bên cạnh, bắn đủ đau là được trả lượt bài, bài lại cho bắn nhanh hơn. Lối súng xoay quanh tốc bắn và Tesla Bullets, farm như cắt cỏ.  
 32,4% số trận · thắng 50,3%
 
 | Khung | Trang bị | Ghi chú |
@@ -3541,6 +4361,16 @@ Max Đụng Là Sấy trước. Đứng tầm an toàn xả đạn liên tục, 
 | Tuỳ chọn của tác giả | Titanic Magazine, Spirit Rend, Spiritual Overflow, Leech, Boundless Spirit, Cheat Death, Silencer | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Lối này lấy Tesla Bullets làm trụ cột. Đạn giật điện và lan sang kẻ địch gần đó, vừa farm vừa đánh nhau đều ngon. Recharging Rush trả lại lượt cho chiêu nhiều lượt khi bạn gây đủ sát thương, nên bắn càng nhiều bài càng dày. Surge of Power là món chìa khóa cho bài đau và ném xong bắn nhanh hơn.
+
+Đi lane: Monster Rounds ngay đầu để dọn lính và quái. Extra Regen nếu lane không bị dồn liên tục. Rapid Rounds tăng tốc bắn, Quicksilver Reload gắn vào Phi Bài Ma Thuật cho ném bài là nạp đầy đạn. Giữ bài ở lane để xả cả chồng vào tướng.
+
+Mốc sức mạnh: Tesla Bullets quanh phút 13 là lúc lối này bật lên. Recharging Rush và Swift Striker ngay sau làm nhịp bài dày hẳn. Surge of Power phút 17 gắn vào bài là mốc thứ hai. Ricochet phút 27 biến việc farm thành dễ ợt và cắt nhiều mục tiêu cùng lúc.
+
+Giao tranh: Đứng tầm trung, bắn vào chỗ địch đứng gần nhau để điện lan và đạn nảy. Bật Đụng Là Sấy khi đã đứng vững. Ưu tiên tướng máu giấy, Trói Hồn quật kẻ nguy hiểm về phía đội mình. Bị lao vào thì Tốc Biến Săn Mồi, Grit là khiên dự phòng khi tốc biến đang hồi.
+
+Combo & mẹo: Capacitor bắn khóa di chuyển, Trói Hồn, Đụng Là Sấy, xả băng, ném bài nạp đạn rồi xả tiếp. Spirit Shredder trừ kháng phép cho bài đau hơn. Mercurial Magnum thay chỗ Quicksilver Reload cuối trận. Gặp Shiv, Infernus, Mirage thì Dispel Magic, đội hồi máu thì Toxic Bullets, đội phép thì Spirit Shielding sớm.
+
 Nâng kỹ năng: max Đụng Là Sấy, rồi Phi Bài Ma Thuật, rồi Tốc Biến Săn Mồi, rồi Trói Hồn.
 Hết ô thì bán theo thứ tự: Monster Rounds, Extra Regen, Extended Magazine.
 Không nên mua: Healbane, Suppressor (thắng thấp hơn món cùng giá).
@@ -3660,7 +4490,7 @@ Thắng chung **47,3%** (hạng 32/44)
 
 ### Kiếm Khách Biết Làm Phép · AP
 
-Max Tuyệt Kỹ Rút Kiếm trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Yamato kiếm khách biết phép: đu dây lao tới, đấm cướp phép, rồi vận một nhát Tuyệt Kỹ Rút Kiếm chém bay nửa thanh máu. Lối phép dồn sát thương, vào nhanh chém nhanh, có ult là gần như bất tử.  
 30,4% số trận · thắng 49,5%
 
 | Khung | Trang bị | Ghi chú |
@@ -3675,6 +4505,16 @@ Max Tuyệt Kỹ Rút Kiếm trước. Dồn sát thương bằng chiêu, lên �
 | Tuỳ chọn của tác giả | Spiritual Overflow, Refresher | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Sát thương của Yamato ở đây đến từ chiêu. Đu Dây Tiếp Cận tính là đòn cận chiến, nên kéo tới nơi là kích luôn đồ cận chiến như Spirit Strike và Spirit Snatch. Tuyệt Kỹ Rút Kiếm được max sớm cho nhát chém kết liễu, Hóa Thân Bóng Tối làm mới mọi chiêu để làm lại lần hai.
+
+Đi lane: Đu Dây Tiếp Cận lên ba cấp sớm. Restorative Shot và Melee Lifesteal để đổi máu có lời: đu tới, đấm, bấm chuột phải bắn luôn. Stalker cho chạy nhanh và lộ vị trí mục tiêu, Spirit Strike thêm sát thương phép mỗi lần kéo tới.
+
+Mốc sức mạnh: Spirit Snatch quanh phút 11 là đồ chủ lực, mỗi cú kéo cướp kháng phép và sức mạnh phép. Healbane phút 14 là món trâu mạnh nhất giữa trận vì đối thủ dính cắt hồi ngay khi bạn kéo tới. Mystic Reverb gắn vào Tuyệt Kỹ Rút Kiếm cuối trận cho nhát chém nổ thêm và hồi lại máu.
+
+Giao tranh: Đừng đu vào đầu tiên khi địch còn đủ khống chế. Chờ chúng dùng chiêu, rồi đu vào tướng máu giấy đứng sau. Huyết Long Trảm vừa giảm tốc bắn của chúng vừa hồi máu cho bạn. Tình thế căng thì bật Hóa Thân Bóng Tối để miễn nhiễm hiệu ứng bất lợi, hạ được ai là ult kéo dài.
+
+Combo & mẹo: Đu Dây Tiếp Cận, Mystic Shot bấm ngay chuột phải, đấm, Huyết Long Trảm, rồi vận Tuyệt Kỹ Rút Kiếm. Dính ult là combo lại từ đầu. Spirit Resilience rất mạnh vì Yamato hay xuống máu. Gặp nhiều khống chế cứng thì Reactive Barrier, gặp câm lặng và đốt máu thì Dispel Magic. Refresher cuối trận cho thêm một lần Hóa Thân Bóng Tối.
+
 Nâng kỹ năng: max Tuyệt Kỹ Rút Kiếm, rồi Huyết Long Trảm, rồi Hóa Thân Bóng Tối, rồi Đu Dây Tiếp Cận.
 Hết ô thì bán theo thứ tự: Restorative Shot, Melee Lifesteal.
 Không nên mua: Boundless Spirit, Metal Skin, Plated Armor, Transcendent Cooldown (thắng thấp hơn món cùng giá).
@@ -3684,7 +4524,7 @@ Số liệu 30 ngày: 16,4% số trận của tướng dùng build này, thắng
 
 ### Một Nhát Là Đủ · AP
 
-Max Tuyệt Kỹ Rút Kiếm trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Yamato một nhát là đủ: đu dây tới mặt, chém Huyết Long Trảm hồi máu, rồi tụ lực Tuyệt Kỹ Rút Kiếm cho một nhát cắt đôi thanh máu. Lối phép áp sát, đánh nhanh rồi biến hình miễn tử.  
 27,0% số trận · thắng 44,6%
 
 | Khung | Trang bị | Ghi chú |
@@ -3701,6 +4541,16 @@ Max Tuyệt Kỹ Rút Kiếm trước. Dồn sát thương bằng chiêu, lên �
 | Tuỳ chọn của tác giả | Close Quarters, Leech, Mystic Reverb, Refresher, Diviner's Kevlar | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Lấy Huyết Long Trảm cấp một, rồi max Đu Dây Tiếp Cận để lao vào liên tục và tận dụng nó như một đòn cận chiến. Sau đó nâng Tuyệt Kỹ Rút Kiếm. AP là nguồn dame chính, đồ cận chiến phép ăn theo cú đu dây.
+
+Đi lane: Spirit Strike vì Đu Dây Tiếp Cận tính là cận chiến, kéo tới là trừ kháng phép luôn. Restorative Shot, Melee Lifesteal giữ máu. Đu tới nơi thì bắn ngay một phát vào tướng để kích hồi máu.
+
+Mốc sức mạnh: Spirit Snatch phút 18 là đồ chủ lực, đu dây trúng là cướp kháng phép và AP. Healbane phút 18 cho đối thủ dính giảm hồi ngay khi bị kéo tới. Tankbuster phút 23 cho nhát chém tụ lực xuyên kháng phép.
+
+Giao tranh: Đừng đu vào đầu tiên khi địch còn đủ chiêu. Đợi chúng bắn hết khống chế, rồi đu vào đứa máu giấy. Hóa Thân Bóng Tối là lúc bất khả xâm phạm, dùng khi lao vào sâu. Bị ép bật ult sớm thì Dispel Magic để gỡ trước.
+
+Combo & mẹo: Đu Dây Tiếp Cận, Mystic Shot bắn ngay, Huyết Long Trảm, rồi Tuyệt Kỹ Rút Kiếm kết thúc. Compress Cooldown phù phép vào Hóa Thân Bóng Tối, Mystic Reverb vào Tuyệt Kỹ Rút Kiếm cho nhát chém nổ thêm và hồi máu. Refresher làm mới ult để biến hình lần hai, gặp Dynamo, Pocket rất đáng. Gặp Haze, Vyper, Wraith thì Juggernaut.
+
 Nâng kỹ năng: max Tuyệt Kỹ Rút Kiếm, rồi Huyết Long Trảm, rồi Hóa Thân Bóng Tối, rồi Đu Dây Tiếp Cận.
 Hết ô thì bán theo thứ tự: Restorative Shot, Melee Lifesteal.
 Không nên mua: Metal Skin, Boundless Spirit, Transcendent Cooldown, Plated Armor (thắng thấp hơn món cùng giá).
@@ -3710,7 +4560,7 @@ Số liệu 30 ngày: 14,6% số trận của tướng dùng build này, thắng
 
 ### Yamato Của ABL · AP
 
-Max Tuyệt Kỹ Rút Kiếm trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Yamato bản băng giá: đu dây lao vào, thổi băng giữ chân rồi vận một nhát kiếm trọn vẹn lên kẻ đang đứng hình. Lối phép dồn sát thương có thêm khống chế, chém trúng là bay màu.  
 16,5% số trận · thắng 48,3%
 
 | Khung | Trang bị | Ghi chú |
@@ -3728,6 +4578,16 @@ Max Tuyệt Kỹ Rút Kiếm trước. Dồn sát thương bằng chiêu, lên �
 | Tuỳ chọn của tác giả | Mystic Vulnerability, Mystic Reverb, Transcendent Cooldown, Refresher | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Điểm khác của lối này là băng. Cold Front mua ngay từ lane, sau lên Arctic Blast, để giữ đối thủ đứng yên trong lúc bạn vận Tuyệt Kỹ Rút Kiếm. Đu Dây Tiếp Cận tính là đòn cận chiến, nên kéo tới là kích Spirit Strike, Spirit Snatch và cả Melee Lifesteal.
+
+Đi lane: Đu Dây Tiếp Cận ba cấp sớm, Tuyệt Kỹ Rút Kiếm max ngay sau. Restorative Shot, Stalker, Spirit Strike và Melee Lifesteal là bộ đổi máu: đu tới, đấm, bấm chuột phải bắn. Cold Front quanh phút 9 cho bạn một cú làm chậm diện rộng, từ đây nhát kiếm vận đủ lực dễ trúng hơn hẳn.
+
+Mốc sức mạnh: Spirit Snatch quanh phút 12 cướp kháng phép và sức mạnh phép mỗi lần đu tới. Healbane phút 14 là đồ trâu ngon nhất giữa trận. Boundless Spirit phút 24 rồi Arctic Blast phút 28 là cặp đôi cuối trận: đóng băng cả nhóm, nhát kiếm to tướng chém trọn.
+
+Giao tranh: Rình ở rìa, chờ đối thủ dùng chiêu thoát rồi đu vào tướng máu giấy. Có Hunter's Aura thì cố tách một người ra đánh lẻ để hiệu ứng nhân đôi. Bật Hóa Thân Bóng Tối khi đã vào giữa cụm, Diviner's Kevlar cho thêm khiên và sức mạnh phép ngay lúc biến hình.
+
+Combo & mẹo: Đu Dây Tiếp Cận, Mystic Shot, Arctic Blast, vận Tuyệt Kỹ Rút Kiếm, Huyết Long Trảm hồi máu. Có ult thì làm lại cả chuỗi. Compress Cooldown gắn vào Huyết Long Trảm để hồi dày, hoặc vào Đu Dây Tiếp Cận để lao vào nhiều hơn. Mystic Reverb gắn vào Tuyệt Kỹ Rút Kiếm nếu muốn nhát chém nổ thêm. Bị cắt hồi thì Leech, bị khóa nhiều thì Reactive Barrier hay Dispel Magic.
+
 Nâng kỹ năng: max Tuyệt Kỹ Rút Kiếm, rồi Huyết Long Trảm, rồi Hóa Thân Bóng Tối, rồi Đu Dây Tiếp Cận.
 Hết ô thì bán theo thứ tự: Melee Lifesteal, Restorative Shot.
 Không nên mua: Boundless Spirit, Transcendent Cooldown (thắng thấp hơn món cùng giá).
@@ -3737,7 +4597,7 @@ Số liệu 30 ngày: 8,9% số trận của tướng dùng build này, thắng 
 
 ### Kiếm Tẩm Phép Thơm Phức · AP
 
-Max Tuyệt Kỹ Rút Kiếm trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Yamato kiếm tẩm phép: đu dây lao vào, chém Huyết Long Trảm hút máu rồi gồng Tuyệt Kỹ Rút Kiếm một nhát bay màu. Lối full phép, đánh gần mà vẫn trâu nhờ hồi máu liên tục.  
 13,4% số trận · thắng 47,4%
 
 | Khung | Trang bị | Ghi chú |
@@ -3754,6 +4614,16 @@ Max Tuyệt Kỹ Rút Kiếm trước. Dồn sát thương bằng chiêu, lên �
 | Tuỳ chọn của tác giả | Grit, Enchanter's Emblem, Spirit Shielding, Hunter's Aura, Arctic Blast, Refresher | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Yamato bản phép không đứng bắn từ xa. Bạn đu dây áp sát, đánh cận chiến để kích đồ, rồi kết thúc bằng nhát kiếm tụ lực. Mở Huyết Long Trảm trước, dồn Tuyệt Kỹ Rút Kiếm lên tối đa sớm nhất, kế đó Huyết Long Trảm, Hóa Thân Bóng Tối nâng song song, Đu Dây Tiếp Cận lên cấp cuối.
+
+Đi lane: Restorative Shot và Melee Lifesteal là hai nguồn hồi máu ở lane. Đu Dây Tiếp Cận tính là đòn cận chiến, nên kéo tới là kích luôn Melee Lifesteal và Spirit Strike: vừa cấu máu vừa hồi, đổi máu có lời. Stalker đánh gần là làm địch lộ diện và chịu thêm sát thương.
+
+Mốc sức mạnh: Improved Spirit và Spirit Snatch quanh phút mười ba là lúc ba chiêu đầu đều đau hẳn lên, mỗi cú kéo dây lại cướp kháng phép và sức mạnh phép của đối thủ. Healbane cùng lúc đó cho bạn thắng các pha đổi máu. Cuối trận Mystic Reverb phù phép vào Tuyệt Kỹ Rút Kiếm là mốc cuối của lối.
+
+Giao tranh: Đứng ngoài rìa, chờ một mục tiêu đứng lẻ hoặc dính làm chậm. Đu dây vào, chém, hồi máu, rồi gồng kiếm. Bị bắt bởi khống chế thì bật Hóa Thân Bóng Tối: biến hình bất khả xâm phạm, chiêu được làm mới, đánh tiếp. Đừng mở giao tranh trước tank địch, để chúng tiêu chiêu đã.
+
+Combo & mẹo: Cold Front làm chậm, Đu Dây Tiếp Cận, chuột phải ngay khi tới nơi để kích Restorative Shot và Mystic Shot, Huyết Long Trảm, rồi Tuyệt Kỹ Rút Kiếm. Compress Cooldown phù phép vào Huyết Long Trảm nếu cần hồi máu dày, hoặc vào Đu Dây Tiếp Cận nếu muốn lao nhiều hơn. Refresher cuối trận cho thêm một lần Hóa Thân Bóng Tối, cực đáng khi gặp ult khống chế.
+
 Nâng kỹ năng: max Tuyệt Kỹ Rút Kiếm, rồi Huyết Long Trảm, rồi Hóa Thân Bóng Tối, rồi Đu Dây Tiếp Cận.
 Hết ô thì bán theo thứ tự: Restorative Shot.
 Không nên mua: Boundless Spirit, Plated Armor, Return Fire (thắng thấp hơn món cùng giá).
@@ -3763,7 +4633,7 @@ Số liệu 30 ngày: 7,2% số trận của tướng dùng build này, thắng 
 
 ### Yamato Của Lystic · Melee
 
-Max Tuyệt Kỹ Rút Kiếm trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
+Yamato đu dây bay thẳng vào mặt đối thủ, cướp phép bằng một cú kéo rồi vận Tuyệt Kỹ Rút Kiếm chém một nhát nhớ đời. Lối cận chiến kiếm sĩ, lao vào là phải có người nằm.  
 12,7% số trận · thắng 48,4%
 
 | Khung | Trang bị | Ghi chú |
@@ -3779,6 +4649,16 @@ Max Tuyệt Kỹ Rút Kiếm trước. Áp sát đánh cận chiến, đấm lao
 | Tuỳ chọn của tác giả | Grit, Cold Front, Spirit Shielding, Leech, Transcendent Cooldown, Refresher | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Lối này tận dụng việc Đu Dây Tiếp Cận được tính là đòn cận chiến, nên mỗi lần kéo tới là kích luôn đồ cận chiến và đồ phép. Nhát chém Tuyệt Kỹ Rút Kiếm là nguồn sát thương chính. Nâng: Huyết Long Trảm một điểm, Đu Dây Tiếp Cận ba điểm, rồi max Tuyệt Kỹ Rút Kiếm, sau đó Huyết Long Trảm, Hóa Thân Bóng Tối, cuối cùng điểm Đu Dây còn lại.
+
+Đi lane: Restorative Shot phút 2 vì bắn lính cũng hồi máu. Melee Lifesteal nếu bạn đấm nhiều ở lane. Spirit Strike phút 6: kéo tới là vừa gây cận chiến vừa gây phép. Stalker cho vết thương và tốc chạy, tác giả không mê dùng súng lên tướng nên có thể đổi.
+
+Mốc sức mạnh: Healbane phút 13 rất quan trọng: Đu Dây Tiếp Cận kèm Spirit Strike là đối thủ dính giảm hồi ngay, không hồi kịp lúc bạn đang vận kiếm. Mystic Shot phút 15 và Spirit Snatch phút 16 là đồ chủ lực. Lifestrike phút 18 cho mỗi cú cận chiến hồi máu và làm chậm.
+
+Giao tranh: Yamato là sát thủ cận chiến, chờ địch dùng khống chế rồi mới đu vào. Mục tiêu là đứa máu giấy hàng sau hoặc đứa đứng lẻ. Bị dồn thì bật Hóa Thân Bóng Tối: biến hình bất khả xâm phạm, các chiêu được làm mới và hồi nhanh hơn, đánh tiếp hoặc rút đều được.
+
+Combo & mẹo: Đu Dây Tiếp Cận tới mục tiêu, bấm ngay chuột phải để kích Mystic Shot, Huyết Long Trảm hồi máu và giảm tốc bắn, rồi vận Tuyệt Kỹ Rút Kiếm. Mystic Reverb phù phép vào Tuyệt Kỹ Rút Kiếm, chém trúng là nổ thêm và hồi lại máu. Cold Front giữ đối thủ trong tầm kiếm. Gặp Dynamo, Pocket thì Refresher để ult thêm lần nữa, gặp Infernus, Mirage thì Dispel Magic.
+
 Nâng kỹ năng: max Tuyệt Kỹ Rút Kiếm, rồi Huyết Long Trảm, rồi Hóa Thân Bóng Tối, rồi Đu Dây Tiếp Cận.
 Hết ô thì bán theo thứ tự: Restorative Shot, Stalker.
 Không nên mua: Boundless Spirit, Transcendent Cooldown (thắng thấp hơn món cùng giá).
@@ -3792,7 +4672,7 @@ Thắng chung **51,5%** (hạng 14/44)
 
 ### Một Chấp Mười Một · Tank
 
-Max Gặp Là Tông trước. Lên máu và kháng thật dày, lao vào trước giữ giao tranh.  
+Abrams kiểu xe ủi biết đấm: húc đối thủ vào tường, nện đất choáng cả đám, rồi đứng lại đấm cận chiến cho tới khi chúng bay màu. Lối tank đánh tay, càng ăn đòn càng lì, một mình cân cả team là có thật.  
 25,1% số trận · thắng 52,5%
 
 | Khung | Trang bị | Ghi chú |
@@ -3808,6 +4688,16 @@ Max Gặp Là Tông trước. Lên máu và kháng thật dày, lao vào trướ
 | Tuỳ chọn của tác giả | Monster Rounds, Dispel Magic, Point Blank | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Lên Kháng Cự Hơn Quỷ hai điểm đầu cho lì đòn ở lane, sau đó max Gặp Là Tông, rồi tới Cú Đập Chấn Động. Đồ dồn vào đánh gần: súng tầm gần, cận chiến kèm hút máu, giảm kháng đạn của đối thủ. Spirit Snatch và Phantom Strike là hai món cốt lõi.
+
+Đi lane: Close Quarters cho súng đau khi đứng sát, có thể đổi sang hồi máu nếu lane khó. Melee Lifesteal cho cú đấm hồi máu, Melee Charge làm cú đánh mạnh đau thêm. Battle Vest mua mặc định. Cần dọn lính nhanh thì lấy Monster Rounds.
+
+Mốc sức mạnh: Stalker phút 11 và Bullet Resist Shredder phút 13 làm Abrams đánh gần cực rát. Spirit Strike phút 16 và Hunter's Aura phút 19 xé kháng đạn cả đám đứng quanh mình. Spirit Snatch phút 22 cướp chỉ số đối thủ mỗi cú đấm, Phantom Strike phút 28 thì không đứa nào chạy thoát.
+
+Giao tranh: Abrams lao vào trước, húc đứa yếu nhất vào tường, nện Cú Đập Chấn Động vào chỗ đông nhất. Đứng giữa đội địch đổi máu, Kháng Cự Hơn Quỷ cho hồi lại từ dame vừa ăn. Hút Sự Sống khi máu tụt. Bị khống chế dồn dập thì rút một nhịp rồi vào lại.
+
+Combo & mẹo: Gặp Là Tông húc vào tường → đấm cận chiến mạnh kích Melee Charge và Spirit Strike → Cú Đập Chấn Động → Hút Sự Sống. Bật Colossus trước khi đấm để một cú là xong. Dispel Magic bấm trước khi hồi máu cho lượng hồi to. Phantom Strike dùng lên carry súng hoặc tướng bay. Đội địch từ ba carry súng trở lên thì Juggernaut biến đội mình thành bất khả chiến bại. Gặp phép thì Spirit Resilience sớm, rồi Witchmail hoặc Spellbreaker.
+
 Nâng kỹ năng: max Gặp Là Tông, rồi Cú Đập Chấn Động, rồi Kháng Cự Hơn Quỷ, rồi Hút Sự Sống.
 Hết ô thì bán theo thứ tự: Close Quarters, Bullet Resist Shredder, Stalker.
 Không nên mua: Rusted Barrel, Crushing Fists (thắng thấp hơn món cùng giá).
@@ -3840,7 +4730,7 @@ Mốc sức mạnh: Stalker là mốc đầu tiên theo tác giả, đứng gầ
 
 Giao tranh: Abrams đứng tuyến đầu. Húc carry địch vào tường, Cú Đập Chấn Động vào chỗ đông, rồi đứng đó mà sấy. Đừng lao một mình vào năm đứa, đợi team theo sau. Warp Stone và Phantom Strike để bám đứa định chạy.
 
-Combo & mẹo: Gặp Là Tông vào, đấm nặng, Hút Sự Sống khi đã sát mặt, rồi Cú Đập Chấn Động chốt. Berserker và Point Blank làm việc đứng sát càng lời. Gặp Infernus, Mirage thì Dispel Magic theo tác giả không có trong khung, hãy dùng Debuff Reducer. Gặp Vyper, Haze thì Plated Armor hoặc Juggernaut, gặp Paradox, Lady Geist thì Spellbreaker.
+Combo & mẹo: Gặp Là Tông vào, đấm nặng, Hút Sự Sống khi đã sát mặt, rồi Cú Đập Chấn Động chốt. Berserker và Point Blank làm việc đứng sát càng lời. Gặp Paradox, Lady Geist hay đội nhiều hiệu ứng xấu thì Debuff Reducer. Gặp Vyper, Haze thì Plated Armor hoặc Juggernaut, gặp Paradox, Lady Geist thì Spellbreaker.
 
 Nâng kỹ năng: max Gặp Là Tông, rồi Cú Đập Chấn Động, rồi Kháng Cự Hơn Quỷ, rồi Hút Sự Sống.
 Hết ô thì bán theo thứ tự: Restorative Shot.
@@ -3875,7 +4765,7 @@ Số liệu 30 ngày: 11,1% số trận của tướng dùng build này, thắng
 
 ### Thám Tử Đấm Trước Hỏi Sau · Melee
 
-Max Gặp Là Tông trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
+Abrams thám tử đấm trước hỏi sau: húc người vào tường, hút máu rồi đấm cận chiến liên tục. Vừa trâu vừa đau, càng bị đánh càng hăng.  
 16,9% số trận · thắng 51,7%
 
 | Khung | Trang bị | Ghi chú |
@@ -3893,6 +4783,16 @@ Max Gặp Là Tông trước. Áp sát đánh cận chiến, đấm lao vào r�
 | Tuỳ chọn của tác giả | Spirit Shielding, Warp Stone, Bullet Resilience, Phantom Strike, Scourge | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Bạn lao vào, đấm, hồi máu, lao tiếp. Gặp Là Tông để bắt người, Hút Sự Sống để hồi, Cú Đập Chấn Động để mở giao tranh, Kháng Cự Hơn Quỷ để lì. Mở Kháng Cự Hơn Quỷ, dồn Gặp Là Tông lên tối đa trước, Hút Sự Sống tiếp theo, Cú Đập Chấn Động sau đó, Kháng Cự Hơn Quỷ nâng cuối.
+
+Đi lane: Restorative Shot nhắm vào tướng chứ đừng bắn lính, hồi nhiều hơn hẳn. Close Quarters cho súng có lực tầm gần. Spirit Strike và Melee Lifesteal đơn giản thôi: đấm trúng là địch mất kháng phép, bạn hồi máu.
+
+Mốc sức mạnh: Stalker và Melee Charge quanh phút mười là lúc mỗi cú đấm mạnh bắt đầu đau thật sự, mua kịp để đi đánh Rift. Lifestrike tới sau là anh lớn của Melee Lifesteal, đấm là hồi một cục máu và làm chậm. Cuối trận Crushing Fists là mốc chủ lực: đấm là hồi đạn và xé kháng đạn của địch.
+
+Giao tranh: Bạn là tuyến đầu. Húc đứa đứng gần tường, ép nó vào tường để ăn thêm sát thương, rồi đấm. Đứng giữa cụm địch cho Hút Sự Sống hồi nhiều nhất. Máu thấp thì chạy, Fortitude hồi rất nhanh khi đã ra khỏi giao tranh, đi roam liên tục được.
+
+Combo & mẹo: Gặp Là Tông húc người vào tường, Hút Sự Sống, đánh cận chiến mạnh có Melee Charge, rồi Cú Đập Chấn Động khi cả cụm đang tụ lại. Colossus bật lên khi lao vào giữa đám đông để vừa trâu vừa làm chậm. Debuff Reducer là món duy nhất trong khung trâu rút ngắn mọi hiệu ứng bất lợi, gặp nhiều khống chế thì đừng bỏ. Enduring Speed là bản rẻ để chạy map khi chưa đủ tiền.
+
 Nâng kỹ năng: max Gặp Là Tông, rồi Hút Sự Sống, rồi Cú Đập Chấn Động, rồi Kháng Cự Hơn Quỷ.
 Hết ô thì bán theo thứ tự: Restorative Shot.
 Không nên mua: Crushing Fists, Spirit Shielding, Weapon Shielding, Bullet Resilience (thắng thấp hơn món cùng giá).
@@ -3902,7 +4802,7 @@ Số liệu 30 ngày: 9,4% số trận của tướng dùng build này, thắng 
 
 ### Ai đánh tao đê · Tank
 
-Max Gặp Là Tông trước. Lên máu và kháng thật dày, lao vào trước giữ giao tranh.  
+Abrams kiểu "ai đánh tao đê": húc vào giữa trận, nện đất, đấm và gạt đòn trả lại sát thương. Tank lì đòn, càng bị đánh càng đấm đau.  
 14,9% số trận · thắng 52,9%
 
 | Khung | Trang bị | Ghi chú |
@@ -3919,6 +4819,16 @@ Max Gặp Là Tông trước. Lên máu và kháng thật dày, lao vào trướ
 | Tuỳ chọn của tác giả | Sprint Boots, Enduring Speed, Bullet Resilience, Colossus | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Bạn đứng đầu, ăn đòn thay team, rồi trả lại bằng nắm đấm. Gặp Là Tông để mở giao tranh, Cú Đập Chấn Động để giữ cụm, Kháng Cự Hơn Quỷ để lì, Hút Sự Sống để hồi. Mở Kháng Cự Hơn Quỷ hai cấp, dồn Gặp Là Tông lên tối đa trước, Cú Đập Chấn Động tiếp theo, rồi Kháng Cự Hơn Quỷ, Hút Sự Sống nâng cuối.
+
+Đi lane: Restorative Shot, Close Quarters, Melee Lifesteal rồi Melee Charge. Bắn hồi máu vào tướng, đấm là hồi, cú đấm mạnh kế tiếp đau hơn. Lane cứ húc, đấm, lùi, lặp lại.
+
+Mốc sức mạnh: Hunter's Aura quanh phút mười bảy là mốc quan trọng, nếu đủ tiền chạy thẳng món này thì bỏ qua Stalker. Rebuttal giữa trận là nửa của cặp bài trùng: đi với Counterspell, gạt đúng là hồi máu và trả lại sát thương, gần như gánh phần sát thương của bạn. Cuối trận Berserker và Crushing Fists biến Abrams thành máy đấm.
+
+Giao tranh: Húc đứa đứng gần tường để ép nó vào tường, nện đất khi cả cụm đang tụ lại. Đứng giữa địch để ăn đòn, Berserker nhận đòn thành sát thương. Bị bắn nhiều thì Juggernaut hoặc Plated Armor, gặp nhiều tướng phép thì Spirit Resilience. Phantom Strike để bắt đứa máu giấy hoặc tướng bay.
+
+Combo & mẹo: Gặp Là Tông, Cú Đập Chấn Động, đấm mạnh có Melee Charge, rồi canh gạt đòn. Đối thủ lao vào bạn bằng đòn cận chiến hay chiêu là lúc Counterspell và Rebuttal tỏa sáng. Duration Extender và Superior Duration kéo dài Kháng Cự Hơn Quỷ cùng các món bật. Gặp nhiều đòn bắn thường và cận chiến thì Enduring Speed sau đó. Crushing Fists chỉ lên từ Melee Charge khi trận kéo rất dài.
+
 Nâng kỹ năng: max Gặp Là Tông, rồi Cú Đập Chấn Động, rồi Kháng Cự Hơn Quỷ, rồi Hút Sự Sống.
 Hết ô thì bán theo thứ tự: Restorative Shot, Close Quarters, Rebuttal.
 Không nên mua: Bullet Resilience, Return Fire, Weapon Shielding, Spirit Shielding (thắng thấp hơn món cùng giá).
@@ -3932,7 +4842,7 @@ Thắng chung **49,4%** (hạng 20/44)
 
 ### HYBRID DUELIST APOLLO · Gun/AP
 
-Max Tiến Công Hoàn Hảo trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
+Apollo kiểu kiếm sĩ đấu tay đôi: lướt Tiến Công Hoàn Hảo đâm xuyên, đấm cận chiến cướp chỉ số, gạt đòn bằng Phản Đòn rồi chém Thời Không Phán Quyết cho đối thủ đứng hình. Lối lai súng phép, càng đánh gần càng sướng tay.  
 22,2% số trận · thắng 47,7%
 
 | Khung | Trang bị | Ghi chú |
@@ -3948,6 +4858,16 @@ Max Tiến Công Hoàn Hảo trước. Vừa bắn vừa dùng chiêu, đồ chi
 | Tuỳ chọn của tác giả | Close Quarters, Healing Booster, Point Blank, Hunter's Aura, Stamina Mastery, Crushing Fists | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Max Tiến Công Hoàn Hảo trước, giữ phím để canh nhịp, giữ càng lâu nhát đâm càng đau. Phản Đòn lên sớm để gạt đòn và miễn sát thương. Đồ là bộ đánh tay kinh điển: Spirit Strike, Melee Charge, Spirit Snatch, Lifestrike, kèm Mystic Burst và Tankbuster cho nhát lướt.
+
+Đi lane: Spirit Strike, Mystic Burst và Melee Lifesteal cùng về ở phút 6. Mystic Burst làm cú lướt đầu game nổ rát, Melee Lifesteal cho đấm là hồi máu. Mystic Expansion đặt vào Tiến Công Hoàn Hảo cho lướt dài và đâm rộng. Close Quarters để đổi súng tầm gần nếu thích.
+
+Mốc sức mạnh: Melee Charge phút 12 là mốc cận chiến đầu tiên. Compress Cooldown phút 16 vào Tiến Công Hoàn Hảo cho lướt dày hơn. Spirit Snatch phút 18 là mốc cốt lõi, đi mid thì vội món này đầu tiên. Tankbuster và Lifestrike quanh phút 20 đến 21 biến Apollo thành con quay biết hút máu.
+
+Giao tranh: Apollo đánh tay đôi giỏi, nên tìm đứa lạc đàn hoặc carry đứng cuối. Lướt vào đâm, đấm cận chiến mạnh, rồi lướt ra. Phản Đòn bật khi biết đối thủ sắp đánh hoặc sắp khống chế. Ấn Thoát Thân để nhảy lùi khi bị dồn. Thời Không Phán Quyết chém từ xa giữ đứa định chạy, nó không hồi máu được trong lúc kẹt.
+
+Combo & mẹo: Tiến Công Hoàn Hảo giữ lâu → đấm cận chiến mạnh kích Melee Charge, Spirit Strike, Spirit Snatch → Thời Không Phán Quyết → Ấn Thoát Thân để rút. Healing Booster tăng hồi từ lướt và Lifestrike. Gặp kèo cận chiến thì thử Rebuttal; nhiều khống chế thì bật Unstoppable trước khi lao vào. Đội phép thì Spirit Resilience rồi Witchmail, đội súng thì Bullet Resilience hoặc Plated Armor.
+
 Nâng kỹ năng: max Tiến Công Hoàn Hảo, rồi Phản Đòn, rồi Thời Không Phán Quyết, rồi Ấn Thoát Thân.
 Hết ô thì bán theo thứ tự: Extra Regen.
 Không nên mua: Monster Rounds, Counterspell, Boundless Spirit, Transcendent Cooldown (thắng thấp hơn món cùng giá).
@@ -3957,7 +4877,7 @@ Số liệu 30 ngày: 11,6% số trận của tướng dùng build này, thắng
 
 ### Apollo - Spirit Build · AP
 
-Max Tiến Công Hoàn Hảo trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Apollo phép lướt liên hoàn bằng Tiến Công Hoàn Hảo, đâm xuyên cả hàng địch rồi chém một nhát Thời Không Phán Quyết khiến cả đám đứng hình. Lối chiêu thuần, nhanh tay canh nhịp là ăn trọn.  
 21,1% số trận · thắng 48,8%
 
 | Khung | Trang bị | Ghi chú |
@@ -3974,6 +4894,16 @@ Max Tiến Công Hoàn Hảo trước. Dồn sát thương bằng chiêu, lên �
 | Tuỳ chọn của tác giả | Spirit Lifesteal, Mystic Vulnerability, Escalating Exposure, Transcendent Cooldown | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Tiến Công Hoàn Hảo được max trước, đây là chiêu gây sát thương và cơ động chính. Phản Đòn lên sớm để gạt đòn và phản công, Ấn Thoát Thân vừa làm chậm vừa nhảy lùi khi cần rút. Thời Không Phán Quyết là chiêu lật kèo giao tranh. Đồ dồn vào phép, tầm chiêu và giảm hồi chiêu.
+
+Đi lane: Mystic Burst mua đầu, mỗi cú Tiến Công trúng đủ đau là nổ thêm sát thương. Extra Regen để trụ lane. Mystic Expansion gắn vào Tiến Công Hoàn Hảo phút 8 cho nhát đâm xa và rộng hơn. Extra Spirit làm mọi chiêu đau thêm.
+
+Mốc sức mạnh: Improved Spirit phút 12 là mốc phép đầu tiên. Compress Cooldown quanh phút 21 cho chiêu xoay vòng nhanh. Tankbuster phút 23 và Boundless Spirit phút 27 là lúc Apollo thật sự đâm thủng tank.
+
+Giao tranh: Đứng tuyến giữa, giữ Phản Đòn sẵn sàng cho đòn lớn của địch. Chờ địch dồn cục hoặc lộ vị trí thì Tiến Công xuyên qua, ưu tiên carry và tướng phép. Thời Không Phán Quyết chém khi nhiều người đứng thành hàng, họ không hành động hay hồi máu được trong lúc bị kẹt.
+
+Combo & mẹo: Giữ phím Tiến Công Hoàn Hảo để canh nhịp, giữ càng lâu càng đau, lướt vào, Phản Đòn gạt đòn đáp trả, rồi Ấn Thoát Thân làm chậm và nhảy lùi. Thời Không Phán Quyết dùng để khoá cả đội trước khi đồng đội dọn. Gặp tank dày thì Escalating Exposure. Gặp Infernus hay Mirage thì Dispel Magic, gặp Paradox hay Lady Geist thì Debuff Reducer, gặp Vyper hay Haze thì Plated Armor.
+
 Nâng kỹ năng: max Tiến Công Hoàn Hảo, rồi Phản Đòn, rồi Thời Không Phán Quyết, rồi Ấn Thoát Thân.
 Hết ô thì bán theo thứ tự: Extra Regen.
 Không nên mua: Boundless Spirit, Transcendent Cooldown, Counterspell (thắng thấp hơn món cùng giá).
@@ -3983,7 +4913,7 @@ Số liệu 30 ngày: 11,0% số trận của tướng dùng build này, thắng
 
 ### Kiếm Sĩ Đỡ Đòn · AP
 
-Max Tiến Công Hoàn Hảo trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Apollo kiếm sĩ phép: lao đâm liên tục bằng Tiến Công Hoàn Hảo, gạt đòn để phản công, rồi chém Thời Không Phán Quyết khóa cứng cả đám. Full phép, ra vào như gió.  
 15,9% số trận · thắng 51,2%
 
 | Khung | Trang bị | Ghi chú |
@@ -3998,6 +4928,16 @@ Max Tiến Công Hoàn Hảo trước. Dồn sát thương bằng chiêu, lên �
 | Tuỳ chọn của tác giả | Enchanter's Emblem, Arctic Blast, Transcendent Cooldown, Spellbreaker | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Apollo bản phép sống nhờ Tiến Công Hoàn Hảo. Mỗi lần lao là một loạt nhát đâm, giữ càng lâu càng đau. Ấn Thoát Thân dùng để làm chậm và nhảy lùi, Phản Đòn để gạt đòn rồi lướt phản công. Dồn Tiến Công Hoàn Hảo lên tối đa trước, Ấn Thoát Thân tiếp theo, Thời Không Phán Quyết sau đó, Phản Đòn nâng cuối.
+
+Đi lane: Build lane toàn đồ phép: Extra Spirit, Mystic Burst, rồi Mystic Expansion phù phép vào Tiến Công Hoàn Hảo để nhát đâm dài và rộng hơn, cuối cùng Improved Spirit. Lane cứ lao đâm vào cả lính lẫn đối thủ, rồi Ấn Thoát Thân để rút.
+
+Mốc sức mạnh: Improved Spirit cuối lane là lúc nhát đâm bắt đầu cấu nửa thanh máu. Spirit Lifesteal và Torment Pulse quanh phút mười hai, mười ba cho bạn đứng giữa trận mà vẫn hồi. Cuối trận Boundless Spirit và Superior Cooldown là đủ lực để lao vào giao tranh tổng.
+
+Giao tranh: Đừng lao vào trước, Apollo không phải tank. Chờ địch xả chiêu, giữ Phản Đòn cho cú đánh lớn nhất, gạt xong lướt vào đứa máu giấy. Thời Không Phán Quyết chém tầm xa vào cụm địch đứng gần nhau, chúng không hành động được, cũng không hồi máu được. Máu thấp thì Ấn Thoát Thân nhảy ra.
+
+Combo & mẹo: Thời Không Phán Quyết khóa cụm, lao vào bằng Tiến Công Hoàn Hảo giữ phím cho nhát đâm đau nhất, Ấn Thoát Thân làm chậm rồi nhảy lùi. Compress Cooldown phù phép vào Tiến Công Hoàn Hảo để lao được nhiều hơn. Healbane mua khi địch hồi nhiều, nhất là để phối với hiệu ứng chặn hồi máu của chiêu cuối. Đủ tiền thì Transcendent Cooldown hoặc Arctic Blast để giữ chân thêm.
+
 Nâng kỹ năng: max Tiến Công Hoàn Hảo, rồi Ấn Thoát Thân, rồi Thời Không Phán Quyết, rồi Phản Đòn.
 Không nên mua: Counterspell, Boundless Spirit, Transcendent Cooldown, Cursed Relic (thắng thấp hơn món cùng giá).
 Build gốc: ABL (twitch ablkz) (90.699 trận).
@@ -4006,7 +4946,7 @@ Số liệu 30 ngày: 8,3% số trận của tướng dùng build này, thắng 
 
 ### Quỷ Cũng Phải Nể · AP
 
-Max Tiến Công Hoàn Hảo trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Apollo kiếm sĩ phép: lao Tiến Công Hoàn Hảo xuyên qua đội hình, gạt đòn bằng Phản Đòn, rồi chém Thời Không Phán Quyết khóa mục tiêu tại chỗ. Đồ toàn phép và hồi chiêu, lướt liên tục tới mức quỷ cũng phải nể.  
 14,4% số trận · thắng 50,2%
 
 | Khung | Trang bị | Ghi chú |
@@ -4022,6 +4962,16 @@ Max Tiến Công Hoàn Hảo trước. Dồn sát thương bằng chiêu, lên �
 | Tuỳ chọn của tác giả | Stamina Mastery, Transcendent Cooldown, Mystic Reverb, Escalating Exposure, Infuser | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Max Tiến Công Hoàn Hảo trước, đây là nguồn sát thương và cũng là đôi chân của Apollo. Phản Đòn nâng thứ hai để gạt đòn và miễn nhiễm sát thương trong chốc lát. Toàn bộ đồ đổ vào phép, hồi chiêu và tầm cho chuỗi lao đâm.
+
+Đi lane: Mystic Burst ngay phút 2 cho mỗi chuỗi lao nổ thêm. Extra Spirit và Improved Spirit tăng phép, Mystic Expansion gắn vào Tiến Công Hoàn Hảo để nhát đâm dài và dễ trúng.
+
+Mốc sức mạnh: Compress Cooldown gắn vào Tiến Công Hoàn Hảo phút 10 là lúc Apollo lao không nghỉ. Spirit Lifesteal và Healing Booster phút 15 cho đủ hồi máu để đánh lâu, tác giả rất khen Spirit Lifesteal từ giữa trận. Tankbuster rồi Boundless Spirit quanh phút 22 đến 23 là mốc đi săn.
+
+Giao tranh: Đứng rìa chờ địch dùng chiêu, rồi lao vào carry hoặc tướng phép máu giấy. Phản Đòn khi bị bắn tập trung, gạt trúng là có khoảng miễn nhiễm để đâm tiếp. Ấn Thoát Thân để nhảy lùi khi cần thoát. Thời Không Phán Quyết dành cho đứa nguy hiểm nhất vì nó không thể hành động hay hồi máu.
+
+Combo & mẹo: Thời Không Phán Quyết khóa mục tiêu, Tiến Công Hoàn Hảo đâm xuyên, Phản Đòn khi bị phản công, Ấn Thoát Thân nhảy ra. Healbane cuối trận có thể bán khi đã có Spirit Burn. Torment Pulse có thể bỏ nếu muốn món khác. Mystic Reverb gắn vào Tiến Công Hoàn Hảo nếu đi thêm đồ phép. Gặp đội súng thì Battle Vest hoặc Plated Armor, đội nhiều khống chế thì Unstoppable.
+
 Nâng kỹ năng: max Tiến Công Hoàn Hảo, rồi Phản Đòn, rồi Thời Không Phán Quyết, rồi Ấn Thoát Thân.
 Không nên mua: Boundless Spirit, Transcendent Cooldown (thắng thấp hơn món cùng giá).
 Build gốc: SN|P3R : ϟ Devil May Care ϟ (81.959 trận).
@@ -4030,7 +4980,7 @@ Số liệu 30 ngày: 7,5% số trận của tướng dùng build này, thắng 
 
 ### Kiếm Sĩ Top 1 Bắc Mỹ · AP
 
-Max Tiến Công Hoàn Hảo trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Apollo kiếm sĩ đâm xuyên giao tranh bằng Tiến Công Hoàn Hảo, gạt đòn rồi lướt thẳng vào mặt đối thủ. Lối phép tay nhanh, đánh như múa mà ai dính cũng xót.  
 13,7% số trận · thắng 50,9%
 
 | Khung | Trang bị | Ghi chú |
@@ -4046,6 +4996,16 @@ Max Tiến Công Hoàn Hảo trước. Dồn sát thương bằng chiêu, lên �
 | Tuỳ chọn của tác giả | Enchanter's Emblem, Mystic Vulnerability, Warp Stone, Transcendent Cooldown, Mystic Reverb, Escalating Exposure | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Lối AP này xoay quanh Tiến Công Hoàn Hảo: lao liên tiếp nhiều hướng, giữ phím canh nhịp càng chuẩn càng đau. Đồ thiên về AP, đánh cận chiến kèm phép và hồi máu mỗi lần dùng chiêu. Nâng: Tiến Công Hoàn Hảo max đầu tiên, rồi Phản Đòn, sau đó Thời Không Phán Quyết, cuối cùng Ấn Thoát Thân.
+
+Đi lane: Mystic Burst phút 2 cho mỗi lần đâm thêm cú nổ. Spirit Strike để đấm xen kẽ trừ kháng phép. Extra Regen giữ máu, Mystic Expansion phù phép vào Ấn Thoát Thân cho vùng nổ rộng hơn. Mystic Regeneration phút 9 hồi máu mỗi khi chiêu trúng tướng.
+
+Mốc sức mạnh: Healbane phút 10 rất sớm, cắt hồi đối thủ ngay từ giữa lane. Spirit Snatch phút 14 cướp kháng phép và AP mỗi cú đấm. Radiant Regeneration cùng Compress Cooldown quanh phút 20 đến 21 là lúc Apollo vừa đâm vừa hồi, lì như đỉa.
+
+Giao tranh: Apollo là đấu sĩ lao vào, nhưng đừng vào đầu tiên. Đợi địch tung chiêu rồi Phản Đòn để gạt và lướt tới tướng quan trọng. Mục tiêu là carry hoặc đứa máu giấy. Thời Không Phán Quyết khóa người không cho hành động hay hồi máu, dùng lên đứa nguy hiểm nhất.
+
+Combo & mẹo: Phản Đòn gạt đòn, lướt tới mục tiêu, Tiến Công Hoàn Hảo đâm liên tục, xen đấm để kích Spirit Snatch, Ấn Thoát Thân để nhảy lùi khi đuối. Mystic Reverb phù phép vào Tiến Công Hoàn Hảo cho mỗi nhát nổ thêm. Tác giả coi Dispel Magic gần như trận nào cũng mua, Warp Stone cho thêm một cú lướt nữa, và Spirit Resilience nên lên sớm khi địch nhiều phép.
+
 Nâng kỹ năng: max Tiến Công Hoàn Hảo, rồi Phản Đòn, rồi Thời Không Phán Quyết, rồi Ấn Thoát Thân.
 Hết ô thì bán theo thứ tự: Extra Regen.
 Không nên mua: Boundless Spirit, Return Fire, Metal Skin, Counterspell, Weapon Shielding, Transcendent Cooldown, Radiant Regeneration, Decay, Lightning Scroll (thắng thấp hơn món cùng giá).
@@ -4148,7 +5108,7 @@ Số liệu 30 ngày: 15,1% số trận của tướng dùng build này, thắng
 
 ### Bà ngoại Của Eido · Melee
 
-Max Sợi Chỉ Hút Hồn trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
+Bà ngoại Baba chân dài đá người: phóng sợi chỉ cướp phép, duỗi chân ghế lao vào dậm đất, pha trà rồi gọi bồ câu oanh tạc. Lối phép đánh gần, hồi máu dai như đỉa nhờ dùng chiêu liên tục.  
 23,6% số trận · thắng 56,8%
 
 | Khung | Trang bị | Ghi chú |
@@ -4165,6 +5125,16 @@ Max Sợi Chỉ Hút Hồn trước. Áp sát đánh cận chiến, đấm lao v
 | Tuỳ chọn của tác giả | Spirit Shielding, Spirit Resilience, Alchemical Fire, Escalating Exposure, Transcendent Cooldown, Boundless Spirit | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Baba đánh gần nhưng sát thương là phép. Sợi Chỉ Hút Hồn được max đầu: trúng là cướp của kẻ địch, và khi đang giữ phần cướp được thì mỗi viên đạn của bà gây thêm sát thương. Bà Ngoại Chân Dài cho kháng cận chiến và kháng hiệu ứng, đòn cận chiến mạnh dậm đất. Đồ cận chiến phép như Spirit Strike, Spirit Snatch làm cú dậm cực đau.
+
+Đi lane: Extra Charge cho thêm lượt Sợi Chỉ Hút Hồn. Mystic Regeneration rất hợp vì sau khi chỉ trúng, đạn của bà gây sát thương phép nên hồi máu liên tục. Spirit Strike cho đòn chân dài cắn đau. Extra Regen để trụ lane.
+
+Mốc sức mạnh: Torment Pulse quanh phút 12 cho phép đánh gần lâu hơn, nó kích liên tục cùng Radiant Regeneration. Spirit Snatch phút 15 làm cú dậm thêm đau và cướp phép. Radiant Regeneration phút 17 là mốc hồi máu khủng, cứ dùng chiêu là hồi và chạy nhanh.
+
+Giao tranh: Bà có kháng đạn âm, nên Weapon Shielding và Unstoppable là cần, kẻo bị bắn bay màu. Vào bằng Bà Ngoại Chân Dài, dậm đất giữa cụm, ném Trà Của Baba xuống chỗ đông người. Cho Chim Ăn rải bánh mì lên nhiều mục tiêu, càng nhiều bánh bồ câu càng đau và giữ lâu.
+
+Combo & mẹo: Sợi Chỉ Hút Hồn, nhảy vào bằng chân dài, đánh cận chiến mạnh dậm đất, Trà Của Baba, rồi Cho Chim Ăn. Mystic Expansion gắn vào Sợi Chỉ Hút Hồn cho chỉ bay xa. Compress Cooldown gắn vào Bà Ngoại Chân Dài, Superior Duration cho chân dài lâu hơn. Mystic Vulnerability lên Escalating Exposure, cộng dồn nhanh nhờ Torment Pulse và đạn. Gặp đội hồi máu thì Healbane.
+
 Nâng kỹ năng: max Sợi Chỉ Hút Hồn, rồi Trà Của Baba, rồi Bà Ngoại Chân Dài, rồi Cho Chim Ăn.
 Hết ô thì bán theo thứ tự: Extra Regen.
 Không nên mua: Extra Regen, Radiant Regeneration, Rapid Recharge, Dispel Magic, Fortitude, Counterspell, Healing Nova, Metal Skin, Ethereal Shift (thắng thấp hơn món cùng giá).
@@ -4203,7 +5173,7 @@ Thắng chung **47,7%** (hạng 31/44)
 
 ### Celeste Nửa Súng Nửa Phép · Gun/AP
 
-Max Luồng Sáng Hút Hồn trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
+Celeste chiếu đèn pha vào mặt địch rồi bắn: Luồng Sáng Hút Hồn làm mục tiêu ăn đòn đau hơn, Dao Găm Rực Rỡ nổ từ trời rơi xuống, súng và chiêu thay phiên nhau cấu máu.  
 27,5% số trận · thắng 48,0%
 
 | Khung | Trang bị | Ghi chú |
@@ -4220,6 +5190,16 @@ Max Luồng Sáng Hút Hồn trước. Vừa bắn vừa dùng chiêu, đồ chi
 | Tuỳ chọn của tác giả | Extra Stamina, Swift Striker, Improved Spirit, Spirit Resilience, Leech, Refresher | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Lối lai này lấy Luồng Sáng Hút Hồn làm chìa khóa. Ai dính luồng sáng sẽ ăn đòn đau hơn và Celeste hút máu phép từ họ, nên mở pha bằng luồng sáng rồi mới xả đạn và chiêu. Dao Găm Rực Rỡ trúng tướng cho cộng dồn tăng sát thương phép, càng đánh lâu càng đau.
+
+Đi lane: Extra Regen để trụ lane, High-Velocity Rounds cho đạn bay nhanh dễ trúng. Mystic Expansion phút 7 phù phép vào Dao Găm Rực Rỡ cho vùng nổ rộng, dễ trúng cả lính lẫn tướng. Grit lót khiên, Mystic Burst thêm nhịp nổ khi cấu.
+
+Mốc sức mạnh: Opening Rounds và Suppressor quanh phút 12 làm súng có trọng lượng. Torment Pulse phút 16 cho bạn tự đốt máu người đứng gần. Spellslinger tầm phút 25 đến 31 là mốc lớn, dùng chiêu liên tục là tăng tốc bắn.
+
+Giao tranh: Đứng tầm trung, sau tuyến đầu một chút. Bật Lăng Kính Hộ Vệ trước khi bị lao vào, lá chắn vỡ là câm lặng kẻ đứng sát. Mục tiêu là tướng máu giấy hoặc kẻ đang dính luồng sáng. Ma Cầu Định Vị ném vào giữa cụm để nó nảy qua nhiều người và giảm khoảng cách lướt của họ.
+
+Combo & mẹo: Luồng Sáng Hút Hồn, gọi Dao Găm Rực Rỡ ngay chỗ địch đứng, xả đạn trong lúc chờ nổ, Ma Cầu Định Vị chặn đường chạy. Compress Cooldown nên phù phép vào chiêu bạn dùng nhiều nhất, thường là Luồng Sáng Hút Hồn. Gặp đội phép như McGinnis, Victor thì Witchmail. Gặp Lash, Rem thì Counterspell. Gặp tướng trâu thì Tankbuster và Escalating Exposure. Đội súng dồn thì Weapon Shielding, cuối game Plated Armor.
+
 Nâng kỹ năng: max Luồng Sáng Hút Hồn, rồi Lăng Kính Hộ Vệ, rồi Ma Cầu Định Vị, rồi Dao Găm Rực Rỡ.
 Hết ô thì bán theo thứ tự: Extra Regen.
 Build gốc: Celeste - Hybrid Build [58% WR] [tracklock.gg] (174.018 trận).
@@ -4228,7 +5208,7 @@ Số liệu 30 ngày: 14,7% số trận của tướng dùng build này, thắng
 
 ### Celeste Của Dew · AP
 
-Max Luồng Sáng Hút Hồn trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Celeste hệ phép của Dew: chiếu Luồng Sáng Hút Hồn như đèn pha ô tô, gọi Dao Găm Rực Rỡ từ trời rơi xuống rồi thả Ma Cầu Định Vị dọn dẹp. Lối dồn phép đứng tầm trung, trâu nhờ khiên.  
 19,1% số trận · thắng 50,9%
 
 | Khung | Trang bị | Ghi chú |
@@ -4245,6 +5225,16 @@ Max Luồng Sáng Hút Hồn trước. Dồn sát thương bằng chiêu, lên �
 | Tuỳ chọn của tác giả | Stamina Mastery, Superior Cooldown, Leech, Boundless Spirit, Refresher | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Luồng Sáng Hút Hồn nâng trước để cấu và hút máu ở tầm gần, sau đó Dao Găm Rực Rỡ là nguồn dame diện rộng. Lăng Kính Hộ Vệ là khiên kiêm câm lặng khi bị phá. Đồ dồn AP, tầm chiêu và khiên.
+
+Đi lane: Extra Regen và Grit để trụ, High-Velocity Rounds cho súng cấu xen. Spirit Shielding phút 8 cho khiên khi bị phép dồn. Celeste lane không cần ăn thua, cứ chiếu sáng và giữ máu.
+
+Mốc sức mạnh: Mystic Burst phút 12 làm chiêu nổ thêm dame. Mystic Expansion phù phép vào Dao Găm Rực Rỡ phút 14 cho vùng nổ to hơn, Torment Pulse phút 16 đánh đều hai đứa gần nhất. Tankbuster phút 25 cho chiêu xuyên kháng phép.
+
+Giao tranh: Đứng tầm trung, gọi Dao Găm Rực Rỡ vào chỗ địch tụ, chiếu Luồng Sáng vào đứa gần. Bị lao vào thì bật Lăng Kính Hộ Vệ, đứa nào phá được là bị câm lặng. Ma Cầu Định Vị để rút ngắn cú lướt của đứa định chạy.
+
+Combo & mẹo: Dao Găm Rực Rỡ, Luồng Sáng Hút Hồn khi chúng còn đứng trong vùng, Ma Cầu Định Vị chốt. Refresher làm mới mọi chiêu cho combo thứ hai. Tác giả dặn: gặp đội có Curse thì mua các món khác cùng hàng trước Spellslinger, muốn Unstoppable thì bán Counterspell hoặc Debuff Reducer lấy chỗ.
+
 Nâng kỹ năng: max Luồng Sáng Hút Hồn, rồi Lăng Kính Hộ Vệ, rồi Ma Cầu Định Vị, rồi Dao Găm Rực Rỡ.
 Hết ô thì bán theo thứ tự: Extra Regen.
 Build gốc: Dew (120.758 trận).
@@ -4253,7 +5243,7 @@ Số liệu 30 ngày: 10,2% số trận của tướng dùng build này, thắng
 
 ### Build Cầu Sáng Của Pinnkpawz · AP
 
-Max Luồng Sáng Hút Hồn trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Celeste phép ánh sáng: thả Dao Găm Rực Rỡ từ trời xuống, chiếu Luồng Sáng Hút Hồn, rồi phóng Ma Cầu Định Vị nảy khắp đội hình địch. Ném chiêu từ xa, đốt cả cụm, có lăng kính che chắn khi bị lao vào.  
 18,5% số trận · thắng 50,9%
 
 | Khung | Trang bị | Ghi chú |
@@ -4270,6 +5260,16 @@ Max Luồng Sáng Hút Hồn trước. Dồn sát thương bằng chiêu, lên �
 | Tuỳ chọn của tác giả | Spirit Resilience, Spiritual Overflow | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Max Dao Găm Rực Rỡ trước vì đây là cú nổ diện rộng chính để cấu máu và dọn lính. Luồng Sáng Hút Hồn nâng tiếp, rồi Ma Cầu Định Vị. Đồ phép, tầm chiêu và hồi chiêu để mưa ánh sáng không ngớt.
+
+Đi lane: Extra Regen trụ lane, High-Velocity Rounds và Opening Rounds khi đang thắng lane để đi nhịp nhanh. Mystic Burst cho mỗi cú Dao Găm Rực Rỡ nổ thêm, Mystic Expansion gắn vào Dao Găm Rực Rỡ cho vùng nổ to.
+
+Mốc sức mạnh: Torment Pulse phút 15 thêm sát thương lan quanh mình. Greater Expansion phút 19 làm mọi chiêu phủ rộng. Tankbuster phút 20 biến mỗi cú nổ thành phát đau. Cuối trận Escalating Exposure là món sát thương số một theo tác giả, Boundless Spirit cho thêm phép.
+
+Giao tranh: Đứng tuyến giữa, thả dao vào chỗ địch dồn cụm, chiếu luồng sáng vào hàng đầu. Lăng Kính Hộ Vệ bật khi bị lao vào, lá chắn bị phá là câm lặng kẻ gần đó. Ma Cầu Định Vị dành cho lúc địch đông, cầu nảy qua nhiều người và giảm lướt để chúng khó thoát.
+
+Combo & mẹo: Dao Găm Rực Rỡ, Luồng Sáng Hút Hồn, Ma Cầu Định Vị, rồi Lăng Kính Hộ Vệ khi bị phản đòn. Refresher cuối trận để ném lại cả bộ. Gặp Mo hay Doorman thì đổi Spirit Shielding sang Reactive Barrier. Gặp Shiv, Mirage thì Dispel Magic, gặp Lash hay Rem thì Counterspell. Không có ai đồng đội kích chống hồi thì mới lên Spirit Burn.
+
 Nâng kỹ năng: max Luồng Sáng Hút Hồn, rồi Ma Cầu Định Vị, rồi Dao Găm Rực Rỡ, rồi Lăng Kính Hộ Vệ.
 Hết ô thì bán theo thứ tự: Extra Regen.
 Không nên mua: Healing Rite, Metal Skin, Transcendent Cooldown (thắng thấp hơn món cùng giá).
@@ -4309,7 +5309,7 @@ Thắng chung **50,4%** (hạng 17/44)
 
 ### À Hú Xả Đạn · Gun
 
-Max Dấu Kẻ Rình Mồi trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
+Drifter đánh dấu con mồi cho chảy máu, kéo màn Đêm Vĩnh Hằng rồi áp sát xả đạn. Lối súng săn đêm, thấy máu là lao tới.  
 33,0% số trận · thắng 51,2%
 
 | Khung | Trang bị | Ghi chú |
@@ -4326,6 +5326,16 @@ Max Dấu Kẻ Rình Mồi trước. Đứng tầm an toàn xả đạn liên t�
 | Tuỳ chọn của tác giả | Extra Regen, Melee Lifesteal, Shadow Weave, Toxic Bullets, Frenzy | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Lối này dồn đồ vào tốc bắn và sát thương tầm gần, dùng Dấu Kẻ Rình Mồi để bám mục tiêu. Đây là kiểu đi săn: tìm đứa lẻ loi, đánh dấu, áp sát rồi kết liễu. Nâng: Xé Nát hai điểm, Đánh Hơi Mùi Máu một, Dấu Kẻ Rình Mồi ba điểm liền, rồi xen ult và Đánh Hơi Mùi Máu, max Dấu Kẻ Rình Mồi trước, ult sau, Xé Nát cuối.
+
+Đi lane: Close Quarters phút 2 vì Drifter thích đánh gần. Stalker phút 6 cho chảy máu ở lane và thêm sát thương súng. Extra Stamina, Rapid Rounds và Kinetic Dash: lướt là có thêm tốc bắn và đạn. Rapid Rounds là mảnh để chạm mốc súng đầu tiên.
+
+Mốc sức mạnh: Sprint Boots và Trophy Collector quanh phút 10 đến 11 là lúc bạn bắt đầu đi tìm mạng, mỗi hạ gục hay hỗ trợ đều cộng dồn. Fortitude phút 15 giúp khỏi phải về nhà liên tục. Swift Striker phút 15 và Point Blank phút 17 là đỉnh sức mạnh súng giữa trận.
+
+Giao tranh: Đừng đứng hàng đầu. Đi vòng sườn, nhắm đứa máu giấy hoặc đứa tách khỏi đội. Đêm Vĩnh Hằng làm địch mù tầm nhìn, đó là lúc lao vào. Đánh xong mà còn máu thì đi tiếp, đuối thì lùi về hồi.
+
+Combo & mẹo: Ném Dấu Kẻ Rình Mồi, kích hoạt lại để bám tới mục tiêu đang chảy máu, Xé Nát ở tầm gần, xả súng, ult khi bắt đầu giao tranh để địch không thấy gì. Hunter's Aura cuối trận vừa thêm sát thương vừa giảm tốc bắn địch. Gặp tướng cận chiến thì Close Quarters và Point Blank còn cho kháng cận chiến. Địch hồi máu thì Inhibitor hoặc Crippling Headshot, bị khóa nhiều thì Unstoppable.
+
 Nâng kỹ năng: max Dấu Kẻ Rình Mồi, rồi Đêm Vĩnh Hằng, rồi Đánh Hơi Mùi Máu, rồi Xé Nát.
 Hết ô thì bán theo thứ tự: Stalker.
 Không nên mua: Bullet Resilience, Spirit Shielding, Disarming Hex, Arctic Blast, Spirit Snatch (thắng thấp hơn món cùng giá).
@@ -4335,7 +5345,7 @@ Số liệu 30 ngày: 17,5% số trận của tướng dùng build này, thắng
 
 ### À Hú Hút Máu · Gun
 
-Max Dấu Kẻ Rình Mồi trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
+Drifter ma cà rồng cầm súng: đánh dấu con mồi, áp sát sấy và cào, hút máu sống dai. Khi Đêm Vĩnh Hằng phủ xuống thì địch chỉ còn biết cầu nguyện.  
 22,9% số trận · thắng 50,9%
 
 | Khung | Trang bị | Ghi chú |
@@ -4352,6 +5362,16 @@ Max Dấu Kẻ Rình Mồi trước. Đứng tầm an toàn xả đạn liên t�
 | Tuỳ chọn của tác giả | Extra Health, Fortitude, Burst Fire, Toxic Bullets, Silencer | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Xé Nát mở đầu cho lane, nhưng nâng chính là Dấu Kẻ Rình Mồi để có chảy máu và đánh dấu con mồi. Đồ đi súng tầm gần, cận chiến và bám đuổi. Drifter là thợ săn lẻ, không phải tank.
+
+Đi lane: Spirit Strike cho đòn cận chiến thêm dame và giảm kháng phép, Stalker cho đứng gần là địch bị thương và lộ diện. Cào ở tầm gần rồi đấm, cấu máu kiểu này rất đau.
+
+Mốc sức mạnh: Stalker phút 7 là mốc săn mồi đầu tiên. Trophy Collector phút 11 thưởng cho mỗi lần hỗ trợ hay hạ gục, lăn cầu tuyết rất nhanh. Shadow Weave phút 22 cho Drifter tàng hình rình mồi.
+
+Giao tranh: Đừng lao đầu vào giữa đám đông. Đi vòng, đợi đứa lạc đàn hoặc carry đứng sau, đánh dấu rồi lao vào. Đêm Vĩnh Hằng phủ lên lúc team địch đang tụ để chúng mù tầm nhìn. Hunter's Aura gấp đôi khi chỉ có một đứa gần mình, đúng kiểu bắt lẻ.
+
+Combo & mẹo: Shadow Weave áp sát, Dấu Kẻ Rình Mồi, Đêm Vĩnh Hằng, Xé Nát, rồi sấy và đấm với Point Blank. Duration Extender phù phép vào Dấu Kẻ Rình Mồi để chảy máu kéo dài. Gặp tướng phép nhiều thì Silencer rất đáng, tác giả ghi nhận món này nổi bật. Địch hồi máu thì Healbane, Toxic Bullets hoặc Crippling Headshot.
+
 Nâng kỹ năng: max Dấu Kẻ Rình Mồi, rồi Đêm Vĩnh Hằng, rồi Đánh Hơi Mùi Máu, rồi Xé Nát.
 Không nên mua: Opening Rounds, Extra Regen, Spirit Snatch, Metal Skin (thắng thấp hơn món cùng giá).
 Build gốc: Drifter - Gun-Vampiric [62% WR] [tracklock.gg] (195.254 trận).
@@ -4360,7 +5380,7 @@ Số liệu 30 ngày: 12,2% số trận của tướng dùng build này, thắng
 
 ### À Hú Xé Xác · Melee
 
-Max Xé Nát trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
+Drifter kiểu sói đêm: dán Dấu Kẻ Rình Mồi, hiện ngay sau lưng con mồi, cào Xé Nát rồi đấm cho tới khi nó hết đường kêu cứu. Lối cận chiến đi săn lẻ, tắt đèn bằng Đêm Vĩnh Hằng là bắt đầu bữa tối.  
 22,9% số trận · thắng 48,9%
 
 | Khung | Trang bị | Ghi chú |
@@ -4378,6 +5398,16 @@ Max Xé Nát trước. Áp sát đánh cận chiến, đấm lao vào rồi hút
 | Tuỳ chọn của tác giả | Trophy Collector, Healbane, Warp Stone, Crushing Fists, Boundless Spirit, Mystic Reverb | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Max Xé Nát trước, đứng càng gần thì cú cào càng đau. Dấu Kẻ Rình Mồi gây chảy máu và cho phép dịch chuyển ra sau lưng mục tiêu. Đồ dồn vào cận chiến và các món kích bằng phát dame lớn: Stalker, Spirit Strike, Spirit Snatch, Mystic Burst rồi Tankbuster.
+
+Đi lane: Melee Lifesteal mua đầu: cào, đấm hồi máu, lặp lại. Stalker phút 6 là món then chốt đầu game của Drifter. Mystic Burst và Spirit Strike phút 7 làm mỗi cú Xé Nát đau thêm, khi đã nâng Xé Nát một lần thì cú cào đủ mạnh để kích Mystic Burst.
+
+Mốc sức mạnh: Cold Front phút 12 cho combo dịch chuyển rồi làm chậm. Spirit Snatch phút 14, khi Xé Nát đã nâng đủ là mỗi cú cào lẫn cú đấm cướp kháng phép và sức mạnh phép. Shadow Weave phút 19 cho tàng hình bất cứ lúc nào, không cần màn che, cực mạnh để đi săn.
+
+Giao tranh: Drifter không đứng đầu giao tranh. Tìm đứa đi lẻ hoặc đứa đứng cuối, tàng hình áp sát, dán dấu, dịch chuyển ra sau lưng. Đêm Vĩnh Hằng làm đối thủ mù và bị tính là đi lẻ, cộng Hunter's Aura là con mồi gần như không phản kháng nổi. Xong mạng thì rút, đừng ở lại ăn đòn của cả đội.
+
+Combo & mẹo: Shadow Weave → Dấu Kẻ Rình Mồi → kích lại để ra sau lưng → Xé Nát → Cold Front → đấm cận chiến mạnh kích Melee Charge → Đêm Vĩnh Hằng nếu cần giữ chân. Compress Cooldown đặt vào Xé Nát, Mystic Reverb cũng vào Xé Nát để một cú cào là kích Spirit Burn kèm hút máu và làm chậm. Healbane gần như trận nào cũng nên có. Gặp súng thì Juggernaut, gặp phép thì Spirit Resilience.
+
 Nâng kỹ năng: max Xé Nát, rồi Dấu Kẻ Rình Mồi, rồi Đêm Vĩnh Hằng, rồi Đánh Hơi Mùi Máu.
 Hết ô thì bán theo thứ tự: Stalker.
 Không nên mua: Cold Front, Spirit Snatch, Arctic Blast, Crushing Fists (thắng thấp hơn món cùng giá).
@@ -4387,7 +5417,7 @@ Số liệu 30 ngày: 12,1% số trận của tướng dùng build này, thắng
 
 ### À Hú Ba Trong Một · Gun/AP
 
-Max Xé Nát trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
+Drifter ba trong một: cào Xé Nát sát mặt, đánh dấu cho chảy máu rồi lao theo, tắt đèn cả khu bằng Đêm Vĩnh Hằng. Nửa súng nửa phép, chuyên rình bắt đứa đi lẻ.  
 21,3% số trận · thắng 52,0%
 
 | Khung | Trang bị | Ghi chú |
@@ -4406,6 +5436,16 @@ Max Xé Nát trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng v
 | Tuỳ chọn của tác giả | Healbane, Warp Stone, Transcendent Cooldown | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Drifter là kẻ đi săn. Bạn rình trong bóng tối, đánh dấu mục tiêu, áp sát rồi cào cho tới khi nó gục. Đòn cận chiến kích một loạt món phép, nên vừa cào vừa đấm. Dồn Xé Nát lên tối đa trước, Dấu Kẻ Rình Mồi tiếp theo, Đêm Vĩnh Hằng sau đó, Đánh Hơi Mùi Máu nâng cuối.
+
+Đi lane: Melee Lifesteal mua đầu, đấm là hồi. Mystic Burst thêm sát thương cho Xé Nát. Stalker đánh gần là tạo vết thương và cho bạn tốc chạy. Spirit Strike đấm trúng là trừ kháng phép, xong cào Xé Nát ăn trọn.
+
+Mốc sức mạnh: Spirit Snatch quanh phút mười bốn là lúc mỗi cú đấm cướp kháng phép và sức mạnh phép của đối thủ. Compress Cooldown phù phép vào Xé Nát phút mười bảy cho cào liên tục. Shadow Weave phút mười tám là mảnh ghép đi săn: tàng hình tiếp cận, đối thủ không biết bạn đang đến.
+
+Giao tranh: Đừng đứng giữa trận như tank. Lượn ở rìa, chờ đứa máu giấy tách ra hoặc đứa lỡ vị trí. Đánh dấu, lao vào, cào, đấm, xong rút. Đêm Vĩnh Hằng dùng khi lao vào cụm để địch mù đường, bạn thì thấy rõ chúng. Bị nhắm nhiều thì nhìn khung kháng và giải khống chế.
+
+Combo & mẹo: Shadow Weave tàng hình áp sát, Dấu Kẻ Rình Mồi cho chảy máu, kích hoạt lại để xuất hiện ngay sau lưng nó, đấm cận chiến mạnh có Melee Charge, rồi Xé Nát ở tầm gần cho sát thương thêm. Giao tranh lớn thì Đêm Vĩnh Hằng trước. Duration Extender để kéo dài chiêu bạn hay dùng nhất. Cuối trận Crushing Fists và Lifestrike biến mỗi cú đấm thành hồi máu và xé kháng đạn.
+
 Nâng kỹ năng: max Xé Nát, rồi Dấu Kẻ Rình Mồi, rồi Đêm Vĩnh Hằng, rồi Đánh Hơi Mùi Máu.
 Hết ô thì bán theo thứ tự: Stalker.
 Không nên mua: Spirit Snatch, Crushing Fists (thắng thấp hơn món cùng giá).
@@ -4447,7 +5487,7 @@ Số liệu 30 ngày: 20,9% số trận của tướng dùng build này, thắng
 
 ### Thằng canh mộ dùng thanh nộ · Gun
 
-Max Đất Nứt Quỷ Vồ trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
+Graves canh mộ hệ độc: nhặt tử khí, ném hũ thả bầy Đầu Lâu cắn liên tục, súng thì cướp dần sinh khí của mục tiêu. Lối súng lai phép, đứng một chỗ mà địch vẫn tan chảy.  
 24,3% số trận · thắng 55,8%
 
 | Khung | Trang bị | Ghi chú |
@@ -4464,6 +5504,16 @@ Max Đất Nứt Quỷ Vồ trước. Đứng tầm an toàn xả đạn liên t
 | Tuỳ chọn của tác giả | Extra Health, Enchanter's Emblem, Torment Pulse, Superior Duration, Diviner's Kevlar | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Bình Đầu Lâu Cảm Tử nâng trước. Thứ gì chết gần bạn là thêm tử khí, ném hũ ra là bầy Đầu Lâu đuổi theo đứa bạn đang bắn. Đồ phép làm Đầu Lâu và Đất Nứt Quỷ Vồ đau hơn, đồ súng giữ bạn bắn liên tục cho Cướp Sinh Khí. Ult nâng rất sớm, ba điểm từ cấp năm.
+
+Đi lane: Restorative Shot vì đằng nào cũng bắn cả lane. Grit là khiên rẻ khi đổi máu, Graves đầu game khá mỏng. Extra Spirit cho Đầu Lâu và bàn tay đau hơn. Extra Stamina vì Graves không có chiêu di chuyển. Mystic Shot phút 9 cấu lane rất dễ.
+
+Mốc sức mạnh: Toxic Bullets, Mystic Vulnerability và Improved Spirit quanh phút 17 là lúc Graves vừa đốt máu vừa bóc kháng. Escalating Exposure phút 27 cộng dồn đầy rất nhanh vì Đầu Lâu cắn không ngừng. Spiritual Overflow phút 30 tích khi bắn trong lúc Đầu Lâu đang cắn.
+
+Giao tranh: Đứng sau tuyến đầu, ném hũ vào giữa trận rồi bắn một đứa. Đất Nứt Quỷ Vồ dựng hàng bàn tay chặn đường lao vào hoặc đường chạy. Graves đứng yên nhiều khi ném hũ nên dễ bị choáng, Reactive Barrier rồi Indomitable rất đáng.
+
+Combo & mẹo: Đất Nứt Quỷ Vồ, ném hũ, Mystic Shot, rồi giữ súng trên một mục tiêu. Compress Cooldown phù phép vào chiêu bạn dựa nhiều nhất. Gặp Abrams, Warden thì Siphon Bullets. Silencer giữ trên tướng phép cho tới khi câm lặng. Gặp Haze, Wraith, Vindicta lao vào thì cân nhắc đồ kháng đạn.
+
 Nâng kỹ năng: max Đất Nứt Quỷ Vồ, rồi Sắc Lệnh Vay Mượn, rồi Cướp Sinh Khí, rồi Bình Đầu Lâu Cảm Tử.
 Build gốc: GRAVES TOXIC UNDERTAKER [60% WR] [deadlocklabs.gg] (203.491 trận).
 Số liệu 30 ngày: 12,5% số trận của tướng dùng build này, thắng 55,8%.
@@ -4496,7 +5546,7 @@ Số liệu 30 ngày: 9,9% số trận của tướng dùng build này, thắng 
 
 ### Graves Nửa Nọ Nửa Kia · Gun/AP
 
-Max Đất Nứt Quỷ Vồ trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
+Graves chân trong chân ngoài: súng cướp sinh khí, đầu lâu bay theo cắn người, khe nứt chặn đường. Nửa súng nửa phép, đánh lâu là địch tự teo dần.  
 15,7% số trận · thắng 58,7%
 
 | Khung | Trang bị | Ghi chú |
@@ -4514,6 +5564,16 @@ Max Đất Nứt Quỷ Vồ trước. Vừa bắn vừa dùng chiêu, đồ chia
 | Tuỳ chọn của tác giả | Heroic Aura, Surge of Power, Ricochet | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Graves lai cần cả đạn lẫn AP. Đạn để Cướp Sinh Khí rút dần chỉ số địch và để Đầu Lâu biết cắn ai, vì đầu lâu ưu tiên mục tiêu bạn đang bắn. AP để đầu lâu và Đất Nứt Quỷ Vồ đau. Vì vậy đồ trộn Tesla Bullets, Mystic Shot với Torment Pulse, Spiritual Overflow.
+
+Đi lane: Restorative Shot cho viên đạn hồi máu khi đổi máu, Grit lót khiên, Extra Spirit cho chiêu có lực. Nâng Bình Đầu Lâu Cảm Tử hai điểm đầu, đứng gần chỗ lính chết để nhặt tử khí. Extra Stamina phút 9 để né tốt hơn.
+
+Mốc sức mạnh: Cụm Extended Magazine, Tesla Bullets, Mystic Shot quanh phút 12 là mốc sức mạnh chính, súng bắt đầu đau thật. Torment Pulse phút 18 cho Graves tự đốt máu ai đứng gần. Spiritual Overflow cuối game gom cả tốc bắn, AP và hút máu phép vào một món.
+
+Giao tranh: Đứng tuyến giữa, không quá trước. Ném hũ đầu lâu vào chỗ giao tranh, rồi bắn mục tiêu bạn muốn đầu lâu cắn. Đất Nứt Quỷ Vồ dựng chắn đường địch rút hoặc chặn kẻ lao vào. Sắc Lệnh Vay Mượn để dành khi giao tranh tổng nổ ra. Ưu tiên tướng máu giấy, kẻ chạy chậm.
+
+Combo & mẹo: Ném Bình Đầu Lâu Cảm Tử, dựng Đất Nứt Quỷ Vồ cắt đường, bắn mở màn bằng Mystic Shot rồi xả đạn để Cướp Sinh Khí rút chỉ số. Surge of Power phù phép vào Bình Đầu Lâu Cảm Tử để mỗi lần ném hũ là có thêm tốc độ. Capacitor để khóa kẻ đang chạy. Gặp đội súng thì Weapon Shielding sớm, gặp đội phép thì Spirit Shielding hoặc Enchanter's Emblem. Đối thủ hồi máu nhiều thì Healbane, Toxic Bullets, cuối game Inhibitor.
+
 Nâng kỹ năng: max Đất Nứt Quỷ Vồ, rồi Cướp Sinh Khí, rồi Bình Đầu Lâu Cảm Tử, rồi Sắc Lệnh Vay Mượn.
 Hết ô thì bán theo thứ tự: Restorative Shot.
 Build gốc: Graves - Hybrid Build [59% WR] [tracklock.gg] (131.769 trận).
@@ -4526,7 +5586,7 @@ Thắng chung **54,3%** (hạng 8/44)
 
 ### Lối build của quỷ · Gun
 
-Max Dao Gây Ngủ trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
+Haze bản quỷ dữ: ru ngủ, làm chậm, rồi khoá mục tiêu bắn cho tới khi nó không còn đường chạy. Lối súng tốc bắn cao, tự trụ tốt, đi rình bắt lẻ cực khó chịu.  
 27,7% số trận · thắng 52,3%
 
 | Khung | Trang bị | Ghi chú |
@@ -4543,6 +5603,16 @@ Max Dao Gây Ngủ trước. Đứng tầm an toàn xả đạn liên tục, đ�
 | Tuỳ chọn của tác giả | Extra Regen, High-Velocity Rounds, Lucky Shot, Armor Piercer, Siphon Bullets | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Khóa Mục Tiêu lấy hai điểm đầu để đạn vào một người cứ thế đau lên, rồi Dao Gây Ngủ được max để bắt và thoát. Bom Khói để tàng hình vào vị trí, Vũ Điệu Đạn để dọn giao tranh. Đồ thiên về tốc bắn, hút máu và các món làm chậm để mục tiêu không thoát.
+
+Đi lane: Rapid Rounds mua đầu để bắn nhanh, Extra Health cho trâu thêm chút. Swift Striker phút 6 là cú nhảy sớm cực ngon. Active Reload cho nạp đạn chớp nhoáng nếu bấm đúng nhịp. Gặp lane súng thì Battle Vest, lane phép thì đổi sang Enchanter's Emblem.
+
+Mốc sức mạnh: Surge of Power gắn vào Dao Gây Ngủ phút 15, ném dao là có thêm tốc bắn để xả ngay. Burst Fire phút 19 là mốc súng thật sự. Slowing Hex phút 20 giúp chốt mạng sớm, sau đó Capacitor quanh phút 29 thay hẳn vai trò làm chậm.
+
+Giao tranh: Đi vòng bằng Bom Khói, tìm carry hoặc tướng mỏng đứng lẻ. Dùng Fortitude để giữ máu khi đi rình. Vũ Điệu Đạn chỉ bật khi khống chế của địch đã dùng hết. Vampiric Burst bấm giữa giao tranh cho tốc bắn, đạn và hút máu.
+
+Combo & mẹo: Dao Gây Ngủ, Slowing Hex hoặc Capacitor để làm chậm, bắn đầu chồng Khóa Mục Tiêu rồi xả. Muốn rút thì dao kẻ đuổi rồi Bom Khói. Gặp đội tank thì Siphon Bullets, gặp Plated Armor thì Armor Piercer. Gặp phép dồn thì Spirit Resilience hoặc Spellbreaker, gặp khống chế dày thì Unstoppable.
+
 Nâng kỹ năng: max Dao Gây Ngủ, rồi Bom Khói, rồi Khóa Mục Tiêu, rồi Vũ Điệu Đạn.
 Không nên mua: Rebuttal, Bullet Resilience, Dispel Magic, Capacitor, Ricochet, Vampiric Burst (thắng thấp hơn món cùng giá).
 Build gốc: THE DEMON BUILD - deadlocked.gg (227.864 trận).
@@ -4761,7 +5831,7 @@ Thắng chung **55,4%** (hạng 4/44)
 
 ### Bom Rơi Lả Tả, Gánh Cả Mọi Nhà · AP
 
-Max Bom Tinh Chất trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Lady Geist phép ném bom: hiến máu để thả Bom Tinh Chất liên tục, hút máu lại bằng Hút Sinh Mệnh, rồi Hoán Đổi Linh Hồn lấy máu đầy của địch về mình. Bom rơi lả tả, ai đứng gần cũng phải nhận quà.  
 29,2% số trận · thắng 55,9%
 
 | Khung | Trang bị | Ghi chú |
@@ -4776,6 +5846,16 @@ Max Bom Tinh Chất trước. Dồn sát thương bằng chiêu, lên đồ gi�
 | Tuỳ chọn của tác giả | Monster Rounds, Warp Stone, Mystic Reverb, Transcendent Cooldown, Infuser | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Max Bom Tinh Chất trước, đây là nguồn sát thương chính và cũng là cách dọn lính. Bom tốn máu, nên Hút Sinh Mệnh nâng thứ hai để lấy máu lại. Đồ xoay quanh phép, tầm và hồi chiêu cho bom, kèm hút máu để nuôi cái giá máu mỗi lần ném.
+
+Đi lane: Extra Regen trụ lane, Mystic Burst cho bom nổ thêm, Mystic Expansion gắn vào Bom Tinh Chất cho vùng nổ to. Monster Rounds trong khung tùy chọn để dọn lính và farm rừng nhanh.
+
+Mốc sức mạnh: Spirit Lifesteal phút 10 và Enchanter's Emblem phút 11 là cú bật đầu, tác giả dặn ưu tiên Enchanter's Emblem khi còn khỏe ở lane. Tankbuster và Compress Cooldown gắn vào Bom Tinh Chất phút 17 cho bom vừa đau vừa ném liên tục. Escalating Exposure và Boundless Spirit cuối trận làm mỗi quả bom thành án tử.
+
+Giao tranh: Đứng tuyến giữa, ném bom vào cụm địch, nối Hút Sinh Mệnh vào đứa gần để hồi. Khi máu mình thấp và có một đứa địch còn nhiều máu trong tầm thì Hoán Đổi Linh Hồn. Warp Stone để lao vào đổi máu hoặc chạy.
+
+Combo & mẹo: Ác Ý làm chậm, Bom Tinh Chất, Hút Sinh Mệnh để hồi, ném thêm bom tới khi máu xuống, rồi Hoán Đổi Linh Hồn với đứa máu đầy. Mystic Reverb gắn vào Bom Tinh Chất cho bom nổ thêm. Có Spirit Burn rồi thì bán Healbane. Leech để đồ chống hồi của địch bớt tác dụng lên mình. Gặp đội phép thì Spirit Resilience, gặp hiệu ứng hất ngã thì Dispel Magic.
+
 Nâng kỹ năng: max Bom Tinh Chất, rồi Hút Sinh Mệnh, rồi Hoán Đổi Linh Hồn, rồi Ác Ý.
 Hết ô thì bán theo thứ tự: Extra Regen.
 Không nên mua: Healing Rite, Counterspell, Bullet Resilience, Metal Skin, Leech, Plated Armor (thắng thấp hơn món cùng giá).
@@ -4785,7 +5865,7 @@ Số liệu 30 ngày: 16,1% số trận của tướng dùng build này, thắng
 
 ### Build Bom 130 Nghìn Dame Của ReyNetic · AP
 
-Max Bom Tinh Chất trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Lady Geist chơi kiểu thả bom: hiến máu ném Bom Tinh Chất liên tục, nổ là cả cụm địch xì khói. Lối phép dồn dame diện rộng, càng hồi chiêu nhanh càng mưa bom.  
 24,4% số trận · thắng 56,3%
 
 | Khung | Trang bị | Ghi chú |
@@ -4802,6 +5882,16 @@ Max Bom Tinh Chất trước. Dồn sát thương bằng chiêu, lên đồ gi�
 | Tuỳ chọn của tác giả | Extra Regen, Transcendent Cooldown, Boundless Spirit, Infuser | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Bom Tinh Chất nâng max trước và là trung tâm của mọi món đồ: phù phép tăng tầm, giảm hồi chiêu, nổ thêm lần nữa. Hút Sinh Mệnh nâng thứ hai để bù lại máu đã hiến. Đây là lối dame thuần, không phải lối đi tank.
+
+Đi lane: Sprint Boots cho hồi máu và tốc chạy đầu game. Mystic Burst phút 4 là lúc bom bắt đầu đau thật ở lane. Mystic Expansion phù phép vào Bom Tinh Chất cho bom to và xa hơn, chật ô thì có thể bỏ. Extra Stamina nếu lane cần chạy.
+
+Mốc sức mạnh: Arcane Surge phút 10 cho bom sau cú lướt nhảy xa và mạnh hơn, kèm tốc chạy để đuổi. Tankbuster phút 16 là cú nhảy vọt vì xuyên kháng phép. Mystic Reverb phút 24 phù phép vào bom, nổ thêm và hút máu, tác giả coi đây là món chủ lực mới.
+
+Giao tranh: Đứng tầm trung, ném bom vào chỗ địch tụ hoặc đứng tranh mục tiêu. Geist tự mất máu khi hiến, nên Spirit Resilience gần như bắt buộc. Hoán Đổi Linh Hồn dùng khi mình thấp máu mà đứa kia đầy máu, đổi xong là lật kèo.
+
+Combo & mẹo: Lướt nhảy kích Arcane Surge, ném Bom Tinh Chất, Ác Ý để tăng dame phép lên mục tiêu, Hút Sinh Mệnh hồi lại. Compress Cooldown cũng phù phép vào bom. Gặp Pocket, Mina, Lash, Calico thì Spellbreaker, đội nhiều súng thì Suppressor giảm tốc bắn chúng.
+
 Nâng kỹ năng: max Bom Tinh Chất, rồi Hút Sinh Mệnh, rồi Hoán Đổi Linh Hồn, rồi Ác Ý.
 Không nên mua: Rebuttal, Healing Rite (thắng thấp hơn món cùng giá).
 Build gốc: ReyNetic Bomb Build 130k DMG Build (NA TOP 10) (189.265 trận).
@@ -4835,7 +5925,7 @@ Số liệu 30 ngày: 11,0% số trận của tướng dùng build này, thắng
 
 ### Hút Máu Như Muỗi · AP
 
-Max Bom Tinh Chất trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Lady Geist hiến máu ném bom từ xa, rồi cắm dây hút lại sinh lực của đối thủ như muỗi đốt đêm hè. Lối phép dồn Bom Tinh Chất, bom xa, bom nhanh, bom đau.  
 13,8% số trận · thắng 59,6%
 
 | Khung | Trang bị | Ghi chú |
@@ -4854,6 +5944,16 @@ Max Bom Tinh Chất trước. Dồn sát thương bằng chiêu, lên đồ gi�
 | Tuỳ chọn của tác giả | Leech, Boundless Spirit, Spellslinger | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Bom Tinh Chất được max trước và nhận gần như mọi món phù phép: tầm xa, hồi nhanh, thêm sát thương súng. Hút Sinh Mệnh lên tiếp để bù lại phần máu đã hiến, Ác Ý làm chậm và khuếch đại sát thương, Hoán Đổi Linh Hồn để lật kèo khi máu mình thấp mà máu địch cao.
+
+Đi lane: Extra Regen để bù máu hiến khi ném bom. Mystic Burst làm cú bom đầu tiên nổ đau hơn. Mystic Expansion gắn vào Bom Tinh Chất phút 5 cho tầm và vùng nổ rộng, cấu lane từ khoảng cách an toàn. Suppressor phút 8 làm địch trúng bom bị bắn chậm.
+
+Mốc sức mạnh: Compress Cooldown gắn vào Bom phút 11 là lúc ném bom liên tục. Tankbuster phút 18 và Ballistic Enchantment phút 20 làm mỗi quả bom vừa đau vừa cho thêm sát thương súng theo số tướng trúng. Superior Cooldown phút 22 khép lại vòng bom.
+
+Giao tranh: Đứng xa, ném bom vào chỗ địch đứng cụm, càng trúng nhiều tướng càng lời. Khi máu tụt do hiến máu, nối Hút Sinh Mệnh vào mục tiêu gần để hồi lại, nhớ giữ trong tầm nhìn và tầm tối đa. Hoán Đổi Linh Hồn dùng khi bạn sắp chết và địch còn nhiều máu.
+
+Combo & mẹo: Ác Ý làm chậm và tăng sát thương, Bom Tinh Chất vào chỗ địch bị chậm, nối Hút Sinh Mệnh, cuối cùng Hoán Đổi Linh Hồn nếu cần. Warp Stone để thoát, Cheat Death cho trận kéo dài. Gặp đội phép thì Enchanter's Emblem rồi Spirit Resilience, gặp đội hồi máu thì Healbane lên Spirit Burn, bị cắt hồi nhiều thì Leech.
+
 Nâng kỹ năng: max Bom Tinh Chất, rồi Hút Sinh Mệnh, rồi Hoán Đổi Linh Hồn, rồi Ác Ý.
 Hết ô thì bán theo thứ tự: Extra Regen.
 Không nên mua: Kinetic Dash, Ballistic Enchantment, Leech, Spellslinger, Crippling Headshot, Slowing Hex, Counterspell (thắng thấp hơn món cùng giá).
@@ -4893,7 +5993,7 @@ Thắng chung **56,3%** (hạng 2/44)
 
 ### Bảo Mẫu Quốc Dân · Hỗ trợ
 
-Max Sách Gọi Rồng trước. Đứng sau đồng đội, hồi máu, tạo khiên và cứu người; đồ thiên về giữ cả đội sống.  
+Paige bảo mẫu quốc dân: che khiên cho đồng đội, kéo người khỏi cửa tử bằng Rescue Beam và thả rồng hỗ trợ từ xa. Lối hỗ trợ đúng nghĩa, team sống thì bạn thắng.  
 30,2% số trận · thắng 56,6%
 
 | Khung | Trang bị | Ghi chú |
@@ -4910,6 +6010,16 @@ Max Sách Gọi Rồng trước. Đứng sau đồng đội, hồi máu, tạo k
 | Tuỳ chọn của tác giả | Slowing Hex, Knockdown, Spirit Resilience, Cursed Relic, Refresher, Escalating Exposure | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Bạn không đi giết người, bạn giữ cho cả team không chết. Hào Quang Nhân Vật Chính che khiên, đồ hồi máu và lá chắn để cứu đồng đội, rồng và bẫy phép để quấy rối. Mở Hào Quang Nhân Vật Chính hai cấp, dồn Sách Gọi Rồng lên tối đa trước, Giữ Chân Người Đọc tiếp, Binh Đoàn Trang Sách nâng dần tới cuối.
+
+Đi lane: High-Velocity Rounds để ăn lính và linh hồn dễ hơn. Healing Rite hồi cho mình hoặc đồng đội lane. Guardian Ward che khiên kèm tốc chạy, dùng cho đồng đội thì hồi chiêu chỉ còn một nửa, nên ưu tiên ném cho đồng đội. Grit để tự cứu khi bị nhảy vào.
+
+Mốc sức mạnh: Mystic Expansion phù phép vào Giữ Chân Người Đọc quanh phút mười một cho bẫy phép rộng hẳn. Compress Cooldown phù phép vào Hào Quang Nhân Vật Chính phút mười lăm để khiên ra liên tục. Rescue Beam phút hai mươi mốt là món cứu người: hồi máu và kéo đồng đội ra khỏi chỗ nguy.
+
+Giao tranh: Đứng sau đồng đội mạnh nhất của team. Khiên đứa đang bị dồn trước, không phải đứa vừa bắt đầu ăn đòn. Thả bẫy phép chặn đường địch lao vào, rồng thì dọn cụm. Trophy Collector chỉ nên mua khi đang không bị thua, thua thì bỏ qua.
+
+Combo & mẹo: Thấy đồng đội bị dồn: Guardian Ward, Hào Quang Nhân Vật Chính, rồi Rescue Beam nếu vẫn chưa đủ. Divine Barrier xóa hiệu ứng bất lợi cho đồng đội đang bị khống chế. Gặp tướng bay hoặc ult cần vận thì Knockdown. Duration Extender phù phép vào Giữ Chân Người Đọc để bẫy giữ khu vực lâu hơn. Đội địch hồi máu nhiều thì Healbane, cuối trận bán đổi Spirit Burn.
+
 Nâng kỹ năng: max Sách Gọi Rồng, rồi Hào Quang Nhân Vật Chính, rồi Giữ Chân Người Đọc, rồi Binh Đoàn Trang Sách.
 Không nên mua: Extra Regen, Rebuttal, Rusted Barrel, Dispel Magic, Counterspell, Spirit Resilience, Bullet Resilience, Disarming Hex, Silence Wave, Vortex Web, Cursed Relic, Metal Skin (thắng thấp hơn món cùng giá).
 Build gốc: BEST SUPPORT PAIGE BUILD - deadlocked.gg (159.330 trận).
@@ -4975,7 +6085,7 @@ Số liệu 30 ngày: 8,6% số trận của tướng dùng build này, thắng 
 
 ### Piggy`s Support Paige · Hỗ trợ
 
-Max Giữ Chân Người Đọc trước. Đứng sau đồng đội, hồi máu, tạo khiên và cứu người; đồ thiên về giữ cả đội sống.  
+Paige làm bảo mẫu chính hiệu: bọc khiên cho đồng đội bằng Hào Quang Nhân Vật Chính, gài bẫy Giữ Chân Người Đọc rồi thả cả Binh Đoàn Trang Sách. Lối hỗ trợ, team sống thì bạn thắng.  
 14,6% số trận · thắng 54,7%
 
 | Khung | Trang bị | Ghi chú |
@@ -4993,6 +6103,16 @@ Max Giữ Chân Người Đọc trước. Đứng sau đồng đội, hồi máu
 | Tuỳ chọn của tác giả | Duration Extender, Mystic Vulnerability, Rescue Beam, Rapid Recharge, Vortex Web, Cursed Relic, Refresher | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Hào Quang Nhân Vật Chính nâng trước, đây là cái khiên nuôi carry của team. Giữ Chân Người Đọc nâng tiếp vì đó là chiêu khống chế và dame chính. Đồ thiên về khiên, khống chế và tầm chiêu, không phải đồ dame thuần.
+
+Đi lane: High-Velocity Rounds và Opening Rounds cho súng cấu nhẹ. Grit tự cứu mình, Guardian Ward phút 7 cho đồng đội thêm khiên và tốc chạy. Healing Rite giữ máu cho bạn lane.
+
+Mốc sức mạnh: Slowing Hex phút 10 giúp bắt đứa cơ động, có thể thay bằng Knockdown. Mystic Expansion phù phép vào Giữ Chân Người Đọc phút 11 cho vùng to hơn. Divine Barrier phút 25 là món cứu team, gỡ hiệu ứng xấu kèm khiên.
+
+Giao tranh: Đứng sau carry của mình. Khiên cho đứa đang bị nhắm, không phải đứa đang đứng chơi. Gieo Giữ Chân Người Đọc vào lối địch lao vào. Binh Đoàn Trang Sách xung phong qua cả bản đồ, dùng khi giao tranh nổ ra ở bất cứ đâu.
+
+Combo & mẹo: Knockdown hoặc Slowing Hex giữ một đứa, rồi Giữ Chân Người Đọc lên đầu nó, rất hợp với đứa đang vận chiêu cuối hoặc đang bay. Duration Extender cũng phù phép vào Giữ Chân Người Đọc. Gặp đội hay bắt lẻ thì Rescue Beam để kéo đồng đội về. Gặp kẻ phiền nhất bên kia thì Cursed Relic tắt nó đi.
+
 Nâng kỹ năng: max Giữ Chân Người Đọc, rồi Hào Quang Nhân Vật Chính, rồi Binh Đoàn Trang Sách, rồi Sách Gọi Rồng.
 Không nên mua: Rusted Barrel, Monster Rounds, Rebuttal, Decay, Disarming Hex, Silence Wave, Vortex Web, Cursed Relic, Weapon Shielding, Counterspell (thắng thấp hơn món cùng giá).
 Build gốc: Piggy`s Support Paige (twitch.tv/piggyxdd) (76.920 trận).
@@ -5001,7 +6121,7 @@ Số liệu 30 ngày: 7,5% số trận của tướng dùng build này, thắng 
 
 ### Paige - Spirit Build · AP
 
-Max Hào Quang Nhân Vật Chính trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Paige thủ thư phép: che khiên cho đồng đội, gieo bẫy phép giữ chân địch và thả cả đoàn kỵ sĩ quét ngang thành phố. Lối hỗ trợ dồn phép, giảm hồi chiêu để chiêu nào cũng ra liên tục.  
 9,3% số trận · thắng 55,4%
 
 | Khung | Trang bị | Ghi chú |
@@ -5019,6 +6139,16 @@ Max Hào Quang Nhân Vật Chính trước. Dồn sát thương bằng chiêu, l
 | Tuỳ chọn của tác giả | Healing Rite, Enchanter's Emblem, Tankbuster, Cursed Relic, Refresher | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Paige ở đây là hỗ trợ phép. Hào Quang Nhân Vật Chính được max đầu để khiên cho đồng đội dày, Giữ Chân Người Đọc lên ngay sau để giữ địch đứng một chỗ. Cả build đổ vào sức mạnh phép và giảm hồi chiêu, vì Paige mạnh nhất khi chiêu nào cũng sẵn sàng.
+
+Đi lane: High-Velocity Rounds và Opening Rounds cho đạn có chút lực để đổi máu đầu trận. Grit và Guardian Ward là hai lớp khiên, Guardian Ward dùng lên đồng đội thì hồi chiêu nhanh hơn nên hãy ưu tiên che bạn cùng lane. Thua lane thì Healing Rite. Sprint Boots để xoay lane.
+
+Mốc sức mạnh: Mystic Expansion gắn vào Giữ Chân Người Đọc quanh phút 10 cho vùng bẫy rộng ra. Slowing Hex phút 14 giúp giữ mục tiêu cho đồng đội. Superior Cooldown quanh phút 22 là mốc phép rõ nhất, khiên và bẫy quay vòng dày hẳn.
+
+Giao tranh: Đứng sau đồng đội, không phải tuyến đầu. Khiên người đang lao vào trước, rồi gieo Giữ Chân Người Đọc vào chỗ địch buộc phải đứng. Sách Gọi Rồng phủ lửa lên đường rút của chúng. Binh Đoàn Trang Sách dùng khi đánh lớn hoặc cứu đồng đội ở lane xa, kỵ sĩ chạy càng xa càng mạnh.
+
+Combo & mẹo: Slowing Hex hoặc Knockdown giữ mục tiêu, gieo Giữ Chân Người Đọc lên đúng chỗ đó, thả Sách Gọi Rồng chồng lên. Lướt nhảy trước khi tung chiêu để Arcane Surge tăng tầm và sức mạnh. Refresher cuối trận cho bạn tung lại cả bộ, kể cả ult. Divine Barrier xóa hiệu ứng bất lợi cho đồng đội đang bị khóa. Gặp đội hồi máu thì Healbane, sau lên Spirit Burn. Bị nhắm thì Spirit Shielding hoặc Reactive Barrier.
+
 Nâng kỹ năng: max Hào Quang Nhân Vật Chính, rồi Giữ Chân Người Đọc, rồi Sách Gọi Rồng, rồi Binh Đoàn Trang Sách.
 Không nên mua: Weapon Shielding, Counterspell (thắng thấp hơn món cùng giá).
 Build gốc: Paige - Spirit Build [58% WR] [tracklock.gg] (48.857 trận).
@@ -5031,7 +6161,7 @@ Thắng chung **45,8%** (hạng 38/44)
 
 ### Đại Chiến Gối Ôm Bản Điên Hơn · AP
 
-Max Ném Gối trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Rem cầm gối đi đánh nhau thật: ném gối liên tục, ném trúng là các chiêu khác hồi nhanh, rồi nhảy lên lưng đồng đội ngủ ké hồi máu. Lối phép quay gối, càng ném trúng càng điên.  
 25,3% số trận · thắng 47,7%
 
 | Khung | Trang bị | Ghi chú |
@@ -5049,6 +6179,16 @@ Max Ném Gối trước. Dồn sát thương bằng chiêu, lên đồ giảm h�
 | Tuỳ chọn của tác giả | Spirit Shielding, Duration Extender, Knockdown, Surge of Power, Mystic Reverb, Escalating Exposure | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Mọi thứ xoay quanh Ném Gối. Ném trúng là giảm hồi chiêu các kỹ năng khác, nên lối này nhồi phù phép vào gối và mua giảm hồi chiêu. Nâng: Ném Gối hai điểm, Đi Ké một, Trợ Thủ Tí Hon hai, rồi Ném Gối tới max, xen Trợ Thủ Tí Hon, sau đó chia đều Đi Ké và Giờ Ngủ Trưa.
+
+Đi lane: Extra Spirit và Extra Charge cho gối đau và nhiều lượt hơn. Grit làm khiên khi bị cấu. Mystic Expansion phù phép vào Ném Gối phút 7, vùng trúng rộng ra dễ ném hơn hẳn. Mystic Burst thêm cú nổ cho mỗi gối.
+
+Mốc sức mạnh: Mystic Vulnerability phút 13 trừ kháng phép cả đội ăn theo. Compress Cooldown phù phép vào Ném Gối cùng Greater Expansion quanh phút 19 là lúc gối bay như mưa. Tankbuster phút 20 làm từng phát gối có trọng lượng thật.
+
+Giao tranh: Rem bé tí, đứng sau tank và ném gối từ tầm an toàn. Mục tiêu là cụm địch đứng gần nhau. Khi đồng đội đuối máu hoặc bạn bị dí thì Đi Ké nhảy lên lưng họ để cả hai cùng hồi. Giờ Ngủ Trưa dùng khi địch định lao vào hay bỏ chạy, chúng bị làm chậm và không lướt được.
+
+Combo & mẹo: Ném Gối trúng, chiêu khác hồi nhanh, Giờ Ngủ Trưa giữ chân, ném tiếp vài gối rồi Đi Ké để hồi. Tác giả dặn Duration Extender phù phép vào Đi Ké để ngủ lâu và hồi nhiều hơn, Mystic Reverb vào Ném Gối khi cần thêm trụ lâu cuối trận. Gặp Victor, Abrams, Shiv, Lady Geist thì Healbane. Đội địch nhiều sát thương và hiệu ứng thì Divine Barrier bảo kê đồng đội.
+
 Nâng kỹ năng: max Ném Gối, rồi Trợ Thủ Tí Hon, rồi Đi Ké, rồi Giờ Ngủ Trưa.
 Không nên mua: Dispel Magic, Knockdown, Transcendent Cooldown, Cursed Relic, Spirit Resilience, Bullet Resilience, Plated Armor, Disarming Hex, Rebuttal (thắng thấp hơn món cùng giá).
 Build gốc: The World's Craziest Pillow Fight, But Crazier (137.160 trận).
@@ -5057,7 +6197,7 @@ Số liệu 30 ngày: 12,7% số trận của tướng dùng build này, thắng
 
 ### Gối Ôm Đánh Gần · Melee
 
-Max Ném Gối trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
+Rem ôm gối lăn xả: chơi sát nách đồng đội, ném gối liên tục để chiêu hồi nhanh, ké lưng bạn để hồi máu rồi ru cả đám ngủ bằng ult. Đồ đổ vào phép và hồi máu, trâu dai mà vẫn cắn đau.  
 20,2% số trận · thắng 44,7%
 
 | Khung | Trang bị | Ghi chú |
@@ -5074,6 +6214,16 @@ Max Ném Gối trước. Áp sát đánh cận chiến, đấm lao vào rồi h�
 | Tuỳ chọn của tác giả | Cold Front, Spirit Shielding, Compress Cooldown, Torment Pulse, Tankbuster | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Rem đứng gần giao tranh nhưng sát thương chủ yếu đến từ chiêu. Ném Gối được max trước vì ném trúng là các chiêu khác hồi nhanh hơn. Đi Ké lên hai cấp sớm để vừa hồi máu cho mình vừa cho đồng đội. Đồ dồn vào sức mạnh phép, hồi chiêu và lượng hồi máu.
+
+Đi lane: Healing Rite là món duy nhất cần mua sớm, dùng lên mình hoặc đồng đội khi nghỉ giữa các nhịp trao đổi. Ném Gối vào tướng địch mỗi lần có cơ hội, trúng là quay vòng chiêu. Trợ Thủ Tí Hon có thể cử đi theo lính hoặc giúp đồng minh, lượm thùng khi lane rảnh.
+
+Mốc sức mạnh: Slowing Hex quanh phút 10 cho bạn giữ mục tiêu để gối trúng chắc. Healing Booster phút 13 làm Đi Ké hồi dày hẳn. Arcane Surge phút 14: lướt nhảy rồi ném gối là gối bay xa và đau hơn. Cuối trận Superior Cooldown, Superior Duration và Healing Tempo biến Rem thành cục pin hồi máu cho cả đội.
+
+Giao tranh: Đứng ngay sau tuyến đầu, sẵn sàng nhảy lên lưng đồng đội đang bị dồn. Ưu tiên ném gối vào tướng đang lao vào carry của mình. Giờ Ngủ Trưa nhìn được xuyên tường, dùng khi địch cụm lại hoặc đang chạy, chúng bị làm chậm, mất kỹ năng di chuyển rồi ngủ luôn.
+
+Combo & mẹo: Slowing Hex, lướt nhảy, Ném Gối, rồi Giờ Ngủ Trưa để khóa cả đám. Duration Extender gắn vào chiêu bạn muốn kéo dài, thường là ult. Gặp đội trâu thì Tankbuster, đội hồi máu thì Healbane lên Spirit Burn. Bị khóa nhiều thì Reactive Barrier, Divine Barrier để cứu đồng đội bị dính hiệu ứng. Gặp đội súng thì Juggernaut.
+
 Nâng kỹ năng: max Ném Gối, rồi Đi Ké, rồi Trợ Thủ Tí Hon, rồi Giờ Ngủ Trưa.
 Hết ô thì bán theo thứ tự: Slowing Hex.
 Không nên mua: Restorative Shot, Return Fire, Counterspell, Dispel Magic, Spirit Resilience, Metal Skin, Warp Stone, Bullet Resilience, Express Shot, Crushing Fists, Transcendent Cooldown, Leech, Plated Armor (thắng thấp hơn món cùng giá).
@@ -5083,7 +6233,7 @@ Số liệu 30 ngày: 10,1% số trận của tướng dùng build này, thắng
 
 ### Bé Ngủ Gật Hỗ Trợ · Hỗ trợ
 
-Max Đi Ké trước. Đứng sau đồng đội, hồi máu, tạo khiên và cứu người; đồ thiên về giữ cả đội sống.  
+Rem nhảy lên lưng đồng đội ngủ ké, vừa ngủ vừa hồi máu cho cả hai, thỉnh thoảng thò ra ném gối với ru địch ngủ trưa. Lối hỗ trợ thuần, đồng đội sống là bạn thắng.  
 19,4% số trận · thắng 42,7%
 
 | Khung | Trang bị | Ghi chú |
@@ -5101,6 +6251,16 @@ Max Đi Ké trước. Đứng sau đồng đội, hồi máu, tạo khiên và c
 | Tuỳ chọn của tác giả | Trophy Collector, Rescue Beam, Superior Cooldown, Spirit Resilience, Superior Duration, Cursed Relic, Scourge | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Lối này đặt Đi Ké làm trung tâm: nhảy lên đồng đội là cả hai được hồi máu ngay và hồi tiếp theo thời gian. Đồ đi theo hướng hồi máu, khiên và hồi chiêu. Nâng: Đi Ké hai điểm, Ném Gối hai điểm, Trợ Thủ Tí Hon hai điểm, mở Giờ Ngủ Trưa, rồi max Đi Ké, Trợ Thủ Tí Hon, Giờ Ngủ Trưa, cuối cùng Ném Gối.
+
+Đi lane: Extra Charge để có thêm lượt chiêu, Grit làm khiên khi bị cấu. Extra Stamina và Arcane Surge: lướt xong là chiêu kế tiếp xa, lâu và mạnh hơn, lướt rồi Đi Ké là hồi nhiều hơn. Mystic Expansion phù phép vào Ném Gối phút 10.
+
+Mốc sức mạnh: Healing Rite phút 10 và Guardian Ward phút 13 cho bạn thêm hai cách cứu đồng đội, Guardian Ward dùng cho đồng đội còn được giảm nửa hồi chiêu. Healing Booster phút 13 khiến Đi Ké hồi nhiều hẳn. Healing Nova phút 22 hồi cả nhóm. Echo Shard phù phép vào Đi Ké phút 29 cho thêm một lần nhảy ké.
+
+Giao tranh: Ở trên lưng carry hoặc tank nhà mình, đừng đứng riêng một chỗ. Nhảy qua lại giữa các đồng đội ai đuối thì cứu người đó. Giờ Ngủ Trưa dùng khi địch lao vào carry hoặc định bỏ chạy, chúng bị làm chậm và không lướt được.
+
+Combo & mẹo: Đi Ké lên carry, ném gối trúng để giảm hồi các chiêu khác, đồng đội bị khóa thì Divine Barrier giải, sắp chết thì Rescue Beam kéo về. Knockdown khắc tướng bay hoặc đang vận ult. Theo tác giả, Trophy Collector chỉ mua khi đang không bị bỏ xa, Healbane để chống lane hồi máu nhiều và bán khi có Spirit Burn. Gặp burst phép thì Spirit Resilience.
+
 Nâng kỹ năng: max Đi Ké, rồi Trợ Thủ Tí Hon, rồi Giờ Ngủ Trưa, rồi Ném Gối.
 Không nên mua: Rusted Barrel, Rescue Beam, Knockdown, Dispel Magic, Counterspell, Disarming Hex, Silence Wave, Spirit Resilience, Bullet Resilience, Transcendent Cooldown, Cursed Relic (thắng thấp hơn món cùng giá).
 Build gốc: Best Support Rem Build - deadlocked.gg (105.091 trận).
@@ -5109,7 +6269,7 @@ Số liệu 30 ngày: 9,7% số trận của tướng dùng build này, thắng 
 
 ### Bé Buồn Ngủ Quá Trời · Hỗ trợ
 
-Max Đi Ké trước. Đứng sau đồng đội, hồi máu, tạo khiên và cứu người; đồ thiên về giữ cả đội sống.  
+Rem kiểu bé ngủ gật mà team không thể thiếu: nhảy Đi Ké lên lưng đồng đội hồi máu, ném gối cho chiêu hồi nhanh, đội trợ thủ tí hon thì lo đẩy lính. Lối hỗ trợ giữ cả đội sống, thêm vài món khoá người cho đối thủ ngủ luôn.  
 18,1% số trận · thắng 47,1%
 
 | Khung | Trang bị | Ghi chú |
@@ -5129,6 +6289,16 @@ Max Đi Ké trước. Đứng sau đồng đội, hồi máu, tạo khiên và c
 | Tuỳ chọn của tác giả | Slowing Hex, Rescue Beam, Knockdown, Disarming Hex, Echo Shard, Healing Tempo, Cursed Relic | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Max Đi Ké trước để mỗi lần nhảy lên đồng đội là hồi một cục máu theo lượng đã mất. Ném Gối lên hai điểm sớm vì trúng gối là các chiêu khác hồi nhanh hơn. Trợ Thủ Tí Hon đẩy lane và giành thế chủ động từ đầu game. Đồ thiên về hồi chiêu, tầm và các món bấm cứu người.
+
+Đi lane: Close Quarters cho Rem đỡ yếu khi đứng gần và đẩy lính nhanh cùng trợ thủ. Extra Charge thêm một lượt chiêu, Extra Spirit làm mọi chiêu mạnh lên. Grit bấm khi đang ké bạn cùng lane, cả hai cùng hưởng. Sprint Boots để chạy map sớm.
+
+Mốc sức mạnh: Guardian Ward phút 9 là máu miễn phí cho đồng đội. Arcane Surge và Mystic Expansion phút 15 làm gối to và chiêu sau cú lướt mạnh hơn. Decay phút 18 dán lên tuyến đầu địch là chúng tan dần. Superior Cooldown phút 23 cắt hẳn thời gian chờ, cả chiêu cuối cũng về sớm.
+
+Giao tranh: Rem đứng sau, ké lên đồng đội tuyến đầu và nhảy qua lại để hồi từng người. Ném gối từ trên lưng đồng đội vào cụm địch để hạ hồi chiêu. Giờ Ngủ Trưa nhìn xuyên tường làm chậm và khoá chiêu di chuyển, rất hợp để giữ đội địch lại cho đồng đội dồn. Bị ult choáng là bị hất xuống, nên cẩn thận đứa có khống chế cứng.
+
+Combo & mẹo: Lướt nhảy → Đi Ké ăn buff Arcane Surge → ném gối → Healing Nova khi cả đội tụ lại. Mystic Expansion và Compress Cooldown cùng đặt vào Ném Gối: gối to trúng nhiều, trúng nhiều thì hồi chiêu nhanh. Echo Shard để làm mới Đi Ké hồi máu thêm một lượt. Gặp đội lao vào như sát thủ thì Cursed Relic, bị khoá nhiều thì Reactive Barrier hoặc Divine Barrier.
+
 Nâng kỹ năng: max Đi Ké, rồi Trợ Thủ Tí Hon, rồi Giờ Ngủ Trưa, rồi Ném Gối.
 Hết ô thì bán theo thứ tự: Close Quarters.
 Không nên mua: Decay, Transcendent Cooldown, Cursed Relic, Counterspell, Dispel Magic, Spirit Resilience, Rescue Beam (thắng thấp hơn món cùng giá).
@@ -5138,7 +6308,7 @@ Số liệu 30 ngày: 9,0% số trận của tướng dùng build này, thắng 
 
 ### Đại Chiến Gối Ôm · AP
 
-Max Ném Gối trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Rem ném gối như cơm bữa: gối trúng là hồi chiêu các chiêu khác, Trợ Thủ Tí Hon chạy khắp nơi, Giờ Ngủ Trưa cho cả team địch đi ngủ. Lối phép hỗ trợ vừa cấu vừa cứu.  
 17,0% số trận · thắng 47,0%
 
 | Khung | Trang bị | Ghi chú |
@@ -5156,6 +6326,16 @@ Max Ném Gối trước. Dồn sát thương bằng chiêu, lên đồ giảm h�
 | Tuỳ chọn của tác giả | Spirit Resilience, Mystic Reverb, Escalating Exposure | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Ném Gối nâng trước vì trúng gối là giảm hồi chiêu các chiêu khác, càng ném nhiều càng có nhiều chiêu. Sau đó nâng Trợ Thủ Tí Hon. Đồ dồn vào AP, tầm và hồi chiêu để gối bay xa, bay dày.
+
+Đi lane: Extra Spirit và Extra Charge để có thêm gối mà cấu. Grit là khiên bấm khi bị lao vào. Mystic Expansion phù phép vào Ném Gối từ phút 7 cho gối xa và to hơn, Mystic Burst cho gối nổ thêm dame.
+
+Mốc sức mạnh: Compress Cooldown phù phép vào Ném Gối phút 18 cùng Rapid Recharge là lúc gối thành mưa. Superior Cooldown phút 23 cho mọi chiêu về sớm. Boundless Spirit phút 30 là mốc AP lớn cuối game.
+
+Giao tranh: Rem đứng sau, ném gối vào đứa định lao vào team. Đi Ké nhảy lên lưng đồng đội đang đánh tuyến đầu để cả hai cùng hồi máu và an toàn. Giờ Ngủ Trưa nhìn xuyên tường vào cụm địch để làm chậm chúng trước khi team lao vào.
+
+Combo & mẹo: Giờ Ngủ Trưa, ném gối liên tục, gối trúng thì Trợ Thủ về nhanh hơn. Guardian Ward và Divine Barrier dùng lên đồng đội đang bị dồn, Divine Barrier xóa cả hiệu ứng xấu. Gặp Victor, Abrams, Billy, Shiv, Lady Geist thì Healbane. Healing Booster và Healing Tempo cho lối thiên hỗ trợ.
+
 Nâng kỹ năng: max Ném Gối, rồi Trợ Thủ Tí Hon, rồi Đi Ké, rồi Giờ Ngủ Trưa.
 Không nên mua: Transcendent Cooldown, Cursed Relic, Bullet Resilience, Metal Skin, Disarming Hex, Dispel Magic, Spirit Resilience, Rebuttal (thắng thấp hơn món cùng giá).
 Build gốc: The World's Craziest Pillow Fight (L --> R) (92.154 trận).
@@ -5195,7 +6375,7 @@ Số liệu 30 ngày: 25,0% số trận của tướng dùng build này, thắng
 
 ### Trò chơi bi ve phiên bản bi điện · AP
 
-Max Cầu Sét trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Seven chơi bi ve bằng cầu sét: lăn Cầu Sét vào giữa đám địch cho nó giật lì tại chỗ, súng nạp điện bắn theo sau. Lối phép bi điện, cứ đông người là có bi lăn tới.  
 21,0% số trận · thắng 57,6%
 
 | Khung | Trang bị | Ghi chú |
@@ -5213,6 +6393,16 @@ Max Cầu Sét trước. Dồn sát thương bằng chiêu, lên đồ giảm h�
 | Tuỳ chọn của tác giả | Battle Vest, Quicksilver Reload, Cultist Sacrifice, Refresher | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Lối này lấy Cầu Sét làm nguồn sát thương chính. Cầu chậm lại khi chạm địch nên càng đông càng giật lâu. Quá Tải Năng Lượng lo phần súng, Mây Giông kết thúc giao tranh. Nâng: Tích Điện một điểm, Quá Tải Năng Lượng hai điểm, rồi xen Cầu Sét và Quá Tải, max Cầu Sét trước, tiếp đến Quá Tải Năng Lượng, Mây Giông, cuối cùng Tích Điện.
+
+Đi lane: Monster Rounds phút 2 để dọn lính, farm rừng và đánh lính gác nhanh hơn mà ít mất máu. Extra Regen chỉ khi bị ép nặng, tham thì bỏ. High-Velocity Rounds rồi Opening Rounds cho chỉ số đầu game rất ngon. Battle Vest hoặc Enchanter's Emblem phút 10 cho thêm trâu và sát thương.
+
+Mốc sức mạnh: Suppressor phút 12 làm tê liệt mọi tướng dùng súng ở lane, mà tướng nào cũng dùng súng. Mystic Expansion và Duration Extender phút 13: cầu rộng hơn, Quá Tải Năng Lượng giữ điện lâu hơn. Ballistic Enchantment và Mystic Vulnerability quanh phút 19 khiến mỗi quả cầu vừa trừ kháng phép vừa tăng sát thương súng.
+
+Giao tranh: Đứng hàng giữa, lăn Cầu Sét vào cụm địch đứng sát nhau. Mục tiêu là đám đông, không cần đuổi một đứa. Mây Giông cần tầm nhìn, chọn chỗ thoáng và có tường che lưng. Bị lao vào thì Tích Điện lên đứa đó để choáng cả cụm quanh nó.
+
+Combo & mẹo: Tích Điện vào đứa đầu đàn, lăn Cầu Sét vào giữa, bật Quá Tải Năng Lượng xả súng, rồi vận Mây Giông. Ballistic Enchantment, Mystic Expansion và Quicksilver Reload đều phù phép vào Cầu Sét, Duration Extender vào Quá Tải Năng Lượng. Refresher cho cả bộ chiêu dùng lại ngay. Gặp đội hồi máu thì Spirit Burn hoặc Toxic Bullets, bị khóa nhiều thì Unstoppable.
+
 Nâng kỹ năng: max Cầu Sét, rồi Quá Tải Năng Lượng, rồi Mây Giông, rồi Tích Điện.
 Hết ô thì bán theo thứ tự: Monster Rounds, Extra Regen, Extra Health, Suppressor, Enchanter's Emblem, Healbane.
 Không nên mua: Battle Vest, Escalating Exposure, Slowing Hex, Metal Skin, Dispel Magic, Counterspell, Plated Armor, Bullet Resilience, Weapon Shielding (thắng thấp hơn món cùng giá).
@@ -5257,7 +6447,7 @@ Số liệu 30 ngày: 8,5% số trận của tướng dùng build này, thắng 
 
 ### Thợ điện bắn súng · Gun/AP
 
-Max Quá Tải Năng Lượng trước. Vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.  
+Seven nửa súng nửa phép: nạp điện vào súng bằng Quá Tải Năng Lượng, mỗi loạt đạn giật lan sang cả đám, còn Tích Điện thì khoá đứa nào dám lại gần. Lối lai, farm rừng nhanh rồi ra giao tranh như cột điện cao thế.  
 14,1% số trận · thắng 54,7%
 
 | Khung | Trang bị | Ghi chú |
@@ -5278,6 +6468,16 @@ Max Quá Tải Năng Lượng trước. Vừa bắn vừa dùng chiêu, đồ ch
 | Tuỳ chọn của tác giả | Titanic Magazine, Spirit Rend, Infuser, Spiritual Overflow, Refresher | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Max Quá Tải Năng Lượng trước để đạn giật điện lan sang kẻ địch đứng gần mục tiêu. Tích Điện lên sớm để có choáng, Cầu Sét lo dọn lính và cấu. Đồ chia đôi: món trừ kháng phép đi theo đạn, AP và thời gian hiệu lực cho chiêu.
+
+Đi lane: Monster Rounds mua từ phút 2 để dọn lính và farm rừng nhanh. Battle Vest cho kháng đạn và thêm sức súng khi còn nhiều máu. Đẩy lane xong là vào rừng, Cultist Sacrifice phút 11 hiến tế một NPC lấy thêm linh hồn.
+
+Mốc sức mạnh: Suppressor phút 10 làm đối thủ dính dame phép bắn chậm lại. Arcane Surge với Enchanter's Emblem quanh phút 12 đến 13 cho chiêu mạnh và hồi nhanh. Spirit Shredder và Improved Spirit phút 19 là lúc mỗi loạt đạn vừa giật điện vừa xé kháng phép, Seven bắt đầu gánh team.
+
+Giao tranh: Đứng tầm trung, bắn đứa gần nhất để điện lan ra cả cụm. Tích Điện ném vào đứa đứng giữa đám đông để choáng nhiều người. Mây Giông chỉ trúng đứa trong tầm nhìn, nên chọn chỗ đứng có ít vật cản và bật Unstoppable trước. Bị lao vào thì lướt ra trước rồi mới tung chiêu.
+
+Combo & mẹo: Lướt nhảy → Tích Điện ăn buff Arcane Surge → Cầu Sét vào cụm đang bị choáng → bắn với Quá Tải Năng Lượng. Duration Extender đặt vào Quá Tải Năng Lượng để súng nạp điện lâu hơn. Escalating Exposure là mốc AP lớn ở cuối trận. Gặp đội phép thì Spirit Resilience rồi Spellbreaker, bị khoá nhiều thì Reactive Barrier.
+
 Nâng kỹ năng: max Quá Tải Năng Lượng, rồi Cầu Sét, rồi Mây Giông, rồi Tích Điện.
 Không nên mua: Battle Vest, Cultist Sacrifice, Escalating Exposure, Dispel Magic, Plated Armor (thắng thấp hơn món cùng giá).
 Build gốc: Seven - Hybrid Build [56% WR] [tracklock.gg] (92.680 trận).
@@ -5290,7 +6490,7 @@ Thắng chung **48,0%** (hạng 29/44)
 
 ### Đã Giải Xong Thế Cờ · AP
 
-Max Xuất Quân Hậu trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Solomon kỳ thủ phép: đặt quân tượng khắp bàn cờ, thả xe dội tường, phong mã cho đồng đội rồi gọi quân hậu chốt ván. Full phép, chơi như đánh cờ, địch đi đâu cũng dính nước.  
 33,6% số trận · thắng 49,9%
 
 | Khung | Trang bị | Ghi chú |
@@ -5306,6 +6506,16 @@ Max Xuất Quân Hậu trước. Dồn sát thương bằng chiêu, lên đồ g
 | Tuỳ chọn của tác giả | Guardian Ward, Slowing Hex, Magic Carpet, Mystic Reverb, Refresher, Diviner's Kevlar | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Bạn điều khiển cả chiến trường bằng quân cờ. Khai Cuộc Tượng là quân bạn đi nhiều nhất, Thế Trận Xe gây sát thương và dội tường, Thế Thủ Quân Mã tăng lực cho đồng đội hoặc chính mình, Xuất Quân Hậu là đòn chốt. Mở Khai Cuộc Tượng hai cấp, dồn Xuất Quân Hậu lên tối đa trước, Thế Trận Xe tiếp, Khai Cuộc Tượng và Thế Thủ Quân Mã nâng cuối.
+
+Đi lane: Full đồ phép từ đầu: Extra Spirit, Mystic Expansion phù phép vào Khai Cuộc Tượng để điều khiển quân tượng xa và rộng hơn hẳn, Improved Spirit rồi Mystic Burst. Đặt tượng ở chỗ đối thủ hay đứng, đi quân xuyên qua họ để cấu máu.
+
+Mốc sức mạnh: Compress Cooldown phù phép vào Khai Cuộc Tượng cuối lane để đi quân liên tục. Enchanter's Emblem phút mười ba cho chỉ số lớn khi bạn không bị nhắm. Superior Cooldown và Greater Expansion quanh phút mười bảy, mười tám: quân đi nhanh hơn, xa hơn, bán kính to hơn. Boundless Spirit là mốc lớn nhất của lối.
+
+Giao tranh: Đứng phía sau, giữ máu cao. Rải tượng trước giao tranh, thả xe vào chỗ có tường để nó dội lại trúng hai lần. Có Stamina Mastery là đủ thể lực để di chuyển thật sự, nhớ nhảy lướt trên không. Warp Stone hồi nhanh, vừa chạy vừa vào vị trí.
+
+Combo & mẹo: Thế Trận Xe về phía tường, Khai Cuộc Tượng đi quân xuyên cụm, rồi Xuất Quân Hậu. Gặp đội tank thì Tankbuster gần như bắt buộc. Refresher cuối trận cho hai lần quân hậu liên tiếp, Diviner's Kevlar cho quân hậu khỏe hơn. Transcendent Cooldown chỉ mua khi đã có ít nhất hai món bấm. Magic Carpet cho bạn bay cao nhìn bàn cờ rõ hơn, kiêm đường thoát.
+
 Nâng kỹ năng: max Xuất Quân Hậu, rồi Thế Trận Xe, rồi Khai Cuộc Tượng, rồi Thế Thủ Quân Mã.
 Không nên mua: Boundless Spirit, Transcendent Cooldown, Refresher (thắng thấp hơn món cùng giá).
 Build gốc: YaBoyCJ Solomon Spirit Solved V1.1 (82.697 trận).
@@ -5314,7 +6524,7 @@ Số liệu 30 ngày: 18,6% số trận của tướng dùng build này, thắng
 
 ### Chiếu Tướng Bằng Phép · AP
 
-Max Xuất Quân Hậu trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Solomon bày bàn cờ ngay giữa trận: cắm tượng, thả xe, phong mã cho đồng đội rồi tung Hậu ra chiếu tướng. Lối phép cho người thích tính trước vài nước, đối thủ bước sai là mất quân.  
 23,1% số trận · thắng 46,1%
 
 | Khung | Trang bị | Ghi chú |
@@ -5330,6 +6540,16 @@ Max Xuất Quân Hậu trước. Dồn sát thương bằng chiêu, lên đồ g
 | Tuỳ chọn của tác giả | Extra Regen, Enchanter's Emblem, Arcane Surge | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Khai Cuộc Tượng lấy điểm đầu, quân tượng đứng yên vô thời hạn và di chuyển được để gây sát thương. Xuất Quân Hậu được dồn điểm liên tục giữa trận, đây là đòn chiếu tướng. Thế Trận Xe thả cặp xe dội tường, Thế Thủ Quân Mã cho đồng minh hoặc bản thân thêm thể lực. Đồ dồn vào phép, tầm và hồi chiêu.
+
+Đi lane: Extra Spirit và Mystic Burst làm mỗi nước đi đau hơn. Mystic Expansion gắn vào Khai Cuộc Tượng phút 9 cho tầm và vùng rộng. Extra Stamina để né, Grit là khiên bấm tay khi bị cấu. Lane gặp phép thì Enchanter's Emblem.
+
+Mốc sức mạnh: Improved Spirit phút 12 là mốc phép đầu. Compress Cooldown gắn vào Khai Cuộc Tượng phút 14 là món cần mua sớm nhất để tượng luôn sẵn. Superior Cooldown phút 20 và Tankbuster phút 22 cho cú mở màn xuyên kháng phép.
+
+Giao tranh: Đứng sau tuyến đầu, đặt tượng trước ở chỗ địch phải đi qua. Ưu tiên tướng mỏng hoặc kẻ bị kẹt. Dùng Thế Thủ Quân Mã cho đồng đội đang lao vào, Guardian Ward cho người sắp ngã. Xuất Quân Hậu khi địch đã bị khoá chân hoặc dồn cụm.
+
+Combo & mẹo: Đặt tượng, Thế Trận Xe dội tường vào vùng tượng, đi quân tượng gây sát thương, rồi Xuất Quân Hậu. Arcane Surge: lướt nhảy trước khi dùng chiêu để chiêu đó xa hơn, lâu hơn. Spirit Burn là món dồn và cắt hồi cuối game, có nó thì bỏ Healbane. Gặp nhiều hiệu ứng thì Dispel Magic hoặc Divine Barrier, gặp khống chế dày thì Reactive Barrier lên Indomitable.
+
 Nâng kỹ năng: max Xuất Quân Hậu, rồi Khai Cuộc Tượng, rồi Thế Trận Xe, rồi Thế Thủ Quân Mã.
 Không nên mua: Spirit Shielding, Bullet Resilience, Metal Skin, Boundless Spirit, Transcendent Cooldown, Plated Armor, Cursed Relic (thắng thấp hơn món cùng giá).
 Build gốc: CHECKMATE SPIRIT SOLOMON - deadlocked.gg (56.732 trận).
@@ -5338,7 +6558,7 @@ Số liệu 30 ngày: 12,7% số trận của tướng dùng build này, thắng
 
 ### Đi Nước Nào Cũng Chết · AP
 
-Max Xuất Quân Hậu trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Solomon phép kiểu kỳ thủ: đặt quân tượng giữ vị trí, thả quân xe húc thẳng, phong mã cho đồng đội, rồi Xuất Quân Hậu chốt ván. Địch đi nước nào cũng dính chiêu.  
 16,7% số trận · thắng 49,5%
 
 | Khung | Trang bị | Ghi chú |
@@ -5353,6 +6573,16 @@ Max Xuất Quân Hậu trước. Dồn sát thương bằng chiêu, lên đồ g
 | Tuỳ chọn của tác giả | Warp Stone, Knockdown, Magic Carpet, Mystic Reverb, Lightning Scroll | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Max Khai Cuộc Tượng trước, quân tượng đứng yên giữ chỗ rồi Đi Quân để gây sát thương lên kẻ địch trên đường. Từ cấp 7 thì dồn hết điểm vào Xuất Quân Hậu, đây là cú chốt của lối. Đồ thuần phép, tầm và hồi chiêu.
+
+Đi lane: Extra Spirit, Extra Regen rồi Improved Spirit cho chiêu đau sớm. Mystic Burst cho quân cờ nổ thêm, Opening Rounds cấu đứa còn nhiều máu. Mystic Expansion gắn vào Khai Cuộc Tượng cho tượng đánh rộng hơn.
+
+Mốc sức mạnh: Compress Cooldown gắn vào Xuất Quân Hậu phút 12 để chiêu cuối ra thường xuyên. Superior Cooldown phút 18 và Greater Expansion phút 20 làm cả bàn cờ phủ rộng và quay nhanh. Tankbuster phút 21 cho mỗi nước đi xuyên kháng phép.
+
+Giao tranh: Đứng sau, đặt tượng ở lối địch phải đi qua, thả quân xe vào hành lang hẹp vì đụng tường là xe dội ngược. Thế Thủ Quân Mã phong cho đồng đội đang lao vào để có thêm thể lực. Mục tiêu là đứa đứng cụm hoặc kẹt góc tường. Guardian Ward để che cho carry.
+
+Combo & mẹo: Thế Trận Xe húc vào cụm, Đi Quân tượng qua đường rút của chúng, rồi Xuất Quân Hậu. Mystic Reverb gắn vào Khai Cuộc Tượng cho tượng nổ thêm. Lightning Scroll cho chiêu cuối choáng thêm một nhịp. Knockdown để giữ mục tiêu chờ chiêu. Gặp đội phép thì Spirit Resilience hoặc Spellbreaker, đồng đội bị khóa thì Divine Barrier.
+
 Nâng kỹ năng: max Xuất Quân Hậu, rồi Thế Trận Xe, rồi Khai Cuộc Tượng, rồi Thế Thủ Quân Mã.
 Hết ô thì bán theo thứ tự: Extra Regen, Opening Rounds.
 Không nên mua: Opening Rounds, Boundless Spirit, Bullet Resilience, Metal Skin, Cursed Relic, Knockdown, Disarming Hex, Battle Vest (thắng thấp hơn món cùng giá).
@@ -5413,7 +6643,7 @@ Thắng chung **45,6%** (hạng 40/44)
 
 ### Ông Đạo Cầm Súng · Gun
 
-Max Cơn Thịnh Nộ Của Chúa trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
+Venator đi súng: shotgun đẩy địch dính tường, nỏ cọc ban phước tiễn khách. Lối sấy đạn bền bỉ, farm nhanh rồi đi giảng đạo bằng băng đạn khủng.  
 26,4% số trận · thắng 45,7%
 
 | Khung | Trang bị | Ghi chú |
@@ -5432,6 +6662,16 @@ Max Cơn Thịnh Nộ Của Chúa trước. Đứng tầm an toàn xả đạn l
 | Tuỳ chọn của tác giả | Extra Health, Escalating Resilience, Lucky Shot | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Thương Kích Chấn Tường nâng trước để đẩy lùi và ghim địch vào tường. Từ cấp sáu thì dồn hết vào Cơn Thịnh Nộ Của Chúa, ba mũi cọc với mũi cuối kết liễu. Đồ xoay quanh tốc bắn, băng đạn và hút máu.
+
+Đi lane: Restorative Shot giữ máu, Monster Rounds để dọn lính và đánh quái. Close Quarters thưởng cho cú shotgun tầm gần, Extended Magazine và Battle Vest cho đổi máu bền hơn.
+
+Mốc sức mạnh: Cultist Sacrifice quanh phút 12 là mốc farm lớn, hiến tế một con quái lấy thêm tiền và hiệu ứng mạnh. Titanic Magazine và Swift Striker giữa trận cho băng đạn dày và bắn nhanh. Silencer phút 30 khóa chiêu tướng phép.
+
+Giao tranh: Đứng tầm trung, sấy vào đứa gần nhất. Ai lao vào thì shotgun đẩy dính tường rồi bắn tiếp. Bẫy Khóa Chân Cổ Ngữ đá ra lối địch chạy hoặc lối chúng lao vào. Đứa máu thấp đang chạy thì nạp cọc mà tiễn.
+
+Combo & mẹo: Bẫy khóa, Lựu Đạn Ban Phước đốt cháy, shotgun đẩy vào tường, sấy, rồi ba mũi cọc. Slowing Bullets và Weighted Shots giữ địch trong tầm. Gặp Lady Geist, Pocket thì Silencer sớm. Gặp Paradox, Lady Geist hay đội nhiều hiệu ứng thì Debuff Reducer, gặp Dynamo thì Unstoppable.
+
 Nâng kỹ năng: max Cơn Thịnh Nộ Của Chúa, rồi Thương Kích Chấn Tường, rồi Lựu Đạn Ban Phước, rồi Bẫy Khóa Chân Cổ Ngữ.
 Hết ô thì bán theo thứ tự: Restorative Shot.
 Không nên mua: Cultist Sacrifice, Vampiric Burst, Plated Armor (thắng thấp hơn món cùng giá).
@@ -5441,7 +6681,7 @@ Số liệu 30 ngày: 13,3% số trận của tướng dùng build này, thắng
 
 ### Linh Mục Top 1 Bắc Mỹ · Gun
 
-Max Cơn Thịnh Nộ Của Chúa trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
+Venator kiểu linh mục cầm shotgun: đẩy đối thủ vào tường bằng Thương Kích Chấn Tường, xả đạn liên tục, rồi tiễn đứa ít máu bằng ba mũi cọc của Cơn Thịnh Nộ Của Chúa. Lối súng cận chiến, đánh tới đâu rửa tội tới đó.  
 21,4% số trận · thắng 45,3%
 
 | Khung | Trang bị | Ghi chú |
@@ -5460,6 +6700,16 @@ Max Cơn Thịnh Nộ Của Chúa trước. Đứng tầm an toàn xả đạn l
 | Tuỳ chọn của tác giả | Extra Regen, Recharging Rush, Burst Fire, Glass Cannon, Silencer | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Lên Thương Kích Chấn Tường hai điểm đầu để đẩy lùi và ghim đối thủ vào tường, sau đó dồn hết vào Cơn Thịnh Nộ Của Chúa. Mũi cọc cuối kết liễu đứa ít máu, nên súng phải cấu đủ đau trước. Đồ dồn sát thương súng, tốc bắn và độ lì để đứng gần.
+
+Đi lane: Restorative Shot hồi máu khi bị cấu. Close Quarters vì Venator thích đánh gần, Intensifying Magazine phút 7 là món mạnh nhất giai đoạn này, bắn càng lâu càng đau. Đẩy đối thủ ra khỏi lính bằng phát shotgun, nếu sát tường thì tranh thủ dồn luôn.
+
+Mốc sức mạnh: Enduring Speed và Fleetfoot quanh phút 10 đến 12 cho Venator bám người như keo. Hollow Point phút 18 làm súng đau hơn và xé kháng đạn khi còn nhiều máu. Cụm Ballistic Enchantment, Escalating Resilience và Ricochet phút 23 đến 27 là lúc đạn nảy cả đám, vừa đánh vừa lì.
+
+Giao tranh: Đứng tầm gần đến trung, bám theo tuyến đầu. Ném Lựu Đạn Ban Phước vào cụm địch, đứa đang cháy còn lan dame sang đồng bọn và bị giảm hồi máu. Bẫy Khóa Chân Cổ Ngữ đá vào đường rút để lộ diện đứa định trốn. Mục tiêu là đứa máu giấy đứng gần tường. Thấy mình bị dồn quá thì rút, đừng ham cọc cuối.
+
+Combo & mẹo: Thương Kích Chấn Tường ghim vào tường → Lựu Đạn Ban Phước → xả súng → Cơn Thịnh Nộ Của Chúa kết liễu. Ballistic Enchantment đặt vào Lựu Đạn Ban Phước, ném trúng là súng đau hơn. Tác giả dặn: không tận dụng được ult thì bỏ hồi chiêu, gặp súng thì lên Escalating Resilience sớm, gặp phép thì gần như luôn cần Spirit Resilience. Siphon Bullets rất mạnh khi đối thủ chất nhiều máu.
+
 Nâng kỹ năng: max Cơn Thịnh Nộ Của Chúa, rồi Lựu Đạn Ban Phước, rồi Thương Kích Chấn Tường, rồi Bẫy Khóa Chân Cổ Ngữ.
 Hết ô thì bán theo thứ tự: Restorative Shot, Close Quarters.
 Không nên mua: Vampiric Burst, Restorative Locket, Leech (thắng thấp hơn món cùng giá).
@@ -5469,7 +6719,7 @@ Số liệu 30 ngày: 10,8% số trận của tướng dùng build này, thắng
 
 ### Biết ông đạo không? · Gun
 
-Max Cơn Thịnh Nộ Của Chúa trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
+Venator đi lối lăn cầu tuyết: Hollow Point làm nền, Point Blank đứng sát mà bắn, ba mũi cọc Cơn Thịnh Nộ Của Chúa dọn đứa ít máu. Lối súng cận chiến cần ăn mạng sớm, có lợi thế là chạy không phanh.  
 20,0% số trận · thắng 46,5%
 
 | Khung | Trang bị | Ghi chú |
@@ -5487,6 +6737,16 @@ Max Cơn Thịnh Nộ Của Chúa trước. Đứng tầm an toàn xả đạn l
 | Tuỳ chọn của tác giả | Weakening Headshot, Titanic Magazine, Ballistic Enchantment, Ricochet, Lucky Shot | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Lên Thương Kích Chấn Tường hai điểm đầu để đẩy lùi và ghim tường, rồi dồn Cơn Thịnh Nộ Của Chúa. Lối này cần lăn cầu tuyết, mà Hollow Point chính là món cho việc đó: thêm máu, hồi máu, dame và xé kháng đạn. Đồ súng tầm gần kèm độ lì.
+
+Đi lane: Restorative Shot hồi máu khi đổi máu, Close Quarters cho súng đau khi đứng gần. Battle Vest là món súng đội lốt đồ trâu, cuối trận bán. Đẩy đối thủ ra khỏi lính bằng phát shotgun, sát tường thì dồn luôn.
+
+Mốc sức mạnh: Fortitude phút 14 cho Venator đứng lâu không phải về nhà. Hollow Point phút 17 là mốc lớn nhất, sau đó Swift Striker và Point Blank ở phút 18 đến 20 biến Venator thành máy xay tầm gần. Nếu đang dẫn tiền thì có thể vội Ricochet để farm nhanh.
+
+Giao tranh: Đứng tầm gần, áp sát theo tuyến đầu, nhắm đứa máu giấy đứng gần tường. Lựu Đạn Ban Phước ném vào cụm để đốt và giảm hồi máu, Bẫy Khóa Chân Cổ Ngữ đá vào đường rút. Có Fleetfoot thì vừa chạy vừa bắn mà không bị chậm. Ult chỉ dùng khi đối thủ đủ thấp máu cho mũi cọc cuối.
+
+Combo & mẹo: Thương Kích Chấn Tường vào tường → Lựu Đạn Ban Phước → xả súng với Point Blank làm chậm → Cơn Thịnh Nộ Của Chúa. Point Blank mua sau Enduring Speed. Đội địch nhiều tướng phép thì Silencer cực ngon, gặp tướng chất máu thì lên Siphon Bullets sớm. Counterspell chặn chiêu cuối đối thủ nếu gạt đúng lúc, gặp đội gây hiệu ứng nhiều thì Dispel Magic. Ballistic Enchantment đặt vào Lựu Đạn Ban Phước.
+
 Nâng kỹ năng: max Cơn Thịnh Nộ Của Chúa, rồi Thương Kích Chấn Tường, rồi Lựu Đạn Ban Phước, rồi Bẫy Khóa Chân Cổ Ngữ.
 Hết ô thì bán theo thứ tự: Restorative Shot.
 Không nên mua: Plated Armor, Metal Skin (thắng thấp hơn món cùng giá).
@@ -5496,7 +6756,7 @@ Số liệu 30 ngày: 10,1% số trận của tướng dùng build này, thắng
 
 ### Dopamine Tràn Màn Hình · Gun
 
-Max Cơn Thịnh Nộ Của Chúa trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
+Venator bắn shotgun hất người vào tường, lựu đạn đốt cháy, rồi nạp ba mũi cọc thánh kết liễu. Lối súng nặng đô, mỗi phát trúng là một liều dopamine.  
 16,4% số trận · thắng 46,0%
 
 | Khung | Trang bị | Ghi chú |
@@ -5515,6 +6775,16 @@ Max Cơn Thịnh Nộ Của Chúa trước. Đứng tầm an toàn xả đạn l
 | Tuỳ chọn của tác giả | Extra Regen, Fortitude, Point Blank, Ricochet, Spellslinger | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Lối súng này đánh tầm gần đến trung, dồn sát thương vũ khí và trừ kháng đạn. Thương Kích Chấn Tường mở đầu và Cơn Thịnh Nộ Của Chúa được max sớm để kết liễu. Nâng: Thương Kích Chấn Tường hai điểm, Lựu Đạn Ban Phước, Bẫy Khóa Chân Cổ Ngữ, thêm một điểm Thương Kích, rồi dồn Cơn Thịnh Nộ Của Chúa tới max, sau đó Lựu Đạn Ban Phước.
+
+Đi lane: Restorative Shot cho hồi máu, Close Quarters thêm sát thương gần cho shotgun và lựu đạn, Opening Rounds đánh đau lên đứa còn trên nửa máu. Ba món này đều bán dần khi kẹt ô, theo thứ tự Restorative Shot trước. Thiếu máu thì lấy thêm Extra Regen.
+
+Mốc sức mạnh: Weakening Headshot phút 10 trừ kháng đạn, đồng đội ăn theo, đánh quái rừng cũng được. Battle Vest và Bullet Lifesteal quanh phút 11 đến 13 giúp đứng lâu. Berserker phút 18 và Hollow Point phút 21 là lúc súng của Venator thực sự nặng tay.
+
+Giao tranh: Venator chậm nhất và kém cơ động nhất, nên Enduring Speed và Sprint Boots là bắt buộc. Đứng sau tank một nhịp, chờ địch lao lên rồi bắn hất vào tường. Mục tiêu là đứa đang áp sát hoặc máu thấp để cọc thánh kết liễu. Đừng đuổi xa khỏi đội, chân chậm thì rút không kịp.
+
+Combo & mẹo: Đá Bẫy Khóa Chân Cổ Ngữ chặn đường, Lựu Đạn Ban Phước đốt cháy và cắt hồi, Thương Kích Chấn Tường hất địch dính tường, xả súng rồi Cơn Thịnh Nộ Của Chúa chốt hạ. Ballistic Enchantment phù phép vào Lựu Đạn Ban Phước, ném trúng nhiều đứa là súng mạnh lên. Recharging Rush hồi lượt chiêu khi bắn đủ. Gặp đội hồi máu thì Inhibitor, bị khóa nhiều thì Unstoppable.
+
 Nâng kỹ năng: max Cơn Thịnh Nộ Của Chúa, rồi Lựu Đạn Ban Phước, rồi Thương Kích Chấn Tường, rồi Bẫy Khóa Chân Cổ Ngữ.
 Hết ô thì bán theo thứ tự: Restorative Shot, Close Quarters.
 Không nên mua: Extra Regen, Spirit Shielding, Vampiric Burst, Cultist Sacrifice (thắng thấp hơn món cùng giá).
@@ -5524,7 +6794,7 @@ Số liệu 30 ngày: 8,3% số trận của tướng dùng build này, thắng 
 
 ### Đi Lễ Rồi Đi Săn · Gun
 
-Max Cơn Thịnh Nộ Của Chúa trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
+Venator đi lễ xong vác nỏ đi săn: farm rừng sớm, chất đạn và tốc bắn rồi nạp ba mũi cọc ban phước kết liễu kẻ nào còn ít máu. Lối súng thuần, sống nhờ băng đạn dài và bắn không nghỉ.  
 15,7% số trận · thắng 48,2%
 
 | Khung | Trang bị | Ghi chú |
@@ -5544,6 +6814,16 @@ Max Cơn Thịnh Nộ Của Chúa trước. Đứng tầm an toàn xả đạn l
 | Tuỳ chọn của tác giả | Spirit Shielding, Weighted Shots, Rapid Recharge, Ballistic Enchantment, Ricochet, Armor Piercer | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Lối này đổ gần hết tiền vào súng. Băng đạn dài, bắn nhanh, sát thương to, rồi dùng Cơn Thịnh Nộ Của Chúa để dứt điểm. Chiêu cuối được max sớm nhất vì mỗi cấp làm cú nạp cọc mạnh hơn, mũi cuối còn kết liễu kẻ địch ít máu.
+
+Đi lane: Thương Kích Chấn Tường lấy hai cấp đầu, bắn đẩy địch vào tường để chúng ăn thêm sát thương. Restorative Shot và Extra Health để trụ lane, Monster Rounds để dọn lính và vào rừng sớm. Cultist Sacrifice mua quanh phút 9, hiến tế một con quái lấy thêm linh hồn và buff mạnh, nhịp farm nhanh hẳn.
+
+Mốc sức mạnh: Titanic Magazine và Swift Striker quanh phút 15 cho bạn bắn lâu và nhanh. Hollow Point phút 21 là cú nhảy lớn, còn khỏe thì đạn đau và trừ kháng đạn. Berserker phút 25 thưởng cho việc đứng giữa giao tranh ăn đòn.
+
+Giao tranh: Đứng tầm trung, sau tank. Mở pha bằng Bẫy Khóa Chân Cổ Ngữ đặt ở lối địch hay đi, bẫy trúng là lộ diện. Lựu Đạn Ban Phước ném vào cụm để đốt và cắt hồi máu. Ai đến sát thì Thương Kích Chấn Tường đẩy vào tường. Bật ult khi có mục tiêu ít máu trong tầm.
+
+Combo & mẹo: Bẫy, lựu đạn, xả băng, Thương Kích Chấn Tường đẩy vào tường, rồi nạp cọc kết liễu. Silencer quanh phút 30 khóa chiêu thoát của mục tiêu. Gặp đội phép thì Spirit Resilience hoặc Spirit Shielding, đội hồi máu thì Inhibitor hoặc Crippling Headshot. Muốn lai thì Ballistic Enchantment gắn vào Lựu Đạn Ban Phước để mỗi tướng trúng lựu đạn là súng đau thêm.
+
 Nâng kỹ năng: max Cơn Thịnh Nộ Của Chúa, rồi Lựu Đạn Ban Phước, rồi Thương Kích Chấn Tường, rồi Bẫy Khóa Chân Cổ Ngữ.
 Hết ô thì bán theo thứ tự: Restorative Shot, Battle Vest.
 Không nên mua: Cultist Sacrifice, Spirit Shielding, Vampiric Burst, Plated Armor (thắng thấp hơn món cùng giá).
@@ -5557,7 +6837,7 @@ Thắng chung **53,2%** (hạng 9/44)
 
 ### Đánh Tao Một Cái, Mày Giật Mười Cái · AP
 
-Max Điện Kích Phản Đòn trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Victor càng bị đánh càng nguy hiểm: ăn đòn để sạc pin Điện Kích Phản Đòn, bật Hào Quang Đau Khổ dí sát mặt, chết rồi còn đứng dậy cắn thêm phát nữa.  
 31,2% số trận · thắng 56,6%
 
 | Khung | Trang bị | Ghi chú |
@@ -5574,6 +6854,16 @@ Max Điện Kích Phản Đòn trước. Dồn sát thương bằng chiêu, lên
 | Tuỳ chọn của tác giả | Extra Charge, Warp Stone, Spirit Resilience, Ethereal Shift, Boundless Spirit, Refresher | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Lối AP chơi ở tầm gần. Điện Kích Phản Đòn được max trước, vì mọi sát thương Victor chịu đều nạp pin, kể cả tự gây bởi Hào Quang Đau Khổ hay Kích Điện. Đồ thì AP, hút máu phép và giảm hồi chiêu để cái vòng tự hành này quay mãi.
+
+Đi lane: Tác giả chốt Extra Spirit là món mua đầu ngon nhất, rồi Improved Spirit ngay sau. Nâng Điện Kích Phản Đòn hai điểm đầu để đổi máu, mở Kích Điện và Hào Quang Đau Khổ. Đừng đứng xa, Victor chỉ đau khi ở gần.
+
+Mốc sức mạnh: Torment Pulse và Spirit Lifesteal phút 10 là mốc sức mạnh đầu, cứ đi sát địch là chúng tự mất máu. Sprint Boots với Enduring Speed tầm phút 11 đến 13, vì tác giả nói phải nhanh mới giết được. Mystic Expansion phút 14 cho vùng đau rộng ra.
+
+Giao tranh: Lao vào giữa, bật Hào Quang Đau Khổ, đứng càng lâu càng đau. Mục tiêu là tướng đang đứng gần nhất, nhất là kẻ máu giấy chạy chậm. Hết máu không sao, Xác Sống Trỗi Dậy sẽ cho bạn đứng dậy nổ thêm lần nữa. Đừng đuổi theo người đã chạy xa ngoài tầm hào quang.
+
+Combo & mẹo: Kích Điện tự cấu để nạp pin và tăng chỉ số, bật Hào Quang Đau Khổ, chờ pin đầy thì xả Điện Kích Phản Đòn. Healing Booster làm pin và Kích Điện hồi máu nhiều hơn theo lời tác giả. Mystic Expansion phù phép vào Hào Quang Đau Khổ, Compress Cooldown vào Xác Sống Trỗi Dậy. Mẹo vàng: bật Ethereal Shift thì hào quang vẫn chạy. Refresher dành cho trận cuối khi dư tiền. Đạn dồn quá thì Plated Armor, phép dồn quá thì Spirit Resilience.
+
 Nâng kỹ năng: max Điện Kích Phản Đòn, rồi Hào Quang Đau Khổ, rồi Kích Điện, rồi Xác Sống Trỗi Dậy.
 Không nên mua: Infuser, Escalating Exposure, Bullet Resilience, Magic Carpet (thắng thấp hơn món cùng giá).
 Build gốc: RawDawger (TTV RawDawgerDL) (195.533 trận).
@@ -5608,7 +6898,7 @@ Số liệu 30 ngày: 15,9% số trận của tướng dùng build này, thắng
 
 ### Eido's Victor · AP
 
-Max Điện Kích Phản Đòn trước. Dồn sát thương bằng chiêu, lên đồ giảm hồi chiêu để nổ chiêu liên tục.  
+Victor phép kiểu tự hành xác: bật Hào Quang Đau Khổ đốt cả mình lẫn địch, hút máu ngược lại bằng phép, chịu đòn để sạc Điện Kích Phản Đòn. Chết rồi vẫn đứng dậy bằng Xác Sống Trỗi Dậy, càng đánh lâu càng lì.  
 25,1% số trận · thắng 56,3%
 
 | Khung | Trang bị | Ghi chú |
@@ -5626,6 +6916,16 @@ Max Điện Kích Phản Đòn trước. Dồn sát thương bằng chiêu, lên
 | Tuỳ chọn của tác giả | Golden Goose Egg, Mystic Regeneration, Spirit Resilience, Transcendent Cooldown, Boundless Spirit, Ethereal Shift | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Max Điện Kích Phản Đòn trước, ăn đòn nào cũng sạc pin, đầy là bắn trả. Hào Quang Đau Khổ là nguồn sát thương lan liên tục, nên đồ xoay quanh sức mạnh phép, hút máu phép và hồi chiêu. Victor không né đòn, Victor sống bằng hút máu.
+
+Đi lane: Extra Spirit cho chiêu đầu đau hơn, Extra Regen khi Kích Điện chưa đủ nuôi máu ở lane. Lane dài, nhất là đối mặt tank, thì Golden Goose Egg, nhưng tác giả dặn đừng giữ quá lâu. Mystic Regeneration vẫn ổn đầu game.
+
+Mốc sức mạnh: Torment Pulse phút 10 là món phải có sớm, vừa farm vừa cấu thêm khi đẩy lane bằng Hào Quang Đau Khổ. Healing Booster và Spirit Lifesteal phút 11 đến 12 là sống còn, vì cả chiêu 1 lẫn chiêu 3 đều hồi máu. Infuser phút 21 là món chìa khóa của lối.
+
+Giao tranh: Đi đầu, bật Hào Quang Đau Khổ rồi đi xuyên qua cụm địch. Enduring Speed và Fleetfoot để bám địch trong vùng hào quang. Chịu đòn càng nhiều pin Điện Kích Phản Đòn càng nhanh đầy. Bị dồn chết thì Xác Sống Trỗi Dậy phát sóng, đứng giữa đám đông mà chết là lời.
+
+Combo & mẹo: Kích Điện để có buff, bật Hào Quang Đau Khổ và đuổi theo, đầy pin thì bắn Điện Kích Phản Đòn, bật Infuser lúc giao tranh nóng nhất. Mystic Expansion gắn vào Hào Quang Đau Khổ cho vùng đốt rộng hơn. Refresher cuối trận làm mới cả bộ chiêu. Gặp Shiv hay Infernus thì Debuff Reducer, gặp đội súng thì Juggernaut hoặc Plated Armor.
+
 Nâng kỹ năng: max Điện Kích Phản Đòn, rồi Hào Quang Đau Khổ, rồi Kích Điện, rồi Xác Sống Trỗi Dậy.
 Hết ô thì bán theo thứ tự: Extra Regen.
 Không nên mua: Infuser, Escalating Exposure, Heroic Aura, Kinetic Dash, Rusted Barrel (thắng thấp hơn món cùng giá).
@@ -5635,7 +6935,7 @@ Số liệu 30 ngày: 13,1% số trận của tướng dùng build này, thắng
 
 ### As you can see, I am not dead · Melee
 
-Max Xác Sống Trỗi Dậy trước. Áp sát đánh cận chiến, đấm lao vào rồi hút máu đánh tiếp.  
+Victor cứ lao vào giữa đám đông, tự đau để địch đau hơn, chết rồi còn đứng dậy đánh tiếp. Lối cận chiến phép cho ai thích làm cái gai lì lợm, đối thủ giết hai lần mới yên.  
 13,2% số trận · thắng 55,1%
 
 | Khung | Trang bị | Ghi chú |
@@ -5654,6 +6954,16 @@ Max Xác Sống Trỗi Dậy trước. Áp sát đánh cận chiến, đấm lao
 | Tuỳ chọn của tác giả | Spirit Resilience, Rapid Recharge, Refresher, Boundless Spirit, Ethereal Shift | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Victor sống bằng việc ăn đòn. Điện Kích Phản Đòn lấy điểm đầu vì chịu đòn là sạc pin, Xác Sống Trỗi Dậy được dồn điểm sớm để chết đi sống lại khoẻ hơn. Hào Quang Đau Khổ là nguồn sát thương liên tục quanh người, Kích Điện để tự cường hoá. Đồ dồn vào phép, hút máu phép và tầm chiêu.
+
+Đi lane: Extra Spirit, Improved Spirit lên rất sớm. Melee Lifesteal và Extra Charge đi cùng nhau, nếu lane phải đứng sau trụ cả buổi thì bỏ cả hai. Đánh cận chiến khi hồi chiêu sẵn để hồi máu.
+
+Mốc sức mạnh: Torment Pulse phút 12 là món gây sát thương top đầu mỗi trận, farm cũng nhanh. Mystic Expansion gắn vào Hào Quang Đau Khổ phút 14 cho vùng đau rộng hơn. Infuser phút 22 đúng nghĩa món của Victor, hút máu và phép cùng lúc. Escalating Exposure với Greater Expansion quanh phút 26 cho sát thương leo thang trong cả solo lẫn giao tranh.
+
+Giao tranh: Đứng ngay tuyến đầu, đi vào giữa đội địch để hào quang và Torment Pulse dính nhiều người. Không cần chọn mục tiêu, cứ đứng chỗ đông nhất. Bị hạ cũng không sao, Xác Sống Trỗi Dậy sẽ cho bạn thêm một hiệp.
+
+Combo & mẹo: Kích Điện, bật Hào Quang Đau Khổ rồi lao vào, chịu đòn đủ thì bắn Điện Kích Phản Đòn. Cần sống sót thì mua Ethereal Shift trước Greater Expansion. Warp Stone đáng ưu tiên nếu súng đang mạnh. Gặp đội hồi máu thì một Healbane trước Infuser. Gặp carry súng thì Juggernaut, đồng đội có rồi thì Plated Armor. Đội toàn phép thì Witchmail.
+
 Nâng kỹ năng: max Xác Sống Trỗi Dậy, rồi Điện Kích Phản Đòn, rồi Kích Điện, rồi Hào Quang Đau Khổ.
 Hết ô thì bán theo thứ tự: Melee Lifesteal.
 Không nên mua: Infuser, Escalating Exposure, Dispel Magic, Metal Skin, Return Fire (thắng thấp hơn món cùng giá).
@@ -5667,7 +6977,7 @@ Thắng chung **49,5%** (hạng 19/44)
 
 ### phù thủy trong tay có súng · Gun
 
-Max Cọc Trói trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
+Vindicta phù thủy cầm súng: bay lên bằng Cất Cánh, xả đạn từ trên trời xuống, cắm Cọc Trói giữ chân rồi Ám Sát kết liễu từ xa. Đứng càng xa, bay càng cao, đối thủ càng không biết đạn từ đâu tới.  
 44,5% số trận · thắng 52,2%
 
 | Khung | Trang bị | Ghi chú |
@@ -5685,6 +6995,16 @@ Max Cọc Trói trước. Đứng tầm an toàn xả đạn liên tục, đồ 
 | Tuỳ chọn của tác giả | Fortitude, Armor Piercer | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Mở Quạ Tùy Thân và Cất Cánh lấy một điểm, rồi dồn Cọc Trói và Ám Sát lên sớm. Cọc giữ chân, phát Ám Sát kết liễu. Đồ chủ yếu là súng tầm xa, kèm chút phép đầu game để chiêu đủ đau và lượt chiêu nhiều.
+
+Đi lane: High-Velocity Rounds cho đạn bay nhanh, cực cần khi bắn từ trên cao. Extra Spirit, Improved Spirit và Extra Charge cho thêm lượt chiêu và sát thương phép, tác giả nhắc là khoảng 3.8k linh hồn thì có Ám Sát.
+
+Mốc sức mạnh: Rapid Recharge phút 11 cho chiêu nạp nhanh. Battle Vest phút 13 được tác giả khen là quá mạnh so với giá. Long Range, Swift Striker rồi Sharpshooter quanh phút 18 đến 20 là lúc Vindicta bắn từ xa rát như phát đạn tỉa. Titanic Magazine phút 25 vì nạp đạn ít thì ăn mạng nhiều.
+
+Giao tranh: Luôn giữ khoảng cách, bay lên khi giao tranh nổ để bắn từ góc cao. Mục tiêu là đứa đang bị đồng đội đánh hoặc đứa máu thấp chạy trốn. Bị lao vào thì Counterspell hoặc Dispel Magic, có khi cần cả hai.
+
+Combo & mẹo: Cọc Trói khóa mục tiêu, Quạ Tùy Thân giảm kháng đạn và gây chảy máu, Cất Cánh bay lên xả súng, ai chạy thoát với chút máu thì Ám Sát. Cuối trận có thể bán Improved Spirit và Rapid Recharge lấy ô. Gặp móc của Bebop hay ult Lash thì Indomitable, gặp Mina thì Spirit Resilience, gặp Shiv, Infernus hay Mirage thì Dispel Magic.
+
 Nâng kỹ năng: max Cọc Trói, rồi Cất Cánh, rồi Ám Sát, rồi Quạ Tùy Thân.
 Hết ô thì bán theo thứ tự: Improved Spirit.
 Không nên mua: Restorative Shot, Spirit Shielding, Metal Skin, Healbane, Weapon Shielding (thắng thấp hơn món cùng giá).
@@ -5768,7 +7088,7 @@ Số liệu 30 ngày: 7,4% số trận của tướng dùng build này, thắng 
 
 ### Xuyên Giáp Như Xuyên Giấy · Gun
 
-Max Cất Cánh trước. Đứng tầm an toàn xả đạn liên tục, đồ dồn vào tốc bắn và sát thương súng.  
+Vindicta carry súng bay trên đầu địch, trừ kháng đạn bằng quạ rồi dùng Armor Piercer bắn xuyên mọi lớp giáp. Lối hậu kỳ, càng về cuối càng như bắn giấy.  
 11,3% số trận · thắng 48,0%
 
 | Khung | Trang bị | Ghi chú |
@@ -5786,6 +7106,16 @@ Max Cất Cánh trước. Đứng tầm an toàn xả đạn liên tục, đồ 
 | Tuỳ chọn của tác giả | Enchanter's Emblem, Improved Spirit, Toxic Bullets, Leech, Silencer | Món tác giả để sẵn, đổi theo trận. |
 
 ```
+Ý đồ: Lối này nuôi Vindicta thành carry súng cuối trận. Trừ kháng đạn bằng Quạ Tùy Thân và Bullet Resist Shredder, sau đó Spellslinger và Armor Piercer làm phần còn lại. Nâng: Quạ Tùy Thân hai điểm, Cọc Trói, Cất Cánh, thêm Quạ, rồi Ám Sát ba cấp, Cọc Trói, dồn Cất Cánh tới max, cuối cùng Ám Sát, Quạ, Cọc Trói.
+
+Đi lane: Restorative Shot phút 2 để hồi máu mà vẫn bắn. Rapid Rounds cho tốc bắn, Battle Vest khi đối thủ toàn súng, gặp đội phép thì đổi Enchanter's Emblem. Extra Charge thêm lượt chiêu, muốn Ám Sát đau sớm thì thêm Improved Spirit nhưng đừng nâng tiếp, cuối trận bán.
+
+Mốc sức mạnh: Bullet Resist Shredder phút 10 cho cả quạ lẫn Ám Sát trừ kháng đạn. Rapid Recharge phút 13, trận nào đánh nhau liên miên thì lên sớm để Ám Sát cực đau. Spellslinger phút 30 được tác giả coi là món mạnh nhất, cú nhảy sức mạnh lớn nhất của lối. Armor Piercer phút 35 chốt build.
+
+Giao tranh: Đứng xa và cao. Bay bằng Cất Cánh để có góc bắn, đạn trên không thêm phép. Mục tiêu là đứa máu thấp, Ám Sát kết liễu. Bị lao vào thì Cọc Trói rồi bay đi, Fleetfoot giúp chạy thoát và tác giả thấy nó hơn Enduring Speed.
+
+Combo & mẹo: Quạ Tùy Thân trừ kháng, Cất Cánh lên xả đạn, dùng chiêu liên tục để cộng dồn Spellslinger, máu thấp thì Ám Sát. Fury Trance khắc Mina, Apollo, Yamato. Counterspell dùng được ngay cả khi đang bay, địch mua Knockdown thì lên gấp. Gặp đội hồi máu thì Crippling Headshot hoặc Toxic Bullets, bị cắt hồi thì Leech.
+
 Nâng kỹ năng: max Cất Cánh, rồi Ám Sát, rồi Quạ Tùy Thân, rồi Cọc Trói.
 Hết ô thì bán theo thứ tự: Restorative Shot, Swift Striker, Rapid Recharge.
 Không nên mua: Restorative Shot, Active Reload, Healbane, Rusted Barrel, Slowing Hex, Spirit Sap, Shadow Weave, Escalating Exposure, Guardian Ward, Rescue Beam, Headshot Booster (thắng thấp hơn món cùng giá).
