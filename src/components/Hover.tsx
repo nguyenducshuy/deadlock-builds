@@ -38,6 +38,8 @@ export function Hover({
   const touch = useTouch();
   const [open, setOpen] = useState(false);
   const [pos, setPos] = useState<{ x: number; y: number } | null>(null);
+  // Tooltip dài hơn màn hình (phải cuộn bên trong) mới cho rê chuột vào; còn lại chuột đi xuyên qua
+  const scrollable = useRef(false);
 
   useLayoutEffect(() => {
     if (!open || touch || !anchor.current || !tip.current) return;
@@ -53,10 +55,11 @@ export function Hover({
     const th = Math.min(t.height, vh - 2 * m);
     let y = a.top;
     if (y + th > vh - m) y = vh - th - m;
+    scrollable.current = tip.current.scrollHeight > tip.current.clientHeight + 1;
     setPos({ x: Math.max(m, x), y: Math.max(m, y) });
   }, [open, touch]);
 
-  // Ẩn trễ một chút để kịp rê chuột từ phần tử sang tooltip (cuộn tooltip dài)
+  // Rời phần tử là tắt ngay; chỉ tooltip phải cuộn mới ẩn trễ một chút để kịp rê chuột sang
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
   // Đang bấm giữ chuột (có thể sắp kéo thả): không hiện tooltip cho tới khi nhả
   const held = useRef(false);
@@ -72,6 +75,7 @@ export function Hover({
   };
   const hide = () => {
     if (timer.current) clearTimeout(timer.current);
+    if (!scrollable.current) return hideNow();
     timer.current = setTimeout(hideNow, 120);
   };
   useEffect(() => () => void (timer.current && clearTimeout(timer.current)), []);
@@ -164,10 +168,15 @@ export function Hover({
             <div
               ref={tip}
               role="tooltip"
-              onMouseEnter={show}
+              onMouseEnter={() => scrollable.current && show()}
               onMouseLeave={hide}
               className="fixed z-50 max-h-[calc(100vh-16px)] max-w-[calc(100vw-16px)] overflow-y-auto overscroll-contain [scrollbar-width:thin]"
-              style={{ left: pos?.x ?? -9999, top: pos?.y ?? 0, visibility: pos ? "visible" : "hidden" }}
+              style={{
+                left: pos?.x ?? -9999,
+                top: pos?.y ?? 0,
+                visibility: pos ? "visible" : "hidden",
+                pointerEvents: scrollable.current ? "auto" : "none",
+              }}
             >
               {content}
             </div>
