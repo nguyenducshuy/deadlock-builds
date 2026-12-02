@@ -284,8 +284,8 @@ function ItemTile({
             onPointerDown={stop}
             title={note ? "Có chú thích — di chuột để xem" : "Thêm chú thích cho món này"}
             aria-label={note ? `Chú thích: ${note}` : `Thêm chú thích cho ${item.name}`}
-            className={`absolute -right-1.5 -top-1.5 hidden h-[18px] w-[18px] cursor-pointer place-items-center rounded-full bg-black/80 text-[10px] ring-2 ring-black/70 hover:text-white group-hover/tile:grid ${
-              note ? "text-gold" : "text-text/60"
+            className={`absolute -top-2.5 left-1/2 z-10 hidden h-5 w-5 -translate-x-1/2 cursor-pointer place-items-center rounded-full text-[11px] ring-2 ring-black/70 group-hover/tile:grid ${
+              note ? "bg-gold text-[#17130b]" : "bg-black/85 text-text/70 hover:text-white"
             }`}
           >
             ✎
