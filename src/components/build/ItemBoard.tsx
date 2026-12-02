@@ -292,7 +292,7 @@ function ItemTile({
           </button>
         )}
       </div>
-      <span className="line-clamp-2 w-full text-center text-[11px] leading-tight text-text/80 [overflow-wrap:anywhere]">{item.name}</span>
+      <span className="-mx-1 line-clamp-2 min-h-[2.5em] w-[calc(100%+8px)] text-center text-[10.5px] leading-tight text-text/80 [overflow-wrap:break-word] sm:text-[11px]">{item.name}</span>
       {/* Thời gian mua: admin nhập, người xem chỉ thấy khi có */}
       {onTime ? (
         <TimeInput value={time ?? ""} onChange={onTime} label={item.name} />
@@ -684,10 +684,10 @@ export function ItemBoard({
                         value={g.name}
                         onChange={(e) => update(g.id, { name: e.target.value })}
                         onPointerDown={(e) => e.stopPropagation()}
-                        className="field-sizing-content min-w-8 max-w-[60%] cursor-text rounded bg-transparent px-1 text-sm font-bold text-white outline-none focus:bg-black/40"
+                        className="min-w-0 flex-1 cursor-text rounded bg-transparent px-1 text-sm font-bold text-white outline-none focus:bg-black/40 md:field-sizing-content md:max-w-[60%] md:flex-none"
                         aria-label="Tên khung"
                       />
-                      <span className="flex-1" />
+                      <span className="hidden flex-1 md:block" />
                     </>
                   ) : (
                     <h4 className="min-w-0 flex-1 text-sm font-bold leading-tight text-white">{g.name}</h4>
