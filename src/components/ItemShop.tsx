@@ -1,10 +1,11 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import type { Item, Slot } from "@/lib/types";
 import { ItemCard } from "./ItemCard";
 import { ShopFilter, selectedLabels } from "./ShopFilter";
 import { SoulIcon } from "./tooltips";
+import { itemSlug } from "@/lib/slug";
 
 const COLUMNS: { slot: Slot; title: string; vi: string; tagline: string; head: string; tab: string }[] = [
   {
@@ -40,7 +41,29 @@ const fold = (s: string) =>
     .replace(/[đĐ]/g, "d")
     .toLowerCase();
 
-export function ItemShop({ items }: { items: Item[] }) {
+export function ItemShop({ items: lite }: { items: Item[] }) {
+  // Trang chỉ gửi bản gọn; tooltip đầy đủ tải nền ngay sau khi trang hiện ra
+  const [full, setFull] = useState<Map<number, Item> | null>(null);
+  useEffect(() => {
+    let off = false;
+    fetch("/api/items")
+      .then((r) => (r.ok ? r.json() : []))
+      .then((all: Item[]) => !off && setFull(new Map(all.map((i) => [i.id, i]))))
+      .catch(() => {});
+    return () => {
+      off = true;
+    };
+  }, []);
+  const items = useMemo(
+    () =>
+      full
+        ? lite.map((i) => {
+            const f = full.get(i.id);
+            return f ? { ...f, usage: i.usage } : i;
+          })
+        : lite,
+    [lite, full],
+  );
   const [query, setQuery] = useState("");
   const [sel, setSel] = useState<Set<string>>(() => new Set());
   const [mobileSlot, setMobileSlot] = useState<Slot>("weapon");
@@ -148,6 +171,7 @@ export function ItemShop({ items }: { items: Item[] }) {
                     <ItemCard
                       key={item.id}
                       item={item}
+                      href={`/items/${itemSlug(item.name)}`}
                       related={Boolean(related?.has(item.name))}
                       dim={!matches(item) || Boolean(related && item.id !== hovered?.id && !related.has(item.name))}
                       onHoverChange={(on) => setHovered((cur) => (on ? item : cur?.id === item.id ? null : cur))}

@@ -30,10 +30,25 @@ export type HeroTile = {
   rates: HeroRates | null;
 };
 
-const pct = (v: number) => `${(v * 100).toLocaleString("vi-VN", { minimumFractionDigits: 1, maximumFractionDigits: 1 })}%`;
+const pct = (v: number) =>
+  `${(v * 100).toLocaleString("vi-VN", { minimumFractionDigits: 1, maximumFractionDigits: 1 })}%`;
 
 /** Một dòng chỉ số lớn: nhãn, số to, thanh đo */
-function RateRow({ label, short, value, fill, color, extra }: { label: string; short: string; value: string; fill: number; color: string; extra?: React.ReactNode }) {
+function RateRow({
+  label,
+  short,
+  value,
+  fill,
+  color,
+  extra,
+}: {
+  label: string;
+  short: string;
+  value: string;
+  fill: number;
+  color: string;
+  extra?: React.ReactNode;
+}) {
   return (
     <div className="min-w-0">
       <div className="flex items-center justify-between gap-2">
@@ -43,18 +58,33 @@ function RateRow({ label, short, value, fill, color, extra }: { label: string; s
         </span>
         {extra}
       </div>
-      <div className="font-display text-2xl leading-tight tabular-nums sm:text-[34px]" style={{ color }}>
+      <div
+        className="font-display text-2xl leading-tight tabular-nums sm:text-[34px]"
+        style={{ color }}
+      >
         {value}
       </div>
       <div className="mt-1 h-1.5 overflow-hidden rounded-full bg-white/10">
-        <div className="h-full rounded-full transition-[width] duration-500" style={{ width: `${Math.max(3, Math.min(100, fill * 100))}%`, background: color }} />
+        <div
+          className="h-full rounded-full transition-[width] duration-500"
+          style={{
+            width: `${Math.max(3, Math.min(100, fill * 100))}%`,
+            background: color,
+          }}
+        />
       </div>
     </div>
   );
 }
 
 /** Bảng tỉ lệ thắng / chọn / cấm cạnh tên tướng */
-function RateBoard({ r, className = "" }: { r: HeroRates; className?: string }) {
+function RateBoard({
+  r,
+  className = "",
+}: {
+  r: HeroRates;
+  className?: string;
+}) {
   const winColor = r.win >= 0.5 ? "#5fd07a" : "#ef5a4c";
   return (
     <a
@@ -74,29 +104,47 @@ function RateBoard({ r, className = "" }: { r: HeroRates; className?: string }) 
             <span className="hidden sm:inline">
               Hạng {r.rank}/{r.total}
             </span>
-            <TierBadge tier={r.tier} className="h-4 w-4 text-[10px] sm:h-5 sm:w-5 sm:text-[11px]" />
+            <TierBadge
+              tier={r.tier}
+              className="h-4 w-4 text-[10px] sm:h-5 sm:w-5 sm:text-[11px]"
+            />
           </span>
         }
       />
-      <RateRow label="Tỉ lệ chọn" short="Chọn" value={pct(r.pick)} fill={r.pick / 0.6} color="#6ea0ff" />
-      <RateRow label="Tỉ lệ cấm" short="Cấm" value={r.ban == null ? "—" : pct(r.ban)} fill={(r.ban ?? 0) / 0.25} color="#f0b232" />
+      <RateRow
+        label="Tỉ lệ chọn"
+        short="Chọn"
+        value={pct(r.pick)}
+        fill={r.pick / 0.6}
+        color="#6ea0ff"
+      />
+      <RateRow
+        label="Tỉ lệ cấm"
+        short="Cấm"
+        value={r.ban == null ? "—" : pct(r.ban)}
+        fill={(r.ban ?? 0) / 0.25}
+        color="#f0b232"
+      />
     </a>
   );
 }
 
 const fold = (s: string) =>
-  s
-    .normalize("NFD")
-    .replace(/[̀-ͯ]/g, "")
-    .replace(/[đĐ]/g, "d")
-    .toLowerCase();
+  s.normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[đĐ]/g, "d").toLowerCase();
 
 const TABS: { id: PanelId; label: string; icon: React.ReactNode }[] = [
   {
     id: "weapon",
     label: "Chỉ số vũ khí",
     icon: (
-      <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2.2" aria-hidden>
+      <svg
+        viewBox="0 0 24 24"
+        className="h-5 w-5"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2.2"
+        aria-hidden
+      >
         <circle cx="12" cy="12" r="8" />
         <circle cx="12" cy="12" r="3" />
         <path d="M12 1v4M12 19v4M1 12h4M19 12h4" />
@@ -107,7 +155,14 @@ const TABS: { id: PanelId; label: string; icon: React.ReactNode }[] = [
     id: "vitality",
     label: "Chỉ số phòng thủ",
     icon: (
-      <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2.2" aria-hidden>
+      <svg
+        viewBox="0 0 24 24"
+        className="h-5 w-5"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2.2"
+        aria-hidden
+      >
         <path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3Z" />
         <path d="M9 12h6M12 9v6" />
       </svg>
@@ -117,7 +172,14 @@ const TABS: { id: PanelId; label: string; icon: React.ReactNode }[] = [
     id: "spirit",
     label: "Chỉ số phép",
     icon: (
-      <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2.2" aria-hidden>
+      <svg
+        viewBox="0 0 24 24"
+        className="h-5 w-5"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2.2"
+        aria-hidden
+      >
         <path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9L12 2.5Z" />
       </svg>
     ),
@@ -126,7 +188,14 @@ const TABS: { id: PanelId; label: string; icon: React.ReactNode }[] = [
     id: "boons",
     label: "Phần thưởng ân huệ",
     icon: (
-      <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2.2" aria-hidden>
+      <svg
+        viewBox="0 0 24 24"
+        className="h-5 w-5"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2.2"
+        aria-hidden
+      >
         <path d="M12 3 21 12 12 21 3 12Z" />
         <path d="M12 8v8M8 12h8" />
       </svg>
@@ -134,10 +203,23 @@ const TABS: { id: PanelId; label: string; icon: React.ReactNode }[] = [
   },
 ];
 
-function Section({ id, title, action, children }: { id?: string; title: string; action?: React.ReactNode; children: React.ReactNode }) {
+function Section({
+  id,
+  title,
+  action,
+  children,
+}: {
+  id?: string;
+  title: string;
+  action?: React.ReactNode;
+  children: React.ReactNode;
+}) {
   return (
     // min-w-0: ô lưới không bị nội dung rộng (bảng nâng kỹ năng) kéo giãn ra ngoài màn hình điện thoại
-    <section id={id} className="paper min-w-0 scroll-mt-20 rounded-2xl p-4 sm:p-5">
+    <section
+      id={id}
+      className="paper min-w-0 scroll-mt-20 rounded-2xl p-4 sm:p-5"
+    >
       <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
         <h2 className="font-display text-xl text-white sm:text-2xl">{title}</h2>
         {action}
@@ -147,20 +229,38 @@ function Section({ id, title, action, children }: { id?: string; title: string; 
   );
 }
 
-const INFO_TABS = ["hero-builds", "ky-nang", "trang-bi", "counter", "duo", "cap-nhat", "gioi-thieu"] as const;
+const INFO_TABS = [
+  "hero-builds",
+  "ky-nang",
+  "trang-bi",
+  "counter",
+  "duo",
+  "cap-nhat",
+  "gioi-thieu",
+] as const;
 type InfoTab = (typeof INFO_TABS)[number];
 
 /** Màn hình rộng (lg): bảng chỉ số mở khi rê chuột; hẹp hơn thì là khung trượt, chỉ bật/tắt khi bấm */
 const isWide = () => matchMedia("(min-width: 1024px)").matches;
 
 /** Màn chọn tướng giống game + toàn bộ thông tin tướng khi cuộn xuống */
-export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial: HeroPayload }) {
+export function HeroExplorer({
+  heroes,
+  initial,
+}: {
+  heroes: HeroTile[];
+  initial: HeroPayload;
+}) {
   const [payload, setPayload] = useState<HeroPayload>(initial);
   const [loadingId, setLoadingId] = useState<number | null>(null);
   const [panel, setPanel] = useState<PanelId | null>(null);
   const [query, setQuery] = useState("");
   // Bộ nhớ đệm các tướng đã tải / đang tải (chung cho rê chuột và bấm)
-  const cacheRef = useRef(new Map<number, Promise<HeroPayload>>([[initial.detail.hero.id, Promise.resolve(initial)]]));
+  const cacheRef = useRef(
+    new Map<number, Promise<HeroPayload>>([
+      [initial.detail.hero.id, Promise.resolve(initial)],
+    ]),
+  );
   const d = payload.detail;
   const hero = d.hero;
   const rates = heroes.find((h) => h.id === hero.id)?.rates ?? null;
@@ -174,7 +274,9 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
       const tiles = [...grid.children] as HTMLElement[];
       if (!tiles.length) return;
       const bottom = grid.getBoundingClientRect().bottom;
-      const tops = [...new Set(tiles.map((t) => Math.round(t.getBoundingClientRect().top)))].sort((a, b) => a - b);
+      const tops = [
+        ...new Set(tiles.map((t) => Math.round(t.getBoundingClientRect().top))),
+      ].sort((a, b) => a - b);
       const top = tops[Math.max(0, tops.length - 2)];
       setBoardH(Math.round(bottom - top));
     };
@@ -193,7 +295,10 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
         return res.json() as Promise<HeroPayload>;
       });
       p.then((data) => {
-        for (const src of [img(data.detail.hero.background, 1920, 60), img(data.detail.art, 640)])
+        for (const src of [
+          img(data.detail.hero.background, 1920, 60),
+          img(data.detail.art, 640),
+        ])
           if (src) new Image().src = src;
       }).catch(() => cacheRef.current.delete(id));
       cacheRef.current.set(id, p);
@@ -267,25 +372,51 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
     { id: "counter", label: "Counter" },
     { id: "duo", label: "Duo" },
     { id: "cap-nhat", label: "Cập nhật" },
-    ...(hasAbout ? [{ id: "gioi-thieu" as const, label: hero.lore ? "Lối chơi & tiểu sử" : "Lối chơi" }] : []),
+    ...(hasAbout
+      ? [
+          {
+            id: "gioi-thieu" as const,
+            label: hero.lore ? "Lối chơi & tiểu sử" : "Lối chơi",
+          },
+        ]
+      : []),
   ];
   const [tab, setTab] = useState<InfoTab>("hero-builds");
 
   const openTab = useCallback((id: InfoTab, scroll = true) => {
     setTab(id);
-    window.history.replaceState(null, "", `${window.location.pathname}${id === "hero-builds" ? "" : `#${id}`}`);
+    window.history.replaceState(
+      null,
+      "",
+      `${window.location.pathname}${id === "hero-builds" ? "" : `#${id}`}`,
+    );
     // Đưa thanh tab lên đầu màn hình nếu đang ở trên nó (màn chọn tướng) hoặc đã cuộn quá xa xuống
     const el = tabsRef.current;
     if (scroll && el && Math.abs(el.getBoundingClientRect().top) > 80)
       el.scrollIntoView({ behavior: "smooth", block: "start" });
   }, []);
 
+  // Thanh tab cuộn ngang trên điện thoại: mờ mép phải khi còn tab phía sau; tab đang chọn luôn trong khung nhìn
+  const tabBar = useRef<HTMLDivElement>(null);
+  const markTabEnd = useCallback(() => {
+    const el = tabBar.current;
+    if (el) el.dataset.end = String(el.scrollLeft + el.clientWidth >= el.scrollWidth - 4);
+  }, []);
+  useEffect(() => {
+    const el = tabBar.current;
+    const btn = el?.querySelector<HTMLElement>('[aria-selected="true"]');
+    if (el && btn) el.scrollTo({ left: btn.offsetLeft - (el.clientWidth - btn.offsetWidth) / 2, behavior: "smooth" });
+    markTabEnd();
+  }, [tab, markTabEnd]);
+
   // Mở đúng tab theo #hash khi vào trang (vd. link #hero-builds từ trang admin)
   useEffect(() => {
     const id = window.location.hash.slice(1) as InfoTab;
     if (!INFO_TABS.includes(id)) return;
     setTab(id);
-    requestAnimationFrame(() => tabsRef.current?.scrollIntoView({ block: "start" }));
+    requestAnimationFrame(() =>
+      tabsRef.current?.scrollIntoView({ block: "start" }),
+    );
   }, []);
 
   // Đổi sang tướng không có lối chơi / tiểu sử mà đang mở tab đó → về tab Build
@@ -293,9 +424,41 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
     if (tab === "gioi-thieu" && !hasAbout) setTab("hero-builds");
   }, [tab, hasAbout]);
 
+  const statButtons = TABS.map((t) => (
+    <button
+      key={t.id}
+      type="button"
+      aria-label={t.label}
+      aria-expanded={panel === t.id}
+      title={t.label}
+      onMouseEnter={() => isWide() && setPanel(t.id)}
+      onFocus={() => setPanel(t.id)}
+      onClick={(e) => {
+        // Chuột: rê là mở (không bật/tắt khi bấm). Cảm ứng / bàn phím: bấm để bật/tắt.
+        const type = (e.nativeEvent as PointerEvent).pointerType;
+        if (type === "mouse" && isWide()) return setPanel(t.id);
+        setPanel(panel === t.id ? null : t.id);
+      }}
+      className={`grid h-10 w-10 place-items-center rounded-l-full rounded-r-md transition sm:h-11 sm:w-12 ${
+        panel === t.id
+          ? "bg-white text-[#17130b]"
+          : "bg-black/55 text-white/80 ring-1 ring-white/10 hover:bg-black/75 hover:text-white"
+      }`}
+    >
+      {t.icon}
+    </button>
+  ));
+
   return (
     // --hero: màu tướng cho vòng tròn kỹ năng (màn chọn tướng, bảng nâng kỹ năng, trang bị phù phép)
-    <div className="space-y-8" style={hero.color ? ({ "--hero": hero.color } as React.CSSProperties) : undefined}>
+    <div
+      className="space-y-8"
+      style={
+        hero.color
+          ? ({ "--hero": hero.color } as React.CSSProperties)
+          : undefined
+      }
+    >
       {/* ===== Màn chọn tướng ===== */}
       <section className="relative left-1/2 -mt-5 w-screen -translate-x-1/2 overflow-hidden border-b border-white/5 bg-[#0b0d0d] sm:-mt-8">
         {hero.background && (
@@ -311,15 +474,20 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
 
         <div className="relative grid gap-4 px-3 pb-6 pt-5 sm:px-6 lg:min-h-[calc(100vh-64px)] lg:grid-cols-[minmax(0,46%)_minmax(0,1fr)] lg:gap-8 lg:px-8 lg:pt-8 xl:px-12">
           {/* --- Lưới tướng --- */}
-          <div className="relative order-2 lg:order-1 lg:self-start">
+          <div className="relative order-3 lg:order-1 lg:self-start">
             {/* PC: thẻ tỉ lệ nằm sát lưới tướng, đáy ngang đáy lưới */}
             {rates && (
-              <div className="absolute bottom-0 left-full z-10 ml-8 hidden lg:block" style={{ height: boardH ?? undefined }}>
+              <div
+                className="absolute bottom-0 left-full z-10 ml-8 hidden lg:block"
+                style={{ height: boardH ?? undefined }}
+              >
                 <RateBoard r={rates} className="h-full content-between" />
               </div>
             )}
             <div className="mb-3 flex flex-wrap items-end justify-between gap-2">
-              <h1 className="font-display text-3xl uppercase tracking-wide text-[#8fa59c] sm:text-4xl">Chọn tướng</h1>
+              <h1 className="font-display text-2xl uppercase tracking-wide text-[#8fa59c] sm:text-4xl">
+                Chọn tướng
+              </h1>
               <input
                 className="input !w-full !rounded-lg !bg-black/40 sm:!w-56"
                 placeholder="Tìm tướng, vai trò…"
@@ -328,9 +496,13 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
                 onChange={(e) => setQuery(e.target.value)}
               />
             </div>
-            <div ref={gridRef} className="grid grid-cols-6 gap-1.5 sm:grid-cols-9 sm:gap-2">
+            <div
+              ref={gridRef}
+              className="grid grid-cols-6 gap-1.5 sm:grid-cols-9 sm:gap-2"
+            >
               {heroes.map((h) => {
-                const match = !q || fold([h.name, h.role, ...h.tags].join(" ")).includes(q);
+                const match =
+                  !q || fold([h.name, h.role, ...h.tags].join(" ")).includes(q);
                 const active = h.id === hero.id;
                 return (
                   <button
@@ -363,7 +535,10 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
                     )}
                     {h.tier && (
                       <span className="absolute right-1 top-1">
-                        <TierBadge tier={h.tier} className="h-6 w-6 text-[14px] shadow-[0_1px_4px_rgba(0,0,0,0.8)] sm:h-7 sm:w-7 sm:text-[16px]" />
+                        <TierBadge
+                          tier={h.tier}
+                          className="h-6 w-6 text-[14px] shadow-[0_1px_4px_rgba(0,0,0,0.8)] sm:h-7 sm:w-7 sm:text-[16px]"
+                        />
                       </span>
                     )}
                     <span className="absolute inset-x-0 bottom-0 flex justify-center bg-gradient-to-t from-black/70 to-transparent pb-1 pt-2">
@@ -375,113 +550,131 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
             </div>
           </div>
 
+          {/* Điện thoại: bảng tỉ lệ thành một hàng riêng dưới ảnh tướng (không đè lên ảnh) */}
+          {rates && (
+            <div className="order-2 sm:hidden">
+              <RateBoard r={rates} />
+            </div>
+          )}
+
           {/* --- Ảnh lớn + tên + kỹ năng + bảng chỉ số --- */}
-          <div className="relative order-1 min-h-[500px] sm:min-h-[560px] lg:order-2 lg:min-h-0">
+          <div className="relative order-1 h-[calc(100svh-182px)] min-h-[440px] sm:h-auto sm:min-h-[560px] lg:order-2 lg:min-h-0">
             {d.art && (
               <img
                 key={d.art}
                 src={img(d.art, 640)}
                 alt={hero.name}
-                className="pointer-events-none absolute bottom-0 left-0 h-[82%] w-auto max-w-[75%] object-contain object-bottom drop-shadow-[0_20px_40px_rgba(0,0,0,0.6)] [mask-image:linear-gradient(to_bottom,black_72%,transparent_98%)] lg:left-[6%] lg:h-[90%]"
+                className="pointer-events-none absolute bottom-0 -left-[25%] h-[88%] w-[150%] object-contain object-bottom sm:left-0 sm:w-auto sm:h-[82%] sm:max-w-[75%] sm:object-contain sm:object-bottom drop-shadow-[0_20px_40px_rgba(0,0,0,0.6)] [mask-image:linear-gradient(to_bottom,black_72%,transparent_98%)] lg:left-[6%] lg:h-[90%]"
               />
             )}
 
             {/* Tên + thẻ + kỹ năng (góc phải dưới như game) */}
-            <div className="absolute inset-x-0 bottom-0 flex flex-col items-end gap-3 pb-2 pl-3 pr-12 sm:flex-row sm:justify-end sm:gap-6 sm:pr-16 lg:flex-col lg:pb-6 lg:pl-[250px]">
+            <div className="absolute inset-x-0 bottom-0 flex flex-col items-end gap-3 pb-1 pl-3 pr-0 sm:flex-row sm:justify-end sm:gap-6 sm:pr-16 lg:flex-col lg:pb-6 lg:pl-[250px]">
               {/* Điện thoại / tablet: thẻ tỉ lệ cạnh tên; PC: cố định góc dưới trái (khối bên dưới) */}
               {rates && (
-                <div className="w-full sm:w-auto lg:hidden">
+                <div className="hidden sm:block sm:w-auto lg:hidden">
                   <RateBoard r={rates} />
                 </div>
               )}
-              <div className="flex min-w-0 flex-col items-end gap-3">
-              {hero.nameImage ? (
-                <img src={hero.nameImage} alt={hero.name} className="h-16 w-auto max-w-[70%] object-contain drop-shadow-[0_6px_16px_rgba(0,0,0,0.7)] sm:h-24 lg:h-28" />
-              ) : (
-                <h2 className="font-display text-5xl text-white drop-shadow-lg">{hero.name}</h2>
-              )}
-              <p className="max-w-md text-right text-sm font-semibold text-[#cfeee2] drop-shadow sm:text-base">{hero.role}</p>
-              <div className="flex flex-wrap justify-end gap-2">
-                {hero.tags.map((t, i) => (
-                  <span
-                    key={t}
-                    className={`hero-tag px-3 py-1 font-display text-sm uppercase text-white shadow-lg sm:text-lg ${
-                      i % 2 ? "rotate-2" : "-rotate-1"
-                    }`}
-                  >
-                    {t}
-                  </span>
-                ))}
-              </div>
-              <div className="flex gap-2 sm:gap-3">
-                {d.abilities.map((a, i) => (
-                  <span key={a.id} className="relative">
-                    <Hover content={<AbilityTooltipCard ability={a} />}>
-                      <span
-                        tabIndex={0}
-                        role="button"
-                        aria-label={`Kỹ năng ${i + 1}: ${a.name}`}
-                        className="ability-orb group grid h-14 w-14 cursor-help place-items-center rounded-full shadow-[0_6px_18px_-4px_rgba(0,0,0,0.8)] ring-2 ring-[#0b0d0d]/60 transition hover:scale-110 sm:h-[72px] sm:w-[72px]"
-                      >
-                        {a.image && <img src={img(a.image, 96)} alt="" className="h-9 w-9 object-contain sm:h-11 sm:w-11" />}
-                      </span>
-                    </Hover>
-                    {/* Kỹ năng dạng thứ hai (Silver dạng sói): icon nhỏ góc dưới phải như trong game */}
-                    {a.sub && (
-                      <Hover className="absolute -bottom-1 -right-1 inline-flex" content={<AbilityTooltipCard ability={a.sub} altOf={a.name} />}>
+              <div className="relative flex min-w-0 flex-col items-end gap-2 sm:gap-3">
+                {/* Điện thoại: 4 nút bảng chỉ số ngay trên tên, sát phải (không che ảnh) */}
+                <div className="absolute bottom-full right-0 mb-3 flex flex-col gap-2 sm:hidden">
+                  {statButtons}
+                </div>
+                {hero.nameImage ? (
+                  <img
+                    src={hero.nameImage}
+                    alt={hero.name}
+                    className="h-14 w-auto max-w-[80%] object-contain drop-shadow-[0_6px_16px_rgba(0,0,0,0.7)] sm:h-24 lg:h-28"
+                  />
+                ) : (
+                  <h2 className="font-display text-5xl text-white drop-shadow-lg">
+                    {hero.name}
+                  </h2>
+                )}
+                <p className="max-w-[230px] text-right text-xs font-semibold text-[#cfeee2] drop-shadow sm:max-w-md sm:text-base">
+                  {hero.role}
+                </p>
+                <div className="flex flex-wrap justify-end gap-1.5 sm:gap-2">
+                  {hero.tags.map((t, i) => (
+                    <span
+                      key={t}
+                      className={`hero-tag px-2 py-0.5 font-display text-xs uppercase text-white shadow-lg sm:px-3 sm:py-1 sm:text-lg ${
+                        i % 2 ? "rotate-2" : "-rotate-1"
+                      }`}
+                    >
+                      {t}
+                    </span>
+                  ))}
+                </div>
+                <div className="flex gap-2 sm:gap-3">
+                  {d.abilities.map((a, i) => (
+                    <span key={a.id} className="relative">
+                      <Hover content={<AbilityTooltipCard ability={a} />}>
                         <span
                           tabIndex={0}
                           role="button"
-                          aria-label={`Dạng biến hình của kỹ năng ${i + 1}: ${a.sub.name}`}
-                          className="ability-orb grid h-6 w-6 cursor-help place-items-center rounded-full ring-2 ring-[#0b0d0d] transition hover:scale-125 sm:h-8 sm:w-8"
+                          aria-label={`Kỹ năng ${i + 1}: ${a.name}`}
+                          className="ability-orb group grid h-12 w-12 cursor-help place-items-center rounded-full shadow-[0_6px_18px_-4px_rgba(0,0,0,0.8)] ring-2 ring-[#0b0d0d]/60 transition hover:scale-110 sm:h-[72px] sm:w-[72px]"
                         >
-                          {a.sub.image && <img src={img(a.sub.image, 64)} alt="" className="h-4 w-4 object-contain sm:h-5 sm:w-5" />}
+                          {a.image && (
+                            <img
+                              src={img(a.image, 96)}
+                              alt=""
+                              className="h-8 w-8 object-contain sm:h-11 sm:w-11"
+                            />
+                          )}
                         </span>
                       </Hover>
-                    )}
-                  </span>
-                ))}
-              </div>
-              <a
-                href="#hero-builds"
-                onClick={(e) => {
-                  e.preventDefault();
-                  openTab("hero-builds");
-                }}
-                className="mt-1 inline-flex items-center gap-1 rounded-full bg-black/50 px-4 py-1.5 text-sm font-semibold text-white ring-1 ring-white/15 hover:bg-black/70"
-              >
-                Xem build & thông tin <span aria-hidden>↓</span>
-              </a>
+                      {/* Kỹ năng dạng thứ hai (Silver dạng sói): icon nhỏ góc dưới phải như trong game */}
+                      {a.sub && (
+                        <Hover
+                          className="absolute -bottom-1 -right-1 inline-flex"
+                          content={
+                            <AbilityTooltipCard
+                              ability={a.sub}
+                              altOf={a.name}
+                            />
+                          }
+                        >
+                          <span
+                            tabIndex={0}
+                            role="button"
+                            aria-label={`Dạng biến hình của kỹ năng ${i + 1}: ${a.sub.name}`}
+                            className="ability-orb grid h-6 w-6 cursor-help place-items-center rounded-full ring-2 ring-[#0b0d0d] transition hover:scale-125 sm:h-8 sm:w-8"
+                          >
+                            {a.sub.image && (
+                              <img
+                                src={img(a.sub.image, 64)}
+                                alt=""
+                                className="h-4 w-4 object-contain sm:h-5 sm:w-5"
+                              />
+                            )}
+                          </span>
+                        </Hover>
+                      )}
+                    </span>
+                  ))}
+                </div>
+                <a
+                  href="#hero-builds"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    openTab("hero-builds");
+                  }}
+                  className="mt-0.5 inline-flex items-center gap-1 rounded-full bg-black/50 px-3 py-1 text-xs font-semibold sm:mt-1 sm:px-4 sm:py-1.5 sm:text-sm text-white ring-1 ring-white/15 hover:bg-black/70"
+                >
+                  Xem build & thông tin <span aria-hidden>↓</span>
+                </a>
               </div>
             </div>
 
             {/* Thanh nút bảng chỉ số (cạnh phải như game) */}
             <div
-              className="absolute right-0 top-1/2 z-20 flex -translate-y-1/2 flex-col gap-2"
+              className="absolute right-0 top-1/2 z-20 hidden -translate-y-1/2 flex-col gap-2 sm:flex"
               onMouseLeave={() => isWide() && setPanel(null)}
             >
-              {TABS.map((t) => (
-                <button
-                  key={t.id}
-                  type="button"
-                  aria-label={t.label}
-                  aria-expanded={panel === t.id}
-                  title={t.label}
-                  onMouseEnter={() => isWide() && setPanel(t.id)}
-                  onFocus={() => setPanel(t.id)}
-                  onClick={(e) => {
-                    // Chuột: rê là mở (không bật/tắt khi bấm). Cảm ứng / bàn phím: bấm để bật/tắt.
-                    const type = (e.nativeEvent as PointerEvent).pointerType;
-                    if (type === "mouse" && isWide()) return setPanel(t.id);
-                    setPanel(panel === t.id ? null : t.id);
-                  }}
-                  className={`grid h-10 w-10 place-items-center rounded-l-full rounded-r-md transition sm:h-11 sm:w-12 ${
-                    panel === t.id ? "bg-white text-[#17130b]" : "bg-black/55 text-white/80 ring-1 ring-white/10 hover:bg-black/75 hover:text-white"
-                  }`}
-                >
-                  {t.icon}
-                </button>
-              ))}
+              {statButtons}
               {panel && (
                 <div className="absolute right-full top-1/2 mr-2 hidden w-[min(540px,calc(100vw-80px))] -translate-y-1/2 lg:block">
                   <StatPanel id={panel} d={d} />
@@ -495,22 +688,31 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
         {/* Portal ra body: section có transform nên `fixed` bên trong bị neo theo section chứ không theo màn hình */}
         {panel &&
           createPortal(
-          <div className="fixed inset-0 z-50 flex items-end justify-center lg:hidden" role="dialog" aria-modal="true">
-            <button type="button" aria-label="Đóng" className="absolute inset-0 bg-black/60 backdrop-blur-[2px]" onClick={() => setPanel(null)} />
-            <div className="relative max-h-[88vh] w-full overflow-y-auto overscroll-contain px-2 pb-3 pt-12">
+            <div
+              className="fixed inset-0 z-50 flex items-end justify-center lg:hidden"
+              role="dialog"
+              aria-modal="true"
+            >
               <button
                 type="button"
-                autoFocus
+                aria-label="Đóng"
+                className="absolute inset-0 bg-black/60 backdrop-blur-[2px]"
                 onClick={() => setPanel(null)}
-                className="absolute right-3 top-1.5 z-10 rounded-full bg-black/75 px-4 py-1.5 text-sm font-bold text-white ring-1 ring-white/25"
-              >
-                Đóng ✕
-              </button>
-              <div className="mx-auto max-w-[600px]">
-                <StatPanel id={panel} d={d} />
+              />
+              <div className="relative max-h-[88vh] w-full overflow-y-auto overscroll-contain px-2 pb-3 pt-12">
+                <button
+                  type="button"
+                  autoFocus
+                  onClick={() => setPanel(null)}
+                  className="absolute right-3 top-1.5 z-10 rounded-full bg-black/75 px-4 py-1.5 text-sm font-bold text-white ring-1 ring-white/25"
+                >
+                  Đóng ✕
+                </button>
+                <div className="mx-auto max-w-[600px]">
+                  <StatPanel id={panel} d={d} />
+                </div>
               </div>
-            </div>
-          </div>,
+            </div>,
             document.body,
           )}
       </section>
@@ -520,7 +722,9 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
         <div
           role="tablist"
           aria-label={`Thông tin ${hero.name}`}
-          className="sticky top-14 z-20 -mx-3 mb-4 flex gap-1 overflow-x-auto border-b border-white/10 bg-ink/85 px-3 backdrop-blur-xl [scrollbar-width:none] sm:top-16 sm:-mx-4 sm:px-4"
+          ref={tabBar}
+          onScroll={markTabEnd}
+          className="sticky top-14 z-20 -mx-3 mb-4 flex gap-0 overflow-x-auto border-b border-white/10 bg-ink/85 px-1 sm:gap-1 backdrop-blur-xl [scrollbar-width:none] [mask-image:linear-gradient(to_right,black_85%,transparent)] data-[end=true]:[mask-image:none] sm:top-16 sm:[mask-image:none] sm:-mx-4 sm:px-4"
         >
           {tabs.map((t) => (
             <button
@@ -531,8 +735,10 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
               aria-selected={tab === t.id}
               aria-controls={`panel-${t.id}`}
               onClick={() => openTab(t.id)}
-              className={`shrink-0 whitespace-nowrap border-b-2 px-3 py-3 text-sm font-bold transition sm:px-4 sm:text-base ${
-                tab === t.id ? "border-gold text-white" : "border-transparent text-white/55 hover:text-white"
+              className={`shrink-0 whitespace-nowrap border-b-2 px-2.5 py-3 text-[13px] font-bold transition sm:px-4 sm:text-base ${
+                tab === t.id
+                  ? "border-gold text-white"
+                  : "border-transparent text-white/55 hover:text-white"
               }`}
             >
               {t.label}
@@ -541,86 +747,137 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
         </div>
 
         {/* Giữ mọi tab trong trang (chỉ ẩn) để không mất lựa chọn build khi đổi tab */}
-        <div id="panel-hero-builds" role="tabpanel" aria-labelledby="tab-hero-builds" hidden={tab !== "hero-builds"}>
-        <Section title={`Build ${hero.name}`}>
-          <div>
-            <HeroBuilds
-              key={hero.id}
-              heroId={hero.id}
-              heroName={hero.name}
-              heroColor={hero.color}
-              abilities={d.abilities}
-              unlockAt={d.boons.unlockAt}
-              published={builds}
-              items={heroItems}
-              usage={payload.usage}
-            />
-          </div>
-        </Section>
+        <div
+          id="panel-hero-builds"
+          role="tabpanel"
+          aria-labelledby="tab-hero-builds"
+          hidden={tab !== "hero-builds"}
+        >
+          <Section title={`Build ${hero.name}`}>
+            <div>
+              <HeroBuilds
+                key={hero.id}
+                heroId={hero.id}
+                heroName={hero.name}
+                heroColor={hero.color}
+                abilities={d.abilities}
+                unlockAt={d.boons.unlockAt}
+                published={builds}
+                items={heroItems}
+                usage={payload.usage}
+              />
+            </div>
+          </Section>
         </div>
 
-        <div id="panel-ky-nang" role="tabpanel" aria-labelledby="tab-ky-nang" hidden={tab !== "ky-nang"}>
-        <Section title="Kỹ năng">
-          <div className="grid gap-4 xl:grid-cols-2">
-            {d.abilities.flatMap((a) => [
-              <div key={a.id} className="[&>*]:!w-full [&>*]:!max-w-none">
-                <AbilityTooltipCard ability={a} />
-              </div>,
-              ...(a.sub
-                ? [
-                    <div key={a.sub.id} className="[&>*]:!w-full [&>*]:!max-w-none">
-                      <AbilityTooltipCard ability={a.sub} altOf={a.name} />
-                    </div>,
-                  ]
-                : []),
-            ])}
-          </div>
-        </Section>
+        <div
+          id="panel-ky-nang"
+          role="tabpanel"
+          aria-labelledby="tab-ky-nang"
+          hidden={tab !== "ky-nang"}
+        >
+          <Section title="Kỹ năng">
+            <div className="grid gap-4 xl:grid-cols-2">
+              {d.abilities.flatMap((a) => [
+                <div key={a.id} className="[&>*]:!w-full [&>*]:!max-w-none">
+                  <AbilityTooltipCard ability={a} />
+                </div>,
+                ...(a.sub
+                  ? [
+                      <div
+                        key={a.sub.id}
+                        className="[&>*]:!w-full [&>*]:!max-w-none"
+                      >
+                        <AbilityTooltipCard ability={a.sub} altOf={a.name} />
+                      </div>,
+                    ]
+                  : []),
+              ])}
+            </div>
+          </Section>
         </div>
 
-        <div id="panel-trang-bi" role="tabpanel" aria-labelledby="tab-trang-bi" hidden={tab !== "trang-bi"}>
-        <Section title={`Trang bị với ${hero.name}`}>
-          <div>
-            {heroItems ? (
-              <HeroItems items={heroItems} heroName={hero.name} />
-            ) : (
-              <div className="grid grid-cols-[repeat(auto-fill,minmax(96px,1fr))] gap-2.5" aria-busy="true" aria-label="Đang tải trang bị">
-                {Array.from({ length: 12 }, (_, i) => (
-                  <div key={i} className="h-32 animate-pulse rounded-lg bg-white/5" />
-                ))}
-              </div>
-            )}
-          </div>
-        </Section>
+        <div
+          id="panel-trang-bi"
+          role="tabpanel"
+          aria-labelledby="tab-trang-bi"
+          hidden={tab !== "trang-bi"}
+        >
+          <Section title={`Trang bị với ${hero.name}`}>
+            <div>
+              {heroItems ? (
+                <HeroItems items={heroItems} heroName={hero.name} />
+              ) : (
+                <div
+                  className="grid grid-cols-[repeat(auto-fill,minmax(96px,1fr))] gap-2.5"
+                  aria-busy="true"
+                  aria-label="Đang tải trang bị"
+                >
+                  {Array.from({ length: 12 }, (_, i) => (
+                    <div
+                      key={i}
+                      className="h-32 animate-pulse rounded-lg bg-white/5"
+                    />
+                  ))}
+                </div>
+              )}
+            </div>
+          </Section>
         </div>
 
         {/* Counter / Duo: chỉ dựng (và tải số liệu) khi mở tab */}
         {(tab === "counter" || tab === "duo") && (
-          <div id={`panel-${tab}`} role="tabpanel" aria-labelledby={`tab-${tab}`}>
-            <HeroMatchups mode={tab} heroId={hero.id} heroName={hero.name} heroes={heroes} onSelect={select} />
+          <div
+            id={`panel-${tab}`}
+            role="tabpanel"
+            aria-labelledby={`tab-${tab}`}
+          >
+            <HeroMatchups
+              mode={tab}
+              heroId={hero.id}
+              heroName={hero.name}
+              heroes={heroes}
+              onSelect={select}
+            />
           </div>
         )}
 
         {/* Cập nhật: thay đổi của tướng qua từng phiên bản, chỉ tải khi mở tab */}
         {tab === "cap-nhat" && (
-          <div id="panel-cap-nhat" role="tabpanel" aria-labelledby="tab-cap-nhat">
+          <div
+            id="panel-cap-nhat"
+            role="tabpanel"
+            aria-labelledby="tab-cap-nhat"
+          >
             <HeroPatches heroId={hero.id} heroName={hero.name} />
           </div>
         )}
 
         {hasAbout && (
-          <div id="panel-gioi-thieu" role="tabpanel" aria-labelledby="tab-gioi-thieu" hidden={tab !== "gioi-thieu"} className="grid gap-6 lg:grid-cols-2">
+          <div
+            id="panel-gioi-thieu"
+            role="tabpanel"
+            aria-labelledby="tab-gioi-thieu"
+            hidden={tab !== "gioi-thieu"}
+            className="grid gap-6 lg:grid-cols-2"
+          >
             {hero.playstyle && (
               <Section title="Lối chơi">
-                <p className="whitespace-pre-line leading-relaxed text-text/90">{hero.playstyle}</p>
+                <p className="whitespace-pre-line leading-relaxed text-text/90">
+                  {hero.playstyle}
+                </p>
               </Section>
             )}
             {hero.lore && (
               <Section title="Tiểu sử">
                 <details className="group">
                   <summary className="cursor-pointer list-none">
-                    <p className="line-clamp-4 whitespace-pre-line leading-relaxed text-text/80 group-open:line-clamp-none">{hero.lore}</p>
-                    <span className="mt-2 inline-block text-sm font-semibold text-gold group-open:hidden">Đọc tiếp ▾</span>
+                    <p className="line-clamp-4 whitespace-pre-line leading-relaxed text-text/80 group-open:line-clamp-none">
+                      {hero.lore}
+                    </p>
+                    <span className="mt-2 inline-block text-sm font-semibold text-gold group-open:hidden">
+                      Đọc tiếp ▾
+                    </span>
                   </summary>
                 </details>
               </Section>

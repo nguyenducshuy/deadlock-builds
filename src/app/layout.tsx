@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
 import Link from "next/link";
+import { GlobalSearch } from "@/components/GlobalSearch";
 import { NavLinks } from "@/components/NavLinks";
 import { og } from "@/lib/seo";
 import "./globals.css";
@@ -44,7 +45,10 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
                 Deadlock <span className="text-gold">Builds</span>
               </span>
             </Link>
-            <NavLinks />
+            <div className="flex min-w-0 items-center gap-1.5 sm:gap-2">
+              <NavLinks />
+              <GlobalSearch />
+            </div>
           </div>
         </header>
         <main id="main" className="mx-auto max-w-7xl px-3 py-5 sm:px-4 sm:py-8">

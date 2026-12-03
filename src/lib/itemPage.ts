@@ -1,0 +1,51 @@
+import { unstable_cache } from "next/cache";
+import { getAnalytics, getHeroes, getShopItems } from "./deadlock";
+import { heroPath, itemPath, itemSlug } from "./slug";
+
+export { itemPath };
+
+export async function findItem(slug: string) {
+  return (await getShopItems()).find((i) => itemSlug(i.name) === slug) ?? null;
+}
+
+/** Số trận có mua / thắng của mỗi trang bị theo từng tướng: { itemId: [[heroId, trận, thắng], …] } */
+type Raw = Record<string, unknown>;
+const loadByHero = unstable_cache(
+  async (): Promise<Record<number, [number, number, number][]>> => {
+    // Kết quả gốc ~1,7MB (quá giới hạn cache 2MB khi cộng thêm) → chỉ cache bản đã rút gọn
+    const raw = await getAnalytics("/item-stats?bucket=hero");
+    const out: Record<number, [number, number, number][]> = {};
+    if (!Array.isArray(raw)) return out;
+    for (const r of raw as Raw[]) {
+      const id = Number(r.item_id);
+      const hero = Number(r.bucket);
+      const m = Number(r.matches) || 0;
+      if (!id || !hero || !m) continue;
+      (out[id] ??= []).push([hero, m, Number(r.wins) || 0]);
+    }
+    return out;
+  },
+  ["item-by-hero-v1"],
+  { revalidate: 6 * 3600 },
+);
+
+export type ItemHeroRow = { id: number; name: string; image: string | null; href: string; pick: number; win: number; matches: number };
+
+/** Tướng mua trang bị này nhiều nhất (tỉ lệ trận có mua trong các trận của tướng đó) */
+export async function getItemHeroes(itemId: number): Promise<ItemHeroRow[]> {
+  const [byHero, heroStats, heroes] = await Promise.all([loadByHero().catch(() => ({}) as Record<number, never>), getAnalytics("/hero-stats"), getHeroes()]);
+  const rows = (byHero as Record<number, [number, number, number][]>)[itemId] ?? [];
+  const total = new Map<number, number>();
+  if (Array.isArray(heroStats)) for (const h of heroStats as Raw[]) total.set(Number(h.hero_id), Number(h.matches) || 0);
+  const info = new Map(heroes.map((h) => [h.id, h]));
+  return rows
+    .map(([id, m, w]) => {
+      const h = info.get(id);
+      const t = total.get(id);
+      // Mẫu quá nhỏ thì bỏ (tỉ lệ thắng nhiễu)
+      if (!h || !t || m < 200) return null;
+      return { id, name: h.name, image: h.icon ?? h.card ?? null, href: heroPath(h.name), pick: Math.min(1, m / t), win: w / m, matches: m };
+    })
+    .filter((x): x is ItemHeroRow => x !== null)
+    .sort((a, b) => b.pick - a.pick);
+}

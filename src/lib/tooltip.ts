@@ -389,7 +389,8 @@ export function buildItemTooltip(r: Raw): ItemTooltip {
   const blocks: TooltipBlock[] = [];
   for (const section of arr(r.tooltip_sections)) {
     const s = obj(section);
-    const kind = str(s.section_type);
+    // API bỏ trống section_type ở phần nội tại của một số trang bị (Mystic Shot, Toxic Bullets…): game hiện là "Nội tại"
+    const kind = str(s.section_type) || "passive";
     if (kind !== "innate" && kind !== "active" && kind !== "passive") continue;
     const block: TooltipBlock = { kind, cooldown: null, html: "", important: [], basic: [] };
     for (const attr of arr(s.section_attributes)) {

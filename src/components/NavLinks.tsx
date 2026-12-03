@@ -13,7 +13,7 @@ const LINKS = [
 export function NavLinks() {
   const pathname = usePathname();
   return (
-    <nav className="flex items-center gap-1 rounded-xl bg-white/[0.03] p-1 ring-1 ring-inset ring-white/5">
+    <nav className="flex items-center gap-0.5 rounded-xl sm:gap-1 bg-white/[0.03] p-1 ring-1 ring-inset ring-white/5">
       {LINKS.map((l) => {
         const active = l.match(pathname);
         return (
@@ -21,7 +21,7 @@ export function NavLinks() {
             key={l.href}
             href={l.href}
             aria-current={active ? "page" : undefined}
-            className={`rounded-lg px-3 py-1.5 text-sm font-semibold transition sm:px-3.5 ${
+            className={`whitespace-nowrap rounded-lg px-2 py-1.5 text-[13px] font-semibold transition sm:px-3.5 sm:text-sm ${
               active ? "bg-gold text-[#17130b] shadow" : "text-muted hover:bg-white/5 hover:text-text"
             }`}
           >

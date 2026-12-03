@@ -6,26 +6,27 @@ import type { HeroPatch } from "@/lib/patches";
 import { EntityGroups } from "./patches/PatchView";
 import { KIND, ago, viDate } from "./patches/style";
 
-/** Bộ nhớ đệm theo tướng: đổi tab qua lại không tải lại */
-const cache = new Map<number, Promise<HeroPatch[]>>();
-function loadPatches(heroId: number) {
-  let p = cache.get(heroId);
+/** Bộ nhớ đệm theo đường dẫn: đổi tab qua lại không tải lại */
+const cache = new Map<string, Promise<HeroPatch[]>>();
+function loadPatches(url: string) {
+  let p = cache.get(url);
   if (!p) {
-    p = fetch(`/api/heroes/${heroId}/patches`).then((r) => {
+    p = fetch(url).then((r) => {
       if (!r.ok) throw new Error(String(r.status));
       return r.json() as Promise<HeroPatch[]>;
     });
-    p.catch(() => cache.delete(heroId));
-    cache.set(heroId, p);
+    p.catch(() => cache.delete(url));
+    cache.set(url, p);
   }
   return p;
 }
 
 const STEP = 5;
 
-/** Tab "Cập nhật" của trang tướng: thay đổi của tướng qua từng phiên bản, mới nhất trước */
-export function HeroPatches({ heroId, heroName }: { heroId: number; heroName: string }) {
-  const [data, setData] = useState<{ id: number; list: HeroPatch[] } | null>(null);
+/** Tab "Cập nhật" của trang tướng (và trang trang bị): thay đổi qua từng phiên bản, mới nhất trước */
+export function HeroPatches({ heroId, heroName, url: src }: { heroId: number; heroName: string; url?: string }) {
+  const url = src ?? `/api/heroes/${heroId}/patches`;
+  const [data, setData] = useState<{ id: string; list: HeroPatch[] } | null>(null);
   const [error, setError] = useState(false);
   const [show, setShow] = useState(STEP);
   const [en, setEn] = useState(false);
@@ -34,16 +35,16 @@ export function HeroPatches({ heroId, heroName }: { heroId: number; heroName: st
     let alive = true;
     setError(false);
     setShow(STEP);
-    loadPatches(heroId)
-      .then((list) => alive && setData({ id: heroId, list }))
+    loadPatches(url)
+      .then((list) => alive && setData({ id: url, list }))
       .catch(() => alive && setError(true));
     return () => {
       alive = false;
     };
-  }, [heroId]);
+  }, [url]);
 
   if (error) return <p className="paper rounded-2xl p-5 text-sm text-text/70">Chưa tải được lịch sử cập nhật. Hãy thử lại sau.</p>;
-  if (!data || data.id !== heroId)
+  if (!data || data.id !== url)
     return (
       <div className="space-y-3" aria-busy>
         {[0, 1, 2].map((i) => (

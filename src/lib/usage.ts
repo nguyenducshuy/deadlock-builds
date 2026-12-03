@@ -33,3 +33,26 @@ export function withUsage(items: Item[], usage: UsageMap, scope: string): Item[]
     };
   });
 }
+
+/**
+ * Bản gọn cho lưới shop: chỉ giữ những gì ô trang bị và bộ lọc cần
+ * (tooltip đầy đủ tải sau qua /api/items để trang nhẹ hơn).
+ */
+export function liteItem(i: Item): Item {
+  const t = i.tooltip;
+  return {
+    ...i,
+    description: "",
+    tooltip: t && {
+      ...t,
+      blocks: [],
+      extras: [],
+      enhanced: [],
+      corrupted: [],
+      disables: [],
+      filters: [],
+      components: t.components.map((c) => ({ name: c.name, image: null })),
+      upgradesTo: t.upgradesTo.map((c) => ({ name: c.name, image: null })),
+    },
+  };
+}

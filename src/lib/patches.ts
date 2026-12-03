@@ -83,6 +83,8 @@ export type PatchSummary = {
   cover: string | null;
   /** Tướng có thay đổi (lọc theo tướng) */
   heroKeys: string[];
+  /** Trang bị có thay đổi */
+  itemKeys: string[];
 };
 
 export type Patch = PatchSummary & {
@@ -417,6 +419,7 @@ async function parse(r: Raw, look: Lookup): Promise<Parsed> {
       snippet: snip,
       cover: null,
       heroKeys: [],
+      itemKeys: [],
       entities: [],
       generalTopics: [],
       article: [],
@@ -522,6 +525,7 @@ async function parse(r: Raw, look: Lookup): Promise<Parsed> {
     snippet: firstText?.text.slice(0, 220) ?? "",
     cover: cover ? (img(cover, 640) ?? cover) : null,
     heroKeys: list.filter((e) => e.type === "hero").map((e) => e.key),
+    itemKeys: list.filter((e) => e.type === "item").map((e) => e.key),
     entities: list,
     generalTopics,
     article: isNews ? blocks : prose.filter((b) => b.t !== "h"),
@@ -575,6 +579,7 @@ export async function getPatchList(): Promise<PatchSummary[]> {
     snippet: p.snippet,
     cover: p.cover,
     heroKeys: p.heroKeys,
+    itemKeys: p.itemKeys,
   }));
 }
 
@@ -661,9 +666,12 @@ export async function getPatch(slug: string, opts: { aiWaitMs?: number } = {}): 
 export type HeroPatch = Pick<PatchSummary, "slug" | "title" | "date" | "kind"> & { entity: Entity };
 
 /** Các thay đổi của một tướng qua từng bản cập nhật (mới nhất trước) */
-export async function getHeroPatches(heroId: number, limit = 40): Promise<HeroPatch[]> {
-  const key = `h${heroId}`;
-  const list = (await getPatchList()).filter((p) => p.hasPage && p.heroKeys.includes(key)).slice(0, limit);
+export const getHeroPatches = (heroId: number, limit = 40) => getEntityPatches(`h${heroId}`, limit);
+/** Các thay đổi của một trang bị qua từng bản cập nhật (mới nhất trước) */
+export const getItemPatches = (itemId: number, limit = 40) => getEntityPatches(`i${itemId}`, limit);
+
+async function getEntityPatches(key: string, limit: number): Promise<HeroPatch[]> {
+  const list = (await getPatchList()).filter((p) => p.hasPage && (p.heroKeys.includes(key) || p.itemKeys.includes(key))).slice(0, limit);
   const out = await Promise.all(
     list.map(async (s) => {
       // Nhiều bản cùng lúc: chỉ chờ dịch AI ngắn (bản đã dịch lấy từ cache), phần chưa dịch chạy tiếp ở nền

@@ -26,12 +26,15 @@ export function Hover({
   children,
   className = "inline-flex",
   tapToOpen = true,
+  footer,
 }: {
   content: ReactNode;
   children: ReactNode;
   className?: string;
   /** false: trên điện thoại chạm không mở tooltip (vd: ô chọn trang bị trong trình soạn) */
   tapToOpen?: boolean;
+  /** Chỉ hiện ở khung trượt trên điện thoại (vd: nút "Xem chi tiết") */
+  footer?: ReactNode;
 }) {
   const anchor = useRef<HTMLSpanElement>(null);
   const tip = useRef<HTMLDivElement>(null);
@@ -162,6 +165,7 @@ export function Hover({
                 </button>
                 {/* Thẻ tooltip giãn hết chiều ngang điện thoại */}
                 <div className="mx-auto w-full max-w-[600px] [&>*]:!w-full [&>*]:!max-w-none">{content}</div>
+                {footer && <div className="mx-auto mt-2 w-full max-w-[600px]">{footer}</div>}
               </div>
             </div>
           ) : (

@@ -8,3 +8,7 @@ export const heroSlug = (name: string) =>
     .replace(/^-|-$/g, "");
 
 export const heroPath = (name: string) => `/heroes/${heroSlug(name)}`;
+
+/** Trang bị dùng cùng kiểu đường dẫn chữ: "Mystic Shot" → "mystic-shot" */
+export const itemSlug = heroSlug;
+export const itemPath = (name: string) => `/items/${itemSlug(name)}`;

@@ -1,0 +1,35 @@
+import { getHeroAbilities, getHeroes, getShopItems } from "@/lib/deadlock";
+import { getPatchList } from "@/lib/patches";
+import { heroPath, itemPath } from "@/lib/slug";
+
+// Chỉ mục cho ô tìm kiếm chung trên thanh menu — tải khi mở ô tìm kiếm lần đầu
+export const revalidate = 3600;
+
+export type SearchEntry = {
+  kind: "hero" | "item" | "ability" | "patch";
+  name: string;
+  /** Tên ở ngôn ngữ còn lại / tên tướng của kỹ năng / ngày của bản cập nhật */
+  sub: string;
+  image: string | null;
+  href: string;
+};
+
+export async function GET() {
+  const [heroes, items, patches] = await Promise.all([getHeroes(), getShopItems(), getPatchList().catch(() => [])]);
+  const abilities = await Promise.all(heroes.map((h) => getHeroAbilities(h).then((list) => list.map((a) => ({ a, h }))).catch(() => [])));
+  const out: SearchEntry[] = [
+    ...heroes.map((h) => ({ kind: "hero" as const, name: h.name, sub: h.role, image: h.icon ?? h.card, href: heroPath(h.name) })),
+    ...items.map((i) => ({ kind: "item" as const, name: i.name, sub: i.nameAlt, image: i.image, href: itemPath(i.name) })),
+    ...abilities.flat().map(({ a, h }) => ({
+      kind: "ability" as const,
+      name: a.name,
+      sub: `${h.name}${a.nameAlt ? ` · ${a.nameAlt}` : ""}`,
+      image: a.image,
+      href: heroPath(h.name),
+    })),
+    ...patches
+      .filter((p) => p.hasPage)
+      .map((p) => ({ kind: "patch" as const, name: p.title, sub: p.date, image: null, href: `/patches/${p.slug}` })),
+  ];
+  return Response.json(out);
+}

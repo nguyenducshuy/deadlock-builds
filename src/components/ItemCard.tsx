@@ -1,3 +1,7 @@
+"use client";
+
+import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { img } from "@/lib/img";
 import type { Item, Slot } from "@/lib/types";
 import { Hover } from "./Hover";
@@ -50,8 +54,11 @@ export function ItemCard({
   showUsage = false,
   related = false,
   onHoverChange,
+  href,
 }: {
   item: Item;
+  /** Trang riêng của trang bị: máy tính bấm vào ô để mở; điện thoại có nút trong khung tooltip */
+  href?: string;
   dim?: boolean;
   size?: "sm" | "md" | "lg";
   /** Hiện tỉ lệ mua / thắng dưới tên */
@@ -61,6 +68,7 @@ export function ItemCard({
   /** Báo cho shop biết đang rê chuột vào trang bị nào (để làm mờ / làm sáng) */
   onHoverChange?: (on: boolean) => void;
 }) {
+  const router = useRouter();
   const slot = item.slot ?? "weapon";
   // Icon to gần kín ô như shop trong game
   const iconSize = size === "lg" ? "h-[68px] w-[68px]" : size === "sm" ? "h-11 w-11" : "h-[58px] w-[58px]";
@@ -68,8 +76,28 @@ export function ItemCard({
   const active = item.tooltip?.activation && item.tooltip.activation !== "Nội Tại";
   const shape = shapeOf(item);
   return (
-    <Hover content={<ItemTooltipCard item={item} />} className="block h-full">
+    <Hover
+      content={<ItemTooltipCard item={item} />}
+      className="block h-full"
+      footer={
+        href && (
+          <Link href={href} className="block rounded-lg bg-gold py-2.5 text-center text-sm font-bold text-[#17130b]">
+            Xem chi tiết {item.name} →
+          </Link>
+        )
+      }
+    >
       <div
+        onClick={
+          href
+            ? (e) => {
+                // Điện thoại: chạm chỉ mở tooltip; máy tính: bấm mở trang riêng
+                if (window.matchMedia("(hover: none), (pointer: coarse)").matches) return;
+                if (e.ctrlKey || e.metaKey) window.open(href, "_blank");
+                else router.push(href);
+              }
+            : undefined
+        }
         tabIndex={0}
         role="button"
         aria-label={`${item.name}${item.nameAlt ? ` (${item.nameAlt})` : ""}${active ? `, ${item.tooltip!.activation}` : ""}${

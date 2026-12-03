@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 import type { Item, Slot } from "@/lib/types";
 import { ItemCard } from "./ItemCard";
+import { itemPath } from "@/lib/slug";
 
 type Sort = "pick" | "win";
 
@@ -80,7 +81,7 @@ export function HeroItems({ items, heroName }: { items: Item[]; heroName: string
             <span className="absolute -left-1.5 -top-1.5 z-10 grid h-6 w-6 place-items-center rounded-full bg-[#0b0f0e] text-[11px] font-bold text-gold ring-1 ring-gold/40">
               {i + 1}
             </span>
-            <ItemCard item={item} showUsage />
+            <ItemCard item={item} showUsage href={itemPath(item.name)} />
           </div>
         ))}
       </div>
