@@ -1,0 +1,575 @@
+import { cache } from "react";
+import { getHeroAbilities, getHeroes, getShopItems } from "./deadlock";
+import vi from "@/data/vi.json";
+import viExtra from "@/data/vi-extra.json";
+import { img } from "./img";
+import { makeTranslator, type Translator } from "./patchVi";
+import type { Item } from "./types";
+import { heroPath } from "./slug";
+
+/**
+ * Ghi chú cập nhật của game (Steam / forum qua deadlock-api /v2/patches).
+ * Mỗi dòng "- Tên: thay đổi" được gán cho tướng / trang bị / thay đổi chung và tự phân loại tăng / giảm sức mạnh.
+ */
+
+export type ChangeKind = "buff" | "nerf" | "adjust" | "fix";
+
+export type Change = {
+  /** Câu đã dịch các mẫu phổ biến (tăng/giảm từ A lên B…) */
+  vi: string;
+  /** Câu gốc tiếng Anh */
+  en: string;
+  kind: ChangeKind;
+  /** "A → B" nếu câu có số trước / sau */
+  from?: string;
+  to?: string;
+  /** Mức tăng giảm (%) của số liệu */
+  pct?: number;
+  /** Nâng cấp kỹ năng T1/T2/T3 */
+  tier?: string;
+  /** Dòng ghi chú "-- Note" đi kèm */
+  notes: string[];
+};
+
+export type ChangeGroup = { label: string | null; icon: string | null; changes: Change[] };
+
+export type Entity = {
+  type: "hero" | "item";
+  key: string;
+  name: string;
+  /** Tên phụ (tiếng Việt của trang bị) */
+  sub: string;
+  image: string | null;
+  href: string;
+  /** Viền màu theo nhóm trang bị */
+  slot: "weapon" | "vitality" | "spirit" | null;
+  verdict: ChangeKind;
+  buffs: number;
+  nerfs: number;
+  groups: ChangeGroup[];
+  /** Trang bị đầy đủ (tooltip khi rê chuột) — chỉ có ở trang chi tiết */
+  item?: Item;
+};
+
+export type GeneralTopic = { key: string; label: string; changes: Change[] };
+
+export type PatchKind = "big" | "minor" | "news" | "old";
+
+export type PatchSummary = {
+  slug: string;
+  title: string;
+  /** Ngày ra bản (yyyy-mm-dd) */
+  date: string;
+  time: number;
+  kind: PatchKind;
+  link: string;
+  /** Có trang chi tiết trên site */
+  hasPage: boolean;
+  /** Số tướng / trang bị theo kết quả */
+  nerf: number;
+  adjust: number;
+  buff: number;
+  general: number;
+  /** Tướng / trang bị đổi nhiều dòng nhất */
+  top: { name: string; image: string | null; type: "hero" | "item" } | null;
+  /** Đoạn mở đầu (bài thông báo / bản cũ) */
+  snippet: string;
+  cover: string | null;
+  /** Tướng có thay đổi (lọc theo tướng) */
+  heroKeys: string[];
+};
+
+export type Patch = PatchSummary & {
+  entities: Entity[];
+  generalTopics: GeneralTopic[];
+  /** Bài viết (thông báo, sự kiện) */
+  article: Block[];
+};
+
+export type Block = { t: "p" | "h" | "li"; text: string } | { t: "img"; src: string };
+
+type Raw = Record<string, unknown>;
+const str = (v: unknown) => (typeof v === "string" ? v : "");
+
+/** Ghi chú dài cỡ này trở lên = bản lớn (khớp với mốc tính số liệu trong deadlock.ts) */
+const BIG_PATCH_CHARS = 15000;
+
+// ---------------- HTML → các dòng ----------------
+
+function decode(s: string) {
+  return s
+    .replace(/&nbsp;/g, " ")
+    .replace(/&quot;/g, '"')
+    .replace(/&#0?39;|&apos;|&rsquo;|&lsquo;/g, "'")
+    .replace(/&ldquo;|&rdquo;/g, '"')
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(Number(d)))
+    .replace(/&amp;/g, "&");
+}
+
+/** Chỉ lấy chữ, tiêu đề và ảnh của Steam; không bao giờ đưa HTML gốc ra trang */
+function toBlocks(html: string): Block[] {
+  const s = html
+    .replace(/<img[^>]*?\ssrc="([^"]+)"[^>]*>/gi, (_, src) => `\n[[IMG ${src}]]\n`)
+    .replace(/<div class="bb_h\d">([\s\S]*?)<\/div>/gi, (_, t) => `\n[[H]]${t}\n`)
+    .replace(/<h\d[^>]*>([\s\S]*?)<\/h\d>/gi, (_, t) => `\n[[H]]${t}\n`)
+    // Đoạn chỉ có chữ đậm ("Items:", "[ General ]") = tiêu đề mục
+    .replace(/(^|<p[^>]*>|<br\s*\/?>)\s*<b>([^<]{1,80})<\/b>\s*(?=<br|<\/p>)/gi, (_, a, t) => `${a}\n[[H]]${t}\n`)
+    .replace(/<li[^>]*>/gi, "\n[[LI]]")
+    .replace(/<br\s*\/?>|<\/p>|<\/li>|<\/div>|<p[^>]*>/gi, "\n")
+    .replace(/<[^>]+>/g, "");
+  const out: Block[] = [];
+  for (const rawLine of s.split("\n")) {
+    const line = decode(rawLine).replace(/\s+/g, " ").trim();
+    if (!line) continue;
+    const im = line.match(/^\[\[IMG (https:\/\/[^\]\s]+)\]\]$/);
+    if (im) {
+      if (/steamstatic\.com|steamusercontent\.com/.test(im[1])) out.push({ t: "img", src: im[1] });
+      continue;
+    }
+    if (line.startsWith("[[H]]")) {
+      const t = line.slice(5).replace(/^\\?\[\s*|\s*\]$/g, "").replace(/:$/, "").trim();
+      if (t) out.push({ t: "h", text: t });
+    } else if (line.startsWith("[[LI]]")) out.push({ t: "li", text: line.slice(6).trim() });
+    else out.push({ t: "p", text: line });
+  }
+  return out;
+}
+
+// ---------------- Phân loại một dòng thay đổi ----------------
+
+/** Số liệu càng thấp càng có lợi */
+const LOWER_BETTER =
+  /cooldown|\bcost\b|price|cast (time|delay)|windup|wind-up|\bdelay\b|reload time|charge time|\bspread\b|penalty|self[- ]damage|lockout|recovery time|stamina cooldown|time between|time to max|cycle (rate|time)|downtime/i;
+const UP = /\b(increased|raised|buffed|extended|improved)\b/i;
+const DOWN = /\b(reduced|decreased|lowered|nerfed|shortened)\b/i;
+const NUM = String.raw`[+\-−~]?\d[\d.,]*\s*(?:%|s|m|x|°)?`;
+const FROM_TO = new RegExp(String.raw`from\s+(${NUM})\s+to\s+(${NUM})`, "i");
+const BY = new RegExp(String.raw`\b(increased|reduced|decreased|lowered|raised)\s+by\s+(~?${NUM})`, "i");
+
+/** "ramps from 25% to 100%", "ranging from…", "(instead of 15% to 30%)": khoảng giá trị, không phải số trước / sau */
+const rangeLike = (t: string) => /\b(ramp(s|ing)?( up)?|ranging|instead of|scales?|between)\s+(up\s+)?from\b/i.test(t);
+
+const toNum = (s: string) => Number(s.replace(/[^\d.\-−]/g, "").replace("−", "-"));
+
+function classify(text: string): Omit<Change, "en" | "vi" | "notes" | "tier"> {
+  if (/^fix(ed|es)?\b/i.test(text)) return { kind: "fix" };
+  // Chỉ đổi hiển thị (tooltip, biểu tượng, âm thanh…) → xếp cùng sửa lỗi
+  if (!/\d/.test(text) && /tooltip|\bUI\b|\bHUD\b|\bicon\b|indicator|now shows|\bsees\b|colou?red|visual|\bVFX\b|\bsound|\baudio|animation/i.test(text))
+    return { kind: "fix" };
+  const ft = rangeLike(text) ? null : text.match(FROM_TO);
+  let from: string | undefined;
+  let to: string | undefined;
+  let pct: number | undefined;
+  let dir = 0;
+  if (ft) {
+    from = ft[1].replace(/\s+/g, "");
+    to = ft[2].replace(/\s+/g, "");
+    const a = toNum(from);
+    const b = toNum(to);
+    if (Number.isFinite(a) && Number.isFinite(b) && a !== b) {
+      // Cả hai âm (vd. -35% → -40% giảm hồi máu): xét độ lớn
+      const neg = a < 0 && b < 0;
+      dir = (neg ? Math.abs(b) > Math.abs(a) : b > a) ? 1 : -1;
+      if (a !== 0) pct = ((Math.abs(b) - Math.abs(a)) / Math.abs(a)) * 100;
+    }
+  }
+  const verbAt = text.search(new RegExp(`${UP.source}|${DOWN.source}`, "i"));
+  if (verbAt >= 0) dir = UP.test(text.slice(verbAt, verbAt + 12)) ? 1 : -1;
+  const by = text.match(BY);
+  if (by && !ft) {
+    const sign = UP.test(by[1]) ? "+" : "−";
+    to = `${sign}${by[2].replace(/^~/, "").replace(/\s+/g, "")}`;
+  }
+  // "Ghouls now do 25% less damage…": chủ ngữ là phần sau more / less
+  const ml = verbAt < 0 && !ft ? text.match(/(\d[\d.]*%?)\s+(more|less|fewer|faster|slower)\s+(\w+(?:\s+\w+)?)/i) : null;
+  if (ml) {
+    dir = /more|faster/i.test(ml[2]) ? 1 : -1;
+    to = `${dir > 0 ? "+" : "−"}${ml[1]}`;
+  }
+  if (dir) {
+    // Chủ ngữ = phần trước động từ / "from"
+    const cut = verbAt >= 0 ? verbAt : text.search(/\bfrom\b/i);
+    const subject = ml ? ml[3] : cut > 0 ? text.slice(0, cut) : text;
+    let good = dir > 0;
+    if (LOWER_BETTER.test(subject)) {
+      good = !good;
+      // "Cooldown reduction reduced from -1.75s to -1.25s": giảm hồi chiêu ít đi = yếu đi
+      if (ft && toNum(ft[1]) < 0 && toNum(ft[2]) < 0) good = !good;
+    }
+    if (/\b(enemy|enemies)\b.*\b(damage|heal|regen)\b/i.test(subject) && !/slow|reduction|amp/i.test(subject)) good = !good;
+    return { kind: good ? "buff" : "nerf", from, to, pct };
+  }
+  if (/\bno longer\b|\bremoved\b|\bcan't\b|\bcannot\b/i.test(text)) return { kind: "nerf", from, to };
+  if (/\b(now also|now has|can now|now grants|now gives|now provides|now applies|now deals|now heals|now ignores|now scales|now also)\b|\badded\b/i.test(text))
+    return { kind: "buff", from, to };
+  return { kind: "adjust", from, to, pct };
+}
+
+/** Dịch các mẫu câu hay gặp; phần tên chỉ số giữ tiếng Anh như trong game */
+function toVi(text: string): string {
+  // Số trước / sau đã hiện trong ô "A → B" bên cạnh → câu chỉ giữ tên chỉ số và chiều tăng / giảm
+  const range = rangeLike(text);
+  let m = range ? null : text.match(new RegExp(String.raw`^(.*?)\s*\b(increased|raised|reduced|decreased|lowered)\s+from\s+(${NUM})\s+to\s+(${NUM})(.*)$`, "i"));
+  if (m) return `${m[1]} ${UP.test(m[2]) ? "tăng" : "giảm"}${m[5]}`.trim();
+  m = text.match(new RegExp(String.raw`^(.*?)\s*\b(increased|raised|reduced|decreased|lowered)\s+by\s+(~?${NUM})(.*)$`, "i"));
+  if (m && !FROM_TO.test(text)) return `${m[1]} ${UP.test(m[2]) ? "tăng" : "giảm"}${m[4]}`.trim();
+  m = range ? null : text.match(new RegExp(String.raw`^(.*?)\s*\bfrom\s+(${NUM})\s+to\s+(${NUM})(.*)$`, "i"));
+  if (m && m[1]) return `${m[1].replace(/\s+(changed|rescaled)$/i, "")}${m[4]}`.trim();
+  m = text.match(/^fixed\s+(.*)$/i);
+  if (m) return `Sửa lỗi: ${m[1]}`;
+  return text;
+}
+
+/** Bộ dịch theo từ điển gói Việt hoá; gán lại khi tải danh sách (cần tên tướng / trang bị để giữ nguyên) */
+let tr: Translator = (s) => s;
+
+function makeChange(text: string): Change {
+  let t = text.replace(/\.$/, "").trim();
+  let tier: string | undefined;
+  const tm = t.match(/^\(?(T[123])\)?\s*[:\-–]?\s+/) ?? t.match(/^(T[123])\s+(?=\w)/);
+  if (tm) {
+    tier = tm[1];
+    t = t.slice(tm[0].length);
+  } else {
+    const inner = t.match(/\b(T[123])\b/);
+    if (inner && /^(\w+\s+){0,2}T[123]\b/.test(t)) tier = inner[1];
+  }
+  t = t.charAt(0).toUpperCase() + t.slice(1);
+  return { en: t, vi: tr(toVi(t)), notes: [], tier, ...classify(t) };
+}
+
+// ---------------- Thay đổi chung: chia chủ đề ----------------
+
+const TOPICS: { key: string; label: string; re: RegExp }[] = [
+  { key: "rank", label: "Xếp hạng & ghép trận", re: /ranked|matchmaking|\bban(s|ned)?\b|unlock a hero|calibrat|\bmmr\b/i },
+  { key: "mode", label: "Chế độ chơi", re: /street brawl|hero labs|\bmode\b/i },
+  { key: "boss", label: "Mid-Boss & Rejuv", re: /mid-?boss|rejuv/i },
+  { key: "haunt", label: "Haunts", re: /haunt|sinner/i },
+  { key: "obj", label: "Công trình & lính", re: /walker|guardian|patron|shrine|trooper|objective|unstable rift/i },
+  { key: "map", label: "Bản đồ", re: /crate|snack|zipline|vent|tunnel|\bmap\b|idol|urn|statue|powerup|permanent buff|rope|teleport/i },
+  { key: "souls", label: "Souls & lật kèo", re: /soul|bounty|comeback|net worth|\bgold\b|respawn/i },
+  { key: "combat", label: "Chiến đấu & chỉ số chung", re: /damage|health|melee|jump|stamina|move ?speed|dash|slide|boon|resist|heal|parry|bullet|amp/i },
+];
+const OTHER_TOPIC = { key: "other", label: "Khác" };
+
+// ---------------- Ghép dòng với tướng / trang bị ----------------
+
+const norm = (s: string) =>
+  s
+    .toLowerCase()
+    .replace(/^the\s+/, "")
+    .replace(/[’']/g, "'")
+    .replace(/\s+/g, " ")
+    .trim();
+
+type Lookup = {
+  heroes: Map<string, { key: string; name: string; image: string | null; href: string; id: number }>;
+  items: Map<string, { key: string; name: string; sub: string; image: string | null; slot: Entity["slot"] }>;
+};
+
+const getLookup = cache(async (): Promise<Lookup> => {
+  const [heroes, items] = await Promise.all([getHeroes(), getShopItems()]);
+  const h: Lookup["heroes"] = new Map();
+  for (const x of heroes) {
+    const v = { key: `h${x.id}`, name: x.name, image: x.icon ?? x.card, href: heroPath(x.name), id: x.id };
+    h.set(norm(x.name), v);
+    // "Mo & Krill" ↔ "Mo and Krill"
+    if (x.name.includes("&")) h.set(norm(x.name.replace("&", "and")), v);
+  }
+  const it: Lookup["items"] = new Map();
+  for (const x of items) it.set(norm(x.name), { key: `i${x.id}`, name: x.name, sub: x.nameAlt, image: x.image, slot: x.slot });
+  return { heroes: h, items: it };
+});
+
+type Line = { owner: string | null; rest: string; notes: string[] };
+
+/** Tách "- Tên: nội dung" ; "-- ghi chú" gắn vào dòng trước */
+function changeLines(blocks: Block[]): { lines: Line[]; prose: Block[] } {
+  const lines: Line[] = [];
+  const prose: Block[] = [];
+  // Dòng "- …" đứng trước tiêu đề mục đầu tiên ("[ General ]") là lời dẫn, không phải thay đổi
+  const firstHeading = blocks.findIndex((b) => b.t === "h");
+  for (const [i, b] of blocks.entries()) {
+    if (firstHeading > 0 && i < firstHeading && b.t === "p") {
+      prose.push({ t: "p", text: b.text.replace(/^-+\s*/, "") });
+      continue;
+    }
+    if (b.t !== "p" && b.t !== "li") {
+      if (b.t === "img" || !lines.length) prose.push(b);
+      continue;
+    }
+    const sub = b.text.match(/^--+\s*(.*)$/);
+    if (sub && lines.length) {
+      lines[lines.length - 1].notes.push(tr(sub[1].replace(/^note:\s*/i, "")));
+      continue;
+    }
+    const m = b.text.match(/^-\s+(.*)$/);
+    if (!m) {
+      if (!lines.length) prose.push(b);
+      continue;
+    }
+    const body = m[1];
+    const c = body.match(/^([^:]{2,40}):\s+(.*)$/);
+    lines.push(c ? { owner: c[1].trim(), rest: c[2], notes: [] } : { owner: null, rest: body, notes: [] });
+  }
+  return { lines, prose };
+}
+
+function verdictOf(buffs: number, nerfs: number, total: number): ChangeKind {
+  if (!buffs && !nerfs) return total ? "fix" : "adjust";
+  if (!nerfs) return "buff";
+  if (!buffs) return "nerf";
+  if (nerfs >= buffs * 2) return "nerf";
+  if (buffs >= nerfs * 2) return "buff";
+  return "adjust";
+}
+
+const cleanTitle = (t: string) => t.replace(/\s+/g, " ").trim();
+export const patchSlug = (title: string) =>
+  cleanTitle(title)
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+
+/** Ngày của bản: ưu tiên ngày ghi trong tên (MM-DD-YYYY), không có thì theo giờ Việt Nam lúc đăng */
+function patchDate(title: string, pub: string) {
+  const m = title.match(/(\d{2})-(\d{2})-(\d{4})/);
+  if (m) return `${m[3]}-${m[1]}-${m[2]}`;
+  const d = new Date(Date.parse(pub) + 7 * 3600 * 1000);
+  return d.toISOString().slice(0, 10);
+}
+
+type Parsed = Patch & { _lines: Line[] };
+
+async function parse(r: Raw, look: Lookup): Promise<Parsed> {
+  const title = cleanTitle(str(r.title));
+  const content = str(r.content);
+  const time = Date.parse(str(r.pub_date)) / 1000;
+  const base = {
+    slug: patchSlug(title),
+    title,
+    date: patchDate(title, str(r.pub_date)),
+    time,
+    link: str(r.link),
+  };
+  if (str(r.source) !== "steam") {
+    // Bài forum chỉ có khung dẫn sang Steam với đoạn trích ngắn
+    const url = content.match(/data-url="([^"]+)"/)?.[1];
+    const snip = decode(content.match(/js-unfurl-desc">([\s\S]*?)<\/div>/)?.[1] ?? "").replace(/\s+/g, " ").trim();
+    return {
+      ...base,
+      link: url ?? base.link,
+      kind: "old",
+      hasPage: false,
+      nerf: 0,
+      adjust: 0,
+      buff: 0,
+      general: 0,
+      top: null,
+      snippet: snip,
+      cover: null,
+      heroKeys: [],
+      entities: [],
+      generalTopics: [],
+      article: [],
+      _lines: [],
+    };
+  }
+
+  const blocks = toBlocks(content);
+  const { lines, prose } = changeLines(blocks);
+  const entities = new Map<string, Entity>();
+  const general = new Map<string, GeneralTopic>();
+
+  for (const l of lines) {
+    const owner = l.owner ? norm(l.owner) : null;
+    const hero = owner ? look.heroes.get(owner) : undefined;
+    const item = !hero && owner ? look.items.get(owner) : undefined;
+    if (hero || item) {
+      const key = hero ? hero.key : item!.key;
+      let e = entities.get(key);
+      if (!e) {
+        e = hero
+          ? { type: "hero", key, name: hero.name, sub: "", image: hero.image, href: hero.href, slot: null, verdict: "adjust", buffs: 0, nerfs: 0, groups: [] }
+          : {
+              type: "item",
+              key,
+              name: item!.name,
+              sub: item!.sub,
+              image: item!.image,
+              href: "/items",
+              slot: item!.slot,
+              verdict: "adjust",
+              buffs: 0,
+              nerfs: 0,
+              groups: [],
+            };
+        entities.set(key, e);
+      }
+      // Tướng: "Kỹ năng - thay đổi" → nhóm theo kỹ năng
+      let label: string | null = null;
+      let text = l.rest;
+      if (hero) {
+        const dash = text.match(/^([^-–:]{2,40}?)\s+[-–]\s+(.*)$/);
+        if (dash && !/\d/.test(dash[1])) {
+          label = dash[1].trim();
+          text = dash[2];
+        }
+      }
+      const ch = makeChange(text);
+      ch.notes = l.notes;
+      let g = e.groups.find((x) => x.label === label);
+      if (!g) {
+        g = { label, icon: null, changes: [] };
+        // Thay đổi chung của tướng lên đầu
+        if (label === null) e.groups.unshift(g);
+        else e.groups.push(g);
+      }
+      g.changes.push(ch);
+      continue;
+    }
+    // Thay đổi chung
+    const full = l.owner ? `${l.owner}: ${l.rest}` : l.rest;
+    const topic = TOPICS.find((t) => t.re.test(full)) ?? OTHER_TOPIC;
+    let g = general.get(topic.key);
+    if (!g) general.set(topic.key, (g = { key: topic.key, label: topic.label, changes: [] }));
+    const ch = makeChange(l.rest);
+    if (l.owner) {
+      ch.en = `${l.owner}: ${ch.en}`;
+      ch.vi = `${l.owner}: ${ch.vi}`;
+    }
+    ch.notes = l.notes;
+    // Thay đổi chung không chia tăng / giảm sức mạnh (trừ sửa lỗi)
+    if (ch.kind !== "fix") ch.kind = "adjust";
+    g.changes.push(ch);
+  }
+
+  for (const e of entities.values()) {
+    const all = e.groups.flatMap((g) => g.changes);
+    e.buffs = all.filter((c) => c.kind === "buff").length;
+    e.nerfs = all.filter((c) => c.kind === "nerf").length;
+    e.verdict = verdictOf(e.buffs, e.nerfs, all.length);
+  }
+  const list = [...entities.values()];
+  const count = (v: ChangeKind) => list.filter((e) => e.verdict === v).length;
+  const topE = [...list].sort((a, b) => b.groups.flatMap((g) => g.changes).length - a.groups.flatMap((g) => g.changes).length)[0];
+  const generalTopics = [...TOPICS, OTHER_TOPIC].map((t) => general.get(t.key)).filter((g): g is GeneralTopic => Boolean(g));
+  const generalCount = generalTopics.reduce((s, g) => s + g.changes.length, 0);
+  const isNews = !lines.length;
+  const firstText = prose.find((b): b is { t: "p"; text: string } => b.t === "p");
+  const cover = prose.find((b): b is { t: "img"; src: string } => b.t === "img")?.src ?? null;
+
+  return {
+    ...base,
+    kind: isNews ? "news" : content.length >= BIG_PATCH_CHARS ? "big" : "minor",
+    hasPage: true,
+    nerf: count("nerf"),
+    adjust: count("adjust"),
+    buff: count("buff"),
+    general: generalCount,
+    top: topE ? { name: topE.name, image: topE.image, type: topE.type } : null,
+    snippet: firstText?.text.slice(0, 220) ?? "",
+    cover: cover ? (img(cover, 640) ?? cover) : null,
+    heroKeys: list.filter((e) => e.type === "hero").map((e) => e.key),
+    entities: list,
+    generalTopics,
+    article: isNews ? blocks : prose.filter((b) => b.t !== "h"),
+    _lines: lines,
+  };
+}
+
+const loadAll = cache(async (): Promise<Parsed[]> => {
+  try {
+    const res = await fetch("https://api.deadlock-api.com/v2/patches", { next: { revalidate: 3 * 3600 } });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const data = (await res.json()) as unknown;
+    if (!Array.isArray(data)) return [];
+    const look = await getLookup();
+    const names = new Map<string, string>();
+    for (const h of look.heroes.values()) names.set(h.name, h.name);
+    for (const it of look.items.values()) names.set(it.name, it.name);
+    tr = makeTranslator({ ...vi.labelsEn, ...viExtra.labels }, names);
+    const list = await Promise.all(data.map((r) => parse(r as Raw, look)));
+    // Trùng tên (Steam + forum cùng bản) → giữ bản Steam
+    const seen = new Set<string>();
+    return list
+      .sort((a, b) => b.time - a.time)
+      .filter((p) => (seen.has(p.slug) ? false : (seen.add(p.slug), true)));
+  } catch (err) {
+    console.error("[deadlock-api] patches lỗi:", err);
+    return [];
+  }
+});
+
+/** Danh sách mọi bản cập nhật (mới nhất trước) */
+export async function getPatchList(): Promise<PatchSummary[]> {
+  return (await loadAll()).map((p) => ({
+    slug: p.slug,
+    title: p.title,
+    date: p.date,
+    time: p.time,
+    kind: p.kind,
+    link: p.link,
+    hasPage: p.hasPage,
+    nerf: p.nerf,
+    adjust: p.adjust,
+    buff: p.buff,
+    general: p.general,
+    top: p.top,
+    snippet: p.snippet,
+    cover: p.cover,
+    heroKeys: p.heroKeys,
+  }));
+}
+
+/** Một bản cập nhật kèm bản trước / sau (để chuyển trang) */
+export async function getPatch(slug: string): Promise<{ patch: Patch; newer: PatchSummary | null; older: PatchSummary | null } | null> {
+  const all = await loadAll();
+  const i = all.findIndex((p) => p.slug === slug && p.hasPage);
+  if (i < 0) return null;
+  const { _lines, ...patch } = all[i];
+  void _lines;
+  // Gắn icon kỹ năng (tên tiếng Việt) cho nhóm thay đổi của tướng
+  const heroes = await getHeroes();
+  const abilityVi = new Map<string, string>();
+  await Promise.all(
+    patch.entities
+      .filter((e) => e.type === "hero")
+      .map(async (e) => {
+        const hero = heroes.find((h) => `h${h.id}` === e.key);
+        if (!hero) return;
+        const abilities = await getHeroAbilities(hero).catch(() => []);
+        for (const a of abilities) if (a.nameAlt && a.nameAlt !== a.name) abilityVi.set(a.nameAlt, a.name);
+        for (const g of e.groups) {
+          if (!g.label) continue;
+          const a = abilities.find((x) => norm(x.nameAlt || x.name) === norm(g.label!) || norm(x.name) === norm(g.label!));
+          if (a) {
+            g.label = a.name;
+            g.icon = a.image;
+          }
+        }
+      }),
+  );
+  // Tên kỹ năng tiếng Anh trong câu → tên Việt (như nhãn nhóm)
+  if (abilityVi.size) {
+    const keys = [...abilityVi.keys()].sort((a, b) => b.length - a.length).map((n) => n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+    const re = new RegExp(`\\b(${keys.join("|")})\\b`, "g");
+    const swap = (c: Change) => {
+      c.vi = c.vi.replace(re, (m) => abilityVi.get(m) ?? m);
+      c.notes = c.notes.map((n) => n.replace(re, (m) => abilityVi.get(m) ?? m));
+    };
+    for (const e of patch.entities) for (const g of e.groups) g.changes.forEach(swap);
+    for (const t of patch.generalTopics) t.changes.forEach(swap);
+  }
+  const items = await getShopItems();
+  for (const e of patch.entities) if (e.type === "item") e.item = items.find((x) => `i${x.id}` === e.key);
+  const list = await getPatchList();
+  const pick = (p: Parsed | undefined) => (p ? (list.find((x) => x.slug === p.slug) ?? null) : null);
+  return {
+    patch,
+    newer: pick(all.slice(0, i).reverse().find((x) => x.hasPage)),
+    older: pick(all.slice(i + 1).find((x) => x.hasPage)),
+  };
+}

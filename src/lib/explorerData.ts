@@ -1,11 +1,11 @@
 import type { HeroTile } from "@/components/HeroExplorer";
-import { getBuildCountsByHero } from "./builds";
 import { getHeroes } from "./deadlock";
 import { getHeroPayload } from "./heroPayload";
+import { getHeroTiers } from "./meta";
 
 /** Dữ liệu cho màn chọn tướng (trang chủ và /heroes/[id]) */
 export async function getExplorerData(heroId?: number) {
-  const [heroes, counts] = await Promise.all([getHeroes(), getBuildCountsByHero()]);
+  const [heroes, tiers] = await Promise.all([getHeroes(), getHeroTiers()]);
   if (!heroes.length) return null;
   const id = heroId && heroes.some((h) => h.id === heroId) ? heroId : heroes[0].id;
   const initial = await getHeroPayload(id);
@@ -17,7 +17,7 @@ export async function getExplorerData(heroId?: number) {
     role: h.role,
     tags: h.tags,
     complexity: h.complexity,
-    builds: counts.get(h.id) ?? 0,
+    tier: tiers.get(h.id) ?? null,
   }));
   return { tiles, initial };
 }

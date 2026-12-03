@@ -6,6 +6,8 @@ import { usePathname } from "next/navigation";
 const LINKS = [
   { href: "/", label: "Tướng", match: (p: string) => p === "/" || p.startsWith("/heroes") },
   { href: "/items", label: "Trang bị", match: (p: string) => p.startsWith("/items") },
+  { href: "/meta", label: "Meta", match: (p: string) => p.startsWith("/meta") },
+  { href: "/patches", label: "Cập nhật", match: (p: string) => p.startsWith("/patches") },
 ];
 
 export function NavLinks() {

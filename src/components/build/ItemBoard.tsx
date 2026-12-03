@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import { img } from "@/lib/img";
-import { BOARD_COLS, BOARD_ROW, type Item, type ItemGroup, type Slot } from "@/lib/types";
+import { BOARD_COLS, BOARD_ROW, type Item, type ItemGroup, type Slot, type UsageStat } from "@/lib/types";
 import { Hover } from "../Hover";
 import { SLOT_STYLE } from "../ItemIcon";
 import { ItemTooltipCard, SoulIcon } from "../tooltips";
@@ -164,9 +164,13 @@ function ItemTile({
   onRemove,
   onTime,
   onToggleSell,
-  onNote,
+  picked,
+  onPick,
   dnd,
 }: {
+  /** Admin: món đang chọn để sửa ở bảng bên phải */
+  picked?: boolean;
+  onPick?: () => void;
   /** Admin: kéo icon để đổi thứ tự / chuyển khung; thả lên ô này = chèn trước nó */
   dnd?: { onStart: () => void; onEnd: () => void; onDrop: () => void; over: boolean; onOver: (on: boolean) => void };
   item: Item;
@@ -181,7 +185,6 @@ function ItemTile({
   /** Chú thích của người làm build cho món này */
   note?: string;
   onRemove?: () => void;
-  onNote?: (v: string) => void;
   onTime?: (v: string) => void;
   onToggleSell?: () => void;
 }) {
@@ -189,9 +192,16 @@ function ItemTile({
   const ability = imbueSlot == null ? undefined : abilities[imbueSlot];
   const tile = (
     <div
+      onClick={
+        onPick &&
+        ((e) => {
+          stop(e);
+          onPick();
+        })
+      }
       className={`group/tile relative flex w-[60px] shrink-0 snap-start sm:w-[76px] flex-col items-center gap-0.5 rounded-md ${
         dnd?.over ? "shadow-[-5px_0_0_-2px_var(--color-gold)]" : ""
-      }`}
+      } ${picked ? "bg-gold/15 outline-2 outline-offset-2 outline-gold" : ""}`}
       onDragOver={
         dnd &&
         ((e) => {
@@ -222,7 +232,7 @@ function ItemTile({
           })
         }
         onDragEnd={dnd && (() => dnd.onEnd())}
-        title={dnd ? "Kéo để đổi thứ tự / chuyển sang khung khác" : undefined}
+        title={dnd ? "Bấm để sửa món · kéo để đổi thứ tự / chuyển sang khung khác" : undefined}
         className={`relative grid h-12 w-12 place-items-center rounded-md border ${style?.border ?? "border-line"} ${style?.bg ?? "bg-panel-2"} ${
           dnd ? "cursor-grab active:cursor-grabbing" : ""
         }`}
@@ -270,26 +280,15 @@ function ItemTile({
             <CartIcon />
           </button>
         )}
-        {/* Admin: nút sửa chú thích, chỉ hiện khi rê chuột vào ô */}
-        {onNote && (
-          <button
-            type="button"
-            disabled={!onNote}
-            onClick={(e) => {
-              stop(e);
-              if (!onNote) return;
-              const v = window.prompt(`Chú thích cho ${item.name} (để trống = xoá):`, note ?? "");
-              if (v != null) onNote(v.trim());
-            }}
-            onPointerDown={stop}
-            title={note ? "Có chú thích — di chuột để xem" : "Thêm chú thích cho món này"}
-            aria-label={note ? `Chú thích: ${note}` : `Thêm chú thích cho ${item.name}`}
-            className={`absolute -top-2.5 left-1/2 z-10 hidden h-5 w-5 -translate-x-1/2 cursor-pointer place-items-center rounded-full text-[11px] ring-2 ring-black/70 group-hover/tile:grid ${
-              note ? "bg-gold text-[#17130b]" : "bg-black/85 text-text/70 hover:text-white"
-            }`}
+        {/* Admin: dấu có chú thích (sửa ở bảng bên phải khi bấm vào món) */}
+        {onPick && note && (
+          <span
+            title="Có chú thích"
+            className="absolute -top-2 left-1/2 z-10 grid h-4 w-4 -translate-x-1/2 place-items-center rounded-full bg-gold text-[9px] text-[#17130b] ring-2 ring-black/70"
+            aria-hidden
           >
             ✎
-          </button>
+          </span>
         )}
       </div>
       <span className="-mx-1 line-clamp-2 min-h-[2.5em] w-[calc(100%+8px)] text-center text-[10.5px] leading-tight text-text/80 [overflow-wrap:break-word] sm:text-[11px]">{item.name}</span>
@@ -499,6 +498,7 @@ export function ItemBoard({
   items,
   abilities,
   heroColor,
+  usage,
   onChange,
 }: {
   groups: ItemGroup[];
@@ -506,6 +506,8 @@ export function ItemBoard({
   /** 4 kỹ năng của tướng — để chọn/hiện kỹ năng được phù phép */
   abilities: Item[];
   heroColor: string | null;
+  /** Số liệu mua trang bị của tướng (tỉ lệ mua, giờ mua trung bình) — admin dùng để điền giờ, chọn món */
+  usage?: Record<number, UsageStat>;
   onChange?: (groups: ItemGroup[]) => void;
 }) {
   const edit = Boolean(onChange);
@@ -514,18 +516,162 @@ export function ItemBoard({
   // Vừa kéo xong thì cú "click" khi thả chuột không mở bảng chọn trang bị
   const dragged = useRef(false);
   const [selected, setSelected] = useState<string | null>(null);
+  /** Món đang chọn để sửa (giờ, bán, phù phép, chú thích, chuyển khung) */
+  const [picked, setPicked] = useState<number | null>(null);
   const itemMap = useMemo(() => new Map((items ?? []).map((i) => [i.id, i])), [items]);
   const costs = useMemo(() => phaseCosts(groups, itemMap), [groups, itemMap]);
   const rows = Math.max(0, ...groups.map((g) => g.y + g.h)) + (edit ? 3 : 0);
 
-  const update = (id: string, patch: Partial<ItemGroup>) =>
-    onChange?.(groups.map((g) => (g.id === id ? { ...g, ...patch } : g)));
+  // ----- Hoàn tác / làm lại: lưu các bảng trước đó; gõ chữ liên tục trong một ô chỉ tính một bước -----
+  const past = useRef<ItemGroup[][]>([]);
+  const future = useRef<ItemGroup[][]>([]);
+  const lastKey = useRef<{ key: string; at: number } | null>(null);
+  const [, bump] = useState(0);
+  const groupsRef = useRef(groups);
+  groupsRef.current = groups;
+  const commit = (next: ItemGroup[], key?: string) => {
+    const now = Date.now();
+    const merge = key && lastKey.current?.key === key && now - lastKey.current.at < 1500;
+    lastKey.current = key ? { key, at: now } : null;
+    if (!merge) {
+      past.current.push(groupsRef.current);
+      if (past.current.length > 100) past.current.shift();
+      future.current = [];
+      bump((x) => x + 1);
+    }
+    onChange?.(next);
+  };
+  const undo = () => {
+    const prev = past.current.pop();
+    if (!prev) return;
+    future.current.push(groupsRef.current);
+    lastKey.current = null;
+    bump((x) => x + 1);
+    onChange?.(prev);
+  };
+  const redo = () => {
+    const next = future.current.pop();
+    if (!next) return;
+    past.current.push(groupsRef.current);
+    lastKey.current = null;
+    bump((x) => x + 1);
+    onChange?.(next);
+  };
+
+  const update = (id: string, patch: Partial<ItemGroup>, key?: string) =>
+    commit(
+      groups.map((g) => (g.id === id ? { ...g, ...patch } : g)),
+      key,
+    );
+
+  /** Giờ mua trung bình của tướng (phút nguyên, tối thiểu 1) — giống build đề xuất */
+  const avgMin = (id: number) => {
+    const s = usage?.[id]?.buy;
+    return s == null ? null : String(Math.max(1, Math.round(s / 60)));
+  };
+  /** Thêm món vào khung, tự điền giờ trung bình nếu có số liệu */
+  const withItem = (g: ItemGroup, id: number, list: number[]): Partial<ItemGroup> => {
+    const t = avgMin(id);
+    return { items: list, times: t && !g.times?.[String(id)] ? { ...g.times, [id]: t } : g.times };
+  };
+
+  /** Điền giờ trung bình cho mọi món chưa có giờ */
+  const fillTimes = () => {
+    let n = 0;
+    const next = groups.map((g) => {
+      const times = { ...g.times };
+      for (const id of g.items) {
+        const t = avgMin(id);
+        if (t && !times[String(id)]?.trim()) {
+          times[String(id)] = t;
+          n++;
+        }
+      }
+      return { ...g, times };
+    });
+    if (n) commit(next);
+    return n;
+  };
+  /** Xếp món trong từng khung theo giờ mua (món chưa có giờ giữ thứ tự, đứng sau) */
+  const sortByTime = () => {
+    const num = (v?: string) => {
+      const m = v?.match(/(\d{1,2})(?::(\d{2}))?/);
+      return m ? Number(m[1]) + Number(m[2] ?? 0) / 60 : Infinity;
+    };
+    const next = groups.map((g) => ({
+      ...g,
+      items: g.items
+        .map((id, i) => ({ id, i, t: num(g.times?.[String(id)]) }))
+        .sort((a, b) => a.t - b.t || a.i - b.i)
+        .map((x) => x.id),
+    }));
+    if (next.some((g, i) => g.items.join() !== groups[i].items.join())) commit(next);
+  };
+
+  const pickedGroup = picked == null ? null : groups.find((g) => g.id === selected && g.items.includes(picked)) ?? groups.find((g) => g.items.includes(picked)) ?? null;
+  const removeItem = (g: ItemGroup, id: number) => {
+    const key = String(id);
+    const omit = <T,>(r: Record<string, T> | undefined) => Object.fromEntries(Object.entries(r ?? {}).filter(([k]) => k !== key));
+    update(g.id, { items: g.items.filter((x) => x !== id), times: omit(g.times), imbue: omit(g.imbue), itemNotes: omit(g.itemNotes), sell: g.sell?.filter((x) => x !== id) });
+    if (picked === id) setPicked(null);
+  };
+  /** Đổi chỗ món đang chọn sang trái / phải trong khung */
+  const shift = (g: ItemGroup, id: number, dir: -1 | 1) => {
+    const i = g.items.indexOf(id);
+    const j = i + dir;
+    if (i < 0 || j < 0 || j >= g.items.length) return;
+    const list = [...g.items];
+    [list[i], list[j]] = [list[j], list[i]];
+    update(g.id, { items: list });
+  };
+
+  // Phím tắt khi sửa: Ctrl+Z / Ctrl+Shift+Z (Ctrl+Y) · món đang chọn: ← → đổi chỗ, Delete bỏ, Esc thôi chọn
+  const keys = useRef<(e: KeyboardEvent) => void>(() => {});
+  keys.current = (e) => {
+    const t = e.target as HTMLElement | null;
+    const typing = t && (t.tagName === "INPUT" || t.tagName === "TEXTAREA" || t.isContentEditable);
+    const mod = e.ctrlKey || e.metaKey;
+    if (mod && !typing && e.key.toLowerCase() === "z") {
+      e.preventDefault();
+      if (e.shiftKey) redo();
+      else undo();
+      return;
+    }
+    if (mod && !typing && e.key.toLowerCase() === "y") {
+      e.preventDefault();
+      redo();
+      return;
+    }
+    if (typing || mod || picked == null || !pickedGroup) return;
+    if (e.key === "ArrowLeft" || e.key === "ArrowRight") {
+      e.preventDefault();
+      shift(pickedGroup, picked, e.key === "ArrowLeft" ? -1 : 1);
+    } else if (e.key === "Delete" || e.key === "Backspace") {
+      e.preventDefault();
+      removeItem(pickedGroup, picked);
+    } else if (e.key === "Escape") setPicked(null);
+  };
+  useEffect(() => {
+    if (!edit) return;
+    const on = (e: KeyboardEvent) => keys.current(e);
+    window.addEventListener("keydown", on);
+    return () => window.removeEventListener("keydown", on);
+  }, [edit]);
 
   const addBox = () => {
     const id = `g${Date.now().toString(36)}`;
     const y = Math.max(0, ...groups.map((g) => g.y + g.h));
-    onChange?.([...groups, { id, name: "Khung mới", note: "", items: [], x: 0, y, w: 4, h: 4 }]);
+    commit([...groups, { id, name: "Khung mới", note: "", items: [], x: 0, y, w: 4, h: 4 }]);
     setSelected(id);
+    setPicked(null);
+  };
+
+  const [notice, setNotice] = useState("");
+  const noticeTimer = useRef<ReturnType<typeof setTimeout>>(undefined);
+  const flash = (m: string) => {
+    setNotice(m);
+    clearTimeout(noticeTimer.current);
+    noticeTimer.current = setTimeout(() => setNotice(""), 3000);
   };
 
   const start = (e: React.PointerEvent, g: ItemGroup, mode: Drag["mode"]) => {
@@ -552,6 +698,13 @@ export function ItemBoard({
       d.id,
     );
     if (next.every((n, i) => (["x", "y", "w", "h"] as const).every((k) => n[k] === groups[i]?.[k]))) return;
+    // Cả lần kéo là một bước hoàn tác
+    if (!dragged.current) {
+      past.current.push(d.base);
+      future.current = [];
+      lastKey.current = null;
+      bump((x) => x + 1);
+    }
     dragged.current = true;
     onChange?.(next.map((n, i) => ({ ...groups[i], x: n.x, y: n.y, w: n.w, h: n.h })));
   };
@@ -572,7 +725,7 @@ export function ItemBoard({
     if (!from) {
       const rest = to.items;
       const at = beforeId == null ? -1 : rest.indexOf(beforeId);
-      return update(to.id, { items: at < 0 ? [...rest, d.id] : [...rest.slice(0, at), d.id, ...rest.slice(at)] });
+      return update(to.id, withItem(to, d.id, at < 0 ? [...rest, d.id] : [...rest.slice(0, at), d.id, ...rest.slice(at)]));
     }
     if (from !== to && to.items.includes(d.id)) return;
     const insert = (list: number[]) => {
@@ -586,7 +739,7 @@ export function ItemBoard({
     const carry = <T,>(r: Record<string, T> | undefined, into: Record<string, T> | undefined) =>
       r?.[key] === undefined ? (into ?? {}) : { ...into, [key]: r[key] };
     const sold = from.sell?.includes(d.id);
-    onChange?.(
+    commit(
       groups.map((g) =>
         g.id === from.id
           ? {
@@ -613,10 +766,8 @@ export function ItemBoard({
 
   const sel = groups.find((g) => g.id === selected) ?? null;
   // Người xem: mỗi giá trị y là một hàng lưới, chiều cao tự giãn theo nội dung
-  // Người xem: khung tuỳ trận (khắc chế, thay thế, tuỳ chọn) thu gọn, bấm mới hiện
-  const [showOpt, setShowOpt] = useState(false);
-  const optCount = groups.filter((g) => OPTIONAL_BOX.has(g.id)).length;
-  const shown = edit || showOpt ? groups : groups.filter((g) => !OPTIONAL_BOX.has(g.id));
+  // Khung tuỳ trận (khắc chế, thay thế, tuỳ chọn) hiện luôn, không thu gọn
+  const shown = groups;
   const rowOf = useMemo(() => {
     const ys = [...new Set(shown.map((g) => g.y))].sort((a, b) => a - b);
     return new Map(ys.map((y, i) => [y, i + 1]));
@@ -625,14 +776,40 @@ export function ItemBoard({
   return (
     <div>
       {edit && (
-        <div className="mb-2 flex flex-wrap items-center gap-2">
-          <button type="button" className="btn" onClick={addBox}>
-            + Thêm khung
-          </button>
-          <span className="text-xs text-text/50">
-            <span className="hidden md:inline">Kéo tiêu đề để dời · kéo góc ◢ để đổi cỡ · kéo món (cả từ bảng chọn) thả vào khung bất kỳ · </span>Bấm khung để lắp trang bị
+        <div className="mb-2 space-y-1.5">
+          <div className="flex flex-wrap items-center gap-2">
+            <button type="button" className="btn" onClick={addBox}>
+              + Thêm khung
+            </button>
+            <button type="button" className="btn" onClick={undo} disabled={!past.current.length} title="Hoàn tác (Ctrl+Z)">
+              ↶ Hoàn tác
+            </button>
+            <button type="button" className="btn" onClick={redo} disabled={!future.current.length} title="Làm lại (Ctrl+Shift+Z)">
+              ↷ Làm lại
+            </button>
+            {usage && (
+              <button
+                type="button"
+                className="btn"
+                onClick={() => {
+                  const n = fillTimes();
+                  flash(n ? `Đã điền giờ cho ${n} món (Ctrl+Z để hoàn tác).` : "Món nào cũng đã có giờ mua.");
+                }}
+                title="Điền giờ mua trung bình của tướng (số liệu deadlock-api) cho các món chưa có giờ"
+              >
+                ⏱ Điền giờ trung bình
+              </button>
+            )}
+            <button type="button" className="btn" onClick={sortByTime} title="Xếp món trong mỗi khung theo giờ mua, sớm trước">
+              ⇅ Xếp theo giờ
+            </button>
+          </div>
+          <p className="text-xs text-text/50">
+            Bấm khung để lắp trang bị · bấm một món để sửa giờ, bán, phù phép, chú thích, chuyển khung
+            <span className="hidden md:inline"> · kéo tiêu đề để dời khung, kéo góc ◢ để đổi cỡ · kéo món (cả từ bảng chọn) thả vào khung bất kỳ · món đang chọn: ← → đổi chỗ, Delete bỏ</span>
             <span className="md:hidden"> · sắp xếp khung trên máy tính</span>
-          </span>
+          </p>
+          {notice && <p className="text-xs text-gold">{notice}</p>}
         </div>
       )}
 
@@ -662,7 +839,10 @@ export function ItemBoard({
                 key={g.id}
                 onClick={() => {
                   if (dragged.current) dragged.current = false;
-                  else if (edit) setSelected(g.id);
+                  else if (edit) {
+                    setSelected(g.id);
+                    setPicked(null);
+                  }
                 }}
                 // Thả trang bị ở bất kỳ đâu trong khung (tiêu đề, chú thích, chỗ trống) = thêm vào cuối khung
                 onDragOver={
@@ -720,7 +900,7 @@ export function ItemBoard({
                       </span>
                       <input
                         value={g.name}
-                        onChange={(e) => update(g.id, { name: e.target.value })}
+                        onChange={(e) => update(g.id, { name: e.target.value }, `name:${g.id}`)}
                         onPointerDown={(e) => e.stopPropagation()}
                         className="min-w-0 flex-1 cursor-text rounded bg-transparent px-1 text-sm font-bold text-white outline-none focus:bg-black/40 md:field-sizing-content md:max-w-[60%] md:flex-none"
                         aria-label="Tên khung"
@@ -747,10 +927,13 @@ export function ItemBoard({
                       onPointerDown={(e) => e.stopPropagation()}
                       onClick={(e) => {
                         e.stopPropagation();
-                        if (confirm(`Xoá khung "${g.name}"?`)) onChange?.(arrange(groups.filter((x) => x.id !== g.id)));
+                        commit(arrange(groups.filter((x) => x.id !== g.id)));
+                        if (selected === g.id) setSelected(null);
+                        flash(`Đã xoá khung “${g.name}” (Ctrl+Z để hoàn tác).`);
                       }}
                       className="text-text/40 hover:text-danger"
                       aria-label={`Xoá khung ${g.name}`}
+                      title="Xoá khung (hoàn tác được)"
                     >
                       ✕
                     </button>
@@ -759,7 +942,7 @@ export function ItemBoard({
                 {edit ? (
                   <textarea
                     value={g.note ?? ""}
-                    onChange={(e) => update(g.id, { note: e.target.value })}
+                    onChange={(e) => update(g.id, { note: e.target.value }, `note:${g.id}`)}
                     onClick={(e) => e.stopPropagation()}
                     placeholder="Chú thích khung…"
                     rows={2}
@@ -797,10 +980,18 @@ export function ItemBoard({
                             }
                           : undefined
                       }
-                      onRemove={edit ? () => update(g.id, { items: g.items.filter((id) => id !== item.id) }) : undefined}
+                      onRemove={edit ? () => removeItem(g, item.id) : undefined}
                       note={g.itemNotes?.[item.id]}
-                      onNote={edit ? (v) => update(g.id, { itemNotes: { ...g.itemNotes, [item.id]: v } }) : undefined}
-                      onTime={edit ? (v) => update(g.id, { times: { ...g.times, [item.id]: v } }) : undefined}
+                      picked={edit && picked === item.id && pickedGroup?.id === g.id}
+                      onPick={
+                        edit
+                          ? () => {
+                              setSelected(g.id);
+                              setPicked(item.id);
+                            }
+                          : undefined
+                      }
+                      onTime={edit ? (v) => update(g.id, { times: { ...g.times, [item.id]: v } }, `time:${g.id}:${item.id}`) : undefined}
                       onToggleSell={
                         edit
                           ? () =>
@@ -830,20 +1021,6 @@ export function ItemBoard({
           })}
       </div>
 
-      {!edit && optCount > 0 && (
-        <button
-          type="button"
-          onClick={() => setShowOpt((v) => !v)}
-          aria-expanded={showOpt}
-          className="mt-3 flex w-full items-center justify-between gap-3 rounded-lg border border-dashed border-white/15 bg-white/[0.02] px-4 py-2.5 text-left text-sm hover:border-gold/50 hover:bg-white/[0.04]"
-        >
-          <span>
-            <span className="font-bold text-white">Đồ tuỳ trận</span>
-            <span className="text-text/60"> · khắc chế, thay thế, tuỳ chọn ({optCount} khung). Đủ đồ chính rồi hãy xem.</span>
-          </span>
-          <span className="shrink-0 text-gold">{showOpt ? "Thu gọn ▴" : "Xem thêm ▾"}</span>
-        </button>
-      )}
 
       {edit && sel && (
         <ItemPicker
@@ -851,16 +1028,46 @@ export function ItemBoard({
           itemMap={itemMap}
           abilities={abilities}
           group={sel}
-          onClose={() => setSelected(null)}
-          onToggle={(id) =>
-            update(sel.id, { items: sel.items.includes(id) ? sel.items.filter((x) => x !== id) : [...sel.items, id] })
-          }
+          groups={groups}
+          usage={usage}
+          onClose={() => {
+            setSelected(null);
+            setPicked(null);
+          }}
+          onToggle={(id) => {
+            if (sel.items.includes(id)) removeItem(sel, id);
+            else {
+              update(sel.id, withItem(sel, id, [...sel.items, id]));
+              setPicked(id);
+            }
+          }}
           onImbue={(id, slot) => update(sel.id, { imbue: { ...sel.imbue, [id]: slot } })}
           onDragItem={(id) => {
             itemDrag.current = id == null ? null : { from: PICKER, id };
             if (id == null) setDropAt(null);
           }}
-        />
+        >
+          {picked != null && pickedGroup && itemMap.get(picked) && (
+            <ItemInspector
+              key={`${pickedGroup.id}:${picked}`}
+              item={itemMap.get(picked)!}
+              group={pickedGroup}
+              groups={groups}
+              abilities={abilities}
+              stat={usage?.[picked]}
+              avg={avgMin(picked)}
+              onPatch={(p, key) => update(pickedGroup.id, p, key)}
+              onShift={(dir) => shift(pickedGroup, picked, dir)}
+              onMove={(toId) => {
+                itemDrag.current = { from: pickedGroup.id, id: picked };
+                moveItem(toId);
+                setSelected(toId);
+              }}
+              onRemove={() => removeItem(pickedGroup, picked)}
+              onClose={() => setPicked(null)}
+            />
+          )}
+        </ItemPicker>
       )}
     </div>
   );
@@ -874,25 +1081,40 @@ function ItemPicker({
   itemMap,
   abilities,
   group,
+  groups,
+  usage,
   onToggle,
   onImbue,
   onClose,
   onDragItem,
+  children,
 }: {
   items: Item[] | null;
   itemMap: Map<number, Item>;
   abilities: Item[];
   group: ItemGroup;
+  groups: ItemGroup[];
+  usage?: Record<number, UsageStat>;
   onToggle: (id: number) => void;
   onImbue: (itemId: number, slot: number) => void;
   onClose: () => void;
   /** Bắt đầu (id) / kết thúc (null) kéo một món từ bảng sang khung bất kỳ */
   onDragItem: (id: number | null) => void;
+  /** Bảng sửa món đang chọn (đặt trên cùng) */
+  children?: React.ReactNode;
 }) {
   const imbued = group.items.map((id) => itemMap.get(id)).filter((i): i is Item => Boolean(i && isImbue(i)));
   const [slot, setSlot] = useState<Slot | "all">("all");
   const [q, setQ] = useState("");
+  const [sort, setSort] = useState<"tier" | "pick">(usage ? "pick" : "tier");
   const f = fold(q.trim());
+  // Món đã nằm ở khung khác → hiện tên khung (tránh lắp trùng)
+  const elsewhere = new Map<number, string[]>();
+  for (const g of groups) if (g.id !== group.id) for (const id of g.items) elsewhere.set(id, [...(elsewhere.get(id) ?? []), g.name]);
+  const pickPct = (id: number) => {
+    const p = usage?.[id]?.pick;
+    return p == null ? null : `${Math.round(p * 100)}%`;
+  };
 
   // Đẩy trang sang trái bằng bề rộng bảng (màn rộng) để khung bên phải không bị che
   useEffect(() => {
@@ -902,7 +1124,10 @@ function ItemPicker({
   const shown = (items ?? []).filter(
     (i) => (slot === "all" || i.slot === slot) && (!f || fold(`${i.name} ${i.nameAlt}`).includes(f)),
   );
-  const tiers = [1, 2, 3, 4].map((t) => shown.filter((i) => i.tier === t));
+  const tiers =
+    sort === "pick"
+      ? [1, 2, 3, 4].map((t) => shown.filter((i) => i.tier === t).sort((a, b) => (usage?.[b.id]?.pick ?? 0) - (usage?.[a.id]?.pick ?? 0)))
+      : [1, 2, 3, 4].map((t) => shown.filter((i) => i.tier === t));
 
   return (
     <aside className="fixed inset-y-0 right-0 z-50 flex w-[min(380px,100vw)] flex-col border-l border-white/10 bg-[#111413] shadow-2xl">
@@ -915,8 +1140,9 @@ function ItemPicker({
           Xong
         </button>
       </header>
+      {children}
       <div className="space-y-2 border-b border-white/10 p-3">
-        <input className="input" placeholder="Tìm trang bị…" value={q} onChange={(e) => setQ(e.target.value)} autoFocus={matchMedia("(pointer: fine)").matches} />
+        <input className="input" placeholder="Tìm trang bị…" value={q} onChange={(e) => setQ(e.target.value)} autoFocus={!children && matchMedia("(pointer: fine)").matches} />
         <div className="flex gap-1">
           {SLOTS.map((s) => (
             <button
@@ -931,6 +1157,27 @@ function ItemPicker({
             </button>
           ))}
         </div>
+        {usage && (
+          <div className="flex items-center gap-1.5 text-xs text-text/55">
+            <span>Xếp:</span>
+            {(
+              [
+                ["pick", "Tướng này hay mua"],
+                ["tier", "Như shop"],
+              ] as const
+            ).map(([k, label]) => (
+              <button
+                key={k}
+                type="button"
+                onClick={() => setSort(k)}
+                aria-pressed={sort === k}
+                className={`rounded px-2 py-0.5 font-semibold ${sort === k ? "bg-white/15 text-white" : "hover:text-white"}`}
+              >
+                {label}
+              </button>
+            ))}
+          </div>
+        )}
       </div>
       {imbued.length > 0 && (
         <div className="space-y-1.5 border-b border-white/10 bg-[#3a3560]/25 p-3">
@@ -969,6 +1216,8 @@ function ItemPicker({
                 {list.map((i) => {
                   const on = group.items.includes(i.id);
                   const st = i.slot ? SLOT_STYLE[i.slot] : null;
+                  const other = elsewhere.get(i.id);
+                  const pct = pickPct(i.id);
                   return (
                     <Hover key={i.id} content={<ItemTooltipCard item={i} />} className="block" tapToOpen={false}>
                       <button
@@ -981,13 +1230,21 @@ function ItemPicker({
                           onDragItem(i.id);
                         }}
                         onDragEnd={() => onDragItem(null)}
-                        title="Bấm để lắp vào khung đang chọn · kéo thả vào khung bất kỳ"
+                        title={`${on ? "Bấm để bỏ khỏi khung" : "Bấm để lắp vào khung đang chọn"} · kéo thả vào khung bất kỳ${
+                          other ? `\nĐã có ở: ${other.join(", ")}` : ""
+                        }${pct ? `\n${pct} số trận của tướng mua món này` : ""}`}
                         className={`relative grid aspect-square w-full place-items-center rounded-md border ${st?.border ?? "border-line"} ${st?.bg ?? ""} ${
-                          on ? "ring-2 ring-gold" : "opacity-85 hover:opacity-100"
+                          on ? "ring-2 ring-gold" : other ? "opacity-45 hover:opacity-100" : "opacity-85 hover:opacity-100"
                         }`}
                       >
                         {i.image && <img src={img(i.image, 96)} alt={i.name} loading="lazy" className="h-[70%] w-[70%] object-contain" />}
                         {on && <span className="absolute right-0.5 top-0 text-xs font-black text-gold">✓</span>}
+                        {!on && other && <span className="absolute right-0.5 top-0 text-[10px] font-black text-text/70">✓</span>}
+                        {pct && (
+                          <span className="absolute bottom-0 left-0 rounded-tr rounded-bl-md bg-black/75 px-0.5 text-[9px] font-bold leading-[12px] text-[#8ff5d2]">
+                            {pct}
+                          </span>
+                        )}
                       </button>
                       {/* Tên dưới icon: điện thoại không rê chuột xem tooltip được */}
                       <span className="mt-0.5 line-clamp-2 break-words text-center text-[10px] leading-tight text-text/60">{i.name}</span>
@@ -1000,5 +1257,153 @@ function ItemPicker({
         )}
       </div>
     </aside>
+  );
+}
+
+const mmss = (s: number) => `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, "0")}`;
+
+/** Bảng sửa món đang chọn: giờ mua, bán khi hết ô, phù phép, chú thích, đổi chỗ, chuyển khung, bỏ */
+function ItemInspector({
+  item,
+  group,
+  groups,
+  abilities,
+  stat,
+  avg,
+  onPatch,
+  onShift,
+  onMove,
+  onRemove,
+  onClose,
+}: {
+  item: Item;
+  group: ItemGroup;
+  groups: ItemGroup[];
+  abilities: Item[];
+  stat?: UsageStat;
+  /** Giờ mua trung bình (phút) để điền nhanh */
+  avg: string | null;
+  onPatch: (p: Partial<ItemGroup>, key?: string) => void;
+  onShift: (dir: -1 | 1) => void;
+  onMove: (toId: string) => void;
+  onRemove: () => void;
+  onClose: () => void;
+}) {
+  const key = String(item.id);
+  const time = group.times?.[key] ?? "";
+  const note = group.itemNotes?.[key] ?? "";
+  const sold = group.sell?.includes(item.id) ?? false;
+  const idx = group.items.indexOf(item.id);
+  const st = item.slot ? SLOT_STYLE[item.slot] : null;
+  const pct = (v: number) => `${(v * 100).toLocaleString("vi-VN", { maximumFractionDigits: 1 })}%`;
+
+  return (
+    <section className="max-h-[55vh] space-y-3 overflow-y-auto border-b border-gold/30 bg-gold/[0.06] p-3" aria-label={`Sửa ${item.name}`}>
+      <div className="flex items-center gap-2.5">
+        <span className={`grid h-11 w-11 shrink-0 place-items-center rounded-md border ${st?.border ?? "border-line"} ${st?.bg ?? "bg-panel-2"}`}>
+          {item.image && <img src={img(item.image, 96)} alt="" className="h-8 w-8 object-contain" />}
+        </span>
+        <div className="min-w-0 flex-1">
+          <p className="truncate font-bold text-white">{item.name}</p>
+          <p className="text-xs text-text/55">
+            {stat ? `Mua ${pct(stat.pick)} trận · thắng ${pct(stat.win)}${stat.buy != null ? ` · mua TB ${mmss(stat.buy)}` : ""}` : "Chưa có số liệu"}
+          </p>
+        </div>
+        <button type="button" onClick={onClose} className="text-text/50 hover:text-white" aria-label="Thôi chọn món" title="Thôi chọn (Esc)">
+          ✕
+        </button>
+      </div>
+
+      <div className="flex flex-wrap items-center gap-2">
+        <span className="w-16 shrink-0 text-xs font-semibold text-text/60">Vị trí</span>
+        <button type="button" className="btn !px-2 !py-1 text-xs" onClick={() => onShift(-1)} disabled={idx <= 0} title="Đổi chỗ sang trái (←)">
+          ◀
+        </button>
+        <span className="text-xs tabular-nums text-text/60">
+          {idx + 1}/{group.items.length}
+        </span>
+        <button type="button" className="btn !px-2 !py-1 text-xs" onClick={() => onShift(1)} disabled={idx >= group.items.length - 1} title="Đổi chỗ sang phải (→)">
+          ▶
+        </button>
+        <select
+          className="input !w-auto min-w-0 flex-1 !py-1 text-xs"
+          value={group.id}
+          onChange={(e) => onMove(e.target.value)}
+          aria-label="Chuyển sang khung"
+          title="Chuyển sang khung khác (giữ giờ, bán, phù phép, chú thích)"
+        >
+          {[...groups]
+            .sort((a, b) => a.y - b.y || a.x - b.x)
+            .map((g) => (
+              <option key={g.id} value={g.id} disabled={g.id !== group.id && g.items.includes(item.id)}>
+                {g.id === group.id ? `Khung: ${g.name}` : `→ ${g.name}${g.items.includes(item.id) ? " (đã có)" : ""}`}
+              </option>
+            ))}
+        </select>
+      </div>
+
+      <div className="flex flex-wrap items-center gap-2">
+        <span className="w-16 shrink-0 text-xs font-semibold text-text/60">Giờ mua</span>
+        <input
+          className="input !w-20 !py-1 text-center text-sm"
+          value={time}
+          maxLength={8}
+          placeholder="phút"
+          onChange={(e) => onPatch({ times: { ...group.times, [key]: e.target.value } }, `time:${group.id}:${key}`)}
+          title="8 · 1-2 (khoảng) · -3 (trước phút 3) · 20+ (sau phút 20)"
+          aria-label="Giờ mua (phút)"
+        />
+        {time.trim() && <BuyTime raw={time} />}
+        {avg && avg !== time.trim() && (
+          <button type="button" className="text-xs font-semibold text-[#8ff5d2] hover:underline" onClick={() => onPatch({ times: { ...group.times, [key]: avg } })}>
+            Dùng TB: {avg} phút
+          </button>
+        )}
+      </div>
+
+      <label className="flex cursor-pointer items-center gap-2 text-sm">
+        <span className="w-16 shrink-0 text-xs font-semibold text-text/60">Bán</span>
+        <input
+          type="checkbox"
+          checked={sold}
+          onChange={() => onPatch({ sell: sold ? group.sell?.filter((x) => x !== item.id) : [...(group.sell ?? []), item.id] })}
+        />
+        <span className={sold ? "text-[#ff8a7a]" : "text-text/70"}>Bán khi hết ô trang bị</span>
+      </label>
+
+      {isImbue(item) && (
+        <div className="flex flex-wrap items-center gap-2">
+          <span className="w-16 shrink-0 text-xs font-semibold text-[#c9b8ff]">Phù phép</span>
+          {[0, 1, 2, 3].map((s) => (
+            <button
+              key={s}
+              type="button"
+              onClick={() => onPatch({ imbue: { ...group.imbue, [key]: s } })}
+              title={abilities[s]?.name ?? `Kỹ năng ${s + 1}`}
+              aria-label={`Phù phép cho ${abilities[s]?.name ?? `kỹ năng ${s + 1}`}`}
+              aria-pressed={group.imbue?.[key] === s}
+              className={`rounded-full ${group.imbue?.[key] === s ? "ring-2 ring-gold" : "opacity-50 hover:opacity-100"}`}
+            >
+              <AbilityDot ability={abilities[s]} slot={s} className="h-7 w-7" />
+            </button>
+          ))}
+        </div>
+      )}
+
+      <label className="block">
+        <span className="mb-1 block text-xs font-semibold text-text/60">Chú thích (hiện khi rê chuột vào món)</span>
+        <textarea
+          className="input field-sizing-content min-h-[3.5rem] text-sm"
+          value={note}
+          rows={2}
+          placeholder="Vì sao mua, khi nào mua, khắc chế gì…"
+          onChange={(e) => onPatch({ itemNotes: { ...group.itemNotes, [key]: e.target.value } }, `inote:${group.id}:${key}`)}
+        />
+      </label>
+
+      <button type="button" className="btn btn-danger w-full !py-1.5 text-sm" onClick={onRemove} title="Bỏ khỏi khung (Delete) · hoàn tác được">
+        Bỏ {item.name} khỏi khung
+      </button>
+    </section>
   );
 }

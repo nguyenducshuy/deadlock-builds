@@ -1,0 +1,313 @@
+import { cache } from "react";
+import { getAnalytics, getHeroes } from "./deadlock";
+import { heroPath } from "./slug";
+
+export type Tier = "S" | "A" | "B" | "C" | "D";
+
+export type LaneStats = {
+  /** Souls của riêng tướng ở phút 15 (đã tách khỏi đồng đội cùng đường) */
+  souls: number;
+  /** Sát thương lên tướng địch tới phút 15 */
+  damage: number;
+  /** Tỉ lệ kết quả đi đường (0-1): thắng / hoà / thua */
+  win: number;
+  draw: number;
+  loss: number;
+  /** Số trận có số liệu phút 15 */
+  games: number;
+};
+
+export type MetaHero = {
+  id: number;
+  name: string;
+  href: string;
+  card: string | null;
+  icon: string | null;
+  tier: Tier;
+  matches: number;
+  /** Tỉ lệ thắng 0-1 */
+  win: number;
+  /** Tỉ lệ được chọn 0-1 (trên số trận) */
+  pick: number;
+  /** Tỉ lệ bị cấm 0-1 (trên số trận có dữ liệu cấm tướng); null nếu chưa có */
+  ban: number | null;
+  // Trung bình mỗi trận
+  kills: number;
+  deaths: number;
+  assists: number;
+  playerDamage: number;
+  damageTaken: number;
+  towerDamage: number;
+  netWorth: number;
+  lastHits: number;
+  denies: number;
+  lane: LaneStats | null;
+};
+
+type Raw = Record<string, unknown>;
+const n = (v: unknown) => (typeof v === "number" && Number.isFinite(v) ? v : 0);
+const rows = (v: unknown) => (Array.isArray(v) ? (v as Raw[]) : []);
+
+/** Chia tier theo thứ hạng tỉ lệ thắng: S 15% đầu · A 25% · B 30% · C 20% · D 10% cuối */
+const TIER_CUTS: [Tier, number][] = [
+  ["S", 0.15],
+  ["A", 0.4],
+  ["B", 0.7],
+  ["C", 0.9],
+  ["D", 1],
+];
+
+/** Tier của mọi tướng đang mở, theo tỉ lệ thắng từ bản lớn gần nhất (tối đa 30 ngày) */
+export const getHeroTiers = cache(async (): Promise<Map<number, Tier>> => {
+  const [heroes, stats] = await Promise.all([getHeroes(), getAnalytics("/hero-stats")]);
+  const active = new Set(heroes.map((h) => h.id));
+  const list = rows(stats)
+    .filter((r) => active.has(n(r.hero_id)) && n(r.matches) > 0)
+    .map((r) => ({ id: n(r.hero_id), win: n(r.wins) / n(r.matches) }))
+    .sort((a, b) => b.win - a.win);
+  const out = new Map<number, Tier>();
+  list.forEach((h, i) => {
+    const rank = (i + 0.5) / list.length;
+    out.set(h.id, TIER_CUTS.find(([, cut]) => rank <= cut)![0]);
+  });
+  return out;
+});
+
+/** Hàm phân phối chuẩn (xấp xỉ erf của Abramowitz–Stegun) */
+function normCdf(x: number) {
+  const t = 1 / (1 + 0.3275911 * (Math.abs(x) / Math.SQRT2));
+  const y = 1 - ((((1.061405429 * t - 1.453152027) * t + 1.421413741) * t - 0.284496736) * t + 0.254829592) * t * Math.exp(-(x * x) / 2);
+  return x >= 0 ? (1 + y) / 2 : (1 - y) / 2;
+}
+
+/** Chênh souls cả cặp ở phút 15 trong khoảng ±mức này = hoà đường */
+export const LANE_DRAW_SOULS = 2000;
+
+/**
+ * deadlock-api chỉ cho số liệu đi đường theo cặp (2 người chung đường). Tách phần của từng tướng bằng
+ * bình phương tối thiểu có trọng số: giá trị cặp ≈ phần tướng A + phần tướng B (lặp Gauss–Seidel).
+ */
+function splitDuo(list: { a: number; b: number; v: number; w: number }[]) {
+  const h = new Map<number, number>();
+  const mean =
+    list.reduce((s, r) => s + r.v * r.w, 0) /
+    Math.max(
+      1,
+      list.reduce((s, r) => s + r.w, 0),
+    );
+  for (const r of list) {
+    h.set(r.a, mean / 2);
+    h.set(r.b, mean / 2);
+  }
+  const by = new Map<number, typeof list>();
+  for (const r of list) for (const id of [r.a, r.b]) by.set(id, [...(by.get(id) ?? []), r]);
+  for (let it = 0; it < 60; it++)
+    for (const [id, rs] of by) {
+      let num = 0;
+      let den = 0;
+      for (const r of rs) {
+        const other = r.a === id ? r.b : r.a;
+        num += (r.v - h.get(other)!) * r.w;
+        den += r.w;
+      }
+      if (den) h.set(id, num / den);
+    }
+  return h;
+}
+
+type DuoRow = {
+  a: number;
+  b: number;
+  w: number;
+  value: number;
+  diff: number;
+  std: number;
+};
+function duoRows(data: unknown, stat: string): DuoRow[] {
+  return rows(data)
+    .map((r) => {
+      const ids = Array.isArray(r.hero_ids) ? (r.hero_ids as number[]) : [];
+      const s = (r.stats as Record<string, Raw> | undefined)?.[stat];
+      return {
+        a: ids[0],
+        b: ids[1],
+        w: n(r.sample_matches),
+        value: n(s?.value),
+        diff: n(s?.diff),
+        std: n(s?.diff_std),
+      };
+    })
+    .filter((r) => r.a && r.b && r.w > 0 && r.a !== r.b);
+}
+
+/** Số liệu đi đường (phút 15) theo tướng */
+async function getLaneStats(): Promise<Map<number, LaneStats>> {
+  // Gọi lần lượt: gọi cùng lúc cả bảng nhiều chỉ số hay bị deadlock-api trả 504
+  const souls = await getAnalytics("/lane-matchup-stats?group_by=hero_ids&stats=net_worth");
+  const dmg = await getAnalytics("/lane-matchup-stats?group_by=hero_ids&stats=player_damage");
+  const sRows = duoRows(souls, "net_worth");
+  const dRows = duoRows(dmg, "player_damage");
+  const out = new Map<number, LaneStats>();
+  if (!sRows.length) return out;
+  const soulsBy = splitDuo(sRows.map((r) => ({ a: r.a, b: r.b, v: r.value, w: r.w })));
+  const dmgBy = dRows.length ? splitDuo(dRows.map((r) => ({ a: r.a, b: r.b, v: r.value, w: r.w }))) : new Map<number, number>();
+  // Kết quả đường: coi chênh souls của mỗi cặp ~ phân phối chuẩn (trung bình, độ lệch chuẩn từ API)
+  const acc = new Map<number, { win: number; draw: number; loss: number; w: number }>();
+  for (const r of sRows) {
+    const sd = Math.max(1, r.std);
+    const loss = normCdf((-LANE_DRAW_SOULS - r.diff) / sd);
+    const win = 1 - normCdf((LANE_DRAW_SOULS - r.diff) / sd);
+    for (const id of [r.a, r.b]) {
+      const x = acc.get(id) ?? { win: 0, draw: 0, loss: 0, w: 0 };
+      x.win += win * r.w;
+      x.loss += loss * r.w;
+      x.draw += (1 - win - loss) * r.w;
+      x.w += r.w;
+      acc.set(id, x);
+    }
+  }
+  for (const [id, x] of acc)
+    out.set(id, {
+      souls: soulsBy.get(id) ?? 0,
+      damage: dmgBy.get(id) ?? 0,
+      win: x.win / x.w,
+      draw: x.draw / x.w,
+      loss: x.loss / x.w,
+      games: Math.round(x.w),
+    });
+  return out;
+}
+
+/** Toàn bộ số liệu trang Meta */
+export async function getMeta(): Promise<MetaHero[] | null> {
+  const [heroes, stats, bans, tiers, lane] = await Promise.all([
+    getHeroes(),
+    getAnalytics("/hero-stats"),
+    getAnalytics("/hero-ban-stats"),
+    getHeroTiers(),
+    getLaneStats().catch(() => new Map<number, LaneStats>()),
+  ]);
+  const list = rows(stats);
+  if (!heroes.length || !list.length) return null;
+  const byId = new Map(list.map((r) => [n(r.hero_id), r]));
+  const banBy = new Map(rows(bans).filter((r) => n(r.matches) > 0).map((r) => [n(r.hero_id), n(r.bans) / n(r.matches)]));
+  // Mỗi trận 12 người → tổng lượt chọn / 12 = số trận
+  const totalMatches = heroes.reduce((s, h) => s + n(byId.get(h.id)?.matches), 0) / 12;
+  return heroes
+    .filter((h) => n(byId.get(h.id)?.matches) > 0)
+    .map((h) => {
+      const r = byId.get(h.id)!;
+      const m = n(r.matches);
+      const per = (k: string) => n(r[k]) / m;
+      return {
+        id: h.id,
+        name: h.name,
+        href: heroPath(h.name),
+        card: h.card,
+        icon: h.icon,
+        tier: tiers.get(h.id) ?? "B",
+        matches: m,
+        win: n(r.wins) / m,
+        pick: totalMatches ? m / totalMatches : 0,
+        ban: banBy.get(h.id) ?? null,
+        kills: per("total_kills"),
+        deaths: per("total_deaths"),
+        assists: per("total_assists"),
+        playerDamage: per("total_player_damage"),
+        damageTaken: per("total_player_damage_taken"),
+        towerDamage: per("total_boss_damage"),
+        netWorth: per("total_net_worth"),
+        lastHits: per("total_last_hits"),
+        denies: per("total_denies"),
+        lane: lane.get(h.id) ?? null,
+      };
+    });
+}
+
+// ---------------- Cặp đi đường: đi đường so với cả trận ----------------
+
+export type DuoKind = "snowball" | "scales" | "bully" | "struggles" | "even";
+
+export type Duo = {
+  a: number;
+  b: number;
+  matches: number;
+  /** Tỉ lệ thắng cả trận 0-1 */
+  win: number;
+  /** Souls cả cặp hơn cặp địch ở phút 15 */
+  souls: number;
+  /** Thắng hơn mức kỳ vọng từ lợi thế đường (điểm %) */
+  extra: number;
+  kind: DuoKind;
+};
+
+/** Ngưỡng phân nhóm: hơn/kém từ 400 souls ở phút 15, thắng hơn/kém kỳ vọng từ 4 điểm % */
+export const DUO_SOULS = 400;
+export const DUO_EXTRA = 4;
+export const DUO_MIN_MATCHES = 1000;
+
+export function duoKind(souls: number, extra: number): DuoKind {
+  if (extra >= DUO_EXTRA) return souls >= DUO_SOULS ? "snowball" : "scales";
+  if (extra <= -DUO_EXTRA) {
+    if (souls >= DUO_SOULS) return "bully";
+    if (souls <= -DUO_SOULS) return "struggles";
+  }
+  return "even";
+}
+
+/**
+ * Mỗi cặp: chênh souls với cặp địch ở phút 15 và tỉ lệ thắng cả trận. "Thắng hơn kỳ vọng" = tỉ lệ thắng
+ * trừ đi tỉ lệ thắng mà lợi thế souls đó thường mang lại (hồi quy tuyến tính trên mọi cặp, trọng số số trận).
+ */
+export async function getDuos(): Promise<Duo[]> {
+  const [heroes, data] = await Promise.all([
+    getHeroes(),
+    // Cùng URL với số liệu đi đường của tướng → dùng chung cache
+    getAnalytics("/lane-matchup-stats?group_by=hero_ids&stats=net_worth"),
+  ]);
+  const active = new Set(heroes.map((h) => h.id));
+  const list = rows(data)
+    .map((r) => {
+      const ids = Array.isArray(r.hero_ids) ? (r.hero_ids as number[]) : [];
+      return {
+        a: ids[0],
+        b: ids[1],
+        m: n(r.matches_played),
+        w: n(r.wins),
+        d: n(r.net_worth_diff),
+      };
+    })
+    .filter((r) => active.has(r.a) && active.has(r.b) && r.a !== r.b && r.m > 0);
+  if (!list.length) return [];
+  let W = 0,
+    Sx = 0,
+    Sy = 0,
+    Sxx = 0,
+    Sxy = 0;
+  for (const r of list) {
+    const y = r.w / r.m;
+    W += r.m;
+    Sx += r.m * r.d;
+    Sy += r.m * y;
+    Sxx += r.m * r.d * r.d;
+    Sxy += r.m * r.d * y;
+  }
+  const den = W * Sxx - Sx * Sx;
+  const slope = den ? (W * Sxy - Sx * Sy) / den : 0;
+  const base = (Sy - slope * Sx) / W;
+  return list
+    .filter((r) => r.m >= DUO_MIN_MATCHES)
+    .map((r) => {
+      const win = r.w / r.m;
+      const extra = (win - (base + slope * r.d)) * 100;
+      return {
+        a: r.a,
+        b: r.b,
+        matches: r.m,
+        win,
+        souls: r.d,
+        extra,
+        kind: duoKind(r.d, extra),
+      };
+    });
+}

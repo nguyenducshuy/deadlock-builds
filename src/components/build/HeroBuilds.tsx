@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useRef, useState, useTransition } from "react";
 import { deleteBuild, saveBuild, setRecommended } from "@/app/admin/actions";
 import { createClient } from "@/lib/supabase/client";
-import type { Build, Item, ItemGroup } from "@/lib/types";
+import type { Build, Item, ItemGroup, UsageStat } from "@/lib/types";
 import { useIsAdmin } from "@/lib/useIsAdmin";
 import { Hover } from "../Hover";
 import { ItemBoard, withLayout } from "./ItemBoard";
@@ -62,6 +62,7 @@ export function HeroBuilds({
   unlockAt,
   published,
   items,
+  usage,
 }: {
   heroId: number;
   heroName: string;
@@ -72,6 +73,8 @@ export function HeroBuilds({
   unlockAt?: number[];
   published: Build[];
   items: Item[] | null;
+  /** Số liệu mua trang bị của tướng (admin: điền giờ trung bình, xếp bảng chọn đồ) */
+  usage?: Record<number, UsageStat>;
 }) {
   const isAdmin = useIsAdmin();
   const [builds, setBuilds] = useState<Build[]>(() => sortBuilds(published.map(prep)));
@@ -186,6 +189,29 @@ export function HeroBuilds({
       setActiveId(null);
     });
   };
+
+  // Admin: Ctrl+S lưu build đang mở; rời trang khi còn build chưa lưu thì trình duyệt hỏi lại
+  const saveRef = useRef<() => void>(() => {});
+  saveRef.current = () => {
+    if (active && dirty.has(active.id) && !pending) save(active);
+  };
+  useEffect(() => {
+    if (!isAdmin) return;
+    const onKey = (e: KeyboardEvent) => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "s") {
+        e.preventDefault();
+        saveRef.current();
+      }
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [isAdmin]);
+  useEffect(() => {
+    if (!dirty.size) return;
+    const warn = (e: BeforeUnloadEvent) => e.preventDefault();
+    window.addEventListener("beforeunload", warn);
+    return () => window.removeEventListener("beforeunload", warn);
+  }, [dirty.size]);
 
   if (!builds.length && !isAdmin) return <p className="text-sm text-muted">Chưa có build nào cho {heroName}.</p>;
 
@@ -302,7 +328,7 @@ export function HeroBuilds({
                 {isRec(active) ? "★ Đang Khuyên dùng" : "☆ Đặt Khuyên dùng"}
               </button>
               <button type="button" className="btn btn-primary" disabled={pending || !dirty.has(active.id)} onClick={() => save(active)}>
-                {pending ? "Đang lưu…" : dirty.has(active.id) ? "Lưu" : "Đã lưu"}
+                {pending ? "Đang lưu…" : dirty.has(active.id) ? "Lưu (Ctrl+S)" : "Đã lưu"}
               </button>
               <button type="button" className="btn btn-danger" disabled={pending} onClick={() => remove(active)}>
                 Xoá build
@@ -344,6 +370,8 @@ export function HeroBuilds({
           <div>
             <h3 className="mb-2 font-display text-xl text-white">Trang bị</h3>
             <ItemBoard
+              key={active.id}
+              usage={usage}
               groups={active.item_groups}
               items={items}
               abilities={abilities}
@@ -352,7 +380,19 @@ export function HeroBuilds({
             />
           </div>
 
-          {active.notes && (
+          {isAdmin && (
+            <div>
+              <h3 className="mb-2 font-display text-xl text-white">Hướng dẫn</h3>
+              <textarea
+                className="input field-sizing-content min-h-40 leading-relaxed"
+                value={active.notes ?? ""}
+                onChange={(e) => patch({ notes: e.target.value })}
+                placeholder={"Mỗi đoạn cách nhau một dòng trống. “Tiêu đề: nội dung” sẽ in đậm phần tiêu đề. Vd: Đi lane: …"}
+                aria-label="Hướng dẫn chơi lối này"
+              />
+            </div>
+          )}
+          {!isAdmin && active.notes && (
             <div id="huong-dan">
               <h3 className="mb-2 font-display text-xl text-white">Hướng dẫn</h3>
               <div className="space-y-3 rounded-lg border border-white/10 bg-white/[0.03] p-4 leading-relaxed text-text/80 [overflow-wrap:anywhere]">

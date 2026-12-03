@@ -12,6 +12,8 @@ import { HeroItems } from "./HeroItems";
 import { HeroMatchups } from "./HeroMatchups";
 import { StatPanel, type PanelId } from "./HeroStatPanels";
 import { Hover } from "./Hover";
+import { TierBadge } from "./TierBadge";
+import type { Tier } from "@/lib/meta";
 import { AbilityTooltipCard } from "./tooltips";
 
 export type HeroTile = {
@@ -21,7 +23,8 @@ export type HeroTile = {
   role: string;
   tags: string[];
   complexity: number | null;
-  builds: number;
+  /** Tier theo tỉ lệ thắng (trang Meta) */
+  tier: Tier | null;
 };
 
 const fold = (s: string) =>
@@ -253,7 +256,7 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
                     onPointerEnter={() => load(h.id)}
                     onFocus={() => load(h.id)}
                     aria-pressed={active}
-                    aria-label={`${h.name}${h.builds ? `, ${h.builds} build` : ""}`}
+                    aria-label={`${h.name}${h.tier ? `, tier ${h.tier}` : ""}`}
                     title={h.name}
                     className={`group relative aspect-[5/8] overflow-hidden rounded-[3px] bg-[#2b2f2f] p-[3px] shadow-[0_4px_10px_rgba(0,0,0,0.6)] ring-2 transition duration-150 ${
                       active
@@ -274,9 +277,9 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
                         <span className="h-5 w-5 animate-spin rounded-full border-2 border-white/30 border-t-white" />
                       </span>
                     )}
-                    {h.builds > 0 && (
-                      <span className="absolute right-0.5 top-0.5 rounded-sm bg-gold px-1 text-[9px] font-black text-[#17130b]">
-                        {h.builds}
+                    {h.tier && (
+                      <span className="absolute right-0.5 top-0.5">
+                        <TierBadge tier={h.tier} className="h-4 w-4 text-[10px]" />
                       </span>
                     )}
                     <span className="absolute inset-x-0 bottom-0 flex justify-center bg-gradient-to-t from-black/70 to-transparent pb-1 pt-2">
@@ -286,7 +289,7 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
                 );
               })}
             </div>
-            <p className="mt-3 text-xs text-white/45">Bấm vào tướng để xem · số vàng ở góc = số build · vạch dưới = độ khó.</p>
+            <p className="mt-3 text-xs text-white/45">Bấm vào tướng để xem · chữ ở góc = tier (<a href="/meta" className="underline hover:text-white">xem Meta</a>) · vạch dưới = độ khó.</p>
           </div>
 
           {/* --- Ảnh lớn + tên + kỹ năng + bảng chỉ số --- */}
@@ -459,6 +462,7 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
               unlockAt={d.boons.unlockAt}
               published={builds}
               items={heroItems}
+              usage={payload.usage}
             />
           </div>
         </Section>

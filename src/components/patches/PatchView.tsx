@@ -1,0 +1,267 @@
+"use client";
+
+import Link from "next/link";
+import { useState } from "react";
+import { ItemIcon } from "@/components/ItemIcon";
+import { img } from "@/lib/img";
+import type { Change, ChangeKind, Entity, GeneralTopic, Patch, PatchSummary } from "@/lib/patches";
+import { KIND, ago, viDate } from "./style";
+
+/** "A → B" và % thay đổi */
+function Delta({ c, color }: { c: Change; color: string }) {
+  if (!c.to) return null;
+  return (
+    <span className="inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-md bg-black/30 px-1.5 py-0.5 text-xs font-bold tabular-nums ring-1 ring-white/5">
+      {c.from && (
+        <>
+          <span className="text-text/50">{c.from}</span>
+          <span className="text-text/35">→</span>
+        </>
+      )}
+      <span style={{ color }}>{c.to}</span>
+      {c.pct != null && Math.abs(c.pct) >= 0.5 && Number.isFinite(c.pct) && (
+        <span className="font-semibold text-text/45">
+          {c.pct > 0 ? "+" : "−"}
+          {Math.abs(c.pct) >= 10 ? Math.round(Math.abs(c.pct)) : Math.abs(c.pct).toFixed(1).replace(".0", "")}%
+        </span>
+      )}
+    </span>
+  );
+}
+
+function Row({ c, en, neutral = false }: { c: Change; en: boolean; neutral?: boolean }) {
+  const k = KIND[c.kind];
+  const color = neutral && c.kind !== "fix" ? "#e9e4d8" : k.color;
+  return (
+    <li className="flex gap-2 py-1.5 text-[13px] leading-snug text-text/85">
+      <span className="mt-px w-3 shrink-0 text-center text-[10px]" style={{ color: neutral && c.kind !== "fix" ? "#8e9993" : k.color }} title={k.label} aria-label={k.label}>
+        {neutral && c.kind !== "fix" ? "•" : k.sym}
+      </span>
+      <div className="min-w-0 flex-1">
+        <div className="flex flex-wrap items-start justify-between gap-x-2 gap-y-1">
+          <span className="min-w-0 flex-1 basis-56">
+            {c.tier && <span className="mr-1.5 rounded bg-white/10 px-1 py-px text-[10px] font-bold text-text/80">{c.tier}</span>}
+            {en ? c.en : c.vi}
+          </span>
+          <Delta c={c} color={color} />
+        </div>
+        {c.notes.map((n, i) => (
+          <p key={i} className="mt-1 border-l-2 border-white/10 pl-2 text-xs text-text/50">
+            {n}
+          </p>
+        ))}
+      </div>
+    </li>
+  );
+}
+
+function EntityCard({ e, en }: { e: Entity; en: boolean }) {
+  const k = KIND[e.verdict];
+  return (
+    <article className="mb-3 break-inside-avoid rounded-xl border border-white/[0.07] bg-black/20 p-3">
+      <header className="flex items-center gap-2.5">
+        {e.type === "item" ? (
+          <ItemIcon item={e.item} size={40} />
+        ) : (
+          e.image && <img src={img(e.image, 96)} alt="" className="h-10 w-10 rounded-lg object-cover ring-2" style={{ ["--tw-ring-color" as string]: k.color }} loading="lazy" />
+        )}
+        <div className="min-w-0 flex-1">
+          <div className="truncate font-display text-base leading-tight text-white">{e.name}</div>
+          <div className="flex items-center gap-2 text-[11px]">
+            {e.buffs > 0 && <span className="font-bold text-[#5fd07a]">▲ {e.buffs}</span>}
+            {e.nerfs > 0 && <span className="font-bold text-[#ef5a4c]">▼ {e.nerfs}</span>}
+            {e.sub && <span className="truncate text-text/45">{e.sub}</span>}
+          </div>
+        </div>
+        {e.type === "hero" && (
+          <Link href={e.href} className="shrink-0 rounded-md px-2 py-1 text-xs font-semibold text-gold hover:bg-gold/10">
+            Build →
+          </Link>
+        )}
+      </header>
+      <div className="mt-2 space-y-1">
+        {e.groups.map((g, i) => (
+          <div key={i}>
+            {g.label && (
+              <div className="mt-1.5 flex items-center gap-1.5 text-xs font-bold text-text/70">
+                {g.icon && <img src={img(g.icon, 64)} alt="" className="h-4 w-4 object-contain" loading="lazy" />}
+                {g.label}
+              </div>
+            )}
+            <ul className="divide-y divide-white/[0.04]">
+              {g.changes.map((c, j) => (
+                <Row key={j} c={c} en={en} />
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+    </article>
+  );
+}
+
+const SECTIONS: { id: ChangeKind; title: string }[] = [
+  { id: "nerf", title: "Giảm sức mạnh" },
+  { id: "adjust", title: "Điều chỉnh" },
+  { id: "buff", title: "Tăng sức mạnh" },
+  { id: "fix", title: "Sửa lỗi & hiển thị" },
+];
+
+function Section({ id, title, list, en }: { id: ChangeKind; title: string; list: Entity[]; en: boolean }) {
+  const k = KIND[id];
+  const heroes = list.filter((e) => e.type === "hero").length;
+  const items = list.length - heroes;
+  return (
+    <section id={`muc-${id}`} className="scroll-mt-32 overflow-hidden rounded-2xl border border-white/[0.08] bg-panel/70">
+      <h2
+        className="flex items-center gap-2 border-b px-4 py-2.5 font-display text-lg uppercase tracking-wide"
+        style={{ color: k.color, borderColor: `${k.color}33`, background: `linear-gradient(90deg, ${k.color}26, transparent 70%)` }}
+      >
+        <span className="text-sm">{k.sym}</span>
+        {title}
+        <span className="ml-auto font-sans text-xs font-semibold normal-case tracking-normal text-text/50">
+          {[heroes && `${heroes} tướng`, items && `${items} trang bị`].filter(Boolean).join(" · ")}
+        </span>
+      </h2>
+      <div className="columns-1 gap-3 p-3 md:columns-2 xl:columns-3">
+        {list.map((e) => (
+          <EntityCard key={e.key} e={e} en={en} />
+        ))}
+      </div>
+    </section>
+  );
+}
+
+function General({ topics, en }: { topics: GeneralTopic[]; en: boolean }) {
+  return (
+    <section className="space-y-3">
+      <h2 className="font-display text-2xl text-white">Thay đổi chung</h2>
+      <div className="columns-1 gap-3 lg:columns-2">
+        {topics.map((t) => (
+          <article key={t.key} className="mb-3 break-inside-avoid rounded-xl border border-white/[0.07] bg-panel/70 p-4">
+            <h3 className="mb-1 flex items-baseline justify-between font-display text-base uppercase tracking-wide text-gold">
+              {t.label}
+              <span className="font-sans text-xs font-normal normal-case tracking-normal text-text/40">{t.changes.length}</span>
+            </h3>
+            <ul className="divide-y divide-white/[0.04]">
+              {t.changes.map((c, i) => (
+                <Row key={i} c={c} en={en} neutral />
+              ))}
+            </ul>
+          </article>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+function Nav({ p, dir }: { p: PatchSummary | null; dir: "older" | "newer" }) {
+  if (!p) return <span />;
+  return (
+    <Link
+      href={`/patches/${p.slug}`}
+      className={`group flex min-w-0 flex-col rounded-xl border border-white/[0.07] bg-panel/70 px-4 py-3 hover:border-white/15 ${dir === "newer" ? "items-end text-right" : ""}`}
+    >
+      <span className="text-[11px] uppercase tracking-wider text-text/45">{dir === "older" ? "← Bản trước" : "Bản sau →"}</span>
+      <span className="truncate text-sm font-semibold text-white group-hover:text-gold">{p.title}</span>
+    </Link>
+  );
+}
+
+export function PatchView({ patch, newer, older }: { patch: Patch; newer: PatchSummary | null; older: PatchSummary | null }) {
+  const [en, setEn] = useState(false);
+  const groups = SECTIONS.map((s) => ({
+    ...s,
+    list: patch.entities
+      .filter((e) => e.verdict === s.id)
+      // Tướng trước, rồi trang bị; mỗi nhóm theo tên
+      .sort((a, b) => (a.type === b.type ? a.name.localeCompare(b.name) : a.type === "hero" ? -1 : 1)),
+  })).filter((s) => s.list.length);
+  const hasChanges = groups.length > 0 || patch.generalTopics.length > 0;
+
+  return (
+    <div className="space-y-6">
+      <nav className="text-sm text-text/50">
+        <Link href="/patches" className="hover:text-gold">
+          Cập nhật
+        </Link>
+        <span className="mx-1.5">/</span>
+        <span className="text-text/80">{patch.title}</span>
+      </nav>
+
+      <header className="flex flex-wrap items-end justify-between gap-4">
+        <div className="min-w-0">
+          <p className="text-xs font-semibold uppercase tracking-wider text-text/50">
+            {viDate(patch.date)} · <span suppressHydrationWarning>{ago(patch.date)}</span>
+            {patch.kind === "big" && <span className="ml-2 rounded bg-gold px-1.5 py-0.5 text-[10px] font-bold text-[#17130b]">Bản lớn</span>}
+          </p>
+          <h1 className="mt-1 font-display text-3xl text-white sm:text-4xl">{patch.title}</h1>
+          {groups.length > 0 && (
+            <div className="mt-3 flex flex-wrap gap-2">
+              {groups.map((g) => (
+                <a
+                  key={g.id}
+                  href={`#muc-${g.id}`}
+                  className="rounded-lg px-3 py-1.5 text-sm font-bold ring-1 ring-inset transition hover:brightness-125"
+                  style={{ color: KIND[g.id].color, background: `${KIND[g.id].color}14`, ["--tw-ring-color" as string]: `${KIND[g.id].color}40` }}
+                >
+                  {KIND[g.id].sym} {g.list.length} {KIND[g.id].short.toLowerCase()}
+                </a>
+              ))}
+            </div>
+          )}
+        </div>
+        <div className="flex items-center gap-2">
+          {hasChanges && (
+            <button
+              type="button"
+              onClick={() => setEn((v) => !v)}
+              aria-pressed={en}
+              className={`rounded-lg px-3 py-1.5 text-sm font-semibold ring-1 ring-inset transition ${en ? "bg-gold text-[#17130b] ring-gold" : "text-text/70 ring-white/10 hover:text-white"}`}
+            >
+              Câu gốc tiếng Anh
+            </button>
+          )}
+          <a href={patch.link} target="_blank" rel="noreferrer" className="rounded-lg px-3 py-1.5 text-sm font-semibold text-text/70 ring-1 ring-inset ring-white/10 hover:text-white">
+            Steam ↗
+          </a>
+        </div>
+      </header>
+
+      {patch.article.length > 0 && (
+        <article className="max-w-3xl space-y-3 text-[15px] leading-relaxed text-text/80">
+          {patch.article.map((b, i) =>
+            b.t === "img" ? (
+              <img key={i} src={b.src} alt="" className="w-full rounded-xl" loading="lazy" />
+            ) : b.t === "h" ? (
+              <h2 key={i} className="pt-2 font-display text-xl text-white">
+                {b.text}
+              </h2>
+            ) : b.t === "li" ? (
+              <p key={i} className="pl-4 before:-ml-4 before:mr-2 before:text-gold before:content-['•']">
+                {b.text}
+              </p>
+            ) : (
+              <p key={i}>{b.text}</p>
+            ),
+          )}
+        </article>
+      )}
+
+      {groups.map((g) => (
+        <Section key={g.id} id={g.id} title={g.title} list={g.list} en={en} />
+      ))}
+
+      {patch.generalTopics.length > 0 && <General topics={patch.generalTopics} en={en} />}
+
+      {hasChanges && (
+        <p className="text-xs text-text/40">Tăng / giảm sức mạnh được xếp tự động theo câu chữ ghi chú; câu có cả hai chiều được tính là điều chỉnh.</p>
+      )}
+
+      <div className="grid grid-cols-2 gap-3">
+        <Nav p={older} dir="older" />
+        <Nav p={newer} dir="newer" />
+      </div>
+    </div>
+  );
+}

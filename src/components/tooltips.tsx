@@ -149,20 +149,19 @@ function AbilityPointIcon({ className = "h-3.5 w-3.5" }: { className?: string })
 
 function StatBox({ s, box, label = "text-white/90" }: { s: Stat; box: string; label?: string }) {
   return (
-    <div className={`relative flex min-h-[78px] flex-col items-center justify-center rounded px-2 py-2.5 text-center ring-1 ring-inset ${box}`}>
+    <div className={`relative flex min-h-[86px] flex-col items-center justify-center rounded px-2 py-3 text-center ring-1 ring-inset ${box}`}>
+      {/* Hệ số như trong game: ngôi sao to ở góc trên phải, "× 1,5" nằm dưới bên trái ngôi sao */}
       {s.scale && (
         <span
-          className={`absolute right-1.5 top-1 flex items-center gap-0.5 text-[11px] font-bold ${
-            s.scale.kind === "spirit" ? "text-[#d2b8ff]" : "text-[#ffc58a]"
-          }`}
+          className={`absolute -top-1.5 right-0.5 flex items-end ${s.scale.kind === "spirit" ? "text-[#c9a8ff]" : "text-[#ffb36b]"}`}
           title={s.scale.kind === "spirit" ? "Nhân theo Sức Mạnh Phép" : "Nhân theo Sát Thương Vũ Khí"}
         >
-          <span className="opacity-80">×{s.scale.factor}</span>
-          <StarIcon />
+          <span className="-mr-1 mb-[-6px] text-[14px] font-bold tabular-nums text-white/90 [text-shadow:0_1px_2px_#000]">×{s.scale.factor}</span>
+          <StarIcon className="h-8 w-8 drop-shadow-[0_0_4px_rgba(160,120,255,0.55)]" />
         </span>
       )}
-      <div className="flex items-center gap-1.5 text-[28px] font-bold leading-none text-white">
-        <PropIcon src={s.icon} className="h-5 w-5" />
+      <div className="flex items-center gap-2 text-[30px] font-bold leading-none text-white">
+        <PropIcon src={s.icon} className="h-7 w-7" />
         {s.value && <Value v={s.value} />}
       </div>
       <div className={`mt-1.5 text-[14px] font-semibold leading-tight ${label}`}>{s.label}</div>

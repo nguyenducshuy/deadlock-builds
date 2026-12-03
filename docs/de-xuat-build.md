@@ -21,7 +21,7 @@ Bebop đúng nghĩa gắp gắp nổ nổ: móc một đứa về, dán Bom Dín
 | Kháng phép | Spirit Resilience, Witchmail, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Dispel Magic | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Extra Regen, Slowing Hex, Veil Walker, Compress Cooldown, Transcendent Cooldown, Escalating Exposure | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Melee Lifesteal, Stalker, Arcane Surge, Headhunter, Slowing Hex, Bullet Resist Shredder, Veil Walker, Fleetfoot, Fortitude, Spirit Lifesteal, Compress Cooldown, Greater Expansion, Siphon Bullets, Transcendent Cooldown, Escalating Exposure | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Bom Dính nâng max trước, mọi món phù phép quan trọng đều dồn vào nó. Móc Câu Gắp Địch là chiêu mở màn và nâng thứ hai sau ult. Bebop lối này không ngồi lane, mà chạy khắp nơi đi gank.
@@ -56,7 +56,7 @@ Bebop kiểu thợ dán bom: móc đối thủ về, dính hai quả Bom Dính l
 | Kháng phép | Counterspell, Spellbreaker, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Dispel Magic | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Healing Rite, Slowing Hex, Bullet Resilience, Mystic Reverb, Unstoppable | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Healing Rite, Melee Lifesteal, Stalker, Arcane Surge, Headhunter, Slowing Hex, Bullet Resist Shredder, Fleetfoot, Fortitude, Surge of Power, Greater Expansion, Bullet Resilience, Siphon Bullets, Mystic Reverb, Unstoppable | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lên Cú Đấm Bộc Phá hai điểm đầu, rồi dồn Bom Dính. Bom trúng hoặc hạ gục tướng là được cộng thêm sức mạnh vĩnh viễn, nên càng dán càng to. Combo trứ danh của lối: Bom Dính, Echo Shard, thêm quả bom thứ hai. Đồ dồn AP, hồi chiêu và các món đánh tay kích bằng cú đấm.
@@ -92,7 +92,7 @@ Bebop ôm bom đi phát quà: dán Bom Dính liên tục, móc người về dư
 | Kháng phép | Spirit Resilience, Witchmail, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Dispel Magic | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Torment Pulse, Mystic Reverb, Escalating Exposure | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Melee Lifesteal, Stalker, Headhunter, Bullet Resist Shredder, Fleetfoot, Fortitude, Surge of Power, Torment Pulse, Greater Expansion, Siphon Bullets, Mystic Reverb, Escalating Exposure | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Bom Dính là con át chủ bài. Mỗi lần bom trúng hay hạ gục tướng, bom được cộng sát thương vĩnh viễn, nên càng ném nhiều càng to. Cả build dồn vào sức mạnh phép và giảm hồi chiêu để quả bom tiếp theo đến sớm nhất có thể.
@@ -128,7 +128,7 @@ Bebop phiên bản xạ thủ: móc một đứa về, đấm hất lên, xả �
 | Kháng phép | Witchmail, Spellbreaker, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Dispel Magic | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Mystic Burst, Extra Health, Slowing Hex, Counterspell, Cursed Relic, Vampiric Burst | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Mystic Burst, Trophy Collector, Melee Lifesteal, Extra Health, Enchanter's Emblem, Slowing Hex, Fortitude, Tankbuster, Surge of Power, Echo Shard, Greater Expansion, Counterspell, Boundless Spirit, Transcendent Cooldown, Cursed Relic, Vampiric Burst | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Cú Đấm Bộc Phá được max trước để hất tung mục tiêu và gây sát thương lan khi nạn nhân tiếp đất. Bom Dính lên sớm để cấu, Móc Câu Gắp Địch là chiêu bắt người. Phần lớn sát thương sau đó đến từ súng và các món bắn đầu.
@@ -169,7 +169,7 @@ Billy đấm như lừa đá: lane thì hồi máu bằng nắm đấm, giữa t
 | Kháng phép | Indomitable, Witchmail, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Bullet Resilience, Juggernaut, Plated Armor | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Slowing Hex, Dispel Magic, Colossus | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Restorative Shot, Spirit Shielding, Enchanter's Emblem, Slowing Hex, Point Blank, Weighted Shots, Dispel Magic, Berserker, Colossus | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lối đấm thuần, lấy Quẩy Tung làm nền vì mỗi cú đấm vừa hồi đạn vừa làm địch tơi tả. Billy ở đây farm nhiều hơn bình thường nhờ Cultist Sacrifice, rồi lên một loạt đồ cận chiến để mỗi cú đấm vừa đau vừa hồi máu.
@@ -206,7 +206,7 @@ Billy đấm một phát nạp lại cả băng đạn: áp sát, đấm, nện 
 | Kháng phép | Indomitable, Witchmail, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Bullet Resilience, Juggernaut, Plated Armor | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Spirit Shielding, Slowing Hex, Berserker, Colossus, Scourge | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Restorative Shot, Extra Regen, Spirit Shielding, Enchanter's Emblem, Slowing Hex, Weighted Shots, Dispel Magic, Berserker, Colossus, Scourge | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Quẩy Tung được nâng đầu tiên vì mỗi cú đấm hồi đạn và làm địch tơi tả, nên Billy cứ đấm xen bắn là không bao giờ hết đạn. Đồ chia đôi: nửa cận chiến để đấm đau và hồi máu, nửa súng tầm gần để xả sau mỗi cú đấm.
@@ -242,7 +242,7 @@ Billy bíp bíp lao vào đấm cả server: húc bay, nện gậy, xích cả �
 | Kháng phép | Indomitable, Witchmail, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Bullet Resilience, Juggernaut, Plated Armor | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Extra Regen, Enchanter's Emblem, Colossus, Scourge | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Restorative Shot, Extra Regen, Enchanter's Emblem, Weighted Shots, Dispel Magic, Colossus, Scourge | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Billy sống ở tầm cận chiến. Quẩy Tung được nâng sớm vì mỗi cú đấm hồi đạn và làm nạn nhân tơi tả. Húc Bay để áp sát, trúng là hồi chiêu giảm một nửa. Nện Gậy về sau thành nguồn sát thương lớn, còn Xích Cả Đám kéo cả cụm về cho bạn đấm.
@@ -280,7 +280,7 @@ Billy cận chiến lao thẳng mặt: Húc Bay hất địch lên trời, đấ
 | Kháng phép | Indomitable, Witchmail, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Bullet Resilience, Plated Armor | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Spirit Strike, Spirit Shielding, Colossus, Frenzy | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Restorative Shot, Spirit Strike, Cultist Sacrifice, Spirit Shielding, Enchanter's Emblem, Bullet Resist Shredder, Dispel Magic, Colossus, Frenzy | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Max Quẩy Tung trước vì mỗi cú đấm vừa hồi đạn vừa làm nạn nhân tơi tả, Billy sống bằng tay không. Đồ đi theo hướng đánh gần, làm chậm để bám và hồi máu khi đấm.
@@ -317,7 +317,7 @@ Billy kiểu Zizis: súng tầm gần và nắm đấm thay phiên nhau, Stalker
 | Kháng phép | Indomitable, Witchmail, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Bullet Resilience, Juggernaut, Plated Armor | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Extra Regen, Grit, Slowing Bullets, Extra Health, Berserker, Colossus, Scourge | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Restorative Shot, Extra Regen, Grit, Slowing Bullets, Enchanter's Emblem, Extra Health, Dispel Magic, Berserker, Colossus, Scourge | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Bản này lai súng tầm gần với cận chiến. Billy cực hợp đồ có điều kiện đứng gần như Close Quarters, Point Blank, Stalker, vì lúc nào cũng dí sát mặt. Quẩy Tung hồi đạn sau mỗi cú đấm, nên đấm xen bắn là chuỗi đánh không đứt.
@@ -354,7 +354,7 @@ Calico sát thủ bóng đêm: Nhảy Chém vào, đấm cướp phép, ném bom
 | Kháng phép | Indomitable, Witchmail, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Enduring Speed, Mystic Vulnerability, Compress Cooldown, Tankbuster, Spirit Resilience, Escalating Exposure | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Enduring Speed, Fleetfoot, Mystic Vulnerability, Point Blank, Compress Cooldown, Crushing Fists, Tankbuster, Spirit Resilience, Focus Lens, Escalating Exposure | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Đây là lối sát thủ phép. Nhảy Chém để áp sát, đấm cận chiến kích Spirit Strike rồi Spirit Snatch để cướp kháng phép, sau đó Bom U Ám và Về Với Bóng Tối kết liễu. Về Với Bóng Tối được max sớm sau khi Kỹ năng 3 lấy ba cấp, vì vừa là sát thương vừa là đường thoát.
@@ -388,7 +388,7 @@ Calico mèo nổ: Nhảy Chém vào mặt, đấm vài phát, thả Bom U Ám k�
 | Kháng phép | Indomitable, Witchmail, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Dispel Magic, Reactive Barrier, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Torment Pulse, Compress Cooldown, Crushing Fists, Focus Lens, Scourge, Transcendent Cooldown | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Fleetfoot, Torment Pulse, Point Blank, Compress Cooldown, Crushing Fists, Tankbuster, Spirit Resilience, Focus Lens, Scourge, Transcendent Cooldown | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Đây là Calico dồn sát thương tức thì. Cận chiến lo phần đầu với Stalker, Spirit Strike, Spirit Snatch, còn Cold Front lên Arctic Blast cùng Bom U Ám và Về Với Bóng Tối lo phần nổ diện rộng. Thứ tự nâng ưu tiên kỹ năng thứ ba và max ult sớm, sau đó mới tới bom và Nhảy Chém.
@@ -423,7 +423,7 @@ Calico lao vào bằng Nhảy Chém, đấm thêm vài phát cướp phép rồi
 | Kháng phép | Counterspell, Witchmail, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Dispel Magic, Reactive Barrier, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Close Quarters, Melee Charge, Crushing Fists, Spirit Resilience, Scourge, Transcendent Cooldown | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Close Quarters, Melee Charge, Fleetfoot, Point Blank, Crushing Fists, Spirit Resilience, Tankbuster, Focus Lens, Scourge, Transcendent Cooldown, Escalating Exposure | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lối này cho Calico đánh tay đôi tầm gần, mỗi cú đấm đều có thêm phép và mỗi lần Nhảy Chém trúng là hồi máu. Nâng Nhảy Chém trước tới max, xen vào ba điểm cho Về Với Bóng Tối, rồi tới chiêu 3 và cuối cùng là Bom U Ám.
@@ -457,7 +457,7 @@ Calico lao vào bằng Nhảy Chém, đấm liên tục để hút máu và cư�
 | Kháng phép | Indomitable, Witchmail, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Dispel Magic, Reactive Barrier, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Trophy Collector, Healbane, Spirit Resilience | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Trophy Collector, Fleetfoot, Healbane, Torment Pulse, Spirit Resilience, Tankbuster, Focus Lens, Scourge, Escalating Exposure | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Calico này sống bằng nắm đấm và Nhảy Chém. Nhảy Chém được max trước vì vừa lao vào vừa hồi máu khi trúng tướng. Đồ đi theo hai hướng song song: cận chiến để đấm đau và hồi máu, phép để Bom U Ám với Về Với Bóng Tối nổ đau.
@@ -492,7 +492,7 @@ Calico phép dồn hết vào Về Với Bóng Tối: chém vào, thả bom, hó
 | Kháng phép | Indomitable, Witchmail, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Compress Cooldown, Spirit Sap, Crushing Fists, Focus Lens, Scourge, Escalating Exposure, Transcendent Cooldown | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Fleetfoot, Torment Pulse, Point Blank, Compress Cooldown, Spirit Sap, Crushing Fists, Tankbuster, Spirit Resilience, Focus Lens, Scourge, Escalating Exposure, Transcendent Cooldown | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Bản AP này lấy ult làm trung tâm. Về Với Bóng Tối vừa gây sát thương hai lần vừa làm bạn không thể bị chọn, nên đồ đi theo hướng AP, trừ kháng phép và giảm hồi chiêu. Nâng: Nhảy Chém và Bom U Ám mỗi chiêu một điểm, ba điểm cho chiêu 3, dồn Về Với Bóng Tối tới max, rồi Bom U Ám, cuối cùng Nhảy Chém.
@@ -530,7 +530,7 @@ Deadman Danny bom nè né đi: rải mưa tên lửa đánh dấu, bay ba lô ph
 | Chống hồi máu | Toxic Bullets | Khi địch hồi máu nhiều. |
 | Kháng phép | Spirit Resilience, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Giải khống chế | Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Extra Regen, Intensifying Magazine, Express Shot, Mystic Reverb, Diviner's Kevlar | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Intensifying Magazine, Express Shot, Fortitude, Stamina Mastery, Mystic Reverb, Spiritual Overflow, Diviner's Kevlar | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Danny bản phép sống nhờ cú bay lên và cú đáp xuống. Mưa Tên Lửa đánh dấu mục tiêu, Ba Lô Phản Lực đưa bạn vào trận, Xả Nhiên Liệu phụt ngược ra, Chốt Kèo tóm một đứa bay lên rồi đâm xuống. Mở Mưa Tên Lửa hai cấp, dồn Ba Lô Phản Lực lên tối đa trước, Mưa Tên Lửa và Chốt Kèo tiếp, Xả Nhiên Liệu nâng cuối.
@@ -565,7 +565,7 @@ Deadman Danny đeo ba lô phản lực bay lên trời rồi cắm đầu xuốn
 | Chống hồi máu | Healbane, Toxic Bullets | Khi địch hồi máu nhiều. |
 | Kháng phép | Spirit Resilience, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Giải khống chế | Dispel Magic, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Extra Health, Enchanter's Emblem, Mystic Vulnerability | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Intensifying Magazine, Extra Health, Enchanter's Emblem, Sharpshooter, Express Shot, Fortitude, Mystic Vulnerability, Stamina Mastery | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lối này xoay quanh cú lao xuống của Ba Lô Phản Lực. Tên lửa đánh dấu mục tiêu, phát bắn tích lực vào dấu rồi bay lên lao xuống nổ. Dù gắn nhãn súng, đồ nghiêng hẳn về AP và giảm hồi chiêu. Nâng: Mưa Tên Lửa hai điểm, Ba Lô Phản Lực, Xả Nhiên Liệu, rồi max Ba Lô Phản Lực, xen Chốt Kèo, sau đó Mưa Tên Lửa, Chốt Kèo, cuối cùng Xả Nhiên Liệu.
@@ -600,7 +600,7 @@ Deadman Danny chơi kiểu cảm tử quân: bay lên bằng Ba Lô Phản Lực
 | Chống hồi máu | Healbane | Khi địch hồi máu nhiều. |
 | Kháng phép | Counterspell, Spirit Resilience, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Giải khống chế | Dispel Magic, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Extra Stamina, Spirit Lifesteal, Stamina Mastery, Transcendent Cooldown, Diviner's Kevlar | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Intensifying Magazine, Extra Stamina, Spirit Lifesteal, Stamina Mastery, Transcendent Cooldown, Spiritual Overflow, Diviner's Kevlar | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lối lai này bắn từ xa và lao bom từ trên trời. Tác giả nói súng không thôi là không đủ, nên AP cho Mưa Tên Lửa, cú lao xuống và cú phụt ngược của Xả Nhiên Liệu. Súng tầm xa với Long Range, Sharpshooter, còn Express Shot là món then chốt: Xả Nhiên Liệu bào mòn kháng xong là bắn hai phát liền cực đau.
@@ -635,7 +635,7 @@ Deadman Danny lai súng phép: rải Mưa Tên Lửa, bay Ba Lô Phản Lực r�
 | Cuối trận: sống sót | Spirit Resilience, Indomitable | Trận kéo dài thì lên để không bị bắt chết. |
 | Kháng phép | Spirit Shielding, Counterspell, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Giải khống chế | Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Extra Regen, Stamina Mastery, Transcendent Cooldown, Mystic Reverb, Spiritual Overflow | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Intensifying Magazine, Enchanter's Emblem, Stamina Mastery, Transcendent Cooldown, Mystic Reverb, Spiritual Overflow | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Max Mưa Tên Lửa trước để cấu máu và dọn lính, Ba Lô Phản Lực nâng thứ hai cho bay nhiều và lao xuống mạnh. Lối lai: chiêu ăn sức mạnh phép rất tốt, còn súng tầm xa và phát bắn đôi lo phần kết thúc.
@@ -675,7 +675,7 @@ Doorman hóa Gojo: ném Chuông Gọi như mưa, mở cửa xuyên không gian �
 | Kháng phép | Counterspell, Spellbreaker, Witchmail | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Debuff Reducer, Divine Barrier | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Opening Rounds, Extra Health, Guardian Ward, Improved Spirit, Fortitude, Vortex Web, Knockdown | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Golden Goose Egg, Extra Regen, Opening Rounds, Extra Health, Extra Stamina, Guardian Ward, Improved Spirit, Recharging Rush, Fortitude, Vortex Web, Knockdown, Spirit Resilience | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Tác giả lấy cảm hứng từ Gojo, nên ngôi sao là Chuông Gọi. Thêm lượt, nạp nhanh, phù phép lên chuông, để lúc nào cũng có chuông mà ném. Cửa Đa Không Gian là đường đi gank, cướp mục tiêu và thoát thân, nên nâng sớm ngay sau chuông.
@@ -710,7 +710,7 @@ Doorman ông lễ tân mở cửa khắp bản đồ: đặt cửa để gank, c
 | Kháng phép | Indomitable, Spellbreaker, Witchmail | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Divine Barrier | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Golden Goose Egg, Spirit Shielding, Compress Cooldown, Superior Cooldown, Boundless Spirit, Transcendent Cooldown | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Golden Goose Egg, Monster Rounds, Extra Regen, Opening Rounds, Extra Stamina, Spirit Shielding, Recharging Rush, Fortitude, Compress Cooldown, Superior Cooldown, Knockdown, Boundless Spirit, Spirit Resilience, Transcendent Cooldown, Mystic Reverb | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Cửa Đa Không Gian là trái tim của lối. Max cửa trước để có cửa thường xuyên, đặt xa hơn nhờ Mystic Expansion. Có cửa thì gank lane khác, chạy về thủ, hay thoát khỏi pha đuổi đều dễ. Sát thương đến từ Chuông Gọi và Xe Đẩy Hành Lý, nên đồ dồn vào sức mạnh phép, thêm lượt và tầm.
@@ -744,7 +744,7 @@ Doorman ném bom chuông: cốc cốc cốc, chuông gõ cửa nhà ai là nhà 
 | Kháng phép | Indomitable, Spellbreaker, Witchmail | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Divine Barrier | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Grit, Trophy Collector, Spirit Shielding, Knockdown, Surge of Power, Cheat Death, Spirit Resilience, Echo Shard | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Monster Rounds, Golden Goose Egg, Extra Regen, Opening Rounds, Grit, Trophy Collector, Extra Stamina, Spirit Shielding, Recharging Rush, Vortex Web, Knockdown, Surge of Power, Cheat Death, Spirit Resilience, Echo Shard | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Bản dội bom chuông này max Chuông Gọi trước, chiêu cuối nâng sớm thứ hai, Xe Đẩy Hành Lý thứ ba. Chuông vừa va chạm vừa nổ, đều ăn AP, nên đồ dồn vào AP, thêm lượt và Tankbuster. Cửa Đa Không Gian không cần nhiều điểm, chỉ cần phù phép để đặt xa và về nhanh.
@@ -779,7 +779,7 @@ The Doorman spam Chuông Gọi khắp nơi, đẩy xe hành lý dập tường r
 | Kháng phép | Indomitable, Spellbreaker, Witchmail | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Divine Barrier | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Slowing Hex, Enduring Speed, Vortex Web, Knockdown, Cheat Death, Spirit Resilience, Mystic Reverb, Cursed Relic | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Monster Rounds, Golden Goose Egg, Extra Regen, Extra Stamina, Slowing Hex, Enduring Speed, Vortex Web, Knockdown, Cheat Death, Spirit Resilience, Mystic Reverb, Cursed Relic | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lối này lấy Chuông Gọi làm nguồn sát thương chính, ném liên tục để cấu và làm địch bắn trượt. Xe Đẩy Hành Lý lo phần dập tường, Cửa Đa Không Gian lo đi gank và thoát thân. Nâng: Chuông Gọi max sớm nhất, xen Xe Đẩy Hành Lý, Cửa Đa Không Gian và hai điểm Bắt Cóc Khách, rồi chia đều phần còn lại.
@@ -814,7 +814,7 @@ Số liệu từ bản 26/11: 9,9% số trận của tướng dùng build này, 
 | Kháng phép | Indomitable, Spellbreaker, Witchmail | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Divine Barrier | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Extra Regen, Restorative Shot, Enchanter's Emblem, Knockdown, Cheat Death, Spirit Resilience, Mystic Reverb | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Monster Rounds, Golden Goose Egg, Extra Regen, Restorative Shot, Trophy Collector, Extra Stamina, Enchanter's Emblem, Recharging Rush, Knockdown, Cheat Death, Spirit Resilience, Mystic Reverb | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Chuông Gọi được max trước, cả cú va chạm lẫn vụ nổ đều ăn sức mạnh phép. Xe Đẩy Hành Lý lấy điểm sớm để đẩy và gây sát thương, Cửa Đa Không Gian để đồng đội và đạn đi tắt, Bắt Cóc Khách để tách kẻ nguy hiểm khỏi giao tranh. Đồ dồn vào phép, lượt chuông và giảm hồi chiêu.
@@ -853,7 +853,7 @@ Dynamo bụng bự cầm súng: bắn trúng đầu để hồi lượt Xung Đ�
 | Kháng phép | Indomitable, Witchmail, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Juggernaut, Plated Armor | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Extra Regen, Healing Rite, Arcane Surge, Healbane, Mystic Reverb | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Monster Rounds, Healing Rite, Arcane Surge, Warp Stone, Healbane, Mystic Reverb, Healing Tempo | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Bản này dùng súng để nuôi chiêu. Bắn trúng đầu với Headhunter và Recharging Rush là có thêm lượt Xung Động Năng, dậm liên tục cấu máu cả lane. Hố Đen Trong Tay vẫn là chiêu quyết định giao tranh. Xung Động Năng max trước, sau đó Hố Đen Trong Tay, Hào Quang Hồi Phục, Hoá Lượng Tử để cuối.
@@ -887,7 +887,7 @@ Dynamo giáo sư hố đen: xả Xung Động Năng liên tục rồi dịch chu
 | Kháng phép | Spirit Resilience, Indomitable, Witchmail | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Juggernaut, Plated Armor | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Divine Barrier | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Headshot Booster, Recharging Rush, Headhunter, Enchanter's Emblem, Tankbuster | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Headshot Booster, Extra Regen, Monster Rounds, Healing Rite, Recharging Rush, Headhunter, Enchanter's Emblem, Tankbuster, Mystic Reverb, Boundless Spirit, Healing Tempo | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Bạn là người mở giao tranh. Hố Đen Trong Tay hút và giữ cả cụm địch cho team dồn sát thương, Hoá Lượng Tử đưa bạn vào đúng chỗ, Hào Quang Hồi Phục kéo đồng đội sống lại. Xung Động Năng max trước, sau đó dồn Hố Đen Trong Tay, Hào Quang Hồi Phục tới sau, Hoá Lượng Tử để cuối.
@@ -921,7 +921,7 @@ Dynamo dậm đất liên hoàn: spam Xung Động Năng cho địch nảy lên 
 | Kháng phép | Indomitable, Witchmail, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Juggernaut, Plated Armor | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Enchanter's Emblem, Healbane, Knockdown, Superior Duration, Bullet Resilience | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Monster Rounds, Healing Rite, Trophy Collector, Arcane Surge, Enchanter's Emblem, Warp Stone, Healbane, Knockdown, Superior Duration, Bullet Resilience, Refresher, Boundless Spirit, Healing Tempo | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lối này xoay quanh Xung Động Năng. Max nó đầu tiên, gom thật nhiều lượt dùng rồi dậm liên tục. Mỗi phát dậm làm địch khựng lại, đúng lúc bạn rút súng nhắm đầu cho Headhunter nổ. Bắn trúng đầu đủ sát thương thì Recharging Rush trả lại lượt dậm, vòng lặp cứ thế quay.
@@ -956,7 +956,7 @@ Dynamo kiểu ông thầy vũ trụ: Hoá Lượng Tử chen vào giữa đội 
 | Kháng phép | Spirit Resilience, Indomitable, Witchmail | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Juggernaut, Plated Armor | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Divine Barrier | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Headshot Booster, High-Velocity Rounds, Rebuttal, Knockdown, Healing Tempo | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Headshot Booster, High-Velocity Rounds, Monster Rounds, Healing Rite, Rebuttal, Recharging Rush, Headhunter, Enchanter's Emblem, Rapid Recharge, Tankbuster, Knockdown, Mystic Reverb, Boundless Spirit, Healing Tempo | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lên Xung Động Năng hai điểm đầu để cấu lane, rồi đẩy Hào Quang Hồi Phục. Cả ba món phù phép giữa trận đều dồn vào Hố Đen Trong Tay: Compress Cooldown cho hố ra nhanh, Mystic Expansion cho hố to, Duration Extender cho đối thủ kẹt lâu. Nghe là biết đúng tên lối: to nhất, bự nhất.
@@ -993,7 +993,7 @@ Dynamo phép ném Xung Động Năng liên tục để cấu máu, rồi Hoá L�
 | Kháng phép | Spirit Resilience, Indomitable, Witchmail | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Juggernaut, Plated Armor | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Divine Barrier | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Extra Regen, Tankbuster, Knockdown, Diviner's Kevlar | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Monster Rounds, Healing Rite, Trophy Collector, Arcane Surge, Tankbuster, Knockdown, Mystic Reverb, Boundless Spirit, Healing Tempo, Diviner's Kevlar | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Max Xung Động Năng trước để có nhiều lượt bắn sóng, rỉa máu từ xa. Hố Đen Trong Tay là món chính của cả lối, nên đồ giữa trận đều gắn vào ult cho hồi nhanh, hút rộng và giữ lâu.
@@ -1032,7 +1032,7 @@ Grey Talon kiểu thợ săn phép: đứng thật xa tụ Phát Bắn Tích T�
 | Kháng phép | Counterspell, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Dispel Magic, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Restorative Shot, Healbane, Surge of Power, Spirit Resilience, Spiritual Overflow | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Restorative Shot, Swift Striker, Healbane, Surge of Power, Spirit Resilience, Spiritual Overflow | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lên Phát Bắn Tích Tụ hai điểm đầu để cấu lane, rồi dồn liền ba điểm vào Cú Săn Người khi mở được chiêu cuối. Phát tên to xuyên qua kẻ địch, cú mèo nổ và choáng. Đồ dồn AP, các món kích theo phát dame lớn như Mystic Burst và Tankbuster, kèm hồi chiêu.
@@ -1067,7 +1067,7 @@ Grey Talon bắn tỉa thần thánh: tích lực Phát Bắn Tích Tụ, buông
 | Kháng phép | Counterspell, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Dispel Magic, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Extra Regen, Swift Striker, Mystic Shot, Surge of Power, Spirit Resilience, Transcendent Cooldown | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Swift Striker, Mystic Shot, Surge of Power, Spirit Resilience, Transcendent Cooldown, Spiritual Overflow | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Mọi thứ phục vụ Phát Bắn Tích Tụ, chiêu được max đầu tiên. AP làm mũi tên đau, Extra Charge và Rapid Recharge cho thêm lượt, Recharging Rush hồi lượt khi súng gây đủ sát thương. Theo tác giả, đủ đồ là mỗi trận đánh có tới năm phát godshot. Súng tầm xa vẫn có việc: kích Recharging Rush và cấu giữa các phát tên.
@@ -1102,7 +1102,7 @@ Grey Talon thả bom nguyên tử: bay lượn trên trời bằng Mưa Tên, b�
 | Kháng phép | Counterspell, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Dispel Magic, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Trophy Collector, Sharpshooter, Spirit Resilience, Spiritual Overflow | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Trophy Collector, Opening Rounds, Swift Striker, Mystic Shot, Sharpshooter, Recharging Rush, Surge of Power, Spirit Resilience, Spiritual Overflow | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Phát Bắn Tích Tụ nâng trước, rồi xen Mưa Tên sớm hơn lối thường để có chỗ lượn và tầm bắn từ trên cao. Mọi đồ phép phục vụ phát tên to: nhiều lượt hơn, nổ thêm, xuyên kháng.
@@ -1137,7 +1137,7 @@ Grey Talon hệ phép: đứng xa giương cung tích Phát Bắn Tích Tụ, th
 | Kháng phép | Counterspell, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Dispel Magic, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Extra Regen, Rapid Rounds, Swift Striker, Healbane, Transcendent Cooldown | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Rapid Rounds, Swift Striker, Healbane, Surge of Power, Transcendent Cooldown, Spiritual Overflow | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Phát Bắn Tích Tụ nâng trước, rồi max Cú Săn Người sớm vì đây là chiêu cuối gây dame lớn và bắt lẻ. Đồ AP và hồi chiêu để tên to bắn liên tục, cú bay thường xuyên.
@@ -1174,7 +1174,7 @@ Grey Talon đứng tít xa, nã Phát Bắn Tích Tụ cấu máu rồi thả C�
 | Kháng phép | Counterspell, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Dispel Magic, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Restorative Shot, Long Range, Sharpshooter, Healbane | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Restorative Shot, Extra Regen, Swift Striker, Long Range, Sharpshooter, Healbane, Surge of Power | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Đây là lối phép của Talon theo kiểu thợ săn kiên nhẫn. Bạn không cần đấu súng tay đôi, chỉ cần đứng đúng chỗ, bắn tên trúng và thả cú đúng lúc. Thứ tự nâng: hai điểm đầu cho Phát Bắn Tích Tụ, mở đủ chiêu rồi dồn Cú Săn Người cho tới khi max, sau đó quay lại Phát Bắn Tích Tụ.
@@ -1213,7 +1213,7 @@ Holliday cao bồi ném thùng thuốc súng như phát kẹo, nhảy lên bệ 
 | Chống hồi máu | Spirit Burn | Khi địch hồi máu nhiều. |
 | Kháng phép | Counterspell, Spirit Resilience, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Fortitude, Spirit Shielding, Spellbreaker, Armor Piercer, Silencer | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Trophy Collector, Enchanter's Emblem, Headhunter, Healbane, Fortitude, Spirit Shielding, Surge of Power, Tankbuster, Superior Duration, Glass Cannon, Boundless Spirit, Transcendent Cooldown, Spellbreaker, Armor Piercer, Silencer | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lối này dựa vào súng và Tay Súng Cừ Khôi: bắn trúng đầu là thêm sát thương và làm chậm. Thùng Thuốc Súng nhiều lượt để cấu, hất đối thủ và kích các món dùng chiêu. Nâng: Tay Súng Cừ Khôi hai điểm, Thùng Thuốc Súng, Bệ Bật Nhảy, rồi xen Tay Súng và Thùng, max Thùng Thuốc Súng trước, tiếp theo Tay Súng Cừ Khôi, Bệ Bật Nhảy, cuối cùng Thòng Lọng Phép.
@@ -1247,7 +1247,7 @@ Holliday cao bồi bắn đầu: ném thùng thuốc súng hất địch lên tr
 | Kháng phép | Spirit Resilience, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Dispel Magic, Reactive Barrier, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Quicksilver Reload, Surge of Power, Vampiric Burst, Mercurial Magnum, Spellslinger | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Restorative Shot, Trophy Collector, Recharging Rush, Enchanter's Emblem, Quicksilver Reload, Healbane, Surge of Power, Tankbuster, Hollow Point, Superior Duration, Boundless Spirit, Vampiric Burst, Mercurial Magnum, Spellslinger, Transcendent Cooldown | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Holliday bản súng sống nhờ phát bắn đầu. Tay Súng Cừ Khôi cho mỗi phát trúng đầu thêm sát thương và làm chậm, Thùng Thuốc Súng hất địch lên để dễ ngắm, Bệ Bật Nhảy để đổi vị trí. Mở Tay Súng Cừ Khôi hai cấp, dồn Thùng Thuốc Súng lên tối đa trước, Tay Súng Cừ Khôi tiếp, Bệ Bật Nhảy sau đó, Thòng Lọng Phép nâng cuối.
@@ -1282,7 +1282,7 @@ Holliday kiểu thợ mìn miền Tây: ném Thùng Thuốc Súng liên tục, b
 | Kháng phép | Spirit Resilience, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Dispel Magic, Reactive Barrier, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Trophy Collector, Enchanter's Emblem, Healbane, Compress Cooldown, Escalating Exposure | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Trophy Collector, Bullet Resist Shredder, Enchanter's Emblem, Headhunter, Healbane, Swift Striker, Sharpshooter, Titanic Magazine, Fortitude, Surge of Power, Compress Cooldown, Glass Cannon, Lucky Shot, Escalating Exposure, Vampiric Burst | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Max Thùng Thuốc Súng trước, lên một điểm Tay Súng Cừ Khôi sớm để có cú bắn đầu đau, rồi đẩy Bệ Bật Nhảy và Thòng Lọng Phép. Đồ dồn vào số lượt và hồi chiêu để ném thùng như rải kẹo.
@@ -1319,7 +1319,7 @@ Holliday cao bồi chơi thuốc nổ: ném Thùng Thuốc Súng liên tục, nh
 | Kháng phép | Spirit Resilience, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Dispel Magic, Reactive Barrier, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Slowing Hex, Counterspell, Superior Cooldown, Transcendent Cooldown, Cursed Relic | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Restorative Shot, Trophy Collector, Bullet Resist Shredder, Headhunter, Slowing Hex, Sharpshooter, Titanic Magazine, Fortitude, Counterspell, Superior Cooldown, Glass Cannon, Lucky Shot, Vampiric Burst, Transcendent Cooldown, Cursed Relic | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lối AP này max Thùng Thuốc Súng trước, rồi Thòng Lọng Phép. Thùng là nguồn sát thương và đốt cháy chính, nên mọi món đều hướng tới nhiều thùng hơn, thùng đau hơn, thùng cháy lâu hơn. Súng vẫn có chỗ: bắn để nổ thùng sớm và để hồi lượt chiêu qua Recharging Rush.
@@ -1358,7 +1358,7 @@ Ivy móc dây leo vào đồng đội rồi xả Tesla Bullets như máy khâu, 
 | Kháng phép | Spellbreaker, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Dispel Magic, Debuff Reducer, Divine Barrier | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Monster Rounds, Extra Charge, Healing Booster, Rapid Recharge, Superior Duration, Healing Tempo, Vortex Web | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Monster Rounds, Extra Regen, Extra Charge, Trophy Collector, Swift Striker, Healing Nova, Healing Booster, Bullet Resist Shredder, Suppressor, Rapid Recharge, Superior Duration, Healing Tempo, Siphon Bullets, Leech, Vortex Web, Transcendent Cooldown | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lối này cho Ivy bắn súng làm nguồn sát thương chính, Gai Trói và ult lo phần khống chế. Liên Kết Dây Leo nối với đồng đội để nhận chỉ số và nhân đôi hồi máu, nên được max sớm. Nâng: Hóa Đá hai điểm đầu, mở Gai Trói và Liên Kết Dây Leo, thêm Hóa Đá, hai điểm ult, rồi dồn Liên Kết Dây Leo tới max, sau đó Hóa Đá, ult và cuối cùng Gai Trói.
@@ -1394,7 +1394,7 @@ Ivy hỗ trợ nhưng có răng: nối dây hồi máu cho đồng đội, ôm h
 | Kháng phép | Spirit Resilience, Spellbreaker, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Dispel Magic, Debuff Reducer, Divine Barrier | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Rusted Barrel, Healing Nova, Rescue Beam, Knockdown, Escalating Exposure, Transcendent Cooldown | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Rusted Barrel, Trophy Collector, Healing Nova, Swift Striker, Slowing Hex, Rescue Beam, Suppressor, Rapid Recharge, Knockdown, Toxic Bullets, Siphon Bullets, Leech, Escalating Exposure, Transcendent Cooldown | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lối này để Ivy vừa giữ đồng đội sống bằng hồi máu, vừa có súng đủ đau để không phải đứng nhìn. Tiếp Viện Không Quân được max trước để cú thả đồng đội vừa nổ to vừa tăng sát thương cho cả hai. Nâng: Gai Trói hai điểm, Hóa Đá hai điểm, Liên Kết Dây Leo, thêm Hóa Đá, rồi xen ult và Liên Kết, dồn Tiếp Viện Không Quân tới max.
@@ -1430,7 +1430,7 @@ Ivy cầm súng xả đạn điện: Tesla Bullets lan điện khắp nơi, Liê
 | Kháng phép | Spellbreaker, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Dispel Magic, Debuff Reducer, Divine Barrier | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Headshot Booster, Sprint Boots, Enduring Speed, Headhunter, Leech, Inhibitor, Silencer | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Monster Rounds, Headshot Booster, Trophy Collector, Sprint Boots, Healing Nova, Slowing Hex, Enduring Speed, Headhunter, Rapid Recharge, Greater Expansion, Leech, Escalating Exposure, Boundless Spirit, Lightning Scroll, Transcendent Cooldown, Inhibitor, Silencer | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Ivy bản súng sống nhờ tốc bắn. Đạn càng nhiều, Tesla Bullets càng hay giật điện, Capacitor càng dễ kích. Hóa Đá được nâng đầu tiên vì vừa choáng vừa hồi máu, là nút thoát hiểm lẫn nút mở pha.
@@ -1468,7 +1468,7 @@ Ivy súng kiểu bền bỉ: Tesla Bullets lan điện, hút máu từ mọi ng�
 | Kháng phép | Spellbreaker, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Dispel Magic, Debuff Reducer, Divine Barrier | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Golden Goose Egg, Extra Health, Improved Spirit, Suppressor, Escalating Resilience, Boundless Spirit, Silencer | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Golden Goose Egg, Extra Regen, Trophy Collector, Extra Health, Healing Nova, Improved Spirit, Slowing Hex, Suppressor, Rapid Recharge, Greater Expansion, Escalating Resilience, Escalating Exposure, Boundless Spirit, Lightning Scroll, Transcendent Cooldown, Silencer | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Bản này vẫn bắn là chính nhưng nặng về sống dai. Hút máu đạn, hút máu chiêu, Healing Booster, Leech, tất cả đều được Liên Kết Dây Leo nhân lên khi nối với đồng đội. Hóa Đá max sớm vừa là khống chế vừa là bình máu.
@@ -1504,7 +1504,7 @@ Ivy hỗ trợ: Hóa Đá nện choáng cả cụm, Liên Kết Dây Leo buff v�
 | Kháng phép | Spirit Resilience, Spellbreaker, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Dispel Magic, Debuff Reducer, Divine Barrier | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Monster Rounds, Slowing Hex, Guardian Ward, Mystic Vulnerability, Knockdown, Siphon Bullets | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Monster Rounds, Trophy Collector, Active Reload, Swift Striker, Slowing Hex, Bullet Resist Shredder, Guardian Ward, Mystic Vulnerability, Rapid Recharge, Knockdown, Toxic Bullets, Siphon Bullets, Leech, Escalating Exposure, Boundless Spirit, Transcendent Cooldown | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Mở Gai Trói rồi max Hóa Đá trước để có choáng và hồi máu. Ult nâng sớm và đều vì đây là cú mở giao tranh của cả đội. Liên Kết Dây Leo nâng sau, nối vào carry để cùng buff và nhân bản hồi máu. Đồ xoay quanh hồi máu, khống chế dài và ult không bao giờ trượt.
@@ -1544,7 +1544,7 @@ Kelvin tủ lạnh gánh team: ném lựu đạn băng hồi máu đồng đội
 | Kháng phép | Witchmail, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Healing Rite, Mystic Burst, Healing Booster, Spirit Resilience, Healing Tempo, Infuser, Leech | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | High-Velocity Rounds, Healing Rite, Arcane Surge, Mystic Burst, Slowing Hex, Healing Booster, Fortitude, Tankbuster, Spirit Resilience, Healing Tempo, Infuser, Leech | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Kelvin bản phép vừa gây sát thương vừa hồi máu. Lựu Đạn Băng là chiêu chính: đồng minh được hồi, kẻ địch bị chậm. Tia Bắc Cực dính lâu để cộng dồn mọi hiệu ứng, Lãnh Địa Băng Giá cứu team khỏi pha giao tranh xấu. Dồn Lựu Đạn Băng lên tối đa trước, Tia Bắc Cực tiếp, Tạo Đường Băng sau đó, Lãnh Địa Băng Giá nâng cuối.
@@ -1579,7 +1579,7 @@ Kelvin ông già tuyết hai mặt: Tia Bắc Cực chiếu dài làm địch đ
 | Kháng phép | Witchmail, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Enchanter's Emblem, Torment Pulse, Healing Booster, Enduring Speed, Mystic Vulnerability, Spirit Lifesteal, Healing Tempo, Mystic Reverb | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | High-Velocity Rounds, Healing Rite, Arcane Surge, Enchanter's Emblem, Slowing Hex, Torment Pulse, Healing Booster, Enduring Speed, Mystic Vulnerability, Fortitude, Spirit Lifesteal, Healing Tempo, Mystic Reverb | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lối AP thiên về tia và vòm. Lựu Đạn Băng nâng sớm để hồi máu đồng đội và làm chậm địch ở lane, Tia Bắc Cực nâng ngay sau là nguồn sát thương chính, càng chiếu lâu mục tiêu càng chậm và bắn càng yếu. Đồ tập trung vào tầm, thời gian và hồi chiêu để tia dài, mây rộng, vòm hay có.
@@ -1615,7 +1615,7 @@ Kelvin kiểu bác sĩ đá lạnh: ném Lựu Đạn Băng hồi máu cho đồ
 | Kháng phép | Witchmail, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Trophy Collector, Healing Booster, Enduring Speed, Rescue Beam, Tankbuster, Transcendent Cooldown, Mystic Reverb | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | High-Velocity Rounds, Extra Regen, Trophy Collector, Slowing Hex, Healing Booster, Enduring Speed, Rescue Beam, Tankbuster, Transcendent Cooldown, Healing Tempo, Mystic Reverb, Infuser | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lối này lên Lựu Đạn Băng hai điểm đầu rồi đẩy Tia Bắc Cực. Lựu đạn vừa hồi cho đồng minh vừa gây dame và làm chậm địch, tia thì càng chiếu lâu đối thủ càng chậm và bắn càng yếu. Đồ dồn AP, hồi chiêu và tầm để mây lựu đạn phủ cả đội.
@@ -1650,7 +1650,7 @@ Kelvin bắn tia tới đâu đối thủ đông cứng tới đó: lựu đạn
 | Kháng phép | Witchmail, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Healing Booster, Tankbuster, Greater Expansion, Spirit Resilience, Transcendent Cooldown, Mystic Reverb, Infuser | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | High-Velocity Rounds, Healing Rite, Slowing Hex, Healing Booster, Tankbuster, Greater Expansion, Spirit Resilience, Transcendent Cooldown, Healing Tempo, Mystic Reverb, Infuser | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lên Lựu Đạn Băng hai điểm đầu để hồi và cấu, sau đó dồn Tia Bắc Cực. Bản này thêm Trophy Collector sớm để tia dài ra theo mỗi lần hỗ trợ, cộng Duration Extender cho tia chiếu lâu. Đồ có thêm Spirit Lifesteal và Fortitude nên Kelvin đứng gần được lâu.
@@ -1686,7 +1686,7 @@ Kelvin lao vào sát mặt địch, chiếu Tia Bắc Cực cho đông cứng r�
 | Kháng phép | Witchmail, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Extra Regen, Duration Extender, Knockdown, Spirit Resilience, Healing Tempo | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | High-Velocity Rounds, Extra Regen, Trophy Collector, Arcane Surge, Slowing Hex, Fortitude, Duration Extender, Rapid Recharge, Knockdown, Tankbuster, Greater Expansion, Escalating Exposure, Spirit Resilience, Healing Tempo, Infuser | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lựu Đạn Băng nâng max trước, vừa gây dame vừa hồi máu đồng đội. Tia Bắc Cực tầm ngắn nên Kelvin phải đứng gần, đó là lý do lối này đi đồ AP kèm Torment Pulse. Lãnh Địa Băng Giá là nút cứu cả team khi giao tranh vỡ.
@@ -1725,7 +1725,7 @@ Thắng chung **51,9%** (hạng 11/44)
 | Chống hồi máu | Crippling Headshot | Khi địch hồi máu nhiều. |
 | Kháng phép | Counterspell, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Mystic Shot, Compress Cooldown, Superior Cooldown, Dispel Magic, Spirit Resilience, Transcendent Cooldown | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Trophy Collector, Cold Front, Mystic Shot, Compress Cooldown, Majestic Leap, Superior Cooldown, Warp Stone, Dispel Magic, Rapid Recharge, Spirit Resilience, Transcendent Cooldown | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Đạp Xuống Đất được max trước, càng rơi từ cao càng đau. Quất Roi lấy điểm sớm để hồi máu theo sát thương gây ra, Móc Kéo để làm mới nhảy và lên cao, Cú Quật Tử Thần để dọn giao tranh. Đồ toàn phép kèm tầm chiêu.
@@ -1759,7 +1759,7 @@ Lash bay lên trời rồi dậm xuống như thiên thạch: lối AP dồn h�
 | Chống hồi máu | Healbane, Crippling Headshot | Khi địch hồi máu nhiều. |
 | Kháng phép | Counterspell, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Extra Regen, Spirit Resilience, Magic Carpet, Mystic Reverb, Transcendent Cooldown, Refresher | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Quicksilver Reload, Enchanter's Emblem, Majestic Leap, Warp Stone, Dispel Magic, Spirit Resilience, Magic Carpet, Mystic Reverb, Transcendent Cooldown, Refresher | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Đây là Lash chơi chiêu thuần. Sát thương nằm ở Đạp Xuống Đất từ trên cao và Quất Roi, còn Móc Kéo là cái thang để leo lên. Càng bay cao, cú dậm càng đau, nên mọi món cơ động ở đây đều là món sát thương trá hình.
@@ -1793,7 +1793,7 @@ Lash bản phép chuẩn sách giáo khoa: bay càng cao, dậm càng đau, roi 
 | Chống hồi máu | Crippling Headshot | Khi địch hồi máu nhiều. |
 | Kháng phép | Counterspell, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Trophy Collector, Cold Front, Majestic Leap, Spirit Resilience, Mystic Reverb, Transcendent Cooldown | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Trophy Collector, Cold Front, Majestic Leap, Warp Stone, Dispel Magic, Rapid Recharge, Spirit Resilience, Mystic Reverb, Transcendent Cooldown | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Đạp Xuống Đất được max trước, đây là cú dồn chủ lực. Quất Roi lên sau để cấu và hồi máu, Móc Kéo vừa áp sát vừa làm mới nhảy trên không, Cú Quật Tử Thần để mở giao tranh. Đồ toàn phép, tầm chiêu và giảm hồi chiêu.
@@ -1826,7 +1826,7 @@ Lash bay lên cao rồi dậm thẳng xuống đầu địch, quất roi hút m�
 | Chống hồi máu | Crippling Headshot | Khi địch hồi máu nhiều. |
 | Kháng phép | Counterspell, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Majestic Leap, Warp Stone, Dispel Magic, Mystic Reverb, Refresher | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Trophy Collector, Cold Front, Enchanter's Emblem, Majestic Leap, Warp Stone, Dispel Magic, Rapid Recharge, Spirit Resilience, Mystic Reverb, Refresher | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Toàn bộ sát thương đến từ chiêu. Quất Roi được max trước để vừa cấu vừa hồi máu, Đạp Xuống Đất là cú dồn chính, Móc Kéo để lên cao và áp sát, Cú Quật Tử Thần mở giao tranh. Đồ dồn vào sức mạnh phép, tầm chiêu và giảm hồi chiêu.
@@ -1859,7 +1859,7 @@ Lash từ trên trời rơi xuống: móc kéo bay lên cao, dậm xuống đầ
 | Chống hồi máu | Healbane, Crippling Headshot | Khi địch hồi máu nhiều. |
 | Kháng phép | Counterspell, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Headshot Booster, Mystic Shot, Grit, Spirit Resilience, Magic Carpet | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Headshot Booster, Trophy Collector, Cold Front, Mystic Shot, Enchanter's Emblem, Grit, Headhunter, Majestic Leap, Warp Stone, Dispel Magic, Spirit Resilience, Magic Carpet, Refresher | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lash bản phép sống nhờ độ cao. Đạp Xuống Đất dùng khi đang trên không là lao xuống và đau hơn, Móc Kéo làm mới lượt nhảy để bạn bay cao gấp đôi, Quất Roi đánh và hồi máu, Cú Quật Tử Thần mở giao tranh. Mở Đạp Xuống Đất hai cấp và Quất Roi hai cấp, dồn Đạp Xuống Đất lên tối đa trước, Quất Roi tiếp, Cú Quật Tử Thần sau đó, Móc Kéo nâng cuối.
@@ -1900,7 +1900,7 @@ McGinnis trụ trong trụ: rải ụ súng khắp nơi, dựng tường chia đ
 | Kháng phép | Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Suppressor, Heroic Aura, Spirit Lifesteal, Duration Extender, Boundless Spirit, Transcendent Cooldown, Lightning Scroll | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Intensifying Magazine, Swift Striker, Battle Vest, Titanic Magazine, Quicksilver Reload, Recharging Rush, Suppressor, Bullet Lifesteal, Heroic Aura, Spirit Lifesteal, Duration Extender, Spirit Resilience, Boundless Spirit, Transcendent Cooldown, Lightning Scroll, Healing Tempo | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Bạn biến mọi chỗ mình đứng thành pháo đài. Trụ Súng Tí Hon bắn đều, Dựng Tường Tâm Linh chặn đường và tách đội hình, Trụ Y Tế hồi máu, Loạt Pháo Oanh Tạc dọn giao tranh. Mở Dựng Tường Tâm Linh, sau đó dồn Loạt Pháo Oanh Tạc lên tối đa trước, Trụ Súng Tí Hon tiếp, rồi Dựng Tường Tâm Linh, Trụ Y Tế nâng cuối.
@@ -1936,7 +1936,7 @@ McGinnis dựng trụ khắp nơi, xây tường chặn đường rồi gọi ph
 | Kháng phép | Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Extra Stamina, Heroic Aura, Spirit Lifesteal, Duration Extender, Stamina Mastery, Healing Tempo, Lightning Scroll | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Intensifying Magazine, Mystic Regeneration, Extra Stamina, Arcane Surge, Battle Vest, Titanic Magazine, Enchanter's Emblem, Quicksilver Reload, Suppressor, Heroic Aura, Spirit Lifesteal, Rapid Recharge, Duration Extender, Stamina Mastery, Spirit Resilience, Healing Tempo, Lightning Scroll | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Trụ Súng Tí Hon được dồn điểm sớm, đây là nguồn sát thương phép bắn liên tục. Dựng Tường Tâm Linh lấy điểm đầu để làm chậm và chia cắt địa hình, Trụ Y Tế hồi máu cho đồng minh gần đó, Loạt Pháo Oanh Tạc là chiêu cuối khoá vùng. Đồ dồn vào phép, tầm chiêu và hồi chiêu.
@@ -1971,7 +1971,7 @@ McGinnis kiểu kỹ sư công trường: dựng tường chia cắt đối th�
 | Kháng phép | Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Monster Rounds, Duration Extender, Boundless Spirit, Transcendent Cooldown, Lightning Scroll, Refresher | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Monster Rounds, Mystic Regeneration, Battle Vest, Titanic Magazine, Quicksilver Reload, Suppressor, Bullet Lifesteal, Heroic Aura, Spirit Lifesteal, Duration Extender, Spirit Resilience, Boundless Spirit, Transcendent Cooldown, Lightning Scroll, Healing Tempo, Refresher | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lên Dựng Tường Tâm Linh hai điểm đầu, rồi dồn Trụ Súng Tí Hon. Tường làm chậm và chia cắt, trụ lo phần dame phép đều đều, còn súng của bà bắn càng lâu càng nhanh. Đồ trộn súng tăng dần với món trừ kháng phép để trụ và đạn cùng ăn.
@@ -2006,7 +2006,7 @@ McGinnis kỹ sư công trường: rải Trụ Súng Tí Hon khắp nơi, đứn
 | Chống hồi máu | Spirit Burn, Crippling Headshot | Khi địch hồi máu nhiều. |
 | Kháng phép | Indomitable, Witchmail | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Monster Rounds, Radiant Regeneration, Spirit Resilience, Bullet Resilience, Echo Shard, Healing Tempo | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Monster Rounds, Extra Regen, Arcane Surge, Swift Striker, Battle Vest, Titanic Magazine, Quicksilver Reload, Bullet Lifesteal, Spirit Lifesteal, Radiant Regeneration, Stamina Mastery, Spirit Resilience, Bullet Resilience, Boundless Spirit, Echo Shard, Healing Tempo | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lối này lấy trụ làm nòng cốt. Trụ Súng Tí Hon được nâng đầu tiên và max sớm, súng của bà lo phần còn lại. Mỗi món ở đây làm trụ nhiều hơn, xa hơn, bền hơn, hoặc làm cả đội bắn mạnh hơn khi đứng quanh trụ.
@@ -2043,7 +2043,7 @@ McGinnis bản phép: max Loạt Pháo Oanh Tạc thật sớm, trụ và tườ
 | Kháng phép | Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Battle Vest, Enduring Speed, Superior Duration, Spirit Resilience, Lightning Scroll | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Mystic Regeneration, Swift Striker, Battle Vest, Titanic Magazine, Quicksilver Reload, Recharging Rush, Enduring Speed, Bullet Lifesteal, Spirit Lifesteal, Stamina Mastery, Superior Duration, Spirit Resilience, Lightning Scroll, Healing Tempo | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Khác bản trụ thuần, lối này đặt cược vào chiêu cuối. Thứ tự nâng mở Dựng Tường Tâm Linh, cho Trụ Y Tế hai điểm để trụ lane, rồi dồn liền bốn điểm vào Loạt Pháo Oanh Tạc. Trụ Súng Tí Hon vẫn là nguồn cấu đều, còn ult là cú kết liễu.
@@ -2080,7 +2080,7 @@ McGinnis làm ít ăn nhiều: rải trụ súng khắp nơi cho tụi nó làm 
 | Kháng phép | Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Enduring Speed, Grit, Superior Duration, Boundless Spirit, Transcendent Cooldown | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Monster Rounds, Mystic Regeneration, Battle Vest, Titanic Magazine, Enchanter's Emblem, Quicksilver Reload, Enduring Speed, Grit, Spirit Lifesteal, Stamina Mastery, Superior Duration, Spirit Resilience, Boundless Spirit, Transcendent Cooldown, Healing Tempo | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lối này để trụ làm phần lớn công việc. Trụ Súng Tí Hon bắn sát thương phép đều đều, nên mọi món trừ kháng và cộng dồn phép kích liên tục. Loạt Pháo Oanh Tạc được max sớm vì đó là đòn quyết định giao tranh. Đồ đổ vào thêm lượt trụ, hồi chiêu, thời gian và tầm.
@@ -2117,7 +2117,7 @@ Mina bản Cosmetical: chém dù xa, bắn kích vết cắn, trừ kháng phép
 | Chống hồi máu | Toxic Bullets, Crippling Headshot | Khi địch hồi máu nhiều. |
 | Kháng phép | Spirit Shielding, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Swift Striker, Ethereal Shift, Spiritual Overflow, Diviner's Kevlar | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Health, Spirit Sap, Swift Striker, Mystic Shot, Ethereal Shift, Spiritual Overflow, Mercurial Magnum, Diviner's Kevlar | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Nụ Hôn Ma Cà Rồng lấy cấp một, rồi max Dù Khai Huyền Kết Liễu. Cú chém càng đau khi địch đã mất máu. Lối này có thêm Spirit Shredder và Spirit Rend khá sớm để bóc kháng phép, cả team cùng hưởng.
@@ -2151,7 +2151,7 @@ Mina kiểu ma cà rồng mảnh mai nhưng răng sắc: chém dù cho đứa th
 | Chống hồi máu | Toxic Bullets, Crippling Headshot | Khi địch hồi máu nhiều. |
 | Kháng phép | Spirit Shielding, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Giải khống chế | Dispel Magic, Reactive Barrier, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Grit, Swift Striker, Ethereal Shift, Spiritual Overflow, Mercurial Magnum, Diviner's Kevlar | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Grit, Spirit Sap, Swift Striker, Mystic Shot, Ethereal Shift, Spiritual Overflow, Mercurial Magnum, Diviner's Kevlar | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Mở bằng một điểm Nụ Hôn Ma Cà Rồng, rồi max Dù Khai Huyền Kết Liễu. Cú chém dù đau hơn khi mục tiêu đã mất máu, nên đạn có Nụ Hôn Ma Cà Rồng cấu trước, chiêu tích thành vết cắn, dù chốt sau. Mỗi lần cắn trúng tướng thì chiêu cuối có thêm dơi vĩnh viễn.
@@ -2185,7 +2185,7 @@ Mina sát thủ phép: chém Dù Khai Huyền Kết Liễu vào đứa thấp m�
 | Chống hồi máu | Toxic Bullets, Crippling Headshot | Khi địch hồi máu nhiều. |
 | Kháng phép | Spirit Shielding, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Giải khống chế | Dispel Magic, Reactive Barrier, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Extra Regen, Rapid Rounds, Mercurial Magnum | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Rapid Rounds, Spirit Sap, Mystic Shot, Mercurial Magnum, Spiritual Overflow, Ethereal Shift | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Mở Nụ Hôn Ma Cà Rồng rồi max Dù Khai Huyền Kết Liễu trước, cú chém càng đau khi mục tiêu đã mất nhiều máu. Đồ phép để chém và cắn đau, kèm hồi chiêu để bay nhiều lần. Mina rất mỏng, nên vào đúng lúc và ra đúng lúc là tất cả.
@@ -2219,7 +2219,7 @@ Mina của top 1: chém dù cực đau, bắn đạn kích Nụ Hôn Ma Cà Rồ
 | Chống hồi máu | Crippling Headshot | Khi địch hồi máu nhiều. |
 | Kháng phép | Counterspell, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Giải khống chế | Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Weapon Shielding, Compress Cooldown, Superior Cooldown, Transcendent Cooldown, Mercurial Magnum, Spiritual Overflow | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Spirit Sap, Mystic Shot, Weapon Shielding, Compress Cooldown, Superior Cooldown, Transcendent Cooldown, Mercurial Magnum, Spiritual Overflow, Ethereal Shift | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Nụ Hôn Ma Cà Rồng lấy cấp một, rồi max Dù Khai Huyền Kết Liễu. Cú chém dù càng đau khi mục tiêu đã mất máu, nên Mina là sát thủ dọn dẹp. Đạn mang theo phép nên AP cũng là dame súng.
@@ -2258,7 +2258,7 @@ Mirage thả bọ bám người, xả đạn để chồng Dấu Ấn Thần Đ�
 | Kháng phép | Counterspell, Spirit Resilience, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Bullet Resilience | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Dispel Magic, Reactive Barrier, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Spirit Shredder, Spirit Rend, Boundless Spirit, Transcendent Cooldown, Spiritual Overflow, Silencer, Siphon Bullets | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Monster Rounds, Mystic Burst, Extra Stamina, Mystic Shot, Spirit Shredder, Spirit Rend, Boundless Spirit, Transcendent Cooldown, Spiritual Overflow, Silencer, Siphon Bullets | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Bọ Hung Lửa được nâng sớm để bám địch hút máu và làm chúng yếu đi, Dấu Ấn Thần Đèn tích bằng đạn rồi kích nổ gây sát thương tức thì. Lốc Cát để vào và thoát, Lữ Khách để dịch chuyển khắp bản đồ. Đồ dồn vào băng đạn lớn, tốc bắn và các món trừ kháng.
@@ -2294,7 +2294,7 @@ Mirage thần đèn tích dấu: bắn liên tục để chất Dấu Ấn Thầ
 | Kháng phép | Counterspell, Spirit Resilience, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Bullet Resilience | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Swift Striker, Spirit Lifesteal, Boundless Spirit, Spiritual Overflow, Silencer, Siphon Bullets | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Opening Rounds, Mystic Burst, Extra Stamina, Mystic Shot, Recharging Rush, Swift Striker, Spirit Lifesteal, Radiant Regeneration, Boundless Spirit, Mercurial Magnum, Spiritual Overflow, Silencer, Siphon Bullets | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Mọi thứ xoay quanh Dấu Ấn Thần Đèn. Bắn trúng là tích dấu, đầy dấu thì kích nổ gây sát thương ngay lập tức. Đồ súng cho đủ đạn và tốc bắn để tích nhanh, đồ phép cho phát nổ đau và trừ kháng.
@@ -2331,7 +2331,7 @@ Mirage thần đèn thuần phép: bắn tích Dấu Ấn Thần Đèn, thả b�
 | Kháng phép | Counterspell, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Bullet Resilience | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Spirit Rend, Boundless Spirit, Diviner's Kevlar, Spiritual Overflow, Silencer | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Opening Rounds, Mystic Burst, Extra Stamina, Recharging Rush, Radiant Regeneration, Spirit Rend, Boundless Spirit, Diviner's Kevlar, Mercurial Magnum, Spiritual Overflow, Silencer, Siphon Bullets | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Bạn bắn để tích dấu, chiêu để kích nổ. Bọ Hung Lửa bám vào địch làm nó yếu đi, Lốc Cát mở giao tranh hoặc thoát, Lữ Khách cho bạn có mặt ở mọi trận đánh. Dồn Dấu Ấn Thần Đèn lên tối đa trước, Lữ Khách tiếp theo, Lốc Cát sau đó, Bọ Hung Lửa nâng cuối.
@@ -2366,7 +2366,7 @@ Mirage thần đèn gánh team: bắn tích Dấu Ấn Thần Đèn lên mục t
 | Kháng phép | Counterspell, Spirit Resilience, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Bullet Resilience | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Dispel Magic, Reactive Barrier, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Extra Stamina, Stamina Mastery, Spirit Lifesteal, Spiritual Overflow, Silencer, Siphon Bullets | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Opening Rounds, Mystic Burst, Extra Stamina, Mystic Shot, Stamina Mastery, Spirit Lifesteal, Radiant Regeneration, Spirit Rend, Mercurial Magnum, Spiritual Overflow, Silencer, Siphon Bullets | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lối lai này xoay quanh Dấu Ấn Thần Đèn, max đầu tiên. Bắn trúng là tích dấu, đầy dấu thì kích nổ. Vì vậy cần đạn nhiều, bắn nhanh, kèm AP để cú nổ đau. Bọ Hung Lửa bám mục tiêu, hút máu và làm họ gây ít sát thương hơn, là nguồn trụ lane chính.
@@ -2405,7 +2405,7 @@ Mo & Krill đi tank: chui đất lao vào giữa đám địch, xoay Khinh Bỉ 
 | Kháng phép | Witchmail, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Dispel Magic, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Monster Rounds, Enchanter's Emblem, Transcendent Cooldown, Scourge, Escalating Exposure | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Monster Rounds, Extra Regen, Trophy Collector, Mystic Regeneration, Enchanter's Emblem, Fortitude, Greater Expansion, Bullet Resilience, Transcendent Cooldown, Scourge, Boundless Spirit, Escalating Exposure, Plated Armor | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Bạn là cái khiên của team. Khinh Bỉ vừa đánh vừa hồi máu, Độn Thổ cho kháng và tốc chạy, Liên Hoàn Chưởng giữ chặt một mục tiêu. Mở Khinh Bỉ hai cấp đầu, sau đó dồn Độn Thổ lên tối đa, Liên Hoàn Chưởng nâng song song, Phun Cát để cuối.
@@ -2441,7 +2441,7 @@ Mo & Krill chui đất, trồi lên giữa đám địch quay Khinh Bỉ như m�
 | Kháng phép | Witchmail, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Dispel Magic, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Extra Spirit, Enduring Speed, Mystic Vulnerability, Arctic Blast, Escalating Exposure | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Monster Rounds, Extra Regen, Extra Spirit, Mystic Regeneration, Enduring Speed, Enchanter's Emblem, Mystic Vulnerability, Superior Duration, Bullet Resilience, Arctic Blast, Boundless Spirit, Escalating Exposure, Plated Armor | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Khinh Bỉ nâng trước và là chiêu được phù phép nhiều nhất: rộng hơn, đau hơn, hồi nhanh hơn. Đánh càng đau thì hồi máu càng nhiều. Độn Thổ nâng thứ hai, vừa là đường vào vừa là đường chạy.
@@ -2477,7 +2477,7 @@ Mo & Krill khoan đất phép: chui xuống đất lao vào giữa cụm, trồi
 | Kháng phép | Witchmail, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Dispel Magic, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Enchanter's Emblem, Enduring Speed, Greater Expansion, Phantom Strike, Scourge, Boundless Spirit, Escalating Exposure | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Monster Rounds, Extra Regen, Mystic Regeneration, Enchanter's Emblem, Enduring Speed, Fortitude, Greater Expansion, Bullet Resilience, Phantom Strike, Scourge, Boundless Spirit, Escalating Exposure, Plated Armor | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lối này dồn sức mạnh phép vào Độn Thổ và Khinh Bỉ. Độn Thổ cho bạn chui vào giữa trận an toàn, trồi lên gây sát thương, rồi Khinh Bỉ quét quanh mình vừa đánh vừa hồi máu. Liên Hoàn Chưởng khóa chặt mục tiêu quan trọng nhất, hạ được nó là cộng máu tối đa vĩnh viễn.
@@ -2512,7 +2512,7 @@ Mo & Krill bản béo tròn: dồn AP và hồi máu để Khinh Bỉ vừa qué
 | Kháng phép | Spirit Resilience, Witchmail, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Dispel Magic, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Extra Regen, Warp Stone, Greater Expansion, Scourge, Escalating Exposure | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Monster Rounds, Enchanter's Emblem, Warp Stone, Greater Expansion, Bullet Resilience, Scourge, Escalating Exposure, Plated Armor | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Khinh Bỉ là trái tim của lối, nâng trước và nhận gần hết phù phép. Đánh đau hơn là hồi máu nhiều hơn, nên AP ở đây cũng là máu. Độn Thổ nâng thứ hai để vào và thoát.
@@ -2552,7 +2552,7 @@ Y tá Harrow nạp kim tiêm vào súng rồi bắn đồng đội cho khoẻ l�
 | Kháng phép | Spirit Shielding, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Weapon Shielding, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Extra Regen, Grit, Slowing Hex, Duration Extender, Compress Cooldown, Knockdown, Superior Cooldown, Cheat Death | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Trophy Collector, Extra Health, Swift Striker, Grit, Slowing Hex, Duration Extender, Compress Cooldown, Knockdown, Superior Cooldown, Rapid Recharge, Greater Expansion, Escalating Exposure, Cheat Death, Spiritual Overflow, Transcendent Cooldown | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Mũi Tiêm Hồi Phục được max sớm, nạp nguyên một băng kim hồi máu cho đồng minh, gây sát thương thì hồi lại lượt. Phác Đồ Rút Máu lấy điểm đầu để ném đỉa cấu và gặm bớt hiệu ứng có lợi của địch. Hơi Thuốc Quỷ Ám cho mình hoặc đồng đội cơn hưng phấn, Nỗi Kinh Hoàng Rình Rập là chiêu cuối gây sát thương phía trước.
@@ -2587,7 +2587,7 @@ Nurse Harrow y tá kinh dị: một tay ném hũ đỉa cấu máu địch, tay 
 | Kháng phép | Spirit Shielding, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Weapon Shielding, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Trophy Collector, Stamina Mastery, Knockdown, Rapid Recharge, Spirit Resilience, Spiritual Overflow, Transcendent Cooldown | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Trophy Collector, Extra Health, Quicksilver Reload, Swift Striker, Stamina Mastery, Knockdown, Rapid Recharge, Escalating Exposure, Spirit Resilience, Cheat Death, Spiritual Overflow, Transcendent Cooldown | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lối súng kiêm hồi máu. Phác Đồ Rút Máu max đầu để farm và cấu, mỗi con đỉa nhặt về còn nạp lại kim. Mũi Tiêm Hồi Phục nâng thứ hai, biến súng thành ống tiêm hồi máu đồng đội, gây sát thương là có lại lượt. Nên đạn càng nhiều, tốc bắn càng cao thì càng nhiều kim cho bệnh nhân.
@@ -2624,7 +2624,7 @@ Nurse Harrow tự lực cánh sinh: ném đỉa rút máu, tiêm kim hồi cho �
 | Kháng phép | Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Weapon Shielding, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Kinetic Dash, Grit, Compress Cooldown, Fortitude, Healing Tempo, Ricochet, Boundless Spirit, Spiritual Overflow | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Kinetic Dash, Trophy Collector, Arcane Surge, Swift Striker, Grit, Compress Cooldown, Fortitude, Rapid Recharge, Greater Expansion, Healing Tempo, Ricochet, Boundless Spirit, Spiritual Overflow, Transcendent Cooldown | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Nurse vừa đánh vừa nuôi. Phác Đồ Rút Máu là nguồn sát thương chính và gặm buff của địch, Mũi Tiêm Hồi Phục biến băng đạn thành kim hồi máu, Hơi Thuốc Quỷ Ám cho đồng minh một cơn hưng phấn, Nỗi Kinh Hoàng Rình Rập dọn giao tranh. Dồn Phác Đồ Rút Máu lên tối đa trước, Nỗi Kinh Hoàng Rình Rập tiếp, Hơi Thuốc Quỷ Ám sau đó, Mũi Tiêm Hồi Phục nâng cuối.
@@ -2661,7 +2661,7 @@ Nurse Harrow hỗ trợ: ném hũ đỉa gặm buff địch, bắn kim hồi má
 | Kháng phép | Spirit Shielding, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Weapon Shielding, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Mystic Slow, Spirit Lifesteal, Rapid Recharge, Greater Expansion, Lightning Scroll, Spiritual Overflow | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Restorative Shot, Extra Health, Quicksilver Reload, Mystic Slow, Stamina Mastery, Spirit Lifesteal, Rapid Recharge, Greater Expansion, Escalating Exposure, Cheat Death, Lightning Scroll, Spiritual Overflow | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Max Phác Đồ Rút Máu trước để cấu máu và gặm hiệu ứng có lợi của địch. Mũi Tiêm Hồi Phục nâng thứ hai, cả băng kim là cả băng hồi máu cho đồng đội. Đồ chia đôi giữa băng đạn, hồi máu và phép, cuối trận dồn hồi chiêu cho chiêu cuối.
@@ -2698,7 +2698,7 @@ Nurse Harrow y tá kinh dị: bắn kim hồi máu cho đồng đội, ném đ�
 | Kháng phép | Spirit Shielding, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Weapon Shielding, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Grit, Blood Tribute, Escalating Exposure, Ricochet, Transcendent Cooldown | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Restorative Shot, Kinetic Dash, Trophy Collector, Extra Health, Grit, Stamina Mastery, Blood Tribute, Rapid Recharge, Escalating Exposure, Ricochet, Cheat Death, Spiritual Overflow, Transcendent Cooldown | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Nurse vừa là bác sĩ vừa là nỗi ám ảnh. Mũi Tiêm Hồi Phục nạp cả băng kim hồi máu cho đồng minh, nên đồ băng đạn và tốc bắn làm mỗi lượt kim nhiều hơn. Phác Đồ Rút Máu ném đỉa cấu máu, thu đỉa thì kim hồi lượt và ult hoảng sợ lâu hơn. Nỗi Kinh Hoàng Rình Rập được max sớm, đó là đòn khóa cả đội địch.
@@ -2736,7 +2736,7 @@ Paradox ngố tàu: đứng xa bắn tỉa, chặn đạn bằng Tường Thời
 | Chống hồi máu | Crippling Headshot | Khi địch hồi máu nhiều. |
 | Kháng phép | Spirit Resilience, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Giải khống chế | Reactive Barrier, Dispel Magic, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Slowing Hex, Stamina Mastery, Superior Duration, Weakening Headshot, Counterspell | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Monster Rounds, Mystic Shot, Trophy Collector, Headhunter, Improved Spirit, Slowing Hex, Shadow Weave, Stamina Mastery, Superior Duration, Greater Expansion, Weakening Headshot, Counterspell, Glass Cannon | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lựu Đạn Xung lấy hai điểm đầu để đẩy lính, sau đó max Súng Tỉa Động Năng sớm. Tường Thời Gian nâng tiếp vì vừa giữ chân vừa chặn đạn. Đồ chính là súng tầm xa cho phát tỉa, cuối trận có thể rẽ sang phép bằng Mystic Reverb và Superior Duration.
@@ -2771,7 +2771,7 @@ Paradox đứng tít xa tụ Súng Tỉa Động Năng, bắn trúng là địch
 | Chống hồi máu | Crippling Headshot | Khi địch hồi máu nhiều. |
 | Kháng phép | Counterspell, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Giải khống chế | Reactive Barrier, Dispel Magic, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Restorative Shot, Sprint Boots, Shadow Weave, Transcendent Cooldown, Mercurial Magnum, Lucky Shot | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Restorative Shot, Monster Rounds, Opening Rounds, Trophy Collector, Sprint Boots, Headhunter, Improved Spirit, Slowing Hex, Shadow Weave, Greater Expansion, Transcendent Cooldown, Mercurial Magnum, Lucky Shot | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lối này biến Súng Tỉa Động Năng thành vũ khí chính, mỗi phát đều được đồ súng lẫn đồ phép nhân lên. Đồ như Long Range, Sharpshooter thưởng cho việc đứng xa. Nâng: Súng Tỉa Động Năng hai điểm, Lựu Đạn Xung hai điểm, Tường Thời Gian, hai điểm Nghịch Lý Tráo Đổi, rồi max Súng Tỉa Động Năng trước, sau đó Tường Thời Gian và Lựu Đạn Xung.
@@ -2805,7 +2805,7 @@ Paradox lai súng và phép đứng xa bắn tỉa: Lựu Đạn Xung làm chậ
 | Chống hồi máu | Crippling Headshot | Khi địch hồi máu nhiều. |
 | Kháng phép | Counterspell, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Giải khống chế | Reactive Barrier, Dispel Magic, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Sprint Boots, Extra Health, Fortitude, Healbane, Shadow Weave, Spirit Resilience, Transcendent Cooldown | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Monster Rounds, Trophy Collector, Sprint Boots, Extra Health, Improved Spirit, Slowing Hex, Fortitude, Healbane, Shadow Weave, Superior Duration, Greater Expansion, Spirit Resilience, Glass Cannon, Transcendent Cooldown | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Max Lựu Đạn Xung trước để cấu máu và dọn lính, rồi tới Súng Tỉa Động Năng là cú bắn chủ lực. Đồ súng tầm xa như Long Range, Sharpshooter cộng thêm Tankbuster và Mystic Burst để phát tỉa vừa đau súng vừa nổ phép.
@@ -2838,7 +2838,7 @@ Paradox đứng xa bắn tỉa, rồi dùng Nghịch Lý Tráo Đổi kéo đứ
 | Cuối trận | Mystic Burst, Tankbuster, Compress Cooldown, Superior Cooldown, Spirit Burn, Crippling Headshot | Đủ tiền thì mua theo thứ tự. |
 | Kháng phép | Counterspell, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Giải khống chế | Reactive Barrier, Dispel Magic, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Opening Rounds, Sprint Boots, Slowing Hex, Healbane, Shadow Weave, Weakening Headshot, Spirit Resilience, Transcendent Cooldown | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Monster Rounds, Opening Rounds, Mystic Shot, Trophy Collector, Sprint Boots, Improved Spirit, Slowing Hex, Fortitude, Healbane, Shadow Weave, Superior Duration, Greater Expansion, Weakening Headshot, Mystic Reverb, Spirit Resilience, Glass Cannon, Transcendent Cooldown | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lựu Đạn Xung nâng trước để đẩy lính và cấu máu, sau đó Súng Tỉa Động Năng là nguồn dame chính. Đồ súng tầm xa và trúng đầu biến mỗi phát tỉa thành cú cấu đau điếng. Nghịch Lý Tráo Đổi là chiêu đổi đời giao tranh, không phải để khoe.
@@ -2878,7 +2878,7 @@ Pocket phép dồn hết vào Mưa Đạn, ném áo áp sát, xả bom rồi đ�
 | Thay thế mạnh | Spiritual Overflow | Thay thế tốt khi cuối trận. |
 | Kháng phép | Counterspell, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Grit, Warp Stone, Spirit Shielding, Arctic Blast, Diviner's Kevlar, Cheat Death | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Close Quarters, Battle Vest, Mystic Shot, Grit, Warp Stone, Spirit Shielding, Stamina Mastery, Arctic Blast, Ethereal Shift, Escalating Exposure, Diviner's Kevlar, Cheat Death | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Đây là bản Pocket thuần phép với Mưa Đạn là nguồn sát thương chính, mỗi quả trúng tướng lại cộng dồn thêm sát thương. Mở đủ Áo Choàng Bay và Va Li Phù Thủy trước, rồi dồn toàn bộ điểm cho Mưa Đạn tới khi max, sau đó tới Áo Choàng Bay và cuối cùng Đọa Đày.
@@ -2912,7 +2912,7 @@ Pocket chơi kiểu shipper phép: phóng Áo Choàng Bay lao vào, nổ chiêu 
 | Cuối trận | Majestic Leap, Duration Extender, Superior Duration, Greater Expansion, Spirit Burn, Transcendent Cooldown | Đủ tiền thì mua theo thứ tự. |
 | Kháng phép | Counterspell, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Giải khống chế | Dispel Magic, Reactive Barrier, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Restorative Shot, Enchanter's Emblem, Improved Spirit, Mystic Vulnerability, Boundless Spirit, Ethereal Shift, Spiritual Overflow, Cheat Death | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Restorative Shot, Close Quarters, Enchanter's Emblem, Mystic Shot, Improved Spirit, Mystic Vulnerability, Stamina Mastery, Boundless Spirit, Arctic Blast, Ethereal Shift, Escalating Exposure, Spiritual Overflow, Cheat Death, Diviner's Kevlar | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Max Áo Choàng Bay trước để có lượt dịch chuyển vừa đánh vừa chạy, sau đó nâng Va Li Phù Thủy làm cửa thoát. Sát thương đến từ việc nổ chiêu liên tục, nên mọi món giữa trận đều xoay quanh hồi chiêu, tầm và thời gian hiệu lực.
@@ -2947,7 +2947,7 @@ Pocket giao hàng tận nơi: phóng áo choàng bay vào, dịch chuyển theo,
 | Thay thế mạnh | Spiritual Overflow | Thay thế tốt khi cuối trận. |
 | Kháng phép | Counterspell, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Giải khống chế | Dispel Magic, Reactive Barrier, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Improved Spirit, Majestic Leap, Stamina Mastery, Spirit Resilience, Boundless Spirit, Arctic Blast, Escalating Exposure | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Restorative Shot, Close Quarters, Battle Vest, Mystic Shot, Improved Spirit, Majestic Leap, Stamina Mastery, Spirit Resilience, Boundless Spirit, Arctic Blast, Ethereal Shift, Escalating Exposure, Cheat Death, Diviner's Kevlar | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Pocket ở lối này là sát thủ phép diện rộng. Áo Choàng Bay được max đầu vì nó vừa gây sát thương, vừa là cú dịch chuyển để vào và thoát. Va Li Phù Thủy lên sớm làm chỗ trốn. Mưa Đạn và Đọa Đày là hai nguồn sát thương diện rộng chính, đồ dồn vào hồi chiêu, thời gian và tầm.
@@ -2982,7 +2982,7 @@ Pocket lai súng phép: áp sát bằng Áo Choàng Bay, bắn súng ăn buff, n
 | Cuối trận: sống sót | Majestic Leap, Cheat Death | Trận kéo dài thì lên để không bị bắt chết. |
 | Kháng phép | Counterspell, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Giải khống chế | Dispel Magic, Reactive Barrier, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Extra Spirit, Enchanter's Emblem, Improved Spirit, Boundless Spirit, Ethereal Shift, Spiritual Overflow, Diviner's Kevlar | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Spirit, Enchanter's Emblem, Mystic Shot, Improved Spirit, Stamina Mastery, Boundless Spirit, Arctic Blast, Ethereal Shift, Escalating Exposure, Spiritual Overflow, Diviner's Kevlar | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Mở Va Li Phù Thủy để có đường thoát ngay từ đầu, rồi max Áo Choàng Bay. Lối này pha thêm súng tầm gần so với Pocket thuần phép: Close Quarters, Swift Striker ăn buff súng của Áo Choàng Bay, còn chiêu lo phần nổ.
@@ -3018,7 +3018,7 @@ Pocket nửa súng nửa phép, bay vào bằng Áo Choàng Bay, xả đạn r�
 | Thay thế mạnh | Spiritual Overflow, Cheat Death | Thay thế tốt khi cuối trận. |
 | Kháng phép | Counterspell, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Giải khống chế | Dispel Magic, Reactive Barrier, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Cold Front, Enchanter's Emblem, Mystic Vulnerability, Stamina Mastery, Torment Pulse, Boundless Spirit, Diviner's Kevlar | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Cold Front, Enchanter's Emblem, Mystic Shot, Mystic Vulnerability, Stamina Mastery, Torment Pulse, Boundless Spirit, Arctic Blast, Ethereal Shift, Escalating Exposure, Diviner's Kevlar | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lối lai này để Pocket vừa bắn vừa dùng chiêu, farm nhanh và đánh liên tục theo vòng hồi chiêu. Áo Choàng Bay được nâng trước nhất vì nó vừa là sát thương, vừa là buff súng, vừa là đường chạy. Va Li Phù Thủy lên tiếp theo, Đọa Đày và Mưa Đạn nâng sau.
@@ -3059,7 +3059,7 @@ Vua Chuột khoác giáp phế liệu đứng tuyến đầu, dội đạn ngư�
 | Chống hồi máu | Inhibitor | Khi địch hồi máu nhiều. |
 | Kháng phép | Witchmail, Spellbreaker, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Dispel Magic | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Cultist Sacrifice, Escalating Resilience, Superior Cooldown, Transcendent Cooldown, Vampiric Burst, Plated Armor, Frenzy | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Close Quarters, Cultist Sacrifice, Escalating Resilience, Greater Expansion, Superior Cooldown, Superior Duration, Transcendent Cooldown, Vampiric Burst, Plated Armor, Colossus, Frenzy | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Giáp Chuột Hoàng Gia được max trước, giáp cho lá chắn theo máu và có thể dội đạn khi còn giáp. Lựu Đạn Phế Liệu lấy điểm đầu để cấu và mang phù phép, Bầy Chuột cắn mục tiêu và trừ chỉ số, Chuột Quốc Muôn Năm cắm cờ tăng sức cho đồng minh quanh đó. Đồ dồn vào súng, máu và chống đạn.
@@ -3097,7 +3097,7 @@ Vua Chuột khoác giáp chắp vá đứng hàng đầu, ai bắn vào là ăn 
 | Kháng phép | Witchmail, Spellbreaker, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Dispel Magic | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Grit, Spirit Shielding, Healbane, Superior Cooldown, Bullet Resilience, Transcendent Cooldown | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Close Quarters, Swift Striker, Titanic Magazine, Grit, Fleetfoot, Spirit Shielding, Healbane, Escalating Resilience, Superior Cooldown, Superior Duration, Bullet Resilience, Transcendent Cooldown, Plated Armor, Colossus, Frenzy | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lối này cho Rat King làm tuyến đầu: Giáp Chuột Hoàng Gia cho lá chắn theo máu tối đa và dội đạn ngược về kẻ bắn. Vì vậy đồ ưu tiên máu, kháng và các món kiếm sát thương từ việc bị đánh. Nâng: Lựu Đạn Phế Liệu hai điểm, Giáp Chuột Hoàng Gia hai điểm, Bầy Chuột, rồi max Lựu Đạn Phế Liệu trước, sau đó Giáp Chuột Hoàng Gia, Chuột Quốc Muôn Năm! và Bầy Chuột.
@@ -3134,7 +3134,7 @@ Rat King cắm cờ làm tank: ném Lựu Đạn Phế Liệu, thả Bầy Chu�
 | Kháng phép | Witchmail, Spellbreaker, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Dispel Magic | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Extra Regen, Fleetfoot, Spirit Shielding, Ballistic Enchantment, Escalating Resilience, Siphon Bullets, Frenzy | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Close Quarters, Swift Striker, Titanic Magazine, Cultist Sacrifice, Fleetfoot, Spirit Shielding, Ballistic Enchantment, Escalating Resilience, Greater Expansion, Siphon Bullets, Vampiric Burst, Plated Armor, Frenzy | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lựu Đạn Phế Liệu nâng trước để cấu lane và dọn lính, rồi tới ult Chuột Quốc Muôn Năm từ giữa trận. Đồ thiên về máu, hồi chiêu và thời gian hiệu lực để cờ đứng lâu, giáp bật dày. Súng chỉ là phụ.
@@ -3172,7 +3172,7 @@ Rat King cầm súng đứng mũi chịu sào: khoác giáp chuột dội đạn
 | Kháng phép | Witchmail, Spellbreaker, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Dispel Magic | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Extra Regen, Restorative Shot, Greater Expansion, Superior Duration, Transcendent Cooldown, Frenzy | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Restorative Shot, Close Quarters, Swift Striker, Titanic Magazine, Escalating Resilience, Greater Expansion, Superior Duration, Transcendent Cooldown, Vampiric Burst, Frenzy | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Đây là Rat King súng nhưng đứng trước. Giáp Chuột Hoàng Gia cho lá chắn theo máu tối đa và dội đạn ngược về kẻ bắn, nên bạn muốn địch bắn vào mình. Lựu Đạn Phế Liệu và Bầy Chuột cấu máu, Chuột Quốc Muôn Năm! cho team miễn làm chậm và giảm sát thương. Mở Lựu Đạn Phế Liệu hai cấp, dồn Giáp Chuột Hoàng Gia lên tối đa trước, Lựu Đạn Phế Liệu và Bầy Chuột tiếp theo, chiêu cuối nâng cuối.
@@ -3209,7 +3209,7 @@ Rat King đứng mũi chịu sào: khoác Giáp Chuột Hoàng Gia dội đạn 
 | Kháng phép | Witchmail, Spellbreaker, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Dispel Magic | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Close Quarters, Blood Tribute, Plated Armor, Frenzy | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Close Quarters, Titanic Magazine, Cultist Sacrifice, Ballistic Enchantment, Blood Tribute, Superior Duration, Vampiric Burst, Plated Armor, Colossus, Frenzy | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Giáp Chuột Hoàng Gia nâng trước. Giáp dày theo máu tối đa và dội đạn ngược khi còn, nên đồ máu và đồ súng đi cùng nhau. Bầy Chuột nâng sau để cắn và bóc dần địch.
@@ -3245,7 +3245,7 @@ Vua Chuột mặc giáp ve chai đứng trước hứng đạn rồi dội ngư�
 | Kháng phép | Spellbreaker, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Dispel Magic | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Close Quarters, Intensifying Magazine, Compress Cooldown, Superior Cooldown, Spellslinger, Frenzy | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Close Quarters, Intensifying Magazine, Compress Cooldown, Escalating Resilience, Greater Expansion, Superior Cooldown, Superior Duration, Transcendent Cooldown, Vampiric Burst, Spellslinger, Plated Armor, Colossus, Frenzy | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lên Giáp Chuột Hoàng Gia hai điểm đầu. Giáp là lá chắn tính theo máu tối đa, còn giáp thì đạn bắn vào có cơ hội dội ngược. Vì vậy lối này chất máu, đứng trước cho địch bắn vào giáp, rồi bắn trả. Sau đó dồn Bầy Chuột, Lựu Đạn Phế Liệu được phù phép Mystic Expansion và Ballistic Enchantment.
@@ -3286,7 +3286,7 @@ Shiv kiểu đồ tể chảy máu: ném dao cho đối thủ rỉ máu từng g
 | Kháng phép | Counterspell, Spirit Resilience, Witchmail | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Bullet Resilience, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Tankbuster, Arctic Blast, Mystic Reverb, Leech, Infuser, Plated Armor, Ethereal Shift | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Spirit Strike, Bullet Resist Shredder, Radiant Regeneration, Healing Booster, Hunter's Aura, Rapid Recharge, Express Shot, Tankbuster, Point Blank, Arctic Blast, Berserker, Mystic Reverb, Leech, Infuser, Plated Armor, Ethereal Shift | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Max Dao Găm Răng Cưa trước. Mỗi con dao trúng thêm là cộng dồn chảy máu và làm mới thời gian, nên ném đều tay là đối thủ mất máu liên tục. Lướt Chém lo áp sát và giảm chỉ số đối thủ, Đòn Kết Liễu nâng sớm từ cấp 6. Đồ trộn món phép như Decay, Mystic Vulnerability với đồ lì để đứng giữa giao tranh.
@@ -3322,7 +3322,7 @@ Shiv phép rải dao chảy máu khắp nơi, lướt vào chém rồi chờ đ�
 | Kháng phép | Spellbreaker, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Bullet Resilience, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Mystic Burst, Grit, Spirit Snatch, Tankbuster, Leech, Plated Armor, Ethereal Shift | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Mystic Burst, Bullet Resist Shredder, Grit, Healing Booster, Hunter's Aura, Spirit Snatch, Express Shot, Tankbuster, Point Blank, Arctic Blast, Berserker, Mystic Reverb, Leech, Infuser, Lucky Shot, Plated Armor, Ethereal Shift | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Dao Găm Răng Cưa được max trước, mỗi con dao trúng là thêm một lớp chảy máu. Lướt Chém để vào và giảm chỉ số địch, Trì Hoãn Sát Thương để chịu đòn lì hơn, Đòn Kết Liễu nâng sớm để dứt điểm. Đồ dồn vào phép, hồi máu từ chiêu và giảm hồi chiêu để dao bay liên tục.
@@ -3359,7 +3359,7 @@ Shiv đồ tể có súng: ném dao cho địch chảy máu, lướt chém sát 
 | Kháng phép | Counterspell, Witchmail, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Weapon Shielding, Bullet Resilience, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Rebuttal, Rapid Recharge, Torment Pulse, Arctic Blast, Spellbreaker, Frenzy | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Spirit Strike, Rebuttal, Enchanter's Emblem, Radiant Regeneration, Healing Booster, Rapid Recharge, Torment Pulse, Tankbuster, Arctic Blast, Escalating Exposure, Leech, Infuser, Transcendent Cooldown, Spellbreaker, Frenzy | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Shiv sống bằng việc đánh nhau liên tục. Dao Găm Răng Cưa cho chảy máu, Lướt Chém áp sát, Trì Hoãn Sát Thương giữ mạng, Đòn Kết Liễu dọn đứa thấp máu. Dồn Dao Găm Răng Cưa lên tối đa trước, kế đó Đòn Kết Liễu, Trì Hoãn Sát Thương, Lướt Chém nâng cuối.
@@ -3395,7 +3395,7 @@ Shiv phép chính hiệu: ném dao cho địch chảy máu như vòi nước h�
 | Kháng phép | Spirit Resilience, Witchmail, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Bullet Resilience, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Extra Regen, Mystic Reverb, Leech, Infuser, Plated Armor, Ethereal Shift | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Spirit Strike, Bullet Resist Shredder, Hunter's Aura, Express Shot, Tankbuster, Point Blank, Arctic Blast, Berserker, Mystic Reverb, Leech, Infuser, Lucky Shot, Plated Armor, Ethereal Shift, Spellbreaker | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Dao Găm Răng Cưa là trái tim của lối, nâng max trước. Mỗi con dao trúng là thêm cộng dồn chảy máu, dồn đủ thì Đòn Kết Liễu lo phần còn lại. Đồ phép và giảm hồi chiêu chỉ phục vụ một việc: ném nhiều dao hơn.
@@ -3431,7 +3431,7 @@ Shiv phép kiểu đồ tể: ném Dao Găm Răng Cưa cho chảy máu, Lướt 
 | Kháng phép | Counterspell, Witchmail, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Weapon Shielding, Bullet Resilience, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Cold Front, Spirit Shielding, Titanic Magazine, Enduring Speed, Arctic Blast, Ethereal Shift | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Cold Front, Enchanter's Emblem, Spirit Shielding, Radiant Regeneration, Titanic Magazine, Torment Pulse, Rapid Recharge, Tankbuster, Enduring Speed, Arctic Blast, Escalating Exposure, Mystic Reverb, Leech, Transcendent Cooldown, Ethereal Shift | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Max Dao Găm Răng Cưa trước để chảy máu cộng dồn và tích Cuồng Nộ đều đặn. Đòn Kết Liễu nâng sớm từ cấp 6 để mỗi lần chém đứa thấp máu thêm chắc. Trì Hoãn Sát Thương là bộ giáp, phần sát thương bị hoãn có thể xóa đi khi kích hoạt.
@@ -3470,7 +3470,7 @@ Silver đánh gần hóa sói: xả súng tầm ngắn, đá bốt, trói chân 
 | Kháng phép | Spirit Shielding, Spellbreaker, Witchmail | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Bullet Resilience, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Dispel Magic | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Weighted Shots, Warp Stone, Superior Cooldown, Diviner's Kevlar, Phantom Strike, Plated Armor, Silencer | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | High-Velocity Rounds, Cold Front, Enchanter's Emblem, Bullet Resist Shredder, Bullet Lifesteal, Fortitude, Spirit Snatch, Weighted Shots, Warp Stone, Stamina Mastery, Superior Cooldown, Diviner's Kevlar, Phantom Strike, Plated Armor, Silencer | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Max Xả Trọn Băng trước để nạp đạn tức thì và gây thêm sát thương theo máu mục tiêu. Cú Đá Bốt nâng thứ hai, rồi Lời Nguyền Người Sói. Lối này đánh gần, hồi máu bằng cận chiến và kéo dài dạng sói càng lâu càng tốt.
@@ -3504,7 +3504,7 @@ Silver đi săn đêm: bắn sát mặt, đá bay, trói chân rồi hóa sói k
 | Kháng phép | Spirit Shielding, Counterspell, Witchmail | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Bullet Resilience, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Dispel Magic | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Lifestrike, Frenzy, Phantom Strike, Indomitable, Plated Armor, Silencer | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Cold Front, Enchanter's Emblem, Slowing Hex, Bullet Resist Shredder, Bullet Lifesteal, Lifestrike, Fortitude, Spirit Snatch, Stamina Mastery, Superior Duration, Frenzy, Phantom Strike, Diviner's Kevlar, Indomitable, Plated Armor, Silencer | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Xả Trọn Băng nâng trước, nạp đạn tức thì và mấy phát bắn sau gây thêm dame theo máu mục tiêu. Từ cấp sáu thì đổ điểm vào Lời Nguyền Người Sói. Đồ thiên về đánh gần, làm chậm và sống dai để lao vào đầu.
@@ -3540,7 +3540,7 @@ Silver dí súng sát mặt: trói chân, đá bốt, xả trọn băng tầm g�
 | Kháng phép | Spirit Shielding, Spellbreaker, Witchmail | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Bullet Resilience, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Dispel Magic | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Bullet Resist Shredder, Warp Stone, Phantom Strike, Plated Armor, Silencer | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | High-Velocity Rounds, Cold Front, Enchanter's Emblem, Bullet Resist Shredder, Bullet Lifesteal, Fortitude, Spirit Snatch, Warp Stone, Stamina Mastery, Phantom Strike, Diviner's Kevlar, Plated Armor, Silencer | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Silver không đứng xa bắn tỉa. Bạn áp sát, giữ mục tiêu bằng làm chậm và trói chân, đánh cho Lời Nguyền Người Sói tích đầy rồi hóa sói dọn trận. Mở Xả Trọn Băng hai cấp và Cú Đá Bốt, sau đó dồn Lời Nguyền Người Sói lên tối đa sớm nhất, Cú Đá Bốt và Dây Ném Trói Chân nâng tiếp, Xả Trọn Băng lên cấp cuối.
@@ -3574,7 +3574,7 @@ Silver bản quýt ngọt: bắn hồi máu, đá bốt, xả trọn băng tầm
 | Kháng phép | Spirit Shielding, Spellbreaker, Witchmail | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Bullet Resilience, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Dispel Magic | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Slowing Bullets, Weighted Shots, Warp Stone, Unstoppable, Plated Armor, Silencer | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Cold Front, Slowing Bullets, Slowing Hex, Bullet Resist Shredder, Lifestrike, Point Blank, Fortitude, Spirit Snatch, Weighted Shots, Warp Stone, Stamina Mastery, Unstoppable, Diviner's Kevlar, Phantom Strike, Plated Armor, Silencer | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Silver luôn đánh gần. Bạn tích khát máu bằng mọi đòn gây sát thương, hóa sói rồi bám lấy đứa xấu số nhất. Lối này đưa Lời Nguyền Người Sói lên tối đa sớm. Mở Xả Trọn Băng hai cấp và Cú Đá Bốt, dồn Lời Nguyền Người Sói lên tối đa trước, kế đó Xả Trọn Băng, Cú Đá Bốt, Dây Ném Trói Chân nâng cuối.
@@ -3612,7 +3612,7 @@ Silver đánh gần, trói chân, đá văng, rồi khi khát máu đầy thì h
 | Kháng phép | Counterspell, Spellbreaker, Witchmail | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Bullet Resilience, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Dispel Magic, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Slowing Hex, Superior Duration, Healing Tempo, Plated Armor, Silencer | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Restorative Shot, High-Velocity Rounds, Slowing Hex, Bullet Lifesteal, Lifestrike, Fortitude, Weighted Shots, Warp Stone, Stamina Mastery, Superior Duration, Phantom Strike, Healing Tempo, Plated Armor, Silencer | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Xả Trọn Băng lấy điểm đầu để nạp đạn tức thì và bắn đau theo máu mục tiêu. Cú Đá Bốt lên sớm, sau đó dồn hết vào Lời Nguyền Người Sói: gây sát thương là tích khát máu, ít máu tích càng nhanh, đầy là hoá sói. Dây Ném Trói Chân chặn kỹ năng di chuyển và thể lực, khoá mục tiêu không cho chạy.
@@ -3647,7 +3647,7 @@ Silver sói con hay cắn: áp sát bắn như vả, đá bốt hồi máu, ít 
 | Kháng phép | Spirit Shielding, Spellbreaker, Witchmail | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Bullet Resilience, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Dispel Magic | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Extra Regen, Extra Health, Warp Stone, Diviner's Kevlar, Silencer | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Extra Health, Cold Front, Enchanter's Emblem, Slowing Hex, Bullet Resist Shredder, Bullet Lifesteal, Fortitude, Spirit Snatch, Warp Stone, Superior Duration, Diviner's Kevlar, Phantom Strike, Plated Armor, Silencer | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Silver ở lối này là chiến binh tầm gần. Đồ súng tầm gần như Close Quarters, Stalker, Point Blank cho sát thương to khi bạn đứng sát mục tiêu. Lời Nguyền Người Sói tích khát máu khi gây sát thương, ít máu thì tích nhanh hơn, đầy là tự biến hình. Đồ làm chậm để bám người, đồ hút máu để trụ lại đủ lâu.
@@ -3685,7 +3685,7 @@ Sinclair cùng Trợ Lý bắn tia phép đôi, biến địch thành thỏ rồ
 | Chống hồi máu | Healbane | Khi địch hồi máu nhiều. |
 | Kháng phép | Spirit Resilience, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Divine Barrier | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Compress Cooldown, Duration Extender, Superior Duration, Mystic Reverb, Transcendent Cooldown | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Monster Rounds, Extra Regen, Opening Rounds, Trophy Collector, Arcane Surge, Fortitude, Veil Walker, Compress Cooldown, Duration Extender, Superior Duration, Dispel Magic, Mystic Reverb, Transcendent Cooldown, Diviner's Kevlar | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Tia Phép Định Hướng được max sớm, đây là nguồn sát thương chính, có Trợ Lý thì trợ lý cũng bắn theo. Trợ Lý Trọn Đời lấy điểm đầu, Gậy Ông Đập Lưng Ông nâng sớm để cướp chiêu cuối địch. Úm Ba La Thỏ Xì Bùa biến cả đám thành thỏ để đồng đội dọn. Đồ dồn vào phép, lượt tia và giảm hồi chiêu.
@@ -3718,7 +3718,7 @@ Sinclair ảo thuật gia bắn tia: gọi Trợ Lý ra cùng bắn, mỗi lần
 | Chống hồi máu | Healbane | Khi địch hồi máu nhiều. |
 | Kháng phép | Spirit Resilience, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Divine Barrier | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Trophy Collector, Arcane Surge, Compress Cooldown, Tankbuster, Mystic Vulnerability, Mystic Reverb, Escalating Exposure, Transcendent Cooldown | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Monster Rounds, Opening Rounds, Trophy Collector, Arcane Surge, Veil Walker, Compress Cooldown, Tankbuster, Mystic Vulnerability, Dispel Magic, Mystic Reverb, Escalating Exposure, Transcendent Cooldown, Diviner's Kevlar | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Tia Phép Định Hướng là cây súng thật sự của lối này, càng bay xa càng đau. Khi Trợ Lý Trọn Đời có mặt, trợ lý cũng bắn tia theo, nên mỗi lượt xả là hai tia. Đồ đổ vào sức mạnh phép, thêm lượt tia và kéo dài Trợ Lý.
@@ -3752,7 +3752,7 @@ Sinclair pháp sư bắn tia: Trợ Lý Trọn Đời đứng cạnh nhân đôi
 | Chống hồi máu | Healbane, Spirit Burn | Khi địch hồi máu nhiều. |
 | Kháng phép | Spirit Resilience, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Divine Barrier | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Veil Walker, Duration Extender, Warp Stone, Tankbuster, Mystic Reverb, Transcendent Cooldown, Diviner's Kevlar | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Opening Rounds, Trophy Collector, Arcane Surge, Fortitude, Veil Walker, Duration Extender, Warp Stone, Tankbuster, Dispel Magic, Mystic Reverb, Escalating Exposure, Transcendent Cooldown, Diviner's Kevlar | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Mở Trợ Lý Trọn Đời rồi max Tia Phép Định Hướng. Có Trợ Lý là tia bắn đôi, nên lối này dồn gần hết tiền vào sức mạnh phép và lượt tia. Súng chỉ là phụ, món súng duy nhất đáng mua sớm là Monster Rounds để dọn lính.
@@ -3792,7 +3792,7 @@ Violet họa sĩ: bắn Mực Sống liên tục để cắt hồi chiêu, vẽ 
 | Kháng phép | Indomitable, Spellbreaker, Witchmail | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Weapon Shielding | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Divine Barrier | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Extra Regen, Spirit Resilience, Greater Expansion, Bullet Resilience, Transcendent Cooldown | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Restorative Shot, Extra Regen, Mystic Shot, Healing Booster, Warp Stone, Arctic Blast, Disarming Hex, Stamina Mastery, Spirit Resilience, Greater Expansion, Bullet Resilience, Transcendent Cooldown | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Mực Sống nâng trước vì trúng là giảm hồi chiêu cả chiêu lẫn đồ, càng bắn nhiều càng có nhiều thứ để bấm. Tranh Tĩnh Vật nâng thứ hai, gây dame liên tục khi bạn còn nhìn vào người mẫu. Lối này nghiêng về hồi máu bằng chiêu để đứng vẽ lâu.
@@ -3826,7 +3826,7 @@ Violet là họa sĩ có tâm nhưng cọ thì có độc: quẹt Mực Sống l
 | Chống hồi máu | Toxic Bullets | Khi địch hồi máu nhiều. |
 | Kháng phép | Indomitable, Spellbreaker, Witchmail | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Divine Barrier | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | High-Velocity Rounds, Enchanter's Emblem, Disarming Hex, Silence Wave, Spirit Resilience, Escalating Exposure | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | High-Velocity Rounds, Opening Rounds, Healing Booster, Enchanter's Emblem, Radiant Regeneration, Disarming Hex, Arctic Blast, Stamina Mastery, Silence Wave, Spirit Resilience, Greater Expansion, Spiritual Overflow, Escalating Exposure, Diviner's Kevlar | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Max Mực Sống trước. Tác giả dùng mực vừa để gây dame vừa để vẽ vật cản, và mỗi lần trúng là cả bộ chiêu lẫn đồ hồi nhanh hơn. Tranh Tĩnh Vật lên hai điểm sớm: nhìn vào ai là người đó mất máu, vẽ xong còn rơi bản phác thảo cho mình chỉ số vĩnh viễn. Đồ dồn AP, số lượt và hồi chiêu.
@@ -3862,7 +3862,7 @@ Violet lối Mực Sống: bắn mực như súng máy để chiêu và đồ h�
 | Chống hồi máu | Toxic Bullets | Khi địch hồi máu nhiều. |
 | Kháng phép | Indomitable, Spellbreaker, Witchmail | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Divine Barrier | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Slowing Hex, Tankbuster, Silence Wave, Spirit Resilience, Ethereal Shift | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Opening Rounds, Healing Booster, Radiant Regeneration, Enchanter's Emblem, Slowing Hex, Tankbuster, Stamina Mastery, Silence Wave, Spirit Resilience, Superior Duration, Greater Expansion, Spiritual Overflow, Escalating Exposure, Ethereal Shift | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Mực Sống nâng trước, trúng là cắt hồi chiêu cả chiêu lẫn đồ bấm. Vì vậy lối này nhồi nhiều đồ bấm: khiên, Mystic Shot, Cold Front, Warp Stone, Disarming Hex. Mực càng trúng nhiều, các nút bấm càng về nhanh.
@@ -3899,7 +3899,7 @@ Violet vẩy Mực Sống liên tục, trúng phát nào là chiêu với đồ 
 | Chống hồi máu | Healbane, Toxic Bullets, Spirit Burn | Khi địch hồi máu nhiều. |
 | Kháng phép | Indomitable, Spellbreaker, Witchmail | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Giải khống chế | Dispel Magic, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | High-Velocity Rounds, Mystic Vulnerability, Spirit Resilience, Spiritual Overflow, Escalating Exposure | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | High-Velocity Rounds, Healing Booster, Radiant Regeneration, Enchanter's Emblem, Mystic Vulnerability, Arctic Blast, Stamina Mastery, Spirit Resilience, Greater Expansion, Spiritual Overflow, Escalating Exposure, Diviner's Kevlar | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lối này xây quanh Mực Sống: bắn trúng là giảm hồi chiêu cả kỹ năng lẫn trang bị. Vì vậy Violet mua nhiều đồ kích hoạt như khiên, Guardian Ward, Divine Barrier để cứ thế bấm liên tục. Nâng: Mực Sống hai điểm, Tranh Tĩnh Vật hai điểm, Nhập Tâm, rồi max Mực Sống, tiếp theo Cảnh Trừu Tượng, Tranh Tĩnh Vật, cuối cùng Nhập Tâm.
@@ -3936,7 +3936,7 @@ Violet cầm cọ vẽ mực khắp chiến trường, nhìn chằm chằm một
 | Kháng phép | Spirit Shielding, Indomitable, Witchmail | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Weapon Shielding | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Divine Barrier | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Counterspell, Dispel Magic, Transcendent Cooldown, Diviner's Kevlar | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Restorative Shot, Extra Regen, Warp Stone, Arctic Blast, Disarming Hex, Stamina Mastery, Counterspell, Dispel Magic, Greater Expansion, Transcendent Cooldown, Diviner's Kevlar | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Tranh Tĩnh Vật lấy hai điểm đầu, chọn một tướng làm người mẫu và gây sát thương chừng nào còn nhìn vào nó. Mực Sống được max tiếp theo, trúng nhiều là chiêu về sớm hơn. Nhập Tâm kéo cọ lướt đi và để lại vệt mực cho đồng minh trượt xa, Cảnh Trừu Tượng che tầm nhìn và tăng sức đồng minh bên trong. Đồ dồn vào phép, hồi máu và giảm hồi chiêu.
@@ -3974,7 +3974,7 @@ Viscous cục nhớt mê đấm: dùng Thủy Thạch Thần Chưởng đấm c�
 | Kháng phép | Indomitable, Witchmail, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Divine Barrier | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | High-Velocity Rounds, Extra Regen, Healing Rite, Spirit Shielding, Spirit Resilience, Transcendent Cooldown | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | High-Velocity Rounds, Extra Regen, Monster Rounds, Healing Rite, Mystic Shot, Trophy Collector, Express Shot, Opening Rounds, Arcane Surge, Spirit Shielding, Rescue Beam, Warp Stone, Superior Duration, Spirit Resilience, Boundless Spirit, Transcendent Cooldown | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lối này biến cú đấm thành vũ khí chính. Thủy Thạch Thần Chưởng tính là đòn cận chiến, nên mọi món đánh gần đều kích theo: hồi máu, cướp kháng phép, thêm sát thương. Mở Bắn Tóe Chất Nhầy hai cấp, dồn Thủy Thạch Thần Chưởng lên tối đa trước, kế đó Khối Lập Phương Hộ Vệ, Linh Thạch Ma Cầu, Bắn Tóe Chất Nhầy lên cấp cuối.
@@ -4011,7 +4011,7 @@ Viscous phép thuần: tạt Bắn Tóe Chất Nhầy cho cả đám chậm châ
 | Kháng phép | Indomitable, Witchmail, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Divine Barrier | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Grit, Trophy Collector, Spirit Shielding, Rescue Beam, Superior Duration, Spirit Resilience, Phantom Strike, Mystic Reverb | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Monster Rounds, Grit, Trophy Collector, Opening Rounds, Spirit Shielding, Rescue Beam, Healing Booster, Lifestrike, Rapid Recharge, Crushing Fists, Superior Duration, Spirit Resilience, Phantom Strike, Mystic Reverb | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Max Bắn Tóe Chất Nhầy trước, sau đó dồn ngay Linh Thạch Ma Cầu, cuối cùng mới tới cú đấm và khối. Lối này sống bằng AP: nhớt đau, banh đau, khối hồi nhiều. Đồ dồn sức mạnh phép, hồi chiêu và tầm.
@@ -4049,7 +4049,7 @@ Viscous đi lối cấu súng rồi đấm: ném nhớt, bắn Express Shot, đ�
 | Kháng phép | Indomitable, Witchmail, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Divine Barrier | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Enchanter's Emblem, Spirit Shielding, Rapid Recharge, Knockdown, Mystic Reverb, Escalating Exposure | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Opening Rounds, Arcane Surge, Enchanter's Emblem, Spirit Shielding, Healing Booster, Lifestrike, Warp Stone, Rapid Recharge, Ballistic Enchantment, Knockdown, Crushing Fists, Superior Duration, Spirit Resilience, Phantom Strike, Mystic Reverb, Escalating Exposure | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Max Bắn Tóe Chất Nhầy trước, sau đó dồn Khối Lập Phương Hộ Vệ rồi mới tới cú đấm và banh. Lối này vừa đánh vừa cứu: khối nhốt đồng đội hồi máu, Healing Rite và Rescue Beam kéo người về. Cú đấm được phù phép Mystic Expansion cho to hẳn.
@@ -4083,7 +4083,7 @@ Viscous kiểu đấu sĩ nhớt: áp sát, đấm bằng Thủy Thạch Thần 
 | Kháng phép | Indomitable, Witchmail, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Divine Barrier | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Healing Rite, Extra Charge, Extra Spirit, Melee Charge, Rescue Beam, Spirit Resilience, Transcendent Cooldown, Mystic Reverb | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Monster Rounds, Healing Rite, Trophy Collector, Extra Charge, Opening Rounds, Arcane Surge, Extra Spirit, Melee Charge, Enchanter's Emblem, Rescue Beam, Lifestrike, Point Blank, Rapid Recharge, Crushing Fists, Superior Duration, Spirit Resilience, Transcendent Cooldown, Mystic Reverb | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lối này max Bắn Tóe Chất Nhầy trước, sau đó dồn Thủy Thạch Thần Chưởng. Cú đấm kích hàng loạt món cận chiến như Spirit Strike, Spirit Snatch, rồi cục nhớt bồi tiếp phần dame phép. Express Shot và Mystic Shot cho thêm một cú súng nảy lửa giữa hai lượt chiêu.
@@ -4118,7 +4118,7 @@ Viscous đấm tay không bằng nắm đấm thạch khổng lồ: Thủy Thạ
 | Kháng phép | Indomitable, Witchmail, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Divine Barrier | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Recharging Rush, Stamina Mastery, Dispel Magic, Bullet Resilience, Cursed Relic, Spellslinger, Scourge | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Monster Rounds, Mystic Shot, Express Shot, Arcane Surge, Spirit Shielding, Enchanter's Emblem, Rescue Beam, Recharging Rush, Warp Stone, Stamina Mastery, Superior Duration, Dispel Magic, Bullet Resilience, Boundless Spirit, Cursed Relic, Spellslinger, Scourge | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Ở bản này, Thủy Thạch Thần Chưởng là trung tâm. Cú đấm được tính như đòn cận chiến, nên kích Spirit Strike, Melee Charge, Lifestrike, Crushing Fists. Mua thêm lượt đấm là thêm sát thương, thêm hất người, thêm đường chạy.
@@ -4156,7 +4156,7 @@ Viscous làm cục thạch bảo kê: nhốt đồng đội vào khối hồi m�
 | Kháng phép | Indomitable, Witchmail, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Dispel Magic, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | High-Velocity Rounds, Extra Charge, Improved Spirit, Rapid Recharge, Superior Duration, Boundless Spirit, Healing Tempo | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | High-Velocity Rounds, Mystic Shot, Extra Charge, Express Shot, Opening Rounds, Spirit Shielding, Enchanter's Emblem, Improved Spirit, Lifestrike, Warp Stone, Rapid Recharge, Crushing Fists, Superior Duration, Spirit Resilience, Boundless Spirit, Mystic Reverb, Healing Tempo | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Đây là Viscous lo cho đồng đội trước, đánh người sau. Bắn Tóe Chất Nhầy lấy điểm đầu để cấu và làm chậm, Khối Lập Phương Hộ Vệ được max sớm để cứu người, Thủy Thạch Thần Chưởng để hất và cơ động, Linh Thạch Ma Cầu để mở giao tranh. Đồ thiên về hồi máu, lá chắn cho đồng đội và giảm hồi chiêu.
@@ -4196,7 +4196,7 @@ Vyper thiên súng: ném dao để nạp đạn, tiêm độc rồi trượt qua
 | Kháng phép | Spirit Shielding, Spirit Resilience, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Debuff Reducer, Dispel Magic, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Juggernaut, Vampiric Burst, Boundless Spirit, Siphon Bullets | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Monster Rounds, Opening Rounds, Swift Striker, Intensifying Magazine, Stamina Mastery, Point Blank, Capacitor, Juggernaut, Vampiric Burst, Glass Cannon, Leech, Lucky Shot, Boundless Spirit, Siphon Bullets | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Mở Dao Găm Vặn Xoắn rồi max Nọc Độc Kết Liễu, Trườn Bò Cơ Động thứ hai. Lối này lấy súng làm nguồn sát thương chính: dao và độc cắt kháng đạn, nạp đạn, rồi súng làm nốt phần còn lại.
@@ -4233,7 +4233,7 @@ Vyper trườn khắp bản đồ như rắn trên băng, ném dao nạp đạn 
 | Kháng phép | Spirit Shielding, Spirit Resilience, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Debuff Reducer, Dispel Magic, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Monster Rounds, Extra Health, Lucky Shot | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Monster Rounds, Opening Rounds, Extra Health, Fleetfoot, Enduring Speed, Fortitude, Ricochet, Leech, Lucky Shot | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lối này lấy súng làm nguồn sát thương chính, dùng dao và độc để trừ kháng và kết liễu. Trườn Bò Cơ Động được max sớm để Vyper luôn chọn được góc bắn và thoát thân. Nâng: Dao Găm Vặn Xoắn một điểm, Nọc Độc Kết Liễu ba điểm, Trườn Bò Cơ Động tới max, rồi Nọc Độc Kết Liễu, Dây Ném Hóa Đá và cuối cùng Dao Găm Vặn Xoắn.
@@ -4268,7 +4268,7 @@ Vyper trườn như rắn, tiêm Nọc Độc Kết Liễu rồi ném Dao Găm V
 | Chống hồi máu | Toxic Bullets, Crippling Headshot, Inhibitor | Khi địch hồi máu nhiều. |
 | Kháng phép | Spirit Resilience, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Giải khống chế | Reactive Barrier, Dispel Magic | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Swift Striker, Healbane, Vampiric Burst, Leech, Armor Piercer, Spellslinger | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Monster Rounds, Opening Rounds, Swift Striker, Intensifying Magazine, Fleetfoot, Enduring Speed, Fortitude, Point Blank, Healbane, Vampiric Burst, Leech, Spiritual Overflow, Armor Piercer, Spellslinger | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Mở Dao Găm Vặn Xoắn rồi max Nọc Độc Kết Liễu trước để có cú nổ độc trễ cực rát. Trườn Bò Cơ Động nâng thứ hai cho Vyper trượt xa, khó bắt. Dao là nút nạp đạn từ giữa trận, nên lối này chơi lai: chiêu mở màn, súng dọn dẹp.
@@ -4305,7 +4305,7 @@ Vyper rắn trườn xả đạn: trượt khắp nơi như bôi mỡ, ném dao 
 | Kháng phép | Counterspell, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Debuff Reducer, Dispel Magic, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Weapon Shielding, Fortitude, Capacitor, Spiritual Overflow, Silencer | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Monster Rounds, Improved Spirit, Opening Rounds, Swift Striker, Bullet Resist Shredder, Fleetfoot, Enduring Speed, Weapon Shielding, Fortitude, Capacitor, Leech, Spiritual Overflow, Lucky Shot, Silencer | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Vyper ở đây là carry súng di động. Trườn Bò Cơ Động được max đầu để trượt xa, trượt lên dốc và xoay người nhanh, vừa né vừa bắn. Nọc Độc Kết Liễu lên sớm làm đòn kết liễu, càng mất máu nọc càng đau. Dao Găm Vặn Xoắn ít cấp nhưng là chỗ gắn đồ nạp đạn.
@@ -4340,7 +4340,7 @@ Vyper trườn trượt khắp nơi như rắn, tiêm độc rồi bắn chùm �
 | Kháng phép | Counterspell, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Debuff Reducer, Dispel Magic, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Extra Regen, Intensifying Magazine, Weapon Shielding, Reactive Barrier, Fortitude, Ricochet, Silencer | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Monster Rounds, Improved Spirit, Opening Rounds, Intensifying Magazine, Bullet Resist Shredder, Fleetfoot, Enduring Speed, Weapon Shielding, Reactive Barrier, Fortitude, Capacitor, Ricochet, Vampiric Burst, Leech, Lucky Shot, Silencer | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Súng là chính, chiêu là gia vị. Nọc Độc Kết Liễu được dồn điểm sớm để kết liễu mục tiêu, Trườn Bò Cơ Động cho bạn trượt xa và xoay người nhanh để vừa chạy vừa bắn. Dây Ném Hóa Đá làm chậm cả vùng, Dao Găm Vặn Xoắn là món để phù phép và cộng dồn lên một mục tiêu.
@@ -4381,7 +4381,7 @@ Warden lai súng phép: Bình Thuốc Giả Kim vừa nạp đạn vừa nổ ph
 | Kháng phép | Witchmail, Spellbreaker, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Dispel Magic, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Arcane Surge | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Arcane Surge, Bullet Resist Shredder, Bullet Lifesteal, Surge of Power, Weighted Shots, Berserker, Spellslinger, Siphon Bullets | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Max Bình Thuốc Giả Kim trước, nâng Ý Chí Sắt Đá thứ hai để có khiên và tốc chạy áp sát. Khác lối thuần súng, lối này nhồi thêm sức mạnh phép từ giữa trận, vì đạn phép, bình, khiên và cả ult đều ăn theo phép.
@@ -4418,7 +4418,7 @@ Warden thuần súng: ném Bình Thuốc Giả Kim để nạp đầy băng đ�
 | Chống hồi máu | Crippling Headshot, Inhibitor | Khi địch hồi máu nhiều. |
 | Kháng phép | Witchmail, Spellbreaker, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Giải khống chế | Dispel Magic, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Extra Health, Cultist Sacrifice, Fortitude, Bullet Resist Shredder, Improved Spirit, Boundless Spirit, Diviner's Kevlar, Silencer | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Extra Health, Cultist Sacrifice, Fortitude, Bullet Resist Shredder, Arcane Surge, Bullet Lifesteal, Surge of Power, Improved Spirit, Weighted Shots, Berserker, Boundless Spirit, Spellslinger, Diviner's Kevlar, Silencer | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Max Bình Thuốc Giả Kim trước, vì bình vừa cấu máu, vừa làm địch yếu súng và chạy chậm. Từ giữa trận, bình còn là nút nạp đạn nhờ Quicksilver Reload rồi Mercurial Magnum. Ý Chí Sắt Đá là cách duy nhất để áp sát nên nâng thứ hai.
@@ -4454,7 +4454,7 @@ Cai ngục xách súng đứng tầm an toàn xả đạn không nghỉ: ném B�
 | Kháng phép | Witchmail, Spellbreaker, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Dispel Magic, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Boundless Spirit, Diviner's Kevlar, Siphon Bullets | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Monster Rounds, Extra Regen, Arcane Surge, Bullet Lifesteal, Surge of Power, Weighted Shots, Berserker, Boundless Spirit, Spellslinger, Diviner's Kevlar, Siphon Bullets, Silencer | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lối súng nhưng ruột lại là phép. Max Bình Thuốc Giả Kim trước, phù phép Quicksilver Reload rồi lên Mercurial Magnum vào chính bình đó. Mỗi lần ném là nạp đầy đạn, cả băng sau đó cắn thêm dame phép. Ý Chí Sắt Đá cho khiên và tốc chạy để áp sát hoặc rút.
@@ -4491,7 +4491,7 @@ Warden đi farm rừng rồi ra trận xả đạn: ném Bình Thuốc Giả Kim
 | Chống hồi máu | Crippling Headshot, Inhibitor | Khi địch hồi máu nhiều. |
 | Kháng phép | Witchmail, Spellbreaker, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Giải khống chế | Dispel Magic, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Fortitude, Berserker, Leech, Spellslinger, Escalating Exposure, Siphon Bullets, Silencer | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Fortitude, Bullet Resist Shredder, Arcane Surge, Surge of Power, Weighted Shots, Berserker, Leech, Spellslinger, Escalating Exposure, Siphon Bullets, Diviner's Kevlar, Silencer | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Max Bình Thuốc Giả Kim trước, phù phép Quicksilver Reload rồi lên Mercurial Magnum vào bình. Mỗi lần ném là nạp đạn, cả băng sau đó thêm dame phép. Khác bản thường ở chỗ có Monster Rounds để farm rừng và Titanic Magazine lên sớm từ phút 5 đến 10.
@@ -4529,7 +4529,7 @@ Warden ném bình thuốc là đầy băng đạn phép, xả súng tới tấp 
 | Kháng phép | Spellbreaker, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Dispel Magic, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Boundless Spirit, Vampiric Burst, Siphon Bullets, Silencer, Armor Piercer | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Monster Rounds, Extra Regen, Arcane Surge, Surge of Power, Weighted Shots, Berserker, Boundless Spirit, Vampiric Burst, Spellslinger, Siphon Bullets, Silencer, Armor Piercer | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lối này biến Bình Thuốc Giả Kim thành nút nạp đạn: phù phép Quicksilver Reload rồi Mercurial Magnum, mỗi lần ném bình là đầy băng và đạn thêm phép. Phần còn lại là tốc bắn và băng đạn. Nâng: Bình Thuốc Giả Kim max trước, xen Ý Chí Sắt Đá, Lời Thề Ràng Buộc và mở ult, sau đó dồn Trận Chiến Cuối Cùng, Ý Chí Sắt Đá, cuối cùng Lời Thề Ràng Buộc.
@@ -4568,7 +4568,7 @@ Wraith ảo thuật gia: bắn càng nhanh rút bài càng nhiều, ném bài l�
 | Kháng phép | Spirit Resilience, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Weapon Shielding, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Surge of Power, Ricochet, Mercurial Magnum, Spirit Rend, Cheat Death | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Intensifying Magazine, Recharging Rush, Titanic Magazine, Surge of Power, Split Shot, Fortitude, Burst Fire, Ricochet, Mercurial Magnum, Spirit Rend, Leech, Cheat Death, Silencer | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Phi Bài Ma Thuật nâng max trước vì đó là nguồn dame và nạp đạn chính. Đồ súng tăng tốc bắn để rút bài nhanh hơn, đồ phép giữa trận để bài đau hơn. Đây là lối lai, ăn được cả hai mảng.
@@ -4604,7 +4604,7 @@ Wraith điện giật xèo xèo: đạn Tesla lan điện sang người bên c�
 | Kháng phép | Spirit Resilience, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Weapon Shielding, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Dispel Magic, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Titanic Magazine, Spirit Rend, Boundless Spirit, Spiritual Overflow, Leech, Cheat Death, Silencer | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Intensifying Magazine, Titanic Magazine, Split Shot, Bullet Resist Shredder, Burst Fire, Spirit Rend, Boundless Spirit, Spiritual Overflow, Leech, Cheat Death, Silencer | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lối này lấy Tesla Bullets làm trụ cột. Đạn giật điện và lan sang kẻ địch gần đó, vừa farm vừa đánh nhau đều ngon. Recharging Rush trả lại lượt cho chiêu nhiều lượt khi bạn gây đủ sát thương, nên bắn càng nhiều bài càng dày. Surge of Power là món chìa khóa cho bài đau và ném xong bắn nhanh hơn.
@@ -4640,7 +4640,7 @@ Wraith bà đồng bắn như mưa: tốc bắn cao để rút bài liên tục,
 | Kháng phép | Spirit Shielding, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Weapon Shielding, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Enduring Speed, Burst Fire, Spirit Resilience, Spirit Rend, Leech, Cheat Death, Silencer | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Intensifying Magazine, Recharging Rush, Titanic Magazine, Enduring Speed, Split Shot, Bullet Resist Shredder, Burst Fire, Spirit Resilience, Spirit Rend, Leech, Cheat Death, Silencer | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Wraith sống bằng tốc bắn. Bắn nhanh thì Phi Bài Ma Thuật rút bài nhanh, ném bài thì băng đạn đầy lại nhờ Quicksilver Reload, rồi lại bắn. Thứ tự nâng ưu tiên Phi Bài Ma Thuật hai cấp đầu, sau đó dồn Đụng Là Sấy.
@@ -4675,7 +4675,7 @@ Wraith nửa súng nửa phép: bắn để rút bài, ném bài để nạp đ�
 | Kháng phép | Spirit Shielding, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Weapon Shielding, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Extra Health, Fleetfoot, Spirit Shredder, Burst Fire, Spirit Rend, Spiritual Overflow, Cheat Death | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Extra Health, Intensifying Magazine, Recharging Rush, Titanic Magazine, Fortitude, Bullet Resist Shredder, Fleetfoot, Spirit Shredder, Burst Fire, Spirit Rend, Spirit Resilience, Spiritual Overflow, Leech, Cheat Death, Silencer | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lối này chia đôi tiền cho súng và phép. Súng nhanh thì Phi Bài Ma Thuật rút bài nhanh, phép to thì mỗi lá bài cắn đau. Hai đường gặp nhau ở Mercurial Magnum: ném bài là nạp đạn, cả băng sau đó kèm sát thương phép.
@@ -4712,7 +4712,7 @@ Yamato kiếm khách biết phép: đu dây lao tới, đấm cướp phép, r�
 | Kháng phép | Spirit Resilience, Witchmail, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Bullet Resilience, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Dispel Magic, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Spiritual Overflow, Refresher | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Melee Charge, Lifestrike, Radiant Regeneration, Arctic Blast, Transcendent Cooldown, Spiritual Overflow, Refresher, Diviner's Kevlar | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Sát thương của Yamato ở đây đến từ chiêu. Đu Dây Tiếp Cận tính là đòn cận chiến, nên kéo tới nơi là kích luôn đồ cận chiến như Spirit Strike và Spirit Snatch. Tuyệt Kỹ Rút Kiếm được max sớm cho nhát chém kết liễu, Hóa Thân Bóng Tối làm mới mọi chiêu để làm lại lần hai.
@@ -4748,7 +4748,7 @@ Yamato một nhát là đủ: đu dây tới mặt, chém Huyết Long Trảm h�
 | Kháng phép | Spirit Resilience, Witchmail, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Bullet Resilience, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Dispel Magic, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Close Quarters, Mystic Reverb, Leech, Refresher, Diviner's Kevlar | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Close Quarters, Melee Charge, Spirit Shredder, Lifestrike, Radiant Regeneration, Mystic Reverb, Arctic Blast, Leech, Refresher, Diviner's Kevlar | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lấy Huyết Long Trảm cấp một, rồi max Đu Dây Tiếp Cận để lao vào liên tục và tận dụng nó như một đòn cận chiến. Sau đó nâng Tuyệt Kỹ Rút Kiếm. AP là nguồn dame chính, đồ cận chiến phép ăn theo cú đu dây.
@@ -4785,7 +4785,7 @@ Yamato bản băng giá: đu dây lao vào, thổi băng giữ chân rồi vận
 | Kháng phép | Spirit Resilience, Witchmail, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Bullet Resilience, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Dispel Magic, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Mystic Vulnerability, Mystic Reverb, Transcendent Cooldown, Refresher | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Melee Charge, Lifestrike, Radiant Regeneration, Torment Pulse, Mystic Vulnerability, Mystic Reverb, Transcendent Cooldown, Refresher | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Điểm khác của lối này là băng. Cold Front mua ngay từ lane, sau lên Arctic Blast, để giữ đối thủ đứng yên trong lúc bạn vận Tuyệt Kỹ Rút Kiếm. Đu Dây Tiếp Cận tính là đòn cận chiến, nên kéo tới là kích Spirit Strike, Spirit Snatch và cả Melee Lifesteal.
@@ -4821,7 +4821,7 @@ Yamato kiếm tẩm phép: đu dây lao vào, chém Huyết Long Trảm hút má
 | Kháng phép | Spirit Resilience, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Bullet Resilience, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Dispel Magic, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Grit, Enchanter's Emblem, Spirit Shielding, Hunter's Aura, Arctic Blast, Refresher | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Grit, Melee Charge, Enchanter's Emblem, Spirit Shielding, Radiant Regeneration, Hunter's Aura, Arctic Blast, Transcendent Cooldown, Leech, Refresher, Diviner's Kevlar | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Yamato bản phép không đứng bắn từ xa. Bạn đu dây áp sát, đánh cận chiến để kích đồ, rồi kết thúc bằng nhát kiếm tụ lực. Mở Huyết Long Trảm trước, dồn Tuyệt Kỹ Rút Kiếm lên tối đa sớm nhất, kế đó Huyết Long Trảm, Hóa Thân Bóng Tối nâng song song, Đu Dây Tiếp Cận lên cấp cuối.
@@ -4856,7 +4856,7 @@ Yamato đu dây bay thẳng vào mặt đối thủ, cướp phép bằng một 
 | Kháng phép | Spirit Resilience, Witchmail, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Bullet Resilience, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Dispel Magic, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Cold Front, Grit, Spirit Shielding, Leech, Transcendent Cooldown, Refresher | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Cold Front, Grit, Melee Charge, Spirit Shielding, Spirit Shredder, Arctic Blast, Leech, Transcendent Cooldown, Refresher, Diviner's Kevlar | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lối này tận dụng việc Đu Dây Tiếp Cận được tính là đòn cận chiến, nên mỗi lần kéo tới là kích luôn đồ cận chiến và đồ phép. Nhát chém Tuyệt Kỹ Rút Kiếm là nguồn sát thương chính. Nâng: Huyết Long Trảm một điểm, Đu Dây Tiếp Cận ba điểm, rồi max Tuyệt Kỹ Rút Kiếm, sau đó Huyết Long Trảm, Hóa Thân Bóng Tối, cuối cùng điểm Đu Dây còn lại.
@@ -4896,7 +4896,7 @@ Abrams kiểu "ai đánh tao đê": húc vào giữa trận, nện đất, đấ
 | Kháng phép | Counterspell, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut, Plated Armor | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Dispel Magic, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Sprint Boots, Enduring Speed, Bullet Resilience, Colossus | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Monster Rounds, Sprint Boots, Healing Booster, Fortitude, Enduring Speed, Lifestrike, Spirit Snatch, Torment Pulse, Point Blank, Bullet Resilience, Colossus | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Bạn đứng đầu, ăn đòn thay team, rồi trả lại bằng nắm đấm. Gặp Là Tông để mở giao tranh, Cú Đập Chấn Động để giữ cụm, Kháng Cự Hơn Quỷ để lì, Hút Sự Sống để hồi. Mở Kháng Cự Hơn Quỷ hai cấp, dồn Gặp Là Tông lên tối đa trước, Cú Đập Chấn Động tiếp theo, rồi Kháng Cự Hơn Quỷ, Hút Sự Sống nâng cuối.
@@ -4931,7 +4931,7 @@ Abrams kiểu xe ủi biết đấm: húc đối thủ vào tường, nện đ�
 | Kháng phép | Witchmail, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut, Plated Armor | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Monster Rounds, Point Blank, Dispel Magic | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Restorative Shot, Monster Rounds, Extra Regen, Rebuttal, Healing Booster, Fortitude, Lifestrike, Torment Pulse, Point Blank, Dispel Magic, Superior Duration, Berserker, Bullet Resilience | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lên Kháng Cự Hơn Quỷ hai điểm đầu cho lì đòn ở lane, sau đó max Gặp Là Tông, rồi tới Cú Đập Chấn Động. Đồ dồn vào đánh gần: súng tầm gần, cận chiến kèm hút máu, giảm kháng đạn của đối thủ. Spirit Snatch và Phantom Strike là hai món cốt lõi.
@@ -4965,7 +4965,7 @@ Abrams trâu như cột đình, áp sát bằng Gặp Là Tông rồi đấm sú
 | Kháng phép | Witchmail, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut, Plated Armor | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Extra Regen, Extra Health, Spirit Snatch, Colossus | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Monster Rounds, Rebuttal, Extra Health, Healing Booster, Fortitude, Spirit Snatch, Torment Pulse, Dispel Magic, Bullet Resilience, Colossus | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Kháng Cự Hơn Quỷ nâng trước để Abrams lì đòn ngay từ lane, rồi Gặp Là Tông để có cú húc vào. Đồ đi theo hướng súng tầm gần và cận chiến: đứng sát là đau, bị đánh lại càng đau hơn.
@@ -4999,7 +4999,7 @@ Abrams lạc đường từ phó bản ra, gặp ai tông nấy, ép vào tườ
 | Kháng phép | Witchmail, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Juggernaut, Plated Armor | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Extra Regen, Rebuttal, Warp Stone, Superior Duration, Colossus | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Monster Rounds, Rebuttal, Healing Booster, Warp Stone, Point Blank, Dispel Magic, Superior Duration, Bullet Resilience, Colossus | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Kháng Cự Hơn Quỷ lấy hai điểm đầu để có thêm phòng thủ và hồi lại máu khi ăn đòn. Gặp Là Tông được max sớm, húc kẻ địch vào tường là thêm sát thương. Cú Đập Chấn Động để mở giao tranh từ trên cao, Hút Sự Sống lên cuối để hút máu đám đứng quanh. Đồ thiên về cận chiến, hút máu và trâu.
@@ -5036,7 +5036,7 @@ Abrams thám tử đấm trước hỏi sau: húc người vào tường, hút m
 | Kháng phép | Spirit Shielding, Counterspell, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Bullet Resilience, Plated Armor | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Dispel Magic, Counterspell, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Witchmail, Scourge | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Monster Rounds, Rebuttal, Torment Pulse, Berserker, Witchmail, Scourge | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Bạn lao vào, đấm, hồi máu, lao tiếp. Gặp Là Tông để bắt người, Hút Sự Sống để hồi, Cú Đập Chấn Động để mở giao tranh, Kháng Cự Hơn Quỷ để lì. Mở Kháng Cự Hơn Quỷ, dồn Gặp Là Tông lên tối đa trước, Hút Sự Sống tiếp theo, Cú Đập Chấn Động sau đó, Kháng Cự Hơn Quỷ nâng cuối.
@@ -5074,7 +5074,7 @@ Apollo kiếm sĩ phép: lao đâm liên tục bằng Tiến Công Hoàn Hảo, 
 | Kháng phép | Spirit Resilience, Witchmail, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Bullet Resilience, Plated Armor | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Dispel Magic, Reactive Barrier, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Enchanter's Emblem, Arctic Blast, Transcendent Cooldown, Spellbreaker | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Close Quarters, Trophy Collector, Melee Charge, Enchanter's Emblem, Radiant Regeneration, Spirit Snatch, Lifestrike, Stamina Mastery, Arctic Blast, Transcendent Cooldown, Escalating Exposure, Mystic Reverb, Spellbreaker | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Apollo bản phép sống nhờ Tiến Công Hoàn Hảo. Mỗi lần lao là một loạt nhát đâm, giữ càng lâu càng đau. Ấn Thoát Thân dùng để làm chậm và nhảy lùi, Phản Đòn để gạt đòn rồi lướt phản công. Dồn Tiến Công Hoàn Hảo lên tối đa trước, Ấn Thoát Thân tiếp theo, Thời Không Phán Quyết sau đó, Phản Đòn nâng cuối.
@@ -5108,7 +5108,7 @@ Apollo kiểu kiếm sĩ đấu tay đôi: lướt Tiến Công Hoàn Hảo đâ
 | Kháng phép | Spirit Resilience, Witchmail, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Bullet Resilience, Plated Armor | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Dispel Magic, Reactive Barrier, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Close Quarters, Healing Booster, Point Blank, Stamina Mastery, Hunter's Aura, Crushing Fists | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Close Quarters, Trophy Collector, Spirit Lifesteal, Enchanter's Emblem, Healing Booster, Radiant Regeneration, Torment Pulse, Point Blank, Stamina Mastery, Hunter's Aura, Arctic Blast, Crushing Fists, Escalating Exposure | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Max Tiến Công Hoàn Hảo trước, giữ phím để canh nhịp, giữ càng lâu nhát đâm càng đau. Phản Đòn lên sớm để gạt đòn và miễn sát thương. Đồ là bộ đánh tay kinh điển: Spirit Strike, Melee Charge, Spirit Snatch, Lifestrike, kèm Mystic Burst và Tankbuster cho nhát lướt.
@@ -5144,7 +5144,7 @@ Apollo phép lướt liên hoàn bằng Tiến Công Hoàn Hảo, đâm xuyên c
 | Kháng phép | Spirit Resilience, Witchmail, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Bullet Resilience, Plated Armor | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Dispel Magic, Reactive Barrier, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Spirit Lifesteal, Mystic Vulnerability, Transcendent Cooldown, Escalating Exposure | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Close Quarters, Trophy Collector, Melee Charge, Spirit Lifesteal, Enchanter's Emblem, Radiant Regeneration, Spirit Snatch, Lifestrike, Mystic Vulnerability, Stamina Mastery, Arctic Blast, Transcendent Cooldown, Escalating Exposure | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Tiến Công Hoàn Hảo được max trước, đây là chiêu gây sát thương và cơ động chính. Phản Đòn lên sớm để gạt đòn và phản công, Ấn Thoát Thân vừa làm chậm vừa nhảy lùi khi cần rút. Thời Không Phán Quyết là chiêu lật kèo giao tranh. Đồ dồn vào phép, tầm chiêu và giảm hồi chiêu.
@@ -5179,7 +5179,7 @@ Apollo kiếm sĩ phép: lao Tiến Công Hoàn Hảo xuyên qua đội hình, g
 | Kháng phép | Spirit Resilience, Witchmail, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Bullet Resilience, Plated Armor | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Stamina Mastery, Transcendent Cooldown, Mystic Reverb, Escalating Exposure, Infuser | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Close Quarters, Trophy Collector, Melee Charge, Enchanter's Emblem, Radiant Regeneration, Spirit Snatch, Lifestrike, Stamina Mastery, Arctic Blast, Transcendent Cooldown, Mystic Reverb, Escalating Exposure, Infuser | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Max Tiến Công Hoàn Hảo trước, đây là nguồn sát thương và cũng là đôi chân của Apollo. Phản Đòn nâng thứ hai để gạt đòn và miễn nhiễm sát thương trong chốc lát. Toàn bộ đồ đổ vào phép, hồi chiêu và tầm cho chuỗi lao đâm.
@@ -5213,7 +5213,7 @@ Apollo kiếm sĩ đâm xuyên giao tranh bằng Tiến Công Hoàn Hảo, gạt
 | Kháng phép | Witchmail, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Bullet Resilience, Plated Armor | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Enchanter's Emblem, Mystic Vulnerability, Warp Stone, Transcendent Cooldown, Mystic Reverb, Escalating Exposure | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Close Quarters, Trophy Collector, Melee Charge, Enchanter's Emblem, Spirit Lifesteal, Healing Booster, Lifestrike, Mystic Vulnerability, Warp Stone, Arctic Blast, Transcendent Cooldown, Mystic Reverb, Escalating Exposure | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lối AP này xoay quanh Tiến Công Hoàn Hảo: lao liên tiếp nhiều hướng, giữ phím canh nhịp càng chuẩn càng đau. Đồ thiên về AP, đánh cận chiến kèm phép và hồi máu mỗi lần dùng chiêu. Nâng: Tiến Công Hoàn Hảo max đầu tiên, rồi Phản Đòn, sau đó Thời Không Phán Quyết, cuối cùng Ấn Thoát Thân.
@@ -5250,7 +5250,7 @@ Apollo kiếm sĩ đâm xuyên: max Tiến Công Hoàn Hảo, canh nhịp thả 
 | Kháng phép | Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Bullet Resilience, Plated Armor | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Dispel Magic, Reactive Barrier, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Mystic Vulnerability, Counterspell, Greater Expansion, Transcendent Cooldown, Escalating Exposure | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Close Quarters, Spirit Lifesteal, Enchanter's Emblem, Radiant Regeneration, Spirit Snatch, Torment Pulse, Mystic Vulnerability, Counterspell, Stamina Mastery, Greater Expansion, Arctic Blast, Transcendent Cooldown, Escalating Exposure, Mystic Reverb | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lối này lấy chiêu làm sát thương chính, Tiến Công Hoàn Hảo được max đầu tiên. Giữ phím để tích lực, thả đúng nhịp là nhát đâm đau nhất, và theo tác giả chiêu này còn hồi máu, nên AP vừa tăng sát thương vừa tăng hồi. Phản Đòn được nâng thứ hai vì gạt đúng là miễn nhiễm và lướt tới khóa mục tiêu.
@@ -5290,7 +5290,7 @@ Bà ngoại đan len nhưng tay nghề là cấu máu: max Sợi Chỉ Hút Hồ
 | Kháng phép | Spirit Resilience, Witchmail, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut, Plated Armor | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Spirit Shielding, Alchemical Fire, Boundless Spirit | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Melee Lifesteal, Opening Rounds, Quicksilver Reload, Swift Striker, Titanic Magazine, Radiant Regeneration, Healing Booster, Spirit Shielding, Rapid Recharge, Alchemical Fire, Boundless Spirit, Spiritual Overflow | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Đây là lối AP lấy Sợi Chỉ Hút Hồn làm cần câu chính. Chỉ nổ dọc đường bay, cướp chỉ số của địch, rồi trong lúc giữ phần cướp được thì mỗi viên đạn của Baba cũng cắn thêm. Đồ dồn vào hồi chiêu, tầm và thời gian hiệu lực để bà spam chiêu như rải bánh mì cho chim.
@@ -5326,7 +5326,7 @@ Bà ngoại đầu gấu nhảy chân dài vào giữa giao tranh, dậm đất,
 | Kháng phép | Indomitable, Witchmail, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Weapon Shielding, Bullet Resilience, Plated Armor | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Spirit Resilience, Boundless Spirit | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Melee Lifesteal, Opening Rounds, Quicksilver Reload, Swift Striker, Titanic Magazine, Enduring Speed, Healing Booster, Rapid Recharge, Spirit Resilience, Boundless Spirit, Spiritual Overflow | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Max Sợi Chỉ Hút Hồn trước để cướp sức mạnh phép và cho đạn cắn thêm, nhưng điểm nhấn của lối là Bà Ngoại Chân Dài: Mystic Expansion và Duration Extender đều đặt vào đó cho cú dậm đất rộng hơn, chân dài đứng lâu hơn. Radiant Regeneration hồi máu mỗi lần tung chiêu, nên bà dám đứng giữa đám đông.
@@ -5362,7 +5362,7 @@ Bà ngoại Baba chân dài đá người: phóng sợi chỉ cướp phép, du�
 | Kháng phép | Indomitable, Witchmail, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut, Plated Armor | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Spirit Shielding, Spirit Resilience, Alchemical Fire, Escalating Exposure, Transcendent Cooldown, Boundless Spirit | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Melee Lifesteal, Opening Rounds, Quicksilver Reload, Swift Striker, Titanic Magazine, Healing Booster, Spirit Shielding, Spirit Resilience, Alchemical Fire, Escalating Exposure, Transcendent Cooldown, Boundless Spirit, Spiritual Overflow | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Baba đánh gần nhưng sát thương là phép. Sợi Chỉ Hút Hồn được max đầu: trúng là cướp của kẻ địch, và khi đang giữ phần cướp được thì mỗi viên đạn của bà gây thêm sát thương. Bà Ngoại Chân Dài cho kháng cận chiến và kháng hiệu ứng, đòn cận chiến mạnh dậm đất. Đồ cận chiến phép như Spirit Strike, Spirit Snatch làm cú dậm cực đau.
@@ -5398,7 +5398,7 @@ Baba bà ngoại ếm bùa: dệt Sợi Chỉ Hút Hồn liên tục để cư�
 | Kháng phép | Spirit Resilience, Witchmail, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Weapon Shielding, Juggernaut, Plated Armor | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | High-Velocity Rounds, Opening Rounds, Transcendent Cooldown, Spiritual Overflow | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | High-Velocity Rounds, Extra Regen, Melee Lifesteal, Opening Rounds, Torment Pulse, Healing Booster, Spirit Snatch, Transcendent Cooldown, Spiritual Overflow | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Sợi Chỉ Hút Hồn là trái tim của lối, max đầu tiên. Quicksilver Reload phù phép vào Sợi Chỉ Hút Hồn để mỗi lần dệt chỉ là nạp đầy đạn, nên lối này nhồi khá nhiều đồ súng: Rapid Rounds, Swift Striker, hai món băng đạn. Chiêu cuối Cho Chim Ăn được nâng sớm để có cú oanh tạc giao tranh.
@@ -5437,7 +5437,7 @@ Celeste phép ánh sáng: thả Dao Găm Rực Rỡ từ trời xuống, chiếu
 | Kháng phép | Counterspell, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Plated Armor | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Dispel Magic, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Spirit Resilience, Spiritual Overflow | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Suppressor, Restorative Locket, Radiant Regeneration, Rapid Recharge, Stamina Mastery, Spirit Resilience, Spellslinger, Spiritual Overflow, Leech | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Max Dao Găm Rực Rỡ trước vì đây là cú nổ diện rộng chính để cấu máu và dọn lính. Luồng Sáng Hút Hồn nâng tiếp, rồi Ma Cầu Định Vị. Đồ phép, tầm chiêu và hồi chiêu để mưa ánh sáng không ngớt.
@@ -5473,7 +5473,7 @@ Celeste chiếu đèn pha vào mặt địch rồi bắn: Luồng Sáng Hút H�
 | Kháng phép | Counterspell, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Plated Armor | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Dispel Magic, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Extra Stamina, Swift Striker, Improved Spirit, Spirit Resilience, Leech, Refresher | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Stamina, Restorative Locket, Swift Striker, Improved Spirit, Radiant Regeneration, Rapid Recharge, Stamina Mastery, Spirit Resilience, Spiritual Overflow, Leech, Boundless Spirit, Transcendent Cooldown, Refresher | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lối lai này lấy Luồng Sáng Hút Hồn làm chìa khóa. Ai dính luồng sáng sẽ ăn đòn đau hơn và Celeste hút máu phép từ họ, nên mở pha bằng luồng sáng rồi mới xả đạn và chiêu. Dao Găm Rực Rỡ trúng tướng cho cộng dồn tăng sát thương phép, càng đánh lâu càng đau.
@@ -5508,7 +5508,7 @@ Celeste hệ phép của Dew: chiếu Luồng Sáng Hút Hồn như đèn pha ô
 | Kháng phép | Counterspell, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Plated Armor | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Dispel Magic, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Stamina Mastery, Superior Cooldown, Leech, Boundless Spirit, Refresher | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Restorative Locket, Radiant Regeneration, Rapid Recharge, Stamina Mastery, Superior Cooldown, Spirit Resilience, Leech, Boundless Spirit, Transcendent Cooldown, Refresher | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Luồng Sáng Hút Hồn nâng trước để cấu và hút máu ở tầm gần, sau đó Dao Găm Rực Rỡ là nguồn dame diện rộng. Lăng Kính Hộ Vệ là khiên kiêm câm lặng khi bị phá. Đồ dồn AP, tầm chiêu và khiên.
@@ -5543,7 +5543,7 @@ Celeste phép thuần kiểu Oses: Dao Găm Rực Rỡ rơi từ trời xuống 
 | Kháng phép | Counterspell, Witchmail, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Weapon Shielding, Plated Armor | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Dispel Magic, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Cold Front, Stamina Mastery, Arctic Blast, Spirit Resilience, Refresher | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Suppressor, Restorative Locket, Cold Front, Radiant Regeneration, Rapid Recharge, Tankbuster, Stamina Mastery, Arctic Blast, Spirit Resilience, Spiritual Overflow, Boundless Spirit, Transcendent Cooldown, Refresher | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lối AP này dồn Dao Găm Rực Rỡ trước, vì mỗi lần trúng tướng Celeste nhận cộng dồn tăng sát thương phép, đánh càng lâu càng đau. Lăng Kính Hộ Vệ được nâng đầy ngay sau, lá chắn dày để đứng gần, vỡ ra là câm lặng kẻ đứng sát. Torment Pulse thêm một nguồn đốt máu khi đứng gần.
@@ -5585,7 +5585,7 @@ Drifter ba trong một: cào Xé Nát sát mặt, đánh dấu cho chảy máu r
 | Kháng phép | Spirit Resilience, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Dispel Magic, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Healbane, Warp Stone, Transcendent Cooldown | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Headshot Booster, Kinetic Dash, Swift Striker, Healbane, Point Blank, Burst Fire, Warp Stone, Vampiric Burst, Lucky Shot, Silencer, Transcendent Cooldown | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Drifter là kẻ đi săn. Bạn rình trong bóng tối, đánh dấu mục tiêu, áp sát rồi cào cho tới khi nó gục. Đòn cận chiến kích một loạt món phép, nên vừa cào vừa đấm. Dồn Xé Nát lên tối đa trước, Dấu Kẻ Rình Mồi tiếp theo, Đêm Vĩnh Hằng sau đó, Đánh Hơi Mùi Máu nâng cuối.
@@ -5621,7 +5621,7 @@ Drifter đánh dấu con mồi cho chảy máu, kéo màn Đêm Vĩnh Hằng r�
 | Kháng phép | Spirit Resilience, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Dispel Magic, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Melee Lifesteal, Extra Regen, Shadow Weave, Toxic Bullets, Frenzy | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Melee Lifesteal, Extra Regen, Headshot Booster, Bullet Resist Shredder, Spirit Snatch, Healbane, Shadow Weave, Lifestrike, Tankbuster, Toxic Bullets, Superior Duration, Crushing Fists, Superior Cooldown, Frenzy | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lối này dồn đồ vào tốc bắn và sát thương tầm gần, dùng Dấu Kẻ Rình Mồi để bám mục tiêu. Đây là kiểu đi săn: tìm đứa lẻ loi, đánh dấu, áp sát rồi kết liễu. Nâng: Xé Nát hai điểm, Đánh Hơi Mùi Máu một, Dấu Kẻ Rình Mồi ba điểm liền, rồi xen ult và Đánh Hơi Mùi Máu, max Dấu Kẻ Rình Mồi trước, ult sau, Xé Nát cuối.
@@ -5657,7 +5657,7 @@ Drifter ma cà rồng cầm súng: đánh dấu con mồi, áp sát sấy và c�
 | Kháng phép | Counterspell, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Dispel Magic, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Extra Health, Fortitude, Burst Fire, Toxic Bullets, Silencer | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Headshot Booster, Extra Health, Kinetic Dash, Swift Striker, Fortitude, Lifestrike, Tankbuster, Burst Fire, Toxic Bullets, Crushing Fists, Superior Cooldown, Vampiric Burst, Lucky Shot, Silencer | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Xé Nát mở đầu cho lane, nhưng nâng chính là Dấu Kẻ Rình Mồi để có chảy máu và đánh dấu con mồi. Đồ đi súng tầm gần, cận chiến và bám đuổi. Drifter là thợ săn lẻ, không phải tank.
@@ -5693,7 +5693,7 @@ Drifter kiểu sói đêm: dán Dấu Kẻ Rình Mồi, hiện ngay sau lưng co
 | Kháng phép | Spirit Resilience, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Dispel Magic, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Trophy Collector, Healbane, Warp Stone, Crushing Fists, Boundless Spirit, Mystic Reverb | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Headshot Booster, Trophy Collector, Kinetic Dash, Bullet Resist Shredder, Swift Striker, Healbane, Point Blank, Lifestrike, Warp Stone, Crushing Fists, Vampiric Burst, Lucky Shot, Boundless Spirit, Silencer, Mystic Reverb | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Max Xé Nát trước, đứng càng gần thì cú cào càng đau. Dấu Kẻ Rình Mồi gây chảy máu và cho phép dịch chuyển ra sau lưng mục tiêu. Đồ dồn vào cận chiến và các món kích bằng phát dame lớn: Stalker, Spirit Strike, Spirit Snatch, Mystic Burst rồi Tankbuster.
@@ -5735,7 +5735,7 @@ Graves kiểu bà đồng nghĩa địa trâu bò: ném hũ cho đầu lâu bay 
 | Kháng phép | Spirit Shielding, Spirit Resilience, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Bullet Resilience | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Dispel Magic, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Titanic Magazine, Boundless Spirit, Ricochet, Leech | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Arcane Surge, Titanic Magazine, Surge of Power, Heroic Aura, Superior Duration, Boundless Spirit, Ricochet, Leech, Transcendent Cooldown | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Max Bình Đầu Lâu Cảm Tử trước. Thứ gì chết gần mình là hũ tích tử khí, ném ra là đầu lâu liên tục cắn và ưu tiên đứa mình đang bắn. Ý tưởng của lối là chồng nhiều nguồn dame: Mystic Shot, Tesla Bullets, Torment Pulse, Toxic Bullets, rồi Escalating Exposure khuếch đại tất cả.
@@ -5771,7 +5771,7 @@ Graves canh mộ hệ độc: nhặt tử khí, ném hũ thả bầy Đầu Lâu
 | Kháng phép | Spirit Resilience, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Weapon Shielding, Bullet Resilience | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Dispel Magic, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Extra Health, Enchanter's Emblem, Torment Pulse, Superior Duration, Diviner's Kevlar | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Arcane Surge, Extra Health, Titanic Magazine, Enchanter's Emblem, Torment Pulse, Surge of Power, Heroic Aura, Superior Duration, Capacitor, Ricochet, Leech, Transcendent Cooldown, Diviner's Kevlar | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Bình Đầu Lâu Cảm Tử nâng trước. Thứ gì chết gần bạn là thêm tử khí, ném hũ ra là bầy Đầu Lâu đuổi theo đứa bạn đang bắn. Đồ phép làm Đầu Lâu và Đất Nứt Quỷ Vồ đau hơn, đồ súng giữ bạn bắn liên tục cho Cướp Sinh Khí. Ult nâng rất sớm, ba điểm từ cấp năm.
@@ -5804,7 +5804,7 @@ Graves bà đồng trâu bò: thả đầu lâu bám đuôi địch, bắn đạ
 | Chống hồi máu | Healbane, Spirit Burn, Inhibitor | Khi địch hồi máu nhiều. |
 | Kháng phép | Spirit Shielding, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Giải khống chế | Reactive Barrier, Dispel Magic, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Golden Goose Egg, Improved Spirit, Boundless Spirit, Siphon Bullets | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Golden Goose Egg, Mystic Shot, Arcane Surge, Improved Spirit, Titanic Magazine, Surge of Power, Heroic Aura, Superior Duration, Boundless Spirit, Ricochet, Leech, Transcendent Cooldown, Siphon Bullets | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Graves ở lối này trâu nhưng không thụ động. Bình Đầu Lâu Cảm Tử được max trước, thu tử khí khi có thứ gì chết gần bạn rồi thả đầu lâu đuổi theo mục tiêu bạn đang bắn. Cướp Sinh Khí lên sớm để đạn cướp dần chỉ số của địch. Đồ chồng nhiều lớp sát thương: đạn điện, xung quanh tự đánh, đạn độc, và trừ kháng phép cho tất cả cùng đau.
@@ -5841,7 +5841,7 @@ Graves chân trong chân ngoài: súng cướp sinh khí, đầu lâu bay theo c
 | Kháng phép | Spirit Shielding, Spirit Resilience, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Weapon Shielding, Bullet Resilience | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Dispel Magic, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Surge of Power, Heroic Aura, Ricochet | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Arcane Surge, Surge of Power, Heroic Aura, Superior Duration, Ricochet, Leech, Transcendent Cooldown | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Graves lai cần cả đạn lẫn AP. Đạn để Cướp Sinh Khí rút dần chỉ số địch và để Đầu Lâu biết cắn ai, vì đầu lâu ưu tiên mục tiêu bạn đang bắn. AP để đầu lâu và Đất Nứt Quỷ Vồ đau. Vì vậy đồ trộn Tesla Bullets, Mystic Shot với Torment Pulse, Spiritual Overflow.
@@ -5881,7 +5881,7 @@ Haze cầm súng đứng xa, khóa mục tiêu rồi xả đạn không ngừng.
 | Kháng phép | Counterspell, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Extra Regen, Bullet Lifesteal, Vampiric Burst, Siphon Bullets, Armor Piercer | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Titanic Magazine, Bullet Lifesteal, Fury Trance, Vampiric Burst, Lucky Shot, Mercurial Magnum, Siphon Bullets, Armor Piercer | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Đây là Haze thuần súng. Bạn không cần lao vào mặt ai cả, cứ đứng tầm vừa, bám một mục tiêu và bắn cho tới khi nó bay màu. Mở Khóa Mục Tiêu sớm, sau đó dồn Dao Gây Ngủ lên tối đa trước, Bom Khói theo sau, Vũ Điệu Đạn nâng cuối.
@@ -5917,7 +5917,7 @@ Haze bản quỷ dữ: ru ngủ, làm chậm, rồi khoá mục tiêu bắn cho 
 | Kháng phép | Spirit Resilience, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Extra Regen, High-Velocity Rounds, Lucky Shot, Siphon Bullets, Armor Piercer | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Titanic Magazine, Fleetfoot, Fury Trance, High-Velocity Rounds, Rapid Recharge, Lucky Shot, Siphon Bullets, Armor Piercer | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Khóa Mục Tiêu lấy hai điểm đầu để đạn vào một người cứ thế đau lên, rồi Dao Gây Ngủ được max để bắt và thoát. Bom Khói để tàng hình vào vị trí, Vũ Điệu Đạn để dọn giao tranh. Đồ thiên về tốc bắn, hút máu và các món làm chậm để mục tiêu không thoát.
@@ -5953,7 +5953,7 @@ Haze ru ngủ mục tiêu, khoá chặt rồi xả đạn đến khi đối th�
 | Kháng phép | Spirit Resilience, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Slowing Hex, Rapid Recharge | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Slowing Hex, Fury Trance, Rapid Recharge, Vampiric Burst, Armor Piercer | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Haze sống bằng súng. Khóa Mục Tiêu lấy hai điểm đầu để mỗi viên đạn vào cùng một người càng lúc càng đau, sau đó Dao Gây Ngủ được max để bắt lẻ và thoát thân. Bom Khói cho tàng hình để vào vị trí, Vũ Điệu Đạn là chiêu dọn giao tranh.
@@ -5992,7 +5992,7 @@ Infernus nửa súng nửa phép: bắn cho Thiêu Đốt cháy lan, phun Xăng 
 | Kháng phép | Spirit Resilience, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Quicksilver Reload, Enduring Speed, Rapid Recharge, Burst Fire, Leech | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Quicksilver Reload, Enduring Speed, Rapid Recharge, Fortitude, Burst Fire, Leech | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Đạn của bạn tích lửa, chiêu thì làm mới và kéo dài lửa. Không cần nổ một phát chết người, chỉ cần bám dai cho địch cháy liên tục. Mở Thiêu Đốt hai cấp rồi Lướt Lửa hai cấp, đưa Thiêu Đốt lên tối đa trước, kế đó tới Xăng Cháy, Lướt Lửa và Đại Hỏa Hoạn nâng cuối.
@@ -6026,7 +6026,7 @@ Infernus chạy tới đâu đốt tới đấy: bắn cho lửa bám, phun xăn
 | Kháng phép | Spirit Resilience, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Dispel Magic, Reactive Barrier, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Extra Regen, Grit, Extra Charge, Enduring Speed, Infuser, Silencer | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Swift Striker, Grit, Extra Charge, Quicksilver Reload, Enduring Speed, Rapid Recharge, Fortitude, Burst Fire, Ricochet, Infuser, Silencer | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Thiêu Đốt là trái tim của lối. Đạn trúng tích hiệu ứng cháy, kỹ năng làm mới thời gian cháy, đạn trúng tiếp thì kéo dài thêm. Vì cháy là sát thương phép, đồ chia đều: băng đạn to để bắn không ngừng, sức mạnh phép để mỗi nhịp cháy đau hơn, và trừ kháng phép để lửa ăn sâu.
@@ -6061,7 +6061,7 @@ Infernus vừa xả đạn vừa đốt, mỗi viên trúng là thêm một lớ
 | Kháng phép | Spirit Resilience, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Dispel Magic, Reactive Barrier, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Extra Regen, Extra Charge, Enduring Speed, Rapid Recharge, Burst Fire, Leech | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Extra Charge, Quicksilver Reload, Enduring Speed, Rapid Recharge, Fortitude, Burst Fire, Leech | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Thiêu Đốt được max trước, nên mọi viên đạn đều là mồi lửa. Đồ chia hai nửa: súng để bắn nhiều, bắn nhanh, phép để lửa cháy đau và cháy lâu. Lướt Lửa lấy điểm sớm để cơ động, Xăng Cháy mở đòn, Đại Hỏa Hoạn để kết thúc giao tranh.
@@ -6096,7 +6096,7 @@ Infernus lai súng và phép: đạn tích cháy bằng Thiêu Đốt, Lướt L
 | Kháng phép | Spirit Resilience, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Dispel Magic, Reactive Barrier, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Extra Regen, Enduring Speed, Spirit Shredder, Warp Stone, Spirit Rend | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Quicksilver Reload, Enduring Speed, Spirit Shredder, Burst Fire, Warp Stone, Spirit Rend, Leech | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Max Thiêu Đốt trước vì mỗi viên đạn trúng đều tích cháy, súng chính là ngòi châm lửa. Lướt Lửa nâng tiếp để có nhiều lượt lướt, vừa đuổi vừa để lại vệt lửa. Đồ lai giữa tốc bắn, băng đạn và sức mạnh phép để cả đạn lẫn lửa cùng đau.
@@ -6134,7 +6134,7 @@ Lady Geist bom hạt nhân: hiến chút máu ném Bom Tinh Chất to đùng, ba
 | Kháng phép | Spirit Resilience, Witchmail, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Dispel Magic, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Suppressor, Boundless Spirit, Transcendent Cooldown, Infuser, Cheat Death, Refresher | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Suppressor, Radiant Regeneration, Kinetic Dash, Ballistic Enchantment, Leech, Boundless Spirit, Transcendent Cooldown, Infuser, Cheat Death, Refresher | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Bom Tinh Chất là tất cả. Max bom đầu tiên, rồi phù phép lên nó ba lần: Mystic Expansion cho vùng nổ to, Compress Cooldown cho bom về nhanh, Mystic Reverb cho bom nổ thêm một đợt. Bom tốn máu của bạn, nên Hút Sinh Mệnh được nâng thứ hai để hồi lại, cộng thêm Spirit Lifesteal.
@@ -6168,7 +6168,7 @@ Lady Geist phép ném bom: hiến máu để thả Bom Tinh Chất liên tục, 
 | Kháng phép | Spirit Resilience, Witchmail, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Dispel Magic, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Monster Rounds, Warp Stone, Mystic Reverb, Transcendent Cooldown, Infuser | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Monster Rounds, Arcane Surge, Suppressor, Radiant Regeneration, Kinetic Dash, Ballistic Enchantment, Warp Stone, Mystic Reverb, Transcendent Cooldown, Infuser, Cheat Death | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Max Bom Tinh Chất trước, đây là nguồn sát thương chính và cũng là cách dọn lính. Bom tốn máu, nên Hút Sinh Mệnh nâng thứ hai để lấy máu lại. Đồ xoay quanh phép, tầm và hồi chiêu cho bom, kèm hút máu để nuôi cái giá máu mỗi lần ném.
@@ -6204,7 +6204,7 @@ Lady Geist chơi kiểu thả bom: hiến máu ném Bom Tinh Chất liên tục,
 | Kháng phép | Witchmail, Spellbreaker, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Dispel Magic, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Extra Regen, Boundless Spirit, Transcendent Cooldown, Infuser | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Monster Rounds, Enchanter's Emblem, Radiant Regeneration, Kinetic Dash, Ballistic Enchantment, Warp Stone, Leech, Boundless Spirit, Transcendent Cooldown, Infuser, Cheat Death | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Bom Tinh Chất nâng max trước và là trung tâm của mọi món đồ: phù phép tăng tầm, giảm hồi chiêu, nổ thêm lần nữa. Hút Sinh Mệnh nâng thứ hai để bù lại máu đã hiến. Đây là lối dame thuần, không phải lối đi tank.
@@ -6241,7 +6241,7 @@ Lady Geist hiến máu ném bom từ xa, rồi cắm dây hút lại sinh lực 
 | Kháng phép | Spirit Resilience, Witchmail, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Dispel Magic, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Leech, Spellslinger, Boundless Spirit | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Monster Rounds, Arcane Surge, Radiant Regeneration, Mystic Reverb, Leech, Spellslinger, Boundless Spirit, Infuser | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Bom Tinh Chất được max trước và nhận gần như mọi món phù phép: tầm xa, hồi nhanh, thêm sát thương súng. Hút Sinh Mệnh lên tiếp để bù lại phần máu đã hiến, Ác Ý làm chậm và khuếch đại sát thương, Hoán Đổi Linh Hồn để lật kèo khi máu mình thấp mà máu địch cao.
@@ -6277,7 +6277,7 @@ Lady Geist vừa hút máu vừa nổ bom: ném Bom Tinh Chất trả bằng má
 | Kháng phép | Spirit Resilience, Witchmail, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Dispel Magic, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Extra Regen, Enchanter's Emblem, Warp Stone, Cheat Death, Refresher | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Monster Rounds, Arcane Surge, Enchanter's Emblem, Suppressor, Kinetic Dash, Ballistic Enchantment, Warp Stone, Mystic Reverb, Leech, Cheat Death, Refresher | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Max Bom Tinh Chất trước, rồi dồn Hút Sinh Mệnh. Mỗi chiêu của Geist tốn máu, nên lối này mua toàn đồ hồi máu khi dùng chiêu và hút máu phép để biến cái giá đó thành lợi thế. Hút Sinh Mệnh được ưu tiên hồi chiêu để kéo máu liên tục.
@@ -6316,7 +6316,7 @@ Paige mở sách gọi rồng thiêu đường, tặng đồng đội Hào Quang
 | Kháng phép | Spirit Shielding, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Divine Barrier, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Trophy Collector, Mystic Burst, Slowing Hex, Rescue Beam, Escalating Exposure | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Trophy Collector, Express Shot, Mystic Burst, Enchanter's Emblem, Slowing Hex, Arcane Surge, Rescue Beam, Knockdown, Tankbuster, Stamina Mastery, Vortex Web, Cursed Relic, Escalating Exposure | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lối này để Paige hỗ trợ nhưng không hiền: Sách Gọi Rồng là nguồn sát thương chính, Hào Quang Nhân Vật Chính che khiên cho đồng đội. Đồ thiên về AP và giảm hồi chiêu để rồng và khiên ra liên tục. Nâng: Hào Quang Nhân Vật Chính hai điểm, Giữ Chân Người Đọc, rồi dồn Sách Gọi Rồng tới max xen một điểm ult, sau đó Giữ Chân Người Đọc, Hào Quang, cuối cùng Binh Đoàn Trang Sách.
@@ -6352,7 +6352,7 @@ Paige bảo mẫu quốc dân: che khiên cho đồng đội, kéo người kh�
 | Giải khống chế | Reactive Barrier, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
 | Kháng phép | Spirit Shielding, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Weapon Shielding, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
-| Tuỳ chọn của tác giả | Spirit Resilience, Escalating Exposure, Refresher | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Express Shot, Enchanter's Emblem, Tankbuster, Stamina Mastery, Vortex Web, Spirit Resilience, Escalating Exposure, Refresher | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Bạn không đi giết người, bạn giữ cho cả team không chết. Hào Quang Nhân Vật Chính che khiên, đồ hồi máu và lá chắn để cứu đồng đội, rồng và bẫy phép để quấy rối. Mở Hào Quang Nhân Vật Chính hai cấp, dồn Sách Gọi Rồng lên tối đa trước, Giữ Chân Người Đọc tiếp, Binh Đoàn Trang Sách nâng dần tới cuối.
@@ -6386,7 +6386,7 @@ Paige mọt sách thả rồng, gieo bẫy phép và gọi cả đoàn kỵ sĩ 
 | Kháng phép | Spirit Shielding, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Divine Barrier, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Extra Spirit, Improved Spirit, Boundless Spirit, Cursed Relic, Diviner's Kevlar | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Opening Rounds, Extra Spirit, Express Shot, Enchanter's Emblem, Improved Spirit, Arcane Surge, Knockdown, Rescue Beam, Tankbuster, Stamina Mastery, Boundless Spirit, Cursed Relic, Escalating Exposure, Diviner's Kevlar | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Bạn là pháo đài phép thuật ở hàng sau. Sách Gọi Rồng là nguồn sát thương chính, Hào Quang Nhân Vật Chính che chắn đồng đội, Giữ Chân Người Đọc khống chế khu vực. Mở Hào Quang Nhân Vật Chính hai cấp đầu, sau đó dồn Sách Gọi Rồng lên tối đa trước, Giữ Chân Người Đọc theo sau, Binh Đoàn Trang Sách nâng dần tới cuối.
@@ -6422,7 +6422,7 @@ Paige làm bảo mẫu chính hiệu: bọc khiên cho đồng đội bằng Hà
 | Kháng phép | Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Duration Extender, Rescue Beam, Rapid Recharge, Mystic Vulnerability, Vortex Web, Cursed Relic, Refresher | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Trophy Collector, Express Shot, Enchanter's Emblem, Duration Extender, Rescue Beam, Rapid Recharge, Mystic Vulnerability, Tankbuster, Stamina Mastery, Vortex Web, Cursed Relic, Escalating Exposure, Refresher | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Hào Quang Nhân Vật Chính nâng trước, đây là cái khiên nuôi carry của team. Giữ Chân Người Đọc nâng tiếp vì đó là chiêu khống chế và dame chính. Đồ thiên về khiên, khống chế và tầm chiêu, không phải đồ dame thuần.
@@ -6458,7 +6458,7 @@ Paige thủ thư phép: che khiên cho đồng đội, gieo bẫy phép giữ ch
 | Kháng phép | Spirit Shielding, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Healing Rite, Enchanter's Emblem, Tankbuster, Cursed Relic, Refresher | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Healing Rite, Express Shot, Enchanter's Emblem, Rescue Beam, Tankbuster, Stamina Mastery, Vortex Web, Cursed Relic, Escalating Exposure, Refresher | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Paige ở đây là hỗ trợ phép. Hào Quang Nhân Vật Chính được max đầu để khiên cho đồng đội dày, Giữ Chân Người Đọc lên ngay sau để giữ địch đứng một chỗ. Cả build đổ vào sức mạnh phép và giảm hồi chiêu, vì Paige mạnh nhất khi chiêu nào cũng sẵn sàng.
@@ -6498,7 +6498,7 @@ Rem cầm gối đi đánh nhau thật: ném gối liên tục, ném trúng là 
 | Kháng phép | Indomitable, Witchmail, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Divine Barrier | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Spirit Shielding, Knockdown, Duration Extender, Surge of Power, Mystic Reverb, Escalating Exposure | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Golden Goose Egg, Monster Rounds, Opening Rounds, Trophy Collector, Arcane Surge, Enchanter's Emblem, Slowing Hex, Spirit Shielding, Healing Nova, Knockdown, Duration Extender, Surge of Power, Cursed Relic, Echo Shard, Mystic Reverb, Escalating Exposure | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Mọi thứ xoay quanh Ném Gối. Ném trúng là giảm hồi chiêu các kỹ năng khác, nên lối này nhồi phù phép vào gối và mua giảm hồi chiêu. Nâng: Ném Gối hai điểm, Đi Ké một, Trợ Thủ Tí Hon hai, rồi Ném Gối tới max, xen Trợ Thủ Tí Hon, sau đó chia đều Đi Ké và Giờ Ngủ Trưa.
@@ -6533,7 +6533,7 @@ Rem ôm gối lăn xả: chơi sát nách đồng đội, ném gối liên tục
 | Kháng phép | Indomitable, Witchmail, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Divine Barrier | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Cold Front, Compress Cooldown, Spirit Shielding, Tankbuster, Torment Pulse | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Golden Goose Egg, Opening Rounds, Trophy Collector, Cold Front, Compress Cooldown, Spirit Shielding, Rapid Recharge, Healing Nova, Tankbuster, Torment Pulse, Greater Expansion, Knockdown, Cursed Relic, Echo Shard, Mystic Reverb | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Rem đứng gần giao tranh nhưng sát thương chủ yếu đến từ chiêu. Ném Gối được max trước vì ném trúng là các chiêu khác hồi nhanh hơn. Đi Ké lên hai cấp sớm để vừa hồi máu cho mình vừa cho đồng đội. Đồ dồn vào sức mạnh phép, hồi chiêu và lượng hồi máu.
@@ -6570,7 +6570,7 @@ Rem nhảy lên lưng đồng đội ngủ ké, vừa ngủ vừa hồi máu cho
 | Kháng phép | Indomitable, Witchmail, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Trophy Collector, Rescue Beam, Superior Cooldown, Superior Duration, Cursed Relic, Spirit Resilience, Scourge | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Golden Goose Egg, Monster Rounds, Opening Rounds, Trophy Collector, Enchanter's Emblem, Slowing Hex, Rescue Beam, Tankbuster, Superior Cooldown, Surge of Power, Superior Duration, Cursed Relic, Spirit Resilience, Mystic Reverb, Scourge | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lối này đặt Đi Ké làm trung tâm: nhảy lên đồng đội là cả hai được hồi máu ngay và hồi tiếp theo thời gian. Đồ đi theo hướng hồi máu, khiên và hồi chiêu. Nâng: Đi Ké hai điểm, Ném Gối hai điểm, Trợ Thủ Tí Hon hai điểm, mở Giờ Ngủ Trưa, rồi max Đi Ké, Trợ Thủ Tí Hon, Giờ Ngủ Trưa, cuối cùng Ném Gối.
@@ -6608,7 +6608,7 @@ Rem kiểu bé ngủ gật mà team không thể thiếu: nhảy Đi Ké lên l�
 | Kháng phép | Indomitable, Witchmail, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Slowing Hex, Rescue Beam, Knockdown, Disarming Hex, Echo Shard, Healing Tempo, Cursed Relic | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Golden Goose Egg, Monster Rounds, Opening Rounds, Slowing Hex, Rescue Beam, Tankbuster, Knockdown, Torment Pulse, Disarming Hex, Surge of Power, Echo Shard, Healing Tempo, Cursed Relic | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Max Đi Ké trước để mỗi lần nhảy lên đồng đội là hồi một cục máu theo lượng đã mất. Ném Gối lên hai điểm sớm vì trúng gối là các chiêu khác hồi nhanh hơn. Trợ Thủ Tí Hon đẩy lane và giành thế chủ động từ đầu game. Đồ thiên về hồi chiêu, tầm và các món bấm cứu người.
@@ -6645,7 +6645,7 @@ Rem ném gối như cơm bữa: gối trúng là hồi chiêu các chiêu khác,
 | Kháng phép | Indomitable, Witchmail, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Divine Barrier | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Spirit Resilience, Mystic Reverb, Escalating Exposure | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Golden Goose Egg, Monster Rounds, Opening Rounds, Trophy Collector, Arcane Surge, Enchanter's Emblem, Healing Nova, Knockdown, Spirit Resilience, Cursed Relic, Echo Shard, Mystic Reverb, Escalating Exposure | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Ném Gối nâng trước vì trúng gối là giảm hồi chiêu các chiêu khác, càng ném nhiều càng có nhiều chiêu. Sau đó nâng Trợ Thủ Tí Hon. Đồ dồn vào AP, tầm và hồi chiêu để gối bay xa, bay dày.
@@ -6684,7 +6684,7 @@ Seven nạp điện vào súng bằng Quá Tải Năng Lượng, bắn đâu gi�
 | Kháng phép | Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Battle Vest, Enchanter's Emblem, Greater Expansion, Infuser, Mercurial Magnum, Lightning Scroll | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Battle Vest, Opening Rounds, Intensifying Magazine, Enchanter's Emblem, Suppressor, Surge of Power, Rapid Recharge, Greater Expansion, Boundless Spirit, Leech, Infuser, Mercurial Magnum, Transcendent Cooldown, Lightning Scroll, Refresher | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lối này xoay quanh Quá Tải Năng Lượng: đạn mang điện, sát thương lan sang đứa đứng cạnh. Vì vậy đồ có cả món phép lẫn món bắn kích hiệu ứng như Spirit Shredder, Toxic Bullets. Nâng Quá Tải Năng Lượng trước, rồi Tích Điện, Cầu Sét, Mây Giông chia đều về sau.
@@ -6720,7 +6720,7 @@ Seven thả bi sét to như quả bóng, farm như máy rồi bật Mây Giông 
 | Kháng phép | Spirit Resilience, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Leech, Spiritual Overflow, Refresher | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Battle Vest, Opening Rounds, Arcane Surge, Suppressor, Titanic Magazine, Fleetfoot, Surge of Power, Ballistic Enchantment, Spirit Rend, Leech, Spiritual Overflow, Lightning Scroll, Refresher | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lối này có hai trụ cột: Cầu Sét to và nhiều để farm lẫn cấu, và Mây Giông kéo dài để quét giao tranh. Quá Tải Năng Lượng được max sớm cho súng giật điện lan, dọn lính nhanh. Còn lại là AP, giảm hồi chiêu và tăng thời gian hiệu lực.
@@ -6757,7 +6757,7 @@ Seven chơi bi ve bằng cầu sét: lăn Cầu Sét vào giữa đám địch c
 | Kháng phép | Spirit Resilience, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Battle Vest, Cultist Sacrifice, Quicksilver Reload, Refresher | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Battle Vest, Arcane Surge, Cultist Sacrifice, Intensifying Magazine, Titanic Magazine, Fleetfoot, Surge of Power, Quicksilver Reload, Greater Expansion, Spirit Rend, Leech, Transcendent Cooldown, Lightning Scroll, Refresher | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lối này lấy Cầu Sét làm nguồn sát thương chính. Cầu chậm lại khi chạm địch nên càng đông càng giật lâu. Quá Tải Năng Lượng lo phần súng, Mây Giông kết thúc giao tranh. Nâng: Tích Điện một điểm, Quá Tải Năng Lượng hai điểm, rồi xen Cầu Sét và Quá Tải, max Cầu Sét trước, tiếp đến Quá Tải Năng Lượng, Mây Giông, cuối cùng Tích Điện.
@@ -6797,7 +6797,7 @@ Seven nửa súng nửa phép: nạp điện vào súng bằng Quá Tải Năng 
 | Kháng phép | Spirit Resilience, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Titanic Magazine, Spirit Rend, Spiritual Overflow, Infuser, Refresher | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Opening Rounds, Intensifying Magazine, Titanic Magazine, Surge of Power, Ballistic Enchantment, Rapid Recharge, Greater Expansion, Spirit Rend, Spiritual Overflow, Infuser, Transcendent Cooldown, Refresher | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Max Quá Tải Năng Lượng trước để đạn giật điện lan sang kẻ địch đứng gần mục tiêu. Tích Điện lên sớm để có choáng, Cầu Sét lo dọn lính và cấu. Đồ chia đôi: món trừ kháng phép đi theo đạn, AP và thời gian hiệu lực cho chiêu.
@@ -6835,7 +6835,7 @@ Solomon kỳ thủ phép: đặt quân tượng khắp bàn cờ, thả xe dội
 | Chống hồi máu | Healbane | Khi địch hồi máu nhiều. |
 | Kháng phép | Spirit Resilience, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Giải khống chế | Reactive Barrier, Dispel Magic, Divine Barrier | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Guardian Ward, Slowing Hex, Magic Carpet, Mystic Reverb, Diviner's Kevlar, Refresher | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Opening Rounds, Suppressor, Guardian Ward, Arcane Surge, Slowing Hex, Superior Duration, Knockdown, Magic Carpet, Mystic Reverb, Diviner's Kevlar, Refresher | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Bạn điều khiển cả chiến trường bằng quân cờ. Khai Cuộc Tượng là quân bạn đi nhiều nhất, Thế Trận Xe gây sát thương và dội tường, Thế Thủ Quân Mã tăng lực cho đồng đội hoặc chính mình, Xuất Quân Hậu là đòn chốt. Mở Khai Cuộc Tượng hai cấp, dồn Xuất Quân Hậu lên tối đa trước, Thế Trận Xe tiếp, Khai Cuộc Tượng và Thế Thủ Quân Mã nâng cuối.
@@ -6869,7 +6869,7 @@ Solomon bày bàn cờ ngay giữa trận: cắm tượng, thả xe, phong mã c
 | Chống hồi máu | Healbane | Khi địch hồi máu nhiều. |
 | Kháng phép | Spirit Resilience, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Giải khống chế | Reactive Barrier, Dispel Magic | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Extra Regen, Enchanter's Emblem, Arcane Surge | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Opening Rounds, Suppressor, Enchanter's Emblem, Arcane Surge, Warp Stone, Slowing Hex, Superior Duration, Knockdown, Magic Carpet, Mystic Reverb, Lightning Scroll | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Khai Cuộc Tượng lấy điểm đầu, quân tượng đứng yên vô thời hạn và di chuyển được để gây sát thương. Xuất Quân Hậu được dồn điểm liên tục giữa trận, đây là đòn chiếu tướng. Thế Trận Xe thả cặp xe dội tường, Thế Thủ Quân Mã cho đồng minh hoặc bản thân thêm thể lực. Đồ dồn vào phép, tầm và hồi chiêu.
@@ -6902,7 +6902,7 @@ Solomon phép kiểu kỳ thủ: đặt quân tượng giữ vị trí, thả qu
 | Cuối trận | Mystic Slow, Stamina Mastery, Boundless Spirit, Spirit Burn, Transcendent Cooldown, Escalating Exposure | Đủ tiền thì mua theo thứ tự. |
 | Kháng phép | Spirit Resilience, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Giải khống chế | Reactive Barrier, Dispel Magic, Divine Barrier | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Warp Stone, Knockdown, Magic Carpet, Mystic Reverb, Lightning Scroll | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Suppressor, Arcane Surge, Warp Stone, Slowing Hex, Knockdown, Superior Duration, Magic Carpet, Mystic Reverb, Lightning Scroll | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Max Khai Cuộc Tượng trước, quân tượng đứng yên giữ chỗ rồi Đi Quân để gây sát thương lên kẻ địch trên đường. Từ cấp 7 thì dồn hết điểm vào Xuất Quân Hậu, đây là cú chốt của lối. Đồ thuần phép, tầm và hồi chiêu.
@@ -6937,7 +6937,7 @@ Solomon chơi gambit tượng: max quân tượng, rải ô chéo khắp nơi, m
 | Chống hồi máu | Healbane | Khi địch hồi máu nhiều. |
 | Kháng phép | Spirit Resilience, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Giải khống chế | Reactive Barrier, Dispel Magic, Divine Barrier | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Enchanter's Emblem, Guardian Ward, Stamina Mastery, Slowing Hex, Knockdown, Transcendent Cooldown, Ethereal Shift | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Opening Rounds, Enchanter's Emblem, Guardian Ward, Stamina Mastery, Warp Stone, Slowing Hex, Knockdown, Superior Duration, Transcendent Cooldown, Mystic Reverb, Ethereal Shift | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lối này dồn hết vào Khai Cuộc Tượng, max đầu tiên. Quân tượng đứng yên vô thời hạn, mỗi lần đi quân gây sát thương lên kẻ nó xuyên qua, rồi kích hoạt các ô chéo gây thêm sát thương khi bị giẫm. Thế Thủ Quân Mã lên song song, Xuất Quân Hậu theo sau, Thế Trận Xe để cuối.
@@ -6970,7 +6970,7 @@ Solomon kỳ thủ dàn trận: đặt quân tượng chặn đường, thả c�
 | Chống hồi máu | Healbane | Khi địch hồi máu nhiều. |
 | Kháng phép | Spirit Resilience, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Giải khống chế | Reactive Barrier, Dispel Magic, Divine Barrier | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Extra Regen, Grit, Slowing Hex, Magic Carpet, Escalating Exposure, Vortex Web | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Opening Rounds, Suppressor, Grit, Enchanter's Emblem, Arcane Surge, Warp Stone, Slowing Hex, Knockdown, Magic Carpet, Transcendent Cooldown, Escalating Exposure, Vortex Web, Lightning Scroll | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Solomon không lao vào đánh, mà bày bàn cờ cho quân cờ đánh giùm. Khai Cuộc Tượng lên sớm, quân tượng đứng yên vô thời hạn, đi quân gây sát thương và kích hoạt các ô chéo khi địch giẫm lên. Thế Trận Xe được max trước để cặp xe lao tới, đụng tường dội ngược. Đồ dồn vào sức mạnh phép, tầm, hồi chiêu và thời gian.
@@ -7010,7 +7010,7 @@ Venator đi lối lăn cầu tuyết: Hollow Point làm nền, Point Blank đứ
 | Kháng phép | Counterspell, Spellbreaker, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Dispel Magic, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Titanic Magazine, Weakening Headshot, Ballistic Enchantment, Ricochet, Lucky Shot | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Opening Rounds, Intensifying Magazine, Cultist Sacrifice, Melee Charge, Titanic Magazine, Weakening Headshot, Weighted Shots, Recharging Rush, Berserker, Escalating Resilience, Ballistic Enchantment, Ricochet, Vampiric Burst, Lucky Shot | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lên Thương Kích Chấn Tường hai điểm đầu để đẩy lùi và ghim tường, rồi dồn Cơn Thịnh Nộ Của Chúa. Lối này cần lăn cầu tuyết, mà Hollow Point chính là món cho việc đó: thêm máu, hồi máu, dame và xé kháng đạn. Đồ súng tầm gần kèm độ lì.
@@ -7048,7 +7048,7 @@ Venator đi súng: shotgun đẩy địch dính tường, nỏ cọc ban phướ
 | Kháng phép | Counterspell, Spellbreaker, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Dispel Magic, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Extra Health, Escalating Resilience, Lucky Shot | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Health, Opening Rounds, Intensifying Magazine, Melee Charge, Hollow Point, Point Blank, Recharging Rush, Escalating Resilience, Berserker, Ballistic Enchantment, Rapid Recharge, Ricochet, Lucky Shot | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Thương Kích Chấn Tường nâng trước để đẩy lùi và ghim địch vào tường. Từ cấp sáu thì dồn hết vào Cơn Thịnh Nộ Của Chúa, ba mũi cọc với mũi cuối kết liễu. Đồ xoay quanh tốc bắn, băng đạn và hút máu.
@@ -7086,7 +7086,7 @@ Venator kiểu linh mục cầm shotgun: đẩy đối thủ vào tường bằn
 | Kháng phép | Spirit Resilience, Spellbreaker, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Dispel Magic, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Extra Regen, Recharging Rush, Burst Fire, Glass Cannon, Silencer | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Opening Rounds, Cultist Sacrifice, Melee Charge, Titanic Magazine, Swift Striker, Weighted Shots, Recharging Rush, Point Blank, Berserker, Burst Fire, Glass Cannon, Spellslinger, Silencer, Lucky Shot | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lên Thương Kích Chấn Tường hai điểm đầu để đẩy lùi và ghim đối thủ vào tường, sau đó dồn hết vào Cơn Thịnh Nộ Của Chúa. Mũi cọc cuối kết liễu đứa ít máu, nên súng phải cấu đủ đau trước. Đồ dồn sát thương súng, tốc bắn và độ lì để đứng gần.
@@ -7124,7 +7124,7 @@ Venator bắn shotgun hất người vào tường, lựu đạn đốt cháy, r
 | Kháng phép | Spirit Resilience, Spellbreaker, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Dispel Magic, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Extra Regen, Fortitude, Point Blank, Ricochet, Spellslinger | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Intensifying Magazine, Cultist Sacrifice, Melee Charge, Titanic Magazine, Swift Striker, Fortitude, Fleetfoot, Weighted Shots, Point Blank, Escalating Resilience, Ricochet, Spellslinger, Siphon Bullets | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lối súng này đánh tầm gần đến trung, dồn sát thương vũ khí và trừ kháng đạn. Thương Kích Chấn Tường mở đầu và Cơn Thịnh Nộ Của Chúa được max sớm để kết liễu. Nâng: Thương Kích Chấn Tường hai điểm, Lựu Đạn Ban Phước, Bẫy Khóa Chân Cổ Ngữ, thêm một điểm Thương Kích, rồi dồn Cơn Thịnh Nộ Của Chúa tới max, sau đó Lựu Đạn Ban Phước.
@@ -7163,7 +7163,7 @@ Venator đi lễ xong vác nỏ đi săn: farm rừng sớm, chất đạn và t
 | Kháng phép | Counterspell, Spellbreaker, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Dispel Magic, Debuff Reducer, Unstoppable | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Spirit Shielding, Weighted Shots, Ballistic Enchantment, Rapid Recharge, Ricochet, Armor Piercer | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Opening Rounds, Intensifying Magazine, Melee Charge, Spirit Shielding, Weighted Shots, Point Blank, Recharging Rush, Escalating Resilience, Ballistic Enchantment, Rapid Recharge, Ricochet, Spellslinger, Armor Piercer | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lối này đổ gần hết tiền vào súng. Băng đạn dài, bắn nhanh, sát thương to, rồi dùng Cơn Thịnh Nộ Của Chúa để dứt điểm. Chiêu cuối được max sớm nhất vì mỗi cấp làm cú nạp cọc mạnh hơn, mũi cuối còn kết liễu kẻ địch ít máu.
@@ -7203,7 +7203,7 @@ Victor càng bị đánh càng nguy hiểm: ăn đòn để sạc pin Điện K�
 | Kháng phép | Spellbreaker, Witchmail, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut, Plated Armor | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Extra Charge, Warp Stone, Spirit Resilience, Boundless Spirit, Ethereal Shift | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Monster Rounds, Opening Rounds, Extra Charge, Fleetfoot, Radiant Regeneration, Warp Stone, Rapid Recharge, Spirit Resilience, Boundless Spirit, Ethereal Shift, Healing Tempo | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lối AP chơi ở tầm gần. Điện Kích Phản Đòn được max trước, vì mọi sát thương Victor chịu đều nạp pin, kể cả tự gây bởi Hào Quang Đau Khổ hay Kích Điện. Đồ thì AP, hút máu phép và giảm hồi chiêu để cái vòng tự hành này quay mãi.
@@ -7238,7 +7238,7 @@ Victor phép đứng giữa đám đông bật Hào Quang Đau Khổ, ăn đòn 
 | Kháng phép | Spellbreaker, Witchmail, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut, Plated Armor | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Torment Pulse, Radiant Regeneration, Rapid Recharge, Spirit Resilience, Frenzy | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Monster Rounds, Opening Rounds, Torment Pulse, Fleetfoot, Radiant Regeneration, Infuser, Rapid Recharge, Warp Stone, Spirit Resilience, Ethereal Shift, Frenzy | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Max Điện Kích Phản Đòn trước, mọi sát thương nhận vào đều sạc pin, kể cả sát thương tự gây. Khác bản thường, lối này nâng Xác Sống Trỗi Dậy sớm và gắn Compress Cooldown vào nó để hồi sinh thường xuyên hơn. Đồ là phép, hút máu và hồi chiêu.
@@ -7275,7 +7275,7 @@ Victor phép kiểu tự hành xác: bật Hào Quang Đau Khổ đốt cả mì
 | Kháng phép | Spellbreaker, Witchmail, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut, Plated Armor | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Golden Goose Egg, Mystic Regeneration, Spirit Resilience, Transcendent Cooldown, Boundless Spirit, Ethereal Shift | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Golden Goose Egg, Monster Rounds, Opening Rounds, Mystic Regeneration, Radiant Regeneration, Warp Stone, Spirit Resilience, Transcendent Cooldown, Boundless Spirit, Ethereal Shift, Healing Tempo | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Max Điện Kích Phản Đòn trước, ăn đòn nào cũng sạc pin, đầy là bắn trả. Hào Quang Đau Khổ là nguồn sát thương lan liên tục, nên đồ xoay quanh sức mạnh phép, hút máu phép và hồi chiêu. Victor không né đòn, Victor sống bằng hút máu.
@@ -7313,7 +7313,7 @@ Victor cứ lao vào giữa đám đông, tự đau để địch đau hơn, ch�
 | Kháng phép | Spellbreaker, Witchmail, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut, Plated Armor | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Rapid Recharge, Spirit Resilience, Boundless Spirit, Ethereal Shift | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Extra Regen, Monster Rounds, Opening Rounds, Fleetfoot, Radiant Regeneration, Rapid Recharge, Spirit Resilience, Boundless Spirit, Ethereal Shift, Healing Tempo | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Victor sống bằng việc ăn đòn. Điện Kích Phản Đòn lấy điểm đầu vì chịu đòn là sạc pin, Xác Sống Trỗi Dậy được dồn điểm sớm để chết đi sống lại khoẻ hơn. Hào Quang Đau Khổ là nguồn sát thương liên tục quanh người, Kích Điện để tự cường hoá. Đồ dồn vào phép, hút máu phép và tầm chiêu.
@@ -7354,7 +7354,7 @@ Vindicta phù thủy cầm súng: bay lên bằng Cất Cánh, xả đạn từ 
 | Kháng phép | Spirit Resilience, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Dispel Magic, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Fortitude, Armor Piercer | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Opening Rounds, Mystic Burst, Trophy Collector, Fortitude, Fleetfoot, Enchanter's Emblem, Blood Tribute, Boundless Spirit, Vampiric Burst, Mercurial Magnum, Spiritual Overflow, Armor Piercer | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Mở Quạ Tùy Thân và Cất Cánh lấy một điểm, rồi dồn Cọc Trói và Ám Sát lên sớm. Cọc giữ chân, phát Ám Sát kết liễu. Đồ chủ yếu là súng tầm xa, kèm chút phép đầu game để chiêu đủ đau và lượt chiêu nhiều.
@@ -7392,7 +7392,7 @@ Vindicta cất cánh lên trời, đứng tít xa mà xả đạn như mưa, đ�
 | Kháng phép | Counterspell, Spirit Resilience, Indomitable | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Dispel Magic, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Mystic Burst, Bullet Resist Shredder, Blood Tribute, Spiritual Overflow, Lucky Shot | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Mystic Burst, Trophy Collector, Bullet Resist Shredder, Fleetfoot, Fortitude, Enchanter's Emblem, Blood Tribute, Boundless Spirit, Glass Cannon, Spiritual Overflow, Lucky Shot, Armor Piercer | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lối này biến Vindicta thành xạ thủ trên không. Đồ dồn vào tốc bắn, băng đạn và sát thương khi đứng xa như Long Range, Sharpshooter. Thứ tự nâng: Quạ Tùy Thân hai điểm đầu để cấu máu, mở Cọc Trói và Cất Cánh, rồi Ám Sát lên ba cấp, sau đó dồn Cọc Trói và Cất Cánh tới max.
@@ -7428,7 +7428,7 @@ Vindicta bay lượn trên đầu team địch, nã súng từ xa không ngừng
 | Kháng phép | Spirit Resilience, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Battle Vest, Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Dispel Magic, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Swift Striker, Spirit Shielding, Mercurial Magnum, Spiritual Overflow, Ricochet, Armor Piercer | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Opening Rounds, Swift Striker, Fortitude, Enchanter's Emblem, Spirit Shielding, Titanic Magazine, Mercurial Magnum, Glass Cannon, Spiritual Overflow, Ricochet, Armor Piercer | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Đây là Vindicta xạ thủ đúng nghĩa. Phần lớn sát thương đến từ súng nhờ Long Range, Sharpshooter, Burst Fire, còn Ám Sát được nâng sớm để có đòn kết liễu từ xa. Quạ Tùy Thân lấy điểm đầu để cấu và trừ kháng đạn, Cọc Trói giữ chân mục tiêu.
@@ -7465,7 +7465,7 @@ Vindicta carry súng bay trên đầu địch, trừ kháng đạn bằng quạ 
 | Kháng phép | Spirit Resilience, Indomitable, Spellbreaker | Khi địch nhiều tướng phép, bạn hay chết vì chiêu. |
 | Kháng đạn | Juggernaut | Khi địch nhiều tướng súng, bạn hay chết vì đạn. |
 | Giải khống chế | Reactive Barrier, Dispel Magic, Debuff Reducer | Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính. |
-| Tuỳ chọn của tác giả | Improved Spirit, Enchanter's Emblem, Toxic Bullets, Leech, Silencer | Món tác giả để sẵn, đổi theo trận. |
+| Tuỳ chọn | Opening Rounds, Mystic Burst, Trophy Collector, Improved Spirit, Enchanter's Emblem, Fortitude, Titanic Magazine, Toxic Bullets, Boundless Spirit, Vampiric Burst, Mercurial Magnum, Glass Cannon, Leech, Spiritual Overflow, Silencer | Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận. |
 
 ```
 Ý đồ: Lối này nuôi Vindicta thành carry súng cuối trận. Trừ kháng đạn bằng Quạ Tùy Thân và Bullet Resist Shredder, sau đó Spellslinger và Armor Piercer làm phần còn lại. Nâng: Quạ Tùy Thân hai điểm, Cọc Trói, Cất Cánh, thêm Quạ, rồi Ám Sát ba cấp, Cọc Trói, dồn Cất Cánh tới max, cuối cùng Ám Sát, Quạ, Cọc Trói.
