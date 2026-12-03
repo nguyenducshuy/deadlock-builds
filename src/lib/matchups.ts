@@ -38,7 +38,7 @@ const byWin = (a: MatchupRow, b: MatchupRow) => b.win - a.win;
 const bySouls = (a: MatchupRow, b: MatchupRow) => (b.souls ?? 0) - (a.souls ?? 0);
 
 /**
- * Số liệu counter / duo của một tướng từ deadlock-api (30 ngày gần nhất, mọi rank).
+ * Số liệu counter / duo của một tướng từ deadlock-api (từ bản lớn gần nhất, tối đa 30 ngày; mọi rank).
  * Trong Deadlock mỗi đường có 2 người mỗi bên, nên số liệu đi đường là của cả cặp.
  */
 export async function getMatchups(heroId: number): Promise<Matchups | null> {

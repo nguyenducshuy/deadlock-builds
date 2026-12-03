@@ -265,10 +265,46 @@ function buildShopItems(raw: unknown): Item[] {
 // ---------- Thống kê mua trang bị (deadlock-api analytics) ----------
 
 const ANALYTICS = "https://api.deadlock-api.com/v1/analytics";
+const DAY = 86400;
+/** Ghi chú cập nhật dài cỡ này trở lên = bản lớn (đổi cân bằng hàng loạt); bản sửa nhỏ không đặt lại mốc */
+const BIG_PATCH_CHARS = 15000;
+
+/** Thời điểm ra bản cập nhật lớn gần nhất (giây), theo ghi chú trên Steam qua deadlock-api */
+export const getLatestBigPatch = cache(async (): Promise<number | null> => {
+  try {
+    // /v1/patches đã ngừng cập nhật, /v2 mới có các bản gần đây
+    const res = await fetch("https://api.deadlock-api.com/v2/patches", { next: { revalidate: 6 * 3600 } });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const list = (await res.json()) as unknown;
+    if (!Array.isArray(list)) return null;
+    const times = list
+      .map((p) => obj(p))
+      .filter((p) => str(p.content).length >= BIG_PATCH_CHARS)
+      .map((p) => Date.parse(str(p.pub_date)) / 1000)
+      .filter((t) => Number.isFinite(t));
+    return times.length ? Math.max(...times) : null;
+  } catch (err) {
+    console.error("[deadlock-api] patches lỗi:", err);
+    return null;
+  }
+});
+
+/**
+ * Mốc bắt đầu tính số liệu trận: từ bản lớn gần nhất, nhưng không quá 30 ngày.
+ * Làm tròn xuống đầu ngày để URL (khoá cache) chỉ đổi mỗi ngày một lần.
+ */
+export const getStatsSince = cache(async (): Promise<number> => {
+  const now = Math.floor(Date.now() / 1000);
+  const days30 = Math.floor((now - 30 * DAY) / DAY) * DAY;
+  const patch = await getLatestBigPatch();
+  return patch && patch > days30 ? Math.floor(patch) : days30;
+});
 
 export async function getAnalytics(path: string): Promise<unknown> {
   try {
-    const res = await fetch(`${ANALYTICS}${path}`, { next: { revalidate: 6 * 3600 } });
+    const since = await getStatsSince();
+    const url = `${ANALYTICS}${path}${path.includes("?") ? "&" : "?"}min_unix_timestamp=${since}`;
+    const res = await fetch(url, { next: { revalidate: 6 * 3600 } });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     return await res.json();
   } catch (err) {

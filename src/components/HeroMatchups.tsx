@@ -188,7 +188,7 @@ export function HeroMatchups({
         </div>
       )}
       <p className="mt-3 text-xs text-text/45">
-        Số liệu deadlock-api, 30 ngày gần nhất, mọi rank, chỉ tính cặp có từ 500 trận. Bấm vào tướng để xem tướng đó.
+        Số liệu deadlock-api tính từ bản cập nhật lớn gần nhất (tối đa 30 ngày), mọi rank, chỉ tính cặp có từ 500 trận. Bấm vào tướng để xem tướng đó.
       </p>
     </div>
   );

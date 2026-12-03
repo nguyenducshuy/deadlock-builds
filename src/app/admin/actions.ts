@@ -111,6 +111,9 @@ export async function saveBuild(input: BuildInput): Promise<Result> {
   return { ok: true, id: data.id };
 }
 
+/** Dòng số liệu do bộ sinh build thêm vào ghi chú (bản cũ: "Số liệu 30 ngày", từ 12/2026: "Số liệu từ bản 26/11") */
+const SUGGESTED_STATS = /Số liệu (30 ngày|từ bản)/;
+
 /** Tên lối build đề xuất (Build Gun · …, Gun-AP · …, AP Burst · …) */
 const SUGGESTED_TITLE = new RegExp("^(Build (Gun|AP|Tank|Melee) · |Gun-AP · |Lối |(Gun|AP|Gun/AP|Melee|Tank|Hỗ trợ|Kích hoạt)( Burst| Trâu)? · )");
 
@@ -135,7 +138,7 @@ export async function importSuggestedBuilds(): Promise<
   const { data: existing, error: readErr } = await supabase.from("builds").select("id, hero_id, title, notes, is_published, created_at, updated_at");
   // Build đề xuất: tên theo mẫu cũ, hoặc ghi chú có dòng số liệu do bộ sinh build thêm
   const isSuggested = (r: { title?: unknown; notes?: unknown }) =>
-    SUGGESTED_TITLE.test(String(r.title)) || String(r.notes ?? "").includes("Số liệu 30 ngày");
+    SUGGESTED_TITLE.test(String(r.title)) || SUGGESTED_STATS.test(String(r.notes ?? ""));
   if (readErr) return { ok: false, error: readErr.message };
   // Bản nháp đề xuất chưa sửa (updated_at gần như bằng created_at) → thay được
   const stale = (existing ?? []).filter(
@@ -217,7 +220,7 @@ export async function syncSuggestedBuilds(
 
   const baseTitle = (t: unknown) => String(t).replace(/^★\s*/, "").split(" · ")[0].trim().toLowerCase();
   const isSuggested = (r: { title?: unknown; notes?: unknown }) =>
-    SUGGESTED_TITLE.test(String(r.title)) || String(r.notes ?? "").includes("Số liệu 30 ngày");
+    SUGGESTED_TITLE.test(String(r.title)) || SUGGESTED_STATS.test(String(r.notes ?? ""));
 
   const updated: string[] = [];
   const heroIds = new Set<number>();
@@ -256,7 +259,7 @@ export async function publishSuggestedDrafts(): Promise<{ ok: true; published: n
     .from("builds")
     .update({ is_published: true })
     .eq("is_published", false)
-    .ilike("notes", "%Số liệu 30 ngày%")
+    .or("notes.ilike.%Số liệu 30 ngày%,notes.ilike.%Số liệu từ bản%")
     .select("id");
   if (error) return { ok: false, error: error.message };
   revalidatePath("/");
