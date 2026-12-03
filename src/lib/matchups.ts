@@ -22,8 +22,8 @@ export type Matchups = {
   laneCounters: MatchupRow[];
   /** Đồng đội cùng đường thắng nhiều nhất */
   bestDuos: MatchupRow[];
-  /** Đồng đội cùng đường thắng ít nhất */
-  worstDuos: MatchupRow[];
+  /** Đồng đội cùng đường thắng đường nhiều nhất (phút 15) */
+  laneWinDuos: MatchupRow[];
   /** Đồng đội cùng đường dẫn souls nhiều nhất ở phút 15 */
   laneDuos: MatchupRow[];
   /** Các cặp đi đường có tướng này (biểu đồ đường so với cả trận) */
@@ -37,7 +37,6 @@ const rows = (v: unknown) => (Array.isArray(v) ? (v as Num[]) : []);
 
 /** Bỏ cặp ít trận (tỉ lệ dễ lệch) */
 const MIN_GAMES = 500;
-const TOP = 10;
 
 const byWin = (a: MatchupRow, b: MatchupRow) => b.win - a.win;
 const bySouls = (a: MatchupRow, b: MatchupRow) => (b.souls ?? 0) - (a.souls ?? 0);
@@ -56,7 +55,7 @@ export async function getMatchups(heroId: number): Promise<Matchups | null> {
     // Cặp có tướng này đấu từng cặp địch, chênh souls phút 15 theo phía cặp có tướng này
     getAnalytics(`/lane-matchup-stats?hero_ids=${heroId}&group_by=enemy_hero_ids&stats=net_worth`),
     // Từng cặp có tướng này, gộp mọi đối thủ
-    getAnalytics(`/lane-matchup-stats?hero_ids=${heroId}&group_by=hero_ids`),
+    getAnalytics(`/lane-matchup-stats?hero_ids=${heroId}&group_by=hero_ids&stats=net_worth`),
   ]);
   if (!Array.isArray(counter) && !Array.isArray(synergy)) return null;
   const active = new Set(heroes.map((h) => h.id));
@@ -113,20 +112,28 @@ export async function getMatchups(heroId: number): Promise<Matchups | null> {
       win: n(r.wins) / Math.max(1, n(r.matches_played)),
     }))
     .filter(ok);
-  const bestDuos = [...duo].sort(byWin).slice(0, TOP);
-  const worstDuos = [...duo].sort((a, b) => a.win - b.win).slice(0, TOP);
+  const bestDuos = [...duo].sort(byWin);
 
-  const laneDuos = rows(laneDuo)
-    .map((r) => ({
-      id: ids(r.hero_ids).find((h) => h !== heroId) ?? 0,
-      games: n(r.matches_played),
-      win: n(r.wins) / Math.max(1, n(r.matches_played)),
-      souls: n(r.net_worth_diff),
-    }))
-    .filter(ok)
-    .sort(bySouls)
-    .slice(0, TOP);
+  const laneDuoAll = rows(laneDuo)
+    .map((r) => {
+      // Thắng đường của cặp: chênh souls ~ phân phối chuẩn, bỏ hoà (giống bảng Counter)
+      const nw = (r.stats as Num | undefined)?.net_worth as Num | undefined;
+      const diff = nw ? n(nw.diff) : n(r.net_worth_diff);
+      const sd = Math.max(1, nw ? n(nw.diff_std) : 0);
+      const w = nw ? 1 - normCdf((LANE_DRAW_SOULS - diff) / sd) : 0;
+      const l = nw ? normCdf((-LANE_DRAW_SOULS - diff) / sd) : 0;
+      return {
+        id: ids(r.hero_ids).find((h) => h !== heroId) ?? 0,
+        games: n(r.matches_played),
+        win: n(r.wins) / Math.max(1, n(r.matches_played)),
+        souls: n(r.net_worth_diff),
+        lane: w + l > 0 ? w / (w + l) : undefined,
+      };
+    })
+    .filter(ok);
+  const laneDuos = [...laneDuoAll].sort(bySouls);
+  const laneWinDuos = laneDuoAll.filter((r) => r.lane != null).sort((a, b) => (b.lane ?? 0) - (a.lane ?? 0));
 
   const chart = (await getDuos().catch((): Duo[] => [])).filter((d) => d.a === heroId || d.b === heroId);
-  return { counters, laneWins, laneCounters, bestDuos, worstDuos, laneDuos, chart };
+  return { counters, laneWins, laneCounters, bestDuos, laneWinDuos, laneDuos, chart };
 }
