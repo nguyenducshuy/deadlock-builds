@@ -33,12 +33,31 @@ function Delta({ c, color }: { c: Change; color: string }) {
 function Row({ c, en, neutral = false }: { c: Change; en: boolean; neutral?: boolean }) {
   const k = KIND[c.kind];
   const color = neutral && c.kind !== "fix" ? "#e9e4d8" : k.color;
+  const plain = neutral && c.kind !== "fix";
+  const tone = plain ? "#8e9993" : k.color;
   return (
-    <li className="flex gap-2 py-1.5 text-[13px] leading-snug text-text/85">
-      <span className="mt-px w-3 shrink-0 text-center text-[10px]" style={{ color: neutral && c.kind !== "fix" ? "#8e9993" : k.color }} title={k.label} aria-label={k.label}>
-        {neutral && c.kind !== "fix" ? "•" : k.sym}
+    <li className="flex items-start gap-2.5 rounded-lg bg-white/[0.025] px-2 py-2 text-[13px] leading-snug text-text/85 ring-1 ring-white/[0.04]">
+      {/* Icon chỉ số + dấu tăng / giảm ở góc */}
+      <span
+        className="relative mt-px grid h-8 w-8 shrink-0 place-items-center rounded-md ring-1"
+        style={{ background: `color-mix(in oklab, ${tone} 16%, transparent)`, ["--tw-ring-color" as string]: `color-mix(in oklab, ${tone} 35%, transparent)` }}
+        title={k.label}
+        aria-label={k.label}
+      >
+        {c.icon ? (
+          <img src={c.icon} alt="" className="h-5 w-5 object-contain" loading="lazy" />
+        ) : (
+          <span className="text-sm font-bold" style={{ color: tone }}>
+            {plain ? "•" : k.sym}
+          </span>
+        )}
+        {c.icon && !plain && (
+          <span className="absolute -bottom-1 -right-1 grid h-3.5 w-3.5 place-items-center rounded-full bg-[#151817] text-[8px] leading-none" style={{ color: tone }}>
+            {k.sym}
+          </span>
+        )}
       </span>
-      <div className="min-w-0 flex-1">
+      <div className="min-w-0 flex-1 self-center">
         <div className="flex flex-wrap items-start justify-between gap-x-2 gap-y-1">
           <span className="min-w-0 flex-1 basis-56">
             {c.tier && <span className="mr-1.5 rounded bg-white/10 px-1 py-px text-[10px] font-bold text-text/80">{c.tier}</span>}
@@ -80,16 +99,25 @@ function EntityCard({ e, en }: { e: Entity; en: boolean }) {
           </Link>
         )}
       </header>
-      <div className="mt-2 space-y-1">
+      <div className="mt-3 space-y-3">
         {e.groups.map((g, i) => (
           <div key={i}>
-            {g.label && (
-              <div className="mt-1.5 flex items-center gap-1.5 text-xs font-bold text-text/70">
-                {g.icon && <img src={img(g.icon, 64)} alt="" className="h-4 w-4 object-contain" loading="lazy" />}
-                {g.label}
+            {g.label ? (
+              <div className="mb-1.5 flex items-center gap-2">
+                {g.icon && (
+                  <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-gradient-to-b from-[#2b4a40] to-[#13221d] ring-1 ring-white/15">
+                    <img src={img(g.icon, 64)} alt="" className="h-6 w-6 object-contain" loading="lazy" />
+                  </span>
+                )}
+                <div className="min-w-0">
+                  {g.slot && <div className="text-[10px] font-bold uppercase tracking-wider text-gold/80">{g.slot === 4 ? "Kỹ năng 4 · Tối thượng" : `Kỹ năng ${g.slot}`}</div>}
+                  <div className="truncate text-sm font-bold leading-tight text-white/90">{g.label}</div>
+                </div>
               </div>
+            ) : (
+              e.type === "hero" && e.groups.length > 1 && <div className="mb-1.5 text-[10px] font-bold uppercase tracking-wider text-text/50">Chỉ số tướng</div>
             )}
-            <ul className="divide-y divide-white/[0.04]">
+            <ul className="space-y-1">
               {g.changes.map((c, j) => (
                 <Row key={j} c={c} en={en} />
               ))}
@@ -158,18 +186,18 @@ function Section({ id, title, list, en }: { id: ChangeKind; title: string; list:
   return (
     <section id={`muc-${id}`} className="scroll-mt-32 overflow-hidden rounded-2xl border border-white/[0.08] bg-panel/70">
       <h2
-        className="flex items-center gap-2 border-b px-4 py-2.5 font-display text-lg uppercase tracking-wide"
+        className="flex items-center gap-2 border-b px-3 py-2.5 font-display text-base uppercase tracking-wide sm:px-4 sm:text-lg"
         style={{ color: k.color, borderColor: `${k.color}33`, background: `linear-gradient(90deg, ${k.color}26, transparent 70%)` }}
       >
         <span className="text-sm">{k.sym}</span>
-        {title}
-        <span className="ml-auto font-sans text-xs font-semibold normal-case tracking-normal text-text/50">
+        <span className="truncate">{title}</span>
+        <span className="ml-auto hidden font-sans text-xs font-semibold normal-case tracking-normal text-text/50 sm:inline">
           {[heroes && `${heroes} tướng`, items && `${items} trang bị`].filter(Boolean).join(" · ")}
         </span>
         <button
           type="button"
           onClick={() => setAll((v) => !v)}
-          className="h-7 rounded-md px-2 font-sans text-xs font-semibold normal-case tracking-normal text-text/60 ring-1 ring-inset ring-white/10 hover:text-white"
+          className="ml-auto h-7 shrink-0 whitespace-nowrap rounded-md px-2 sm:ml-0 font-sans text-xs font-semibold normal-case tracking-normal text-text/60 ring-1 ring-inset ring-white/10 hover:text-white"
         >
           {all ? "Thu gọn" : "Xem hết"}
         </button>

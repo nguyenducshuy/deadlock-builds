@@ -13,7 +13,7 @@ import { HeroMatchups } from "./HeroMatchups";
 import { StatPanel, type PanelId } from "./HeroStatPanels";
 import { Hover } from "./Hover";
 import { TierBadge } from "./TierBadge";
-import type { Tier } from "@/lib/meta";
+import type { HeroRates, Tier } from "@/lib/meta";
 import { AbilityTooltipCard } from "./tooltips";
 
 export type HeroTile = {
@@ -25,7 +25,63 @@ export type HeroTile = {
   complexity: number | null;
   /** Tier theo tỉ lệ thắng (trang Meta) */
   tier: Tier | null;
+  /** Tỉ lệ thắng / chọn / cấm */
+  rates: HeroRates | null;
 };
+
+const pct = (v: number) => `${(v * 100).toFixed(1)}%`;
+
+/** Một dòng chỉ số lớn: nhãn, số to, thanh đo */
+function RateRow({ label, short, value, fill, color, extra }: { label: string; short: string; value: string; fill: number; color: string; extra?: React.ReactNode }) {
+  return (
+    <div className="min-w-0">
+      <div className="flex items-center justify-between gap-2">
+        <span className="truncate text-[10px] font-bold uppercase tracking-[0.14em] text-white/55 sm:text-[11px]">
+          <span className="sm:hidden">{short}</span>
+          <span className="hidden sm:inline">{label}</span>
+        </span>
+        {extra}
+      </div>
+      <div className="font-display text-2xl leading-tight tabular-nums sm:text-[34px]" style={{ color }}>
+        {value}
+      </div>
+      <div className="mt-1 h-1.5 overflow-hidden rounded-full bg-white/10">
+        <div className="h-full rounded-full transition-[width] duration-500" style={{ width: `${Math.max(3, Math.min(100, fill * 100))}%`, background: color }} />
+      </div>
+    </div>
+  );
+}
+
+/** Bảng tỉ lệ thắng / chọn / cấm cạnh tên tướng */
+function RateBoard({ r }: { r: HeroRates }) {
+  const winColor = r.win >= 0.5 ? "#5fd07a" : "#ef5a4c";
+  return (
+    <a
+      href="/meta"
+      title="Số liệu từ bản cập nhật lớn gần nhất · xem bảng Meta"
+      className="grid w-full grid-cols-3 gap-3 rounded-2xl bg-black/55 p-3 ring-1 ring-white/10 backdrop-blur-md transition hover:bg-black/70 hover:ring-white/25 sm:w-[210px] sm:grid-cols-1 sm:gap-4 sm:p-4 lg:w-[230px]"
+    >
+      <RateRow
+        label="Tỉ lệ thắng"
+        short="Thắng"
+        value={pct(r.win)}
+        // 40% → 60% phủ hết thanh
+        fill={(r.win - 0.4) / 0.2}
+        color={winColor}
+        extra={
+          <span className="flex items-center gap-1 text-[10px] font-semibold text-white/60 sm:text-[11px]">
+            <span className="hidden sm:inline">
+              #{r.rank}/{r.total}
+            </span>
+            <TierBadge tier={r.tier} className="h-4 w-4 text-[10px] sm:h-5 sm:w-5 sm:text-[11px]" />
+          </span>
+        }
+      />
+      <RateRow label="Tỉ lệ chọn" short="Chọn" value={pct(r.pick)} fill={r.pick / 0.6} color="#6ea0ff" />
+      <RateRow label="Tỉ lệ cấm" short="Cấm" value={r.ban == null ? "—" : pct(r.ban)} fill={(r.ban ?? 0) / 0.25} color="#f0b232" />
+    </a>
+  );
+}
 
 const fold = (s: string) =>
   s
@@ -106,6 +162,7 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
   const cacheRef = useRef(new Map<number, Promise<HeroPayload>>([[initial.detail.hero.id, Promise.resolve(initial)]]));
   const d = payload.detail;
   const hero = d.hero;
+  const rates = heroes.find((h) => h.id === hero.id)?.rates ?? null;
 
   /** Tải dữ liệu tướng + tải trước ảnh nền và ảnh lớn (gọi khi rê chuột để bấm là hiện ngay) */
   const load = useCallback((id: number) => {
@@ -304,7 +361,9 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
             )}
 
             {/* Tên + thẻ + kỹ năng (góc phải dưới như game) */}
-            <div className="absolute inset-x-0 bottom-0 flex flex-col items-end gap-3 pb-2 pr-12 sm:pr-16 lg:pb-6">
+            <div className="absolute inset-x-0 bottom-0 flex flex-col items-end gap-3 pb-2 pl-3 pr-12 sm:flex-row sm:justify-end sm:gap-6 sm:pr-16 lg:pb-6">
+              {rates && <RateBoard r={rates} />}
+              <div className="flex min-w-0 flex-col items-end gap-3">
               {hero.nameImage ? (
                 <img src={hero.nameImage} alt={hero.name} className="h-16 w-auto max-w-[70%] object-contain drop-shadow-[0_6px_16px_rgba(0,0,0,0.7)] sm:h-24 lg:h-28" />
               ) : (
@@ -362,6 +421,7 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
               >
                 Xem build & thông tin <span aria-hidden>↓</span>
               </a>
+              </div>
             </div>
 
             {/* Thanh nút bảng chỉ số (cạnh phải như game) */}

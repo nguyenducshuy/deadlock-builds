@@ -73,6 +73,40 @@ export const getHeroTiers = cache(async (): Promise<Map<number, Tier>> => {
   return out;
 });
 
+export type HeroRates = {
+  tier: Tier;
+  /** Tỉ lệ thắng / được chọn / bị cấm (0-1) */
+  win: number;
+  pick: number;
+  ban: number | null;
+  /** Hạng theo tỉ lệ thắng (1 = cao nhất) trên tổng số tướng */
+  rank: number;
+  total: number;
+};
+
+/** Tỉ lệ thắng / chọn / cấm từng tướng (màn chọn tướng) */
+export const getHeroRates = cache(async (): Promise<Map<number, HeroRates>> => {
+  const [heroes, stats, bans, tiers] = await Promise.all([getHeroes(), getAnalytics("/hero-stats"), getAnalytics("/hero-ban-stats"), getHeroTiers()]);
+  const active = new Set(heroes.map((h) => h.id));
+  const list = rows(stats).filter((r) => active.has(n(r.hero_id)) && n(r.matches) > 0);
+  const banBy = new Map(rows(bans).filter((r) => n(r.matches) > 0).map((r) => [n(r.hero_id), n(r.bans) / n(r.matches)]));
+  // Mỗi trận 12 người → tổng lượt chọn / 12 = số trận
+  const totalMatches = list.reduce((s, r) => s + n(r.matches), 0) / 12;
+  const sorted = list.map((r) => ({ id: n(r.hero_id), m: n(r.matches), win: n(r.wins) / n(r.matches) })).sort((a, b) => b.win - a.win);
+  const out = new Map<number, HeroRates>();
+  sorted.forEach((h, i) =>
+    out.set(h.id, {
+      tier: tiers.get(h.id) ?? "B",
+      win: h.win,
+      pick: totalMatches ? h.m / totalMatches : 0,
+      ban: banBy.get(h.id) ?? null,
+      rank: i + 1,
+      total: sorted.length,
+    }),
+  );
+  return out;
+});
+
 /** Hàm phân phối chuẩn (xấp xỉ erf của Abramowitz–Stegun) */
 function normCdf(x: number) {
   const t = 1 / (1 + 0.3275911 * (Math.abs(x) / Math.SQRT2));

@@ -26,6 +26,8 @@ export type Change = {
   to?: string;
   /** Mức tăng giảm (%) của số liệu */
   pct?: number;
+  /** Icon chỉ số (đạn, thể lực, hồi chiêu…) */
+  icon?: string;
   /** Nâng cấp kỹ năng T1/T2/T3 */
   tier?: string;
   /** Dòng ghi chú "-- Note" đi kèm */
@@ -34,7 +36,8 @@ export type Change = {
   notesEn: string[];
 };
 
-export type ChangeGroup = { label: string | null; icon: string | null; changes: Change[] };
+/** Nhóm thay đổi của tướng theo kỹ năng; slot = kỹ năng thứ mấy (1-4) */
+export type ChangeGroup = { label: string | null; icon: string | null; slot?: number; changes: Change[] };
 
 export type Entity = {
   type: "hero" | "item";
@@ -140,6 +143,43 @@ function toBlocks(html: string): Block[] {
   return out;
 }
 
+// ---------------- Icon chỉ số (bộ icon thuộc tính của game) ----------------
+
+const PROP_ICON = "https://assets-bucket.deadlock-api.com/assets-api-res/icons/icons/properties/";
+/** Từ khoá trong câu gốc → icon; cụ thể trước, chung chung sau */
+const STAT_ICONS: [RegExp, string][] = [
+  [/stamina/i, "move_stamina_recharge.svg"],
+  [/reload/i, "ammo_reload.svg"],
+  [/\b(ammo|magazine|clip size|bullets per (clip|mag))\b/i, "ammo_clip_size.svg"],
+  [/fire rate|attack speed|multishot|rate of fire/i, "fire_rate.svg"],
+  [/lifesteal|\bheal|regen|healing/i, "heal.svg"],
+  [/bullet resist|bullet armor/i, "armor_bullet_color.svg"],
+  [/spirit resist|spirit armor/i, "armor_spirit_color.svg"],
+  [/melee resist/i, "armor_melee_color.svg"],
+  [/barrier|\bshield/i, "armor_alt.svg"],
+  [/spirit (power|scaling|amp)|\bspirit\b.*\bscaling\b/i, "icon_spirit.svg"],
+  [/melee|uppercut|parry/i, "melee.svg"],
+  [/(bullet|weapon|headshot|head shot|gun) damage|bullet (velocity|speed)|falloff|\bspread\b|\bbullets?\b/i, "damage_bullet_color.svg"],
+  [/\bsouls?\b|bounty|net worth/i, "icon_soul.svg"],
+  [/health|\bhp\b/i, "health.svg"],
+  [/cooldown|charge delay|recast|time between/i, "cooldown.svg"],
+  [/\bslow/i, "condition_slow.svg"],
+  [/move ?speed|sprint|dash|jump|movement/i, "move_speed.svg"],
+  [/radius|range|distance|width|length|angle|\barea\b/i, "range.svg"],
+  [/charges?\b|stacks?\b|cast (time|delay)|channel/i, "property_cast.png"],
+  [/damage|\bdps\b/i, "damage_magic_color.svg"],
+  [/duration|lasts|\btime\b/i, "duration.svg"],
+];
+
+/** Icon cho một dòng thay đổi: chỉ xét chủ ngữ (trước "increased / reduced…") để câu mô tả dài không bị gán icon sai */
+function statIcon(text: string): string | undefined {
+  const subject = text.split(
+    /\b(increased|reduced|decreased|lowered|raised|changed|now|no longer|from|is|are|added|removed|can|will|has|have|when|while|instead|that|which|for|to|on|in|of)\b/i,
+  )[0];
+  const hit = STAT_ICONS.find(([re]) => re.test(subject));
+  return hit ? PROP_ICON + hit[1] : undefined;
+}
+
 // ---------------- Phân loại một dòng thay đổi ----------------
 
 /** Số liệu càng thấp càng có lợi */
@@ -240,7 +280,8 @@ function makeChange(text: string): Change {
     if (inner && /^(\w+\s+){0,2}T[123]\b/.test(t)) tier = inner[1];
   }
   t = t.charAt(0).toUpperCase() + t.slice(1);
-  return { en: t, vi: tr(toVi(t)), notes: [], notesEn: [], tier, ...classify(t) };
+  const c = classify(t);
+  return { en: t, vi: tr(toVi(t)), notes: [], notesEn: [], tier, icon: c.kind === "fix" ? undefined : statIcon(t), ...c };
 }
 
 // ---------------- Thay đổi chung: chia chủ đề ----------------
@@ -572,7 +613,7 @@ export async function getPatch(slug: string): Promise<{ patch: Patch; newer: Pat
       .map(async (e) => {
         const hero = heroes.find((h) => `h${h.id}` === e.key);
         if (!hero) return;
-        const abilities = await getHeroAbilities(hero).catch(() => []);
+        const abilities = await getHeroAbilities(hero).catch((): Awaited<ReturnType<typeof getHeroAbilities>> => []);
         for (const a of abilities) if (a.nameAlt && a.nameAlt !== a.name) abilityVi.set(a.nameAlt, a.name);
         for (const g of e.groups) {
           if (!g.label) continue;
@@ -580,6 +621,7 @@ export async function getPatch(slug: string): Promise<{ patch: Patch; newer: Pat
           if (a) {
             g.label = a.name;
             g.icon = a.image;
+            g.slot = abilities.indexOf(a) + 1;
           }
         }
       }),
