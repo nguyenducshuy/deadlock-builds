@@ -149,7 +149,7 @@ const hashOf = (v: unknown) =>
  * Mỗi phần (CHUNK dòng) lưu cache riêng: phần nào xong là giữ luôn, lần sau chỉ dịch tiếp phần còn thiếu
  * → bản lớn dịch dần qua vài lần làm mới thay vì mất trắng khi một lần bị ngắt giữa chừng.
  */
-export async function aiTranslate(slug: string, lines: AiLine[], ctx: AiContext): Promise<Map<string, string> | null> {
+export async function aiTranslate(slug: string, lines: AiLine[], ctx: AiContext, waitMs = WAIT_MS): Promise<Map<string, string> | null> {
   const key = process.env.GEMINI_API_KEY?.trim();
   if (!lines.length || !key) return null;
   const chunks: AiLine[][] = [];
@@ -171,7 +171,7 @@ export async function aiTranslate(slug: string, lines: AiLine[], ctx: AiContext)
     }),
   );
   // Quá WAIT_MS → trả phần đã dịch (còn lại dùng bản từ điển), việc dịch chạy tiếp ở nền và lưu cache cho lần sau
-  const done = await Promise.race([job.then(() => true), sleep(WAIT_MS).then(() => false)]);
+  const done = await Promise.race([job.then(() => true), sleep(waitMs).then(() => false)]);
   // Lúc build (dựng sẵn trang) không chờ dịch nền: after() sẽ giữ trang tới khi xong → quá 60 giây là build hỏng.
   // Phần còn thiếu được dịch ở lần làm mới trang (ISR) hoặc cron keepalive.
   if (!done && process.env.NEXT_PHASE !== "phase-production-build") after(() => job);

@@ -38,10 +38,25 @@ const mix = (a: [number, number, number], b: [number, number, number], t: number
 const soulsColor = (v: number, max: number) =>
   v >= 0 ? mix([170, 230, 185], [28, 178, 76], Math.abs(v) / max) : mix([245, 175, 165], [222, 52, 40], Math.abs(v) / max);
 
-type Column = { title: string; note: string; tone: Tone; rows: MatchupRow[]; metric: "win" | "lane" | "souls" };
+type Column = { title: string; note: string; tone: Tone; rows: MatchupRow[]; metric: "win" | "lane" | "dmg" };
+
+/** Thanh có mốc 0 ở giữa: dương chạy sang phải, âm sang trái */
+function CenterBar({ v, max }: { v: number; max: number }) {
+  const half = Math.max(0.03, Math.abs(v) / max) * 50;
+  return (
+    <span className="relative mt-1.5 block h-1.5 w-full max-w-[140px] rounded-full bg-white/10">
+      <span className="absolute inset-y-[-2px] left-1/2 w-px bg-white/35" aria-hidden />
+      <span
+        className="absolute inset-y-0 rounded-full"
+        style={{ background: soulsColor(v, max), width: `${half}%`, ...(v >= 0 ? { left: "50%" } : { right: "50%" }) }}
+      />
+    </span>
+  );
+}
 
 function MatchupColumn({ col, heroes, onSelect }: { col: Column; heroes: Map<number, HeroTile>; onSelect: (id: number) => void }) {
   const maxSouls = Math.max(1, ...col.rows.map((r) => Math.abs(r.souls ?? 0)));
+  const maxDmg = Math.max(1, ...col.rows.map((r) => Math.abs(r.dmg ?? 0)));
   return (
     <section className="paper flex min-w-0 flex-col overflow-hidden rounded-2xl">
       <div className="px-4 pb-3 pt-4">
@@ -57,13 +72,13 @@ function MatchupColumn({ col, heroes, onSelect }: { col: Column; heroes: Map<num
         <ol className="scroll-thin max-h-[620px] divide-y divide-white/5 overflow-y-auto overscroll-contain border-t border-white/5">
           {col.rows.map((r) => {
             const h = heroes.get(r.id);
-            const v = col.metric === "lane" ? (r.lane ?? 0.5) : r.win;
             const s = r.souls ?? 0;
-            const c = col.metric === "souls" ? { text: soulsColor(s, maxSouls), bar: soulsColor(s, maxSouls) } : winColor(v);
-            // Tỉ lệ: 40–60% trải hết thanh. Souls: mốc 0 ở giữa, thanh chạy sang phải (dương) hoặc trái (âm)
+            const dm = r.dmg ?? 0;
+            const v = col.metric === "lane" ? (r.lane ?? 0.5) : r.win;
+            // Màu chữ: tỉ lệ theo ngưỡng 52% / 48%; sát thương xanh lá / đỏ đậm dần
+            const text = col.metric === "dmg" ? soulsColor(dm, maxDmg) : winColor(v).text;
             const fill = Math.min(1, Math.max(0.04, (v - 0.4) / 0.2));
-            const half = Math.max(0.03, Math.abs(s) / maxSouls) * 50;
-            const strong = col.metric !== "souls" && v >= 0.52;
+            const strong = col.metric !== "dmg" && v >= 0.52;
             return (
               <li key={r.id}>
                 <button
@@ -78,26 +93,29 @@ function MatchupColumn({ col, heroes, onSelect }: { col: Column; heroes: Map<num
                   </span>
                   <span className="min-w-0 flex-1">
                     <span className="block break-words font-bold leading-tight text-white">{h?.name ?? `#${r.id}`}</span>
-                    {col.metric === "souls" ? (
-                      <span className="relative mt-1.5 block h-1.5 w-full max-w-[140px] rounded-full bg-white/10">
-                        <span className="absolute inset-y-[-2px] left-1/2 w-px bg-white/35" aria-hidden />
-                        <span
-                          className="absolute inset-y-0 rounded-full"
-                          style={{ background: c.bar, width: `${half}%`, ...(s >= 0 ? { left: "50%" } : { right: "50%" }) }}
-                        />
+                    {col.metric === "win" ? (
+                      <span className="mt-1.5 block h-1.5 w-full max-w-[140px] overflow-hidden rounded-full bg-white/10">
+                        <span className="block h-full rounded-full" style={{ background: winColor(v).bar, width: `${fill * 100}%` }} />
                       </span>
                     ) : (
-                      <span className="mt-1.5 block h-1.5 w-full max-w-[140px] overflow-hidden rounded-full bg-white/10">
-                        <span className="block h-full rounded-full" style={{ background: c.bar, width: `${fill * 100}%` }} />
-                      </span>
+                      // Đi đường: thanh là chênh souls; sát thương: thanh là chênh sát thương (mốc 0 ở giữa)
+                      <CenterBar v={col.metric === "lane" ? s : dm} max={col.metric === "lane" ? maxSouls : maxDmg} />
                     )}
                   </span>
                   <span className="shrink-0 text-right">
-                    <span className="block text-sm font-bold tabular-nums" style={{ color: c.text }}>
-                      {col.metric === "win" ? `${pct(r.win)} thắng` : col.metric === "lane" ? `${pct(v)} thắng đường` : `${souls(s)} souls`}
+                    <span className="block text-sm font-bold tabular-nums" style={{ color: text }}>
+                      {col.metric === "win" ? `${pct(r.win)} thắng` : col.metric === "lane" ? `${pct(v)} thắng đường` : `${souls(dm)} ST`}
                     </span>
                     <span className="block text-xs tabular-nums text-text/55">
-                      {col.metric === "souls" ? `${pct(r.win)} thắng · ` : col.metric === "lane" ? `${souls(s)} souls · ` : ""}
+                      {col.metric === "lane" ? (
+                        <b className="font-semibold" style={{ color: soulsColor(s, maxSouls) }}>
+                          {souls(s)} souls ·{" "}
+                        </b>
+                      ) : col.metric === "dmg" ? (
+                        `${pct(r.win)} thắng · `
+                      ) : (
+                        ""
+                      )}
                       {games(r.games)}
                     </span>
                   </span>
@@ -155,18 +173,18 @@ export function HeroMatchups({
             metric: "win",
           },
           {
-            title: `Thắng đường ${heroName}`,
-            note: `Tỉ lệ thắng đường của tướng địch khi chung đường với ${heroName} (phút 15, lệch dưới 2.000 souls coi là hoà, không tính hoà). Đường đi theo cặp nên tính cho cả cặp.`,
-            tone: "blue",
+            title: `Đi đường với ${heroName}`,
+            note: `Tỉ lệ thắng đường của tướng địch khi chung đường với ${heroName} (phút 15, lệch dưới 2.000 souls coi là hoà). Thanh và số xanh / đỏ là chênh souls: lệch phải là địch hơn souls. Đường đi theo cặp nên tính cho cả cặp.`,
+            tone: "green",
             rows: d.laneWins ?? [],
             metric: "lane",
           },
           {
-            title: `Đè đường ${heroName}`,
-            note: `Chênh souls của tướng địch ở phút 15 khi chung đường với ${heroName}: lệch phải là hơn, lệch trái là thua. Đường đi theo cặp nên souls tính cho cả cặp.`,
-            tone: "green",
-            rows: d.laneCounters,
-            metric: "souls",
+            title: "Sát thương đi đường",
+            note: `Chênh sát thương lên tướng của tướng địch ở phút 15 khi chung đường với ${heroName}: lệch phải là địch gây nhiều hơn. Cho biết ai ép máu ${heroName} trên đường.`,
+            tone: "red",
+            rows: d.laneDamage ?? [],
+            metric: "dmg",
           },
         ]
       : [
@@ -178,18 +196,18 @@ export function HeroMatchups({
             metric: "win",
           },
           {
-            title: "Cặp thắng đường",
-            note: `Tỉ lệ thắng đường của cặp với ${heroName} (phút 15, lệch dưới 2.000 souls coi là hoà, không tính hoà), gộp mọi đối thủ.`,
-            tone: "blue",
+            title: "Cặp đi đường",
+            note: `Tỉ lệ thắng đường của cặp với ${heroName} (phút 15, lệch dưới 2.000 souls coi là hoà), gộp mọi đối thủ. Thanh và số xanh / đỏ là chênh souls của cặp.`,
+            tone: "green",
             rows: d.laneWinDuos ?? [],
             metric: "lane",
           },
           {
-            title: "Souls cặp đi đường",
-            note: `Chênh souls của cặp với ${heroName} ở phút 15, gộp mọi đối thủ: lệch phải là hơn, lệch trái là thua.`,
-            tone: "green",
-            rows: d.laneDuos,
-            metric: "souls",
+            title: "Sát thương của cặp",
+            note: `Chênh sát thương lên tướng địch của cặp với ${heroName} ở phút 15, gộp mọi đối thủ: lệch phải là cặp gây nhiều hơn.`,
+            tone: "red",
+            rows: d.damageDuos ?? [],
+            metric: "dmg",
           },
         ];
 

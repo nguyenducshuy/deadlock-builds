@@ -354,7 +354,8 @@ export function makeTranslator(labels: Record<string, string>, names: Map<string
     // 2. "X increased/reduced by N" → "X tăng/giảm N" (sau đó X được dịch tiếp ở bước 3)
     s = s.replace(/\b(increased|reduced|decreased|lowered)\s+by\s+/gi, (_, v: string) => (/increased/i.test(v) ? "tăng " : "giảm "));
     // Giữa hai con số: "from 25% to 100%" → "từ 25% đến 100%", "at 2.5s" → "lúc 2.5s"
-    s = s.replace(/(\d[\d.]*\s*(?:%|s|m|x)?)\s+to\s+(?=[+\-−~]?\d)/gi, "$1 đến ");
+    // Cho phép đơn vị chữ sau số: "from +18 DPS to +22"
+    s = s.replace(/(\d[\d.]*\s*(?:%|s|m|x)?(?:\s+(?:DPS|HP|souls?|health|damage|meters?|seconds?|stacks?))?)\s+to\s+(?=[+\-−~]?\d)/gi, "$1 đến ");
     s = s.replace(/\bat\s+(?=[+\-−~]?\d)/gi, "lúc ");
     // 3. Thay cụm từ theo từ điển, cụm dài trước
     s = s.replace(termRe, (m) => dict.get(m.toLowerCase()) ?? m);
