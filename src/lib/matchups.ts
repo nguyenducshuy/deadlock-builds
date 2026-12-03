@@ -1,5 +1,5 @@
 import { getAnalytics, getHeroes } from "./deadlock";
-import { getDuos, type Duo } from "./meta";
+import { getDuos, LANE_DRAW_SOULS, normCdf, type Duo } from "./meta";
 
 /** Một dòng trong bảng counter / duo: tướng kia + tỉ lệ thắng hoặc chênh souls phút 15 */
 export type MatchupRow = {
@@ -8,14 +8,16 @@ export type MatchupRow = {
   win: number;
   /** Chênh souls ở phút 15 (chỉ bảng đi đường) */
   souls?: number;
+  /** Tỉ lệ thắng đường 0-1 của tướng kia (bỏ hoà, theo chênh souls phút 15) */
+  lane?: number;
   games: number;
 };
 
 export type Matchups = {
   /** Tướng địch thắng nhiều nhất khi gặp tướng này (cả trận) */
   counters: MatchupRow[];
-  /** Tướng địch thua nhiều nhất khi gặp tướng này */
-  victims: MatchupRow[];
+  /** Tướng địch thắng đường tướng này nhiều nhất (phút 15) */
+  laneWins: MatchupRow[];
   /** Tướng địch hơn souls nhiều nhất ở phút 15 khi chung đường với tướng này */
   laneCounters: MatchupRow[];
   /** Đồng đội cùng đường thắng nhiều nhất */
@@ -52,7 +54,7 @@ export async function getMatchups(heroId: number): Promise<Matchups | null> {
     // Đồng đội cùng đường (mặc định same_lane_filter=true)
     getAnalytics("/hero-synergy-stats"),
     // Cặp có tướng này đấu từng cặp địch, chênh souls phút 15 theo phía cặp có tướng này
-    getAnalytics(`/lane-matchup-stats?hero_ids=${heroId}&group_by=enemy_hero_ids`),
+    getAnalytics(`/lane-matchup-stats?hero_ids=${heroId}&group_by=enemy_hero_ids&stats=net_worth`),
     // Từng cặp có tướng này, gộp mọi đối thủ
     getAnalytics(`/lane-matchup-stats?hero_ids=${heroId}&group_by=hero_ids`),
   ]);
@@ -65,16 +67,24 @@ export async function getMatchups(heroId: number): Promise<Matchups | null> {
     .filter((r) => n(r.hero_id) === heroId)
     .map((r) => ({ id: n(r.enemy_hero_id), games: n(r.matches_played), win: 1 - n(r.wins) / Math.max(1, n(r.matches_played)) }))
     .filter(ok);
-  const counters = [...vs].sort(byWin).slice(0, TOP);
-  const victims = [...vs].sort((a, b) => a.win - b.win).slice(0, TOP);
+  // Hiện toàn bộ (bảng có thanh cuộn), mạnh nhất trước
+  const counters = [...vs].sort(byWin);
 
   // ----- Khắc chế đi đường: chia mỗi cặp địch cho cả hai tướng, trung bình theo số trận -----
-  const lane = new Map<number, { w: number; souls: number; wins: number; games: number }>();
+  const lane = new Map<number, { w: number; souls: number; wins: number; games: number; lw: number; ll: number }>();
   for (const r of rows(laneVsEnemy)) {
     const sample = n(r.sample_matches);
     const games = n(r.matches_played);
+    // Kết quả đường của phía địch: chênh souls ~ phân phối chuẩn (giống trang Meta), hoà khi lệch dưới LANE_DRAW_SOULS
+    const nw = (r.stats as Num | undefined)?.net_worth as Num | undefined;
+    const diff = nw ? n(nw.diff) : n(r.net_worth_diff);
+    const sd = Math.max(1, nw ? n(nw.diff_std) : 0);
+    const eWin = nw ? normCdf((-LANE_DRAW_SOULS - diff) / sd) : 0;
+    const eLoss = nw ? 1 - normCdf((LANE_DRAW_SOULS - diff) / sd) : 0;
     for (const e of ids(r.enemy_hero_ids)) {
-      const a = lane.get(e) ?? { w: 0, souls: 0, wins: 0, games: 0 };
+      const a = lane.get(e) ?? { w: 0, souls: 0, wins: 0, games: 0, lw: 0, ll: 0 };
+      a.lw += eWin * sample;
+      a.ll += eLoss * sample;
       a.w += sample;
       a.souls += -n(r.net_worth_diff) * sample; // đổi sang phía địch
       a.wins += games - n(r.wins);
@@ -82,11 +92,17 @@ export async function getMatchups(heroId: number): Promise<Matchups | null> {
       lane.set(e, a);
     }
   }
-  const laneCounters = [...lane]
-    .map(([id, a]) => ({ id, games: a.games, win: a.wins / Math.max(1, a.games), souls: a.w ? a.souls / a.w : 0 }))
-    .filter(ok)
-    .sort(bySouls)
-    .slice(0, TOP);
+  const laneAll = [...lane]
+    .map(([id, a]) => ({
+      id,
+      games: a.games,
+      win: a.wins / Math.max(1, a.games),
+      souls: a.w ? a.souls / a.w : 0,
+      lane: a.lw + a.ll > 0 ? a.lw / (a.lw + a.ll) : undefined,
+    }))
+    .filter(ok);
+  const laneCounters = [...laneAll].sort(bySouls);
+  const laneWins = laneAll.filter((r) => r.lane != null).sort((a, b) => (b.lane ?? 0) - (a.lane ?? 0));
 
   // ----- Duo cùng đường -----
   const duo = rows(synergy)
@@ -112,5 +128,5 @@ export async function getMatchups(heroId: number): Promise<Matchups | null> {
     .slice(0, TOP);
 
   const chart = (await getDuos().catch((): Duo[] => [])).filter((d) => d.a === heroId || d.b === heroId);
-  return { counters, victims, laneCounters, bestDuos, worstDuos, laneDuos, chart };
+  return { counters, laneWins, laneCounters, bestDuos, worstDuos, laneDuos, chart };
 }
