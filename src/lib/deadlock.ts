@@ -266,7 +266,7 @@ function buildShopItems(raw: unknown): Item[] {
 
 const ANALYTICS = "https://api.deadlock-api.com/v1/analytics";
 
-async function getAnalytics(path: string): Promise<unknown> {
+export async function getAnalytics(path: string): Promise<unknown> {
   try {
     const res = await fetch(`${ANALYTICS}${path}`, { next: { revalidate: 6 * 3600 } });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);

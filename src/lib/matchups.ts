@@ -1,0 +1,112 @@
+import { getAnalytics, getHeroes } from "./deadlock";
+
+/** Một dòng trong bảng counter / duo: tướng kia + tỉ lệ thắng hoặc chênh souls phút 15 */
+export type MatchupRow = {
+  id: number;
+  /** Tỉ lệ thắng 0-1 (của tướng kia khi gặp, hoặc của cặp khi đi chung) */
+  win: number;
+  /** Chênh souls ở phút 15 (chỉ bảng đi đường) */
+  souls?: number;
+  games: number;
+};
+
+export type Matchups = {
+  /** Tướng địch thắng nhiều nhất khi gặp tướng này (cả trận) */
+  counters: MatchupRow[];
+  /** Tướng địch thua nhiều nhất khi gặp tướng này */
+  victims: MatchupRow[];
+  /** Tướng địch hơn souls nhiều nhất ở phút 15 khi chung đường với tướng này */
+  laneCounters: MatchupRow[];
+  /** Đồng đội cùng đường thắng nhiều nhất */
+  bestDuos: MatchupRow[];
+  /** Đồng đội cùng đường thắng ít nhất */
+  worstDuos: MatchupRow[];
+  /** Đồng đội cùng đường dẫn souls nhiều nhất ở phút 15 */
+  laneDuos: MatchupRow[];
+};
+
+type Num = Record<string, unknown>;
+const n = (v: unknown) => (typeof v === "number" && Number.isFinite(v) ? v : 0);
+const ids = (v: unknown) => (Array.isArray(v) ? v.filter((x): x is number => typeof x === "number") : []);
+const rows = (v: unknown) => (Array.isArray(v) ? (v as Num[]) : []);
+
+/** Bỏ cặp ít trận (tỉ lệ dễ lệch) */
+const MIN_GAMES = 500;
+const TOP = 10;
+
+const byWin = (a: MatchupRow, b: MatchupRow) => b.win - a.win;
+const bySouls = (a: MatchupRow, b: MatchupRow) => (b.souls ?? 0) - (a.souls ?? 0);
+
+/**
+ * Số liệu counter / duo của một tướng từ deadlock-api (30 ngày gần nhất, mọi rank).
+ * Trong Deadlock mỗi đường có 2 người mỗi bên, nên số liệu đi đường là của cả cặp.
+ */
+export async function getMatchups(heroId: number): Promise<Matchups | null> {
+  const [heroes, counter, synergy, laneVsEnemy, laneDuo] = await Promise.all([
+    getHeroes(),
+    // Cả trận, không cần chung đường: giống "Best / Worst Picks" của u.gg
+    getAnalytics("/hero-counter-stats?same_lane_filter=false"),
+    // Đồng đội cùng đường (mặc định same_lane_filter=true)
+    getAnalytics("/hero-synergy-stats"),
+    // Cặp có tướng này đấu từng cặp địch, chênh souls phút 15 theo phía cặp có tướng này
+    getAnalytics(`/lane-matchup-stats?hero_ids=${heroId}&group_by=enemy_hero_ids`),
+    // Từng cặp có tướng này, gộp mọi đối thủ
+    getAnalytics(`/lane-matchup-stats?hero_ids=${heroId}&group_by=hero_ids`),
+  ]);
+  if (!Array.isArray(counter) && !Array.isArray(synergy)) return null;
+  const active = new Set(heroes.map((h) => h.id));
+  const ok = (r: MatchupRow) => active.has(r.id) && r.id !== heroId && r.games >= MIN_GAMES;
+
+  // ----- Counter: tỉ lệ thắng của tướng địch = 1 − tỉ lệ thắng của tướng này -----
+  const vs = rows(counter)
+    .filter((r) => n(r.hero_id) === heroId)
+    .map((r) => ({ id: n(r.enemy_hero_id), games: n(r.matches_played), win: 1 - n(r.wins) / Math.max(1, n(r.matches_played)) }))
+    .filter(ok);
+  const counters = [...vs].sort(byWin).slice(0, TOP);
+  const victims = [...vs].sort((a, b) => a.win - b.win).slice(0, TOP);
+
+  // ----- Khắc chế đi đường: chia mỗi cặp địch cho cả hai tướng, trung bình theo số trận -----
+  const lane = new Map<number, { w: number; souls: number; wins: number; games: number }>();
+  for (const r of rows(laneVsEnemy)) {
+    const sample = n(r.sample_matches);
+    const games = n(r.matches_played);
+    for (const e of ids(r.enemy_hero_ids)) {
+      const a = lane.get(e) ?? { w: 0, souls: 0, wins: 0, games: 0 };
+      a.w += sample;
+      a.souls += -n(r.net_worth_diff) * sample; // đổi sang phía địch
+      a.wins += games - n(r.wins);
+      a.games += games;
+      lane.set(e, a);
+    }
+  }
+  const laneCounters = [...lane]
+    .map(([id, a]) => ({ id, games: a.games, win: a.wins / Math.max(1, a.games), souls: a.w ? a.souls / a.w : 0 }))
+    .filter(ok)
+    .sort(bySouls)
+    .slice(0, TOP);
+
+  // ----- Duo cùng đường -----
+  const duo = rows(synergy)
+    .filter((r) => n(r.hero_id1) === heroId || n(r.hero_id2) === heroId)
+    .map((r) => ({
+      id: n(r.hero_id1) === heroId ? n(r.hero_id2) : n(r.hero_id1),
+      games: n(r.matches_played),
+      win: n(r.wins) / Math.max(1, n(r.matches_played)),
+    }))
+    .filter(ok);
+  const bestDuos = [...duo].sort(byWin).slice(0, TOP);
+  const worstDuos = [...duo].sort((a, b) => a.win - b.win).slice(0, TOP);
+
+  const laneDuos = rows(laneDuo)
+    .map((r) => ({
+      id: ids(r.hero_ids).find((h) => h !== heroId) ?? 0,
+      games: n(r.matches_played),
+      win: n(r.wins) / Math.max(1, n(r.matches_played)),
+      souls: n(r.net_worth_diff),
+    }))
+    .filter(ok)
+    .sort(bySouls)
+    .slice(0, TOP);
+
+  return { counters, victims, laneCounters, bestDuos, worstDuos, laneDuos };
+}
