@@ -19,6 +19,8 @@ const signed = (v: number, unit = "") =>
   `${v > 0 ? "+" : v < 0 ? "−" : ""}${Math.abs(v).toLocaleString("vi-VN", { maximumFractionDigits: unit ? 1 : 0 })}${unit}`;
 const pct = (v: number) => `${(v * 100).toLocaleString("vi-VN", { minimumFractionDigits: 1, maximumFractionDigits: 1 })}%`;
 const key = (d: Duo) => `${d.a}-${d.b}`;
+/** Lọc theo tướng đã chọn: không chọn = tất cả, 1 tướng = cặp có tướng đó, 2 tướng = đúng cặp đó */
+const matchSel = (d: Duo, sel: number[]) => sel.every((id) => d.a === id || d.b === id);
 
 /** Thông tin tướng tối thiểu để vẽ (trang Meta dùng MetaHero, trang tướng dùng ô tướng) */
 export type DuoHero = { name: string; card: string | null; icon?: string | null };
@@ -113,7 +115,7 @@ function niceTicks(max: number) {
 function DuoChart({
   duos,
   by,
-  hero,
+  sel,
   marked,
   focus,
   setFocus,
@@ -123,7 +125,8 @@ function DuoChart({
   by: Map<number, DuoHero>;
   /** Biểu đồ của riêng một tướng: ảnh trên biểu đồ chỉ hiện đồng đội */
   self?: number;
-  hero: number | null;
+  /** Tướng đang lọc (tối đa 2) */
+  sel: number[];
   /** Cặp hiện ảnh tướng thay cho chấm */
   marked: Set<string>;
   focus: Duo | null;
@@ -137,7 +140,7 @@ function DuoChart({
   const size = (m: number) => 5 + Math.sqrt(m / maxM) * 11;
   const xTicks = niceTicks(xm);
   const yTicks = niceTicks(ym);
-  const hit = (d: Duo) => hero == null || d.a === hero || d.b === hero;
+  const hit = (d: Duo) => matchSel(d, sel);
   // Vẽ cặp nổi bật sau cùng để nằm trên
   const list = [...duos].sort((a, b) => Number(hit(a)) - Number(hit(b)) || Number(marked.has(key(a))) - Number(marked.has(key(b))));
 
@@ -261,8 +264,8 @@ const PAGE = 25;
 
 function DuoTable({ duos: all, by, heroes, onPick }: { duos: Duo[]; by: Map<number, MetaHero>; heroes: MetaHero[]; onPick: (d: Duo) => void }) {
   // Bộ lọc tướng riêng của bảng (không dính bộ lọc biểu đồ phía trên)
-  const [hero, setHero] = useState<number | null>(null);
-  const duos = useMemo(() => (hero == null ? all : all.filter((d) => d.a === hero || d.b === hero)), [all, hero]);
+  const [sel, setSel] = useState<number[]>([]);
+  const duos = useMemo(() => all.filter((d) => matchSel(d, sel)), [all, sel]);
   const [sort, setSort] = useState<{ key: string; dir: 1 | -1 }>({ key: "win", dir: -1 });
   const [kind, setKind] = useState<DuoKind | "all">("all");
   const [shown, setShown] = useState(PAGE);
@@ -278,9 +281,9 @@ function DuoTable({ duos: all, by, heroes, onPick }: { duos: Duo[]; by: Map<numb
       <div className="mb-3">
         <HeroFilter
           heroes={heroes}
-          value={hero}
-          onChange={(id) => {
-            setHero(id);
+          value={sel}
+          onChange={(v) => {
+            setSel(v);
             setShown(PAGE);
           }}
         />
@@ -396,30 +399,40 @@ function DuoTable({ duos: all, by, heroes, onPick }: { duos: Duo[]; by: Map<numb
 
 // ---------------- Bộ lọc tướng ----------------
 
-function HeroFilter({ heroes, value, onChange }: { heroes: MetaHero[]; value: number | null; onChange: (id: number | null) => void }) {
+/** Chọn tối đa 2 tướng: 1 tướng = mọi cặp có tướng đó, 2 tướng = đúng cặp đó. Đủ 2 thì phải bỏ chọn một tướng mới chọn tướng khác. */
+function HeroFilter({ heroes, value, onChange }: { heroes: MetaHero[]; value: number[]; onChange: (v: number[]) => void }) {
+  const full = value.length >= 2;
   return (
     <div className="-mx-1 flex gap-1.5 overflow-x-auto px-1 pb-1 sm:flex-wrap sm:overflow-visible">
       <button
         type="button"
-        onClick={() => onChange(null)}
-        aria-pressed={value == null}
-        className={`h-9 shrink-0 rounded-lg px-3 text-xs font-black uppercase tracking-wider ${value == null ? "bg-gold text-[#17130b]" : "bg-white/5 text-text/70 hover:text-white"}`}
+        onClick={() => onChange([])}
+        aria-pressed={!value.length}
+        className={`h-9 shrink-0 rounded-lg px-3 text-xs font-black uppercase tracking-wider ${!value.length ? "bg-gold text-[#17130b]" : "bg-white/5 text-text/70 hover:text-white"}`}
       >
-        Tất cả
+        {value.length ? "Bỏ chọn" : "Tất cả"}
       </button>
-      {heroes.map((h) => (
-        <button
-          key={h.id}
-          type="button"
-          onClick={() => onChange(value === h.id ? null : h.id)}
-          aria-pressed={value === h.id}
-          title={h.name}
-          aria-label={`Chỉ xem cặp có ${h.name}`}
-          className={`shrink-0 rounded-full transition ${value === h.id ? "scale-110" : value == null ? "opacity-85 hover:opacity-100" : "opacity-40 hover:opacity-100"}`}
-        >
-          <Face h={h} size="h-9 w-9" ring={value === h.id ? "#d6aa54" : "rgba(0,0,0,0.6)"} />
-        </button>
-      ))}
+      {heroes.map((h) => {
+        const on = value.includes(h.id);
+        const locked = full && !on;
+        return (
+          <button
+            key={h.id}
+            type="button"
+            disabled={locked}
+            onClick={() => onChange(on ? value.filter((id) => id !== h.id) : [...value, h.id])}
+            aria-pressed={on}
+            title={locked ? `${h.name} — đã chọn đủ 2 tướng, bỏ chọn một tướng để đổi` : h.name}
+            aria-label={`Lọc cặp có ${h.name}`}
+            className={`shrink-0 rounded-full transition ${on ? "scale-110" : locked ? "cursor-not-allowed opacity-20" : value.length ? "opacity-50 hover:opacity-100" : "opacity-85 hover:opacity-100"}`}
+          >
+            <Face h={h} size="h-9 w-9" ring={on ? "#d6aa54" : "rgba(0,0,0,0.6)"} />
+          </button>
+        );
+      })}
+      <span className="self-center whitespace-nowrap pl-1 text-[11px] text-text/45">
+        {value.length === 0 ? "Chọn 1 tướng để xem mọi cặp, 2 tướng để xem đúng cặp đó" : value.length === 1 ? "Chọn thêm 1 tướng để xem đúng cặp" : "Bỏ chọn một tướng để đổi"}
+      </span>
     </div>
   );
 }
@@ -428,10 +441,10 @@ function HeroFilter({ heroes, value, onChange }: { heroes: MetaHero[]; value: nu
 
 export function MetaDuos({ duos, heroes }: { duos: Duo[]; heroes: MetaHero[] }) {
   const by = useMemo(() => new Map(heroes.map((h) => [h.id, h])), [heroes]);
-  const [hero, setHero] = useState<number | null>(null);
+  const [sel, setSel] = useState<number[]>([]);
   const [focus, setFocus] = useState<Duo | null>(null);
   const chartRef = useRef<HTMLDivElement>(null);
-  const shown = useMemo(() => (hero == null ? duos : duos.filter((d) => d.a === hero || d.b === hero)), [duos, hero]);
+  const shown = useMemo(() => duos.filter((d) => matchSel(d, sel)), [duos, sel]);
   // Mỗi nhóm: các cặp lệch nhiều nhất (đủ trận để tin) → hiện ở cột bên và thành ảnh trên biểu đồ
   const top = useMemo(() => {
     const out = {} as Record<DuoKind, Duo[]>;
@@ -443,7 +456,7 @@ export function MetaDuos({ duos, heroes }: { duos: Duo[]; heroes: MetaHero[] }) 
     return out;
   }, [shown]);
   const marked = useMemo(() => {
-    if (hero != null)
+    if (sel.length)
       return new Set(
         [...shown]
           .sort((a, b) => b.matches - a.matches)
@@ -451,7 +464,7 @@ export function MetaDuos({ duos, heroes }: { duos: Duo[]; heroes: MetaHero[] }) 
           .map(key),
       );
     return new Set(ORDER.flatMap((kd) => top[kd].slice(0, 2)).map(key));
-  }, [hero, shown, top]);
+  }, [sel, shown, top]);
   const sorted = useMemo(() => [...heroes].sort((a, b) => a.name.localeCompare(b.name)), [heroes]);
 
   if (!duos.length) return <p className="paper rounded-2xl p-5 text-sm text-text/70">Chưa tải được số liệu cặp đi đường từ deadlock-api. Hãy thử lại sau.</p>;
@@ -461,16 +474,16 @@ export function MetaDuos({ duos, heroes }: { duos: Duo[]; heroes: MetaHero[] }) 
       {/* Chọn tướng để lọc biểu đồ */}
       <HeroFilter
         heroes={sorted}
-        value={hero}
-        onChange={(id) => {
-          setHero(id);
+        value={sel}
+        onChange={(v) => {
+          setSel(v);
           setFocus(null);
         }}
       />
 
       <div className="grid gap-4 xl:grid-cols-[minmax(0,1fr)_300px]">
         <div ref={chartRef} className="min-w-0 scroll-mt-32">
-          <DuoChart duos={duos} by={by} hero={hero} marked={marked} focus={focus} setFocus={setFocus} />
+          <DuoChart duos={duos} by={by} sel={sel} marked={marked} focus={focus} setFocus={setFocus} />
         </div>
         <aside className="grid gap-3 sm:grid-cols-2 xl:grid-cols-1 xl:content-start">
           {ORDER.map((kd) => {
@@ -522,7 +535,7 @@ export function MetaDuos({ duos, heroes }: { duos: Duo[]; heroes: MetaHero[] }) 
           heroes={sorted}
           onPick={(d) => {
             // Cặp không thuộc tướng đang lọc ở biểu đồ → bỏ lọc để thấy cặp đó
-            if (hero != null && d.a !== hero && d.b !== hero) setHero(null);
+            if (!matchSel(d, sel)) setSel([]);
             setFocus(d);
             chartRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
           }}
@@ -565,7 +578,7 @@ export function HeroDuoChart({ heroId, heroName, duos, heroes }: { heroId: numbe
           </span>
         ))}
       </div>
-      <DuoChart duos={duos} by={heroes} hero={heroId} marked={marked} focus={focus} setFocus={setFocus} self={heroId} />
+      <DuoChart duos={duos} by={heroes} sel={[heroId]} marked={marked} focus={focus} setFocus={setFocus} self={heroId} />
       <p className="mt-2 text-xs leading-relaxed text-text/45">
         Mỗi chấm là {heroName} đi chung đường với một đồng đội (từ {DUO_MIN_MATCHES.toLocaleString("vi-VN")} trận), chấm to = nhiều trận. Phải: hơn souls cặp
         địch ở phút 15. Trên: thắng cả trận nhiều hơn các cặp có cùng mức souls. Rê chuột hoặc chạm vào chấm để xem.

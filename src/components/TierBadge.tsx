@@ -1,11 +1,11 @@
 import type { Tier } from "@/lib/meta";
 
 export const TIER_COLOR: Record<Tier, string> = {
-  S: "#ff5a4e",
-  A: "#ff9d3d",
-  B: "#f2cf5b",
-  C: "#8fd06b",
-  D: "#8a93a0",
+  S: "#ffa53d",
+  A: "#5b9bff",
+  B: "#9cc9ff",
+  C: "#9aa1a9",
+  D: "#ef5a4c",
 };
 
 /** Ô chữ tier (S/A/B/C/D) màu theo hạng */
