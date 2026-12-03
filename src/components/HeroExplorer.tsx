@@ -58,7 +58,7 @@ function RateBoard({ r }: { r: HeroRates }) {
   return (
     <a
       href="/meta"
-      title="Số liệu từ bản cập nhật lớn gần nhất · xem bảng Meta"
+      title="Theo trận từ bản cập nhật lớn gần nhất · bấm để xem bảng Meta"
       className="grid w-full grid-cols-3 gap-3 rounded-2xl bg-black/55 p-3 ring-1 ring-white/10 backdrop-blur-md transition hover:bg-black/70 hover:ring-white/25 sm:w-[210px] sm:grid-cols-1 sm:gap-4 sm:p-4 lg:w-[230px]"
     >
       <RateRow
@@ -71,7 +71,7 @@ function RateBoard({ r }: { r: HeroRates }) {
         extra={
           <span className="flex items-center gap-1 text-[10px] font-semibold text-white/60 sm:text-[11px]">
             <span className="hidden sm:inline">
-              #{r.rank}/{r.total}
+              Hạng {r.rank}/{r.total}
             </span>
             <TierBadge tier={r.tier} className="h-4 w-4 text-[10px] sm:h-5 sm:w-5 sm:text-[11px]" />
           </span>
@@ -361,8 +361,13 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
             )}
 
             {/* Tên + thẻ + kỹ năng (góc phải dưới như game) */}
-            <div className="absolute inset-x-0 bottom-0 flex flex-col items-end gap-3 pb-2 pl-3 pr-12 sm:flex-row sm:justify-end sm:gap-6 sm:pr-16 lg:pb-6">
-              {rates && <RateBoard r={rates} />}
+            <div className="absolute inset-x-0 bottom-0 flex flex-col items-end gap-3 pb-2 pl-3 pr-12 sm:flex-row sm:justify-end sm:gap-6 sm:pr-16 lg:flex-col lg:pb-6">
+              {/* Điện thoại / tablet: thẻ tỉ lệ cạnh tên; PC: cố định góc dưới trái (khối bên dưới) */}
+              {rates && (
+                <div className="w-full sm:w-auto lg:hidden">
+                  <RateBoard r={rates} />
+                </div>
+              )}
               <div className="flex min-w-0 flex-col items-end gap-3">
               {hero.nameImage ? (
                 <img src={hero.nameImage} alt={hero.name} className="h-16 w-auto max-w-[70%] object-contain drop-shadow-[0_6px_16px_rgba(0,0,0,0.7)] sm:h-24 lg:h-28" />
@@ -423,6 +428,12 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
               </a>
               </div>
             </div>
+
+            {rates && (
+              <div className="absolute bottom-6 left-0 z-10 hidden lg:block">
+                <RateBoard r={rates} />
+              </div>
+            )}
 
             {/* Thanh nút bảng chỉ số (cạnh phải như game) */}
             <div

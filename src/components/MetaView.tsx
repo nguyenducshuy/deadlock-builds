@@ -20,105 +20,107 @@ const face = (h: MetaHero) => img(h.icon ?? h.card, 96, 75);
 
 // ---------------- Thẻ chỉ số khi rê chuột ----------------
 
-function Pie({ win, draw }: { win: number; draw: number }) {
-  const a = win * 360;
-  const b = a + draw * 360;
+/** Ô số lớn: nhãn nhỏ trên, số to dưới */
+function Big({ label, value, color = "#fff", sub }: { label: string; value: string; color?: string; sub?: string }) {
   return (
-    <span
-      className="block h-16 w-16 shrink-0 rounded-full"
-      style={{
-        background: `conic-gradient(#3fbf5f 0 ${a}deg, #f2c23a ${a}deg ${b}deg, #e5483b ${b}deg 360deg)`,
-      }}
-      aria-hidden
-    />
+    <div className="min-w-0 rounded-md bg-white/[0.04] px-2.5 py-2 ring-1 ring-white/[0.06]">
+      <p className="truncate text-[10px] font-bold uppercase tracking-wider text-text/50">{label}</p>
+      <p className="font-display text-xl leading-tight tabular-nums" style={{ color }}>
+        {value}
+      </p>
+      {sub && <p className="truncate text-[10.5px] text-text/45">{sub}</p>}
+    </div>
   );
 }
 
+/** Tiêu đề nhóm trong thẻ */
+const Head = ({ children, note }: { children: React.ReactNode; note?: string }) => (
+  <p className="mb-1.5 mt-3 flex items-baseline justify-between text-[10.5px] font-bold uppercase tracking-wider text-gold/80">
+    {children}
+    {note && <span className="font-semibold normal-case tracking-normal text-text/40">{note}</span>}
+  </p>
+);
+
 export function HeroStatCard({ h }: { h: MetaHero }) {
+  const lane = h.lane;
   return (
-    <div className="w-[300px] rounded-lg border border-white/15 bg-[#151817]/95 p-3.5 text-sm shadow-2xl backdrop-blur">
+    <div className="w-[320px] rounded-xl border border-white/15 bg-[#151817]/95 p-3.5 text-sm shadow-2xl backdrop-blur">
+      {/* Tướng + tier + số trận */}
       <div className="flex items-center gap-2.5">
-        <TierBadge tier={h.tier} round className="h-8 w-8 text-sm" />
-        <span className="font-display text-xl uppercase tracking-wide text-white">{h.name}</span>
-      </div>
-      <div className="mt-2 flex text-xs text-text/60">
-        <span>
-          Thắng <b className="text-white">{pct(h.win)}</b>
+        <span className="h-10 w-10 shrink-0 overflow-hidden rounded-lg bg-white/5" style={{ boxShadow: `0 0 0 2px ${TIER_COLOR[h.tier]}` }}>
+          {face(h) && <img src={face(h)!} alt="" className="h-full w-full object-cover object-top" />}
         </span>
-        <span className="ml-auto">
-          Chọn <b className="text-white">{pct(h.pick)}</b>
-          {h.ban != null && (
-            <>
-              {" "}
-              · Cấm <b className="text-white">{pct(h.ban)}</b>
-            </>
-          )}{" "}
-          · {k(h.matches)} trận
-        </span>
+        <div className="min-w-0 flex-1">
+          <p className="truncate font-display text-lg uppercase leading-tight tracking-wide text-white">{h.name}</p>
+          <p className="text-[11px] text-text/50">{k(h.matches)} trận</p>
+        </div>
+        <TierBadge tier={h.tier} className="h-7 w-7 text-sm" />
       </div>
-      {h.lane && (
+
+      {/* Tỉ lệ */}
+      <div className="mt-3 grid grid-cols-3 gap-1.5">
+        <Big label="Thắng" value={pct(h.win)} color={h.win >= 0.5 ? "#5fd07a" : "#ef7a6c"} />
+        <Big label="Chọn" value={pct(h.pick)} color="#6ea0ff" />
+        <Big label="Cấm" value={h.ban == null ? "—" : pct(h.ban)} color="#f0b232" />
+      </div>
+
+      {/* Đi đường */}
+      {lane && (
         <>
-          <div className="mt-3 grid grid-cols-2 divide-x divide-white/10 border-y border-white/10 py-2">
-            <div className="flex items-baseline justify-between pr-3">
-              <span className="text-[11px] font-bold uppercase tracking-wider text-text/55">Souls</span>
-              <b className="text-lg text-white">{k(h.lane.souls)}</b>
-            </div>
-            <div className="flex items-baseline justify-between pl-3">
-              <span className="text-[11px] font-bold uppercase tracking-wider text-text/55">Sát thương</span>
-              <b className="text-lg text-white">{k(h.lane.damage)}</b>
-            </div>
+          <Head note={`${k(lane.games)} trận`}>Đi đường · đến phút 15</Head>
+          <div className="grid grid-cols-2 gap-1.5">
+            <Big label="Souls kiếm được" value={k(lane.souls)} color="#8ff5d2" />
+            <Big label="ST lên tướng địch" value={k(lane.damage)} color="#e5574a" />
           </div>
-          <p className="mt-2.5 text-[11px] font-bold uppercase tracking-wider text-text/55">Kết quả đi đường · {k(h.lane.games)} trận</p>
-          <div className="mt-1.5 flex items-center gap-4">
-            <Pie win={h.lane.win} draw={h.lane.draw} />
-            <div className="flex-1 space-y-1">
-              {(
-                [
-                  ["Thắng", h.lane.win, "#3fbf5f"],
-                  ["Hoà", h.lane.draw, "#f2c23a"],
-                  ["Thua", h.lane.loss, "#e5483b"],
-                ] as const
-              ).map(([label, v, c]) => (
-                <div key={label} className="flex items-center gap-2">
-                  <span className="h-2.5 w-2.5 rounded-sm" style={{ background: c }} />
-                  <span className="text-text/80">{label}</span>
-                  <b className="ml-auto tabular-nums text-white">{pct(v)}</b>
-                </div>
-              ))}
-            </div>
+          {/* Kết quả đường: một thanh xếp chồng thắng / hoà / thua */}
+          <div className="mt-2 flex h-2.5 overflow-hidden rounded-full" aria-hidden>
+            <span style={{ width: `${lane.win * 100}%`, background: "#3fbf5f" }} />
+            <span style={{ width: `${lane.draw * 100}%`, background: "#f2c23a" }} />
+            <span style={{ width: `${lane.loss * 100}%`, background: "#e5483b" }} />
+          </div>
+          <div className="mt-1.5 grid grid-cols-3 text-[11.5px]">
+            {(
+              [
+                ["Thắng đường", lane.win, "#3fbf5f", "text-left"],
+                ["Hoà", lane.draw, "#f2c23a", "text-center"],
+                ["Thua đường", lane.loss, "#e5483b", "text-right"],
+              ] as const
+            ).map(([label, v, c, align]) => (
+              <span key={label} className={align}>
+                <b className="tabular-nums" style={{ color: c }}>
+                  {pct(v)}
+                </b>
+                <span className="block text-[10px] text-text/50">{label}</span>
+              </span>
+            ))}
           </div>
         </>
       )}
-      <div className="mt-3 grid grid-cols-2 gap-x-4 border-t border-white/10 pt-2.5">
-        <div className="space-y-1">
-          <p className="text-[11px] font-bold uppercase tracking-wider text-text/55">Giao tranh</p>
-          <div className="flex justify-between">
-            <span className="text-text/70">ST nhận</span>
-            <b className="text-white">{k(h.damageTaken)}</b>
-          </div>
-          <div className="flex justify-between">
-            <span className="text-text/70">KDA</span>
-            <b className="text-white">{num(kda(h), 2)}</b>
-          </div>
-          <p className="text-right text-[11px] text-text/50">
-            {num(h.kills)}/{num(h.deaths)}/{num(h.assists)}
-          </p>
+
+      {/* Cả trận */}
+      <Head>Trung bình mỗi trận</Head>
+      <dl className="grid grid-cols-2 gap-x-4 gap-y-1 text-[13px]">
+        <div className="flex justify-between">
+          <dt className="text-text/60">KDA</dt>
+          <dd className="font-bold tabular-nums text-white">{num(kda(h), 2)}</dd>
         </div>
-        <div className="space-y-1">
-          <p className="text-[11px] font-bold uppercase tracking-wider text-text/55">Kinh tế</p>
-          <div className="flex justify-between">
-            <span className="text-text/70">Last hit</span>
-            <b className="text-white">{num(h.lastHits)}</b>
-          </div>
-          <div className="flex justify-between">
-            <span className="text-text/70">Deny</span>
-            <b className="text-white">{num(h.denies)}</b>
-          </div>
+        <div className="flex justify-between">
+          <dt className="text-text/60">ST nhận</dt>
+          <dd className="font-bold tabular-nums text-white">{k(h.damageTaken)}</dd>
         </div>
-      </div>
-      <p className="mt-2 text-[10.5px] leading-snug text-text/40">
-        {h.lane ? "Souls, sát thương, kết quả đường: phút 15. " : ""}Giao tranh, kinh tế: trung bình cả trận. Bấm để xem build.
+        <div className="flex justify-between">
+          <dt className="text-text/60">Last hit</dt>
+          <dd className="font-bold tabular-nums text-white">{num(h.lastHits)}</dd>
+        </div>
+        <div className="flex justify-between">
+          <dt className="text-text/60">Deny</dt>
+          <dd className="font-bold tabular-nums text-white">{num(h.denies)}</dd>
+        </div>
+      </dl>
+      <p className="mt-1 text-[11px] tabular-nums text-text/45">
+        Hạ / chết / hỗ trợ: {num(h.kills)} / {num(h.deaths)} / {num(h.assists)}
       </p>
+      <p className="mt-2 border-t border-white/10 pt-2 text-[10.5px] text-text/40">Bấm để xem build {h.name}</p>
     </div>
   );
 }
@@ -222,7 +224,7 @@ function LaneChart({ heroes }: { heroes: MetaHero[] }) {
               style={{
                 left: X(cur.lane.damage) > 55 ? undefined : `calc(${X(cur.lane.damage)}% + 28px)`,
                 right: X(cur.lane.damage) > 55 ? `calc(${100 - X(cur.lane.damage)}% + 28px)` : undefined,
-                top: `clamp(8px, calc(${Y(cur.lane.souls)}% - 140px), calc(100% - 420px))`,
+                top: `clamp(8px, calc(${Y(cur.lane.souls)}% - 160px), calc(100% - 470px))`,
               }}
             >
               <HeroStatCard h={cur} />
@@ -244,7 +246,7 @@ function LaneChart({ heroes }: { heroes: MetaHero[] }) {
         {cur && (
           <div className="mt-2 space-y-2 sm:hidden">
             <HeroStatCard h={cur} />
-            <Link href={cur.href} className="btn btn-primary block w-[300px] text-center">
+            <Link href={cur.href} className="btn btn-primary block w-[320px] text-center">
               Xem build {cur.name} →
             </Link>
           </div>

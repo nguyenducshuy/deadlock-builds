@@ -6,6 +6,8 @@ import { getPatch, getPatchList } from "@/lib/patches";
 import { og } from "@/lib/seo";
 
 export const revalidate = 300;
+// Đủ thời gian cho việc dịch AI chạy tiếp ở nền sau khi trả trang
+export const maxDuration = 60;
 
 const DESC = "Ghi chú cập nhật Deadlock: tướng, trang bị được tăng / giảm sức mạnh và các thay đổi chung.";
 export const metadata: Metadata = { title: "Cập nhật", description: DESC, openGraph: og("/patches", "Cập nhật · Deadlock Builds", DESC) };

@@ -41,26 +41,53 @@ function Pair({ d, by, size = "h-7 w-7" }: { d: Duo; by: Map<number, MetaHero>; 
 
 function DuoCard({ d, by }: { d: Duo; by: Map<number, MetaHero> }) {
   const t = KIND[d.kind];
+  const c = t.color === KIND.even.color ? "#c9c3b6" : t.color;
+  const lane = d.souls >= 0 ? "#5fd07a" : "#ef7a6c";
   return (
-    <div className="w-[260px] rounded-lg border border-white/15 bg-[#151817]/95 p-3 text-sm shadow-2xl backdrop-blur">
+    <div className="w-[290px] rounded-xl border border-white/15 bg-[#151817]/95 p-3.5 text-sm shadow-2xl backdrop-blur">
+      {/* Cặp tướng + số trận */}
       <div className="flex items-center gap-2.5">
-        <Pair d={d} by={by} size="h-9 w-9" />
-        <span className="min-w-0 font-bold leading-tight text-white">
-          {by.get(d.a)?.name} + {by.get(d.b)?.name}
-        </span>
+        <Pair d={d} by={by} size="h-10 w-10" />
+        <div className="min-w-0 flex-1">
+          <p className="truncate font-bold leading-tight text-white">
+            {by.get(d.a)?.name} <span className="text-text/40">+</span> {by.get(d.b)?.name}
+          </p>
+          <p className="text-[11px] text-text/50">{k(d.matches)} trận đi chung đường</p>
+        </div>
       </div>
-      <p className="mt-2 text-xs font-bold uppercase tracking-wider" style={{ color: t.color === KIND.even.color ? "#c9c3b6" : t.color }}>
-        {t.label} <span className="font-normal normal-case tracking-normal text-text/55">· {t.desc}</span>
-      </p>
-      <dl className="mt-2 grid grid-cols-2 gap-x-3 gap-y-1">
-        <dt className="text-text/60">Souls phút 15</dt>
-        <dd className={`text-right font-bold ${d.souls >= 0 ? "text-[#5fd07a]" : "text-[#ef7a6c]"}`}>{signed(d.souls)}</dd>
-        <dt className="text-text/60">Thắng cả trận</dt>
-        <dd className="text-right font-bold text-white">{pct(d.win)}</dd>
-        <dt className="text-text/60">Hơn kỳ vọng</dt>
-        <dd className={`text-right font-bold ${d.extra >= 0 ? "text-[#6ea0ff]" : "text-[#ef7a6c]"}`}>{signed(d.extra, "%")}</dd>
-        <dt className="text-text/60">Số trận</dt>
-        <dd className="text-right text-white">{k(d.matches)}</dd>
+
+      {/* Kiểu cặp */}
+      <div className="mt-2.5 rounded-md px-2.5 py-1.5" style={{ background: `color-mix(in oklab, ${c} 14%, transparent)` }}>
+        <p className="text-xs font-black uppercase tracking-wider" style={{ color: c }}>
+          {t.label}
+        </p>
+        <p className="text-[11.5px] text-text/70">{t.desc}</p>
+      </div>
+
+      {/* 3 chỉ số chính */}
+      <dl className="mt-2.5 space-y-2">
+        <div className="flex items-baseline justify-between gap-3">
+          <dt className="text-text/70">
+            Tỉ lệ thắng cả trận
+          </dt>
+          <dd className={`font-display text-xl tabular-nums ${d.win >= 0.5 ? "text-[#5fd07a]" : "text-[#ef7a6c]"}`}>{pct(d.win)}</dd>
+        </div>
+        <div className="flex items-baseline justify-between gap-3">
+          <dt className="text-text/70">
+            Souls so với cặp địch
+            <span className="block text-[10.5px] text-text/40">ở phút 15 (cả cặp)</span>
+          </dt>
+          <dd className="font-display text-xl tabular-nums" style={{ color: lane }}>
+            {signed(d.souls)}
+          </dd>
+        </div>
+        <div className="flex items-baseline justify-between gap-3">
+          <dt className="text-text/70">
+            Thắng hơn dự đoán
+            <span className="block text-[10.5px] text-text/40">so với các cặp có cùng mức souls</span>
+          </dt>
+          <dd className={`font-display text-xl tabular-nums ${d.extra >= 0 ? "text-[#6ea0ff]" : "text-[#ef7a6c]"}`}>{signed(d.extra, "%")}</dd>
+        </div>
       </dl>
     </div>
   );
@@ -118,7 +145,7 @@ function DuoChart({
       <div className="hidden w-11 shrink-0 pb-9 sm:block">
         <div className="relative h-full">
           <span className="absolute left-0 top-1/2 -translate-x-[40%] -translate-y-1/2 -rotate-90 whitespace-nowrap text-[11px] font-bold uppercase tracking-wider text-text/50">
-            Tỉ lệ thắng hơn kỳ vọng ↑
+            Thắng hơn dự đoán ↑
           </span>
           {yTicks.map((v) => (
             <span key={v} className="absolute right-1 -translate-y-1/2 text-[10px] tabular-nums text-text/45" style={{ top: `${Y(v)}%` }}>
@@ -178,7 +205,7 @@ function DuoChart({
               style={{
                 left: X(focus.souls) > 55 ? undefined : `calc(${X(focus.souls)}% + 20px)`,
                 right: X(focus.souls) > 55 ? `calc(${100 - X(focus.souls)}% + 20px)` : undefined,
-                top: `clamp(8px, calc(${Y(focus.extra)}% - 90px), calc(100% - 230px))`,
+                top: `clamp(8px, calc(${Y(focus.extra)}% - 90px), calc(100% - 290px))`,
               }}
             >
               <DuoCard d={focus} by={by} />
@@ -212,7 +239,7 @@ const COLS: Col[] = [
   { key: "matches", label: "Trận", get: (d) => d.matches },
   { key: "win", label: "Thắng", get: (d) => d.win },
   { key: "souls", label: "Souls phút 15", get: (d) => d.souls, title: "Souls cả cặp hơn cặp địch ở phút 15" },
-  { key: "extra", label: "Hơn kỳ vọng", get: (d) => d.extra, title: "Tỉ lệ thắng hơn mức mà lợi thế souls ở phút 15 thường mang lại (điểm %)" },
+  { key: "extra", label: "Hơn dự đoán", get: (d) => d.extra, title: "Tỉ lệ thắng hơn các cặp có cùng mức souls ở phút 15 (điểm %)" },
 ];
 const PAGE = 25;
 
