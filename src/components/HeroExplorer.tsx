@@ -29,7 +29,7 @@ export type HeroTile = {
   rates: HeroRates | null;
 };
 
-const pct = (v: number) => `${(v * 100).toFixed(1)}%`;
+const pct = (v: number) => `${(v * 100).toLocaleString("vi-VN", { minimumFractionDigits: 1, maximumFractionDigits: 1 })}%`;
 
 /** Một dòng chỉ số lớn: nhãn, số to, thanh đo */
 function RateRow({ label, short, value, fill, color, extra }: { label: string; short: string; value: string; fill: number; color: string; extra?: React.ReactNode }) {

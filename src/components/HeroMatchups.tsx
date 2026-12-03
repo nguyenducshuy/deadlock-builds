@@ -21,15 +21,15 @@ function loadMatchups(heroId: number) {
   return p;
 }
 
-const pct = (v: number) => `${(v * 100).toLocaleString("vi-VN", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}%`;
+const pct = (v: number) => `${(v * 100).toLocaleString("vi-VN", { minimumFractionDigits: 1, maximumFractionDigits: 1 })}%`;
 const games = (v: number) => `${v.toLocaleString("vi-VN")} trận`;
 const souls = (v: number) => `${v >= 0 ? "+" : "−"}${Math.round(Math.abs(v)).toLocaleString("vi-VN")}`;
 
 type Tone = "blue" | "red" | "green";
 const TONE: Record<Tone, { text: string; bar: string; row: string; accent: string }> = {
   blue: { text: "text-[#6ea0ff]", bar: "bg-[#6ea0ff]", row: "bg-[#6ea0ff]/[0.09]", accent: "bg-[#6ea0ff]" },
-  red: { text: "text-[#ff6b6b]", bar: "bg-[#ff6b6b]", row: "bg-[#ff6b6b]/[0.09]", accent: "bg-[#ff6b6b]" },
-  green: { text: "text-[#3ddc97]", bar: "bg-[#3ddc97]", row: "bg-[#3ddc97]/[0.09]", accent: "bg-[#3ddc97]" },
+  red: { text: "text-[#ef7a6c]", bar: "bg-[#ef5a4c]", row: "bg-[#ef5a4c]/[0.09]", accent: "bg-[#ef5a4c]" },
+  green: { text: "text-[#5fd07a]", bar: "bg-[#5fd07a]", row: "bg-[#5fd07a]/[0.09]", accent: "bg-[#5fd07a]" },
 };
 
 type Column = { title: string; note: string; tone: Tone; rows: MatchupRow[]; metric: "win" | "souls" };

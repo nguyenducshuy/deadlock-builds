@@ -74,16 +74,16 @@ export function HeroStatCard({ h }: { h: MetaHero }) {
           </div>
           {/* Kết quả đường: một thanh xếp chồng thắng / hoà / thua */}
           <div className="mt-2 flex h-2.5 overflow-hidden rounded-full" aria-hidden>
-            <span style={{ width: `${lane.win * 100}%`, background: "#3fbf5f" }} />
+            <span style={{ width: `${lane.win * 100}%`, background: "#5fd07a" }} />
             <span style={{ width: `${lane.draw * 100}%`, background: "#f2c23a" }} />
-            <span style={{ width: `${lane.loss * 100}%`, background: "#e5483b" }} />
+            <span style={{ width: `${lane.loss * 100}%`, background: "#ef5a4c" }} />
           </div>
           <div className="mt-1.5 grid grid-cols-3 text-[11.5px]">
             {(
               [
-                ["Thắng đường", lane.win, "#3fbf5f", "text-left"],
+                ["Thắng đường", lane.win, "#5fd07a", "text-left"],
                 ["Hoà", lane.draw, "#f2c23a", "text-center"],
-                ["Thua đường", lane.loss, "#e5483b", "text-right"],
+                ["Thua đường", lane.loss, "#ef5a4c", "text-right"],
               ] as const
             ).map(([label, v, c, align]) => (
               <span key={label} className={align}>
