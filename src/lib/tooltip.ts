@@ -437,7 +437,9 @@ export function buildItemTooltip(r: Raw): ItemTooltip {
     upgradesTo: [],
     activation: ACTIVATION[str(r.activation)] ?? null,
     tags: Array.from(new Set(tags)),
-    extras: extraStats(props, shown),
+    // Game chỉ hiện thông số nằm trong tooltip_sections. Phần còn lại API trả về có thể là số cũ không còn tác dụng
+    // (vd. Improved Spirit còn ghi +75 Máu, +1m Chạy nhanh) → không hiện để khớp với game.
+    extras: [],
     // Không hiển thị chỉ số khi nâng cấp / Corrupted (tooltip quá dài), chỉ giữ "Nâng cấp thành"
     enhanced: [],
     corrupted: [],
@@ -445,7 +447,7 @@ export function buildItemTooltip(r: Raw): ItemTooltip {
     imbue: Boolean(r.imbue),
     filters: arr(r.shop_filters).map(str).filter(Boolean),
     disables: [],
-    traits: itemTraits(r, props, blocks.some((b) => b.kind === "active")),
+    traits: itemTraits(r, visibleProps(r, props), blocks.some((b) => b.kind === "active")),
   };
 }
 
@@ -637,4 +639,12 @@ function itemTraits(r: Raw, props: Record<string, unknown>, hasActive: boolean):
   if (hasActive) out.push("active");
   if (r.imbue) out.push("imbue");
   return out;
+}
+
+/** Thông số game thực sự hiển thị: nằm trong tooltip_sections hoặc được nhắc trong mô tả. Trang bị không có section → giữ hết */
+function visibleProps(r: Raw, props: Raw): Raw {
+  if (!arr(r.tooltip_sections).length) return props;
+  const text = JSON.stringify([r.tooltip_sections, r.description]);
+  // Tên thông số xuất hiện như một từ riêng (trong danh sách section hoặc token {s:Key} / {g:Key} của mô tả)
+  return Object.fromEntries(Object.entries(props).filter(([k]) => new RegExp(`\\b${k}\\b`).test(text)));
 }
