@@ -1,4 +1,5 @@
 import { getAnalytics, getHeroes } from "./deadlock";
+import { getDuos, type Duo } from "./meta";
 
 /** Một dòng trong bảng counter / duo: tướng kia + tỉ lệ thắng hoặc chênh souls phút 15 */
 export type MatchupRow = {
@@ -23,6 +24,8 @@ export type Matchups = {
   worstDuos: MatchupRow[];
   /** Đồng đội cùng đường dẫn souls nhiều nhất ở phút 15 */
   laneDuos: MatchupRow[];
+  /** Các cặp đi đường có tướng này (biểu đồ đường so với cả trận) */
+  chart: Duo[];
 };
 
 type Num = Record<string, unknown>;
@@ -108,5 +111,6 @@ export async function getMatchups(heroId: number): Promise<Matchups | null> {
     .sort(bySouls)
     .slice(0, TOP);
 
-  return { counters, victims, laneCounters, bestDuos, worstDuos, laneDuos };
+  const chart = (await getDuos().catch((): Duo[] => [])).filter((d) => d.a === heroId || d.b === heroId);
+  return { counters, victims, laneCounters, bestDuos, worstDuos, laneDuos, chart };
 }

@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { img } from "@/lib/img";
 import type { MatchupRow, Matchups } from "@/lib/matchups";
 import type { HeroTile } from "./HeroExplorer";
+import { HeroDuoChart } from "./MetaDuos";
 
 /** Bộ nhớ đệm theo tướng: tab Counter và Duo dùng chung một lần tải */
 const cache = new Map<number, Promise<Matchups>>();
@@ -181,11 +182,14 @@ export function HeroMatchups({
           ))}
         </div>
       ) : (
+        <>
+        {mode === "duo" && d.chart?.length > 0 && <HeroDuoChart heroId={heroId} heroName={heroName} duos={d.chart} heroes={byId} />}
         <div className="grid gap-4 lg:grid-cols-3">
           {cols.map((c) => (
             <MatchupColumn key={c.title} col={c} heroes={byId} onSelect={onSelect} />
           ))}
         </div>
+        </>
       )}
       <p className="mt-3 text-xs text-text/45">
         Số liệu deadlock-api tính từ bản cập nhật lớn gần nhất (tối đa 30 ngày), mọi rank, chỉ tính cặp có từ 500 trận. Bấm vào tướng để xem tướng đó.

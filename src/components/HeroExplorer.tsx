@@ -361,7 +361,7 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
             )}
 
             {/* Tên + thẻ + kỹ năng (góc phải dưới như game) */}
-            <div className="absolute inset-x-0 bottom-0 flex flex-col items-end gap-3 pb-2 pl-3 pr-12 sm:flex-row sm:justify-end sm:gap-6 sm:pr-16 lg:flex-col lg:pb-6">
+            <div className="absolute inset-x-0 bottom-0 flex flex-col items-end gap-3 pb-2 pl-3 pr-12 sm:flex-row sm:justify-end sm:gap-6 sm:pr-16 lg:flex-col lg:pb-6 lg:pl-[250px]">
               {/* Điện thoại / tablet: thẻ tỉ lệ cạnh tên; PC: cố định góc dưới trái (khối bên dưới) */}
               {rates && (
                 <div className="w-full sm:w-auto lg:hidden">

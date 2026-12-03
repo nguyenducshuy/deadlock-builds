@@ -20,7 +20,10 @@ const signed = (v: number, unit = "") =>
 const pct = (v: number) => `${(v * 100).toLocaleString("vi-VN", { minimumFractionDigits: 1, maximumFractionDigits: 1 })}%`;
 const key = (d: Duo) => `${d.a}-${d.b}`;
 
-function Face({ h, size = "h-7 w-7", ring }: { h?: MetaHero; size?: string; ring?: string }) {
+/** Thông tin tướng tối thiểu để vẽ (trang Meta dùng MetaHero, trang tướng dùng ô tướng) */
+export type DuoHero = { name: string; card: string | null; icon?: string | null };
+
+function Face({ h, size = "h-7 w-7", ring }: { h?: DuoHero; size?: string; ring?: string }) {
   const src = h ? img(h.icon ?? h.card, 96, 75) : null;
   return (
     <span className={`block shrink-0 overflow-hidden rounded-full bg-[#2b2f2f] ${size}`} style={{ boxShadow: `0 0 0 2px ${ring ?? "rgba(0,0,0,0.6)"}` }}>
@@ -29,17 +32,21 @@ function Face({ h, size = "h-7 w-7", ring }: { h?: MetaHero; size?: string; ring
   );
 }
 
-function Pair({ d, by, size = "h-7 w-7" }: { d: Duo; by: Map<number, MetaHero>; size?: string }) {
+/** Ảnh hai tướng của cặp; self = tướng đang xem → chỉ hiện đồng đội */
+function Pair({ d, by, size = "h-7 w-7", self }: { d: Duo; by: Map<number, DuoHero>; size?: string; self?: number }) {
   const c = KIND[d.kind].color;
   return (
     <span className="flex -space-x-2">
-      <Face h={by.get(d.a)} size={size} ring={c} />
-      <Face h={by.get(d.b)} size={size} ring={c} />
+      {[d.a, d.b]
+        .filter((id) => id !== self)
+        .map((id) => (
+          <Face key={id} h={by.get(id)} size={size} ring={c} />
+        ))}
     </span>
   );
 }
 
-function DuoCard({ d, by }: { d: Duo; by: Map<number, MetaHero> }) {
+function DuoCard({ d, by }: { d: Duo; by: Map<number, DuoHero> }) {
   const t = KIND[d.kind];
   const c = t.color === KIND.even.color ? "#c9c3b6" : t.color;
   const lane = d.souls >= 0 ? "#5fd07a" : "#ef7a6c";
@@ -112,9 +119,12 @@ function DuoChart({
   marked,
   focus,
   setFocus,
+  self,
 }: {
   duos: Duo[];
-  by: Map<number, MetaHero>;
+  by: Map<number, DuoHero>;
+  /** Biểu đồ của riêng một tướng: ảnh trên biểu đồ chỉ hiện đồng đội */
+  self?: number;
   hero: number | null;
   /** Cặp hiện ảnh tướng thay cho chấm */
   marked: Set<string>;
@@ -189,7 +199,7 @@ function DuoChart({
                 style={{ left: `${X(d.souls)}%`, top: `${Y(d.extra)}%`, opacity: on ? 1 : 0.12 }}
               >
                 {pic ? (
-                  <Pair d={d} by={by} size="h-6 w-6 sm:h-8 sm:w-8" />
+                  <Pair d={d} by={by} size="h-6 w-6 sm:h-8 sm:w-8" self={self} />
                 ) : (
                   <span
                     className="block rounded-full"
@@ -487,5 +497,39 @@ export function MetaDuos({ duos, heroes }: { duos: Duo[]; heroes: MetaHero[] }) 
         <p className="mt-2 text-xs text-text/45">Bấm tên tướng để xem build, bấm dòng để xem cặp trên biểu đồ.</p>
       </section>
     </div>
+  );
+}
+
+// ---------------- Biểu đồ cho một tướng (tab Duo của trang tướng) ----------------
+
+export function HeroDuoChart({ heroId, heroName, duos, heroes }: { heroId: number; heroName: string; duos: Duo[]; heroes: Map<number, DuoHero> }) {
+  const [focus, setFocus] = useState<Duo | null>(null);
+  // Hiện ảnh đồng đội cho các cặp nhiều trận nhất và các cặp lệch nhiều nhất mỗi nhóm
+  const marked = useMemo(() => {
+    const big = [...duos].sort((a, b) => b.matches - a.matches).slice(0, 8);
+    const odd = ORDER.flatMap((kd) => duos.filter((d) => d.kind === kd).sort((a, b) => Math.abs(b.extra) - Math.abs(a.extra)).slice(0, 2));
+    return new Set([...big, ...odd].map(key));
+  }, [duos]);
+  if (duos.length < 3) return null;
+  return (
+    <section className="paper mb-4 rounded-2xl p-4">
+      <div className="mb-3 flex flex-wrap items-baseline justify-between gap-2">
+        <h3 className="font-display text-xl text-white">Đường so với cả trận</h3>
+        <span className="text-xs text-text/50">{duos.length} đồng đội cùng đường của {heroName}</span>
+      </div>
+      <div className="mb-3 flex flex-wrap gap-1.5">
+        {ORDER.map((kd) => (
+          <span key={kd} className="rounded-full px-2.5 py-0.5 text-[11px] font-bold" style={{ color: KIND[kd].color, background: `${KIND[kd].color}1f` }}>
+            {KIND[kd].label} · {duos.filter((d) => d.kind === kd).length}
+            <span className="font-normal text-text/55"> — {KIND[kd].desc}</span>
+          </span>
+        ))}
+      </div>
+      <DuoChart duos={duos} by={heroes} hero={heroId} marked={marked} focus={focus} setFocus={setFocus} self={heroId} />
+      <p className="mt-2 text-xs leading-relaxed text-text/45">
+        Mỗi chấm là {heroName} đi chung đường với một đồng đội (từ {DUO_MIN_MATCHES.toLocaleString("vi-VN")} trận), chấm to = nhiều trận. Phải: hơn souls cặp địch ở
+        phút 15. Trên: thắng cả trận nhiều hơn các cặp có cùng mức souls. Rê chuột hoặc chạm vào chấm để xem.
+      </p>
+    </section>
   );
 }
