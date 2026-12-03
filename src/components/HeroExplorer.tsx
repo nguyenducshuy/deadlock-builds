@@ -290,7 +290,13 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
 
         <div className="relative grid gap-4 px-3 pb-6 pt-5 sm:px-6 lg:min-h-[calc(100vh-64px)] lg:grid-cols-[minmax(0,46%)_minmax(0,1fr)] lg:gap-8 lg:px-8 lg:pt-8 xl:px-12">
           {/* --- Lưới tướng --- */}
-          <div className="order-2 lg:order-1">
+          <div className="relative order-2 lg:order-1 lg:self-start">
+            {/* PC: thẻ tỉ lệ nằm sát lưới tướng, đáy ngang đáy lưới */}
+            {rates && (
+              <div className="absolute bottom-0 left-full z-10 ml-8 hidden lg:block">
+                <RateBoard r={rates} />
+              </div>
+            )}
             <div className="mb-3 flex flex-wrap items-end justify-between gap-2">
               <h1 className="font-display text-3xl uppercase tracking-wide text-[#8fa59c] sm:text-4xl">Chọn tướng</h1>
               <input
@@ -346,7 +352,6 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
                 );
               })}
             </div>
-            <p className="mt-3 text-xs text-white/45">Bấm vào tướng để xem · chữ ở góc = tier (<a href="/meta" className="underline hover:text-white">xem Meta</a>) · vạch dưới = độ khó.</p>
           </div>
 
           {/* --- Ảnh lớn + tên + kỹ năng + bảng chỉ số --- */}
@@ -428,12 +433,6 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
               </a>
               </div>
             </div>
-
-            {rates && (
-              <div className="absolute bottom-6 left-0 z-10 hidden lg:block">
-                <RateBoard r={rates} />
-              </div>
-            )}
 
             {/* Thanh nút bảng chỉ số (cạnh phải như game) */}
             <div

@@ -125,33 +125,59 @@ export function HeroStatCard({ h }: { h: MetaHero }) {
   );
 }
 
-// ---------------- Biểu đồ đi đường ----------------
+// ---------------- Biểu đồ tán xạ tướng (đi đường, đầu / cuối game) ----------------
 
-const QUADS = [
-  { pos: "left-3 top-2.5", title: "Chuyên farm", sub: "Nhiều souls · ít sát thương", color: "#6ea0ff" },
-  { pos: "right-3 top-2.5 text-right", title: "Áp đảo", sub: "Nhiều souls · nhiều sát thương", color: "#5fd07a" },
-  { pos: "left-3 bottom-2.5", title: "Chật vật", sub: "Ít souls · ít sát thương", color: "#ef5a4c" },
-  { pos: "right-3 bottom-2.5 text-right", title: "Hổ báo", sub: "Ít souls · nhiều sát thương", color: "#f0b232" },
-];
+type Quad = { title: string; sub: string; color: string };
+type Lane = NonNullable<MetaHero["lane"]>;
+type LaneHero = MetaHero & { lane: Lane };
 
-function LaneChart({ heroes }: { heroes: MetaHero[] }) {
-  const pts = heroes.filter((h): h is MetaHero & { lane: NonNullable<MetaHero["lane"]> } => Boolean(h.lane?.damage));
+const CORNER = ["left-3 top-2.5", "right-3 top-2.5 text-right", "left-3 bottom-2.5", "right-3 bottom-2.5 text-right"];
+const AT = ["0% 0%", "100% 0%", "0% 100%", "100% 100%"];
+
+/**
+ * Mỗi tướng một chấm. quads theo thứ tự: trên trái, trên phải, dưới trái, dưới phải.
+ * midX / midY: đường chia 4 vùng (mặc định là trung bình).
+ */
+function HeroScatter({
+  heroes,
+  x,
+  y,
+  fx,
+  fy,
+  xLabel,
+  yLabel,
+  quads,
+  midX,
+  midY,
+  aria,
+}: {
+  heroes: LaneHero[];
+  x: (h: LaneHero) => number;
+  y: (h: LaneHero) => number;
+  fx: (v: number) => string;
+  fy: (v: number) => string;
+  xLabel: string;
+  yLabel: string;
+  quads: [Quad, Quad, Quad, Quad];
+  midX?: number;
+  midY?: number;
+  aria: (h: LaneHero) => string;
+}) {
   const [hover, setHover] = useState<number | null>(null);
   // Màn cảm ứng: chạm lần đầu hiện thẻ chỉ số, chạm lần nữa mới mở build
   const touch = useRef(false);
-  if (pts.length < 5) return <p className="paper rounded-2xl p-5 text-sm text-text/70">Chưa tải được số liệu đi đường từ deadlock-api. Hãy thử lại sau.</p>;
-  // Trục ngang: sát thương lên tướng · trục dọc: souls (phút 15)
-  const xs = pts.map((h) => h.lane.damage);
-  const ys = pts.map((h) => h.lane.souls);
+  const xs = heroes.map(x);
+  const ys = heroes.map(y);
   const pad = (lo: number, hi: number) => [lo - (hi - lo) * 0.06, hi + (hi - lo) * 0.06];
   const [x0, x1] = pad(Math.min(...xs), Math.max(...xs));
   const [y0, y1] = pad(Math.min(...ys), Math.max(...ys));
   const X = (v: number) => ((v - x0) / (x1 - x0)) * 100;
   const Y = (v: number) => 100 - ((v - y0) / (y1 - y0)) * 100;
-  const mx = xs.reduce((a, b) => a + b, 0) / xs.length;
-  const my = ys.reduce((a, b) => a + b, 0) / ys.length;
+  const mx = midX ?? xs.reduce((a, b) => a + b, 0) / xs.length;
+  const my = midY ?? ys.reduce((a, b) => a + b, 0) / ys.length;
   const ticks = (lo: number, hi: number) => [0, 0.25, 0.5, 0.75, 1].map((t) => lo + (hi - lo) * t);
-  const cur = pts.find((h) => h.id === hover);
+  const cur = heroes.find((h) => h.id === hover);
+  const tint = (c: string) => `${c}42`;
 
   return (
     <div className="flex gap-2">
@@ -159,11 +185,11 @@ function LaneChart({ heroes }: { heroes: MetaHero[] }) {
       <div className="hidden w-12 shrink-0 pb-9 sm:block">
         <div className="relative h-full">
           <span className="absolute left-0 top-1/2 -translate-x-[38%] -translate-y-1/2 -rotate-90 whitespace-nowrap text-[11px] font-bold uppercase tracking-wider text-text/50">
-            Souls ở phút 15
+            {yLabel}
           </span>
           {ticks(y0, y1).map((v) => (
             <span key={v} className="absolute right-1 -translate-y-1/2 text-[10px] tabular-nums text-text/45" style={{ top: `${Y(v)}%` }}>
-              {k(v)}
+              {fy(v)}
             </span>
           ))}
         </div>
@@ -172,23 +198,23 @@ function LaneChart({ heroes }: { heroes: MetaHero[] }) {
         <div
           className="relative h-[420px] rounded-xl border border-white/10 sm:h-[560px]"
           style={{
-            // Mỗi góc một màu: chuyên farm xanh dương, áp đảo xanh lá, chật vật đỏ, hổ báo vàng
-            background: `radial-gradient(circle at 0% 0%, rgba(110,160,255,0.26), transparent 58%), radial-gradient(circle at 100% 0%, rgba(95,208,122,0.26), transparent 58%), radial-gradient(circle at 0% 100%, rgba(239,90,76,0.26), transparent 58%), radial-gradient(circle at 100% 100%, rgba(240,178,50,0.26), transparent 58%), #121514`,
+            // Mỗi góc nhuộm theo màu vùng
+            background: `${quads.map((q, i) => `radial-gradient(circle at ${AT[i]}, ${tint(q.color)}, transparent 58%)`).join(", ")}, #121514`,
           }}
           onPointerLeave={(e) => e.pointerType === "mouse" && setHover(null)}
         >
-          {QUADS.map((q) => (
-            <div key={q.title} className={`pointer-events-none absolute ${q.pos}`}>
+          {quads.map((q, i) => (
+            <div key={q.title} className={`pointer-events-none absolute ${CORNER[i]}`}>
               <p className="text-xs font-black uppercase tracking-wider sm:text-sm" style={{ color: q.color }}>
                 {q.title}
               </p>
               <p className="hidden text-[10px] uppercase tracking-wide text-text/40 sm:block">{q.sub}</p>
             </div>
           ))}
-          {/* Đường trung bình */}
+          {/* Đường chia vùng */}
           <span className="absolute inset-y-0 border-l border-dashed border-white/25" style={{ left: `${X(mx)}%` }} />
           <span className="absolute inset-x-0 border-t border-dashed border-white/25" style={{ top: `${Y(my)}%` }} />
-          {pts.map((h) => (
+          {heroes.map((h) => (
             <Link
               key={h.id}
               href={h.href}
@@ -201,18 +227,13 @@ function LaneChart({ heroes }: { heroes: MetaHero[] }) {
                 }
               }}
               onFocus={() => setHover(h.id)}
-              aria-label={`${h.name}: ${k(h.lane.souls)} souls, ${k(h.lane.damage)} sát thương ở phút 15`}
+              aria-label={aria(h)}
               className={`absolute block -translate-x-1/2 -translate-y-1/2 rounded-full transition-transform ${hover === h.id ? "z-20 scale-125" : "z-10 hover:z-20"}`}
-              style={{
-                left: `${X(h.lane.damage)}%`,
-                top: `${Y(h.lane.souls)}%`,
-              }}
+              style={{ left: `${X(x(h))}%`, top: `${Y(y(h))}%` }}
             >
               <span
                 className="block h-7 w-7 overflow-hidden rounded-full bg-[#2b2f2f] sm:h-10 sm:w-10"
-                style={{
-                  boxShadow: `0 0 0 2px ${TIER_COLOR[h.tier]}, 0 3px 8px rgba(0,0,0,0.7)`,
-                }}
+                style={{ boxShadow: `0 0 0 2px ${TIER_COLOR[h.tier]}, 0 3px 8px rgba(0,0,0,0.7)` }}
               >
                 {face(h) && <img src={face(h)!} alt="" className="h-full w-full object-cover object-top" />}
               </span>
@@ -222,9 +243,9 @@ function LaneChart({ heroes }: { heroes: MetaHero[] }) {
             <div
               className="pointer-events-none absolute z-30 hidden sm:block"
               style={{
-                left: X(cur.lane.damage) > 55 ? undefined : `calc(${X(cur.lane.damage)}% + 28px)`,
-                right: X(cur.lane.damage) > 55 ? `calc(${100 - X(cur.lane.damage)}% + 28px)` : undefined,
-                top: `clamp(8px, calc(${Y(cur.lane.souls)}% - 160px), calc(100% - 470px))`,
+                left: X(x(cur)) > 55 ? undefined : `calc(${X(x(cur))}% + 28px)`,
+                right: X(x(cur)) > 55 ? `calc(${100 - X(x(cur))}% + 28px)` : undefined,
+                top: `clamp(8px, calc(${Y(y(cur))}% - 160px), calc(100% - 470px))`,
               }}
             >
               <HeroStatCard h={cur} />
@@ -235,12 +256,10 @@ function LaneChart({ heroes }: { heroes: MetaHero[] }) {
         <div className="relative mt-1 h-8">
           {ticks(x0, x1).map((v) => (
             <span key={v} className="absolute -translate-x-1/2 text-[10px] tabular-nums text-text/45" style={{ left: `${X(v)}%` }}>
-              {k(v)}
+              {fx(v)}
             </span>
           ))}
-          <span className="absolute bottom-0 left-1/2 -translate-x-1/2 whitespace-nowrap text-[11px] font-bold uppercase tracking-wider text-text/50">
-            Sát thương lên tướng ở phút 15
-          </span>
+          <span className="absolute bottom-0 left-1/2 -translate-x-1/2 whitespace-nowrap text-[11px] font-bold uppercase tracking-wider text-text/50">{xLabel}</span>
         </div>
         {/* Điện thoại: không rê chuột được → hiện thẻ của tướng vừa chạm dưới biểu đồ */}
         {cur && (
@@ -253,6 +272,62 @@ function LaneChart({ heroes }: { heroes: MetaHero[] }) {
         )}
       </div>
     </div>
+  );
+}
+
+const withLane = (heroes: MetaHero[]) => heroes.filter((h): h is LaneHero => Boolean(h.lane?.damage));
+const noData = <p className="paper rounded-2xl p-5 text-sm text-text/70">Chưa tải được số liệu đi đường từ deadlock-api. Hãy thử lại sau.</p>;
+
+/** Tỉ lệ thắng đường, bỏ trận hoà */
+const laneWin = (l: Lane) => l.win / Math.max(1e-9, l.win + l.loss);
+
+/** Đầu game / cuối game: thắng đường (ngang) so với thắng cả trận (dọc) */
+function PhaseChart({ heroes }: { heroes: MetaHero[] }) {
+  const pts = withLane(heroes);
+  if (pts.length < 5) return noData;
+  return (
+    <HeroScatter
+      heroes={pts}
+      x={(h) => laneWin(h.lane)}
+      y={(h) => h.win}
+      fx={(v) => pct(v, 0)}
+      fy={(v) => pct(v, 0)}
+      xLabel="Tỉ lệ thắng đường (phút 15) →"
+      yLabel="Tỉ lệ thắng cả trận"
+      midX={0.5}
+      midY={0.5}
+      quads={[
+        { title: "Mạnh cuối game", sub: "Thua đường · vẫn thắng trận", color: "#6ea0ff" },
+        { title: "Mạnh cả trận", sub: "Thắng đường · thắng trận", color: "#5fd07a" },
+        { title: "Yếu", sub: "Thua đường · thua trận", color: "#ef5a4c" },
+        { title: "Mạnh đầu game", sub: "Thắng đường · hụt hơi về sau", color: "#f0b232" },
+      ]}
+      aria={(h) => `${h.name}: thắng đường ${pct(laneWin(h.lane))}, thắng cả trận ${pct(h.win)}`}
+    />
+  );
+}
+
+/** Đi đường: sát thương lên tướng (ngang) và souls (dọc) ở phút 15 */
+function LaneChart({ heroes }: { heroes: MetaHero[] }) {
+  const pts = withLane(heroes);
+  if (pts.length < 5) return noData;
+  return (
+    <HeroScatter
+      heroes={pts}
+      x={(h) => h.lane.damage}
+      y={(h) => h.lane.souls}
+      fx={k}
+      fy={k}
+      xLabel="Sát thương lên tướng ở phút 15"
+      yLabel="Souls ở phút 15"
+      quads={[
+        { title: "Chuyên farm", sub: "Nhiều souls · ít sát thương", color: "#6ea0ff" },
+        { title: "Áp đảo", sub: "Nhiều souls · nhiều sát thương", color: "#5fd07a" },
+        { title: "Chật vật", sub: "Ít souls · ít sát thương", color: "#ef5a4c" },
+        { title: "Hổ báo", sub: "Ít souls · nhiều sát thương", color: "#f0b232" },
+      ]}
+      aria={(h) => `${h.name}: ${k(h.lane.souls)} souls, ${k(h.lane.damage)} sát thương ở phút 15`}
+    />
   );
 }
 
@@ -484,6 +559,14 @@ export function MetaView({ heroes, duos, since }: { heroes: MetaHero[]; duos: Du
       </div>
 
       <div id="panel-tuong" role="tabpanel" aria-labelledby="tab-tuong" hidden={tab !== "tuong"} className="space-y-8">
+        <section>
+          <h2 className="mb-1 font-display text-2xl text-white">Đầu game hay cuối game</h2>
+          <p className="mb-3 text-sm text-text/60">
+            Ngang: tỉ lệ thắng đường ở phút 15 (không tính hoà). Dọc: tỉ lệ thắng cả trận. Tướng thắng đường mà thua trận là mạnh đầu game rồi hụt hơi; thua
+            đường mà vẫn thắng trận là mạnh về cuối.
+          </p>
+          <PhaseChart heroes={heroes} />
+        </section>
         <section>
           <h2 className="mb-1 font-display text-2xl text-white">Đi đường</h2>
           <p className="mb-3 text-sm text-text/60">

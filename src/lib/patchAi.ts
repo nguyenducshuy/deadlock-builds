@@ -41,7 +41,8 @@ Quy tắc:
 - Dùng đúng thuật ngữ trong TỪ ĐIỂN (giữ cách viết hoa như trong từ điển). "Spirit" là "Phép" (Sức Mạnh Phép, Sát Thương Phép, Kháng Phép), không dịch là "tinh thần".
 - Tên kỹ năng: dùng tên Việt trong bảng KỸ NĂNG.
 - Giữ nguyên tiếng Anh: tên trong GIỮ NGUYÊN (tướng, trang bị), và các từ Haunts, Mid-Boss, Rejuvenator, Walker, Guardian, Patron, Shrine, boon, DPS, NPC, HP, T1, T2, T3, Street Brawl.
-- Nếu n = true: bỏ giá trị cũ / mới vì đã hiện riêng. "X increased from A to B" → "X tăng"; "X reduced by N" → "X giảm". Giữ phần trong ngoặc (dịch luôn).
+- Nếu n = true: CHỈ bỏ cụm số cũ / mới ("from A to B", "by N") vì đã hiện riêng, GIỮ và dịch đầy đủ phần còn lại (lý do, điều kiện, phần trong ngoặc). Ví dụ: "Initial radius increased from 0.5m to 0.75m to help fix some cases where it misses" → "Bán Kính Ban Đầu tăng để khắc phục một số trường hợp đánh trượt"; "X reduced by 10%" → "X giảm".
+- Không bỏ sót ý nào của câu gốc.
 - Câu ngắn gọn, văn phong game thủ, không thêm giải thích, không thêm dấu chấm cuối câu.`;
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
@@ -156,7 +157,7 @@ export async function aiTranslate(slug: string, lines: AiLine[], ctx: AiContext)
   const out = new Map<string, string>();
   // Lỗi thì ném ra → không lưu cache, lần sau thử lại
   const run = (c: AiLine[]) =>
-    unstable_cache(() => callGemini(key, promptFor(c, ctx), c.length), ["patch-vi-ai-v3", slug, hashOf(c)], { revalidate: false })().then((res) =>
+    unstable_cache(() => callGemini(key, promptFor(c, ctx), c.length), ["patch-vi-ai-v4", slug, hashOf(c)], { revalidate: false })().then((res) =>
       c.forEach((l, i) => out.set(l.text, res[i])),
     );
   // Chạy tối đa PARALLEL phần cùng lúc (gói miễn phí giới hạn số lượt mỗi phút)
