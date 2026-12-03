@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import { Hover } from "@/components/Hover";
 import { ItemIcon } from "@/components/ItemIcon";
 import { img } from "@/lib/img";
 import type { Change, ChangeKind, Entity, GeneralTopic, Patch, PatchSummary } from "@/lib/patches";
@@ -45,7 +46,7 @@ function Row({ c, en, neutral = false }: { c: Change; en: boolean; neutral?: boo
           </span>
           <Delta c={c} color={color} />
         </div>
-        {c.notes.map((n, i) => (
+        {(en ? c.notesEn : c.notes).map((n, i) => (
           <p key={i} className="mt-1 border-l-2 border-white/10 pl-2 text-xs text-text/50">
             {n}
           </p>
@@ -107,10 +108,53 @@ const SECTIONS: { id: ChangeKind; title: string }[] = [
   { id: "fix", title: "Sửa lỗi & hiển thị" },
 ];
 
+/** Ô gọn: icon + tên + số dòng tăng / giảm; rê chuột (hoặc chạm) hiện bảng thay đổi như tooltip */
+function Tile({ e, en }: { e: Entity; en: boolean }) {
+  const k = KIND[e.verdict];
+  return (
+    <Hover
+      className="inline-flex"
+      content={
+        <div className="w-[min(440px,calc(100vw-24px))] rounded-xl bg-[#151817] shadow-2xl ring-1 ring-white/15 [&>article]:mb-0">
+          <EntityCard e={e} en={en} />
+        </div>
+      }
+    >
+      <span
+        tabIndex={0}
+        aria-label={`${e.name}: ${e.buffs} tăng, ${e.nerfs} giảm`}
+        className="group flex w-[76px] cursor-default flex-col items-center gap-1 rounded-lg p-1 transition hover:bg-white/[0.05] sm:w-[84px]"
+      >
+        <span className="relative">
+          <span
+            className="grid h-14 w-14 place-items-center overflow-hidden rounded-lg bg-black/40 ring-2 transition group-hover:brightness-110 sm:h-16 sm:w-16"
+            style={{ ["--tw-ring-color" as string]: k.color }}
+          >
+            {e.image && (
+              <img
+                src={img(e.image, 128)}
+                alt=""
+                loading="lazy"
+                className={e.type === "item" ? "h-[72%] w-[72%] object-contain" : "h-full w-full object-cover"}
+              />
+            )}
+          </span>
+          <span className="absolute -right-1.5 -top-1.5 flex gap-0.5">
+            {e.buffs > 0 && <span className="rounded bg-[#2f9e4f] px-1 text-[10px] font-black leading-4 text-white">+{e.buffs}</span>}
+            {e.nerfs > 0 && <span className="rounded bg-[#d6453a] px-1 text-[10px] font-black leading-4 text-white">−{e.nerfs}</span>}
+          </span>
+        </span>
+        <span className="line-clamp-2 text-center text-[11px] font-semibold leading-tight text-text/85">{e.name}</span>
+      </span>
+    </Hover>
+  );
+}
+
 function Section({ id, title, list, en }: { id: ChangeKind; title: string; list: Entity[]; en: boolean }) {
   const k = KIND[id];
   const heroes = list.filter((e) => e.type === "hero").length;
   const items = list.length - heroes;
+  const [all, setAll] = useState(false);
   return (
     <section id={`muc-${id}`} className="scroll-mt-32 overflow-hidden rounded-2xl border border-white/[0.08] bg-panel/70">
       <h2
@@ -122,12 +166,27 @@ function Section({ id, title, list, en }: { id: ChangeKind; title: string; list:
         <span className="ml-auto font-sans text-xs font-semibold normal-case tracking-normal text-text/50">
           {[heroes && `${heroes} tướng`, items && `${items} trang bị`].filter(Boolean).join(" · ")}
         </span>
+        <button
+          type="button"
+          onClick={() => setAll((v) => !v)}
+          className="h-7 rounded-md px-2 font-sans text-xs font-semibold normal-case tracking-normal text-text/60 ring-1 ring-inset ring-white/10 hover:text-white"
+        >
+          {all ? "Thu gọn" : "Xem hết"}
+        </button>
       </h2>
-      <div className="columns-1 gap-3 p-3 md:columns-2 xl:columns-3">
-        {list.map((e) => (
-          <EntityCard key={e.key} e={e} en={en} />
-        ))}
-      </div>
+      {all ? (
+        <div className="columns-1 gap-3 p-3 md:columns-2 xl:columns-3">
+          {list.map((e) => (
+            <EntityCard key={e.key} e={e} en={en} />
+          ))}
+        </div>
+      ) : (
+        <div className="flex flex-wrap gap-1.5 p-3">
+          {list.map((e) => (
+            <Tile key={e.key} e={e} en={en} />
+          ))}
+        </div>
+      )}
     </section>
   );
 }

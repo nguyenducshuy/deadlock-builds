@@ -370,10 +370,14 @@ export function makeTranslator(labels: Record<string, string>, names: Map<string
   };
 }
 
-/** Tỉ lệ từ tiếng Anh còn sót (để kiểm tra) */
+/** Từ tiếng Việt viết không dấu hay gặp */
+const VI_PLAIN = new Set("cho khi sau con the chi mot hai ba nam van lai nhanh thanh trong ngay theo toi tren boon".split(" "));
+
+/** Tỉ lệ từ tiếng Anh còn sót trong câu đã dịch */
 export function englishRatio(s: string) {
   const words = s.match(/[A-Za-zÀ-ỹ]+/g) ?? [];
   if (!words.length) return 0;
-  const en = words.filter((w) => /^[A-Za-z]+$/.test(w) && w.length > 2 && !/^(DPS|NPC|NPCs|HP|T[123]|NW|UI|HUD)$/.test(w));
+  // Từ thường (không viết hoa: tên riêng giữ nguyên là đúng), toàn chữ Latin không dấu và không phải từ Việt không dấu
+  const en = words.filter((w) => /^[a-z]{3,}$/.test(w) && !VI_PLAIN.has(w));
   return en.length / words.length;
 }

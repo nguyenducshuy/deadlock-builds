@@ -58,7 +58,7 @@ function DuoCard({ d, by }: { d: Duo; by: Map<number, MetaHero> }) {
         <dt className="text-text/60">Thắng cả trận</dt>
         <dd className="text-right font-bold text-white">{pct(d.win)}</dd>
         <dt className="text-text/60">Hơn kỳ vọng</dt>
-        <dd className={`text-right font-bold ${d.extra >= 0 ? "text-[#6ea0ff]" : "text-[#ef7a6c]"}`}>{signed(d.extra, " điểm")}</dd>
+        <dd className={`text-right font-bold ${d.extra >= 0 ? "text-[#6ea0ff]" : "text-[#ef7a6c]"}`}>{signed(d.extra, "%")}</dd>
         <dt className="text-text/60">Số trận</dt>
         <dd className="text-right text-white">{k(d.matches)}</dd>
       </dl>
@@ -118,11 +118,11 @@ function DuoChart({
       <div className="hidden w-11 shrink-0 pb-9 sm:block">
         <div className="relative h-full">
           <span className="absolute left-0 top-1/2 -translate-x-[40%] -translate-y-1/2 -rotate-90 whitespace-nowrap text-[11px] font-bold uppercase tracking-wider text-text/50">
-            Thắng hơn kỳ vọng ↑
+            Tỉ lệ thắng hơn kỳ vọng ↑
           </span>
           {yTicks.map((v) => (
             <span key={v} className="absolute right-1 -translate-y-1/2 text-[10px] tabular-nums text-text/45" style={{ top: `${Y(v)}%` }}>
-              {signed(v)}
+              {signed(v, "%")}
             </span>
           ))}
         </div>
@@ -321,7 +321,7 @@ function DuoTable({ duos, by, onPick }: { duos: Duo[]; by: Map<number, MetaHero>
                     </span>
                   </td>
                   <td className={`px-3 py-2 font-bold tabular-nums ${d.souls >= 0 ? "text-[#5fd07a]" : "text-[#ef7a6c]"}`}>{signed(d.souls)}</td>
-                  <td className={`px-3 py-2 font-bold tabular-nums ${d.extra >= 0 ? "text-[#6ea0ff]" : "text-[#ef7a6c]"}`}>{signed(d.extra, "")}</td>
+                  <td className={`px-3 py-2 font-bold tabular-nums ${d.extra >= 0 ? "text-[#6ea0ff]" : "text-[#ef7a6c]"}`}>{signed(d.extra, "%")}</td>
                 </tr>
               );
             })}

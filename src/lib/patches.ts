@@ -3,7 +3,8 @@ import { getHeroAbilities, getHeroes, getShopItems } from "./deadlock";
 import vi from "@/data/vi.json";
 import viExtra from "@/data/vi-extra.json";
 import { img } from "./img";
-import { makeTranslator, type Translator } from "./patchVi";
+import { aiTranslate, type AiLine } from "./patchAi";
+import { englishRatio, makeTranslator, type Translator } from "./patchVi";
 import type { Item } from "./types";
 import { heroPath } from "./slug";
 
@@ -29,6 +30,8 @@ export type Change = {
   tier?: string;
   /** Dòng ghi chú "-- Note" đi kèm */
   notes: string[];
+  /** Ghi chú gốc tiếng Anh */
+  notesEn: string[];
 };
 
 export type ChangeGroup = { label: string | null; icon: string | null; changes: Change[] };
@@ -153,7 +156,7 @@ const rangeLike = (t: string) => /\b(ramp(s|ing)?( up)?|ranging|instead of|scale
 
 const toNum = (s: string) => Number(s.replace(/[^\d.\-−]/g, "").replace("−", "-"));
 
-function classify(text: string): Omit<Change, "en" | "vi" | "notes" | "tier"> {
+function classify(text: string): Omit<Change, "en" | "vi" | "notes" | "notesEn" | "tier"> {
   if (/^fix(ed|es)?\b/i.test(text)) return { kind: "fix" };
   // Chỉ đổi hiển thị (tooltip, biểu tượng, âm thanh…) → xếp cùng sửa lỗi
   if (!/\d/.test(text) && /tooltip|\bUI\b|\bHUD\b|\bicon\b|indicator|now shows|\bsees\b|colou?red|visual|\bVFX\b|\bsound|\baudio|animation/i.test(text))
@@ -237,7 +240,7 @@ function makeChange(text: string): Change {
     if (inner && /^(\w+\s+){0,2}T[123]\b/.test(t)) tier = inner[1];
   }
   t = t.charAt(0).toUpperCase() + t.slice(1);
-  return { en: t, vi: tr(toVi(t)), notes: [], tier, ...classify(t) };
+  return { en: t, vi: tr(toVi(t)), notes: [], notesEn: [], tier, ...classify(t) };
 }
 
 // ---------------- Thay đổi chung: chia chủ đề ----------------
@@ -302,7 +305,7 @@ function changeLines(blocks: Block[]): { lines: Line[]; prose: Block[] } {
     }
     const sub = b.text.match(/^--+\s*(.*)$/);
     if (sub && lines.length) {
-      lines[lines.length - 1].notes.push(tr(sub[1].replace(/^note:\s*/i, "")));
+      lines[lines.length - 1].notes.push(sub[1].replace(/^note:\s*/i, ""));
       continue;
     }
     const m = b.text.match(/^-\s+(.*)$/);
@@ -419,7 +422,8 @@ async function parse(r: Raw, look: Lookup): Promise<Parsed> {
         }
       }
       const ch = makeChange(text);
-      ch.notes = l.notes;
+      ch.notesEn = l.notes;
+      ch.notes = l.notes.map(tr);
       let g = e.groups.find((x) => x.label === label);
       if (!g) {
         g = { label, icon: null, changes: [] };
@@ -440,7 +444,8 @@ async function parse(r: Raw, look: Lookup): Promise<Parsed> {
       ch.en = `${l.owner}: ${ch.en}`;
       ch.vi = `${l.owner}: ${ch.vi}`;
     }
-    ch.notes = l.notes;
+    ch.notesEn = l.notes;
+    ch.notes = l.notes.map(tr);
     // Thay đổi chung không chia tăng / giảm sức mạnh (trừ sửa lỗi)
     if (ch.kind !== "fix") ch.kind = "adjust";
     g.changes.push(ch);
@@ -524,6 +529,33 @@ export async function getPatchList(): Promise<PatchSummary[]> {
   }));
 }
 
+/**
+ * Câu mà từ điển còn để lẫn nhiều tiếng Anh → nhờ Gemini dịch lại (miễn phí, mỗi bản một lần, có cache).
+ * Không có key / lỗi → giữ bản dịch từ điển.
+ */
+async function translateWithAi(patch: Patch, abilityVi: Map<string, string>) {
+  const changes = [...patch.entities.flatMap((e) => e.groups.flatMap((g) => g.changes)), ...patch.generalTopics.flatMap((t) => t.changes)];
+  const lines = new Map<string, AiLine>();
+  for (const c of changes) {
+    if (englishRatio(c.vi) > 0) lines.set(c.en, { text: c.en, dropNumbers: Boolean(c.to) });
+    c.notesEn.forEach((n, i) => englishRatio(c.notes[i] ?? n) > 0 && lines.set(n, { text: n, dropNumbers: false }));
+  }
+  if (!lines.size) return;
+  const look = await getLookup();
+  const ai = await aiTranslate(patch.slug, [...lines.values()], {
+    glossary: { ...vi.labelsEn, ...viExtra.labels },
+    abilities: Object.fromEntries(abilityVi),
+    keep: [...[...look.heroes.values()].map((h) => h.name), ...[...look.items.values()].map((i) => i.name)],
+  });
+  if (!ai) return;
+  for (const c of changes) {
+    const v = ai.get(c.en);
+    // Số trước / sau đã có trong ô "A → B": bỏ cụm "từ A lên B" nếu AI vẫn viết
+    if (v) c.vi = c.from && c.to ? v.replace(` từ ${c.from} lên ${c.to}`, "").replace(` từ ${c.from} xuống ${c.to}`, "").replace(` từ ${c.from} đến ${c.to}`, "") : v;
+    c.notes = c.notesEn.map((n, i) => ai.get(n) ?? c.notes[i]);
+  }
+}
+
 /** Một bản cập nhật kèm bản trước / sau (để chuyển trang) */
 export async function getPatch(slug: string): Promise<{ patch: Patch; newer: PatchSummary | null; older: PatchSummary | null } | null> {
   const all = await loadAll();
@@ -563,6 +595,7 @@ export async function getPatch(slug: string): Promise<{ patch: Patch; newer: Pat
     for (const e of patch.entities) for (const g of e.groups) g.changes.forEach(swap);
     for (const t of patch.generalTopics) t.changes.forEach(swap);
   }
+  await translateWithAi(patch, abilityVi);
   const items = await getShopItems();
   for (const e of patch.entities) if (e.type === "item") e.item = items.find((x) => `i${x.id}` === e.key);
   const list = await getPatchList();
