@@ -53,13 +53,13 @@ function RateRow({ label, short, value, fill, color, extra }: { label: string; s
 }
 
 /** Bảng tỉ lệ thắng / chọn / cấm cạnh tên tướng */
-function RateBoard({ r }: { r: HeroRates }) {
+function RateBoard({ r, className = "" }: { r: HeroRates; className?: string }) {
   const winColor = r.win >= 0.5 ? "#5fd07a" : "#ef5a4c";
   return (
     <a
       href="/meta"
       title="Theo trận từ bản cập nhật lớn gần nhất · bấm để xem bảng Meta"
-      className="grid w-full grid-cols-3 gap-3 rounded-2xl bg-black/55 p-3 ring-1 ring-white/10 backdrop-blur-md transition hover:bg-black/70 hover:ring-white/25 sm:w-[210px] sm:grid-cols-1 sm:gap-4 sm:p-4 lg:w-[230px]"
+      className={`grid w-full grid-cols-3 gap-3 rounded-2xl bg-black/55 p-3 ring-1 ring-white/10 backdrop-blur-md transition hover:bg-black/70 hover:ring-white/25 sm:w-[210px] sm:grid-cols-1 sm:gap-4 sm:p-4 lg:w-[230px] ${className}`}
     >
       <RateRow
         label="Tỉ lệ thắng"
@@ -163,6 +163,25 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
   const d = payload.detail;
   const hero = d.hero;
   const rates = heroes.find((h) => h.id === hero.id)?.rates ?? null;
+  // PC: thẻ tỉ lệ cao đúng 2 hàng tướng cuối (đỉnh ngang hàng áp chót, đáy ngang đáy lưới)
+  const gridRef = useRef<HTMLDivElement>(null);
+  const [boardH, setBoardH] = useState<number | null>(null);
+  useEffect(() => {
+    const grid = gridRef.current;
+    if (!grid) return;
+    const measure = () => {
+      const tiles = [...grid.children] as HTMLElement[];
+      if (!tiles.length) return;
+      const bottom = grid.getBoundingClientRect().bottom;
+      const tops = [...new Set(tiles.map((t) => Math.round(t.getBoundingClientRect().top)))].sort((a, b) => a - b);
+      const top = tops[Math.max(0, tops.length - 2)];
+      setBoardH(Math.round(bottom - top));
+    };
+    measure();
+    const ro = new ResizeObserver(measure);
+    ro.observe(grid);
+    return () => ro.disconnect();
+  }, []);
 
   /** Tải dữ liệu tướng + tải trước ảnh nền và ảnh lớn (gọi khi rê chuột để bấm là hiện ngay) */
   const load = useCallback((id: number) => {
@@ -293,8 +312,8 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
           <div className="relative order-2 lg:order-1 lg:self-start">
             {/* PC: thẻ tỉ lệ nằm sát lưới tướng, đáy ngang đáy lưới */}
             {rates && (
-              <div className="absolute bottom-0 left-full z-10 ml-8 hidden lg:block">
-                <RateBoard r={rates} />
+              <div className="absolute bottom-0 left-full z-10 ml-8 hidden lg:block" style={{ height: boardH ?? undefined }}>
+                <RateBoard r={rates} className="h-full content-between" />
               </div>
             )}
             <div className="mb-3 flex flex-wrap items-end justify-between gap-2">
@@ -307,7 +326,7 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
                 onChange={(e) => setQuery(e.target.value)}
               />
             </div>
-            <div className="grid grid-cols-6 gap-1.5 sm:grid-cols-9 sm:gap-2">
+            <div ref={gridRef} className="grid grid-cols-6 gap-1.5 sm:grid-cols-9 sm:gap-2">
               {heroes.map((h) => {
                 const match = !q || fold([h.name, h.role, ...h.tags].join(" ")).includes(q);
                 const active = h.id === hero.id;
