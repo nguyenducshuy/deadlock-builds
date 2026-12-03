@@ -86,6 +86,9 @@ function Section({ id, title, action, children }: { id?: string; title: string; 
   );
 }
 
+const INFO_TABS = ["hero-builds", "ky-nang", "trang-bi", "gioi-thieu"] as const;
+type InfoTab = (typeof INFO_TABS)[number];
+
 /** Màn hình rộng (lg): bảng chỉ số mở khi rê chuột; hẹp hơn thì là khung trượt, chỉ bật/tắt khi bấm */
 const isWide = () => matchMedia("(min-width: 1024px)").matches;
 
@@ -123,7 +126,7 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
       // Đổi đường dẫn để chia sẻ / tải lại vẫn đúng tướng
       const tile = heroes.find((h) => h.id === id);
       const path = tile ? heroPath(tile.name) : `/heroes/${id}`;
-      window.history.replaceState(null, "", path);
+      window.history.replaceState(null, "", path + window.location.hash);
       setLoadingId(id);
       try {
         const data = await load(id);
@@ -139,11 +142,11 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
     [load, heroes],
   );
 
-  // Danh sách trang bị (nặng) chỉ tải khi cuộn gần tới phần "Trang bị với …"
+  // Danh sách trang bị (nặng) chỉ tải khi cuộn gần tới khu tab (Build / Trang bị đều cần)
   const [items, setItems] = useState<Item[] | null>(null);
-  const itemsRef = useRef<HTMLDivElement>(null);
+  const tabsRef = useRef<HTMLDivElement>(null);
   useEffect(() => {
-    const el = itemsRef.current;
+    const el = tabsRef.current;
     if (!el || items) return;
     const io = new IntersectionObserver(
       (entries) => {
@@ -173,6 +176,38 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
     [items, payload.usage, hero.name],
   );
   const builds = payload.builds;
+
+  // ----- Tab thông tin tướng (mã tab = #hash trên đường dẫn, để chia sẻ / tải lại vẫn đúng tab) -----
+  const hasAbout = Boolean(hero.playstyle || hero.lore);
+  const tabs: { id: InfoTab; label: string }[] = [
+    { id: "hero-builds", label: "Build" },
+    { id: "ky-nang", label: "Kỹ năng" },
+    { id: "trang-bi", label: "Trang bị" },
+    ...(hasAbout ? [{ id: "gioi-thieu" as const, label: hero.lore ? "Lối chơi & tiểu sử" : "Lối chơi" }] : []),
+  ];
+  const [tab, setTab] = useState<InfoTab>("hero-builds");
+
+  const openTab = useCallback((id: InfoTab, scroll = true) => {
+    setTab(id);
+    window.history.replaceState(null, "", `${window.location.pathname}${id === "hero-builds" ? "" : `#${id}`}`);
+    // Đưa thanh tab lên đầu màn hình nếu đang ở trên nó (màn chọn tướng) hoặc đã cuộn quá xa xuống
+    const el = tabsRef.current;
+    if (scroll && el && Math.abs(el.getBoundingClientRect().top) > 80)
+      el.scrollIntoView({ behavior: "smooth", block: "start" });
+  }, []);
+
+  // Mở đúng tab theo #hash khi vào trang (vd. link #hero-builds từ trang admin)
+  useEffect(() => {
+    const id = window.location.hash.slice(1) as InfoTab;
+    if (!INFO_TABS.includes(id)) return;
+    setTab(id);
+    requestAnimationFrame(() => tabsRef.current?.scrollIntoView({ block: "start" }));
+  }, []);
+
+  // Đổi sang tướng không có lối chơi / tiểu sử mà đang mở tab đó → về tab Build
+  useEffect(() => {
+    if (tab === "gioi-thieu" && !hasAbout) setTab("hero-builds");
+  }, [tab, hasAbout]);
 
   return (
     // --hero: màu tướng cho vòng tròn kỹ năng (màn chọn tướng, bảng nâng kỹ năng, trang bị phù phép)
@@ -313,6 +348,10 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
               </div>
               <a
                 href="#hero-builds"
+                onClick={(e) => {
+                  e.preventDefault();
+                  openTab("hero-builds");
+                }}
                 className="mt-1 inline-flex items-center gap-1 rounded-full bg-black/50 px-4 py-1.5 text-sm font-semibold text-white ring-1 ring-white/15 hover:bg-black/70"
               >
                 Xem build & thông tin <span aria-hidden>↓</span>
@@ -379,10 +418,35 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
           )}
       </section>
 
-      {/* ===== Phần cuộn xuống ===== */}
-      <div className="grid gap-6">
-        <Section id="hero-builds" title={`Build ${hero.name}`}>
-          <div ref={itemsRef}>
+      {/* ===== Thông tin tướng, chia tab ===== */}
+      <div ref={tabsRef} className="scroll-mt-14 sm:scroll-mt-16">
+        <div
+          role="tablist"
+          aria-label={`Thông tin ${hero.name}`}
+          className="sticky top-14 z-20 -mx-3 mb-4 flex gap-1 overflow-x-auto border-b border-white/10 bg-ink/85 px-3 backdrop-blur-xl [scrollbar-width:none] sm:top-16 sm:-mx-4 sm:px-4"
+        >
+          {tabs.map((t) => (
+            <button
+              key={t.id}
+              type="button"
+              role="tab"
+              id={`tab-${t.id}`}
+              aria-selected={tab === t.id}
+              aria-controls={`panel-${t.id}`}
+              onClick={() => openTab(t.id)}
+              className={`shrink-0 whitespace-nowrap border-b-2 px-3 py-3 text-sm font-bold transition sm:px-4 sm:text-base ${
+                tab === t.id ? "border-gold text-white" : "border-transparent text-white/55 hover:text-white"
+              }`}
+            >
+              {t.label}
+            </button>
+          ))}
+        </div>
+
+        {/* Giữ mọi tab trong trang (chỉ ẩn) để không mất lựa chọn build khi đổi tab */}
+        <div id="panel-hero-builds" role="tabpanel" aria-labelledby="tab-hero-builds" hidden={tab !== "hero-builds"}>
+        <Section title={`Build ${hero.name}`}>
+          <div>
             <HeroBuilds
               key={hero.id}
               heroId={hero.id}
@@ -395,7 +459,9 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
             />
           </div>
         </Section>
+        </div>
 
+        <div id="panel-ky-nang" role="tabpanel" aria-labelledby="tab-ky-nang" hidden={tab !== "ky-nang"}>
         <Section title="Kỹ năng">
           <div className="grid gap-4 xl:grid-cols-2">
             {d.abilities.flatMap((a) => [
@@ -412,7 +478,9 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
             ])}
           </div>
         </Section>
+        </div>
 
+        <div id="panel-trang-bi" role="tabpanel" aria-labelledby="tab-trang-bi" hidden={tab !== "trang-bi"}>
         <Section title={`Trang bị với ${hero.name}`}>
           <div>
             {heroItems ? (
@@ -426,9 +494,10 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
             )}
           </div>
         </Section>
+        </div>
 
-        {(hero.playstyle || hero.lore) && (
-          <div className="grid gap-6 lg:grid-cols-2">
+        {hasAbout && (
+          <div id="panel-gioi-thieu" role="tabpanel" aria-labelledby="tab-gioi-thieu" hidden={tab !== "gioi-thieu"} className="grid gap-6 lg:grid-cols-2">
             {hero.playstyle && (
               <Section title="Lối chơi">
                 <p className="whitespace-pre-line leading-relaxed text-text/90">{hero.playstyle}</p>
