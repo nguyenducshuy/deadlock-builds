@@ -361,7 +361,7 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
                     )}
                     {h.tier && (
                       <span className="absolute right-1 top-1">
-                        <TierBadge tier={h.tier} className="h-5 w-5 rounded text-[12px] shadow-[0_1px_4px_rgba(0,0,0,0.8)] ring-1 ring-black/50 sm:h-6 sm:w-6 sm:text-[14px]" />
+                        <TierBadge tier={h.tier} className="h-6 w-6 text-[14px] shadow-[0_1px_4px_rgba(0,0,0,0.8)] sm:h-7 sm:w-7 sm:text-[16px]" />
                       </span>
                     )}
                     <span className="absolute inset-x-0 bottom-0 flex justify-center bg-gradient-to-t from-black/70 to-transparent pb-1 pt-2">
