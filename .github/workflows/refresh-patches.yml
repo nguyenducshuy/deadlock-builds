@@ -1,0 +1,17 @@
+name: Làm mới trang cập nhật
+
+# Gọi trang /patches định kỳ để Vercel dựng lại (ISR) và dịch sẵn bản mới nhất, kể cả khi chưa có ai truy cập
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - run: |
+          curl -s -o /dev/null -w "patches %{http_code}\n" https://buildlock.vercel.app/patches
+          sleep 30
+          curl -s -o /dev/null -w "patches %{http_code}\n" https://buildlock.vercel.app/patches

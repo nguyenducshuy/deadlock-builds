@@ -487,7 +487,7 @@ async function parse(r: Raw, look: Lookup): Promise<Parsed> {
 
 const loadAll = cache(async (): Promise<Parsed[]> => {
   try {
-    const res = await fetch("https://api.deadlock-api.com/v2/patches", { next: { revalidate: 3 * 3600 } });
+    const res = await fetch("https://api.deadlock-api.com/v2/patches", { next: { revalidate: 300 } });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const data = (await res.json()) as unknown;
     if (!Array.isArray(data)) return [];

@@ -4,7 +4,7 @@ import { PatchView } from "@/components/patches/PatchView";
 import { getPatch, getPatchList } from "@/lib/patches";
 import { og } from "@/lib/seo";
 
-export const revalidate = 3600;
+export const revalidate = 300;
 
 type Props = { params: Promise<{ slug: string }> };
 

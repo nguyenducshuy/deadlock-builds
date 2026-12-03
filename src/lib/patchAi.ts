@@ -14,8 +14,8 @@ const MODELS = ["gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-flash-lite-
 const TRIES = 3;
 /** Mỗi lần gọi tối đa 90 giây */
 const TIMEOUT_MS = 90_000;
-/** Trang chờ bản dịch tối đa chừng này rồi dùng tạm bản từ điển */
-const WAIT_MS = 40_000;
+/** Trang chờ bản dịch tối đa chừng này rồi dùng tạm bản từ điển (dịch tiếp ở nền, lần làm mới sau có bản AI) */
+const WAIT_MS = 15_000;
 const CHUNK = 60;
 const PARALLEL = 4;
 
