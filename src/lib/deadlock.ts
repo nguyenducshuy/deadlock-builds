@@ -199,7 +199,7 @@ const loadShopItems = unstable_cache(
     for (const item of items) if (item.tooltip?.grounded) item.tooltip.disables = movement;
     return items;
   },
-  ["shop-items-v7"],
+  ["shop-items-v9"],
   { revalidate: REVALIDATE_SECONDS },
 );
 

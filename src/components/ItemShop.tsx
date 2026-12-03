@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 import type { Item, Slot } from "@/lib/types";
 import { ItemCard } from "./ItemCard";
+import { ShopFilter, selectedLabels } from "./ShopFilter";
 import { SoulIcon } from "./tooltips";
 
 const COLUMNS: { slot: Slot; title: string; vi: string; tagline: string; head: string; tab: string }[] = [
@@ -32,34 +33,6 @@ const COLUMNS: { slot: Slot; title: string; vi: string; tagline: string; head: s
   },
 ];
 
-/** Danh mục ở đầu shop trong game, gom từ mã phân loại (shop_filters) */
-const CATEGORIES: { id: string; label: string; test: (f: string) => boolean }[] = [
-  { id: "physical", label: "Vật Lý", test: (f) => /^weapon_|^melee$|^physical_additional/.test(f) },
-  { id: "spirit", label: "Phép", test: (f) => /^spirit_(damage$|cooldown|duration|range|additional)/.test(f) },
-  {
-    id: "defense",
-    label: "Phòng Thủ",
-    test: (f) => /^(hp|regen|out_of_combat_regen|barrier|healing|lifesteal|physical_resist|spirit_resist|melee_resist|debuff_resist|slow_resist|anti_cc|invulnerability)$/.test(f),
-  },
-  { id: "mobility", label: "Cơ Động", test: (f) => /^(move_speed|sprint|stamina|jump_and_dash|teleport|stealth)$/.test(f) },
-  {
-    id: "disrupt",
-    label: "Phá Rối",
-    test: (f) => /^(bullet_vuln|spirit_vuln|anti_heal|bullet_damage_reduction|fire_rate_reduction|spirit_damage_reduction|mobility_reduction)$|^status_/.test(f),
-  },
-  { id: "active", label: "Kích Hoạt", test: () => false },
-  { id: "imbue", label: "Phù Phép", test: () => false },
-];
-
-function inCategory(item: Item, id: string) {
-  const t = item.tooltip;
-  if (!t) return false;
-  if (id === "active") return t.blocks.some((b) => b.kind === "active");
-  if (id === "imbue") return t.imbue;
-  const cat = CATEGORIES.find((c) => c.id === id)!;
-  return t.filters.some(cat.test);
-}
-
 const fold = (s: string) =>
   s
     .normalize("NFD")
@@ -69,15 +42,16 @@ const fold = (s: string) =>
 
 export function ItemShop({ items }: { items: Item[] }) {
   const [query, setQuery] = useState("");
-  const [category, setCategory] = useState<string | null>(null);
+  const [sel, setSel] = useState<Set<string>>(() => new Set());
   const [mobileSlot, setMobileSlot] = useState<Slot>("weapon");
 
   const costs = useMemo(() => Array.from(new Set(items.map((i) => i.cost ?? 0))).sort((a, b) => a - b), [items]);
   const q = fold(query.trim());
   const matches = (i: Item) =>
-    (!category || inCategory(i, category)) &&
+    // Nhiều bộ lọc: trang bị có ít nhất một công dụng đang chọn
+    (!sel.size || (i.tooltip?.traits ?? []).some((t) => sel.has(t))) &&
     (!q || fold(i.name).includes(q) || fold(i.nameAlt).includes(q) || (i.tooltip?.tags ?? []).some((t) => fold(t).includes(q)));
-  const filtering = Boolean(q || category);
+  const filtering = Boolean(q || sel.size);
 
   // Rê chuột vào một trang bị: trang bị cha (Cần có) và con (Nâng cấp thành) sáng lên, còn lại mờ đi
   const [hovered, setHovered] = useState<Item | null>(null);
@@ -90,7 +64,7 @@ export function ItemShop({ items }: { items: Item[] }) {
 
   return (
     <div className="space-y-4">
-      <div className="paper z-20 flex lg:sticky lg:top-[72px] flex-wrap items-center gap-3 rounded-xl p-2.5 backdrop-blur-xl">
+      <div className="paper relative z-20 flex lg:sticky lg:top-[72px] flex-wrap items-center gap-3 rounded-xl p-2.5 backdrop-blur-xl">
         <div className="relative min-w-0 flex-1 sm:max-w-md">
           <svg viewBox="0 0 24 24" className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted" fill="none" stroke="currentColor" strokeWidth="2.4" aria-hidden>
             <circle cx="11" cy="11" r="7" />
@@ -104,29 +78,17 @@ export function ItemShop({ items }: { items: Item[] }) {
             onChange={(e) => setQuery(e.target.value)}
           />
         </div>
-        <div className="flex flex-wrap gap-1">
-          {CATEGORIES.map((c) => (
-            <button
-              key={c.id}
-              type="button"
-              onClick={() => setCategory(category === c.id ? null : c.id)}
-              className={`rounded-lg px-3 py-1.5 text-sm font-bold transition ${
-                category === c.id ? "bg-gold text-[#17130b] shadow" : "bg-white/5 text-text/75 hover:bg-white/10 hover:text-white"
-              }`}
-            >
-              {c.label}
-            </button>
-          ))}
-        </div>
+        <ShopFilter value={sel} onChange={setSel} />
         {filtering && (
           <span className="flex items-center gap-2 text-sm text-text/70">
             {found} kết quả
+            {sel.size > 0 && <span className="hidden max-w-[260px] truncate text-text/50 xl:inline">· {selectedLabels(sel).join(", ")}</span>}
             <button
               type="button"
               className="text-gold hover:underline"
               onClick={() => {
                 setQuery("");
-                setCategory(null);
+                setSel(new Set());
               }}
             >
               Xoá lọc

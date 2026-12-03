@@ -131,6 +131,8 @@ export type ItemTooltip = {
   filters: string[];
   /** Các kỹ năng di chuyển bị vô hiệu */
   disables: AbilityRef[];
+  /** Công dụng suy từ thông số (bullet_def, anti_heal, …) để lọc trong shop */
+  traits: string[];
 };
 
 export type AbilityTooltip = {

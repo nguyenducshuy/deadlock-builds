@@ -445,6 +445,7 @@ export function buildItemTooltip(r: Raw): ItemTooltip {
     imbue: Boolean(r.imbue),
     filters: arr(r.shop_filters).map(str).filter(Boolean),
     disables: [],
+    traits: itemTraits(r, props, blocks.some((b) => b.kind === "active")),
   };
 }
 
@@ -527,4 +528,113 @@ export function buildAbilityTooltip(r: Raw): AbilityTooltip {
     bossScale: boss,
     extras: extraStats(props, shown),
   };
+}
+
+/**
+ * Bộ lọc shop như trong game, nhưng suy từ thông số trang bị (shop_filters của API quá thưa).
+ * Mỗi mục gồm cả chỉ số trực tiếp lẫn hiệu ứng phục vụ cùng mục đích
+ * (vd. Kháng Đạn = kháng đạn, phản / làm lệch đạn, né đạn, làm chậm tốc bắn của địch).
+ * keys: tên thông số khác 0; neg / pos: chỉ tính khi giá trị âm / dương;
+ * filters: mã shop_filters của game; name: tên tiếng Anh; skip: bỏ nếu trang bị có thông số này.
+ */
+type TraitRule = { keys?: RegExp; neg?: RegExp; pos?: RegExp; filters?: RegExp; name?: RegExp; skip?: RegExp };
+
+const TRAIT_RULES: Record<string, TraitRule> = {
+  // ----- Vật Lý -----
+  weapon_damage: {
+    keys: /^(BaseAttackDamagePercent\w*|CloseRangeBonusWeaponPower|LongRangeBonusWeaponPower|HeadShotBonusDamage|CritDamagePercent|WeaponDamagePerStack|WeaponPowerPerStack|AmbushBonusWeaponDamage|NonPlayerBonusWeaponPower)$/,
+    filters: /^weapon_damage$/,
+  },
+  weapon_ammo: { keys: /^(BonusClipSize\w*|AmmoReloadPercent|ReloadSpeedMultipler|BonusClipPerKill|ActiveReloadPercent|BonusShotsDuration)$/, filters: /^weapon_ammo$/ },
+  weapon_fire_rate: { keys: /^(BonusFireRate|FireRateBonus|FireRatePerKill|ActivatedFireRate|ActiveBonusFireRate|FervorFireRate|FireRateWhileSliding)$/, filters: /^weapon_fire_rate$/ },
+  weapon_bullet_speed: { keys: /^(BonusBulletSpeedPercent|ProcBulletVelocity)$/, filters: /^weapon_bullet_speed$/ },
+  weapon_range: { keys: /^(BonusAttackRangePercent|BonusZoomPercent)$/, filters: /^weapon_range$/ },
+  melee: { keys: /^(BonusMeleeDamagePercent|BonusHeavyMeleeDamage|HeavyMeleeMultiplier|LightMeleeCooldownMult|MeleeDistanceScale)$/, filters: /^melee$/ },
+  physical_additional: { keys: /^(ProcBaseAttackDamagePercent\w*|RicochetDamagePercent|BulletSplitShot)$/, filters: /^physical_additional/ },
+  // ----- Phép -----
+  spirit_power: {
+    keys: /^(TechPower|SpiritPower|SpiritPowerInnate|BonusSpirit|ImbuedTechPower|TechPowerPercent|AmbushBonusTechPower|TechPowerGain|BonusSpiritForChargedAbilities)$/,
+    filters: /^spirit_power/,
+  },
+  spirit_cooldown: {
+    keys: /^(CooldownReduction|CooldownReductionOnChargedAbilities|CooldownReductionOnHit\w*|CooldownReductionPerHit|CooldownReductionOnProc|CooldownBetweenChargeReduction|ItemCooldownReduction|UltimateCooldownReduction|ImbuedCooldownReduction|BonusAbilityCharges\w*|EnableAbilityCharges)$/,
+    filters: /^spirit_cooldown/,
+  },
+  spirit_duration: { keys: /^BonusAbilityDurationPercent$/, filters: /^spirit_duration/ },
+  spirit_range: { keys: /^(TechRangeMultiplier\w*|TechRadiusMultiplier\w*|StackingTechRa\w+)$/, filters: /^spirit_range/ },
+  spirit_damage: {
+    keys: /^(SpiritDamage|ProcBonusMagicDamage|BulletsBonusMagicDamage|DamagePerChain|ExplosionDamage|ImpactDamage|DamagePulseAmount|DPS|TechDamagePercent|MagicIncreasePerStack)$/,
+    filters: /^spirit_(damage$|additional_damage$)/,
+  },
+  spirit_pct: {
+    keys: /^(CurrentHealthDamage|MaxHealthDamage|MaxHPDamage|DotHealthPercent|MaxHealthPercentAsDPS|HealthPctDamage)$/,
+    filters: /^spirit_additional_damage_pct$/,
+  },
+  // ----- Phòng Thủ -----
+  hp: { pos: /^(BonusHealth|BonusBaseHealth)$/, filters: /^hp$/ },
+  regen: { keys: /^(BonusHealthRegen|Regeneration|TotalHealthRegen)$/, filters: /^regen$/ },
+  out_of_combat_regen: { keys: /^(OutOfCombatHealthRegen|HealLifePercentOutOfCombat)$/, filters: /^out_of_combat_regen$/ },
+  barrier: { keys: /^(\w*CombatBarrier|BarrierDuration)$/, filters: /^barrier$/ },
+  healing: {
+    keys: /^(HealAmount|HealPercentAmount|HealOnActivate|HealOnKill|HealOnSuccess|HealOnVeil|HealPerStack|HealFromHero|HealAmpCastPercent|HealAmpRegenPercent|HealingPerCast|MinHeal|HealPercentPerHeadshot|LifestrikeHeal|ParrySuccessHealPercentage)$/,
+    filters: /^healing$/,
+  },
+  lifesteal: { keys: /^(\w*Lifesteal\w*|HealthStealPctHero)$/, filters: /^lifesteal$/ },
+  bullet_def: {
+    keys: /^(BulletResist|BuffBulletResist|BulletResistBelowThreshold|BulletResistPerStack|BulletDamageReflectedPct|BulletProcDeflectionPercent|DeflectionPercent|EvasionWhileSliding|FireRateSlow)$/,
+    filters: /^physical_resist$/,
+  },
+  spirit_def: {
+    keys: /^(TechResist|BuffTechResist|TechResistBelowThreshold|SpiritDamageReflectedPct|SpellParryDuration|SilenceDuration|TechDamageReduction|TechPowerReduction|SpiritDamageReductionProc)$/,
+    filters: /^spirit_resist$/,
+  },
+  melee_def: { keys: /^(MeleeResistPercent|ParryCooldownReduction|LightMeleeReduction)$/, filters: /^melee_resist$/ },
+  debuff_resist: { keys: /^(StatusResistancePercent|FervorStatusResistancePercent|InnateStatusResistancePercent)$/, filters: /^debuff_resist$/ },
+  slow_resist: { keys: /^SlowResistancePercent$/, filters: /^slow_resist$/ },
+  anti_cc: { keys: /^StatusImmuneDuration$/, filters: /^anti_cc$/ },
+  invulnerability: { keys: /^DeathImmunityDuration$/, filters: /^invulnerability$/ },
+  // ----- Cơ Động -----
+  move_speed: { keys: /^(BonusMoveSpeed|ActiveBonusMoveSpeed|BuffMoveSpeedBonus|FervorMovespeed|MoveWhileShooting\w*|FlyMoveSpeed)$/, filters: /^move_speed$/ },
+  sprint: { keys: /^(BonusSprintSpeed|StackingBonusSprintSpeed)$/, filters: /^sprint$/ },
+  stamina: { keys: /^(Stamina|MaxStaminaRestore)$/, pos: /^StaminaCooldownReduction$/, filters: /^stamina$/ },
+  jump_and_dash: { keys: /^(AirControl\w*|SlideScale|JumpVelocityHidden)$/, filters: /^jump_and_dash$/ },
+  teleport: { filters: /^teleport$/ },
+  stealth: { keys: /^(InvisDuration|InvisFadeToDuration)$/, filters: /^stealth$/ },
+  // ----- Phá Rối -----
+  anti_heal: { keys: /^HealAmpReceivePenaltyPercent$/, filters: /^anti_heal$/, skip: /^DeathImmunityDuration$/ },
+  bullet_vuln: { keys: /^(BulletArmorReduction|BulletResistReduction|ResistStealAmount)$/, filters: /^bullet_vuln$/ },
+  spirit_vuln: { keys: /^(TechArmorDamageReduction|MagicResistReduction|ResistStealAmount)$/, filters: /^spirit_vuln$/ },
+  bullet_damage_reduction: { neg: /^OutgoingDamagePenaltyPercent$/, filters: /^bullet_damage_reduction$/, skip: /^StartingGold$/ },
+  fire_rate_reduction: { keys: /^FireRateSlow$/, filters: /^fire_rate_reduction$/ },
+  spirit_damage_reduction: { keys: /^(TechDamageReduction|TechPowerReduction)$/, neg: /^OutgoingDamagePenaltyPercent$/, filters: /^spirit_damage_reduction$/, skip: /^StartingGold$/ },
+  slow: { keys: /^(SlowPercent|MovementSpeedSlow|MaxSlowPercent|DazeMoveSpeed)$/, neg: /^GroundDashReductionPercent$/, filters: /^mobility_reduction$/ },
+  status_stun: { keys: /^(StunDuration|FreezeDuration)$/, filters: /^status_stun$/ },
+  status_disarm: { keys: /^DisarmDuration$/, filters: /^status_disarm$/, name: /Disarm/ },
+  status_silence: { keys: /^SilenceDuration$/, filters: /^status_silence$/, name: /Silence/ },
+  status_curse: { filters: /^status_curse$/ },
+  status_immobilize: { keys: /^TetherDuration$/, filters: /^status_immobilize$/ },
+};
+
+function itemTraits(r: Raw, props: Record<string, unknown>, hasActive: boolean): string[] {
+  const vals = Object.entries(props)
+    .map(([k, p]) => [k, parseFloat(str(obj(p).value))] as const)
+    .filter(([, v]) => Number.isFinite(v) && v !== 0);
+  const keys = vals.map(([k]) => k);
+  const filters = arr(r.shop_filters).map(str);
+  const name = str(r.name);
+  const out = Object.entries(TRAIT_RULES)
+    .filter(([, t]) => {
+      if (t.skip && keys.some((k) => t.skip!.test(k))) return false;
+      return (
+        (t.keys && keys.some((k) => t.keys!.test(k))) ||
+        (t.pos && vals.some(([k, v]) => v > 0 && t.pos!.test(k))) ||
+        (t.neg && vals.some(([k, v]) => v < 0 && t.neg!.test(k))) ||
+        (t.filters && filters.some((f) => t.filters!.test(f))) ||
+        (t.name && t.name.test(name))
+      );
+    })
+    .map(([id]) => id);
+  if (hasActive) out.push("active");
+  if (r.imbue) out.push("imbue");
+  return out;
 }
