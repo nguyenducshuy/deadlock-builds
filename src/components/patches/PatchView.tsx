@@ -75,6 +75,38 @@ function Row({ c, en, neutral = false }: { c: Change; en: boolean; neutral?: boo
   );
 }
 
+/** Các nhóm thay đổi của một tướng / trang bị (theo kỹ năng) — dùng ở trang Cập nhật và tab Cập nhật của tướng */
+export function EntityGroups({ e, en, className = "" }: { e: Entity; en: boolean; className?: string }) {
+  return (
+    <div className={`space-y-3 ${className}`}>
+      {e.groups.map((g, i) => (
+        <div key={i}>
+          {g.label ? (
+            <div className="mb-1.5 flex items-center gap-2">
+              {g.icon && (
+                <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-gradient-to-b from-[#2b4a40] to-[#13221d] ring-1 ring-white/15">
+                  <img src={img(g.icon, 64)} alt="" className="h-6 w-6 object-contain" loading="lazy" />
+                </span>
+              )}
+              <div className="min-w-0">
+                {g.slot && <div className="text-[10px] font-bold uppercase tracking-wider text-gold/80">{g.slot === 4 ? "Kỹ năng 4 · Tối thượng" : `Kỹ năng ${g.slot}`}</div>}
+                <div className="truncate text-sm font-bold leading-tight text-white/90">{g.label}</div>
+              </div>
+            </div>
+          ) : (
+            e.type === "hero" && e.groups.length > 1 && <div className="mb-1.5 text-[10px] font-bold uppercase tracking-wider text-text/50">Chỉ số tướng</div>
+          )}
+          <ul className="space-y-1">
+            {g.changes.map((c, j) => (
+              <Row key={j} c={c} en={en} />
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
+  );
+}
+
 function EntityCard({ e, en }: { e: Entity; en: boolean }) {
   const k = KIND[e.verdict];
   return (
@@ -99,32 +131,7 @@ function EntityCard({ e, en }: { e: Entity; en: boolean }) {
           </Link>
         )}
       </header>
-      <div className="mt-3 space-y-3">
-        {e.groups.map((g, i) => (
-          <div key={i}>
-            {g.label ? (
-              <div className="mb-1.5 flex items-center gap-2">
-                {g.icon && (
-                  <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-gradient-to-b from-[#2b4a40] to-[#13221d] ring-1 ring-white/15">
-                    <img src={img(g.icon, 64)} alt="" className="h-6 w-6 object-contain" loading="lazy" />
-                  </span>
-                )}
-                <div className="min-w-0">
-                  {g.slot && <div className="text-[10px] font-bold uppercase tracking-wider text-gold/80">{g.slot === 4 ? "Kỹ năng 4 · Tối thượng" : `Kỹ năng ${g.slot}`}</div>}
-                  <div className="truncate text-sm font-bold leading-tight text-white/90">{g.label}</div>
-                </div>
-              </div>
-            ) : (
-              e.type === "hero" && e.groups.length > 1 && <div className="mb-1.5 text-[10px] font-bold uppercase tracking-wider text-text/50">Chỉ số tướng</div>
-            )}
-            <ul className="space-y-1">
-              {g.changes.map((c, j) => (
-                <Row key={j} c={c} en={en} />
-              ))}
-            </ul>
-          </div>
-        ))}
-      </div>
+      <EntityGroups e={e} en={en} className="mt-3" />
     </article>
   );
 }

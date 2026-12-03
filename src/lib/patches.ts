@@ -648,3 +648,20 @@ export async function getPatch(slug: string): Promise<{ patch: Patch; newer: Pat
     older: pick(all.slice(i + 1).find((x) => x.hasPage)),
   };
 }
+
+/** Một bản cập nhật có đổi tướng này: thông tin bản + các thay đổi của tướng */
+export type HeroPatch = Pick<PatchSummary, "slug" | "title" | "date" | "kind"> & { entity: Entity };
+
+/** Các thay đổi của một tướng qua từng bản cập nhật (mới nhất trước) */
+export async function getHeroPatches(heroId: number, limit = 20): Promise<HeroPatch[]> {
+  const key = `h${heroId}`;
+  const list = (await getPatchList()).filter((p) => p.hasPage && p.heroKeys.includes(key)).slice(0, limit);
+  const out = await Promise.all(
+    list.map(async (s) => {
+      const r = await getPatch(s.slug).catch(() => null);
+      const entity = r?.patch.entities.find((e) => e.key === key);
+      return entity ? { slug: s.slug, title: s.title, date: s.date, kind: s.kind, entity } : null;
+    }),
+  );
+  return out.filter((x): x is HeroPatch => x !== null);
+}

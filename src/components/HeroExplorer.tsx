@@ -10,6 +10,7 @@ import { HeroBuilds } from "./build/HeroBuilds";
 import { Difficulty } from "./Difficulty";
 import { HeroItems } from "./HeroItems";
 import { HeroMatchups } from "./HeroMatchups";
+import { HeroPatches } from "./HeroPatches";
 import { StatPanel, type PanelId } from "./HeroStatPanels";
 import { Hover } from "./Hover";
 import { TierBadge } from "./TierBadge";
@@ -146,7 +147,7 @@ function Section({ id, title, action, children }: { id?: string; title: string; 
   );
 }
 
-const INFO_TABS = ["hero-builds", "ky-nang", "trang-bi", "counter", "duo", "gioi-thieu"] as const;
+const INFO_TABS = ["hero-builds", "ky-nang", "trang-bi", "counter", "duo", "cap-nhat", "gioi-thieu"] as const;
 type InfoTab = (typeof INFO_TABS)[number];
 
 /** Màn hình rộng (lg): bảng chỉ số mở khi rê chuột; hẹp hơn thì là khung trượt, chỉ bật/tắt khi bấm */
@@ -265,6 +266,7 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
     { id: "trang-bi", label: "Trang bị" },
     { id: "counter", label: "Counter" },
     { id: "duo", label: "Duo" },
+    { id: "cap-nhat", label: "Cập nhật" },
     ...(hasAbout ? [{ id: "gioi-thieu" as const, label: hero.lore ? "Lối chơi & tiểu sử" : "Lối chơi" }] : []),
   ];
   const [tab, setTab] = useState<InfoTab>("hero-builds");
@@ -596,6 +598,13 @@ export function HeroExplorer({ heroes, initial }: { heroes: HeroTile[]; initial:
         {(tab === "counter" || tab === "duo") && (
           <div id={`panel-${tab}`} role="tabpanel" aria-labelledby={`tab-${tab}`}>
             <HeroMatchups mode={tab} heroId={hero.id} heroName={hero.name} heroes={heroes} onSelect={select} />
+          </div>
+        )}
+
+        {/* Cập nhật: thay đổi của tướng qua từng phiên bản, chỉ tải khi mở tab */}
+        {tab === "cap-nhat" && (
+          <div id="panel-cap-nhat" role="tabpanel" aria-labelledby="tab-cap-nhat">
+            <HeroPatches heroId={hero.id} heroName={hero.name} />
           </div>
         )}
 
