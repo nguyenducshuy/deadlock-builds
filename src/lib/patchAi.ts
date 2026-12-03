@@ -172,6 +172,8 @@ export async function aiTranslate(slug: string, lines: AiLine[], ctx: AiContext)
   );
   // Quá WAIT_MS → trả phần đã dịch (còn lại dùng bản từ điển), việc dịch chạy tiếp ở nền và lưu cache cho lần sau
   const done = await Promise.race([job.then(() => true), sleep(WAIT_MS).then(() => false)]);
-  if (!done) after(() => job);
+  // Lúc build (dựng sẵn trang) không chờ dịch nền: after() sẽ giữ trang tới khi xong → quá 60 giây là build hỏng.
+  // Phần còn thiếu được dịch ở lần làm mới trang (ISR) hoặc cron keepalive.
+  if (!done && process.env.NEXT_PHASE !== "phase-production-build") after(() => job);
   return out.size ? new Map(out) : null;
 }
