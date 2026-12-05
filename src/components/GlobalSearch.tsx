@@ -5,7 +5,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import type { SearchEntry } from "@/app/api/search/route";
 import { img } from "@/lib/img";
-import { fold, hasAllWords } from "@/lib/searchText";
+import { SEP, fold, hasAllWords } from "@/lib/searchText";
 import type { Item } from "@/lib/types";
 import { SLOT_STYLE } from "./ItemIcon";
 import { AbilityTooltipCard, ItemTooltipCard, SoulIcon } from "./tooltips";
@@ -84,7 +84,7 @@ function score(e: { n: string; s: string; t: string }, q: string) {
   if (e.n.includes(` ${q}`)) return 1;
   if (e.n.includes(q)) return 2;
   if (e.s.includes(q)) return 3;
-  if (hasAllWords(`${e.n} ${e.s}`, q)) return 4;
+  if (hasAllWords(e.n + SEP + e.s, q)) return 4;
   if (e.t && hasAllWords(e.t, q)) return 5;
   return -1;
 }
@@ -223,10 +223,12 @@ export function GlobalSearch() {
                   value={q}
                   onChange={(e) => setQ(e.target.value)}
                   onKeyDown={(e) => {
+                    // Đang gõ dở bằng bộ gõ (IME): Enter / mũi tên thuộc về bộ gõ
+                    if (e.nativeEvent.isComposing) return;
                     if (e.key === "Escape") close();
                     else if (e.key === "ArrowDown") {
                       e.preventDefault();
-                      setSel((i) => Math.min(i + 1, results.length - 1));
+                      setSel((i) => Math.max(0, Math.min(i + 1, results.length - 1)));
                     } else if (e.key === "ArrowUp") {
                       e.preventDefault();
                       setSel((i) => Math.max(i - 1, 0));
@@ -303,7 +305,7 @@ export function GlobalSearch() {
                           )}
                           {st && e.tier ? (
                             <span className={`absolute bottom-0 right-0 rounded-tl rounded-br-md bg-black/75 px-1 text-[9px] font-black leading-[13px] ${st.text}`}>
-                              {["I", "II", "III", "IV"][e.tier - 1]}
+                              {["I", "II", "III", "IV", "V"][e.tier - 1]}
                             </span>
                           ) : null}
                         </span>

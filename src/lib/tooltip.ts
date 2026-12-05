@@ -548,9 +548,10 @@ export function buildAbilityTooltip(r: Raw): AbilityTooltip {
 }
 
 /**
- * Bộ lọc shop như trong game, nhưng suy từ thông số trang bị (shop_filters của API quá thưa).
- * Mỗi mục gồm cả chỉ số trực tiếp lẫn hiệu ứng phục vụ cùng mục đích
- * (vd. Kháng Đạn = kháng đạn, phản / làm lệch đạn, né đạn, làm chậm tốc bắn của địch).
+ * Bộ lọc shop như trong game. Game tự sinh bộ lọc (m_eGeneratedShopFilters) từ loại thông số trang bị cho
+ * (provided_property_type) rồi cộng thêm m_eAdditionalShopFilters (= shop_filters của API, rất thưa).
+ * Ở đây suy lại theo tên thông số; chỉ tính đúng chỉ số của mục đó như game, không gộp hiệu ứng "cùng mục đích"
+ * (vd. Kháng Vật Lý chỉ là kháng đạn, không gồm phản đạn / né đạn / làm chậm tốc bắn của địch).
  * keys: tên thông số khác 0; neg / pos: chỉ tính khi giá trị âm / dương;
  * filters: mã shop_filters của game; name: tên tiếng Anh; skip: bỏ nếu trang bị có thông số này.
  */
@@ -598,11 +599,11 @@ const TRAIT_RULES: Record<string, TraitRule> = {
   },
   lifesteal: { keys: /^(\w*Lifesteal\w*|HealthStealPctHero)$/, filters: /^lifesteal$/ },
   bullet_def: {
-    keys: /^(BulletResist|BuffBulletResist|BulletResistBelowThreshold|BulletResistPerStack|BulletDamageReflectedPct|BulletProcDeflectionPercent|DeflectionPercent|EvasionWhileSliding|FireRateSlow)$/,
+    keys: /^(BulletResist|BuffBulletResist|BulletResistBelowThreshold|BulletResistPerStack)$/,
     filters: /^physical_resist$/,
   },
   spirit_def: {
-    keys: /^(TechResist|BuffTechResist|TechResistBelowThreshold|SpiritDamageReflectedPct|SpellParryDuration|SilenceDuration|TechDamageReduction|TechPowerReduction|SpiritDamageReductionProc)$/,
+    keys: /^(TechResist|BuffTechResist|TechResistBelowThreshold|TechArmorGain)$/,
     filters: /^spirit_resist$/,
   },
   melee_def: { keys: /^(MeleeResistPercent|ParryCooldownReduction|LightMeleeReduction)$/, filters: /^melee_resist$/ },
@@ -618,7 +619,7 @@ const TRAIT_RULES: Record<string, TraitRule> = {
   teleport: { filters: /^teleport$/ },
   stealth: { keys: /^(InvisDuration|InvisFadeToDuration)$/, filters: /^stealth$/ },
   // ----- Phá Rối -----
-  anti_heal: { keys: /^HealAmpReceivePenaltyPercent$/, filters: /^anti_heal$/, skip: /^DeathImmunityDuration$/ },
+  anti_heal: { keys: /^(HealAmpReceivePenaltyPercent|HealAmpRegenPenaltyPercent)$/, filters: /^anti_heal$/, skip: /^DeathImmunityDuration$/ },
   bullet_vuln: { keys: /^(BulletArmorReduction|BulletResistReduction|ResistStealAmount)$/, filters: /^bullet_vuln$/ },
   spirit_vuln: { keys: /^(TechArmorDamageReduction|MagicResistReduction|ResistStealAmount)$/, filters: /^spirit_vuln$/ },
   bullet_damage_reduction: { neg: /^OutgoingDamagePenaltyPercent$/, filters: /^bullet_damage_reduction$/, skip: /^StartingGold$/ },

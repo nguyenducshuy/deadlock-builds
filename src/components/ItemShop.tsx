@@ -3,10 +3,10 @@
 import { useEffect, useMemo, useState } from "react";
 import type { Item, Slot } from "@/lib/types";
 import { ItemCard } from "./ItemCard";
-import { ShopFilter, selectedLabels } from "./ShopFilter";
+import { AndOrSwitch, ShopFilter, selectedGroups } from "./ShopFilter";
 import { SoulIcon } from "./tooltips";
 import { itemSlug } from "@/lib/slug";
-import { fold, hasAllWords, itemSearchText } from "@/lib/searchText";
+import { SEP, fold, hasAllWords, itemSearchText } from "@/lib/searchText";
 
 const COLUMNS: { slot: Slot; title: string; vi: string; tagline: string; head: string; tab: string }[] = [
   {
@@ -60,15 +60,19 @@ export function ItemShop({ items: lite }: { items: Item[] }) {
   );
   const [query, setQuery] = useState("");
   const [sel, setSel] = useState<Set<string>>(() => new Set());
+  // Như công tắc VÀ / HOẶC trong shop của game; mặc định HOẶC
+  const [andMode, setAndMode] = useState(false);
+  const groups = useMemo(() => selectedGroups(sel), [sel]);
   const [mobileSlot, setMobileSlot] = useState<Slot>("weapon");
 
   const costs = useMemo(() => Array.from(new Set(items.map((i) => i.cost ?? 0))).sort((a, b) => a - b), [items]);
   const q = fold(query.trim());
   // Tên + chữ trong tooltip (bỏ dấu): tìm được theo công dụng, vd "giảm hồi máu"
-  const texts = useMemo(() => new Map(items.map((i) => [i.id, `${fold(i.name)} ${fold(i.nameAlt)} ${itemSearchText(i)}`])), [items]);
+  const texts = useMemo(() => new Map(items.map((i) => [i.id, [fold(i.name), fold(i.nameAlt), itemSearchText(i)].join(SEP)])), [items]);
+  const hasGroup = (i: Item, g: { ids: string[] }) => (i.tooltip?.traits ?? []).some((t) => g.ids.includes(t));
   const matches = (i: Item) =>
-    // Nhiều bộ lọc: trang bị có ít nhất một công dụng đang chọn
-    (!sel.size || (i.tooltip?.traits ?? []).some((t) => sel.has(t))) &&
+    // Nhiều bộ lọc: HOẶC = khớp ít nhất một, VÀ = khớp tất cả (cả một nhóm được chọn tính là một bộ lọc)
+    (!groups.length || (andMode ? groups.every((g) => hasGroup(i, g)) : groups.some((g) => hasGroup(i, g)))) &&
     (!q || hasAllWords(texts.get(i.id) ?? "", q));
   const filtering = Boolean(q || sel.size);
 
@@ -98,10 +102,11 @@ export function ItemShop({ items: lite }: { items: Item[] }) {
           />
         </div>
         <ShopFilter value={sel} onChange={setSel} />
+        {groups.length > 1 && <AndOrSwitch and={andMode} onChange={setAndMode} />}
         {filtering && (
           <span className="flex items-center gap-2 text-sm text-text/70">
             {found} kết quả
-            {sel.size > 0 && <span className="hidden max-w-[260px] truncate text-text/50 xl:inline">· {selectedLabels(sel).join(", ")}</span>}
+            {sel.size > 0 && <span className="hidden max-w-[260px] truncate text-text/50 xl:inline">· {groups.map((g) => g.label).join(andMode ? " + " : ", ")}</span>}
             <button
               type="button"
               className="text-gold hover:underline"

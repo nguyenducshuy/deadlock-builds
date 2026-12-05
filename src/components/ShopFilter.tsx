@@ -1,165 +1,10 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { SHOP_MENUS, filterLeaves, menuLeaves, type FilterNode } from "@/lib/shopFilters";
 
-/** Một mục lọc; mục lá có id trùng mã công dụng (traits) suy ra ở lib/tooltip.ts */
-type Node = { id: string; label: string; hint?: string; children?: Node[] };
-type Menu = { id: string; label: string; bg: string; ink: string; nodes: Node[] };
-
-/** Bộ lọc giống shop trong game: mỗi danh mục một menu thả xuống, có mục cha / con */
-export const SHOP_MENUS: Menu[] = [
-  {
-    id: "physical",
-    label: "Vật Lý",
-    bg: "#c2622b",
-    ink: "#fff",
-    nodes: [
-      {
-        id: "g-gun",
-        label: "Cải Thiện Súng",
-        children: [
-          { id: "weapon_damage", label: "Sát Thương Vũ Khí" },
-          { id: "weapon_ammo", label: "Đạn" },
-          { id: "weapon_fire_rate", label: "Tốc Độ Bắn" },
-          { id: "weapon_bullet_speed", label: "Tốc Độ Đạn" },
-          { id: "weapon_range", label: "Tầm" },
-        ],
-      },
-      { id: "melee", label: "Cận Chiến", hint: "Tăng sát thương cận chiến" },
-      { id: "physical_additional", label: "Sát Thương Vật Lý Cộng Thêm" },
-    ],
-  },
-  {
-    id: "spirit",
-    label: "Phép",
-    bg: "#8a55c9",
-    ink: "#fff",
-    nodes: [
-      {
-        id: "g-ability",
-        label: "Cải Thiện Kỹ Năng",
-        children: [
-          { id: "spirit_power", label: "Sức Mạnh Phép" },
-          { id: "spirit_cooldown", label: "Hồi Chiêu & Lượt Dùng" },
-          { id: "spirit_duration", label: "Thời Gian" },
-          { id: "spirit_range", label: "Tầm" },
-        ],
-      },
-      {
-        id: "g-spirit-dmg",
-        label: "Sát Thương Cộng Thêm",
-        children: [
-          { id: "spirit_damage", label: "Sát Thương Phép" },
-          { id: "spirit_pct", label: "Sát Thương Theo % Máu" },
-        ],
-      },
-    ],
-  },
-  {
-    id: "defense",
-    label: "Phòng Thủ",
-    bg: "#2c9149",
-    ink: "#fff",
-    nodes: [
-      {
-        id: "g-health",
-        label: "Máu",
-        children: [
-          { id: "hp", label: "Máu" },
-          { id: "regen", label: "Hồi Phục" },
-          { id: "out_of_combat_regen", label: "Hồi Máu Ngoài Giao Tranh" },
-          { id: "barrier", label: "Lá Chắn" },
-          { id: "healing", label: "Hồi Máu" },
-          { id: "lifesteal", label: "Hút Máu" },
-        ],
-      },
-      {
-        id: "g-resist",
-        label: "Kháng",
-        children: [
-          { id: "bullet_def", label: "Kháng Đạn", hint: "Kháng đạn, phản / làm lệch / né đạn, làm chậm tốc bắn của địch" },
-          { id: "spirit_def", label: "Kháng Phép", hint: "Kháng phép, phản / đỡ phép, câm lặng, giảm sát thương & sức mạnh phép của địch" },
-          { id: "melee_def", label: "Kháng Cận Chiến", hint: "Kháng cận chiến, đỡ đòn, giảm đánh thường của địch" },
-          { id: "debuff_resist", label: "Kháng Hiệu Ứng Bất Lợi" },
-          { id: "slow_resist", label: "Kháng Làm Chậm" },
-        ],
-      },
-      { id: "anti_cc", label: "Chống Khống Chế" },
-      { id: "invulnerability", label: "Miễn Nhiễm Sát Thương" },
-    ],
-  },
-  {
-    id: "mobility",
-    label: "Cơ Động",
-    bg: "#2b88c9",
-    ink: "#fff",
-    nodes: [
-      {
-        id: "g-move",
-        label: "Di Chuyển",
-        children: [
-          { id: "move_speed", label: "Tốc Độ Di Chuyển" },
-          { id: "sprint", label: "Chạy Nước Rút" },
-          { id: "stamina", label: "Thể Lực" },
-          { id: "jump_and_dash", label: "Nhảy / Lướt / Trượt" },
-        ],
-      },
-      { id: "teleport", label: "Dịch Chuyển" },
-      { id: "stealth", label: "Tàng Hình" },
-    ],
-  },
-  {
-    id: "disrupt",
-    label: "Phá Rối",
-    bg: "#d9a21c",
-    ink: "#1d1606",
-    nodes: [
-      { id: "anti_heal", label: "Giảm Hồi Máu", hint: "Giảm hồi máu của địch" },
-      { id: "bullet_vuln", label: "Xuyên Giáp", hint: "Giảm kháng đạn của địch (điểm yếu vật lý)" },
-      { id: "spirit_vuln", label: "Xuyên Phép", hint: "Giảm kháng phép của địch (điểm yếu phép)" },
-      {
-        id: "g-reduce",
-        label: "Giảm Trừ",
-        children: [
-          {
-            id: "g-gun-reduce",
-            label: "Giảm Sức Súng",
-            children: [
-              { id: "bullet_damage_reduction", label: "Giảm Sát Thương Đạn" },
-              { id: "fire_rate_reduction", label: "Giảm Tốc Độ Bắn" },
-            ],
-          },
-          { id: "spirit_damage_reduction", label: "Giảm Sát Thương Phép" },
-          { id: "slow", label: "Làm Chậm" },
-        ],
-      },
-      {
-        id: "g-status",
-        label: "Hiệu Ứng Trạng Thái",
-        children: [
-          { id: "status_stun", label: "Choáng" },
-          { id: "status_disarm", label: "Tước Vũ Khí" },
-          { id: "status_silence", label: "Câm Lặng" },
-          { id: "status_curse", label: "Nguyền Rủa" },
-          { id: "status_immobilize", label: "Bất Động" },
-        ],
-      },
-    ],
-  },
-  {
-    id: "other",
-    label: "Khác",
-    bg: "#9c6b4a",
-    ink: "#fff",
-    nodes: [
-      { id: "active", label: "Trang Bị Kích Hoạt" },
-      { id: "imbue", label: "Trang Bị Phù Phép" },
-    ],
-  },
-];
-
-const leaves = (n: Node): string[] => (n.children ? n.children.flatMap(leaves) : [n.id]);
-const menuLeaves = (m: Menu) => m.nodes.flatMap(leaves);
+type Node = FilterNode;
+const leaves = filterLeaves;
 
 /** Ô tích 3 trạng thái: trống / một phần / đủ */
 function Box({ state, ink, bg }: { state: "none" | "some" | "all"; ink: string; bg: string }) {
@@ -284,15 +129,43 @@ export function ShopFilter({ value, onChange }: { value: Set<string>; onChange: 
   );
 }
 
-/** Tên các mục đang chọn (hiện cạnh số kết quả) */
-export function selectedLabels(value: Set<string>) {
-  const out: string[] = [];
+/**
+ * Các bộ lọc đang chọn, gom theo mục cao nhất được chọn đủ: chọn cả nhóm "Cải Thiện Súng" tính là một bộ lọc
+ * (chế độ VÀ không bắt trang bị phải có đủ 5 mục con).
+ */
+export function selectedGroups(value: Set<string>) {
+  const out: { label: string; ids: string[] }[] = [];
   const walk = (nodes: Node[]) =>
     nodes.forEach((n) => {
       const ids = leaves(n);
-      if (ids.every((id) => value.has(id))) out.push(n.label);
+      if (ids.every((id) => value.has(id))) out.push({ label: n.label, ids });
       else if (n.children) walk(n.children);
     });
-  SHOP_MENUS.forEach((m) => (menuLeaves(m).every((id) => value.has(id)) ? out.push(m.label) : walk(m.nodes)));
+  SHOP_MENUS.forEach((m) => {
+    const ids = menuLeaves(m);
+    if (ids.every((id) => value.has(id))) out.push({ label: m.label, ids });
+    else walk(m.nodes);
+  });
   return out;
+}
+
+/** Công tắc VÀ / HOẶC như trong game */
+export function AndOrSwitch({ and, onChange }: { and: boolean; onChange: (and: boolean) => void }) {
+  const opt = (v: boolean, label: string, tip: string) => (
+    <button
+      type="button"
+      title={tip}
+      aria-pressed={and === v}
+      onClick={() => onChange(v)}
+      className={`px-2.5 py-1 text-xs font-black transition ${and === v ? "bg-gold text-black" : "text-text/60 hover:text-white"}`}
+    >
+      {label}
+    </button>
+  );
+  return (
+    <span className="flex overflow-hidden rounded-md ring-1 ring-white/15" role="group" aria-label="Chế độ lọc">
+      {opt(true, "VÀ", "Trang bị hiển thị phải khớp TẤT CẢ bộ lọc")}
+      {opt(false, "HOẶC", "Trang bị hiển thị chỉ cần khớp MỘT bộ lọc bất kỳ")}
+    </span>
+  );
 }
