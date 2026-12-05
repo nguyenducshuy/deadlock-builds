@@ -247,9 +247,6 @@ export function HeroBuilds({
             {builds.map((b, i) => {
               const on = b.id === active?.id;
               const t = splitTitle(b.title);
-              // Dòng mô tả ngắn dưới tên: câu đầu của tóm tắt
-              const sents = (b.summary ?? "").split(/(?<=\.)\s/);
-              const tagline = sents.find((x) => !/^Max /.test(x)) ?? sents[0];
               return (
                 <button
                   key={b.id}
@@ -283,7 +280,6 @@ export function HeroBuilds({
                       {t.kind && <KindChip kind={t.kind} />}
                       {!b.is_published && <span className="text-text/45">bản nháp</span>}
                     </span>
-                    {tagline && <span className="mt-1 block max-w-[280px] truncate text-[11px] text-text/55">{tagline}</span>}
                   </span>
                 </button>
               );
