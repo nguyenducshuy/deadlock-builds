@@ -15,42 +15,25 @@ const CARD: Record<Slot, string> = {
   vitality: "bg-gradient-to-b from-[#e4ecd8] to-[#cfdcbe] text-[#182412] hover:ring-vitality",
 };
 
-const STRIP: Record<Slot, string> = {
-  weapon: "bg-weapon",
-  spirit: "bg-spirit",
-  vitality: "bg-vitality",
-};
-
 /** Màu tỉ lệ thắng: xanh ≥ 52%, đỏ < 48% */
 export function winColor(win: number) {
   return win >= 0.52 ? "text-[#2f8a2a]" : win < 0.48 ? "text-[#b3362a]" : "text-current opacity-75";
 }
 
 /**
- * Hình khung theo kiểu kích hoạt, như shop trong game:
+ * Hình khung như shop trong game:
  * - Nội Tại: chữ nhật bo nhẹ.
- * - Kích Hoạt: đỉnh là mái vòm tròn (bo theo nửa chiều rộng ô), icon nằm trong khung tròn.
- * - Dùng Ngay / Bật-Tắt: chỉ góc trên phải bo vòm, icon nằm trong khung tròn.
+ * - Kích Hoạt / Dùng Ngay / Bật-Tắt: đỉnh là mái vòm tròn (bo cả hai góc trên theo nửa chiều rộng ô),
+ *   icon nằm trong khung tròn. 50cqw = nửa chiều rộng ô (khung ngoài là @container).
  */
-function shapeOf(item: Item): { card: string; round: boolean } {
-  switch (item.tooltip?.activation) {
-    case "Kích Hoạt":
-      return {
-        card: "rounded-b-lg [border-top-left-radius:50%_46px] [border-top-right-radius:50%_46px]",
-        round: true,
-      };
-    case "Dùng Ngay":
-    case "Bật / Tắt":
-      return { card: "rounded-b-lg rounded-tl-lg [border-top-right-radius:60%_52px]", round: true };
-    default:
-      return { card: "rounded-md", round: false };
-  }
-}
+/** Từ dài nhất trong tên (một từ không xuống dòng được nên phải thu nhỏ chữ) */
+const longestWord = (s: string) => Math.max(...s.split(/[\s-]+/).map((w) => w.length));
+
+const DOME = "rounded-b-md [border-top-left-radius:50%_50cqw] [border-top-right-radius:50%_50cqw]";
 
 export function ItemCard({
   item,
   dim = false,
-  size = "md",
   showUsage = false,
   related = false,
   onHoverChange,
@@ -60,7 +43,6 @@ export function ItemCard({
   /** Trang riêng của trang bị: máy tính bấm vào ô để mở; điện thoại có nút trong khung tooltip */
   href?: string;
   dim?: boolean;
-  size?: "sm" | "md" | "lg";
   /** Hiện tỉ lệ mua / thắng dưới tên */
   showUsage?: boolean;
   /** Đang được làm sáng vì là trang bị cha / con của trang bị đang rê chuột */
@@ -70,15 +52,12 @@ export function ItemCard({
 }) {
   const router = useRouter();
   const slot = item.slot ?? "weapon";
-  // Icon to gần kín ô như shop trong game
-  const iconSize = size === "lg" ? "h-[68px] w-[68px]" : size === "sm" ? "h-11 w-11" : "h-[58px] w-[58px]";
   const u = item.usage;
   const active = item.tooltip?.activation && item.tooltip.activation !== "Nội Tại";
-  const shape = shapeOf(item);
   return (
     <Hover
       content={<ItemTooltipCard item={item} />}
-      className="block h-full"
+      className="@container block h-full"
       footer={
         href && (
           <Link href={href} className="block rounded-lg bg-gold py-2.5 text-center text-sm font-bold text-[#17130b]">
@@ -107,32 +86,36 @@ export function ItemCard({
         onMouseLeave={onHoverChange ? () => onHoverChange(false) : undefined}
         onFocus={onHoverChange ? () => onHoverChange(true) : undefined}
         onBlur={onHoverChange ? () => onHoverChange(false) : undefined}
-        className={`relative flex h-full cursor-help flex-col items-center gap-1 overflow-hidden px-1.5 pb-2 text-center shadow-[0_4px_12px_-4px_rgba(0,0,0,0.6)] ring-2 transition duration-150 hover:-translate-y-0.5 motion-reduce:transition-none motion-reduce:hover:translate-y-0 ${shape.card} ${shape.round ? "pt-1.5" : "pt-2.5"} ${
-          related ? "z-10 scale-[1.04] !bg-white !bg-none text-[#1a1a1a] shadow-[0_0_24px_rgba(255,255,255,0.45)] ring-white" : `ring-transparent ${CARD[slot]}`
-        } ${dim ? "opacity-25 saturate-50" : ""}`}
+        className={`relative flex h-full cursor-help flex-col items-center px-[7%] pb-2 text-center shadow-[0_4px_12px_-4px_rgba(0,0,0,0.6)] ring-2 transition duration-150 hover:-translate-y-0.5 motion-reduce:transition-none motion-reduce:hover:translate-y-0 ${
+          active ? `${DOME} pt-[7%]` : "rounded-md pt-[7%]"
+        } ${related ? "z-10 scale-[1.04] !bg-white !bg-none text-[#1a1a1a] shadow-[0_0_24px_rgba(255,255,255,0.45)] ring-white" : `ring-transparent ${CARD[slot]}`} ${
+          dim ? "opacity-25 saturate-50" : ""
+        }`}
       >
-        {!shape.round && <span className={`absolute inset-x-0 top-0 h-1 ${STRIP[slot]}`} />}
-        {item.tooltip?.imbue && (
-          // Ruy băng "PHÙ PHÉP" như trong shop của game
-          <span className="absolute left-1/2 top-[42%] z-10 -translate-x-1/2 -rotate-6 whitespace-nowrap rounded-sm bg-[#3b2a5c] px-1.5 py-px text-[9px] font-black uppercase tracking-wide text-white shadow">
-            Phù phép
-          </span>
-        )}
-        {shape.round ? (
-          // Trang bị kích hoạt: icon nằm trong khung tròn sáng như trong game
-          <span
-            className={`grid shrink-0 place-items-center rounded-full bg-[radial-gradient(circle_at_50%_40%,rgba(255,255,255,0.95),rgba(255,255,255,0.55)_70%)] shadow-[inset_0_-3px_6px_rgba(0,0,0,0.12),0_2px_4px_rgba(0,0,0,0.15)] ring-1 ring-black/10 ${
-              size === "lg" ? "h-[78px] w-[78px]" : size === "sm" ? "h-12 w-12" : "h-[66px] w-[66px]"
-            }`}
-          >
-            {item.image && <img src={img(item.image, 128)} alt="" loading="lazy" className={`${iconSize} rounded-full object-contain drop-shadow`} />}
-          </span>
-        ) : item.image ? (
-          <img src={img(item.image, 128)} alt="" loading="lazy" className={`${iconSize} object-contain drop-shadow`} />
-        ) : (
-          <div className={iconSize} />
-        )}
-        <span className={`font-bold leading-tight ${size === "lg" ? "text-[13px]" : "text-[11.5px]"}`}>{item.name}</span>
+        {/* Icon to kín bề ngang ô như shop trong game; trang bị kích hoạt có khung tròn sáng */}
+        <span
+          className={`relative grid aspect-square w-full shrink-0 place-items-center ${
+            active ? "rounded-full bg-[radial-gradient(circle_at_50%_40%,rgba(255,255,255,0.9),rgba(255,255,255,0.45)_72%)] shadow-[inset_0_-3px_6px_rgba(0,0,0,0.12)] ring-1 ring-black/10" : ""
+          }`}
+        >
+          {item.image && (
+            <img src={img(item.image, 128)} alt="" loading="lazy" className={`${active ? "w-[82%]" : "w-[94%]"} aspect-square object-contain drop-shadow`} />
+          )}
+          {item.tooltip?.imbue && (
+            // Ruy băng "PHÙ PHÉP" vắt ngang icon như trong shop của game
+            <span className="absolute bottom-[14%] left-1/2 z-10 -translate-x-1/2 -rotate-3 whitespace-nowrap rounded-sm bg-[#3b2a5c] px-1.5 py-px text-[10px] font-black uppercase tracking-wide text-white shadow">
+              Phù phép
+            </span>
+          )}
+        </span>
+        {/* Tên 2 dòng, căn giữa theo chiều dọc; tên dài chữ nhỏ lại như trong game (High-Velocity Rounds, Mystic Regeneration…) */}
+        <span
+          className={`mt-1 flex min-h-[30px] items-center justify-center font-bold leading-[1.15] ${
+            longestWord(item.name) > 10 || item.name.length > 18 ? "text-[10.5px]" : "text-[13px]"
+          }`}
+        >
+          {item.name}
+        </span>
         {showUsage && u && (
           <span className="mt-auto w-full space-y-0.5 border-t border-black/10 pt-1 text-[11px] font-bold leading-none">
             <span className="block opacity-75">Mua {u.pick}</span>
