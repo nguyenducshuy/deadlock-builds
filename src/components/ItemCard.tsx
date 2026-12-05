@@ -7,46 +7,45 @@ import type { Item, Slot } from "@/lib/types";
 import { Hover } from "./Hover";
 import { ItemTooltipCard } from "./tooltips";
 
-/** Ô trang bị kiểu "giấy" như shop trong game, rê chuột hiện tooltip đầy đủ */
+/**
+ * Ô trang bị y như shop trong game (đo từ ảnh chụp shop, ô rộng ~76px):
+ * - Ảnh sát mép trên và hai bên, dưới ảnh một vạch tối 2px; phần tên cao ~55% bề ngang ô.
+ * - Viền 1px, góc bo rất nhẹ, đổ bóng cứng lệch xuống dưới phải.
+ * - Nền ô đậm dần theo bậc (800 nhạt → 6.400 rất đậm).
+ * - Trang bị kích hoạt: ảnh cắt tròn sát mép, đỉnh ô là mái vòm trùng mép ảnh.
+ * Mọi cỡ tính theo bề ngang ô (cqw; khung ngoài là @container) nên ô to nhỏ vẫn đúng tỉ lệ.
+ */
 
-const CARD: Record<Slot, string> = {
-  weapon: "bg-gradient-to-b from-[#f3e7d2] to-[#e3d2b4] text-[#2b1d10] hover:ring-weapon",
-  spirit: "bg-gradient-to-b from-[#e8e1f3] to-[#d3c8e6] text-[#221833] hover:ring-spirit",
-  vitality: "bg-gradient-to-b from-[#e4ecd8] to-[#cfdcbe] text-[#182412] hover:ring-vitality",
+/** Màu nền ô theo loại × bậc, lấy mẫu từ ảnh shop trong game (bậc V dùng màu bậc IV) */
+const TIER_CARD: Record<Slot, string[]> = {
+  weapon: ["#e0c48d", "#bd9a65", "#a67b4c", "#3b322b"],
+  spirit: ["#e3d1eb", "#a29bb9", "#827da8", "#463f3f"],
+  vitality: ["#d7dd99", "#a4ae7b", "#8b9663", "#3b3b2d"],
 };
+const tierIndex = (tier: number | null | undefined) => Math.min(Math.max(tier ?? 1, 1), 4) - 1;
+/** Chữ sáng trên nền tối: bậc IV, và cột Phép bậc III (như trong game) */
+const lightText = (slot: Slot, tier: number | null | undefined) => tierIndex(tier) >= 3 || (slot === "spirit" && tierIndex(tier) === 2);
+
+const HOVER_RING: Record<Slot, string> = { weapon: "hover:ring-weapon", spirit: "hover:ring-spirit", vitality: "hover:ring-vitality" };
 
 /** Màu tỉ lệ thắng: xanh ≥ 52%, đỏ < 48% */
-export function winColor(win: number) {
-  return win >= 0.52 ? "text-[#2f8a2a]" : win < 0.48 ? "text-[#b3362a]" : "text-current opacity-75";
+export function winColor(win: number, light = false) {
+  if (light) return win >= 0.52 ? "text-[#8fe07a]" : win < 0.48 ? "text-[#ff8a7a]" : "opacity-75";
+  return win >= 0.52 ? "text-[#2f7a26]" : win < 0.48 ? "text-[#a8301f]" : "opacity-75";
 }
 
-/**
- * Hình khung như shop trong game:
- * - Nội Tại: chữ nhật bo nhẹ.
- * - Kích Hoạt / Dùng Ngay / Bật-Tắt: đỉnh là mái vòm tròn (bo cả hai góc trên theo nửa chiều rộng ô),
- *   icon nằm trong khung tròn. 50cqw = nửa chiều rộng ô (khung ngoài là @container).
- */
 /** Từ dài nhất trong tên (một từ không xuống dòng được nên phải thu nhỏ chữ) */
 const longestWord = (s: string) => Math.max(...s.split(/[\s-]+/).map((w) => w.length));
 
-/** Màu dải bậc theo loại, như trong game */
+/** Màu dải bậc theo loại, như bảng build trong game */
 const TIER_BG: Record<Slot, string> = { weapon: "bg-[#f0a24a]", spirit: "bg-[#c79bf2]", vitality: "bg-[#8fcf55]" };
 const ROMAN = ["I", "II", "III", "IV", "V"];
 
-/**
- * Bảng build trong game: nền ô đậm dần theo bậc (I nhạt → IV rất đậm), bậc III trở lên chữ trắng.
- * (Shop thì mọi bậc cùng nền nhạt — CARD ở trên.)
- */
-const TIER_CARD: Record<Slot, string[]> = {
-  weapon: ["#ead2a8", "#cf9d61", "#8f5d38", "#4a3427"],
-  spirit: ["#e2d6f1", "#b6a3d8", "#6c5f8c", "#332d40"],
-  vitality: ["#dce8c4", "#a6c678", "#5f7c4b", "#2f3a2c"],
-};
-const tierCard = (slot: Slot, tier: number) => TIER_CARD[slot][Math.min(Math.max(tier, 1), 4) - 1];
-
-const DOME = "rounded-b-md [border-top-left-radius:50%_50cqw] [border-top-right-radius:50%_50cqw]";
+/** Góc ô: thường bo rất nhẹ; kích hoạt là mái vòm (50cqw = nửa bề ngang ô, trùng mép ảnh tròn) */
+const SQUARE = "rounded-[3px]";
+const DOME = "rounded-b-[3px] [border-top-left-radius:50%_50cqw] [border-top-right-radius:50%_50cqw]";
 /** Bảng build trong game: trang bị kích hoạt chỉ bo vòm góc trên trái, góc trên phải vuông cho dải bậc */
-const DOME_TIER = "rounded-b-md rounded-tr-md [border-top-left-radius:50%_50cqw]";
+const DOME_TIER = "rounded-b-[3px] rounded-tr-[3px] [border-top-left-radius:50%_50cqw]";
 
 export function ItemCard({
   item,
@@ -74,9 +73,9 @@ export function ItemCard({
   const slot = item.slot ?? "weapon";
   const u = item.usage;
   const active = item.tooltip?.activation && item.tooltip.activation !== "Nội Tại";
-  // Dải bậc + nền theo bậc như bảng build trong game
-  const tiered = showTier && Boolean(item.tier) && !related;
-  const dark = tiered && (item.tier ?? 0) >= 3;
+  const tiered = showTier && Boolean(item.tier);
+  const light = !related && lightText(slot, item.tier);
+  const longName = longestWord(item.name) > 10 || item.name.length > 18;
   return (
     <Hover
       content={<ItemTooltipCard item={item} />}
@@ -109,17 +108,20 @@ export function ItemCard({
         onMouseLeave={onHoverChange ? () => onHoverChange(false) : undefined}
         onFocus={onHoverChange ? () => onHoverChange(true) : undefined}
         onBlur={onHoverChange ? () => onHoverChange(false) : undefined}
-        className={`relative flex h-full cursor-help flex-col items-center pb-2 text-center shadow-[0_4px_12px_-4px_rgba(0,0,0,0.6)] ring-2 transition duration-150 hover:-translate-y-0.5 motion-reduce:transition-none motion-reduce:hover:translate-y-0 ${
-          `px-[4%] pt-[4%] ${active ? (tiered ? DOME_TIER : DOME) : "rounded-md"}`
-        } ${related ? "z-10 scale-[1.04] !bg-white !bg-none text-[#1a1a1a] shadow-[0_0_24px_rgba(255,255,255,0.45)] ring-white" : `ring-transparent ${CARD[slot]}`} ${
-          tiered ? `!bg-none ${dark ? "!text-[#f4efe6]" : ""}` : ""
+        className={`relative flex h-full cursor-help flex-col items-stretch border border-b-2 border-black/25 border-b-black/35 text-center shadow-[4px_5px_0_rgba(0,0,0,0.35)] ring-2 transition duration-150 hover:-translate-y-0.5 motion-reduce:transition-none motion-reduce:hover:translate-y-0 ${
+          active ? (tiered ? DOME_TIER : DOME) : SQUARE
+        } ${
+          related
+            ? "z-10 scale-[1.04] !bg-white text-[#1a1a1a] shadow-[0_0_24px_rgba(255,255,255,0.45)] ring-white"
+            : `ring-transparent ${HOVER_RING[slot]} ${light ? "text-[#f1e9dc]" : "text-[#2a2015]"}`
         } ${dim ? "opacity-25 saturate-50" : ""}`}
-        style={tiered ? { backgroundColor: tierCard(slot, item.tier!) } : undefined}
+        style={{ backgroundColor: TIER_CARD[slot][tierIndex(item.tier)] }}
       >
         {tiered ? (
-          // Góc trên phải: tam giác vuông màu theo loại + số La Mã của bậc, như bảng build trong game. Cỡ theo bề ngang ô (cqw): tam giác ≈ 32% bề ngang ô; số căn giữa tam giác: tâm nội tiếp (cách đều 3 cạnh) nằm ở 70,7% ngang · 29,3% dọc
+          // Góc trên phải: tam giác vuông màu theo loại + số La Mã của bậc, như bảng build trong game. Tam giác ≈ 32% bề ngang ô;
+          // số căn giữa tam giác: tâm nội tiếp (cách đều 3 cạnh) nằm ở 70,7% ngang · 29,3% dọc
           <span
-            className={`pointer-events-none absolute right-0 top-0 z-10 aspect-square w-[32%] rounded-tr-md [clip-path:polygon(0_0,100%_0,100%_100%)] ${TIER_BG[slot]}`}
+            className={`pointer-events-none absolute -right-px -top-px z-10 aspect-square w-[32%] rounded-tr-[3px] [clip-path:polygon(0_0,100%_0,100%_100%)] ${TIER_BG[slot]}`}
             aria-hidden
           >
             <span className="absolute left-[70.7%] top-[29.3%] -translate-x-1/2 translate-y-[-46%] text-[11cqw] font-black leading-none text-[#1d1a14]">
@@ -127,38 +129,33 @@ export function ItemCard({
             </span>
           </span>
         ) : null}
-        {/* Ảnh shop của game có sẵn nền vuông: cùng cỡ ở mọi ô; trang bị thường bo nhẹ, trang bị kích hoạt cắt tròn (đồng tâm với đỉnh vòm của ô) */}
+        {/* Ảnh shop của game (có sẵn nền) sát mép ô; trang bị thường có vạch tối dưới ảnh, trang bị kích hoạt cắt tròn */}
         <span
-          className="relative grid aspect-square w-full shrink-0 place-items-center"
+          className={`relative block aspect-square w-full shrink-0 overflow-hidden ${
+            active ? "rounded-full shadow-[0_0_0_1px_rgba(0,0,0,0.25)]" : "rounded-t-[2px] border-b-2 border-black/30"
+          }`}
         >
-          {item.image && (
-            <img src={img(item.image, 128)} alt="" loading="lazy" className={`aspect-square w-full object-cover ${active ? "rounded-full" : "rounded-[3px]"}`} />
-          )}
-          {item.tooltip?.imbue && (
-            // Ruy băng "PHÙ PHÉP" vắt ngang icon như trong shop của game
-            <span className="absolute bottom-[14%] left-1/2 z-10 -translate-x-1/2 -rotate-3 whitespace-nowrap rounded-sm bg-[#3b2a5c] px-1.5 py-px text-[10px] font-black uppercase tracking-wide text-white shadow">
-              Phù phép
-            </span>
-          )}
+          {item.image && <img src={img(item.image, 256)} alt="" loading="lazy" className="h-full w-full object-cover" />}
         </span>
-        {/* Tên 2 dòng, căn giữa theo chiều dọc; tên dài chữ nhỏ lại như trong game (High-Velocity Rounds, Mystic Regeneration…) */}
+        {item.tooltip?.imbue && (
+          // Ruy băng "PHÙ PHÉP" vắt ngang phần dưới ảnh như trong shop của game
+          <span className="pointer-events-none absolute left-1/2 top-[66cqw] z-10 -translate-x-1/2 -rotate-3 whitespace-nowrap rounded-sm bg-[#3b2a5c] px-[5%] py-px text-[11cqw] font-black uppercase leading-tight tracking-wide text-white shadow">
+            Phù phép
+          </span>
+        )}
+        {/* Tên: phần tên cao ~55% bề ngang ô, chữ cỡ như game (dòng "Quarters" ≈ 70% bề ngang ô, cách dòng ≈ 20%);
+            tên dài chữ nhỏ lại như trong game (High-Velocity Rounds, Mystic Regeneration…) */}
         <span
-          className={`mt-1 flex min-h-[30px] px-1 items-center justify-center font-bold leading-[1.15] ${
-            longestWord(item.name) > 10 || item.name.length > 18 ? "text-[10.5px]" : "text-[13px]"
+          className={`flex min-h-[55cqw] items-center justify-center px-[5%] py-[4%] font-bold leading-[1.18] ${
+            longName ? "text-[13.2cqw]" : "text-[16.7cqw]"
           }`}
         >
           {item.name}
         </span>
         {showUsage && u && (
-          <span className={`mt-auto w-full space-y-0.5 border-t pt-1 text-[11px] font-bold leading-none ${dark ? "border-white/15" : "border-black/10"}`}>
+          <span className={`mt-auto space-y-0.5 border-t px-1 pb-1.5 pt-1 text-[11px] font-bold leading-none ${light ? "border-white/15" : "border-black/15"}`}>
             <span className="block opacity-75">Mua {u.pick}</span>
-            <span
-              className={`block ${
-                dark ? (u.winN >= 0.52 ? "text-[#8fe07a]" : u.winN < 0.48 ? "text-[#ff8a7a]" : "opacity-75") : winColor(u.winN)
-              }`}
-            >
-              Thắng {u.win}
-            </span>
+            <span className={`block ${winColor(u.winN, light)}`}>Thắng {u.win}</span>
           </span>
         )}
       </div>

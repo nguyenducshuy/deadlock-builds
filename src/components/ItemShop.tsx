@@ -168,7 +168,7 @@ export function ItemShop({ items: lite }: { items: Item[] }) {
             {COLUMNS.map((c) => (
               <div
                 key={c.slot}
-                className={`${c.slot === mobileSlot ? "grid" : "hidden"} grid-cols-4 content-start gap-2.5 p-3 sm:grid-cols-6 lg:grid-cols-4 lg:grid lg:border-l lg:border-white/5`}
+                className={`${c.slot === mobileSlot ? "grid" : "hidden"} grid-cols-4 content-start gap-x-2.5 gap-y-3 p-3 pr-4 sm:grid-cols-6 lg:grid-cols-4 lg:grid lg:border-l lg:border-white/5`}
               >
                 {items
                   .filter((i) => i.slot === c.slot && (i.cost ?? 0) === cost)
