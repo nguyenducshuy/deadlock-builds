@@ -155,7 +155,7 @@ export function ItemCard({
   const u = item.usage;
   const active = item.tooltip?.activation && item.tooltip.activation !== "Nội Tại";
   return (
-    // Tooltip chung của trang bị (cây nâng cấp, giữ 2 giây để ghim)
+    // Tooltip chung của trang bị (cây nâng cấp, nút ghim góc trên phải)
     <ItemHover
       item={item}
       className="@container block h-full"

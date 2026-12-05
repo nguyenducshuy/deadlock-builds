@@ -11,7 +11,7 @@ import { UpgradeTree } from "./UpgradeTree";
  * Một bộ quy tắc tooltip trang bị cho mọi trang (shop, trang tướng, trang build, đường kỹ năng, icon,
  * tìm kiếm, trang chi tiết, kể cả ô trong cây nâng cấp):
  * - Tooltip đầy đủ + cây nâng cấp (mọi đời cần có / nâng cấp thành) trong khung như ô chỉ số chính.
- * - Rê chuột lướt qua như thường; giữ 2 giây thì ghim đến khi bấm ✕ (Hover pinnable).
+ * - Rê chuột lướt qua như thường; bấm nút ghim (góc trên phải ô, hiện khi rê vào) để ghim đến khi bấm ✕ (Hover pinnable).
  * - Ô trong cây bấm được để mở món đó, rê vào có tooltip theo đúng quy tắc này.
  */
 
@@ -55,7 +55,7 @@ export function ItemTooltip({ item, index }: { item: Item; index?: Map<string, I
   return <ItemTooltipCard item={item} tree={tree} />;
 }
 
-/** Hover của trang bị: tooltip ItemTooltip, ghim được (giữ 2 giây) */
+/** Hover của trang bị: tooltip ItemTooltip, có nút ghim */
 export function ItemHover({
   item,
   children,

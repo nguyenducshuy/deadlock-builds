@@ -341,7 +341,7 @@ function ItemTile({
         )
       }
       tapToOpen={!onRemove}
-      // Tooltip chung của trang bị: giữ 2 giây để ghim
+      // Tooltip chung của trang bị: nút ghim góc trên phải khi rê chuột
       pinnable
     >
       {tile}

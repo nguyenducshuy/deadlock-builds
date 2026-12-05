@@ -1,0 +1,883 @@
+{
+ "source": "https://raw.githubusercontent.com/SteamDatabase/GameTracking-Deadlock/master/game/citadel/pak01_dir/scripts/abilities.vdata",
+ "builtAt": "2026-12-05",
+ "items": {
+  "upgrade_clip_size": [
+   "WeaponAmmo",
+   "WeaponDamage"
+  ],
+  "upgrade_non_player_bonus": [
+   "OutOfCombatRegen",
+   "PhysicalResist",
+   "WeaponDamage"
+  ],
+  "upgrade_non_player_bonus_sacrifice": [
+   "HP",
+   "OutOfCombatRegen",
+   "PhysicalResist",
+   "SpiritRange",
+   "WeaponDamage"
+  ],
+  "upgrade_chain_lightning": [
+   "SpiritAdditionalDamage"
+  ],
+  "upgrade_capacitor": [
+   "MobilityReduction",
+   "SpiritAdditionalDamage",
+   "Status_Grounded",
+   "WeaponFireRate"
+  ],
+  "upgrade_hollow_point_rounds": [
+   "BulletVuln",
+   "HP",
+   "OutOfCombatRegen",
+   "WeaponDamage"
+  ],
+  "upgrade_pristine_emblem": [
+   "SpiritDamage",
+   "WeaponBulletVelocity",
+   "WeaponDamage"
+  ],
+  "upgrade_high_velocity_mag": [
+   "WeaponBulletVelocity",
+   "WeaponDamage"
+  ],
+  "upgrade_lifestrike_gauntlets": [
+   "Lifesteal",
+   "Melee"
+  ],
+  "upgrade_melee_rebuttal": [
+   "HP",
+   "Healing",
+   "MeleeResist"
+  ],
+  "upgrade_counterspell": [
+   "AntiCC",
+   "HP",
+   "Healing",
+   "MoveSpeed",
+   "SpiritDamage"
+  ],
+  "upgrade_weighted_shots": [
+   "DebuffResist",
+   "MobilityReduction",
+   "WeaponDamage"
+  ],
+  "upgrade_close_range": [
+   "MeleeResist",
+   "WeaponDamage",
+   "WeaponRange"
+  ],
+  "upgrade_long_range": [
+   "Sprint",
+   "WeaponDamage",
+   "WeaponRange"
+  ],
+  "upgrade_slowing_bullets": [
+   "MobilityReduction"
+  ],
+  "upgrade_inhibitor": [
+   "AntiHeal",
+   "BulletDamageReduction",
+   "HP",
+   "SpiritDamageReduction",
+   "WeaponDamage"
+  ],
+  "upgrade_tech_defense_shredders": [
+   "Lifesteal",
+   "SpiritVuln"
+  ],
+  "upgrade_dps_aura": [
+   "MoveSpeed",
+   "PhysicalResist",
+   "Sprint",
+   "WeaponFireRate"
+  ],
+  "upgrade_targeted_silence": [
+   "HP",
+   "SpiritAdditionalDamage",
+   "Status_Silence"
+  ],
+  "upgrade_proc_silence": [
+   "SpiritDamageReduction",
+   "SpiritResist",
+   "Status_Silence"
+  ],
+  "upgrade_berserker": [
+   "PhysicalResist",
+   "WeaponDamage"
+  ],
+  "upgrade_fervor": [
+   "DebuffResist",
+   "HP",
+   "Lifesteal",
+   "MoveSpeed",
+   "WeaponFireRate"
+  ],
+  "upgrade_siphon_bullets": [
+   "HP",
+   "Healing",
+   "PhysicalResist",
+   "SpiritAdditionalDamagePct",
+   "WeaponDamage"
+  ],
+  "upgrade_headshot_booster": [
+   "HP",
+   "PhysicalAdditionalDamage"
+  ],
+  "upgrade_headshot_booster2": [
+   "BulletVuln",
+   "HP"
+  ],
+  "upgrade_sharpshooter": [
+   "Sprint",
+   "WeaponBulletVelocity",
+   "WeaponDamage",
+   "WeaponRange"
+  ],
+  "upgrade_headhunter": [
+   "HP",
+   "Healing",
+   "MoveSpeed",
+   "PhysicalAdditionalDamage",
+   "WeaponDamage"
+  ],
+  "upgrade_spellslinger_headshots": [
+   "HP",
+   "Lifesteal",
+   "SpiritVuln"
+  ],
+  "upgrade_banshee_slugs": [
+   "AntiHeal",
+   "BulletVuln",
+   "HP",
+   "SpiritVuln"
+  ],
+  "upgrade_crackshot": [
+   "SpiritAdditionalDamage",
+   "SpiritDamage"
+  ],
+  "upgrade_critshot": [
+   "PhysicalAdditionalDamage",
+   "WeaponAmmo"
+  ],
+  "upgrade_close_quarter_combat": [
+   "HP",
+   "MeleeResist",
+   "MobilityReduction",
+   "WeaponDamage",
+   "WeaponRange"
+  ],
+  "upgrade_toxic_bullets": [
+   "AntiHeal",
+   "SpiritAdditionalDamagePct"
+  ],
+  "upgrade_ricochet": [
+   "WeaponFireRate"
+  ],
+  "upgrade_health": [
+   "HP"
+  ],
+  "upgrade_vampire": [
+   "HP",
+   "Lifesteal",
+   "WeaponDamage"
+  ],
+  "upgrade_debuff_reducer": [
+   "DebuffResist",
+   "HP"
+  ],
+  "upgrade_reduce_debuff_duration": [
+   "DebuffResist",
+   "Healing",
+   "MoveSpeed",
+   "SpiritResist"
+  ],
+  "upgrade_tech_purge": [
+   "OutOfCombatRegen",
+   "SpiritResist"
+  ],
+  "upgrade_improved_bullet_armor": [
+   "OutOfCombatRegen",
+   "PhysicalResist"
+  ],
+  "upgrade_metal_skin": [
+   "PhysicalResist"
+  ],
+  "upgrade_healing_booster": [
+   "Healing",
+   "OutOfCombatRegen"
+  ],
+  "upgrade_chonky": [
+   "HP",
+   "MoveSpeed",
+   "OutOfCombatRegen"
+  ],
+  "upgrade_damage_recycler": [
+   "HP",
+   "Lifesteal",
+   "SpiritDamage",
+   "WeaponDamage"
+  ],
+  "upgrade_sprint_booster": [
+   "OutOfCombatRegen",
+   "Sprint"
+  ],
+  "upgrade_trophy_collector": [
+   "OutOfCombatRegen",
+   "SpiritRange",
+   "Sprint"
+  ],
+  "upgrade_cardio_calibrator": [
+   "MoveSpeed",
+   "OutOfCombatRegen",
+   "SlowResist"
+  ],
+  "upgrade_superior_stamina": [
+   "JumpAndDash",
+   "Stamina"
+  ],
+  "upgrade_rapid_rounds": [
+   "WeaponFireRate"
+  ],
+  "upgrade_improved_stamina": [
+   "Stamina"
+  ],
+  "upgrade_bullet_armor_reduction_aura": [
+   "BulletVuln",
+   "FireRateReduction",
+   "HP",
+   "Sprint"
+  ],
+  "upgrade_grit": [
+   "Barrier",
+   "OutOfCombatRegen"
+  ],
+  "upgrade_weapon_shielding": [
+   "Barrier",
+   "OutOfCombatRegen",
+   "PhysicalResist"
+  ],
+  "upgrade_spirit_bubble": [
+   "Barrier",
+   "OutOfCombatRegen",
+   "PhysicalResist",
+   "SpiritResist"
+  ],
+  "upgrade_regenerating_bullet_shield": [
+   "OutOfCombatRegen",
+   "PhysicalResist",
+   "WeaponDamage",
+   "WeaponFireRate"
+  ],
+  "upgrade_magic_shield": [
+   "OutOfCombatRegen",
+   "SpiritCooldownAndCharges",
+   "SpiritDamage",
+   "SpiritResist"
+  ],
+  "upgrade_improved_spirit": [
+   "SpiritDamage"
+  ],
+  "upgrade_mystic_regeneration": [
+   "HP",
+   "Healing",
+   "Regen"
+  ],
+  "upgrade_soaring_spirit": [
+   "OutOfCombatRegen",
+   "SpiritDamage"
+  ],
+  "upgrade_tech_overflow": [
+   "HP",
+   "Lifesteal",
+   "SpiritDamage",
+   "SpiritDuration",
+   "WeaponFireRate"
+  ],
+  "upgrade_return_fire": [
+   "PhysicalResist"
+  ],
+  "upgrade_tech_range": [
+   "SpiritRange",
+   "SpiritResist"
+  ],
+  "upgrade_magic_reach": [
+   "SpiritRange"
+  ],
+  "upgrade_extra_charge": [
+   "SpiritCooldownAndCharges",
+   "SpiritDamage"
+  ],
+  "upgrade_health_stealing_magic": [
+   "HP",
+   "Lifesteal",
+   "SpiritDamage"
+  ],
+  "upgrade_bullet_resist_shredder": [
+   "BulletVuln",
+   "PhysicalResist",
+   "WeaponDamage"
+  ],
+  "upgrade_mystic_reverb": [
+   "Lifesteal",
+   "MobilityReduction",
+   "SpiritAdditionalDamage"
+  ],
+  "upgrade_magic_burst": [
+   "SpiritAdditionalDamage"
+  ],
+  "upgrade_magic_shock": [
+   "HP",
+   "SpiritAdditionalDamage",
+   "SpiritAdditionalDamagePct"
+  ],
+  "upgrade_magic_vulnerability": [
+   "SpiritResist",
+   "SpiritVuln"
+  ],
+  "upgrade_healbane": [
+   "AntiHeal",
+   "Healing",
+   "SpiritDamage"
+  ],
+  "upgrade_magic_slow": [
+   "HP",
+   "MobilityReduction",
+   "Sprint"
+  ],
+  "upgrade_escalating_exposure": [
+   "SpiritResist",
+   "SpiritVuln"
+  ],
+  "upgrade_rapid_recharge": [
+   "SpiritCooldownAndCharges",
+   "SpiritDamage"
+  ],
+  "upgrade_omnicharge_pendant": [
+   "SpiritCooldownAndCharges",
+   "SpiritDamage"
+  ],
+  "upgrade_magic_tempo": [
+   "SpiritCooldownAndCharges"
+  ],
+  "upgrade_cooldown_reduction": [
+   "OutOfCombatRegen",
+   "SpiritCooldownAndCharges"
+  ],
+  "upgrade_transcendent_cooldown": [
+   "OutOfCombatRegen",
+   "SpiritCooldownAndCharges"
+  ],
+  "upgrade_containment": [
+   "MobilityReduction",
+   "Sprint",
+   "Status_Grounded"
+  ],
+  "upgrade_spirit_sap": [
+   "HP",
+   "SpiritDamageReduction",
+   "SpiritVuln"
+  ],
+  "upgrade_focus_lens": [
+   "SpiritDamageReduction",
+   "SpiritVuln",
+   "Status_Silence",
+   "WeaponFireRate"
+  ],
+  "upgrade_withering_whip": [
+   "BulletVuln",
+   "FireRateReduction",
+   "HP",
+   "Sprint"
+  ],
+  "upgrade_greater_withering_whip": [
+   "BulletVuln",
+   "HP",
+   "Sprint",
+   "Status_Disarm"
+  ],
+  "upgrade_rescue_beam": [
+   "Healing",
+   "SpiritRange",
+   "Sprint"
+  ],
+  "upgrade_rupture": [
+   "AntiHeal",
+   "HP",
+   "SpiritAdditionalDamagePct",
+   "SpiritDamage"
+  ],
+  "upgrade_discord": [
+   "DebuffResist",
+   "HP",
+   "SpiritAdditionalDamagePct",
+   "SpiritResist"
+  ],
+  "upgrade_target_stun": [
+   "HP",
+   "SpiritRange",
+   "Status_Grounded",
+   "Status_Stun"
+  ],
+  "upgrade_phantom_strike": [
+   "MobilityReduction",
+   "SpiritAdditionalDamage",
+   "SpiritDamage",
+   "Status_Disarm",
+   "Status_Grounded",
+   "Teleport",
+   "WeaponDamage"
+  ],
+  "upgrade_warp_stone": [
+   "PhysicalResist",
+   "Teleport"
+  ],
+  "upgrade_aoe_root": [
+   "MobilityReduction",
+   "SpiritRange",
+   "Sprint",
+   "Status_Immobilize"
+  ],
+  "upgrade_ability_refresher": [],
+  "upgrade_ability_power_shard": [
+   "PhysicalResist",
+   "SpiritResist"
+  ],
+  "upgrade_tech_damage_pulse": [
+   "HP",
+   "MeleeResist",
+   "SpiritAdditionalDamage"
+  ],
+  "upgrade_cheat_death": [
+   "DebuffResist",
+   "HP",
+   "Invulnerability",
+   "PhysicalResist"
+  ],
+  "upgrade_cloaking_device_active": [
+   "MoveSpeed",
+   "OutOfCombatRegen",
+   "SpiritDamage",
+   "Sprint",
+   "Stealth",
+   "WeaponDamage"
+  ],
+  "upgrade_rocket_booster": [
+   "Barrier",
+   "JumpAndDash"
+  ],
+  "upgrade_health_nova": [
+   "Healing",
+   "SpiritDamage",
+   "SpiritRange"
+  ],
+  "upgrade_restorative_locket": [
+   "Healing",
+   "SpiritResist",
+   "Stamina"
+  ],
+  "upgrade_health_stimpak": [
+   "Healing",
+   "Regen",
+   "Sprint"
+  ],
+  "upgrade_shrink_ray": [
+   "MoveSpeed",
+   "WeaponFireRate"
+  ],
+  "upgrade_infuser": [
+   "HP",
+   "Lifesteal",
+   "SpiritDamage",
+   "SpiritResist"
+  ],
+  "upgrade_guardian_ward": [
+   "Barrier",
+   "MoveSpeed",
+   "OutOfCombatRegen",
+   "SpiritRange"
+  ],
+  "upgrade_divine_barrier": [
+   "Barrier",
+   "DebuffResist",
+   "MoveSpeed",
+   "OutOfCombatRegen",
+   "SpiritRange"
+  ],
+  "upgrade_thermal_detonator": [
+   "BulletVuln",
+   "SpiritAdditionalDamage",
+   "SpiritDamage"
+  ],
+  "upgrade_blood_tribute": [
+   "DebuffResist",
+   "MoveSpeed",
+   "OutOfCombatRegen",
+   "SpiritResist",
+   "WeaponFireRate"
+  ],
+  "upgrade_fleetfoot_boots": [
+   "JumpAndDash",
+   "MoveSpeed",
+   "PhysicalResist",
+   "SlowResist",
+   "WeaponDamage"
+  ],
+  "upgrade_kinetic_sash": [
+   "JumpAndDash",
+   "Stamina",
+   "WeaponAmmo",
+   "WeaponFireRate"
+  ],
+  "upgrade_arcane_surge": [
+   "JumpAndDash",
+   "SpiritDamage",
+   "SpiritDuration",
+   "SpiritRange",
+   "Stamina"
+  ],
+  "upgrade_unstoppable": [
+   "AntiCC",
+   "DebuffResist",
+   "HP"
+  ],
+  "upgrade_colossus": [
+   "HP",
+   "Melee",
+   "MobilityReduction",
+   "PhysicalResist",
+   "SpiritResist",
+   "WeaponDamage"
+  ],
+  "upgrade_cold_front": [
+   "MobilityReduction",
+   "SpiritAdditionalDamage",
+   "SpiritResist"
+  ],
+  "upgrade_arctic_blast": [
+   "MobilityReduction",
+   "SpiritAdditionalDamage",
+   "SpiritResist",
+   "Status_Immobilize"
+  ],
+  "upgrade_self_bubble": [
+   "AntiCC",
+   "Invulnerability",
+   "MoveSpeed",
+   "SpiritDamage",
+   "SpiritResist"
+  ],
+  "upgrade_glitch": [
+   "Status_Curse",
+   "Status_Disarm",
+   "Status_Silence"
+  ],
+  "upgrade_arcane_extension": [
+   "SpiritDuration"
+  ],
+  "upgrade_imbued_duration_extender": [
+   "PhysicalResist",
+   "SpiritDuration"
+  ],
+  "upgrade_glass_cannon": [
+   "WeaponDamage",
+   "WeaponFireRate"
+  ],
+  "upgrade_fury_trance": [
+   "HP",
+   "Lifesteal",
+   "MoveSpeed",
+   "SpiritResist",
+   "WeaponDamage",
+   "WeaponFireRate"
+  ],
+  "upgrade_surging_power": [
+   "HP",
+   "Lifesteal",
+   "PhysicalResist",
+   "WeaponDamage",
+   "WeaponFireRate"
+  ],
+  "upgrade_boxing_glove": [
+   "HP",
+   "Lifesteal",
+   "Melee",
+   "MobilityReduction"
+  ],
+  "upgrade_acolytes_glove": [
+   "Melee",
+   "SpiritAdditionalDamage",
+   "SpiritVuln"
+  ],
+  "upgrade_spirit_snatch": [
+   "HP",
+   "Melee",
+   "SpiritAdditionalDamage",
+   "SpiritDamage",
+   "SpiritDamageReduction",
+   "SpiritResist",
+   "SpiritVuln"
+  ],
+  "upgrade_melee_charge": [
+   "Melee",
+   "PhysicalResist"
+  ],
+  "upgrade_crushing_fists": [
+   "BulletVuln",
+   "Melee",
+   "PhysicalResist",
+   "Status_Stun"
+  ],
+  "upgrade_diviners_kevlar": [
+   "Barrier",
+   "SpiritCooldownAndCharges",
+   "SpiritDamage",
+   "SpiritDuration"
+  ],
+  "upgrade_resonant_healing": [
+   "HP",
+   "Healing",
+   "MoveSpeed",
+   "Regen"
+  ],
+  "upgrade_boundless_spirit": [
+   "HP",
+   "OutOfCombatRegen",
+   "SpiritDamage"
+  ],
+  "upgrade_burst_fire": [
+   "JumpAndDash",
+   "MoveSpeed",
+   "WeaponFireRate"
+  ],
+  "upgrade_endurance": [
+   "OutOfCombatRegen",
+   "Regen"
+  ],
+  "upgrade_magic_storm": [
+   "MoveSpeed",
+   "SpiritDamage",
+   "WeaponFireRate"
+  ],
+  "upgrade_suppressor": [
+   "FireRateReduction",
+   "PhysicalResist",
+   "SpiritDamage"
+  ],
+  "upgrade_quick_silver": [
+   "SpiritAdditionalDamage",
+   "WeaponAmmo",
+   "WeaponFireRate"
+  ],
+  "upgrade_ethereal_bullets": [
+   "SpiritAdditionalDamage",
+   "SpiritDamage",
+   "WeaponAmmo",
+   "WeaponFireRate"
+  ],
+  "upgrade_intensifying_clip": [
+   "WeaponAmmo",
+   "WeaponDamage"
+  ],
+  "upgrade_reinforcing_casings": [
+   "HP",
+   "PhysicalResist",
+   "WeaponAmmo",
+   "WeaponDamage"
+  ],
+  "upgrade_blitz_bullets": [
+   "Sprint",
+   "WeaponFireRate"
+  ],
+  "upgrade_veil_walker": [
+   "HP",
+   "Healing",
+   "MoveSpeed",
+   "SpiritDamage",
+   "Stealth"
+  ],
+  "upgrade_vex_barrier": [
+   "AntiCC",
+   "Barrier",
+   "OutOfCombatRegen"
+  ],
+  "upgrade_auto_cleanse": [
+   "AntiCC",
+   "Barrier",
+   "OutOfCombatRegen",
+   "PhysicalResist",
+   "SpiritResist"
+  ],
+  "upgrade_medic_bullets": [
+   "Healing",
+   "WeaponDamage"
+  ],
+  "upgrade_titan_round": [
+   "WeaponAmmo",
+   "WeaponDamage"
+  ],
+  "upgrade_split_shot": [
+   "PhysicalAdditionalDamage",
+   "WeaponDamage"
+  ],
+  "upgrade_active_reload": [
+   "Lifesteal",
+   "MoveSpeed",
+   "WeaponAmmo",
+   "WeaponFireRate"
+  ],
+  "upgrade_magic_carpet": [
+   "HP",
+   "JumpAndDash",
+   "MoveSpeed",
+   "SpiritDamage",
+   "SpiritDuration"
+  ],
+  "upgrade_spirit_burn": [
+   "AntiHeal",
+   "SpiritAdditionalDamage",
+   "SpiritRange"
+  ],
+  "upgrade_ultimate_burst": [
+   "HP",
+   "MobilityReduction",
+   "SpiritAdditionalDamage",
+   "Sprint",
+   "Status_Stun"
+  ],
+  "upgrade_absorbing_armor": [
+   "SpiritAdditionalDamage",
+   "SpiritCooldownAndCharges",
+   "SpiritResist"
+  ],
+  "upgrade_healbuff": [
+   "Healing",
+   "MoveSpeed",
+   "OutOfCombatRegen",
+   "Regen",
+   "SpiritResist",
+   "WeaponFireRate"
+  ],
+  "upgrade_aprounds": [
+   "WeaponBulletVelocity",
+   "WeaponDamage"
+  ],
+  "upgrade_infinite_rounds": [
+   "WeaponBulletVelocity",
+   "WeaponFireRate"
+  ],
+  "upgrade_deflecting_armor": [
+   "HP",
+   "PhysicalResist"
+  ],
+  "upgrade_spellbreaker": [
+   "DebuffResist",
+   "HP",
+   "SpiritResist"
+  ],
+  "upgrade_juggernaut": [
+   "FireRateReduction",
+   "MeleeResist",
+   "MoveSpeed",
+   "Regen",
+   "SlowResist"
+  ],
+  "upgrade_enchanted_holsters": [
+   "SpiritCooldownAndCharges",
+   "WeaponAmmo",
+   "WeaponFireRate"
+  ],
+  "upgrade_weapon_backstabber": [
+   "BulletVuln",
+   "HP",
+   "MoveSpeed",
+   "SpiritAdditionalDamage"
+  ],
+  "upgrade_express_shot": [
+   "WeaponBulletVelocity",
+   "WeaponDamage"
+  ],
+  "upgrade_icarus_wings": [
+   "JumpAndDash",
+   "Stamina"
+  ],
+  "upgrade_mystical_piano": [
+   "Status_Stun"
+  ],
+  "upgrade_nullification_aura": [
+   "DebuffResist",
+   "HP",
+   "SpiritAdditionalDamage"
+  ],
+  "upgrade_celestial_guidance": [
+   "Healing",
+   "MoveSpeed",
+   "Stamina"
+  ],
+  "upgrade_eternal_gift": [],
+  "upgrade_patrons_blessing": [
+   "Healing",
+   "SpiritCooldownAndCharges",
+   "SpiritRange"
+  ],
+  "upgrade_eldritch_shot": [
+   "AntiHeal",
+   "BulletDamageReduction",
+   "MobilityReduction",
+   "SpiritAdditionalDamagePct",
+   "SpiritDamageReduction"
+  ],
+  "upgrade_cloak_of_opportunity": [
+   "AntiCC",
+   "Barrier",
+   "Invulnerability",
+   "MoveSpeed"
+  ],
+  "upgrade_runed_gauntlets": [
+   "Melee",
+   "MeleeResist"
+  ],
+  "upgrade_electric_slippers": [
+   "JumpAndDash",
+   "SpiritAdditionalDamage",
+   "Stamina",
+   "WeaponFireRate"
+  ],
+  "upgrade_prism_blast": [
+   "SpiritAdditionalDamage"
+  ],
+  "upgrade_unstable_concoction": [
+   "HP",
+   "MoveSpeed",
+   "SpiritAdditionalDamagePct",
+   "SpiritDamage",
+   "WeaponDamage"
+  ],
+  "upgrade_shivas_bracelet": [
+   "SpiritAdditionalDamage",
+   "SpiritCooldownAndCharges",
+   "SpiritDamage",
+   "Status_Grounded",
+   "Status_Immobilize"
+  ],
+  "upgrade_shadow_strike": [
+   "HP",
+   "SpiritAdditionalDamage",
+   "SpiritResist",
+   "Stamina"
+  ],
+  "upgrade_bulletshredimbue": [
+   "SpiritRange",
+   "WeaponDamage"
+  ],
+  "upgrade_rechargingbullets": [
+   "WeaponAmmo",
+   "WeaponDamage"
+  ],
+  "upgrade_goose_egg": [
+   "OutOfCombatRegen",
+   "Sprint"
+  ]
+ }
+}

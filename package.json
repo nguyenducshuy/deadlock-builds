@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "eslint",
     "i18n:vi": "node scripts/build-vi.mjs",
-    "check:vi": "node scripts/check-vi.mjs"
+    "check:vi": "node scripts/check-vi.mjs",
+    "filters:build": "node scripts/build-shop-filters.mjs"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.7",

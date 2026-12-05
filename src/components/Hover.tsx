@@ -20,28 +20,12 @@ function useTouch() {
 /** Tooltip đang mở (chưa ghim, máy tính): mở cái mới thì tắt cái cũ */
 let openTip: { current: () => void } | null = null;
 
-/** Giữ chuột bao lâu thì ghim tooltip (ms) */
-const PIN_MS = 2000;
-
-/** Vòng tròn chạy dần trong PIN_MS: chạy hết là tooltip được ghim */
-function PinRing() {
+/** Biểu tượng đinh ghim */
+function PinIcon({ className = "" }: { className?: string }) {
   return (
-    <span className="pointer-events-none absolute right-1.5 top-1.5 z-20 grid h-7 w-7 place-items-center rounded-full bg-black/70 ring-1 ring-white/20" aria-hidden>
-      <svg viewBox="0 0 24 24" className="h-5 w-5 -rotate-90">
-        <circle cx="12" cy="12" r="9" fill="none" stroke="rgba(255,255,255,0.18)" strokeWidth="2.5" />
-        <circle
-          cx="12"
-          cy="12"
-          r="9"
-          fill="none"
-          stroke="#6fe3f2"
-          strokeWidth="2.5"
-          strokeLinecap="round"
-          strokeDasharray="56.55"
-          style={{ animation: `pin-ring ${PIN_MS}ms linear forwards` }}
-        />
-      </svg>
-    </span>
+    <svg viewBox="0 0 24 24" className={className} fill="currentColor" aria-hidden>
+      <path d="M15.5 2.5a1 1 0 0 1 1.4 0l4.6 4.6a1 1 0 0 1 0 1.4l-1.3 1.3a1 1 0 0 1-1.1.2l-.9-.4-3.4 3.4.4 3.3a1 1 0 0 1-.3.8l-1.2 1.2a1 1 0 0 1-1.4 0L9 15.4 4.7 19.7a1 1 0 0 1-1.4-1.4L7.6 14l-2.9-2.9a1 1 0 0 1 0-1.4l1.2-1.2a1 1 0 0 1 .8-.3l3.3.4 3.4-3.4-.4-.9a1 1 0 0 1 .2-1.1z" />
+    </svg>
   );
 }
 
@@ -65,8 +49,9 @@ export function Hover({
   /** Chỉ hiện ở khung trượt trên điện thoại (vd: nút "Xem chi tiết") */
   footer?: ReactNode;
   /**
-   * Máy tính: rê chuột vẫn lướt qua như thường; giữ chuột trên phần tử đủ 2 giây (vòng xoay chạy hết)
-   * thì tooltip được ghim — đứng yên, bấm được thứ bên trong (vd: ô trong cây nâng cấp) — đến khi bấm X.
+   * Máy tính: rê chuột lướt qua như thường (tooltip không nhận chuột, rời phần tử là tắt). Rê vào phần tử thì hiện
+   * nút ghim ở góc trên phải; bấm nút → tooltip được ghim: đứng yên, bấm được thứ bên trong (vd: ô trong cây nâng cấp),
+   * đến khi bấm ✕ trong tooltip, bấm lại nút ghim hoặc Esc.
    */
   pinnable?: boolean;
 }) {
@@ -75,8 +60,6 @@ export function Hover({
   const touch = useTouch();
   const [open, setOpen] = useState(false);
   const [pos, setPos] = useState<{ x: number; y: number } | null>(null);
-  // Tooltip dài hơn màn hình (phải cuộn bên trong) mới cho rê chuột vào; còn lại chuột đi xuyên qua
-  const scrollable = useRef(false);
   // Đã ghim: tooltip đứng yên, nhận chuột, chỉ tắt khi bấm X / Esc
   const [pinned, setPinned] = useState(false);
   const pinnedRef = useRef(false);
@@ -95,38 +78,28 @@ export function Hover({
     const th = Math.min(t.height, vh - 2 * m);
     let y = a.top;
     if (y + th > vh - m) y = vh - th - m;
-    scrollable.current = tip.current.scrollHeight > tip.current.clientHeight + 1;
     setPos({ x: Math.max(m, x), y: Math.max(m, y) });
   }, [open, touch]);
 
-  // Rời phần tử là tắt ngay; chỉ tooltip phải cuộn mới ẩn trễ một chút để kịp rê chuột sang
-  const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
-  const pinTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  // Rời phần tử là tắt ngay (kể cả tooltip dài phải cuộn): chỉ tooltip đã ghim mới ở lại
   // Đang bấm giữ chuột (có thể sắp kéo thả): không hiện tooltip cho tới khi nhả
   const held = useRef(false);
   const self = useRef<() => void>(() => {});
   const show = () => {
-    if (timer.current) clearTimeout(timer.current);
     if (held.current || pinnedRef.current) return;
     // Chỉ một tooltip (chưa ghim) mở một lúc
     if (openTip && openTip !== self) openTip.current();
     openTip = self;
     setOpen(true);
-    // Giữ chuột đủ lâu → ghim
-    if (pinnable && !touch && !pinTimer.current) {
-      pinTimer.current = setTimeout(() => {
-        pinTimer.current = null;
-        pinnedRef.current = true;
-        setPinned(true);
-        // Đã ghim thì không bị tooltip khác tắt nữa
-        if (openTip === self) openTip = null;
-      }, PIN_MS);
-    }
+  };
+  const pin = () => {
+    pinnedRef.current = true;
+    setPinned(true);
+    setOpen(true);
+    // Đã ghim thì không bị tooltip khác tắt nữa
+    if (openTip === self) openTip = null;
   };
   const hideNow = () => {
-    if (timer.current) clearTimeout(timer.current);
-    if (pinTimer.current) clearTimeout(pinTimer.current);
-    pinTimer.current = null;
     if (openTip === self) openTip = null;
     pinnedRef.current = false;
     setPinned(false);
@@ -135,21 +108,8 @@ export function Hover({
   };
   self.current = hideNow;
   const hide = () => {
-    if (timer.current) clearTimeout(timer.current);
-    if (pinnedRef.current) return;
-    // Rời phần tử trước khi vòng xoay chạy hết: huỷ ghim
-    if (pinTimer.current) clearTimeout(pinTimer.current);
-    pinTimer.current = null;
-    if (!scrollable.current) return hideNow();
-    timer.current = setTimeout(hideNow, 120);
+    if (!pinnedRef.current) hideNow();
   };
-  useEffect(
-    () => () => {
-      if (timer.current) clearTimeout(timer.current);
-      if (pinTimer.current) clearTimeout(pinTimer.current);
-    },
-    [],
-  );
 
   // Máy tính: cuộn trang làm phần tử trôi đi → ẩn (trừ khi đã ghim). Esc luôn đóng.
   useEffect(() => {
@@ -187,8 +147,9 @@ export function Hover({
         // Bấm vào phần tử (để kéo, bấm nút…) → tắt tooltip ngay, nhả chuột mới cho hiện lại
         onPointerDown: (e: React.PointerEvent) => {
           if (e.pointerType !== "mouse" || e.button !== 0) return;
-          // Bấm bên trong tooltip (sự kiện từ portal dội lên đây): giữ tooltip để thứ bên trong chạy được
+          // Bấm bên trong tooltip (sự kiện từ portal dội lên đây) hoặc nút ghim: giữ tooltip
           if (tip.current && e.target instanceof Node && tip.current.contains(e.target)) return;
+          if (e.target instanceof Element && e.target.closest("[data-pin]")) return;
           if (pinnedRef.current) return;
           held.current = true;
           hideNow();
@@ -205,8 +166,29 @@ export function Hover({
       };
 
   return (
-    <span ref={anchor} className={className} {...handlers}>
+    <span ref={anchor} className={pinnable && !/(absolute|fixed|relative|sticky)/.test(className) ? `${className} relative` : className} {...handlers}>
       {children}
+      {pinnable && !touch && open && (
+        // Nút ghim góc trên phải, chỉ hiện khi đang rê vào phần tử (hoặc đã ghim)
+        <button
+          type="button"
+          data-pin
+          aria-label={pinned ? "Bỏ ghim tooltip" : "Ghim tooltip"}
+          aria-pressed={pinned}
+          title={pinned ? "Bỏ ghim" : "Ghim tooltip"}
+          onClick={(e) => {
+            e.preventDefault();
+            e.stopPropagation();
+            if (pinnedRef.current) hideNow();
+            else pin();
+          }}
+          className={`absolute right-0.5 top-0.5 z-30 grid h-6 w-6 place-items-center rounded-full shadow ring-1 transition ${
+            pinned ? "bg-[#6fe3f2] text-[#06282c] ring-white/70" : "bg-black/80 text-white ring-white/30 hover:bg-black hover:text-[#6fe3f2]"
+          }`}
+        >
+          <PinIcon className="h-3.5 w-3.5" />
+        </button>
+      )}
       {open &&
         createPortal(
           touch ? (
@@ -241,18 +223,15 @@ export function Hover({
             <div
               ref={tip}
               role={pinned ? "dialog" : "tooltip"}
-              onMouseEnter={() => scrollable.current && show()}
-              onMouseLeave={hide}
               className="fixed z-[70] max-h-[calc(100vh-16px)] max-w-[calc(100vw-16px)] overflow-y-auto overscroll-contain [scrollbar-width:thin]"
               style={{
                 left: pos?.x ?? -9999,
                 top: pos?.y ?? 0,
                 visibility: pos ? "visible" : "hidden",
-                pointerEvents: scrollable.current || pinned ? "auto" : "none",
+                pointerEvents: pinned ? "auto" : "none",
               }}
             >
-              {pinnable &&
-                (pinned ? (
+              {pinned && (
                   <button
                     type="button"
                     aria-label="Đóng"
@@ -265,9 +244,7 @@ export function Hover({
                   >
                     ✕
                   </button>
-                ) : (
-                  <PinRing />
-                ))}
+                )}
               {content}
             </div>
           ),

@@ -150,8 +150,17 @@ export function ItemShop({ items: lite }: { items: Item[] }) {
         </div>
 
         {/* Từng bậc giá tách riêng như shop trong game: dòng tiêu đề "Bậc I · 800" kẻ ngang hết bảng */}
-        {costs.map((cost, ti) => (
-          <section key={cost} className={`pb-2 pt-1 ${ti % 2 ? "bg-black/[0.12]" : ""}`}>
+        {/* Đang lọc / tìm: như shop trong game, chỉ hiện đúng món khớp, hàng bậc không còn món nào thì ẩn luôn (khung thu gọn) */}
+        {filtering && found === 0 && <p className="px-4 py-10 text-center text-sm text-text/60">Không có trang bị nào khớp bộ lọc.</p>}
+        {costs.map((cost, ti) => {
+          const lists = Object.fromEntries(
+            COLUMNS.map((c) => [c.slot, items.filter((i) => i.slot === c.slot && (i.cost ?? 0) === cost && (!filtering || matches(i)))]),
+          ) as Record<Slot, Item[]>;
+          if (!COLUMNS.some((c) => lists[c.slot].length)) return null;
+          // Điện thoại chỉ hiện một cột: cột đó trống thì ẩn cả hàng (màn rộng vẫn hiện vì cột khác có món)
+          const mobileEmpty = !lists[mobileSlot].length;
+          return (
+          <section key={cost} className={`pb-2 pt-1 ${ti % 2 ? "bg-black/[0.12]" : ""} ${mobileEmpty ? "hidden lg:block" : ""}`}>
             <div className="flex items-center gap-3 px-4 pb-1 pt-4">
               <span className="font-display text-sm uppercase tracking-widest text-text/55">Bậc {["I", "II", "III", "IV", "V"][ti] ?? ti + 1}</span>
               <span className="flex items-center gap-1.5 font-display text-2xl leading-none text-[#8ff5d2]">
@@ -166,21 +175,15 @@ export function ItemShop({ items: lite }: { items: Item[] }) {
                 key={c.slot}
                 className={`${c.slot === mobileSlot ? "grid" : "hidden"} grid-cols-4 content-start gap-x-2.5 gap-y-3 p-3 pr-4 sm:grid-cols-6 lg:grid-cols-4 lg:grid lg:border-l lg:border-white/5`}
               >
-                {items
-                  .filter((i) => i.slot === c.slot && (i.cost ?? 0) === cost)
-                  .map((item) => (
-                    <ItemCard
-                      key={item.id}
-                      item={item}
-                      href={`/items/${itemSlug(item.name)}`}
-                      dim={!matches(item)}
-                    />
-                  ))}
+                {lists[c.slot].map((item) => (
+                  <ItemCard key={item.id} item={item} href={`/items/${itemSlug(item.name)}`} />
+                ))}
               </div>
             ))}
             </div>
           </section>
-        ))}
+          );
+        })}
       </div>
     </div>
     </ItemIndex.Provider>

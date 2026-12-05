@@ -1,5 +1,6 @@
 import vi from "@/data/vi.json";
 import viExtra from "@/data/vi-extra.json";
+import shopFilters from "@/data/shop-filters.json";
 import type { AbilityTooltip, ItemTooltip, Stat, StatTone, TooltipBlock } from "./types";
 
 /**
@@ -599,7 +600,7 @@ const TRAIT_RULES: Record<string, TraitRule> = {
   },
   lifesteal: { keys: /^(\w*Lifesteal\w*|HealthStealPctHero)$/, filters: /^lifesteal$/ },
   bullet_def: {
-    keys: /^(BulletResist|BuffBulletResist|BulletResistBelowThreshold|BulletResistPerStack)$/,
+    keys: /^(BulletResist|BuffBulletResist|BulletResistBelowThreshold|BulletResistPerStack|NonPlayerBulletResist)$/,
     filters: /^physical_resist$/,
   },
   spirit_def: {
@@ -633,7 +634,66 @@ const TRAIT_RULES: Record<string, TraitRule> = {
   status_immobilize: { keys: /^TetherDuration$/, filters: /^status_immobilize$/ },
 };
 
+/** Tên bộ lọc của game (EShopFilter…, bỏ tiền tố) → mã công dụng dùng trong menu bộ lọc (lib/shopFilters.ts) */
+const GAME_FILTER: Record<string, string> = {
+  WeaponDamage: "weapon_damage",
+  WeaponAmmo: "weapon_ammo",
+  WeaponFireRate: "weapon_fire_rate",
+  WeaponBulletVelocity: "weapon_bullet_speed",
+  WeaponRange: "weapon_range",
+  Melee: "melee",
+  PhysicalAdditionalDamage: "physical_additional",
+  SpiritDamage: "spirit_power",
+  SpiritCooldownAndCharges: "spirit_cooldown",
+  SpiritDuration: "spirit_duration",
+  SpiritRange: "spirit_range",
+  SpiritAdditionalDamage: "spirit_damage",
+  SpiritAdditionalDamagePct: "spirit_pct",
+  HP: "hp",
+  Regen: "regen",
+  OutOfCombatRegen: "out_of_combat_regen",
+  Barrier: "barrier",
+  Healing: "healing",
+  Lifesteal: "lifesteal",
+  PhysicalResist: "bullet_def",
+  SpiritResist: "spirit_def",
+  MeleeResist: "melee_def",
+  DebuffResist: "debuff_resist",
+  SlowResist: "slow_resist",
+  AntiCC: "anti_cc",
+  Invulnerability: "invulnerability",
+  MoveSpeed: "move_speed",
+  Sprint: "sprint",
+  Stamina: "stamina",
+  JumpAndDash: "jump_and_dash",
+  Teleport: "teleport",
+  Stealth: "stealth",
+  BulletVuln: "bullet_vuln",
+  SpiritVuln: "spirit_vuln",
+  AntiHeal: "anti_heal",
+  BulletDamageReduction: "bullet_damage_reduction",
+  FireRateReduction: "fire_rate_reduction",
+  SpiritDamageReduction: "spirit_damage_reduction",
+  MobilityReduction: "slow",
+  Status_Stun: "status_stun",
+  Status_Disarm: "status_disarm",
+  Status_Silence: "status_silence",
+  Status_Curse: "status_curse",
+  Status_Immobilize: "status_immobilize",
+  Status_Grounded: "status_grounded",
+};
+const GAME_FILTERS = shopFilters.items as Record<string, string[]>;
+
 function itemTraits(r: Raw, props: Record<string, unknown>, hasActive: boolean): string[] {
+  // Có trong dữ liệu dựng lại từ game (scripts/build-shop-filters.mjs) → dùng y như game
+  const game = GAME_FILTERS[str(r.class_name)];
+  if (game) {
+    const out = game.map((f) => GAME_FILTER[f]).filter(Boolean);
+    if (hasActive) out.push("active");
+    if (r.imbue) out.push("imbue");
+    return out;
+  }
+  // Món chưa có trong dữ liệu (vừa ra mắt sau lần chạy script): suy theo thông số như trước
   const vals = Object.entries(props)
     .map(([k, p]) => [k, parseFloat(str(obj(p).value))] as const)
     .filter(([, v]) => Number.isFinite(v) && v !== 0);
