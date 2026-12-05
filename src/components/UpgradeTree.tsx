@@ -1,29 +1,30 @@
 "use client";
 
+import Link from "next/link";
 import { useMemo } from "react";
 import { buildUpgradeTree } from "@/lib/upgradeTree";
+import { itemPath } from "@/lib/slug";
 import type { Item } from "@/lib/types";
 import { ItemTile } from "./ItemCard";
 
 /** Kích thước một nút (px): ô kiểu trang tướng */
 const W = 72; // bề ngang ô
-const GAP_X = 14;
-const NODE_H = 116; // ô: ảnh vuông + phần tên ~55% bề ngang
-const GAP_Y = 30; // khoảng giữa hai tầng, chỗ vẽ đường nối
-const PAD = 14;
+const H = 116; // ô: ảnh vuông + phần tên ~55% bề ngang
+const GAP_X = 14; // giữa hai ô cùng tầng
+const GAP_Y = 28; // giữa hai tầng, chỗ vẽ đường nối
 
 /**
- * Cây nâng cấp kiểu cây đồ trong game, đặt bên phải tooltip: món cần có ở trên (bậc thấp),
- * món đang rê chuột ở giữa (có vòng sáng), món nâng cấp thành ở dưới.
+ * Cây nâng cấp kiểu cây đồ trong game, nằm trong tooltip (thay phần "Cần có / Nâng cấp thành"):
+ * từ trên xuống — các đời cần có (bậc thấp) → món đang xem (vòng sáng) → các đời nâng cấp thành.
+ * `linked`: bấm ô mở trang riêng của món (trang chi tiết).
  */
-export function UpgradeTree({ item, index }: { item: Item; index: Map<string, Item> }) {
-  const tree = useMemo(() => buildUpgradeTree(item, index), [item, index]);
+export function UpgradeTree({ item, index, linked = false }: { item: Item; index: Map<string, Item> | Item[]; linked?: boolean }) {
+  const tree = useMemo(() => buildUpgradeTree(item, index instanceof Map ? index : new Map(index.map((i) => [i.name, i]))), [item, index]);
   if (!tree) return null;
 
   const width = tree.width * (W + GAP_X) - GAP_X;
-  const height = tree.layers * (NODE_H + GAP_Y) - GAP_Y;
-  // Tầng thấp (món thành phần) ở trên cùng
-  const top = (layer: number) => layer * (NODE_H + GAP_Y);
+  const height = tree.layers * (H + GAP_Y) - GAP_Y;
+  const top = (layer: number) => layer * (H + GAP_Y); // tầng thấp (món gốc) ở trên cùng
   const left = (x: number) => x * (W + GAP_X);
   const at = new Map(tree.nodes.map((n) => [n.item.name, n]));
 
@@ -33,7 +34,7 @@ export function UpgradeTree({ item, index }: { item: Item; index: Map<string, It
     const comp = at.get(d)!;
     const users = tree.edges.filter((e) => e.down === d).map((e) => at.get(e.up)!);
     const cx = left(comp.x) + W / 2;
-    const bottom = top(comp.layer) + NODE_H;
+    const bottom = top(comp.layer) + H;
     const midY = bottom + GAP_Y / 2;
     const xs = [cx, ...users.map((u) => left(u.x) + W / 2)];
     lines.push(`M${cx} ${bottom}V${midY}`);
@@ -42,19 +43,24 @@ export function UpgradeTree({ item, index }: { item: Item; index: Map<string, It
   }
 
   return (
-    <div className="w-fit max-w-full self-start overflow-hidden rounded-lg border border-[#2f5257] bg-[radial-gradient(120%_100%_at_50%_0%,#163236,#0b1718)] shadow-[0_24px_60px_-12px_rgba(0,0,0,0.85)]">
-      <p className="border-b border-white/10 px-4 py-2 text-xs font-bold uppercase tracking-[0.18em] text-[#9fd8de]">Cây nâng cấp</p>
-      <div className="overflow-x-auto [scrollbar-width:thin]" style={{ padding: PAD }}>
-        <div className="relative mx-auto" style={{ width, height }}>
-          <svg className="pointer-events-none absolute inset-0 overflow-visible" width={width} height={height} aria-hidden>
-            <path d={lines.join("")} fill="none" stroke="#8aa3a2" strokeWidth={1.5} strokeLinecap="square" />
-          </svg>
-          {tree.nodes.map((n) => (
-            <div key={n.item.id} className="@container absolute" style={{ left: left(n.x), top: top(n.layer), width: W, height: NODE_H }}>
-              <ItemTile item={n.item} showTier glow={n.item.name === item.name} />
+    <div className="overflow-x-auto py-1 [scrollbar-width:thin]">
+      <div className="relative mx-auto" style={{ width, height }}>
+        <svg className="pointer-events-none absolute inset-0 overflow-visible" width={width} height={height} aria-hidden>
+          <path d={lines.join("")} fill="none" stroke="rgba(255,255,255,0.55)" strokeWidth={1.5} strokeLinecap="square" />
+        </svg>
+        {tree.nodes.map((n) => {
+          const style = { left: left(n.x), top: top(n.layer), width: W, height: H };
+          const tile = <ItemTile item={n.item} showTier glow={n.item.name === item.name} />;
+          return linked && n.item.name !== item.name ? (
+            <Link key={n.item.id} href={itemPath(n.item.name)} className="@container absolute block transition hover:-translate-y-0.5" style={style} title={n.item.name}>
+              {tile}
+            </Link>
+          ) : (
+            <div key={n.item.id} className="@container absolute" style={style}>
+              {tile}
             </div>
-          ))}
-        </div>
+          );
+        })}
       </div>
     </div>
   );

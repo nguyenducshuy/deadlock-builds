@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { createContext, useContext, type HTMLAttributes } from "react";
 import { img } from "@/lib/img";
+import { upgradeLine } from "@/lib/upgradeTree";
 import type { Item, Slot } from "@/lib/types";
 import { Hover } from "./Hover";
 import { ItemTooltipCard } from "./tooltips";
@@ -159,11 +160,8 @@ export function ItemCard({
   return (
     <Hover
       content={
-        // Tooltip bên trái, cây nâng cấp (cha + con) bên phải; màn hẹp thì cây xuống dưới
-        <div className="flex max-w-[calc(100vw-16px)] flex-col items-start gap-2 md:flex-row">
-          <ItemTooltipCard item={item} />
-          {index && <UpgradeTree item={item} index={index} />}
-        </div>
+        // Cây nâng cấp nằm ngay trong tooltip, thay phần "Cần có / Nâng cấp thành"
+        <ItemTooltipCard item={item} tree={index && upgradeLine(item, index).size > 1 ? <UpgradeTree item={item} index={index} /> : undefined} />
       }
       className="@container block h-full"
       footer={

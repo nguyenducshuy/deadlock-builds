@@ -1,27 +1,42 @@
 import type { Item } from "./types";
 
 /**
- * Cây nâng cấp của một trang bị: chỉ món cha (Cần có) và món con (Nâng cấp thành) trực tiếp của nó.
- * Tầng 0 = món cần có, tầng 1 = món đang xem, tầng 2 = món nâng cấp thành (vẽ từ trên xuống: bậc thấp ở trên).
+ * Cây nâng cấp của một trang bị theo dòng thẳng: mọi đời "Cần có" phía trên (cha, ông…) và mọi đời
+ * "Nâng cấp thành" phía dưới (con, cháu…), không lấy nhánh anh em
+ * (Improved Spirit: Extra Spirit → Improved Spirit → Boundless Spirit, không có Surge of Power).
+ * Tầng 0 = món gốc rẻ nhất, vẽ từ trên xuống: bậc thấp ở trên.
  */
 export type TreeNode = { item: Item; layer: number; x: number };
 export type TreeEdge = { up: string; down: string };
 export type UpgradeTree = { nodes: TreeNode[]; edges: TreeEdge[]; layers: number; width: number };
 
-export function buildUpgradeTree(item: Item, byName: Map<string, Item>): UpgradeTree | null {
-  // 1. Món đang xem + cha + con trực tiếp
+/** Món đang xem + mọi đời phía trên (theo "Cần có") + mọi đời phía dưới (theo "Nâng cấp thành") */
+export function upgradeLine(item: Item, byName: Map<string, Item>): Map<string, Item> {
   const family = new Map<string, Item>([[item.name, item]]);
-  const t = item.tooltip;
-  for (const r of [...(t?.components ?? []), ...(t?.upgradesTo ?? [])]) {
-    const next = byName.get(r.name);
-    if (next) family.set(next.name, next);
-  }
+  const walk = (start: Item, next: (i: Item) => { name: string }[]) => {
+    const stack = [start];
+    while (stack.length) {
+      for (const r of next(stack.pop()!)) {
+        const n = byName.get(r.name);
+        if (n && !family.has(n.name)) {
+          family.set(n.name, n);
+          stack.push(n);
+        }
+      }
+    }
+  };
+  walk(item, (i) => i.tooltip?.components ?? []);
+  walk(item, (i) => i.tooltip?.upgradesTo ?? []);
+  return family;
+}
+
+export function buildUpgradeTree(item: Item, byName: Map<string, Item>): UpgradeTree | null {
+  // 1. Dòng thẳng của món đang xem
+  const family = upgradeLine(item, byName);
   if (family.size < 2) return null;
 
-  // 2. Cạnh: chỉ giữa món đang xem với cha / con của nó (up = món dùng, down = món thành phần)
-  const parents = new Set((t?.components ?? []).map((c) => c.name).filter((n) => family.has(n)));
-  const children = new Set((t?.upgradesTo ?? []).map((c) => c.name).filter((n) => family.has(n)));
-  const comps = (i: Item) => (i.name === item.name ? [...parents] : children.has(i.name) ? [item.name] : []);
+  // 2. Cạnh: món dùng (up) → món thành phần (down), chỉ giữa các món trong cây
+  const comps = (i: Item) => (i.tooltip?.components ?? []).map((c) => c.name).filter((n) => family.has(n));
   const edges: TreeEdge[] = [];
   for (const i of family.values()) for (const c of comps(i)) edges.push({ up: i.name, down: c });
 

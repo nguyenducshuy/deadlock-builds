@@ -210,7 +210,8 @@ function SectionTitle({ children, className = "text-white/60" }: { children: Rea
 
 // ---------------- Trang bị ----------------
 
-export function ItemTooltipCard({ item }: { item: Item }) {
+/** `tree`: cây nâng cấp (UpgradeTree) thay cho hai mục "Cần có / Nâng cấp thành" */
+export function ItemTooltipCard({ item, tree }: { item: Item; tree?: React.ReactNode }) {
   const t = item.tooltip;
   const p = ITEM_PALETTE[item.slot ?? "weapon"];
   const innate = t?.blocks.filter((b) => b.kind === "innate") ?? [];
@@ -293,8 +294,15 @@ export function ItemTooltipCard({ item }: { item: Item }) {
             {t.disables.length > 0 && <Disables list={t.disables} bar={p.bar} />}
             {item.usage && <Usage usage={item.usage} />}
             <MoreStats title="Thông số khác" list={t.extras} label={p.label} />
-            {t.components.length > 0 && <Related title="Cần có" items={t.components} bar={p.bar} />}
-            {t.upgradesTo.length > 0 && <Related title="Nâng cấp thành" items={t.upgradesTo} bar={p.bar} />}
+            {tree ? (
+              // Cây nâng cấp trong khung y như ô chỉ số chính
+              <div className={`rounded px-2 py-3 ring-1 ring-inset ${p.box}`}>{tree}</div>
+            ) : (
+              <>
+                {t.components.length > 0 && <Related title="Cần có" items={t.components} bar={p.bar} />}
+                {t.upgradesTo.length > 0 && <Related title="Nâng cấp thành" items={t.upgradesTo} bar={p.bar} />}
+              </>
+            )}
             {t.tags.length > 0 && (
               <div className="flex flex-wrap gap-1.5 pt-0.5">
                 {t.tags.map((tag) => (

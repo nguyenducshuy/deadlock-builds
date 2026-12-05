@@ -2,11 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { HeroPatches } from "@/components/HeroPatches";
-import { ItemTooltipCard, SoulIcon } from "@/components/tooltips";
+import { UpgradeTree } from "@/components/UpgradeTree";
+import { ItemTooltipCard } from "@/components/tooltips";
 import { getItemUsage, getShopItems, withUsage } from "@/lib/deadlock";
 import { img } from "@/lib/img";
-import { findItem, getItemHeroes, itemPath } from "@/lib/itemPage";
-import type { Item } from "@/lib/types";
+import { findItem, getItemHeroes } from "@/lib/itemPage";
+import { upgradeLine } from "@/lib/upgradeTree";
 
 export const revalidate = 3600;
 
@@ -23,28 +24,6 @@ const SLOT_BG = { weapon: "from-[#d17a26] to-[#7b4116]", spirit: "from-[#8b64cf]
 const pct = (n: number) => `${(n * 100).toLocaleString("vi-VN", { maximumFractionDigits: 1 })}%`;
 /** Cùng ngưỡng màu với Counter / Duo: từ 52% xanh dương, dưới 48% đỏ */
 const winColor = (w: number) => (w >= 0.52 ? "#6ea0ff" : w < 0.48 ? "#ef7a6c" : "#d6e4fb");
-
-/** Ô nhỏ dẫn sang trang của trang bị khác (cây nâng cấp) */
-function ItemLink({ item }: { item: Item }) {
-  const slot = item.slot ?? "weapon";
-  return (
-    <Link
-      href={itemPath(item.name)}
-      className="flex items-center gap-2.5 rounded-lg bg-white/[0.04] p-2 pr-3 ring-1 ring-white/10 transition hover:bg-white/[0.08] hover:ring-gold/50"
-    >
-      <span className={`grid h-11 w-11 shrink-0 place-items-center rounded-md bg-gradient-to-b ${SLOT_BG[slot]}`}>
-        {item.image && <img src={img(item.image, 96)} alt="" className="h-9 w-9 object-contain" loading="lazy" />}
-      </span>
-      <span className="min-w-0">
-        <span className="block truncate text-sm font-bold text-white">{item.name}</span>
-        <span className="flex items-center gap-1 text-xs font-semibold text-[#8ff5d2]">
-          <SoulIcon className="h-3 w-3" />
-          {item.cost?.toLocaleString("vi-VN")}
-        </span>
-      </span>
-    </Link>
-  );
-}
 
 function Stat({ label, value, color, sub }: { label: string; value: string; color?: string; sub?: string }) {
   return (
@@ -64,9 +43,8 @@ export default async function ItemPage({ params }: Props) {
   const [all, usage, heroes] = await Promise.all([getShopItems(), getItemUsage(), getItemHeroes(base.id)]);
   const [item] = withUsage([base], usage, "");
   const byName = new Map(all.map((i) => [i.name, i]));
-  const pick = (names: { name: string }[]) => names.map((r) => byName.get(r.name)).filter((x): x is Item => Boolean(x));
-  const components = pick(item.tooltip?.components ?? []);
-  const upgrades = pick(item.tooltip?.upgradesTo ?? []);
+  // Dòng thẳng của món (mọi đời cần có + mọi đời nâng cấp thành) cho cây nâng cấp trong tooltip
+  const line = [...upgradeLine(item, byName).values()].map((i) => (i.name === item.name ? item : i));
   const u = usage.get(item.id);
   const slot = item.slot ?? "weapon";
 
@@ -93,7 +71,8 @@ export default async function ItemPage({ params }: Props) {
       <div className="grid gap-6 lg:grid-cols-[460px_minmax(0,1fr)]">
         {/* Tooltip đầy đủ như trong game */}
         <div className="[&>*]:!w-full [&>*]:!max-w-none lg:sticky lg:top-[84px] lg:self-start">
-          <ItemTooltipCard item={item} />
+          {/* Cây nâng cấp nằm trong tooltip (thay phần "Cần có / Nâng cấp thành"); bấm ô để mở món đó */}
+          <ItemTooltipCard item={item} tree={line.length > 1 ? <UpgradeTree item={item} index={line} linked /> : undefined} />
         </div>
 
         <div className="min-w-0 space-y-6">
@@ -103,34 +82,6 @@ export default async function ItemPage({ params }: Props) {
               <Stat label="Thắng khi mua" value={pct(u.win)} color={winColor(u.win)} />
               <Stat label="Mua lúc" value={item.usage?.buy ? `${item.usage.buy}` : "—"} sub="phút, trung bình" />
               <Stat label="Bán lại" value={item.usage?.sold ?? "—"} sub={item.usage?.sell ? `trung bình phút ${item.usage.sell}` : "số trận"} />
-            </section>
-          )}
-
-          {(components.length > 0 || upgrades.length > 0) && (
-            <section className="paper rounded-2xl p-4">
-              <h2 className="mb-3 font-display text-xl text-white">Cây nâng cấp</h2>
-              <div className="grid gap-4 sm:grid-cols-2">
-                {components.length > 0 && (
-                  <div>
-                    <div className="mb-2 text-[11px] font-bold uppercase tracking-wider text-text/50">Cần có</div>
-                    <div className="grid gap-2">
-                      {components.map((c) => (
-                        <ItemLink key={c.id} item={c} />
-                      ))}
-                    </div>
-                  </div>
-                )}
-                {upgrades.length > 0 && (
-                  <div>
-                    <div className="mb-2 text-[11px] font-bold uppercase tracking-wider text-text/50">Nâng cấp thành</div>
-                    <div className="grid gap-2">
-                      {upgrades.map((c) => (
-                        <ItemLink key={c.id} item={c} />
-                      ))}
-                    </div>
-                  </div>
-                )}
-              </div>
             </section>
           )}
 
