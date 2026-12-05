@@ -54,8 +54,8 @@ function RateRow({
     <div className="min-w-0">
       <div className="flex items-center justify-between gap-2">
         <span className="truncate text-[10px] font-bold uppercase tracking-[0.14em] text-white/55 sm:text-[11px]">
-          <span className="sm:hidden">{short}</span>
-          <span className="hidden sm:inline">{label}</span>
+          {/* Bảng xếp ngang: nhãn ngắn cho đủ chỗ; tên đầy đủ ở tooltip */}
+          <span title={label}>{short}</span>
         </span>
         {extra}
       </div>
@@ -91,7 +91,7 @@ function RateBoard({
     <a
       href="/meta"
       title="Theo trận từ bản cập nhật lớn gần nhất · bấm để xem bảng Meta"
-      className={`grid w-full grid-cols-3 gap-3 rounded-2xl bg-black/55 p-3 ring-1 ring-white/10 backdrop-blur-md transition hover:bg-black/70 hover:ring-white/25 sm:w-[210px] sm:grid-cols-1 sm:gap-4 sm:p-4 lg:w-[230px] ${className}`}
+      className={`grid w-full grid-cols-3 gap-3 rounded-2xl bg-black/55 p-3 ring-1 ring-white/10 backdrop-blur-md transition hover:bg-black/70 hover:ring-white/25 sm:w-[420px] sm:gap-5 sm:px-4 lg:w-[440px] ${className}`}
     >
       <RateRow
         label="Tỉ lệ thắng"
@@ -101,9 +101,12 @@ function RateBoard({
         fill={(r.win - 0.4) / 0.2}
         color={winColor}
         extra={
-          <span className="flex items-center gap-1 text-[10px] font-semibold text-white/60 sm:text-[11px]">
-            <span className="hidden sm:inline">
-              Hạng {r.rank}/{r.total}
+          <span
+            className="flex shrink-0 items-center gap-1 text-[10px] font-semibold text-white/60 sm:text-[11px]"
+            title={`Hạng ${r.rank}/${r.total} theo tỉ lệ thắng`}
+          >
+            <span className="hidden tabular-nums xl:inline">
+              {r.rank}/{r.total}
             </span>
             <TierBadge
               tier={r.tier}
@@ -265,27 +268,6 @@ export function HeroExplorer({
   const d = payload.detail;
   const hero = d.hero;
   const rates = heroes.find((h) => h.id === hero.id)?.rates ?? null;
-  // PC: thẻ tỉ lệ cao đúng 2 hàng tướng cuối (đỉnh ngang hàng áp chót, đáy ngang đáy lưới)
-  const gridRef = useRef<HTMLDivElement>(null);
-  const [boardH, setBoardH] = useState<number | null>(null);
-  useEffect(() => {
-    const grid = gridRef.current;
-    if (!grid) return;
-    const measure = () => {
-      const tiles = [...grid.children] as HTMLElement[];
-      if (!tiles.length) return;
-      const bottom = grid.getBoundingClientRect().bottom;
-      const tops = [
-        ...new Set(tiles.map((t) => Math.round(t.getBoundingClientRect().top))),
-      ].sort((a, b) => a - b);
-      const top = tops[Math.max(0, tops.length - 2)];
-      setBoardH(Math.round(bottom - top));
-    };
-    measure();
-    const ro = new ResizeObserver(measure);
-    ro.observe(grid);
-    return () => ro.disconnect();
-  }, []);
 
   /** Tải dữ liệu tướng + tải trước ảnh nền và ảnh lớn (gọi khi rê chuột để bấm là hiện ngay) */
   const load = useCallback((id: number) => {
@@ -401,12 +383,19 @@ export function HeroExplorer({
   const tabBar = useRef<HTMLDivElement>(null);
   const markTabEnd = useCallback(() => {
     const el = tabBar.current;
-    if (el) el.dataset.end = String(el.scrollLeft + el.clientWidth >= el.scrollWidth - 4);
+    if (el)
+      el.dataset.end = String(
+        el.scrollLeft + el.clientWidth >= el.scrollWidth - 4,
+      );
   }, []);
   useEffect(() => {
     const el = tabBar.current;
     const btn = el?.querySelector<HTMLElement>('[aria-selected="true"]');
-    if (el && btn) el.scrollTo({ left: btn.offsetLeft - (el.clientWidth - btn.offsetWidth) / 2, behavior: "smooth" });
+    if (el && btn)
+      el.scrollTo({
+        left: btn.offsetLeft - (el.clientWidth - btn.offsetWidth) / 2,
+        behavior: "smooth",
+      });
     markTabEnd();
   }, [tab, markTabEnd]);
 
@@ -478,11 +467,9 @@ export function HeroExplorer({
           <div className="relative order-3 lg:order-1 lg:self-start">
             {/* PC: thẻ tỉ lệ nằm sát lưới tướng, đáy ngang đáy lưới */}
             {rates && (
-              <div
-                className="absolute bottom-0 left-full z-10 ml-8 hidden lg:block"
-                style={{ height: boardH ?? undefined }}
-              >
-                <RateBoard r={rates} className="h-full content-between" />
+              // Màn rộng: cạnh lưới tướng, đáy ngang đáy lưới (cột ảnh đủ rộng để không đè lên tên)
+              <div className="absolute bottom-0 left-full z-10 ml-8 hidden min-[1650px]:block">
+                <RateBoard r={rates} />
               </div>
             )}
             <div className="mb-3 flex flex-wrap items-end justify-between gap-2">
@@ -498,7 +485,7 @@ export function HeroExplorer({
               />
             </div>
             <div
-              ref={gridRef}
+             
               className="grid grid-cols-6 gap-1.5 sm:grid-cols-9 sm:gap-2"
             >
               {heroes.map((h) => {
@@ -549,11 +536,17 @@ export function HeroExplorer({
                 );
               })}
             </div>
+            {/* PC màn hẹp hơn: ngay dưới lưới tướng (đặt cạnh lưới thì đè lên tên tướng) */}
+            {rates && (
+              <div className="mt-4 hidden lg:block min-[1650px]:!hidden">
+                <RateBoard r={rates} />
+              </div>
+            )}
           </div>
 
           {/* Điện thoại: bảng tỉ lệ thành một hàng riêng dưới ảnh tướng (không đè lên ảnh) */}
           {rates && (
-            <div className="order-2 sm:hidden">
+            <div className="order-2 sm:mx-auto sm:w-fit lg:hidden">
               <RateBoard r={rates} />
             </div>
           )}
@@ -570,17 +563,19 @@ export function HeroExplorer({
             )}
 
             {/* Tên + thẻ + kỹ năng (góc phải dưới như game) */}
-            <div className="absolute inset-x-0 bottom-0 flex flex-col items-end gap-3 pb-1 pl-3 pr-0 sm:flex-row sm:justify-end sm:gap-6 sm:pr-16 lg:flex-col lg:pb-6 lg:pl-[250px]">
-              {/* Điện thoại / tablet: thẻ tỉ lệ cạnh tên; PC: cố định góc dưới trái (khối bên dưới) */}
-              {rates && (
-                <div className="hidden sm:block sm:w-auto lg:hidden">
-                  <RateBoard r={rates} />
-                </div>
-              )}
+            <div className="absolute inset-x-0 bottom-0 flex flex-col items-end gap-3 pb-1 pl-3 pr-0 sm:flex-row sm:justify-end sm:gap-6 lg:flex-col lg:pb-6">
               <div className="relative flex min-w-0 flex-col items-end gap-2 sm:gap-3">
-                {/* Điện thoại: 4 nút bảng chỉ số ngay trên tên, sát phải (không che ảnh) */}
-                <div className="absolute bottom-full right-0 mb-3 flex flex-col gap-2 sm:hidden">
+                {/* 4 nút bảng chỉ số ngay trên tên, sát phải: luôn nằm trên khối tên nên không đè lên tên / kỹ năng */}
+                <div
+                  className="absolute bottom-full right-0 z-20 mb-3 flex flex-col gap-2"
+                  onMouseLeave={() => isWide() && setPanel(null)}
+                >
                   {statButtons}
+                  {panel && (
+                    <div className="absolute bottom-0 right-full mr-2 hidden w-[min(540px,calc(100vw-80px))] lg:block">
+                      <StatPanel id={panel} d={d} />
+                    </div>
+                  )}
                 </div>
                 {hero.nameImage ? (
                   <img
@@ -668,19 +663,6 @@ export function HeroExplorer({
                   Xem build & thông tin <span aria-hidden>↓</span>
                 </a>
               </div>
-            </div>
-
-            {/* Thanh nút bảng chỉ số (cạnh phải như game) */}
-            <div
-              className="absolute right-0 top-1/2 z-20 hidden -translate-y-1/2 flex-col gap-2 sm:flex"
-              onMouseLeave={() => isWide() && setPanel(null)}
-            >
-              {statButtons}
-              {panel && (
-                <div className="absolute right-full top-1/2 mr-2 hidden w-[min(540px,calc(100vw-80px))] -translate-y-1/2 lg:block">
-                  <StatPanel id={panel} d={d} />
-                </div>
-              )}
             </div>
           </div>
         </div>
@@ -778,7 +760,9 @@ export function HeroExplorer({
           hidden={tab !== "ky-nang"}
         >
           <Section title="Kỹ năng">
-            {tab === "ky-nang" && <HeroAbilityMax heroId={hero.id} abilities={d.abilities} />}
+            {tab === "ky-nang" && (
+              <HeroAbilityMax heroId={hero.id} abilities={d.abilities} />
+            )}
             <div className="grid gap-4 xl:grid-cols-2">
               {d.abilities.flatMap((a) => [
                 <div key={a.id} className="[&>*]:!w-full [&>*]:!max-w-none">
