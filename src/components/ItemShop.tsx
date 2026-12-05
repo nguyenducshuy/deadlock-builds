@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import type { Item, Slot } from "@/lib/types";
-import { ItemCard } from "./ItemCard";
+import { ItemCard, ItemIndex } from "./ItemCard";
 import { AndOrSwitch, ShopFilter, selectedGroups } from "./ShopFilter";
 import { SoulIcon } from "./tooltips";
 import { itemSlug } from "@/lib/slug";
@@ -76,16 +76,12 @@ export function ItemShop({ items: lite }: { items: Item[] }) {
     (!q || hasAllWords(texts.get(i.id) ?? "", q));
   const filtering = Boolean(q || sel.size);
 
-  // Rê chuột vào một trang bị: trang bị cha (Cần có) và con (Nâng cấp thành) sáng lên, còn lại mờ đi
-  const [hovered, setHovered] = useState<Item | null>(null);
-  const related = useMemo(() => {
-    if (!hovered?.tooltip) return null;
-    const names = [...hovered.tooltip.components, ...hovered.tooltip.upgradesTo].map((r) => r.name);
-    return names.length ? new Set(names) : null;
-  }, [hovered]);
+  // Rê chuột vào một trang bị: tooltip hiện cây nâng cấp cả dòng họ (cần danh sách theo tên)
+  const index = useMemo(() => new Map(items.map((i) => [i.name, i])), [items]);
   const found = filtering ? items.filter(matches).length : items.length;
 
   return (
+    <ItemIndex.Provider value={index}>
     <div className="space-y-4">
       <div className="paper relative z-20 flex lg:sticky lg:top-[72px] flex-wrap items-center gap-3 rounded-xl p-2.5 backdrop-blur-xl">
         <div className="relative min-w-0 flex-1 sm:max-w-md">
@@ -177,9 +173,7 @@ export function ItemShop({ items: lite }: { items: Item[] }) {
                       key={item.id}
                       item={item}
                       href={`/items/${itemSlug(item.name)}`}
-                      related={Boolean(related?.has(item.name))}
-                      dim={!matches(item) || Boolean(related && item.id !== hovered?.id && !related.has(item.name))}
-                      onHoverChange={(on) => setHovered((cur) => (on ? item : cur?.id === item.id ? null : cur))}
+                      dim={!matches(item)}
                     />
                   ))}
               </div>
@@ -189,5 +183,6 @@ export function ItemShop({ items: lite }: { items: Item[] }) {
         ))}
       </div>
     </div>
+    </ItemIndex.Provider>
   );
 }

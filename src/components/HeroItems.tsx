@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import type { Item, Slot } from "@/lib/types";
-import { ItemCard } from "./ItemCard";
+import { ItemCard, ItemIndex } from "./ItemCard";
 import { itemPath } from "@/lib/slug";
 
 type Sort = "pick" | "win";
@@ -29,6 +29,9 @@ export function HeroItems({ items, heroName }: { items: Item[]; heroName: string
     );
   }, [items, sort, slot]);
 
+  // Tooltip của mỗi ô hiện cây nâng cấp cả dòng họ (dùng toàn bộ trang bị, kể cả món ngoài danh sách đang hiện)
+  const index = useMemo(() => new Map(items.map((i) => [i.name, i])), [items]);
+
   if (!items.some((i) => i.usage)) {
     return <p className="text-sm text-muted">Chưa tải được thống kê trang bị cho {heroName}.</p>;
   }
@@ -36,6 +39,7 @@ export function HeroItems({ items, heroName }: { items: Item[]; heroName: string
   const shown = showAll ? list : list.slice(0, 18);
 
   return (
+    <ItemIndex.Provider value={index}>
     <div className="space-y-4">
       <div className="flex flex-wrap items-center gap-2">
         <div className="flex rounded-lg bg-black/30 p-1" role="group" aria-label="Sắp xếp">
@@ -92,5 +96,6 @@ export function HeroItems({ items, heroName }: { items: Item[]; heroName: string
         </button>
       )}
     </div>
+    </ItemIndex.Provider>
   );
 }

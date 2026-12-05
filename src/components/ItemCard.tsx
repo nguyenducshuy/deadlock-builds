@@ -2,10 +2,12 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
+import { createContext, useContext, type HTMLAttributes } from "react";
 import { img } from "@/lib/img";
 import type { Item, Slot } from "@/lib/types";
 import { Hover } from "./Hover";
 import { ItemTooltipCard } from "./tooltips";
+import { UpgradeTree } from "./UpgradeTree";
 
 /**
  * Ô trang bị y như shop trong game (đo từ ảnh chụp shop, ô rộng ~76px):
@@ -15,6 +17,9 @@ import { ItemTooltipCard } from "./tooltips";
  * - Trang bị kích hoạt: ảnh cắt tròn sát mép, đỉnh ô là mái vòm trùng mép ảnh.
  * Mọi cỡ tính theo bề ngang ô (cqw; khung ngoài là @container) nên ô to nhỏ vẫn đúng tỉ lệ.
  */
+
+/** Danh sách trang bị theo tên, để tooltip dựng cây nâng cấp (ItemShop / HeroItems cung cấp) */
+export const ItemIndex = createContext<Map<string, Item> | null>(null);
 
 /** Màu nền ô theo loại × bậc, lấy mẫu từ ảnh shop trong game (bậc V dùng màu bậc IV) */
 const TIER_CARD: Record<Slot, string[]> = {
@@ -47,38 +52,119 @@ const DOME = "rounded-b-[3px] [border-top-left-radius:50%_50cqw] [border-top-rig
 /** Bảng build trong game: trang bị kích hoạt chỉ bo vòm góc trên trái, góc trên phải vuông cho dải bậc */
 const DOME_TIER = "rounded-b-[3px] rounded-tr-[3px] [border-top-left-radius:50%_50cqw]";
 
+/**
+ * Phần hình của ô trang bị (không có tooltip). Phải nằm trong một khung @container
+ * (cỡ chữ, góc vòm tính theo bề ngang khung).
+ */
+export function ItemTile({
+  item,
+  showUsage = false,
+  showTier = false,
+  dim = false,
+  glow = false,
+  className = "",
+  ...rest
+}: {
+  item: Item;
+  /** Hiện tỉ lệ mua / thắng dưới tên */
+  showUsage?: boolean;
+  /** Dải bậc tam giác ở góc trên phải như ô trang bị trong bảng build của game */
+  showTier?: boolean;
+  dim?: boolean;
+  /** Vòng sáng: món đang rê chuột, trong cây nâng cấp */
+  glow?: boolean;
+} & HTMLAttributes<HTMLDivElement>) {
+  const slot = item.slot ?? "weapon";
+  const u = item.usage;
+  const active = item.tooltip?.activation && item.tooltip.activation !== "Nội Tại";
+  const tiered = showTier && Boolean(item.tier);
+  const light = lightText(slot, item.tier);
+  const longName = longestWord(item.name) > 10 || item.name.length > 18;
+  return (
+    <div
+      {...rest}
+      className={`relative flex h-full flex-col items-stretch border border-b-2 border-black/25 border-b-black/35 text-center ring-2 ${
+        active ? (tiered ? DOME_TIER : DOME) : SQUARE
+      } ${
+        glow
+          ? "z-10 ring-[#6fe3f2] shadow-[0_0_0_1px_#6fe3f2,0_0_22px_6px_rgba(111,227,242,0.55)]"
+          : `shadow-[4px_5px_0_rgba(0,0,0,0.35)] ring-transparent ${HOVER_RING[slot]}`
+      } ${light ? "text-[#f1e9dc]" : "text-[#2a2015]"} ${dim ? "opacity-25 saturate-50" : ""} ${className}`}
+      style={{ backgroundColor: TIER_CARD[slot][tierIndex(item.tier)] }}
+    >
+      {tiered ? (
+        // Góc trên phải: tam giác vuông màu theo loại + số La Mã của bậc, như bảng build trong game. Tam giác ≈ 32% bề ngang ô;
+        // số căn giữa tam giác: tâm nội tiếp (cách đều 3 cạnh) nằm ở 70,7% ngang · 29,3% dọc
+        <span
+          className={`pointer-events-none absolute -right-px -top-px z-10 aspect-square w-[32%] rounded-tr-[3px] [clip-path:polygon(0_0,100%_0,100%_100%)] ${TIER_BG[slot]}`}
+          aria-hidden
+        >
+          <span className="absolute left-[70.7%] top-[29.3%] -translate-x-1/2 translate-y-[-46%] text-[11cqw] font-black leading-none text-[#1d1a14]">
+            {ROMAN[item.tier! - 1]}
+          </span>
+        </span>
+      ) : null}
+      {/* Ảnh shop của game (có sẵn nền) sát mép ô; trang bị thường có vạch tối dưới ảnh, trang bị kích hoạt cắt tròn */}
+      <span
+        className={`relative block aspect-square w-full shrink-0 overflow-hidden ${
+          active ? "rounded-full shadow-[0_0_0_1px_rgba(0,0,0,0.25)]" : "rounded-t-[2px] border-b-2 border-black/30"
+        }`}
+      >
+        {item.image && <img src={img(item.image, 256)} alt="" loading="lazy" className="h-full w-full object-cover" />}
+      </span>
+      {item.tooltip?.imbue && (
+        // Ruy băng "PHÙ PHÉP" vắt ngang phần dưới ảnh như trong shop của game
+        <span className="pointer-events-none absolute left-1/2 top-[66cqw] z-10 -translate-x-1/2 -rotate-3 whitespace-nowrap rounded-sm bg-[#3b2a5c] px-[5%] py-px text-[11cqw] font-black uppercase leading-tight tracking-wide text-white shadow">
+          Phù phép
+        </span>
+      )}
+      {/* Tên: phần tên cao ~55% bề ngang ô, chữ cỡ như game (dòng "Quarters" ≈ 70% bề ngang ô, cách dòng ≈ 20%);
+          tên dài chữ nhỏ lại như trong game (High-Velocity Rounds, Mystic Regeneration…) */}
+      <span
+        className={`flex min-h-[55cqw] items-center justify-center px-[5%] py-[4%] font-bold leading-[1.18] ${
+          longName ? "text-[13.2cqw]" : "text-[16.7cqw]"
+        }`}
+      >
+        {item.name}
+      </span>
+      {showUsage && u && (
+        <span className={`mt-auto space-y-0.5 border-t px-1 pb-1.5 pt-1 text-[11px] font-bold leading-none ${light ? "border-white/15" : "border-black/15"}`}>
+          <span className="block opacity-75">Mua {u.pick}</span>
+          <span className={`block ${winColor(u.winN, light)}`}>Thắng {u.win}</span>
+        </span>
+      )}
+    </div>
+  );
+}
+
+/** Ô trang bị có tooltip: rê chuột hiện cây nâng cấp cả dòng họ + tooltip đầy đủ */
 export function ItemCard({
   item,
   dim = false,
   showUsage = false,
   showTier = false,
-  related = false,
-  onHoverChange,
   href,
 }: {
   item: Item;
   /** Trang riêng của trang bị: máy tính bấm vào ô để mở; điện thoại có nút trong khung tooltip */
   href?: string;
   dim?: boolean;
-  /** Hiện tỉ lệ mua / thắng dưới tên */
   showUsage?: boolean;
-  /** Dải bậc tam giác ở góc trên phải như ô trang bị trong bảng build của game */
   showTier?: boolean;
-  /** Đang được làm sáng vì là trang bị cha / con của trang bị đang rê chuột */
-  related?: boolean;
-  /** Báo cho shop biết đang rê chuột vào trang bị nào (để làm mờ / làm sáng) */
-  onHoverChange?: (on: boolean) => void;
 }) {
   const router = useRouter();
-  const slot = item.slot ?? "weapon";
+  const index = useContext(ItemIndex);
   const u = item.usage;
   const active = item.tooltip?.activation && item.tooltip.activation !== "Nội Tại";
-  const tiered = showTier && Boolean(item.tier);
-  const light = !related && lightText(slot, item.tier);
-  const longName = longestWord(item.name) > 10 || item.name.length > 18;
   return (
     <Hover
-      content={<ItemTooltipCard item={item} />}
+      content={
+        // Tooltip bên trái, cây nâng cấp (cha + con) bên phải; màn hẹp thì cây xuống dưới
+        <div className="flex max-w-[calc(100vw-16px)] flex-col items-start gap-2 md:flex-row">
+          <ItemTooltipCard item={item} />
+          {index && <UpgradeTree item={item} index={index} />}
+        </div>
+      }
       className="@container block h-full"
       footer={
         href && (
@@ -88,7 +174,11 @@ export function ItemCard({
         )
       }
     >
-      <div
+      <ItemTile
+        item={item}
+        showUsage={showUsage}
+        showTier={showTier}
+        dim={dim}
         onClick={
           href
             ? (e) => {
@@ -104,61 +194,8 @@ export function ItemCard({
         aria-label={`${item.name}${item.nameAlt ? ` (${item.nameAlt})` : ""}${active ? `, ${item.tooltip!.activation}` : ""}${
           item.cost ? `, ${item.cost} linh hồn` : ""
         }${u ? `, mua ${u.pick}, thắng ${u.win}` : ""}`}
-        onMouseEnter={onHoverChange ? () => onHoverChange(true) : undefined}
-        onMouseLeave={onHoverChange ? () => onHoverChange(false) : undefined}
-        onFocus={onHoverChange ? () => onHoverChange(true) : undefined}
-        onBlur={onHoverChange ? () => onHoverChange(false) : undefined}
-        className={`relative flex h-full cursor-help flex-col items-stretch border border-b-2 border-black/25 border-b-black/35 text-center shadow-[4px_5px_0_rgba(0,0,0,0.35)] ring-2 transition duration-150 hover:-translate-y-0.5 motion-reduce:transition-none motion-reduce:hover:translate-y-0 ${
-          active ? (tiered ? DOME_TIER : DOME) : SQUARE
-        } ${
-          related
-            ? "z-10 scale-[1.04] !bg-white text-[#1a1a1a] shadow-[0_0_24px_rgba(255,255,255,0.45)] ring-white"
-            : `ring-transparent ${HOVER_RING[slot]} ${light ? "text-[#f1e9dc]" : "text-[#2a2015]"}`
-        } ${dim ? "opacity-25 saturate-50" : ""}`}
-        style={{ backgroundColor: TIER_CARD[slot][tierIndex(item.tier)] }}
-      >
-        {tiered ? (
-          // Góc trên phải: tam giác vuông màu theo loại + số La Mã của bậc, như bảng build trong game. Tam giác ≈ 32% bề ngang ô;
-          // số căn giữa tam giác: tâm nội tiếp (cách đều 3 cạnh) nằm ở 70,7% ngang · 29,3% dọc
-          <span
-            className={`pointer-events-none absolute -right-px -top-px z-10 aspect-square w-[32%] rounded-tr-[3px] [clip-path:polygon(0_0,100%_0,100%_100%)] ${TIER_BG[slot]}`}
-            aria-hidden
-          >
-            <span className="absolute left-[70.7%] top-[29.3%] -translate-x-1/2 translate-y-[-46%] text-[11cqw] font-black leading-none text-[#1d1a14]">
-              {ROMAN[item.tier! - 1]}
-            </span>
-          </span>
-        ) : null}
-        {/* Ảnh shop của game (có sẵn nền) sát mép ô; trang bị thường có vạch tối dưới ảnh, trang bị kích hoạt cắt tròn */}
-        <span
-          className={`relative block aspect-square w-full shrink-0 overflow-hidden ${
-            active ? "rounded-full shadow-[0_0_0_1px_rgba(0,0,0,0.25)]" : "rounded-t-[2px] border-b-2 border-black/30"
-          }`}
-        >
-          {item.image && <img src={img(item.image, 256)} alt="" loading="lazy" className="h-full w-full object-cover" />}
-        </span>
-        {item.tooltip?.imbue && (
-          // Ruy băng "PHÙ PHÉP" vắt ngang phần dưới ảnh như trong shop của game
-          <span className="pointer-events-none absolute left-1/2 top-[66cqw] z-10 -translate-x-1/2 -rotate-3 whitespace-nowrap rounded-sm bg-[#3b2a5c] px-[5%] py-px text-[11cqw] font-black uppercase leading-tight tracking-wide text-white shadow">
-            Phù phép
-          </span>
-        )}
-        {/* Tên: phần tên cao ~55% bề ngang ô, chữ cỡ như game (dòng "Quarters" ≈ 70% bề ngang ô, cách dòng ≈ 20%);
-            tên dài chữ nhỏ lại như trong game (High-Velocity Rounds, Mystic Regeneration…) */}
-        <span
-          className={`flex min-h-[55cqw] items-center justify-center px-[5%] py-[4%] font-bold leading-[1.18] ${
-            longName ? "text-[13.2cqw]" : "text-[16.7cqw]"
-          }`}
-        >
-          {item.name}
-        </span>
-        {showUsage && u && (
-          <span className={`mt-auto space-y-0.5 border-t px-1 pb-1.5 pt-1 text-[11px] font-bold leading-none ${light ? "border-white/15" : "border-black/15"}`}>
-            <span className="block opacity-75">Mua {u.pick}</span>
-            <span className={`block ${winColor(u.winN, light)}`}>Thắng {u.win}</span>
-          </span>
-        )}
-      </div>
+        className="cursor-help transition duration-150 hover:-translate-y-0.5 motion-reduce:transition-none motion-reduce:hover:translate-y-0"
+      />
     </Hover>
   );
 }
