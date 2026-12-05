@@ -29,12 +29,17 @@ export function winColor(win: number) {
 /** Từ dài nhất trong tên (một từ không xuống dòng được nên phải thu nhỏ chữ) */
 const longestWord = (s: string) => Math.max(...s.split(/[\s-]+/).map((w) => w.length));
 
+/** Màu dải bậc theo loại, như trong game */
+const TIER_BG: Record<Slot, string> = { weapon: "bg-[#f0a24a]", spirit: "bg-[#c79bf2]", vitality: "bg-[#8fcf55]" };
+const ROMAN = ["I", "II", "III", "IV", "V"];
+
 const DOME = "rounded-b-md [border-top-left-radius:50%_50cqw] [border-top-right-radius:50%_50cqw]";
 
 export function ItemCard({
   item,
   dim = false,
   showUsage = false,
+  showTier = false,
   related = false,
   onHoverChange,
   href,
@@ -45,6 +50,8 @@ export function ItemCard({
   dim?: boolean;
   /** Hiện tỉ lệ mua / thắng dưới tên */
   showUsage?: boolean;
+  /** Dải bậc tam giác ở góc trên phải như ô trang bị trong bảng build của game */
+  showTier?: boolean;
   /** Đang được làm sáng vì là trang bị cha / con của trang bị đang rê chuột */
   related?: boolean;
   /** Báo cho shop biết đang rê chuột vào trang bị nào (để làm mờ / làm sáng) */
@@ -92,6 +99,15 @@ export function ItemCard({
           dim ? "opacity-25 saturate-50" : ""
         }`}
       >
+        {showTier && item.tier ? (
+          // Góc trên phải: tam giác vuông màu theo loại + số La Mã của bậc, như bảng build trong game. Cỡ theo bề ngang ô (cqw) như game: tam giác ≈ 30%, số "III" ≈ 15% bề ngang ô
+          <span
+            className={`pointer-events-none absolute right-0 top-0 z-10 aspect-square w-[30%] rounded-tr-md [clip-path:polygon(0_0,100%_0,100%_100%)] ${TIER_BG[slot]}`}
+            aria-hidden
+          >
+            <span className="absolute right-[8%] top-[6%] text-[15cqw] font-black leading-none text-[#1d1a14]">{ROMAN[item.tier - 1]}</span>
+          </span>
+        ) : null}
         {/* Ảnh shop của game có sẵn nền vuông: cùng cỡ ở mọi ô; trang bị thường bo nhẹ, trang bị kích hoạt cắt tròn (đồng tâm với đỉnh vòm của ô) */}
         <span
           className="relative grid aspect-square w-full shrink-0 place-items-center"
