@@ -180,7 +180,7 @@ export function GlobalSearch() {
                   }}
                   placeholder="Tướng, trang bị, kỹ năng, bản cập nhật…"
                   aria-label="Từ khoá"
-                  className="h-14 min-w-0 flex-1 bg-transparent text-base text-white outline-none placeholder:text-muted"
+                  className="h-14 min-w-0 flex-1 bg-transparent text-base text-white !outline-none placeholder:text-muted"
                 />
                 <button
                   type="button"
