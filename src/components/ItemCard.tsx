@@ -33,7 +33,20 @@ const longestWord = (s: string) => Math.max(...s.split(/[\s-]+/).map((w) => w.le
 const TIER_BG: Record<Slot, string> = { weapon: "bg-[#f0a24a]", spirit: "bg-[#c79bf2]", vitality: "bg-[#8fcf55]" };
 const ROMAN = ["I", "II", "III", "IV", "V"];
 
+/**
+ * Bảng build trong game: nền ô đậm dần theo bậc (I nhạt → IV rất đậm), bậc III trở lên chữ trắng.
+ * (Shop thì mọi bậc cùng nền nhạt — CARD ở trên.)
+ */
+const TIER_CARD: Record<Slot, string[]> = {
+  weapon: ["#ead2a8", "#cf9d61", "#8f5d38", "#4a3427"],
+  spirit: ["#e2d6f1", "#b6a3d8", "#6c5f8c", "#332d40"],
+  vitality: ["#dce8c4", "#a6c678", "#5f7c4b", "#2f3a2c"],
+};
+const tierCard = (slot: Slot, tier: number) => TIER_CARD[slot][Math.min(Math.max(tier, 1), 4) - 1];
+
 const DOME = "rounded-b-md [border-top-left-radius:50%_50cqw] [border-top-right-radius:50%_50cqw]";
+/** Bảng build trong game: trang bị kích hoạt chỉ bo vòm góc trên trái, góc trên phải vuông cho dải bậc */
+const DOME_TIER = "rounded-b-md rounded-tr-md [border-top-left-radius:50%_50cqw]";
 
 export function ItemCard({
   item,
@@ -61,6 +74,9 @@ export function ItemCard({
   const slot = item.slot ?? "weapon";
   const u = item.usage;
   const active = item.tooltip?.activation && item.tooltip.activation !== "Nội Tại";
+  // Dải bậc + nền theo bậc như bảng build trong game
+  const tiered = showTier && Boolean(item.tier) && !related;
+  const dark = tiered && (item.tier ?? 0) >= 3;
   return (
     <Hover
       content={<ItemTooltipCard item={item} />}
@@ -94,19 +110,20 @@ export function ItemCard({
         onFocus={onHoverChange ? () => onHoverChange(true) : undefined}
         onBlur={onHoverChange ? () => onHoverChange(false) : undefined}
         className={`relative flex h-full cursor-help flex-col items-center pb-2 text-center shadow-[0_4px_12px_-4px_rgba(0,0,0,0.6)] ring-2 transition duration-150 hover:-translate-y-0.5 motion-reduce:transition-none motion-reduce:hover:translate-y-0 ${
-          `px-[4%] pt-[4%] ${active ? DOME : "rounded-md"}`
+          `px-[4%] pt-[4%] ${active ? (tiered ? DOME_TIER : DOME) : "rounded-md"}`
         } ${related ? "z-10 scale-[1.04] !bg-white !bg-none text-[#1a1a1a] shadow-[0_0_24px_rgba(255,255,255,0.45)] ring-white" : `ring-transparent ${CARD[slot]}`} ${
-          dim ? "opacity-25 saturate-50" : ""
-        }`}
+          tiered ? `!bg-none ${dark ? "!text-[#f4efe6]" : ""}` : ""
+        } ${dim ? "opacity-25 saturate-50" : ""}`}
+        style={tiered ? { backgroundColor: tierCard(slot, item.tier!) } : undefined}
       >
-        {showTier && item.tier ? (
+        {tiered ? (
           // Góc trên phải: tam giác vuông màu theo loại + số La Mã của bậc, như bảng build trong game. Cỡ theo bề ngang ô (cqw): tam giác ≈ 32% bề ngang ô; số neo góc trên phải, lề trên = lề phải, cỡ vừa để "III" / "IV" không chạm cạnh huyền
           <span
             className={`pointer-events-none absolute right-0 top-0 z-10 aspect-square w-[32%] rounded-tr-md [clip-path:polygon(0_0,100%_0,100%_100%)] ${TIER_BG[slot]}`}
             aria-hidden
           >
             <span className="absolute right-[10%] top-[10%] text-[11cqw] font-black leading-none text-[#1d1a14]">
-              {ROMAN[item.tier - 1]}
+              {ROMAN[item.tier! - 1]}
             </span>
           </span>
         ) : null}
@@ -133,9 +150,15 @@ export function ItemCard({
           {item.name}
         </span>
         {showUsage && u && (
-          <span className="mt-auto w-full space-y-0.5 border-t border-black/10 pt-1 text-[11px] font-bold leading-none">
+          <span className={`mt-auto w-full space-y-0.5 border-t pt-1 text-[11px] font-bold leading-none ${dark ? "border-white/15" : "border-black/10"}`}>
             <span className="block opacity-75">Mua {u.pick}</span>
-            <span className={`block ${winColor(u.winN)}`}>Thắng {u.win}</span>
+            <span
+              className={`block ${
+                dark ? (u.winN >= 0.52 ? "text-[#8fe07a]" : u.winN < 0.48 ? "text-[#ff8a7a]" : "opacity-75") : winColor(u.winN)
+              }`}
+            >
+              Thắng {u.win}
+            </span>
           </span>
         )}
       </div>
