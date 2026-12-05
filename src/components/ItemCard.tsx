@@ -86,20 +86,18 @@ export function ItemCard({
         onMouseLeave={onHoverChange ? () => onHoverChange(false) : undefined}
         onFocus={onHoverChange ? () => onHoverChange(true) : undefined}
         onBlur={onHoverChange ? () => onHoverChange(false) : undefined}
-        className={`relative flex h-full cursor-help flex-col items-center px-[7%] pb-2 text-center shadow-[0_4px_12px_-4px_rgba(0,0,0,0.6)] ring-2 transition duration-150 hover:-translate-y-0.5 motion-reduce:transition-none motion-reduce:hover:translate-y-0 ${
-          active ? `${DOME} pt-[7%]` : "rounded-md pt-[7%]"
+        className={`relative flex h-full cursor-help flex-col items-center pb-2 text-center shadow-[0_4px_12px_-4px_rgba(0,0,0,0.6)] ring-2 transition duration-150 hover:-translate-y-0.5 motion-reduce:transition-none motion-reduce:hover:translate-y-0 ${
+          `px-[4%] pt-[4%] ${active ? DOME : "rounded-md"}`
         } ${related ? "z-10 scale-[1.04] !bg-white !bg-none text-[#1a1a1a] shadow-[0_0_24px_rgba(255,255,255,0.45)] ring-white" : `ring-transparent ${CARD[slot]}`} ${
           dim ? "opacity-25 saturate-50" : ""
         }`}
       >
-        {/* Icon to kín bề ngang ô như shop trong game; trang bị kích hoạt có khung tròn sáng */}
+        {/* Ảnh shop của game có sẵn nền vuông: cùng cỡ ở mọi ô; trang bị thường bo nhẹ, trang bị kích hoạt cắt tròn (đồng tâm với đỉnh vòm của ô) */}
         <span
-          className={`relative grid aspect-square w-full shrink-0 place-items-center ${
-            active ? "rounded-full bg-[radial-gradient(circle_at_50%_40%,rgba(255,255,255,0.9),rgba(255,255,255,0.45)_72%)] shadow-[inset_0_-3px_6px_rgba(0,0,0,0.12)] ring-1 ring-black/10" : ""
-          }`}
+          className="relative grid aspect-square w-full shrink-0 place-items-center"
         >
           {item.image && (
-            <img src={img(item.image, 128)} alt="" loading="lazy" className={`${active ? "w-[82%]" : "w-[94%]"} aspect-square object-contain drop-shadow`} />
+            <img src={img(item.image, 128)} alt="" loading="lazy" className={`aspect-square w-full object-cover ${active ? "rounded-full" : "rounded-[3px]"}`} />
           )}
           {item.tooltip?.imbue && (
             // Ruy băng "PHÙ PHÉP" vắt ngang icon như trong shop của game
@@ -110,7 +108,7 @@ export function ItemCard({
         </span>
         {/* Tên 2 dòng, căn giữa theo chiều dọc; tên dài chữ nhỏ lại như trong game (High-Velocity Rounds, Mystic Regeneration…) */}
         <span
-          className={`mt-1 flex min-h-[30px] items-center justify-center font-bold leading-[1.15] ${
+          className={`mt-1 flex min-h-[30px] px-1 items-center justify-center font-bold leading-[1.15] ${
             longestWord(item.name) > 10 || item.name.length > 18 ? "text-[10.5px]" : "text-[13px]"
           }`}
         >
