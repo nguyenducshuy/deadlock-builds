@@ -10,6 +10,7 @@ import { HeroBuilds } from "./build/HeroBuilds";
 import { Difficulty } from "./Difficulty";
 import { HeroItems } from "./HeroItems";
 import { HeroMatchups } from "./HeroMatchups";
+import { HeroAbilityMax } from "./HeroAbilityMax";
 import { HeroPatches } from "./HeroPatches";
 import { StatPanel, type PanelId } from "./HeroStatPanels";
 import { Hover } from "./Hover";
@@ -777,6 +778,7 @@ export function HeroExplorer({
           hidden={tab !== "ky-nang"}
         >
           <Section title="Kỹ năng">
+            {tab === "ky-nang" && <HeroAbilityMax heroId={hero.id} abilities={d.abilities} />}
             <div className="grid gap-4 xl:grid-cols-2">
               {d.abilities.flatMap((a) => [
                 <div key={a.id} className="[&>*]:!w-full [&>*]:!max-w-none">

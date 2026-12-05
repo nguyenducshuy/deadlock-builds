@@ -19,8 +19,10 @@ if (!packDir) {
 const locDir = path.resolve(root, packDir, "game/citadel/resource/localization");
 
 /** Đọc file KeyValues của Valve: dòng dạng "key"   "value" */
-function readTokens(file) {
-  const text = fs.readFileSync(path.join(locDir, file), "utf8").replace(/^﻿/, "");
+function readTokens(file, dir = locDir) {
+  const p = path.join(dir, file);
+  if (!fs.existsSync(p)) return new Map();
+  const text = fs.readFileSync(p, "utf8").replace(/^﻿/, "");
   const tokens = new Map();
   const re = /^\s*"((?:[^"\\]|\\.)*)"\s+"((?:[^"\\]|\\.)*)"/;
   for (const line of text.split(/\r?\n/)) {
@@ -144,6 +146,50 @@ for (const t of all)
     if (m && v.trim()) weaponAttrs[m[1]] ??= clean(v);
   }
 
+// ----- Câu mô tả: tiếng Anh (bản game đã cài) → tiếng Việt (gói Việt hoá), ghép theo cùng khoá -----
+// Mô tả trong API là câu tiếng Anh đã điền số; nhiều câu nằm ở khoá phụ (_part1_desc, _desc2, _slow_desc…)
+// nên tra theo nội dung câu: bỏ thẻ, số và {s:…} → "#", thuộc tính chèn → chữ tiếng Anh của nó.
+// Thư mục bản tiếng Anh: biến môi trường DEADLOCK_LOC, mặc định chỗ cài Steam.
+const enDir =
+  process.env.DEADLOCK_LOC ?? "C:/Program Files (x86)/Steam/steamapps/common/Deadlock/game/citadel/resource/localization";
+const sentences = {};
+if (fs.existsSync(enDir)) {
+  const pairs = ["citadel_mods/citadel_mods", "citadel_heroes/citadel_heroes", "citadel_main/citadel_main", "citadel_gc_mod_names/citadel_gc_mod_names", "citadel_attributes/citadel_attributes"];
+  const enAll = pairs.map((p) => readTokens(`${p}_english.txt`, enDir));
+  const inlineEn = {};
+  for (const t of enAll) for (const [k, v] of t) if (k.startsWith("InlineAttribute_")) inlineEn[k.slice(16)] ??= v;
+  const norm = (en) =>
+    en
+      .replace(/\{g:citadel_inline_attribute:'([^']+)'\}/g, (_, a) => ` ${inlineEn[a] ?? a} `)
+      .replace(/\{s:[A-Za-z0-9_]+\}/g, "#")
+      .replace(/<br\s*\/?>/gi, " ")
+      .replace(/<[^>]+>/g, " ")
+      .replace(/&nbsp;/g, " ")
+      .replace(/\d+(?:\.\d+)?/g, "#")
+      .replace(/\s+([.,:;!?)%])/g, "$1")
+      .replace(/\(\s+/g, "(")
+      .replace(/\s+/g, " ")
+      .trim()
+      .toLowerCase();
+  const viAll = [mods, heroes, main, modNames, attributes];
+  enAll.forEach((en, i) => {
+    for (const [k, v] of en) {
+      const vn = viAll[i].get(k);
+      // Chỉ câu mô tả (có ít nhất 3 từ), bỏ tên / từ khoá tìm kiếm; tên tướng do game chèn thì không tra được
+      if (!vn?.trim() || !/(desc|quip)\d*$/.test(k) || v.split(/\s+/).length < 3 || /hero_name/.test(v)) continue;
+      sentences[norm(v)] ??= vn.trim();
+    }
+  });
+} else console.warn("Không thấy bản tiếng Anh của game ở", enDir, "→ bỏ qua từ điển câu.");
+
+// Hiệu ứng: Citadel_StatusEffectPetrify → "Hóa Đá"
+const status = {};
+for (const t of all)
+  for (const [k, v] of t) {
+    const m = /^Citadel_StatusEffect_?([A-Za-z]+)$/.exec(k);
+    if (m && v.trim()) status[m[1]] ??= clean(v);
+  }
+
 // ----- Từ điển Anh → Việt học từ dữ liệu deadlock-api -----
 // Nhiều thông số không có key <TênThôngSố>_label trong bản Việt hoá, nhưng cùng nhãn tiếng Anh
 // đã có bản dịch ở thông số khác. Tiêu đề nhóm ("On Hero Collide:") dịch qua key <class>_<slug>_header.
@@ -189,6 +235,8 @@ const out = {
   source: path.basename(path.resolve(root, packDir)),
   labelsEn,
   headersEn,
+  sentences,
+  status,
   names,
   quips,
   roles,

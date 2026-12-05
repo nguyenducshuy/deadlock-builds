@@ -18,6 +18,10 @@ const VI_FILTERS = vi.filters as Record<string, string>;
 /** Nhãn tiếng Anh của API → tiếng Việt (học từ dữ liệu, xem scripts/build-vi.mjs) */
 const VI_LABELS_EN = vi.labelsEn as Record<string, string>;
 const VI_HEADERS_EN = vi.headersEn as Record<string, string>;
+/** Câu mô tả tiếng Anh (đã chuẩn hoá) → câu trong gói Việt hoá, ghép theo cùng khoá (scripts/build-vi.mjs) */
+const VI_SENTENCES = (vi as { sentences?: Record<string, string> }).sentences ?? {};
+/** Tên hiệu ứng: Petrify → "Hóa Đá" */
+const VI_STATUS = (vi as { status?: Record<string, string> }).status ?? {};
 /** Dịch bổ sung (tay) cho câu / nhãn / tiêu đề mà gói Việt hoá chưa có hoặc đã cũ */
 const VI_EXTRA = viExtra as { texts: Record<string, string>; labels: Record<string, string>; headers: Record<string, string>; names: Record<string, string> };
 
@@ -247,7 +251,7 @@ function importantStat(props: Raw, p: Raw): Stat | null {
   if (!key.startsWith("StatusEffect") && !str(p.status_effect_name)) return null;
   const name = str(p.status_effect_name) || key.replace(/^StatusEffect/, "");
   if (!name) return null;
-  const label = VI_INLINE[name] ? VI_INLINE[name].replace(/^./, (c) => c.toUpperCase()) : (STATUS_VI[name] ?? name);
+  const label = VI_INLINE[name] ? VI_INLINE[name].replace(/^./, (c) => c.toUpperCase()) : (STATUS_VI[name] ?? VI_STATUS[name] ?? name);
   const valueKey = str(p.status_effect_value);
   const value = valueKey ? formatProp(obj(props[valueKey])) : null;
   return {
@@ -315,7 +319,11 @@ function fill(template: string, value: (key: string) => string | null, english =
   return template
     .replace(
       /\{g:citadel_inline_attribute:'([^']+)'\}/g,
-      (_, a: string) => `<span class="inline-attribute-label ${a}">${VI_INLINE[a] ?? a}</span>`,
+      // Thuộc tính dạng biểu tượng (SpiritIcon): game vẽ icon nhỏ, không có chữ
+      (_, a: string) =>
+        /Icon$/.test(a) && !VI_INLINE[a]
+          ? `<span class="inline-icon ${a}"></span>`
+          : `<span class="inline-attribute-label ${a}">${VI_INLINE[a] ?? a}</span>`,
     )
     .replace(/\{g:citadel_binding:'([^']+)'\}/g, (_, k: string) => `<span class="keycap">${KEYS_VI[k] ?? k}</span>`)
     .replace(/\{i:[A-Za-z0-9_]+\}/g, "N")
@@ -364,9 +372,15 @@ function extraVi(english: string): string | null {
   return vi.replace(/#/g, () => `<span class="highlight">${nums[i++] ?? "#"}</span>`);
 }
 
+/** Câu tiếng Anh có trong gói Việt hoá dưới khoá phụ (_part1_desc, _desc2…): tra theo nội dung câu */
+function sentenceVi(english: string): string | undefined {
+  return VI_SENTENCES[normEn(english).toLowerCase()];
+}
+
 /** Bản dịch gói Việt hoá nếu còn khớp game, không thì bản dịch bổ sung, cuối cùng giữ tiếng Anh */
 function translate(viTemplate: string | undefined, value: (key: string) => string | null, english: string): string {
-  const out = viTemplate && !staleVi(viTemplate, value, english) ? fill(viTemplate, value, english) : fill(english, value, english);
+  const tpl = viTemplate && !staleVi(viTemplate, value, english) ? viTemplate : sentenceVi(english);
+  const out = tpl ? fill(tpl, value, english) : fill(english, value, english);
   // Bản dịch bổ sung áp lên câu đang hiện (kể cả câu trong gói Việt hoá còn sót tiếng Anh)
   return extraVi(out) ?? out;
 }
@@ -397,7 +411,7 @@ export function buildItemTooltip(r: Raw): ItemTooltip {
       const a = obj(attr);
       const loc = str(a.loc_string);
       if (loc) {
-        const text = !usedViDesc && viDesc ? translate(viDesc, propValue, loc) : (extraVi(loc) ?? loc);
+        const text = !usedViDesc && viDesc ? translate(viDesc, propValue, loc) : translate(undefined, propValue, loc);
         usedViDesc ||= Boolean(viDesc);
         block.html += (block.html ? "<br>" : "") + sanitize(text);
       }
@@ -477,7 +491,7 @@ export function buildAbilityTooltip(r: Raw): AbilityTooltip {
     const basic = stats(props, arr(s.basic_properties));
     [...groups.flatMap((g) => g.stats), ...basic].forEach((st) => shown.add(st.key));
     const en = str(s.loc_string);
-    const loc = i === 0 ? translate(viDesc.desc, propValue, en) : (extraVi(en) ?? en);
+    const loc = i === 0 ? translate(viDesc.desc, propValue, en) : translate(undefined, propValue, en);
     sections.push({ html: sanitize(loc), groups, basic });
   });
   if (!sections.length) {
