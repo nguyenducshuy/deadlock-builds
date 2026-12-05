@@ -100,12 +100,14 @@ export function ItemCard({
         }`}
       >
         {showTier && item.tier ? (
-          // Góc trên phải: tam giác vuông màu theo loại + số La Mã của bậc, như bảng build trong game. Cỡ theo bề ngang ô (cqw) như game: tam giác ≈ 30%, số "III" ≈ 15% bề ngang ô
+          // Góc trên phải: tam giác vuông màu theo loại + số La Mã của bậc, như bảng build trong game. Cỡ theo bề ngang ô (cqw): tam giác ≈ 32% bề ngang ô; số neo góc trên phải, lề trên = lề phải, cỡ vừa để "III" / "IV" không chạm cạnh huyền
           <span
-            className={`pointer-events-none absolute right-0 top-0 z-10 aspect-square w-[30%] rounded-tr-md [clip-path:polygon(0_0,100%_0,100%_100%)] ${TIER_BG[slot]}`}
+            className={`pointer-events-none absolute right-0 top-0 z-10 aspect-square w-[32%] rounded-tr-md [clip-path:polygon(0_0,100%_0,100%_100%)] ${TIER_BG[slot]}`}
             aria-hidden
           >
-            <span className="absolute right-[8%] top-[6%] text-[15cqw] font-black leading-none text-[#1d1a14]">{ROMAN[item.tier - 1]}</span>
+            <span className="absolute right-[10%] top-[10%] text-[11cqw] font-black leading-none text-[#1d1a14]">
+              {ROMAN[item.tier - 1]}
+            </span>
           </span>
         ) : null}
         {/* Ảnh shop của game có sẵn nền vuông: cùng cỡ ở mọi ô; trang bị thường bo nhẹ, trang bị kích hoạt cắt tròn (đồng tâm với đỉnh vòm của ô) */}
