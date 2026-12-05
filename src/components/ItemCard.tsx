@@ -117,12 +117,12 @@ export function ItemCard({
         style={tiered ? { backgroundColor: tierCard(slot, item.tier!) } : undefined}
       >
         {tiered ? (
-          // Góc trên phải: tam giác vuông màu theo loại + số La Mã của bậc, như bảng build trong game. Cỡ theo bề ngang ô (cqw): tam giác ≈ 32% bề ngang ô; số neo góc trên phải, lề trên = lề phải, cỡ vừa để "III" / "IV" không chạm cạnh huyền
+          // Góc trên phải: tam giác vuông màu theo loại + số La Mã của bậc, như bảng build trong game. Cỡ theo bề ngang ô (cqw): tam giác ≈ 32% bề ngang ô; số căn giữa tam giác: tâm nội tiếp (cách đều 3 cạnh) nằm ở 70,7% ngang · 29,3% dọc
           <span
             className={`pointer-events-none absolute right-0 top-0 z-10 aspect-square w-[32%] rounded-tr-md [clip-path:polygon(0_0,100%_0,100%_100%)] ${TIER_BG[slot]}`}
             aria-hidden
           >
-            <span className="absolute right-[10%] top-[10%] text-[11cqw] font-black leading-none text-[#1d1a14]">
+            <span className="absolute left-[70.7%] top-[29.3%] -translate-x-1/2 translate-y-[-46%] text-[11cqw] font-black leading-none text-[#1d1a14]">
               {ROMAN[item.tier! - 1]}
             </span>
           </span>
