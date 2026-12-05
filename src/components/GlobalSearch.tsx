@@ -6,6 +6,8 @@ import { createPortal } from "react-dom";
 import type { SearchEntry } from "@/app/api/search/route";
 import { img } from "@/lib/img";
 import { fold, hasAllWords } from "@/lib/searchText";
+import type { Item, Slot } from "@/lib/types";
+import { AbilityTooltipCard, ItemTooltipCard, SoulIcon } from "./tooltips";
 
 const KIND: Record<SearchEntry["kind"], { label: string; color: string }> = {
   hero: { label: "Tướng", color: "#d8b36a" },
@@ -13,6 +15,63 @@ const KIND: Record<SearchEntry["kind"], { label: string; color: string }> = {
   ability: { label: "Kỹ năng", color: "#9d7be0" },
   patch: { label: "Cập nhật", color: "#5fb8d0" },
 };
+
+/** Trang bị: màu theo loại như trong shop (Vũ Khí cam, Phép tím, Phòng Thủ xanh) */
+const SLOT: Record<Slot, { label: string; color: string; bg: string }> = {
+  weapon: { label: "Vũ Khí", color: "#f0a050", bg: "from-[#d17a26] to-[#7b4116]" },
+  spirit: { label: "Phép", color: "#c39af0", bg: "from-[#8b64cf] to-[#45306f]" },
+  vitality: { label: "Phòng Thủ", color: "#8fd060", bg: "from-[#74b545] to-[#335a21]" },
+};
+
+// Tooltip xem trước: trang bị đầy đủ (một lần), kỹ năng theo từng tướng
+let itemsP: Promise<Map<number, Item>> | null = null;
+const heroP = new Map<number, Promise<Item[]>>();
+function loadPreview(e: SearchEntry): Promise<Item | null> {
+  if (e.kind === "item" && e.id != null) {
+    itemsP ??= fetch("/api/items")
+      .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+      .then((all: Item[]) => new Map(all.map((i) => [i.id, i])))
+      .catch((err) => {
+        itemsP = null;
+        throw err;
+      });
+    return itemsP.then((m) => m.get(e.id!) ?? null);
+  }
+  if (e.kind === "ability" && e.heroId != null && e.id != null) {
+    let p = heroP.get(e.heroId);
+    if (!p) {
+      p = fetch(`/api/heroes/${e.heroId}`)
+        .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+        .then((d: { detail: { abilities: Item[] } }) => d.detail.abilities);
+      p.catch(() => heroP.delete(e.heroId!));
+      heroP.set(e.heroId, p);
+    }
+    return p.then((list) => list.find((a) => a.id === e.id) ?? null);
+  }
+  return Promise.resolve(null);
+}
+
+/** Khung tooltip bên cạnh danh sách (máy tính): của dòng đang chọn */
+function Preview({ entry }: { entry: SearchEntry | undefined }) {
+  const [shown, setShown] = useState<{ key: string; item: Item } | null>(null);
+  const key = entry ? `${entry.kind}-${entry.id}` : "";
+  useEffect(() => {
+    if (!entry || entry.id == null) return;
+    let alive = true;
+    // Đợi một chút khi lướt nhanh qua nhiều dòng
+    const t = setTimeout(() => {
+      loadPreview(entry)
+        .then((item) => alive && item && setShown({ key, item }))
+        .catch(() => {});
+    }, 60);
+    return () => {
+      alive = false;
+      clearTimeout(t);
+    };
+  }, [entry, key]);
+  if (!entry || entry.id == null || shown?.key !== key) return null;
+  return entry.kind === "item" ? <ItemTooltipCard item={shown.item} /> : <AbilityTooltipCard ability={shown.item} />;
+}
 
 let index: Promise<SearchEntry[]> | null = null;
 const loadIndex = () =>
@@ -139,7 +198,7 @@ export function GlobalSearch() {
         // Ra ngoài header: backdrop-blur của header làm "fixed" bị giới hạn trong thanh menu
         createPortal(
           <div
-            className="fixed inset-0 z-[60] flex items-start justify-center px-3 pt-[8vh]"
+            className="fixed inset-0 z-[60] flex items-start justify-center gap-4 px-3 pt-[8vh]"
             role="dialog"
             aria-modal="true"
             aria-label="Tìm kiếm"
@@ -213,6 +272,7 @@ export function GlobalSearch() {
                 )}
                 {results.map((e, i) => {
                   const k = KIND[e.kind];
+                  const s = e.kind === "item" && e.slot ? SLOT[e.slot] : null;
                   return (
                     <li key={`${e.kind}-${e.href}-${e.name}`}>
                       <button
@@ -222,7 +282,9 @@ export function GlobalSearch() {
                         onMouseMove={() => setSel(i)}
                         className={`flex w-full items-center gap-3 rounded-lg px-2.5 py-2 text-left ${i === sel ? "bg-white/[0.08]" : ""}`}
                       >
-                        <span className="grid h-9 w-9 shrink-0 place-items-center overflow-hidden rounded-md bg-black/40 ring-1 ring-white/10">
+                        <span
+                          className={`grid h-9 w-9 shrink-0 place-items-center overflow-hidden rounded-md ring-1 ring-white/10 ${s ? `bg-gradient-to-b p-1 ${s.bg}` : "bg-black/40"}`}
+                        >
                           {e.image ? (
                             <img
                               src={img(e.image, 64)}
@@ -247,17 +309,35 @@ export function GlobalSearch() {
                             {e.sub}
                           </span>
                         </span>
-                        <span
-                          className="shrink-0 text-[11px] font-bold uppercase tracking-wide"
-                          style={{ color: k.color }}
-                        >
-                          {k.label}
-                        </span>
+                        {s ? (
+                          // Trang bị: giá, bậc, loại như trong shop
+                          <span className="flex shrink-0 flex-col items-end gap-0.5 leading-none">
+                            <span className="flex items-center gap-1 text-[13px] font-bold text-[#8ff5d2]">
+                              <SoulIcon className="h-3 w-3" />
+                              {e.cost?.toLocaleString("vi-VN")}
+                            </span>
+                            <span className="text-[11px] font-bold uppercase tracking-wide" style={{ color: s.color }}>
+                              {s.label}
+                              {e.tier ? ` · Bậc ${e.tier}` : ""}
+                            </span>
+                          </span>
+                        ) : (
+                          <span
+                            className="shrink-0 text-[11px] font-bold uppercase tracking-wide"
+                            style={{ color: k.color }}
+                          >
+                            {k.label}
+                          </span>
+                        )}
                       </button>
                     </li>
                   );
                 })}
               </ul>
+            </div>
+            {/* Tooltip của dòng đang chọn (màn rộng) */}
+            <div className="scroll-thin relative hidden max-h-[84vh] shrink-0 overflow-y-auto xl:block">
+              <Preview entry={results[sel]} />
             </div>
           </div>,
           document.body,
