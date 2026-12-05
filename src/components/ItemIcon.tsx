@@ -1,7 +1,6 @@
 import { img } from "@/lib/img";
 import type { Item, Slot } from "@/lib/types";
-import { Hover } from "./Hover";
-import { ItemTooltipCard } from "./tooltips";
+import { ItemHover } from "./ItemTooltip";
 
 export const SLOT_STYLE: Record<Slot, { border: string; bg: string; text: string; label: string }> = {
   weapon: { border: "border-weapon/70", bg: "bg-weapon/15", text: "text-weapon", label: "Vũ Khí" },
@@ -35,8 +34,8 @@ export function ItemIcon({
   if (!item || !tooltip) return icon;
   // Dùng trong trình soạn build: chạm = thêm/xoá trang bị, nên trên điện thoại không mở tooltip
   return (
-    <Hover content={<ItemTooltipCard item={item} />} tapToOpen={false}>
+    <ItemHover item={item} tapToOpen={false}>
       {icon}
-    </Hover>
+    </ItemHover>
   );
 }

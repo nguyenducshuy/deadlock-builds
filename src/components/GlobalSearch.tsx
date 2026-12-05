@@ -1,6 +1,6 @@
 "use client";
 
-import { useRouter } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import type { SearchEntry } from "@/app/api/search/route";
@@ -8,7 +8,8 @@ import { img } from "@/lib/img";
 import { SEP, fold, hasAllWords } from "@/lib/searchText";
 import type { Item } from "@/lib/types";
 import { SLOT_STYLE } from "./ItemIcon";
-import { AbilityTooltipCard, ItemTooltipCard, SoulIcon } from "./tooltips";
+import { AbilityTooltipCard, SoulIcon } from "./tooltips";
+import { ItemTooltip } from "./ItemTooltip";
 
 const KIND: Record<SearchEntry["kind"], { label: string; color: string }> = {
   hero: { label: "Tướng", color: "#d8b36a" },
@@ -66,7 +67,7 @@ function Preview({ entry }: { entry: SearchEntry | undefined }) {
   // Dòng không có tooltip (tướng, bản cập nhật): để trống
   if (!entry || entry.id == null || !shown) return null;
   // Chưa tải xong tooltip mới thì giữ tooltip cũ (khỏi nháy / nhảy)
-  return shown.item.abilityTooltip ? <AbilityTooltipCard ability={shown.item} /> : <ItemTooltipCard item={shown.item} />;
+  return shown.item.abilityTooltip ? <AbilityTooltipCard ability={shown.item} /> : <ItemTooltip item={shown.item} />;
 }
 
 let index: Promise<SearchEntry[]> | null = null;
@@ -93,6 +94,12 @@ function score(e: { n: string; s: string; t: string }, q: string) {
 export function GlobalSearch() {
   const router = useRouter();
   const [open, setOpen] = useState(false);
+  // Chuyển trang (vd: bấm ô trong cây nâng cấp ở khung xem trước) → đóng ô tìm kiếm
+  const pathname = usePathname();
+  useEffect(() => {
+    setOpen(false);
+    setQ("");
+  }, [pathname]);
   const [q, setQ] = useState("");
   const [data, setData] = useState<SearchEntry[] | null>(null);
   const [error, setError] = useState(false);

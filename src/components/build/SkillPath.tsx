@@ -3,7 +3,8 @@
 import { img } from "@/lib/img";
 import { ABILITY_COUNT, MAX_STEPS_PER_ABILITY, normalizeOrder, type Item } from "@/lib/types";
 import { Hover } from "../Hover";
-import { AbilityTooltipCard, ItemTooltipCard } from "../tooltips";
+import { AbilityTooltipCard } from "../tooltips";
+import { ItemHover } from "../ItemTooltip";
 
 const COLS = ABILITY_COUNT * MAX_STEPS_PER_ABILITY;
 const DEFAULT_COST = [1, 2, 5];
@@ -142,7 +143,7 @@ export function SkillPath({
                     )}
                     {/* Trang bị phù phép cho kỹ năng này */}
                     {imbued?.[slot]?.map((it) => (
-                      <Hover key={it.id} className="-ml-1 mr-1.5 inline-flex" content={<ItemTooltipCard item={it} />}>
+                      <ItemHover key={it.id} item={it} className="-ml-1 mr-1.5 inline-flex">
                         <span
                           tabIndex={0}
                           aria-label={`Phù phép: ${it.name}`}
@@ -150,7 +151,7 @@ export function SkillPath({
                         >
                           {it.image && <img src={img(it.image, 64)} alt="" className="h-4 w-4 object-contain" />}
                         </span>
-                      </Hover>
+                      </ItemHover>
                     ))}
                   </div>
                 </td>

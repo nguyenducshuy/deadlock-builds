@@ -2,8 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { HeroPatches } from "@/components/HeroPatches";
-import { UpgradeTree } from "@/components/UpgradeTree";
-import { ItemTooltipCard } from "@/components/tooltips";
+import { ItemTooltip } from "@/components/ItemTooltip";
 import { getItemUsage, getShopItems, withUsage } from "@/lib/deadlock";
 import { img } from "@/lib/img";
 import { findItem, getItemHeroes } from "@/lib/itemPage";
@@ -72,7 +71,7 @@ export default async function ItemPage({ params }: Props) {
         {/* Tooltip đầy đủ như trong game */}
         <div className="[&>*]:!w-full [&>*]:!max-w-none lg:sticky lg:top-[84px] lg:self-start">
           {/* Cây nâng cấp nằm trong tooltip (thay phần "Cần có / Nâng cấp thành"); bấm ô để mở món đó */}
-          <ItemTooltipCard item={item} tree={line.length > 1 ? <UpgradeTree item={item} index={line} linked /> : undefined} />
+          <ItemTooltip item={item} index={line} />
         </div>
 
         <div className="min-w-0 space-y-6">

@@ -6,6 +6,7 @@ import { buildUpgradeTree } from "@/lib/upgradeTree";
 import { itemPath } from "@/lib/slug";
 import type { Item } from "@/lib/types";
 import { ItemTile } from "./ItemCard";
+import { ItemHover } from "./ItemTooltip";
 
 /** Kích thước một nút (px): ô kiểu trang tướng */
 const W = 72; // bề ngang ô
@@ -16,9 +17,10 @@ const GAP_Y = 28; // giữa hai tầng, chỗ vẽ đường nối
 /**
  * Cây nâng cấp kiểu cây đồ trong game, nằm trong tooltip (thay phần "Cần có / Nâng cấp thành"):
  * từ trên xuống — các đời cần có (bậc thấp) → món đang xem (vòng sáng) → các đời nâng cấp thành.
- * `linked`: bấm ô mở trang riêng của món (trang chi tiết).
+ * Ô khác món đang xem: bấm mở trang riêng của món, rê vào có tooltip theo cùng quy tắc (ItemHover) —
+ * ở tooltip rê chuột thì chỉ dùng được khi tooltip cha đã ghim (lúc đó tooltip mới nhận chuột).
  */
-export function UpgradeTree({ item, index, linked = false }: { item: Item; index: Map<string, Item> | Item[]; linked?: boolean }) {
+export function UpgradeTree({ item, index }: { item: Item; index: Map<string, Item> | Item[] }) {
   const tree = useMemo(() => buildUpgradeTree(item, index instanceof Map ? index : new Map(index.map((i) => [i.name, i]))), [item, index]);
   if (!tree) return null;
 
@@ -51,14 +53,20 @@ export function UpgradeTree({ item, index, linked = false }: { item: Item; index
         {tree.nodes.map((n) => {
           const style = { left: left(n.x), top: top(n.layer), width: W, height: H };
           const tile = <ItemTile item={n.item} showTier glow={n.item.name === item.name} />;
-          return linked && n.item.name !== item.name ? (
-            <Link key={n.item.id} href={itemPath(n.item.name)} className="@container absolute block transition hover:-translate-y-0.5" style={style} title={n.item.name}>
+          return n.item.name !== item.name ? (
+            <div key={n.item.id} className="absolute" style={style}>
+              {/* Điện thoại: chạm = mở trang của món (không chồng thêm khung tooltip) */}
+              <ItemHover item={n.item} className="@container block h-full" tapToOpen={false}>
+                <Link href={itemPath(n.item.name)} className="block h-full transition hover:-translate-y-0.5" aria-label={n.item.name}>
+                  {tile}
+                </Link>
+              </ItemHover>
+            </div>
+          ) : (
+            // Ô gốc (món đang xem): cũng bấm được để vào trang của nó; không mở thêm tooltip của chính nó
+            <Link key={n.item.id} href={itemPath(n.item.name)} className="@container absolute block transition hover:-translate-y-0.5" style={style} aria-label={n.item.name}>
               {tile}
             </Link>
-          ) : (
-            <div key={n.item.id} className="@container absolute" style={style}>
-              {tile}
-            </div>
           );
         })}
       </div>

@@ -5,7 +5,8 @@ import { img } from "@/lib/img";
 import { BOARD_COLS, BOARD_ROW, type Item, type ItemGroup, type Slot, type UsageStat } from "@/lib/types";
 import { Hover } from "../Hover";
 import { SLOT_STYLE } from "../ItemIcon";
-import { ItemTooltipCard, SoulIcon } from "../tooltips";
+import { ItemHover, ItemTooltip } from "../ItemTooltip";
+import { SoulIcon } from "../tooltips";
 
 const fold = (s: string) =>
   s
@@ -333,13 +334,15 @@ function ItemTile({
                 </span>
               </div>
             )}
-            <ItemTooltipCard item={item} />
+            <ItemTooltip item={item} />
           </div>
         ) : (
-          <ItemTooltipCard item={item} />
+          <ItemTooltip item={item} />
         )
       }
       tapToOpen={!onRemove}
+      // Tooltip chung của trang bị: giữ 2 giây để ghim
+      pinnable
     >
       {tile}
     </Hover>
@@ -1219,7 +1222,7 @@ function ItemPicker({
                   const other = elsewhere.get(i.id);
                   const pct = pickPct(i.id);
                   return (
-                    <Hover key={i.id} content={<ItemTooltipCard item={i} />} className="block" tapToOpen={false}>
+                    <ItemHover key={i.id} item={i} className="block" tapToOpen={false}>
                       <button
                         type="button"
                         onClick={() => onToggle(i.id)}
@@ -1248,7 +1251,7 @@ function ItemPicker({
                       </button>
                       {/* Tên dưới icon: điện thoại không rê chuột xem tooltip được */}
                       <span className="mt-0.5 line-clamp-2 break-words text-center text-[10px] leading-tight text-text/60">{i.name}</span>
-                    </Hover>
+                    </ItemHover>
                   );
                 })}
               </div>

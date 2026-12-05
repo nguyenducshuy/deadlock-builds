@@ -2,13 +2,13 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { createContext, useContext, type HTMLAttributes } from "react";
+import type { HTMLAttributes } from "react";
 import { img } from "@/lib/img";
-import { upgradeLine } from "@/lib/upgradeTree";
 import type { Item, Slot } from "@/lib/types";
-import { Hover } from "./Hover";
-import { ItemTooltipCard } from "./tooltips";
-import { UpgradeTree } from "./UpgradeTree";
+import { ItemHover } from "./ItemTooltip";
+
+// Danh sách trang bị cho cây nâng cấp: nay ở ItemTooltip (giữ export cũ)
+export { ItemIndex } from "./ItemTooltip";
 
 /**
  * Ô trang bị y như shop trong game (đo từ ảnh chụp shop, ô rộng ~76px):
@@ -19,8 +19,6 @@ import { UpgradeTree } from "./UpgradeTree";
  * Mọi cỡ tính theo bề ngang ô (cqw; khung ngoài là @container) nên ô to nhỏ vẫn đúng tỉ lệ.
  */
 
-/** Danh sách trang bị theo tên, để tooltip dựng cây nâng cấp (ItemShop / HeroItems cung cấp) */
-export const ItemIndex = createContext<Map<string, Item> | null>(null);
 
 /** Màu nền ô theo loại × bậc, lấy mẫu từ ảnh shop trong game (bậc V dùng màu bậc IV) */
 const TIER_CARD: Record<Slot, string[]> = {
@@ -154,15 +152,12 @@ export function ItemCard({
   showTier?: boolean;
 }) {
   const router = useRouter();
-  const index = useContext(ItemIndex);
   const u = item.usage;
   const active = item.tooltip?.activation && item.tooltip.activation !== "Nội Tại";
   return (
-    <Hover
-      content={
-        // Cây nâng cấp nằm ngay trong tooltip, thay phần "Cần có / Nâng cấp thành"
-        <ItemTooltipCard item={item} tree={index && upgradeLine(item, index).size > 1 ? <UpgradeTree item={item} index={index} /> : undefined} />
-      }
+    // Tooltip chung của trang bị (cây nâng cấp, giữ 2 giây để ghim)
+    <ItemHover
+      item={item}
       className="@container block h-full"
       footer={
         href && (
@@ -194,6 +189,6 @@ export function ItemCard({
         }${u ? `, mua ${u.pick}, thắng ${u.win}` : ""}`}
         className="cursor-help transition duration-150 hover:-translate-y-0.5 motion-reduce:transition-none motion-reduce:hover:translate-y-0"
       />
-    </Hover>
+    </ItemHover>
   );
 }

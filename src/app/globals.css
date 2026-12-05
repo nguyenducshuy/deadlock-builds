@@ -261,3 +261,13 @@ body {
   background: rgba(255, 255, 255, 0.22);
   border-radius: 9999px;
 }
+
+/* Vòng xoay giữ chuột để ghim tooltip (Hover pinnable): chu vi r=9 ≈ 56.55 */
+@keyframes pin-ring {
+  from {
+    stroke-dashoffset: 56.55;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
