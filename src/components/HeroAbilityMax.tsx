@@ -20,51 +20,66 @@ const pct = (n: number, d = 0) => `${(n * 100).toLocaleString("vi-VN", { maximum
 /** Cùng ngưỡng màu với Counter / Duo: từ 52% xanh dương, dưới 48% đỏ */
 const winColor = (w: number) => (w >= 0.52 ? "#6ea0ff" : w < 0.48 ? "#ef7a6c" : "#d6e4fb");
 
+function Orb({ a, slot }: { a: Item; slot: number }) {
+  return (
+    <span className="relative shrink-0" title={`Kỹ năng ${slot}: ${a.name}`}>
+      <span className="ability-orb grid h-9 w-9 place-items-center rounded-full ring-2 ring-[#0b0d0d]/60 sm:h-10 sm:w-10">
+        {a.image && <img src={img(a.image, 64)} alt={a.name} className="h-5 w-5 object-contain sm:h-6 sm:w-6" loading="lazy" />}
+      </span>
+      <span className="absolute -bottom-1 left-1/2 -translate-x-1/2 rounded bg-black/85 px-1 text-[10px] font-bold leading-[14px] text-white ring-1 ring-white/15">
+        {slot}
+      </span>
+    </span>
+  );
+}
+
 function Board({ title, rows, abilities }: { title: string; rows: AbilityMaxRow[]; abilities: Item[] }) {
   const total = rows.reduce((s, r) => s + r.matches, 0);
-  const list = rows
-    .map((r) => ({ r, i: abilities.findIndex((a) => a.id === r.id) }))
-    .filter((x) => x.i >= 0);
+  const list = rows.filter((r) => r.order.every((id) => abilities.some((a) => a.id === id)));
   return (
-    <div className="rounded-xl bg-black/25 p-3 ring-1 ring-white/[0.07] sm:p-4">
-      <div className="mb-2 flex items-baseline justify-between gap-2">
+    <div className="overflow-hidden rounded-xl bg-black/25 ring-1 ring-white/[0.07]">
+      <div className="grid grid-cols-[minmax(0,1fr)_64px_84px] items-end gap-2 border-b border-white/[0.07] px-3 py-2.5 sm:px-4">
         <h3 className="font-bold text-white">{title}</h3>
-        <span className="text-xs text-text/45">{total.toLocaleString("vi-VN")} trận</span>
+        <span className="text-right text-xs font-semibold text-text/55">Thắng</span>
+        <span className="text-right text-xs font-semibold text-text/55">Tỉ lệ chọn</span>
       </div>
       {list.length ? (
-        <ul className="space-y-1.5">
-          {list.map(({ r, i }) => {
-            const a = abilities[i];
+        <ul className="divide-y divide-white/[0.05]">
+          {list.map((r) => {
             const share = total ? r.matches / total : 0;
             const win = r.wins / r.matches;
             return (
-              <li key={r.id} className="grid grid-cols-[40px_minmax(0,1fr)_minmax(56px,90px)_40px_64px] items-center gap-2.5">
-                <span className="ability-orb grid h-10 w-10 place-items-center rounded-full ring-2 ring-[#0b0d0d]/60">
-                  {a.image && <img src={img(a.image, 64)} alt="" className="h-6 w-6 object-contain" loading="lazy" />}
+              <li key={r.order.join("-")} className="grid grid-cols-[minmax(0,1fr)_64px_84px] items-center gap-2 px-3 py-2.5 sm:px-4">
+                <span className="flex items-center gap-1.5 sm:gap-2">
+                  {r.order.map((id, k) => {
+                    const i = abilities.findIndex((a) => a.id === id);
+                    return (
+                      <span key={id} className="flex items-center gap-1.5 sm:gap-2">
+                        {k > 0 && <span className="text-sm text-text/40">→</span>}
+                        <Orb a={abilities[i]} slot={i + 1} />
+                      </span>
+                    );
+                  })}
                 </span>
-                <span className="min-w-0">
-                  <span className="block truncate text-sm font-bold text-white">{a.name}</span>
-                  <span className="block text-xs text-text/50">{i === 3 ? "Chiêu cuối" : `Kỹ năng ${i + 1}`}</span>
-                </span>
-                <span className="h-1.5 overflow-hidden rounded-full bg-white/10">
-                  <span className="block h-full rounded-full bg-gold/85" style={{ width: `${Math.max(2, share * 100)}%` }} />
-                </span>
-                <span className="text-right text-sm font-bold tabular-nums text-white/85">{pct(share)}</span>
-                <span className="text-right text-sm font-bold tabular-nums" style={{ color: winColor(win) }}>
+                <span className="text-right text-sm font-semibold tabular-nums" style={{ color: winColor(win) }}>
                   {pct(win, 1)}
+                </span>
+                <span className="text-right leading-tight">
+                  <span className="block text-[15px] font-bold tabular-nums text-white">{pct(share, 1)}</span>
+                  <span className="block text-[11px] tabular-nums text-text/45">{r.matches.toLocaleString("vi-VN")} trận</span>
                 </span>
               </li>
             );
           })}
         </ul>
       ) : (
-        <p className="text-sm text-text/50">Chưa đủ số trận.</p>
+        <p className="px-4 py-3 text-sm text-text/50">Chưa đủ số trận.</p>
       )}
     </div>
   );
 }
 
-/** "Kỹ năng nâng tối đa đầu tiên": tỉ lệ chọn và tỉ lệ thắng, đánh thường / đánh rank */
+/** "Thứ tự nâng tối đa kỹ năng": tỉ lệ chọn và tỉ lệ thắng, đánh thường / đánh rank */
 export function HeroAbilityMax({ heroId, abilities }: { heroId: number; abilities: Item[] }) {
   const [data, setData] = useState<{ id: number; v: AbilityMax } | null>(null);
   const [error, setError] = useState(false);
@@ -82,8 +97,8 @@ export function HeroAbilityMax({ heroId, abilities }: { heroId: number; abilitie
   const d = data?.id === heroId ? data.v : null;
   return (
     <div className="mb-5">
-      <h3 className="mb-1 font-display text-lg uppercase tracking-wide text-gold">Kỹ năng nâng tối đa đầu tiên</h3>
-      <p className="mb-3 text-xs text-text/50">Kỹ năng được nâng đủ cấp trước tiên: tỉ lệ người chơi chọn (thanh vàng) và tỉ lệ thắng trận (từ 52% xanh dương, dưới 48% đỏ).</p>
+      <h3 className="mb-1 font-display text-lg uppercase tracking-wide text-gold">Thứ tự nâng tối đa kỹ năng</h3>
+      <p className="mb-3 text-xs text-text/50">Thứ tự nâng đủ cấp 3 kỹ năng thường (số là ô kỹ năng 1–3, không tính chiêu cuối). Tỉ lệ thắng từ 52% xanh dương, dưới 48% đỏ.</p>
       {error ? (
         <p className="text-sm text-text/60">Không tải được số liệu. Hãy thử lại sau.</p>
       ) : !d ? (

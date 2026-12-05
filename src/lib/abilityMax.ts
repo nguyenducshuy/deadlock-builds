@@ -1,20 +1,43 @@
-import { getAnalytics } from "./deadlock";
+import { getAnalytics, getHero, getHeroAbilities } from "./deadlock";
 
-export type AbilityMaxRow = { id: number; matches: number; wins: number };
+/** Một thứ tự nâng tối đa 3 kỹ năng thường (vd 1 → 3 → 2) */
+export type AbilityMaxRow = { order: number[]; matches: number; wins: number };
 export type AbilityMax = { unranked: AbilityMaxRow[]; ranked: AbilityMaxRow[] };
 
-async function load(heroId: number, mode: "unranked" | "ranked"): Promise<AbilityMaxRow[]> {
-  const raw = await getAnalytics(`/ability-max-first-stats?hero_id=${heroId}&match_mode=${mode}`);
-  if (!Array.isArray(raw)) return [];
-  return (raw as Record<string, unknown>[])
-    // ability_id rỗng = trận chưa nâng tối đa kỹ năng nào (thường là bỏ cuộc sớm): bỏ qua
-    .filter((r) => r.ability_id != null && Number(r.matches) > 0)
-    .map((r) => ({ id: Number(r.ability_id), matches: Number(r.matches), wins: Number(r.wins) || 0 }))
-    .sort((a, b) => b.matches - a.matches);
+/** Mỗi kỹ năng có 4 lần nâng (mở khoá + 3 bậc): lần thứ 4 là lúc nâng tối đa */
+const MAX_POINTS = 4;
+
+async function load(heroId: number, mode: "unranked" | "ranked", basic: number[]): Promise<AbilityMaxRow[]> {
+  const raw = await getAnalytics(`/ability-order-stats?hero_id=${heroId}&match_mode=${mode}`);
+  if (!Array.isArray(raw) || basic.length < 3) return [];
+  const groups = new Map<string, AbilityMaxRow>();
+  for (const r of raw as Record<string, unknown>[]) {
+    const seq = Array.isArray(r.abilities) ? (r.abilities as number[]) : [];
+    const count = new Map<number, number>();
+    const maxed: number[] = [];
+    for (const id of seq) {
+      if (!basic.includes(id)) continue;
+      const n = (count.get(id) ?? 0) + 1;
+      count.set(id, n);
+      if (n === MAX_POINTS) maxed.push(id);
+    }
+    // Cần nâng tối đa ít nhất 2 kỹ năng thì thứ tự mới rõ (kỹ năng còn lại đứng cuối)
+    if (maxed.length < 2) continue;
+    const order = [...maxed, ...basic.filter((id) => !maxed.includes(id))].slice(0, 3);
+    const key = order.join(">");
+    const g = groups.get(key) ?? { order, matches: 0, wins: 0 };
+    g.matches += Number(r.matches) || 0;
+    g.wins += Number(r.wins) || 0;
+    groups.set(key, g);
+  }
+  return [...groups.values()].filter((g) => g.matches > 0).sort((a, b) => b.matches - a.matches);
 }
 
-/** Kỹ năng được nâng tối đa đầu tiên: đánh thường và đánh rank */
+/** Thứ tự nâng tối đa kỹ năng: đánh thường và đánh rank */
 export async function getAbilityMax(heroId: number): Promise<AbilityMax> {
-  const [unranked, ranked] = await Promise.all([load(heroId, "unranked"), load(heroId, "ranked")]);
+  const hero = await getHero(heroId);
+  // 3 kỹ năng thường (bỏ chiêu cuối ở ô thứ 4)
+  const basic = hero ? (await getHeroAbilities(hero)).slice(0, 3).map((a) => a.id) : [];
+  const [unranked, ranked] = await Promise.all([load(heroId, "unranked", basic), load(heroId, "ranked", basic)]);
   return { unranked, ranked };
 }
