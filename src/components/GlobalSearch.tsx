@@ -17,10 +17,10 @@ const KIND: Record<SearchEntry["kind"], { label: string; color: string }> = {
 };
 
 /** Trang bị: màu theo loại như trong shop (Vũ Khí cam, Phép tím, Phòng Thủ xanh) */
-const SLOT: Record<Slot, { label: string; color: string; bg: string }> = {
-  weapon: { label: "Vũ Khí", color: "#f0a050", bg: "from-[#d17a26] to-[#7b4116]" },
-  spirit: { label: "Phép", color: "#c39af0", bg: "from-[#8b64cf] to-[#45306f]" },
-  vitality: { label: "Phòng Thủ", color: "#8fd060", bg: "from-[#74b545] to-[#335a21]" },
+const SLOT: Record<Slot, { label: string; color: string; bg: string; badge: string }> = {
+  weapon: { label: "Vũ Khí", color: "#f0a050", bg: "from-[#17130f] to-[#4a2c12]", badge: "bg-[#c77a2c]" },
+  spirit: { label: "Phép", color: "#c39af0", bg: "from-[#16131b] to-[#3d2a5c]", badge: "bg-[#8d66c9]" },
+  vitality: { label: "Phòng Thủ", color: "#8fd060", bg: "from-[#121610] to-[#24401a]", badge: "bg-[#5f9a3a]" },
 };
 
 // Tooltip xem trước: trang bị đầy đủ (một lần), kỹ năng theo từng tướng
@@ -283,8 +283,14 @@ export function GlobalSearch() {
                         className={`flex w-full items-center gap-3 rounded-lg px-2.5 py-2 text-left ${i === sel ? "bg-white/[0.08]" : ""}`}
                       >
                         <span
-                          className={`grid h-9 w-9 shrink-0 place-items-center overflow-hidden rounded-md ring-1 ring-white/10 ${s ? `bg-gradient-to-b p-1 ${s.bg}` : "bg-black/40"}`}
+                          className={`relative grid h-10 w-10 shrink-0 place-items-center overflow-hidden rounded-md ring-1 ring-white/10 ${s ? `bg-gradient-to-b p-1.5 ${s.bg}` : "bg-black/40"}`}
                         >
+                          {/* Bậc: số La Mã ở góc trên phải, nền theo màu loại */}
+                          {s && e.tier ? (
+                            <span className={`absolute right-0 top-0 z-10 rounded-bl-md px-1 text-[9px] font-black leading-[13px] text-white ${s.badge}`}>
+                              {["I", "II", "III", "IV"][e.tier - 1]}
+                            </span>
+                          ) : null}
                           {e.image ? (
                             <img
                               src={img(e.image, 64)}
@@ -318,7 +324,6 @@ export function GlobalSearch() {
                             </span>
                             <span className="text-[11px] font-bold uppercase tracking-wide" style={{ color: s.color }}>
                               {s.label}
-                              {e.tier ? ` · Bậc ${e.tier}` : ""}
                             </span>
                           </span>
                         ) : (
