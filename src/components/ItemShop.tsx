@@ -6,6 +6,7 @@ import { ItemCard } from "./ItemCard";
 import { ShopFilter, selectedLabels } from "./ShopFilter";
 import { SoulIcon } from "./tooltips";
 import { itemSlug } from "@/lib/slug";
+import { fold, hasAllWords, itemSearchText } from "@/lib/searchText";
 
 const COLUMNS: { slot: Slot; title: string; vi: string; tagline: string; head: string; tab: string }[] = [
   {
@@ -33,13 +34,6 @@ const COLUMNS: { slot: Slot; title: string; vi: string; tagline: string; head: s
     tab: "bg-[#5c9a35]",
   },
 ];
-
-const fold = (s: string) =>
-  s
-    .normalize("NFD")
-    .replace(/[̀-ͯ]/g, "")
-    .replace(/[đĐ]/g, "d")
-    .toLowerCase();
 
 export function ItemShop({ items: lite }: { items: Item[] }) {
   // Trang chỉ gửi bản gọn; tooltip đầy đủ tải nền ngay sau khi trang hiện ra
@@ -70,10 +64,12 @@ export function ItemShop({ items: lite }: { items: Item[] }) {
 
   const costs = useMemo(() => Array.from(new Set(items.map((i) => i.cost ?? 0))).sort((a, b) => a - b), [items]);
   const q = fold(query.trim());
+  // Tên + chữ trong tooltip (bỏ dấu): tìm được theo công dụng, vd "giảm hồi máu"
+  const texts = useMemo(() => new Map(items.map((i) => [i.id, `${fold(i.name)} ${fold(i.nameAlt)} ${itemSearchText(i)}`])), [items]);
   const matches = (i: Item) =>
     // Nhiều bộ lọc: trang bị có ít nhất một công dụng đang chọn
     (!sel.size || (i.tooltip?.traits ?? []).some((t) => sel.has(t))) &&
-    (!q || fold(i.name).includes(q) || fold(i.nameAlt).includes(q) || (i.tooltip?.tags ?? []).some((t) => fold(t).includes(q)));
+    (!q || hasAllWords(texts.get(i.id) ?? "", q));
   const filtering = Boolean(q || sel.size);
 
   // Rê chuột vào một trang bị: trang bị cha (Cần có) và con (Nâng cấp thành) sáng lên, còn lại mờ đi

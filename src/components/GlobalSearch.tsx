@@ -5,6 +5,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import type { SearchEntry } from "@/app/api/search/route";
 import { img } from "@/lib/img";
+import { fold, hasAllWords } from "@/lib/searchText";
 
 const KIND: Record<SearchEntry["kind"], { label: string; color: string }> = {
   hero: { label: "Tướng", color: "#d8b36a" },
@@ -12,9 +13,6 @@ const KIND: Record<SearchEntry["kind"], { label: string; color: string }> = {
   ability: { label: "Kỹ năng", color: "#9d7be0" },
   patch: { label: "Cập nhật", color: "#5fb8d0" },
 };
-
-const fold = (s: string) =>
-  s.normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[đĐ]/g, "d").toLowerCase();
 
 let index: Promise<SearchEntry[]> | null = null;
 const loadIndex = () =>
@@ -25,12 +23,14 @@ const loadIndex = () =>
       throw e;
     }));
 
-/** Điểm khớp: đầu tên > đầu một từ > chứa trong tên > chứa ở dòng phụ */
-function score(e: { n: string; s: string }, q: string) {
+/** Điểm khớp: đầu tên > đầu một từ > chứa trong tên > chứa ở dòng phụ > đủ các từ > nội dung trang bị */
+function score(e: { n: string; s: string; t: string }, q: string) {
   if (e.n.startsWith(q)) return 0;
   if (e.n.includes(` ${q}`)) return 1;
   if (e.n.includes(q)) return 2;
   if (e.s.includes(q)) return 3;
+  if (hasAllWords(`${e.n} ${e.s}`, q)) return 4;
+  if (e.t && hasAllWords(e.t, q)) return 5;
   return -1;
 }
 
@@ -80,7 +80,7 @@ export function GlobalSearch() {
   }, [open]);
 
   const folded = useMemo(
-    () => data?.map((e) => ({ e, n: fold(e.name), s: fold(e.sub) })) ?? [],
+    () => data?.map((e) => ({ e, n: fold(e.name), s: fold(e.sub), t: e.text ?? "" })) ?? [],
     [data],
   );
   const results = useMemo(() => {
