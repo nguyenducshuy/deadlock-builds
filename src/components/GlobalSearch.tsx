@@ -6,7 +6,8 @@ import { createPortal } from "react-dom";
 import type { SearchEntry } from "@/app/api/search/route";
 import { img } from "@/lib/img";
 import { fold, hasAllWords } from "@/lib/searchText";
-import type { Item, Slot } from "@/lib/types";
+import type { Item } from "@/lib/types";
+import { SLOT_STYLE } from "./ItemIcon";
 import { AbilityTooltipCard, ItemTooltipCard, SoulIcon } from "./tooltips";
 
 const KIND: Record<SearchEntry["kind"], { label: string; color: string }> = {
@@ -14,13 +15,6 @@ const KIND: Record<SearchEntry["kind"], { label: string; color: string }> = {
   item: { label: "Trang bị", color: "#e08a3c" },
   ability: { label: "Kỹ năng", color: "#9d7be0" },
   patch: { label: "Cập nhật", color: "#5fb8d0" },
-};
-
-/** Trang bị: màu theo loại như trong shop (Vũ Khí cam, Phép tím, Phòng Thủ xanh) */
-const SLOT: Record<Slot, { label: string; color: string; bg: string; badge: string }> = {
-  weapon: { label: "Vũ Khí", color: "#f0a050", bg: "from-[#17130f] to-[#4a2c12]", badge: "bg-[#c77a2c]" },
-  spirit: { label: "Phép", color: "#c39af0", bg: "from-[#16131b] to-[#3d2a5c]", badge: "bg-[#8d66c9]" },
-  vitality: { label: "Phòng Thủ", color: "#8fd060", bg: "from-[#121610] to-[#24401a]", badge: "bg-[#5f9a3a]" },
 };
 
 // Tooltip xem trước: trang bị đầy đủ (một lần), kỹ năng theo từng tướng
@@ -274,7 +268,7 @@ export function GlobalSearch() {
                 )}
                 {results.map((e, i) => {
                   const k = KIND[e.kind];
-                  const s = e.kind === "item" && e.slot ? SLOT[e.slot] : null;
+                  const st = e.kind === "item" && e.slot ? SLOT_STYLE[e.slot] : null;
                   return (
                     <li key={`${e.kind}-${e.href}-${e.name}`}>
                       <button
@@ -285,19 +279,18 @@ export function GlobalSearch() {
                         className={`flex w-full items-center gap-3 rounded-lg px-2.5 py-2 text-left ${i === sel ? "bg-white/[0.08]" : ""}`}
                       >
                         <span
-                          className={`relative grid h-10 w-10 shrink-0 place-items-center overflow-hidden rounded-md ring-1 ring-white/10 ${s ? `bg-gradient-to-b p-1.5 ${s.bg}` : "bg-black/40"}`}
+                          className={
+                            st
+                              ? // Trang bị: y hệt ô trang bị ở trang build (viền + nền theo loại, bậc góc dưới phải)
+                                `relative grid h-12 w-12 shrink-0 place-items-center rounded-md border ${st.border} ${st.bg}`
+                              : "grid h-9 w-9 shrink-0 place-items-center overflow-hidden rounded-md bg-black/40 ring-1 ring-white/10"
+                          }
                         >
-                          {/* Bậc: số La Mã ở góc trên phải, nền theo màu loại */}
-                          {s && e.tier ? (
-                            <span className={`absolute right-0 top-0 z-10 rounded-bl-md px-1 text-[9px] font-black leading-[13px] text-white ${s.badge}`}>
-                              {["I", "II", "III", "IV"][e.tier - 1]}
-                            </span>
-                          ) : null}
                           {e.image ? (
                             <img
-                              src={img(e.image, 64)}
+                              src={img(e.image, st ? 96 : 64)}
                               alt=""
-                              className="h-full w-full object-contain"
+                              className={st ? "h-9 w-9 object-contain" : "h-full w-full object-contain"}
                               loading="lazy"
                             />
                           ) : (
@@ -308,6 +301,11 @@ export function GlobalSearch() {
                               {e.sub.slice(5, 10)}
                             </span>
                           )}
+                          {st && e.tier ? (
+                            <span className={`absolute bottom-0 right-0 rounded-tl rounded-br-md bg-black/75 px-1 text-[9px] font-black leading-[13px] ${st.text}`}>
+                              {["I", "II", "III", "IV"][e.tier - 1]}
+                            </span>
+                          ) : null}
                         </span>
                         <span className="min-w-0 flex-1">
                           <span className="block truncate text-sm font-semibold text-white">
@@ -317,15 +315,15 @@ export function GlobalSearch() {
                             {e.sub}
                           </span>
                         </span>
-                        {s ? (
+                        {st ? (
                           // Trang bị: giá, bậc, loại như trong shop
                           <span className="flex shrink-0 flex-col items-end gap-0.5 leading-none">
                             <span className="flex items-center gap-1 text-[13px] font-bold text-[#8ff5d2]">
                               <SoulIcon className="h-3 w-3" />
                               {e.cost?.toLocaleString("vi-VN")}
                             </span>
-                            <span className="text-[11px] font-bold uppercase tracking-wide" style={{ color: s.color }}>
-                              {s.label}
+                            <span className={`text-[11px] font-bold uppercase tracking-wide ${st.text}`}>
+                              {st.label}
                             </span>
                           </span>
                         ) : (
