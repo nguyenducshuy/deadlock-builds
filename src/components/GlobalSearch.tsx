@@ -69,8 +69,10 @@ function Preview({ entry }: { entry: SearchEntry | undefined }) {
       clearTimeout(t);
     };
   }, [entry, key]);
-  if (!entry || entry.id == null || shown?.key !== key) return null;
-  return entry.kind === "item" ? <ItemTooltipCard item={shown.item} /> : <AbilityTooltipCard ability={shown.item} />;
+  // Dòng không có tooltip (tướng, bản cập nhật): để trống
+  if (!entry || entry.id == null || !shown) return null;
+  // Chưa tải xong tooltip mới thì giữ tooltip cũ (khỏi nháy / nhảy)
+  return shown.item.abilityTooltip ? <AbilityTooltipCard ability={shown.item} /> : <ItemTooltipCard item={shown.item} />;
 }
 
 let index: Promise<SearchEntry[]> | null = null;
@@ -341,7 +343,8 @@ export function GlobalSearch() {
               </ul>
             </div>
             {/* Tooltip của dòng đang chọn (màn rộng) */}
-            <div className="scroll-thin relative hidden max-h-[84vh] shrink-0 overflow-y-auto xl:block">
+            {/* Cột cố định 600px: danh sách không bị xô khi tooltip đổi / ẩn */}
+            <div className="scroll-thin relative hidden max-h-[84vh] w-[600px] shrink-0 overflow-y-auto xl:block">
               <Preview entry={results[sel]} />
             </div>
           </div>,

@@ -132,8 +132,7 @@ export function ItemShop({ items: lite }: { items: Item[] }) {
 
       <div className="paper overflow-hidden rounded-2xl">
         {/* Tiêu đề cột như shop trong game */}
-        <div className="grid grid-cols-[64px_1fr] lg:grid-cols-[64px_1fr_1fr_1fr]">
-          <div className="bg-black/20" />
+        <div className="grid grid-cols-1 lg:grid-cols-3">
           {COLUMNS.map((c) => (
             <div
               key={c.slot}
@@ -149,13 +148,18 @@ export function ItemShop({ items: lite }: { items: Item[] }) {
           ))}
         </div>
 
-        {/* Hàng theo mức giá */}
-        {costs.map((cost) => (
-          <div key={cost} className="grid grid-cols-[64px_1fr] border-t border-white/5 lg:grid-cols-[64px_1fr_1fr_1fr]">
-            <div className="flex flex-col items-center gap-0.5 bg-black/20 pt-4 text-[#8ff5d2]">
-              <SoulIcon className="h-3.5 w-3.5" />
-              <span className="text-sm font-bold">{cost.toLocaleString("vi-VN")}</span>
+        {/* Từng bậc giá tách riêng như shop trong game: dòng tiêu đề "Bậc I · 800" kẻ ngang hết bảng */}
+        {costs.map((cost, ti) => (
+          <section key={cost} className={`pb-2 pt-1 ${ti % 2 ? "bg-black/[0.12]" : ""}`}>
+            <div className="flex items-center gap-3 px-4 pb-1 pt-4">
+              <span className="font-display text-sm uppercase tracking-widest text-text/55">Bậc {["I", "II", "III", "IV", "V"][ti] ?? ti + 1}</span>
+              <span className="flex items-center gap-1.5 font-display text-2xl leading-none text-[#8ff5d2]">
+                <SoulIcon className="h-4 w-4" />
+                {cost.toLocaleString("vi-VN")}
+              </span>
+              <span className="h-px flex-1 bg-gradient-to-r from-white/25 to-white/[0.04]" />
             </div>
+            <div className="grid grid-cols-1 lg:grid-cols-3">
             {COLUMNS.map((c) => (
               <div
                 key={c.slot}
@@ -175,7 +179,8 @@ export function ItemShop({ items: lite }: { items: Item[] }) {
                   ))}
               </div>
             ))}
-          </div>
+            </div>
+          </section>
         ))}
       </div>
     </div>
