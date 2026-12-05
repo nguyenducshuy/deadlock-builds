@@ -91,10 +91,6 @@ export function HeroItems({ items, heroName }: { items: Item[]; heroName: string
           {showAll ? "Thu gọn" : `Xem tất cả ${list.length} trang bị`}
         </button>
       )}
-      <p className="text-xs text-muted">
-        Số liệu deadlock-api từ bản cập nhật lớn gần nhất (tối đa 30 ngày): “Mua” = tỉ lệ trận {heroName} mua trang bị này, “Thắng” = tỉ lệ thắng của những trận đó.
-        {sort === "win" && " Chỉ tính trang bị được mua từ 2% số trận trở lên."}
-      </p>
     </div>
   );
 }

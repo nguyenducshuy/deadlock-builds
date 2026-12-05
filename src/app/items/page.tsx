@@ -16,9 +16,6 @@ export default async function ItemsPage() {
         <div>
           <p className="text-xs font-bold uppercase tracking-[0.2em] text-gold">Cửa hàng</p>
           <h1 className="font-display text-4xl text-white">Trang bị</h1>
-          <p className="mt-1 text-sm text-muted">
-            {items.length} trang bị · thông số và tỉ lệ mua theo bản cập nhật mới nhất. Rê chuột (hoặc chạm) để xem nhanh, bấm vào ô để mở trang riêng của trang bị.
-          </p>
         </div>
       </div>
       {items.length === 0 ? (

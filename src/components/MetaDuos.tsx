@@ -521,11 +521,6 @@ export function MetaDuos({ duos, heroes }: { duos: Duo[]; heroes: MetaHero[] }) 
           })}
         </aside>
       </div>
-      <p className="-mt-3 text-xs leading-relaxed text-text/45">
-        Mỗi chấm là một cặp chung đường (từ {DUO_MIN_MATCHES.toLocaleString("vi-VN")} trận), chấm to = nhiều trận. Phải: hơn souls cặp địch ở phút 15. Trên:
-        thắng cả trận nhiều hơn mức lợi thế souls đó thường mang lại. Vùng màu: lệch từ {DUO_SOULS} souls và {DUO_EXTRA} điểm %. Rê chuột hoặc chạm vào chấm để
-        xem.
-      </p>
 
       <section>
         <h2 className="mb-3 font-display text-2xl text-white">Bảng cặp đi đường</h2>
@@ -540,7 +535,6 @@ export function MetaDuos({ duos, heroes }: { duos: Duo[]; heroes: MetaHero[] }) 
             chartRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
           }}
         />
-        <p className="mt-2 text-xs text-text/45">Bấm tên tướng để xem build, bấm dòng để xem cặp trên biểu đồ.</p>
       </section>
     </div>
   );
@@ -579,10 +573,6 @@ export function HeroDuoChart({ heroId, heroName, duos, heroes }: { heroId: numbe
         ))}
       </div>
       <DuoChart duos={duos} by={heroes} sel={[heroId]} marked={marked} focus={focus} setFocus={setFocus} self={heroId} />
-      <p className="mt-2 text-xs leading-relaxed text-text/45">
-        Mỗi chấm là {heroName} đi chung đường với một đồng đội (từ {DUO_MIN_MATCHES.toLocaleString("vi-VN")} trận), chấm to = nhiều trận. Phải: hơn souls cặp
-        địch ở phút 15. Trên: thắng cả trận nhiều hơn các cặp có cùng mức souls. Rê chuột hoặc chạm vào chấm để xem.
-      </p>
     </section>
   );
 }

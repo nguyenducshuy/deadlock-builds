@@ -136,7 +136,6 @@ export default async function ItemPage({ params }: Props) {
 
           <section className="paper rounded-2xl p-4">
             <h2 className="font-display text-xl text-white">Tướng hay mua</h2>
-            <p className="mb-3 text-xs text-text/50">Tỉ lệ trận có mua {item.name} trong các trận của tướng đó, và tỉ lệ thắng các trận ấy.</p>
             {heroes.length ? (
               <ol className="scroll-thin space-y-1 lg:max-h-[480px] lg:overflow-y-auto lg:pr-1">
                 {heroes.map((h, i) => (

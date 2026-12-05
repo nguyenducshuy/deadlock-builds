@@ -103,7 +103,7 @@ function MatchupColumn({
       className={`paper min-w-0 flex-col overflow-hidden rounded-2xl ${hidden ? "hidden lg:flex" : "flex"}`}
     >
       <div className="px-4 pb-3 pt-4">
-        <h3 className="flex items-center gap-2.5 font-bold text-white">
+        <h3 className="flex items-center gap-2.5 font-bold text-white" title={col.note}>
           <span
             className="h-5 w-1 rounded-full"
             style={{ background: ACCENT[col.tone] }}
@@ -116,7 +116,6 @@ function MatchupColumn({
             </span>
           )}
         </h3>
-        <p className="mt-2 text-xs leading-relaxed text-text/55">{col.note}</p>
       </div>
       {col.rows.length ? (
         // Hiện toàn bộ, cuộn trong khung
@@ -388,10 +387,6 @@ export function HeroMatchups({
           </div>
         </>
       )}
-      <p className="mt-3 text-xs text-text/45">
-        Số liệu deadlock-api tính từ bản cập nhật lớn gần nhất (tối đa 30 ngày),
-        mọi rank, chỉ tính cặp có từ 500 trận. Bấm vào tướng để xem tướng đó.
-      </p>
     </div>
   );
 }

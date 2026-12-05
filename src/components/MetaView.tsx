@@ -534,10 +534,6 @@ export function MetaView({ heroes, duos, since }: { heroes: MetaHero[]; duos: Du
     <div className="space-y-6">
       <header>
         <h1 className="font-display text-3xl text-white sm:text-4xl">Meta</h1>
-        <p className="mt-1 max-w-4xl text-sm text-text/60">
-          Số liệu deadlock-api từ {since} (bản cập nhật lớn gần nhất, tối đa 30 ngày), mọi rank. Tier xếp theo tỉ lệ thắng: S 15% cao nhất, A 25%, B 30%, C 20%, D
-          10% thấp nhất. Bấm vào tướng để xem build.
-        </p>
       </header>
 
       <div role="tablist" aria-label="Mục Meta" className="sticky top-14 z-30 -mx-3 flex gap-1 overflow-x-auto border-b border-white/10 bg-ink/85 px-3 backdrop-blur-xl [scrollbar-width:none] sm:top-16 sm:-mx-4 sm:px-4">
@@ -561,30 +557,20 @@ export function MetaView({ heroes, duos, since }: { heroes: MetaHero[]; duos: Du
       <div id="panel-tuong" role="tabpanel" aria-labelledby="tab-tuong" hidden={tab !== "tuong"} className="space-y-8">
         <section>
           <h2 className="mb-1 font-display text-2xl text-white">Đầu game hay cuối game</h2>
-          <p className="mb-3 text-sm text-text/60">
-            Ngang: tỉ lệ thắng đường ở phút 15 (không tính hoà). Dọc: tỉ lệ thắng cả trận. Tướng thắng đường mà thua trận là mạnh đầu game rồi hụt hơi; thua
-            đường mà vẫn thắng trận là mạnh về cuối.
-          </p>
           <PhaseChart heroes={heroes} />
         </section>
         <section>
           <h2 className="mb-1 font-display text-2xl text-white">Đi đường</h2>
-          <p className="mb-3 text-sm text-text/60">
-            Souls và sát thương lên tướng của riêng mỗi tướng ở phút 15 (đã tách khỏi đồng đội cùng đường). Kết quả đường: cặp hơn hoặc kém từ 2.000 souls ở phút 15
-            là thắng hoặc thua, còn lại là hoà.
-          </p>
           <LaneChart heroes={heroes} />
         </section>
         <section>
           <h2 className="mb-3 font-display text-2xl text-white">Chỉ số tướng</h2>
           <HeroTable heroes={heroes} />
-          <p className="mt-2 text-xs text-text/45">Trung bình mỗi trận. Bấm tên cột để sắp xếp, bấm tướng để xem build.</p>
         </section>
       </div>
 
       <div id="panel-cap" role="tabpanel" aria-labelledby="tab-cap" hidden={tab !== "cap"}>
         <h2 className="mb-1 font-display text-2xl text-white">Đường so với cả trận</h2>
-        <p className="mb-4 text-sm text-text/60">Cặp nào thắng đường có giữ được thắng cả trận không, cặp nào thua đường mà vẫn lật được.</p>
         {tab === "cap" && <MetaDuos duos={duos} heroes={heroes} />}
       </div>
     </div>

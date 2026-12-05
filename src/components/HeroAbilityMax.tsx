@@ -115,8 +115,7 @@ export function HeroAbilityMax({ heroId, abilities }: { heroId: number; abilitie
   const d = data?.id === heroId ? data.v : null;
   return (
     <div className="mb-5">
-      <h3 className="mb-1 font-display text-lg uppercase tracking-wide text-gold">Thứ tự nâng tối đa kỹ năng</h3>
-      <p className="mb-3 text-xs text-text/50">Thứ tự nâng đủ cấp cả 4 kỹ năng (số là ô kỹ năng, 4 là chiêu cuối). Thanh vàng là tỉ lệ người chơi chọn. Tỉ lệ thắng từ 52% xanh dương, dưới 48% đỏ.</p>
+      <h3 className="mb-3 font-display text-lg uppercase tracking-wide text-gold">Thứ tự nâng tối đa kỹ năng</h3>
       {error ? (
         <p className="text-sm text-text/60">Không tải được số liệu. Hãy thử lại sau.</p>
       ) : !d ? (
