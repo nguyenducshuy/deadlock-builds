@@ -6,6 +6,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { img } from "@/lib/img";
 import type { Duo, MetaHero } from "@/lib/meta";
 import { MetaDuos } from "./MetaDuos";
+import { MetaPositions } from "./MetaPositions";
 import { TIER_COLOR, TierBadge } from "./TierBadge";
 
 const k = (v: number) => (v >= 1000 ? `${(v / 1000).toLocaleString("vi-VN", { maximumFractionDigits: 1 })}k` : Math.round(v).toLocaleString("vi-VN"));
@@ -513,14 +514,18 @@ function HeroTable({ heroes }: { heroes: MetaHero[] }) {
 const TABS = [
   { id: "tuong", label: "Tướng", hint: "Tier, đi đường, chỉ số" },
   { id: "cap", label: "Cặp đi đường", hint: "Đường so với cả trận" },
+  { id: "vitri", label: "Vị trí", hint: "Vai trò chính và linh hoạt" },
 ] as const;
 type TabId = (typeof TABS)[number]["id"];
 
 export function MetaView({ heroes, duos, since }: { heroes: MetaHero[]; duos: Duo[]; since: string }) {
   const [tab, setTab] = useState<TabId>("tuong");
-  // Mở đúng tab theo #cap khi vào trang / chia sẻ link
+  // Mở đúng tab theo #cap / #vitri khi vào trang / chia sẻ link
   useEffect(() => {
-    const sync = () => setTab(window.location.hash === "#cap" ? "cap" : "tuong");
+    const sync = () => {
+      const h = window.location.hash.slice(1);
+      setTab(TABS.some((t) => t.id === h) ? (h as TabId) : "tuong");
+    };
     sync();
     window.addEventListener("hashchange", sync);
     return () => window.removeEventListener("hashchange", sync);
@@ -572,6 +577,11 @@ export function MetaView({ heroes, duos, since }: { heroes: MetaHero[]; duos: Du
       <div id="panel-cap" role="tabpanel" aria-labelledby="tab-cap" hidden={tab !== "cap"}>
         <h2 className="mb-1 font-display text-2xl text-white">Đường so với cả trận</h2>
         {tab === "cap" && <MetaDuos duos={duos} heroes={heroes} />}
+      </div>
+
+      <div id="panel-vitri" role="tabpanel" aria-labelledby="tab-vitri" hidden={tab !== "vitri"}>
+        <h2 className="mb-1 font-display text-2xl text-white">Vị trí tướng</h2>
+        <MetaPositions heroes={heroes} />
       </div>
     </div>
   );
