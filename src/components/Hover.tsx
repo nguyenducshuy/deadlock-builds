@@ -40,6 +40,7 @@ export function Hover({
   tapToOpen = true,
   footer,
   pinnable = false,
+  pinClassName = "right-0.5 top-0.5",
 }: {
   content: ReactNode;
   children: ReactNode;
@@ -54,6 +55,8 @@ export function Hover({
    * đến khi bấm ✕ trong tooltip, bấm lại nút ghim hoặc Esc.
    */
   pinnable?: boolean;
+  /** Vị trí nút ghim trong phần tử (mặc định góc trên phải) */
+  pinClassName?: string;
 }) {
   const anchor = useRef<HTMLSpanElement>(null);
   const tip = useRef<HTMLDivElement>(null);
@@ -182,7 +185,7 @@ export function Hover({
             if (pinnedRef.current) hideNow();
             else pin();
           }}
-          className={`absolute right-0.5 top-0.5 z-30 grid h-6 w-6 place-items-center rounded-full shadow ring-1 transition ${
+          className={`absolute ${pinClassName} z-30 grid h-6 w-6 place-items-center rounded-full shadow ring-1 transition ${
             pinned ? "bg-[#6fe3f2] text-[#06282c] ring-white/70" : "bg-black/80 text-white ring-white/30 hover:bg-black hover:text-[#6fe3f2]"
           }`}
         >

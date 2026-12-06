@@ -149,8 +149,12 @@ function Tile({ e, en }: { e: Entity; en: boolean }) {
   return (
     <Hover
       className="inline-flex"
+      pinnable
+      // Góc trên phải ô đã có huy hiệu +/− → nút ghim đặt góc trên trái
+      pinClassName="left-0 top-0"
       content={
-        <div className="w-[min(440px,calc(100vw-24px))] rounded-xl bg-[#151817] shadow-2xl ring-1 ring-white/15 [&>article]:mb-0">
+        // pr-8 ở header: chừa chỗ cho nút ✕ khi ghim, không che nút "Build →"
+        <div className="w-[min(440px,calc(100vw-24px))] rounded-xl bg-[#151817] shadow-2xl ring-1 ring-white/15 [&>article]:mb-0 [&_header]:pr-8">
           <EntityCard e={e} en={en} />
         </div>
       }
