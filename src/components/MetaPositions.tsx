@@ -117,6 +117,9 @@ function FarmPriority({ heroes }: { heroes: MetaHero[] }) {
 }
 
 /** Chế độ xem thứ hai: ảnh "Position & Roles", tướng xếp theo nhóm vai trò */
+const count = (added: boolean) =>
+  ROLE_GROUPS.flatMap((r) => r.rows.flatMap((w) => w.groups)).reduce((n, g) => n + (Boolean(g.added) === added ? g.heroes.length : 0), 0);
+
 function RoleGroups({ heroes }: { heroes: MetaHero[] }) {
   const byName = useMemo(() => new Map(heroes.map((h) => [key(h.name), h])), [heroes]);
 
@@ -146,7 +149,7 @@ function RoleGroups({ heroes }: { heroes: MetaHero[] }) {
     <div className="space-y-3">
       <p className="text-sm text-text/60">
         Cách chia này đánh số khác bảng ưu tiên farm: <b className="text-white">3</b> là tempo carry, <b className="text-white">4</b> là playmaker, <b className="text-white">5</b> là tuyến
-        đầu, <b className="text-white">6</b> là hỗ trợ. Ảnh gốc chỉ có {ROLE_GROUPS.reduce((n, r) => n + r.rows.reduce((m, w) => m + w.groups.reduce((k2, g) => k2 + g.heroes.length, 0), 0), 0)} tướng.
+        đầu, <b className="text-white">6</b> là hỗ trợ. Ảnh gốc chỉ có {count(false)} tướng; {count(true)} tướng còn lại nằm trong khung <span className="text-text/80 underline decoration-dashed underline-offset-2">viền đứt</span> là tự xếp theo bảng ưu tiên farm, không có trong ảnh.
       </p>
       {ROLE_GROUPS.map((r) => (
         <section key={r.pos} className="grid gap-3 rounded-2xl bg-white/[0.03] p-4 ring-1 ring-white/[0.06] md:grid-cols-[200px_1fr]">
@@ -161,7 +164,11 @@ function RoleGroups({ heroes }: { heroes: MetaHero[] }) {
               <div key={i} className="flex flex-wrap items-end gap-x-3 gap-y-2">
                 {row.label && <span className="w-24 shrink-0 self-center font-display text-lg text-gold/90">{row.label}</span>}
                 {row.groups.map((g, j) => (
-                  <div key={j} className={g.label ? "rounded-xl bg-white/[0.05] px-2.5 pb-2 pt-1 ring-1 ring-white/[0.06]" : ""}>
+                  <div
+                    key={j}
+                    title={g.added ? "Không có trong ảnh gốc, tự xếp theo bảng ưu tiên farm" : undefined}
+                    className={g.added ? "rounded-xl border border-dashed border-white/30 px-2 pb-1.5 pt-1.5" : g.label ? "rounded-xl bg-white/[0.05] px-2.5 pb-2 pt-1 ring-1 ring-white/[0.06]" : ""}
+                  >
                     {g.label && <p className="mb-1 text-center text-[11px] font-bold uppercase tracking-wider text-gold/80">{g.label}</p>}
                     <div className="flex flex-wrap gap-2">
                       {g.heroes.map((n) => (
