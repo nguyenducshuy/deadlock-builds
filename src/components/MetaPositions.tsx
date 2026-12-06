@@ -128,7 +128,7 @@ function RoleGroups({ heroes }: { heroes: MetaHero[] }) {
         {src && <img src={src} alt="" loading="lazy" className="h-full w-full object-cover object-top" />}
       </span>
     );
-    const label = <span className="mt-1 block max-w-16 truncate text-center text-[11px] text-text/70 group-hover:text-white">{h?.name ?? name}</span>;
+    const label = <span className="mt-1 block w-14 text-center text-[11px] leading-tight text-text/70 group-hover:text-white sm:w-16">{h?.name ?? name}</span>;
     return h ? (
       <Link href={h.href} title={h.name} className="group block">
         {face}
