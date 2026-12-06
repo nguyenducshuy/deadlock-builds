@@ -17,14 +17,14 @@ export const POSITIONS: { pos: Pos; name: string; en: string; color: string; des
 
 /**
  * Chế độ xem thứ hai: ảnh "Position & Roles" (chia vị trí khác bảng trên:
- * 3 = tempo carry, 4 = playmaker, 5 = tuyến đầu, 6 = hỗ trợ). Ảnh chỉ có 36 tướng; 8 tướng còn lại (added) tự xếp theo bảng ưu tiên farm.
+ * 3 = tempo carry, 4 = playmaker, 5 = tuyến đầu, 6 = hỗ trợ). Ảnh gốc có 36 tướng; 8 tướng ảnh thiếu đã xếp thẳng vào nhóm.
  */
 export const ROLE_GROUPS: {
   pos: string;
   name: string;
   en: string;
   desc: string;
-  rows: { label?: string; groups: { label?: string; heroes: string[]; added?: true }[] }[];
+  rows: { label?: string; groups: { label?: string; heroes: string[] }[] }[];
 }[] = [
   {
     pos: "1 & 2",
@@ -32,7 +32,7 @@ export const ROLE_GROUPS: {
     en: "Main carry · Secondary carry",
     desc: "Carry farm nhanh và về sau gây sát thương tốt hơn. Carry được nuôi tốt sẽ thắng cuối game. Carry chính hay carry phụ tuỳ ai được farm; carry chính thường đẩy lẻ nhiều hơn và bỏ qua giao tranh sớm.",
     rows: [
-      { label: "Carry chính", groups: [{ heroes: ["Infernus", "Lady Geist", "Mirage", "Seven"] }, { added: true, heroes: ["Venator"] }] },
+      { label: "Carry chính", groups: [{ heroes: ["Infernus", "Lady Geist", "Mirage", "Seven", "Venator"] }] },
       { label: "Carry phụ", groups: [{ heroes: ["Victor", "Warden", "Wraith", "Vyper"] }] },
     ],
   },
@@ -44,16 +44,15 @@ export const ROLE_GROUPS: {
     rows: [
       {
         groups: [
-          { label: "Sát thủ", heroes: ["Calico", "Haze", "Mina", "Apollo", "Pocket"] },
+          { label: "Sát thủ", heroes: ["Calico", "Haze", "Mina", "Apollo", "Pocket", "Deadman Danny"] },
           { label: "Sinclair", heroes: ["Sinclair"] },
         ],
       },
       {
         groups: [
-          { label: "Farm hoặc đói", heroes: ["Drifter"] },
+          { label: "Farm hoặc đói", heroes: ["Drifter", "Celeste"] },
           { label: "Bắn tỉa", heroes: ["Vindicta", "Grey Talon"] },
-          { label: "Khống vùng", heroes: ["Graves", "McGinnis"] },
-          { added: true, heroes: ["Celeste", "Deadman Danny"] },
+          { label: "Khống vùng", heroes: ["Graves", "McGinnis", "Solomon"] },
         ],
       },
     ],
@@ -63,21 +62,21 @@ export const ROLE_GROUPS: {
     name: "Playmaker",
     en: "Playmaker",
     desc: "Dùng khống chế mạnh và khả năng bắt lẻ để loại tướng địch giá trị cao trước mục tiêu, lật giao tranh bằng những pha hạ gục quyết định.",
-    rows: [{ groups: [{ heroes: ["Bebop", "Holliday", "Lash", "Mo & Krill", "Paradox", "The Doorman"] }, { added: true, heroes: ["Violet"] }] }],
+    rows: [{ groups: [{ heroes: ["Bebop", "Holliday", "Lash", "Mo & Krill", "Paradox", "The Doorman", "Baba", "Violet"] }] }],
   },
   {
     pos: "5",
     name: "Tuyến đầu",
     en: "Frontliner",
     desc: "Chịu sát thương và đánh tầm gần, dùng máu trâu và khống chế để phá đội hình địch, bảo vệ carry.",
-    rows: [{ groups: [{ heroes: ["Abrams", "Billy", "Shiv", "Silver", "Yamato"] }, { added: true, heroes: ["Rat King"] }] }],
+    rows: [{ groups: [{ heroes: ["Abrams", "Billy", "Shiv", "Silver", "Yamato", "Rat King"] }] }],
   },
   {
     pos: "6",
     name: "Hỗ trợ",
     en: "Support",
     desc: "Dùng khống chế phòng thủ và trang bị tiện ích để che chắn đồng đội, sống với rất ít tài nguyên mà vẫn tối đa hiệu quả của cả đội.",
-    rows: [{ groups: [{ heroes: ["Dynamo", "Ivy", "Kelvin", "Paige", "Rem", "Viscous"] }, { added: true, heroes: ["Baba", "Nurse Harrow", "Solomon"] }] }],
+    rows: [{ groups: [{ heroes: ["Dynamo", "Ivy", "Kelvin", "Paige", "Rem", "Viscous", "Nurse Harrow"] }] }],
   },
 ];
 
