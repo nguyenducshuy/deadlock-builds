@@ -2,8 +2,9 @@ import type { Tier } from "@/lib/meta";
 
 /** Màu tier (sáng để nổi trên nền tối: viền, chữ, vòng quanh ảnh tướng ở biểu đồ) */
 export const TIER_COLOR: Record<Tier, string> = {
-  "S+": "#e47bff",
-  S: "#ffa53d",
+  // Vàng kim (như Legendary) trên tím (như Epic)
+  "S+": "#ffd23d",
+  S: "#e47bff",
   A: "#4d8dff",
   B: "#8fd3ff",
   C: "#b9c1ca",
