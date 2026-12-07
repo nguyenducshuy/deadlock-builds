@@ -300,10 +300,15 @@ export const getStatsSince = cache(async (): Promise<number> => {
   return patch && patch > days30 ? Math.floor(patch) : days30;
 });
 
+/**
+ * Số liệu trận chỉ tính trận rank (chất lượng trận cao hơn), trừ khi path tự ghi match_mode
+ * (vd thứ tự nâng kỹ năng có cả tab đánh thường lẫn đánh rank).
+ */
 export async function getAnalytics(path: string): Promise<unknown> {
   try {
     const since = await getStatsSince();
-    const url = `${ANALYTICS}${path}${path.includes("?") ? "&" : "?"}min_unix_timestamp=${since}`;
+    const mode = path.includes("match_mode=") ? "" : "&match_mode=ranked";
+    const url = `${ANALYTICS}${path}${path.includes("?") ? "&" : "?"}min_unix_timestamp=${since}${mode}`;
     const res = await fetch(url, { next: { revalidate: 6 * 3600 } });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     return await res.json();

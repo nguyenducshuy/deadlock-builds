@@ -48,28 +48,24 @@ type Raw = Record<string, unknown>;
 const n = (v: unknown) => (typeof v === "number" && Number.isFinite(v) ? v : 0);
 const rows = (v: unknown) => (Array.isArray(v) ? (v as Raw[]) : []);
 
-/** Chia tier theo thứ hạng tỉ lệ thắng: S 15% đầu · A 25% · B 30% · C 20% · D 10% cuối */
+/** Chia tier theo mốc tỉ lệ thắng cố định: S ≥ 53% · A ≥ 50% · B ≥ 47,5% · C ≥ 45% · D còn lại */
 const TIER_CUTS: [Tier, number][] = [
-  ["S", 0.15],
-  ["A", 0.4],
-  ["B", 0.7],
-  ["C", 0.9],
-  ["D", 1],
+  ["S", 0.53],
+  ["A", 0.5],
+  ["B", 0.475],
+  ["C", 0.45],
 ];
+
+const tierOf = (win: number): Tier => TIER_CUTS.find(([, min]) => win >= min)?.[0] ?? "D";
 
 /** Tier của mọi tướng đang mở, theo tỉ lệ thắng từ bản lớn gần nhất (tối đa 30 ngày) */
 export const getHeroTiers = cache(async (): Promise<Map<number, Tier>> => {
   const [heroes, stats] = await Promise.all([getHeroes(), getAnalytics("/hero-stats")]);
   const active = new Set(heroes.map((h) => h.id));
-  const list = rows(stats)
-    .filter((r) => active.has(n(r.hero_id)) && n(r.matches) > 0)
-    .map((r) => ({ id: n(r.hero_id), win: n(r.wins) / n(r.matches) }))
-    .sort((a, b) => b.win - a.win);
   const out = new Map<number, Tier>();
-  list.forEach((h, i) => {
-    const rank = (i + 0.5) / list.length;
-    out.set(h.id, TIER_CUTS.find(([, cut]) => rank <= cut)![0]);
-  });
+  for (const r of rows(stats)) {
+    if (active.has(n(r.hero_id)) && n(r.matches) > 0) out.set(n(r.hero_id), tierOf(n(r.wins) / n(r.matches)));
+  }
   return out;
 });
 

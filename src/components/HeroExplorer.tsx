@@ -90,7 +90,7 @@ function RateBoard({
   return (
     <a
       href="/meta"
-      title="Theo trận từ bản cập nhật lớn gần nhất · bấm để xem bảng Meta"
+      title="Theo trận rank từ bản cập nhật lớn gần nhất · bấm để xem bảng Meta"
       className={`grid w-full grid-cols-3 gap-3 rounded-2xl bg-black/55 p-3 ring-1 ring-white/10 backdrop-blur-md transition hover:bg-black/70 hover:ring-white/25 sm:w-[420px] sm:gap-5 sm:px-4 lg:w-[440px] ${className}`}
     >
       <RateRow
