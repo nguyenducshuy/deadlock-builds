@@ -25,7 +25,8 @@ const loadByHero = unstable_cache(
     }
     return out;
   },
-  ["item-by-hero-v1"],
+  // v2: số liệu chỉ tính trận rank
+  ["item-by-hero-v2"],
   { revalidate: 6 * 3600 },
 );
 
