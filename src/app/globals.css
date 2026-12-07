@@ -13,7 +13,15 @@
   --color-vitality: #78b84a;
   --color-spirit: #b47fe6;
   --color-danger: #e0604f;
-  /* Bảng màu chọn được ở /admin/mau (nguồn: src/lib/palette.ts; layout in đè lên :root) */
+  /* Bảng màu chọn được ở /admin/mau (nguồn: src/lib/palette.ts; layout in đè lên :root).
+     Màu gốc theo ý nghĩa: */
+  --color-good: #5fd07a;
+  --color-bad: #ef5a4c;
+  --color-late: #6ea0ff;
+  --color-early: #f0b232;
+  --color-neutral: #c9c3b6;
+  --color-fix: #7fa7d9;
+  /* Màu theo chỗ dùng (layout trỏ chúng về màu gốc; giá trị ở đây chỉ là dự phòng): */
   --color-gold-hover: #e6c47f;
   --color-on-gold: #17130b;
   --color-tier-sp: #ffd23d;
