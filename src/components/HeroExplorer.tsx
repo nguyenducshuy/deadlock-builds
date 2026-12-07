@@ -4,7 +4,7 @@ import { img } from "@/lib/img";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import type { HeroPayload, Item } from "@/lib/types";
-import { withUsage } from "@/lib/usage";
+import { games, withUsage } from "@/lib/usage";
 import { heroPath } from "@/lib/slug";
 import { HeroBuilds } from "./build/HeroBuilds";
 import { Difficulty } from "./Difficulty";
@@ -44,6 +44,7 @@ function RateRow({
   fill,
   color,
   extra,
+  sub,
 }: {
   label: string;
   short: string;
@@ -51,6 +52,8 @@ function RateRow({
   fill: number;
   color: string;
   extra?: React.ReactNode;
+  /** Số phụ nhỏ dưới thanh (vd số trận) */
+  sub?: string;
 }) {
   return (
     <div className="min-w-0">
@@ -76,6 +79,7 @@ function RateRow({
           }}
         />
       </div>
+      {sub && <div className="mt-1 truncate text-[10px] tabular-nums text-white/45 sm:text-[11px]">{sub}</div>}
     </div>
   );
 }
@@ -104,7 +108,7 @@ function RateBoard({
   return (
     <a
       href="/meta"
-      title="Theo trận rank từ bản cập nhật lớn gần nhất · bấm để xem bảng Meta"
+      title="Theo trận rank từ bản 26-11 (hoặc bản lớn mới hơn) · bấm để xem bảng Meta"
       className={`grid w-full grid-cols-4 gap-2 rounded-2xl bg-black/55 px-2.5 py-3 ring-1 ring-white/10 backdrop-blur-md transition hover:bg-black/70 hover:ring-white/25 sm:w-[500px] sm:gap-4 sm:px-4 lg:w-[520px] ${className}`}
     >
       <RateRow
@@ -139,6 +143,7 @@ function RateBoard({
         // 0% → 50% phủ hết thanh
         fill={r.pick / 0.5}
         color={pickColor(r.pick)}
+        sub={games(r.matches)}
       />
       <RateRow
         label="Tỉ lệ cấm"

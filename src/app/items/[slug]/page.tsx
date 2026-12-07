@@ -5,6 +5,7 @@ import { HeroPatches } from "@/components/HeroPatches";
 import { ItemTooltip } from "@/components/ItemTooltip";
 import { getItemUsage, getShopItems, withUsage } from "@/lib/deadlock";
 import { img } from "@/lib/img";
+import { games } from "@/lib/usage";
 import { findItem, getItemHeroes } from "@/lib/itemPage";
 import { upgradeLine } from "@/lib/upgradeTree";
 
@@ -77,7 +78,7 @@ export default async function ItemPage({ params }: Props) {
         <div className="min-w-0 space-y-6">
           {u && (
             <section className="grid grid-cols-2 gap-2 sm:grid-cols-4">
-              <Stat label="Tỉ lệ mua" value={pct(u.pick)} sub="số trận có mua" />
+              <Stat label="Tỉ lệ mua" value={pct(u.pick)} sub={`${games(u.matches)} có mua`} />
               <Stat label="Thắng khi mua" value={pct(u.win)} color={winColor(u.win)} />
               <Stat label="Mua lúc" value={item.usage?.buy ? `${item.usage.buy}` : "—"} sub="phút, trung bình" />
               <Stat label="Bán lại" value={item.usage?.sold ?? "—"} sub={item.usage?.sell ? `trung bình phút ${item.usage.sell}` : "số trận"} />
@@ -98,7 +99,10 @@ export default async function ItemPage({ params }: Props) {
                         <span className="h-1.5 flex-1 overflow-hidden rounded-full bg-white/10">
                           <span className="block h-full rounded-full bg-gold/80" style={{ width: `${Math.round(h.pick * 100)}%` }} />
                         </span>
-                        <span className="w-9 text-right text-xs font-bold text-text/80">{Math.round(h.pick * 100)}%</span>
+                        <span className="w-9 text-right text-xs font-bold leading-tight text-text/80">
+                          {Math.round(h.pick * 100)}%
+                          <span className="block text-[10px] font-normal text-text/45">{games(h.matches).replace(" trận", "")}</span>
+                        </span>
                       </span>
                       <span className="text-right text-sm font-bold" style={{ color: winColor(h.win) }}>
                         {pct(h.win)}

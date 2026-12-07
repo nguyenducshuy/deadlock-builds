@@ -53,7 +53,6 @@ export function HeroStatCard({ h }: { h: MetaHero }) {
         </span>
         <div className="min-w-0 flex-1">
           <p className="truncate font-display text-lg uppercase leading-tight tracking-wide text-white">{h.name}</p>
-          <p className="text-[11px] text-text/50">{k(h.matches)} trận</p>
         </div>
         <TierBadge tier={h.tier} className="h-7 w-7 text-sm" />
       </div>
@@ -61,7 +60,7 @@ export function HeroStatCard({ h }: { h: MetaHero }) {
       {/* Tỉ lệ */}
       <div className="mt-3 grid grid-cols-3 gap-1.5">
         <Big label="Thắng" value={pct(h.win)} color={TIER_COLOR[h.tier]} />
-        <Big label="Chọn" value={pct(h.pick)} color="var(--color-win-hi)" />
+        <Big label="Chọn" value={pct(h.pick)} color="var(--color-win-hi)" sub={`${k(h.matches)} trận`} />
         <Big label="Cấm" value={h.ban == null ? "—" : pct(h.ban)} color="var(--color-q-early)" />
       </div>
 
@@ -361,8 +360,13 @@ const COLS: Col[] = [
     key: "pick",
     label: "Chọn",
     get: (h) => h.pick,
-    show: (h) => pct(h.pick),
-    title: "Tỉ lệ trận có tướng này",
+    show: (h) => (
+      <span className="block leading-tight">
+        {pct(h.pick)}
+        <span className="block whitespace-nowrap text-xs text-text/50">{k(h.matches)} trận</span>
+      </span>
+    ),
+    title: "Tỉ lệ trận có tướng này (số dưới: số trận)",
   },
   {
     key: "ban",
@@ -472,10 +476,7 @@ function HeroTable({ heroes }: { heroes: MetaHero[] }) {
                   <span className="h-10 w-10 shrink-0 overflow-hidden rounded-md bg-white/5 ring-1 ring-white/10">
                     {face(h) && <img src={face(h)!} alt="" loading="lazy" className="h-full w-full object-cover object-top" />}
                   </span>
-                  <span>
-                    <span className="block font-bold text-white">{h.name}</span>
-                    <span className="block text-xs text-text/50">{k(h.matches)} trận</span>
-                  </span>
+                  <span className="font-bold text-white">{h.name}</span>
                 </Link>
               </td>
               {COLS.map((c) => (

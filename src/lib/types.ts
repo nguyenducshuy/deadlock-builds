@@ -38,6 +38,8 @@ export type ItemUsage = {
   /** Giá trị 0-1 để sắp xếp / tô màu */
   pickN: number;
   winN: number;
+  /** Số trận có mua, rút gọn ("12,3k trận") */
+  games?: string;
   /** Thời gian mua trung bình ("2:22") */
   buy?: string;
   /** Thời gian bán trung bình, chỉ tính trận có bán ("8:48") */
@@ -51,6 +53,8 @@ export type ItemUsage = {
 /** Số liệu thô từ deadlock-api cho một trang bị (tỉ lệ 0-1, thời gian theo giây) */
 export type UsageStat = {
   pick: number;
+  /** Số trận có mua */
+  matches: number;
   win: number;
   buy: number | null;
   sell: number | null;

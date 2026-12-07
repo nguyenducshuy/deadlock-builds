@@ -78,7 +78,7 @@ const LANE_TIER_CUTS: [Tier, number][] = [
 const laneWinOf = (l: LaneStats) => l.win / Math.max(1e-9, l.win + l.loss);
 const laneTierOf = (win: number): Tier => LANE_TIER_CUTS.find(([, min]) => win * 10000 >= min)?.[0] ?? "D";
 
-/** Tier của mọi tướng đang mở, theo tỉ lệ thắng từ bản lớn gần nhất (tối đa 30 ngày) */
+/** Tier của mọi tướng đang mở, theo tỉ lệ thắng từ mốc số liệu (bản 26-11 hoặc bản lớn mới hơn) */
 export const getHeroTiers = cache(async (): Promise<Map<number, Tier>> => {
   const [heroes, stats] = await Promise.all([getHeroes(), getAnalytics("/hero-stats")]);
   const active = new Set(heroes.map((h) => h.id));
@@ -98,6 +98,8 @@ export type HeroRates = {
   /** Tỉ lệ thắng / được chọn / bị cấm (0-1) */
   win: number;
   pick: number;
+  /** Số lượt chơi tướng này (người-trận) */
+  matches: number;
   ban: number | null;
   /** Hạng theo tỉ lệ thắng (1 = cao nhất) trên tổng số tướng */
   rank: number;
@@ -129,6 +131,7 @@ export const getHeroRates = cache(async (): Promise<Map<number, HeroRates>> => {
       laneWin,
       win: h.win,
       pick: totalMatches ? h.m / totalMatches : 0,
+      matches: h.m,
       ban: banBy.get(h.id) ?? null,
       rank: i + 1,
       total: sorted.length,

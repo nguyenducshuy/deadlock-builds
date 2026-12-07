@@ -129,6 +129,7 @@ export function ItemTile({
       {showUsage && u && (
         <span className={`mt-auto space-y-0.5 border-t px-1 pb-1.5 pt-1 text-[11px] font-bold leading-none ${light ? "border-white/15" : "border-black/15"}`}>
           <span className="block opacity-75">Mua {u.pick}</span>
+          {u.games && <span className="block text-[9px] font-semibold opacity-55">{u.games}</span>}
           <span className={`block ${winColor(u.winN, light)}`}>Thắng {u.win}</span>
         </span>
       )}
@@ -186,7 +187,7 @@ export function ItemCard({
         role="button"
         aria-label={`${item.name}${item.nameAlt ? ` (${item.nameAlt})` : ""}${active ? `, ${item.tooltip!.activation}` : ""}${
           item.cost ? `, ${item.cost} linh hồn` : ""
-        }${u ? `, mua ${u.pick}, thắng ${u.win}` : ""}`}
+        }${u ? `, mua ${u.pick}${u.games ? ` (${u.games})` : ""}, thắng ${u.win}` : ""}`}
         className="cursor-help transition duration-150 hover:-translate-y-0.5 motion-reduce:transition-none motion-reduce:hover:translate-y-0"
       />
     </ItemHover>

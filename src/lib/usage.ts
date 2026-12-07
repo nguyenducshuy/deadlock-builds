@@ -4,6 +4,13 @@ import type { Item, UsageStat } from "./types";
 
 const pct = (n: number) => `${(n * 100).toLocaleString("vi-VN", { maximumFractionDigits: n < 0.1 ? 1 : 0 })}%`;
 
+/** Số trận rút gọn: 950 → "950 trận", 12345 → "12,3k trận", 1123456 → "1,1tr trận" */
+export const games = (v: number) => {
+  const f = (x: number, d: number) => x.toLocaleString("vi-VN", { maximumFractionDigits: d });
+  const s = v >= 1e6 ? `${f(v / 1e6, 1)}tr` : v >= 1000 ? `${f(v / 1000, v >= 100000 ? 0 : 1)}k` : f(Math.round(v), 0);
+  return `${s} trận`;
+};
+
 type UsageMap = Map<number, UsageStat> | Record<number, UsageStat>;
 
 /** Giây → "2:22" */
@@ -24,6 +31,7 @@ export function withUsage(items: Item[], usage: UsageMap, scope: string): Item[]
         scope,
         pickN: u.pick,
         winN: u.win,
+        games: u.matches ? games(u.matches) : undefined,
         buy: clock(u.buy),
         sell: u.sold ? clock(u.sell) : undefined,
         // Dưới 1% coi như không ai bán (lần ghép lên đồ lớn đã được trừ ra)

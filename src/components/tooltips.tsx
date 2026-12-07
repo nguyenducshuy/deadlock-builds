@@ -357,7 +357,7 @@ function Disables({ list, bar }: { list: AbilityRef[]; bar: string }) {
 function Usage({ usage }: { usage: ItemUsage }) {
   return (
     <p className="text-[15px] font-semibold italic text-souls drop-shadow">
-      Được mua trong {usage.pick} số trận{usage.scope ? ` ${usage.scope}` : ""} · thắng {usage.win}
+      Được mua trong {usage.pick} số trận{usage.scope ? ` ${usage.scope}` : ""}{usage.games && ` (${usage.games})`} · thắng {usage.win}
       {usage.winNo && <> · không mua: thắng {usage.winNo}</>}
       {(usage.buy || usage.sold) && (
         <span className="mt-0.5 block text-[14px] not-italic text-souls/85">

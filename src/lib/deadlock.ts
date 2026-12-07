@@ -265,7 +265,6 @@ function buildShopItems(raw: unknown): Item[] {
 // ---------- Thống kê mua trang bị (deadlock-api analytics) ----------
 
 const ANALYTICS = "https://api.deadlock-api.com/v1/analytics";
-const DAY = 86400;
 /** Ghi chú cập nhật dài cỡ này trở lên = bản lớn (đổi cân bằng hàng loạt); bản sửa nhỏ không đặt lại mốc */
 const BIG_PATCH_CHARS = 15000;
 
@@ -289,15 +288,16 @@ export const getLatestBigPatch = cache(async (): Promise<number | null> => {
   }
 });
 
+/** Mốc cố định: lúc ra bản Minor Update 26-11-2026 (giờ đăng trên Steam) */
+export const STATS_BASE = Date.parse("2026-11-26T17:21:48Z") / 1000;
+
 /**
- * Mốc bắt đầu tính số liệu trận: từ bản lớn gần nhất, nhưng không quá 30 ngày.
- * Làm tròn xuống đầu ngày để URL (khoá cache) chỉ đổi mỗi ngày một lần.
+ * Mốc bắt đầu tính số liệu trận: từ bản Minor Update 26-11-2026, không giới hạn số ngày;
+ * khi có bản lớn mới hơn thì tự dời mốc sang bản đó.
  */
 export const getStatsSince = cache(async (): Promise<number> => {
-  const now = Math.floor(Date.now() / 1000);
-  const days30 = Math.floor((now - 30 * DAY) / DAY) * DAY;
   const patch = await getLatestBigPatch();
-  return patch && patch > days30 ? Math.floor(patch) : days30;
+  return Math.floor(patch && patch > STATS_BASE ? patch : STATS_BASE);
 });
 
 /**
@@ -352,6 +352,7 @@ export const getItemUsage = cache(async (heroId?: number): Promise<Map<number, U
     const sold = soldRaw != null ? Math.max(0, soldRaw - upgraded) : null;
     usage.set(id, {
       pick: matches / total,
+      matches,
       win: (num(o.wins) ?? 0) / matches,
       // Thời gian mua / bán trung bình (giây) và tỉ lệ trận bán lại.
       // Giờ bán trung bình lẫn cả giờ ghép đồ: chỉ tin khi phần lớn "bán" là bán thật

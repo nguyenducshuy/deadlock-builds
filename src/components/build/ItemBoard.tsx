@@ -7,6 +7,7 @@ import { Hover } from "../Hover";
 import { SLOT_STYLE } from "../ItemIcon";
 import { ItemHover, ItemTooltip } from "../ItemTooltip";
 import { SoulIcon } from "../tooltips";
+import { games } from "@/lib/usage";
 
 const fold = (s: string) =>
   s
@@ -1235,7 +1236,7 @@ function ItemPicker({
                         onDragEnd={() => onDragItem(null)}
                         title={`${on ? "Bấm để bỏ khỏi khung" : "Bấm để lắp vào khung đang chọn"} · kéo thả vào khung bất kỳ${
                           other ? `\nĐã có ở: ${other.join(", ")}` : ""
-                        }${pct ? `\n${pct} số trận của tướng mua món này` : ""}`}
+                        }${pct ? `\n${pct} số trận của tướng mua món này (${games(usage![i.id].matches)})` : ""}`}
                         className={`relative grid aspect-square w-full place-items-center rounded-md border ${st?.border ?? "border-line"} ${st?.bg ?? ""} ${
                           on ? "ring-2 ring-gold" : other ? "opacity-45 hover:opacity-100" : "opacity-85 hover:opacity-100"
                         }`}
@@ -1309,7 +1310,7 @@ function ItemInspector({
         <div className="min-w-0 flex-1">
           <p className="truncate font-bold text-white">{item.name}</p>
           <p className="text-xs text-text/55">
-            {stat ? `Mua ${pct(stat.pick)} trận · thắng ${pct(stat.win)}${stat.buy != null ? ` · mua TB ${mmss(stat.buy)}` : ""}` : "Chưa có số liệu"}
+            {stat ? `Mua ${pct(stat.pick)} trận (${games(stat.matches)}) · thắng ${pct(stat.win)}${stat.buy != null ? ` · mua TB ${mmss(stat.buy)}` : ""}` : "Chưa có số liệu"}
           </p>
         </div>
         <button type="button" onClick={onClose} className="text-text/50 hover:text-white" aria-label="Thôi chọn món" title="Thôi chọn (Esc)">
