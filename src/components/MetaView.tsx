@@ -60,7 +60,7 @@ export function HeroStatCard({ h }: { h: MetaHero }) {
 
       {/* Tỉ lệ */}
       <div className="mt-3 grid grid-cols-3 gap-1.5">
-        <Big label="Thắng" value={pct(h.win)} color={h.win >= 0.5 ? "#5fd07a" : "#ef7a6c"} />
+        <Big label="Thắng" value={pct(h.win)} color={TIER_COLOR[h.tier]} />
         <Big label="Chọn" value={pct(h.pick)} color="#6ea0ff" />
         <Big label="Cấm" value={h.ban == null ? "—" : pct(h.ban)} color="#f0b232" />
       </div>
@@ -355,7 +355,7 @@ const COLS: Col[] = [
     key: "win",
     label: "Thắng",
     get: (h) => h.win,
-    show: (h) => <b className={h.win >= 0.5 ? "text-[#5fd07a]" : "text-[#ef7a6c]"}>{pct(h.win)}</b>,
+    show: (h) => <b style={{ color: TIER_COLOR[h.tier] }}>{pct(h.win)}</b>,
   },
   {
     key: "pick",

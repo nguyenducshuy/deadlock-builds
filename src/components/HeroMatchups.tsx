@@ -271,24 +271,24 @@ export function HeroMatchups({
     : mode === "counter"
       ? [
           {
-            title: `Khắc chế ${heroName}`,
-            short: "Khắc chế",
+            title: `Ai thắng ${heroName} cả trận?`,
+            short: "Cả trận",
             note: `Tỉ lệ thắng cả trận của tướng địch khi gặp ${heroName}, cao nhất trước. Từ 52% là khắc chế (xanh dương), dưới 48% là bị ${heroName} khắc chế (đỏ).`,
             tone: "blue",
             rows: d.counters,
             metric: "win",
           },
           {
-            title: `Đi đường với ${heroName}`,
-            short: "Đi đường",
+            title: `Ai thắng đường ${heroName}?`,
+            short: "Thắng đường",
             note: `Tỉ lệ thắng đường của tướng địch khi chung đường với ${heroName} (phút 15, lệch dưới 2.000 souls coi là hoà). Thanh và số xanh / đỏ là chênh souls: lệch phải là địch hơn souls. Đường đi theo cặp nên tính cho cả cặp.`,
             tone: "green",
             rows: d.laneWins ?? [],
             metric: "lane",
           },
           {
-            title: "Sát thương đi đường",
-            short: "Sát thương",
+            title: `Ai ép máu ${heroName} trên đường?`,
+            short: "Ép máu",
             note: `Chênh sát thương lên tướng của tướng địch ở phút 15 khi chung đường với ${heroName}: lệch phải là địch gây nhiều hơn. Cho biết ai ép máu ${heroName} trên đường.`,
             tone: "red",
             rows: d.laneDamage ?? [],
@@ -297,24 +297,24 @@ export function HeroMatchups({
         ]
       : [
           {
-            title: `Đồng đội hợp ${heroName}`,
-            short: "Đồng đội",
+            title: `Đi cùng ai thắng cả trận?`,
+            short: "Cả trận",
             note: `Tỉ lệ thắng cả trận khi đi chung đường với ${heroName}, cao nhất trước. Từ 52% là hợp (xanh dương), dưới 48% là kém hợp (đỏ).`,
             tone: "blue",
             rows: d.bestDuos,
             metric: "win",
           },
           {
-            title: "Cặp đi đường",
-            short: "Cặp đi đường",
+            title: `Đi cùng ai thắng đường?`,
+            short: "Thắng đường",
             note: `Tỉ lệ thắng đường của cặp với ${heroName} (phút 15, lệch dưới 2.000 souls coi là hoà), gộp mọi đối thủ. Thanh và số xanh / đỏ là chênh souls của cặp.`,
             tone: "green",
             rows: d.laneWinDuos ?? [],
             metric: "lane",
           },
           {
-            title: "Sát thương của cặp",
-            short: "Sát thương",
+            title: `Đi cùng ai ép máu địch trên đường?`,
+            short: "Ép máu",
             note: `Chênh sát thương lên tướng địch của cặp với ${heroName} ở phút 15, gộp mọi đối thủ: lệch phải là cặp gây nhiều hơn.`,
             tone: "red",
             rows: d.damageDuos ?? [],

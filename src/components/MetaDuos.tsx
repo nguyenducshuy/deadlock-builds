@@ -12,6 +12,8 @@ const KIND: Record<DuoKind, { label: string; desc: string; color: string; zone?:
   struggles: { label: "Tan nát", desc: "Thua đường, không gỡ lại được", color: "#ef5a4c", zone: "rgba(239,90,76,0.09)" },
   even: { label: "Bình thường", desc: "Kết quả đúng như đường", color: "rgba(255,255,255,0.3)" },
 };
+/** Tỉ lệ thắng của cặp tô theo kiểu cặp; "Bình thường" dùng chữ xám sáng cho dễ đọc */
+const winColor = (kind: DuoKind) => (kind === "even" ? "#c9c3b6" : KIND[kind].color);
 const ORDER: DuoKind[] = ["snowball", "scales", "bully", "struggles"];
 
 const k = (v: number) => (Math.abs(v) >= 1000 ? `${(v / 1000).toLocaleString("vi-VN", { maximumFractionDigits: 1 })}k` : Math.round(v).toLocaleString("vi-VN"));
@@ -77,7 +79,7 @@ function DuoCard({ d, by }: { d: Duo; by: Map<number, DuoHero> }) {
       <dl className="mt-2.5 space-y-2">
         <div className="flex items-baseline justify-between gap-3">
           <dt className="text-text/70">Tỉ lệ thắng cả trận</dt>
-          <dd className={`font-display text-xl tabular-nums ${d.win >= 0.5 ? "text-[#5fd07a]" : "text-[#ef7a6c]"}`}>{pct(d.win)}</dd>
+          <dd className="font-display text-xl tabular-nums" style={{ color: winColor(d.kind) }}>{pct(d.win)}</dd>
         </div>
         <div className="flex items-baseline justify-between gap-3">
           <dt className="text-text/70">
@@ -366,7 +368,7 @@ function DuoTable({ duos: all, by, heroes, onPick }: { duos: Duo[]; by: Map<numb
                   <td className="px-3 py-2 tabular-nums text-text/75">{k(d.matches)}</td>
                   <td className="px-3 py-2">
                     <span className="flex items-center gap-2 tabular-nums">
-                      <b className={`w-12 ${d.win >= 0.5 ? "text-[#5fd07a]" : "text-[#ef7a6c]"}`}>{pct(d.win)}</b>
+                      <b className="w-12" style={{ color: winColor(d.kind) }}>{pct(d.win)}</b>
                       <span className="relative h-1.5 w-16 rounded-full bg-white/10">
                         <span
                           className="absolute top-0 h-full rounded-full"
