@@ -62,6 +62,22 @@ const TIER_CUTS: [Tier, number][] = [
 
 const tierOf = (win: number): Tier => TIER_CUTS.find(([, min]) => win * 10000 >= min)?.[0] ?? "D";
 
+/**
+ * Tier đi đường theo tỉ lệ thắng đường thật (bỏ hoà, không làm tròn):
+ * S+ ≥ 60% · S ≥ 55% · A ≥ 50% · B ≥ 45% · C ≥ 40% · D còn lại.
+ */
+const LANE_TIER_CUTS: [Tier, number][] = [
+  ["S+", 6000],
+  ["S", 5500],
+  ["A", 5000],
+  ["B", 4500],
+  ["C", 4000],
+];
+
+/** Tỉ lệ thắng đường, bỏ trận hoà (giống biểu đồ "Đầu game hay cuối game") */
+const laneWinOf = (l: LaneStats) => l.win / Math.max(1e-9, l.win + l.loss);
+const laneTierOf = (win: number): Tier => LANE_TIER_CUTS.find(([, min]) => win * 10000 >= min)?.[0] ?? "D";
+
 /** Tier của mọi tướng đang mở, theo tỉ lệ thắng từ bản lớn gần nhất (tối đa 30 ngày) */
 export const getHeroTiers = cache(async (): Promise<Map<number, Tier>> => {
   const [heroes, stats] = await Promise.all([getHeroes(), getAnalytics("/hero-stats")]);
@@ -75,6 +91,10 @@ export const getHeroTiers = cache(async (): Promise<Map<number, Tier>> => {
 
 export type HeroRates = {
   tier: Tier;
+  /** Tier đi đường theo tỉ lệ thắng đường (null khi chưa có số liệu đường) */
+  laneTier: Tier | null;
+  /** Tỉ lệ thắng đường 0-1, bỏ hoà */
+  laneWin: number | null;
   /** Tỉ lệ thắng / được chọn / bị cấm (0-1) */
   win: number;
   pick: number;
@@ -86,7 +106,13 @@ export type HeroRates = {
 
 /** Tỉ lệ thắng / chọn / cấm từng tướng (màn chọn tướng) */
 export const getHeroRates = cache(async (): Promise<Map<number, HeroRates>> => {
-  const [heroes, stats, bans, tiers] = await Promise.all([getHeroes(), getAnalytics("/hero-stats"), getAnalytics("/hero-ban-stats"), getHeroTiers()]);
+  const [heroes, stats, bans, tiers, lane] = await Promise.all([
+    getHeroes(),
+    getAnalytics("/hero-stats"),
+    getAnalytics("/hero-ban-stats"),
+    getHeroTiers(),
+    getLaneStats().catch(() => new Map<number, LaneStats>()),
+  ]);
   const active = new Set(heroes.map((h) => h.id));
   const list = rows(stats).filter((r) => active.has(n(r.hero_id)) && n(r.matches) > 0);
   const banBy = new Map(rows(bans).filter((r) => n(r.matches) > 0).map((r) => [n(r.hero_id), n(r.bans) / n(r.matches)]));
@@ -94,16 +120,20 @@ export const getHeroRates = cache(async (): Promise<Map<number, HeroRates>> => {
   const totalMatches = list.reduce((s, r) => s + n(r.matches), 0) / 12;
   const sorted = list.map((r) => ({ id: n(r.hero_id), m: n(r.matches), win: n(r.wins) / n(r.matches) })).sort((a, b) => b.win - a.win);
   const out = new Map<number, HeroRates>();
-  sorted.forEach((h, i) =>
+  sorted.forEach((h, i) => {
+    const l = lane.get(h.id);
+    const laneWin = l && l.win + l.loss > 0 ? laneWinOf(l) : null;
     out.set(h.id, {
       tier: tiers.get(h.id) ?? "B",
+      laneTier: laneWin == null ? null : laneTierOf(laneWin),
+      laneWin,
       win: h.win,
       pick: totalMatches ? h.m / totalMatches : 0,
       ban: banBy.get(h.id) ?? null,
       rank: i + 1,
       total: sorted.length,
-    }),
-  );
+    });
+  });
   return out;
 });
 
@@ -174,8 +204,8 @@ function duoRows(data: unknown, stat: string): DuoRow[] {
     .filter((r) => r.a && r.b && r.w > 0 && r.a !== r.b);
 }
 
-/** Số liệu đi đường (phút 15) theo tướng */
-async function getLaneStats(): Promise<Map<number, LaneStats>> {
+/** Số liệu đi đường (phút 15) theo tướng; cache trong một lượt render (trang Meta và màn chọn tướng dùng chung) */
+const getLaneStats = cache(async (): Promise<Map<number, LaneStats>> => {
   // Gọi lần lượt: gọi cùng lúc cả bảng nhiều chỉ số hay bị deadlock-api trả 504
   const souls = await getAnalytics("/lane-matchup-stats?group_by=hero_ids&stats=net_worth");
   const dmg = await getAnalytics("/lane-matchup-stats?group_by=hero_ids&stats=player_damage");
@@ -210,7 +240,7 @@ async function getLaneStats(): Promise<Map<number, LaneStats>> {
       games: Math.round(x.w),
     });
   return out;
-}
+});
 
 /** Toàn bộ số liệu trang Meta */
 export async function getMeta(): Promise<MetaHero[] | null> {

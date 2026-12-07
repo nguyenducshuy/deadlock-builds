@@ -18,6 +18,7 @@ export async function getExplorerData(heroId?: number) {
     tags: h.tags,
     complexity: h.complexity,
     tier: rates.get(h.id)?.tier ?? null,
+    laneTier: rates.get(h.id)?.laneTier ?? null,
     rates: rates.get(h.id) ?? null,
   }));
   return { tiles, initial };

@@ -14,7 +14,7 @@ import { HeroAbilityMax } from "./HeroAbilityMax";
 import { HeroPatches } from "./HeroPatches";
 import { StatPanel, type PanelId } from "./HeroStatPanels";
 import { Hover } from "./Hover";
-import { TierBadge } from "./TierBadge";
+import { TIER_COLOR, TierBadge } from "./TierBadge";
 import type { HeroRates, Tier } from "@/lib/meta";
 import { AbilityTooltipCard } from "./tooltips";
 
@@ -27,6 +27,8 @@ export type HeroTile = {
   complexity: number | null;
   /** Tier theo tỉ lệ thắng (trang Meta) */
   tier: Tier | null;
+  /** Tier theo tỉ lệ thắng đường (phút 15, bỏ hoà) */
+  laneTier: Tier | null;
   /** Tỉ lệ thắng / chọn / cấm */
   rates: HeroRates | null;
 };
@@ -53,14 +55,14 @@ function RateRow({
   return (
     <div className="min-w-0">
       <div className="flex items-center justify-between gap-2">
-        <span className="truncate text-[10px] font-bold uppercase tracking-[0.14em] text-white/55 sm:text-[11px]">
+        <span className="truncate text-[10px] font-bold uppercase tracking-[0.06em] text-white/55 sm:text-[11px] sm:tracking-[0.14em]">
           {/* Bảng xếp ngang: nhãn ngắn cho đủ chỗ; tên đầy đủ ở tooltip */}
           <span title={label}>{short}</span>
         </span>
         {extra}
       </div>
       <div
-        className="font-display text-2xl leading-tight tabular-nums sm:text-[34px]"
+        className="font-display text-xl leading-tight tabular-nums sm:text-[30px]"
         style={{ color }}
       >
         {value}
@@ -78,7 +80,17 @@ function RateRow({
   );
 }
 
-/** Bảng tỉ lệ thắng / chọn / cấm cạnh tên tướng */
+const TIER_BADGE_SM = "h-4 w-4 text-[10px] sm:h-5 sm:w-5 sm:text-[11px]";
+
+/** Màu theo mốc: lấy màu của mốc đầu tiên mà giá trị đạt tới, không đạt mốc nào thì dùng màu cuối */
+const bandColor = (v: number, bands: [number, string][], rest: string) => bands.find(([min]) => v >= min)?.[1] ?? rest;
+/** Pick: ≥ 50% tím · ≥ 40% vàng · ≥ 30% xanh · ≥ 20% xanh nhạt · ≥ 10% trắng · dưới 10% đỏ */
+const pickColor = (v: number) =>
+  bandColor(v, [[0.5, "#e47bff"], [0.4, "#f0b232"], [0.3, "#4d8dff"], [0.2, "#8fd3ff"], [0.1, "#e9e4d8"]], "#ff5546");
+/** Ban: ≥ 20% đỏ · ≥ 10% xanh đậm · ≥ 5% xanh nhạt · dưới 5% trắng */
+const banColor = (v: number) => bandColor(v, [[0.2, "#ff5546"], [0.1, "#4d8dff"], [0.05, "#8fd3ff"]], "#e9e4d8");
+
+/** Bảng winrate / laning / pick / ban cạnh tên tướng; winrate và laning tô theo màu tier của mình */
 function RateBoard({
   r,
   className = "",
@@ -86,48 +98,52 @@ function RateBoard({
   r: HeroRates;
   className?: string;
 }) {
-  const winColor = r.win >= 0.5 ? "#5fd07a" : "#ef5a4c";
   return (
     <a
       href="/meta"
       title="Theo trận rank từ bản cập nhật lớn gần nhất · bấm để xem bảng Meta"
-      className={`grid w-full grid-cols-3 gap-3 rounded-2xl bg-black/55 p-3 ring-1 ring-white/10 backdrop-blur-md transition hover:bg-black/70 hover:ring-white/25 sm:w-[420px] sm:gap-5 sm:px-4 lg:w-[440px] ${className}`}
+      className={`grid w-full grid-cols-4 gap-2 rounded-2xl bg-black/55 px-2.5 py-3 ring-1 ring-white/10 backdrop-blur-md transition hover:bg-black/70 hover:ring-white/25 sm:w-[500px] sm:gap-4 sm:px-4 lg:w-[520px] ${className}`}
     >
       <RateRow
-        label="Tỉ lệ thắng"
-        short="Thắng"
+        label="Tỉ lệ thắng cả trận"
+        short="Winrate"
         value={pct(r.win)}
-        // 40% → 60% phủ hết thanh
-        fill={(r.win - 0.4) / 0.2}
-        color={winColor}
+        // 40% → 55% phủ hết thanh
+        fill={(r.win - 0.4) / 0.15}
+        color={TIER_COLOR[r.tier]}
         extra={
           <span
             className="flex shrink-0 items-center gap-1 text-[10px] font-semibold text-white/60 sm:text-[11px]"
             title={`Hạng ${r.rank}/${r.total} theo tỉ lệ thắng`}
           >
-            <span className="hidden tabular-nums xl:inline">
-              {r.rank}/{r.total}
-            </span>
-            <TierBadge
-              tier={r.tier}
-              className="h-4 w-4 text-[10px] sm:h-5 sm:w-5 sm:text-[11px]"
-            />
+            <TierBadge tier={r.tier} className={TIER_BADGE_SM} />
           </span>
         }
       />
       <RateRow
+        label="Tỉ lệ thắng đường ở phút 15 (bỏ hoà)"
+        short="Laning"
+        value={r.laneWin == null ? "—" : pct(r.laneWin)}
+        // 30% → 60% phủ hết thanh (thắng đường chênh lệch nhiều hơn thắng trận)
+        fill={r.laneWin == null ? 0 : (r.laneWin - 0.3) / 0.3}
+        color={r.laneTier ? TIER_COLOR[r.laneTier] : "rgba(255,255,255,0.5)"}
+        extra={r.laneTier && <TierBadge tier={r.laneTier} basis="theo thắng đường" className={TIER_BADGE_SM} />}
+      />
+      <RateRow
         label="Tỉ lệ chọn"
-        short="Chọn"
+        short="Pick"
         value={pct(r.pick)}
-        fill={r.pick / 0.6}
-        color="#6ea0ff"
+        // 0% → 50% phủ hết thanh
+        fill={r.pick / 0.5}
+        color={pickColor(r.pick)}
       />
       <RateRow
         label="Tỉ lệ cấm"
-        short="Cấm"
+        short="Ban"
         value={r.ban == null ? "—" : pct(r.ban)}
+        // 0% → 25% phủ hết thanh
         fill={(r.ban ?? 0) / 0.25}
-        color="#f0b232"
+        color={r.ban == null ? "rgba(255,255,255,0.5)" : banColor(r.ban)}
       />
     </a>
   );
@@ -259,6 +275,8 @@ export function HeroExplorer({
   const [loadingId, setLoadingId] = useState<number | null>(null);
   const [panel, setPanel] = useState<PanelId | null>(null);
   const [query, setQuery] = useState("");
+  // Ô tier trên ảnh tướng: theo tỉ lệ thắng trận hay theo thắng đường
+  const [tierBy, setTierBy] = useState<"win" | "lane">("win");
   // Bộ nhớ đệm các tướng đã tải / đang tải (chung cho rê chuột và bấm)
   const cacheRef = useRef(
     new Map<number, Promise<HeroPayload>>([
@@ -468,14 +486,34 @@ export function HeroExplorer({
             {/* PC: thẻ tỉ lệ nằm sát lưới tướng, đáy ngang đáy lưới */}
             {rates && (
               // Màn rộng: cạnh lưới tướng, đáy ngang đáy lưới (cột ảnh đủ rộng để không đè lên tên)
-              <div className="absolute bottom-0 left-full z-10 ml-8 hidden min-[1650px]:block">
-                <RateBoard r={rates} />
+              <div className="absolute bottom-0 left-full z-10 ml-6 hidden min-[1880px]:block">
+                <RateBoard r={rates} className="sm:!w-[440px] lg:!w-[440px] sm:!gap-3" />
               </div>
             )}
             <div className="mb-3 flex flex-wrap items-end justify-between gap-2">
-              <h1 className="font-display text-2xl uppercase tracking-wide text-[#8fa59c] sm:text-4xl">
-                Chọn tướng
-              </h1>
+              <h1 className="sr-only">Chọn tướng</h1>
+              <div role="tablist" aria-label="Xếp tier theo" className="flex gap-5 sm:gap-7">
+                {(
+                  [
+                    ["win", "Theo winrate", "Tier theo tỉ lệ thắng cả trận"],
+                    ["lane", "Theo laning","Tier theo tỉ lệ thắng đường ở phút 15 (bỏ hoà)"],
+                  ] as const
+                ).map(([id, label, hint]) => (
+                  <button
+                    key={id}
+                    type="button"
+                    role="tab"
+                    aria-selected={tierBy === id}
+                    title={hint}
+                    onClick={() => setTierBy(id)}
+                    className={`-mb-px border-b-2 pb-1 font-display text-lg uppercase tracking-wide transition sm:text-2xl ${
+                      tierBy === id ? "border-gold text-[#e9e4d8]" : "border-transparent text-[#8fa59c]/70 hover:text-[#8fa59c]"
+                    }`}
+                  >
+                    {label}
+                  </button>
+                ))}
+              </div>
               <input
                 className="input !w-full !rounded-lg !bg-black/40 sm:!w-56"
                 placeholder="Tìm tướng, vai trò…"
@@ -492,6 +530,7 @@ export function HeroExplorer({
                 const match =
                   !q || fold([h.name, h.role, ...h.tags].join(" ")).includes(q);
                 const active = h.id === hero.id;
+                const tileTier = tierBy === "lane" ? h.laneTier : h.tier;
                 return (
                   <button
                     key={h.id}
@@ -500,7 +539,7 @@ export function HeroExplorer({
                     onPointerEnter={() => load(h.id)}
                     onFocus={() => load(h.id)}
                     aria-pressed={active}
-                    aria-label={`${h.name}${h.tier ? `, tier ${h.tier}` : ""}`}
+                    aria-label={`${h.name}${tileTier ? `, tier ${tierBy === "lane" ? "đi đường " : ""}${tileTier}` : ""}`}
                     title={h.name}
                     className={`group relative aspect-[5/8] overflow-hidden rounded-[3px] bg-[#2b2f2f] p-[3px] shadow-[0_4px_10px_rgba(0,0,0,0.6)] ring-2 transition duration-150 ${
                       active
@@ -521,10 +560,11 @@ export function HeroExplorer({
                         <span className="h-5 w-5 animate-spin rounded-full border-2 border-white/30 border-t-white" />
                       </span>
                     )}
-                    {h.tier && (
+                    {tileTier && (
                       <span className="absolute right-1 top-1">
                         <TierBadge
-                          tier={h.tier}
+                          tier={tileTier}
+                          basis={tierBy === "lane" ? "theo thắng đường" : "theo tỉ lệ thắng"}
                           className="h-6 w-6 text-[14px] shadow-[0_1px_4px_rgba(0,0,0,0.8)] sm:h-7 sm:w-7 sm:text-[16px]"
                         />
                       </span>
@@ -538,7 +578,7 @@ export function HeroExplorer({
             </div>
             {/* PC màn hẹp hơn: ngay dưới lưới tướng (đặt cạnh lưới thì đè lên tên tướng) */}
             {rates && (
-              <div className="mt-4 hidden lg:block min-[1650px]:!hidden">
+              <div className="mt-4 hidden lg:block min-[1880px]:!hidden">
                 <RateBoard r={rates} />
               </div>
             )}
