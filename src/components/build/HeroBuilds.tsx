@@ -222,7 +222,7 @@ export function HeroBuilds({
         <div>
           {builds.length > 1 && (
             <div className="mb-2 flex items-center gap-2 text-xs font-bold uppercase tracking-[0.14em] text-gold">
-              <span className="rounded-full bg-gold px-2 py-0.5 text-[11px] tracking-normal text-[#17130b]">{builds.length}</span>
+              <span className="rounded-full bg-gold px-2 py-0.5 text-[11px] tracking-normal text-on-gold">{builds.length}</span>
               <span>
                 lối build · <span className="sm:hidden">vuốt ngang</span>
                 <span className="hidden sm:inline">cuộn ngang</span> · bấm để chuyển
@@ -265,7 +265,7 @@ export function HeroBuilds({
                 >
                   <span
                     className={`grid h-7 w-7 shrink-0 place-items-center rounded-full text-sm font-black ${
-                      on ? "bg-gold text-[#17130b]" : "bg-white/10 text-text/70 group-hover:text-white"
+                      on ? "bg-gold text-on-gold" : "bg-white/10 text-text/70 group-hover:text-white"
                     }`}
                   >
                     {i + 1}
@@ -276,7 +276,7 @@ export function HeroBuilds({
                       {dirty.has(b.id) && <span className="ml-1 text-gold">•</span>}
                     </span>
                     <span className="mt-1 flex flex-wrap items-center gap-1.5 text-[11px]">
-                      {t.rec && <span className="rounded bg-gold px-1.5 py-px font-bold text-[#17130b]">Khuyên dùng</span>}
+                      {t.rec && <span className="rounded bg-gold px-1.5 py-px font-bold text-on-gold">Khuyên dùng</span>}
                       {t.kind && <KindChip kind={t.kind} />}
                       {!b.is_published && <span className="text-text/45">bản nháp</span>}
                     </span>

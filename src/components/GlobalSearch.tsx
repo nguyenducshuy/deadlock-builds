@@ -12,10 +12,10 @@ import { AbilityTooltipCard, SoulIcon } from "./tooltips";
 import { ItemTooltip } from "./ItemTooltip";
 
 const KIND: Record<SearchEntry["kind"], { label: string; color: string }> = {
-  hero: { label: "Tướng", color: "#d8b36a" },
-  item: { label: "Trang bị", color: "#e08a3c" },
-  ability: { label: "Kỹ năng", color: "#9d7be0" },
-  patch: { label: "Cập nhật", color: "#5fb8d0" },
+  hero: { label: "Tướng", color: "var(--color-search-hero)" },
+  item: { label: "Trang bị", color: "var(--color-search-item)" },
+  ability: { label: "Kỹ năng", color: "var(--color-search-ability)" },
+  patch: { label: "Cập nhật", color: "var(--color-search-patch)" },
 };
 
 // Tooltip xem trước: trang bị đầy đủ (một lần), kỹ năng theo từng tướng
@@ -327,7 +327,7 @@ export function GlobalSearch() {
                         {st ? (
                           // Trang bị: giá, bậc, loại như trong shop
                           <span className="flex shrink-0 flex-col items-end gap-0.5 leading-none">
-                            <span className="flex items-center gap-1 text-[13px] font-bold text-[#8ff5d2]">
+                            <span className="flex items-center gap-1 text-[13px] font-bold text-souls">
                               <SoulIcon className="h-3 w-3" />
                               {e.cost?.toLocaleString("vi-VN")}
                             </span>

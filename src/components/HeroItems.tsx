@@ -55,7 +55,7 @@ export function HeroItems({ items, heroName }: { items: Item[]; heroName: string
               aria-pressed={sort === id}
               onClick={() => setSort(id)}
               className={`rounded-md px-3 py-1.5 text-sm font-bold transition ${
-                sort === id ? "bg-gold text-[#17130b]" : "text-text/70 hover:text-white"
+                sort === id ? "bg-gold text-on-gold" : "text-text/70 hover:text-white"
               }`}
             >
               {label}

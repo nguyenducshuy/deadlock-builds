@@ -1,7 +1,9 @@
 "use server";
 
-import { revalidatePath } from "next/cache";
+import { revalidatePath, revalidateTag } from "next/cache";
 import { redirect } from "next/navigation";
+import { cleanPalette } from "@/lib/palette";
+import { PALETTE_TAG } from "@/lib/paletteServer";
 import { createClient } from "@/lib/supabase/server";
 import { BOARD_COLS, normalizeOrder, type BuildInput, type ItemGroup } from "@/lib/types";
 
@@ -384,4 +386,29 @@ export async function signOut() {
   const supabase = await createClient();
   await supabase.auth.signOut();
   redirect("/login");
+}
+
+/** Lưu bảng màu (chỉ giữ màu khác mặc định); rỗng = về toàn bộ màu mặc định */
+export async function savePalette(
+  values: Record<string, string>,
+): Promise<{ ok: true; changed: number } | { ok: false; error: string }> {
+  const supabase = await createClient();
+  const {
+    data: { user },
+  } = await supabase.auth.getUser();
+  if (!user) return { ok: false, error: "Phiên đăng nhập đã hết hạn, hãy đăng nhập lại." };
+  const value = cleanPalette(values);
+  const { error } = await supabase.from("site_settings").upsert({ key: "palette", value }, { onConflict: "key" });
+  if (error) {
+    const missing = /site_settings/.test(error.message) && /(does not exist|schema cache|not find)/i.test(error.message);
+    return {
+      ok: false,
+      error: missing
+        ? "Chưa có bảng site_settings: chạy lại supabase/schema.sql trong Supabase SQL Editor."
+        : `${error.message} (kiểm tra quyền admin trong bảng admins)`,
+    };
+  }
+  revalidateTag(PALETTE_TAG);
+  revalidatePath("/", "layout");
+  return { ok: true, changed: Object.keys(value).length };
 }

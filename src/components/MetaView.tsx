@@ -61,8 +61,8 @@ export function HeroStatCard({ h }: { h: MetaHero }) {
       {/* Tỉ lệ */}
       <div className="mt-3 grid grid-cols-3 gap-1.5">
         <Big label="Thắng" value={pct(h.win)} color={TIER_COLOR[h.tier]} />
-        <Big label="Chọn" value={pct(h.pick)} color="#6ea0ff" />
-        <Big label="Cấm" value={h.ban == null ? "—" : pct(h.ban)} color="#f0b232" />
+        <Big label="Chọn" value={pct(h.pick)} color="var(--color-win-hi)" />
+        <Big label="Cấm" value={h.ban == null ? "—" : pct(h.ban)} color="var(--color-q-early)" />
       </div>
 
       {/* Đi đường */}
@@ -70,21 +70,21 @@ export function HeroStatCard({ h }: { h: MetaHero }) {
         <>
           <Head note={`${k(lane.games)} trận`}>Đi đường · đến phút 15</Head>
           <div className="grid grid-cols-2 gap-1.5">
-            <Big label="Souls kiếm được" value={k(lane.souls)} color="#8ff5d2" />
-            <Big label="ST lên tướng địch" value={k(lane.damage)} color="#e5574a" />
+            <Big label="Souls kiếm được" value={k(lane.souls)} color="var(--color-souls)" />
+            <Big label="ST lên tướng địch" value={k(lane.damage)} color="var(--color-bar-dmg)" />
           </div>
           {/* Kết quả đường: một thanh xếp chồng thắng / hoà / thua */}
           <div className="mt-2 flex h-2.5 overflow-hidden rounded-full" aria-hidden>
-            <span style={{ width: `${lane.win * 100}%`, background: "#5fd07a" }} />
-            <span style={{ width: `${lane.draw * 100}%`, background: "#f2c23a" }} />
-            <span style={{ width: `${lane.loss * 100}%`, background: "#ef5a4c" }} />
+            <span style={{ width: `${lane.win * 100}%`, background: "var(--color-lane-win)" }} />
+            <span style={{ width: `${lane.draw * 100}%`, background: "var(--color-lane-draw)" }} />
+            <span style={{ width: `${lane.loss * 100}%`, background: "var(--color-lane-loss)" }} />
           </div>
           <div className="mt-1.5 grid grid-cols-3 text-[11.5px]">
             {(
               [
-                ["Thắng đường", lane.win, "#5fd07a", "text-left"],
-                ["Hoà", lane.draw, "#f2c23a", "text-center"],
-                ["Thua đường", lane.loss, "#ef5a4c", "text-right"],
+                ["Thắng đường", lane.win, "var(--color-lane-win)", "text-left"],
+                ["Hoà", lane.draw, "var(--color-lane-draw)", "text-center"],
+                ["Thua đường", lane.loss, "var(--color-lane-loss)", "text-right"],
               ] as const
             ).map(([label, v, c, align]) => (
               <span key={label} className={align}>
@@ -178,7 +178,7 @@ function HeroScatter({
   const my = midY ?? ys.reduce((a, b) => a + b, 0) / ys.length;
   const ticks = (lo: number, hi: number) => [0, 0.25, 0.5, 0.75, 1].map((t) => lo + (hi - lo) * t);
   const cur = heroes.find((h) => h.id === hover);
-  const tint = (c: string) => `${c}42`;
+  const tint = (c: string) => `color-mix(in srgb, ${c} 26%, transparent)`;
 
   return (
     <div className="flex gap-2">
@@ -298,10 +298,10 @@ function PhaseChart({ heroes }: { heroes: MetaHero[] }) {
       midX={0.5}
       midY={0.5}
       quads={[
-        { title: "Mạnh cuối game", sub: "Thua đường · vẫn thắng trận", color: "#6ea0ff" },
-        { title: "Mạnh cả trận", sub: "Thắng đường · thắng trận", color: "#5fd07a" },
-        { title: "Yếu", sub: "Thua đường · thua trận", color: "#ef5a4c" },
-        { title: "Mạnh đầu game", sub: "Thắng đường · hụt hơi về sau", color: "#f0b232" },
+        { title: "Mạnh cuối game", sub: "Thua đường · vẫn thắng trận", color: "var(--color-q-late)" },
+        { title: "Mạnh cả trận", sub: "Thắng đường · thắng trận", color: "var(--color-q-good)" },
+        { title: "Yếu", sub: "Thua đường · thua trận", color: "var(--color-q-bad)" },
+        { title: "Mạnh đầu game", sub: "Thắng đường · hụt hơi về sau", color: "var(--color-q-early)" },
       ]}
       aria={(h) => `${h.name}: thắng đường ${pct(laneWin(h.lane))}, thắng cả trận ${pct(h.win)}`}
     />
@@ -322,10 +322,10 @@ function LaneChart({ heroes }: { heroes: MetaHero[] }) {
       xLabel="Sát thương lên tướng ở phút 15"
       yLabel="Souls ở phút 15"
       quads={[
-        { title: "Chuyên farm", sub: "Nhiều souls · ít sát thương", color: "#6ea0ff" },
-        { title: "Áp đảo", sub: "Nhiều souls · nhiều sát thương", color: "#5fd07a" },
-        { title: "Chật vật", sub: "Ít souls · ít sát thương", color: "#ef5a4c" },
-        { title: "Hổ báo", sub: "Ít souls · nhiều sát thương", color: "#f0b232" },
+        { title: "Chuyên farm", sub: "Nhiều souls · ít sát thương", color: "var(--color-q-late)" },
+        { title: "Áp đảo", sub: "Nhiều souls · nhiều sát thương", color: "var(--color-q-good)" },
+        { title: "Chật vật", sub: "Ít souls · ít sát thương", color: "var(--color-q-bad)" },
+        { title: "Hổ báo", sub: "Ít souls · nhiều sát thương", color: "var(--color-q-early)" },
       ]}
       aria={(h) => `${h.name}: ${k(h.lane.souls)} souls, ${k(h.lane.damage)} sát thương ở phút 15`}
     />
@@ -389,21 +389,21 @@ const COLS: Col[] = [
     label: "ST lên tướng",
     get: (h) => h.playerDamage,
     show: (h) => k(h.playerDamage),
-    bar: "#e5574a",
+    bar: "var(--color-bar-dmg)",
   },
   {
     key: "taken",
     label: "ST nhận",
     get: (h) => h.damageTaken,
     show: (h) => k(h.damageTaken),
-    bar: "#5fd07a",
+    bar: "var(--color-bar-taken)",
   },
   {
     key: "tower",
     label: "ST công trình",
     get: (h) => h.towerDamage,
     show: (h) => k(h.towerDamage),
-    bar: "#f0b232",
+    bar: "var(--color-bar-tower)",
     title: "Sát thương lên công trình và boss",
   },
   {
@@ -411,7 +411,7 @@ const COLS: Col[] = [
     label: "Souls",
     get: (h) => h.netWorth,
     show: (h) => k(h.netWorth),
-    bar: "#8ff5d2",
+    bar: "var(--color-souls)",
     title: "Souls cuối trận",
   },
 ];

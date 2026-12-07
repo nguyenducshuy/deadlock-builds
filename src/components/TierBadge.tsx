@@ -3,12 +3,12 @@ import type { Tier } from "@/lib/meta";
 /** Màu tier (sáng để nổi trên nền tối: viền, chữ, vòng quanh ảnh tướng ở biểu đồ) */
 export const TIER_COLOR: Record<Tier, string> = {
   // Vàng kim (như Legendary) trên tím (như Epic)
-  "S+": "#ffd23d",
-  S: "#e47bff",
-  A: "#4d8dff",
-  B: "#8fd3ff",
-  C: "#b9c1ca",
-  D: "#ff5546",
+  "S+": "var(--color-tier-sp)",
+  S: "var(--color-tier-s)",
+  A: "var(--color-tier-a)",
+  B: "var(--color-tier-b)",
+  C: "var(--color-tier-c)",
+  D: "var(--color-tier-d)",
 };
 
 /** Ô tier kiểu khung + chữ: viền và chữ cùng màu hạng, nền tối mờ để đọc rõ trên mọi ảnh */

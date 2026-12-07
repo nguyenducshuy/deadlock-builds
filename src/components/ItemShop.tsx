@@ -163,7 +163,7 @@ export function ItemShop({ items: lite }: { items: Item[] }) {
           <section key={cost} className={`pb-2 pt-1 ${ti % 2 ? "bg-black/[0.12]" : ""} ${mobileEmpty ? "hidden lg:block" : ""}`}>
             <div className="flex items-center gap-3 px-4 pb-1 pt-4">
               <span className="font-display text-sm uppercase tracking-widest text-text/55">Bậc {["I", "II", "III", "IV", "V"][ti] ?? ti + 1}</span>
-              <span className="flex items-center gap-1.5 font-display text-2xl leading-none text-[#8ff5d2]">
+              <span className="flex items-center gap-1.5 font-display text-2xl leading-none text-souls">
                 <SoulIcon className="h-4 w-4" />
                 {cost.toLocaleString("vi-VN")}
               </span>

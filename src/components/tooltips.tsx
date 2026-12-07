@@ -227,7 +227,7 @@ export function ItemTooltipCard({ item, tree }: { item: Item; tree?: React.React
             <div className="font-display text-[32px] leading-none text-white drop-shadow-[0_2px_2px_rgba(0,0,0,0.35)]">{item.name}</div>
             <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1">
               {item.cost != null && (
-                <span className="flex items-center gap-1 text-[20px] font-bold text-[#8ff5d2] drop-shadow">
+                <span className="flex items-center gap-1 text-[20px] font-bold text-souls drop-shadow">
                   <SoulIcon className="h-4.5 w-4.5" />
                   {item.cost.toLocaleString("vi-VN")}
                 </span>
@@ -356,11 +356,11 @@ function Disables({ list, bar }: { list: AbilityRef[]; bar: string }) {
 /** "Được mua giữa trận trong X% số trận" */
 function Usage({ usage }: { usage: ItemUsage }) {
   return (
-    <p className="text-[15px] font-semibold italic text-[#8ff5d2] drop-shadow">
+    <p className="text-[15px] font-semibold italic text-souls drop-shadow">
       Được mua trong {usage.pick} số trận{usage.scope ? ` ${usage.scope}` : ""} · thắng {usage.win}
       {usage.winNo && <> · không mua: thắng {usage.winNo}</>}
       {(usage.buy || usage.sold) && (
-        <span className="mt-0.5 block text-[14px] not-italic text-[#8ff5d2]/85">
+        <span className="mt-0.5 block text-[14px] not-italic text-souls/85">
           {usage.buy && <>Mua trung bình ở phút {usage.buy}</>}
           {usage.buy && usage.sold && " · "}
           {usage.sold && (

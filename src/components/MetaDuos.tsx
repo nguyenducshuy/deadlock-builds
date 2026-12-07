@@ -6,14 +6,14 @@ import { img } from "@/lib/img";
 import { DUO_EXTRA, DUO_MIN_MATCHES, DUO_SOULS, type Duo, type DuoKind, type MetaHero } from "@/lib/meta";
 
 const KIND: Record<DuoKind, { label: string; desc: string; color: string; zone?: string }> = {
-  snowball: { label: "Mạnh cả trận", desc: "Thắng đường, thắng luôn cả trận", color: "#5fd07a", zone: "rgba(95,208,122,0.09)" },
-  scales: { label: "Ôm farm", desc: "Cuối game sẽ win", color: "#6ea0ff", zone: "rgba(110,160,255,0.08)" },
-  bully: { label: "Chỉ đi đường", desc: "Thắng đường rồi hụt hơi", color: "#f0b232", zone: "rgba(240,178,50,0.09)" },
-  struggles: { label: "Tan nát", desc: "Thua đường, không gỡ lại được", color: "#ef5a4c", zone: "rgba(239,90,76,0.09)" },
+  snowball: { label: "Mạnh cả trận", desc: "Thắng đường, thắng luôn cả trận", color: "var(--color-q-good)", zone: "color-mix(in srgb, var(--color-q-good) 9%, transparent)" },
+  scales: { label: "Ôm farm", desc: "Cuối game sẽ win", color: "var(--color-q-late)", zone: "color-mix(in srgb, var(--color-q-late) 8%, transparent)" },
+  bully: { label: "Chỉ đi đường", desc: "Thắng đường rồi hụt hơi", color: "var(--color-q-early)", zone: "color-mix(in srgb, var(--color-q-early) 9%, transparent)" },
+  struggles: { label: "Tan nát", desc: "Thua đường, không gỡ lại được", color: "var(--color-q-bad)", zone: "color-mix(in srgb, var(--color-q-bad) 9%, transparent)" },
   even: { label: "Bình thường", desc: "Kết quả đúng như đường", color: "rgba(255,255,255,0.3)" },
 };
 /** Tỉ lệ thắng của cặp tô theo kiểu cặp; "Bình thường" dùng chữ xám sáng cho dễ đọc */
-const winColor = (kind: DuoKind) => (kind === "even" ? "#c9c3b6" : KIND[kind].color);
+const winColor = (kind: DuoKind) => (kind === "even" ? "var(--color-q-even)" : KIND[kind].color);
 const ORDER: DuoKind[] = ["snowball", "scales", "bully", "struggles"];
 
 const k = (v: number) => (Math.abs(v) >= 1000 ? `${(v / 1000).toLocaleString("vi-VN", { maximumFractionDigits: 1 })}k` : Math.round(v).toLocaleString("vi-VN"));
@@ -52,8 +52,8 @@ function Pair({ d, by, size = "h-7 w-7", self }: { d: Duo; by: Map<number, DuoHe
 
 function DuoCard({ d, by }: { d: Duo; by: Map<number, DuoHero> }) {
   const t = KIND[d.kind];
-  const c = t.color === KIND.even.color ? "#c9c3b6" : t.color;
-  const lane = d.souls >= 0 ? "#5fd07a" : "#ef7a6c";
+  const c = t.color === KIND.even.color ? "var(--color-q-even)" : t.color;
+  const lane = d.souls >= 0 ? "var(--color-lane-win)" : "var(--color-win-lo)";
   return (
     <div className="w-[290px] rounded-xl border border-white/15 bg-[#151817]/95 p-3.5 text-sm shadow-2xl backdrop-blur">
       {/* Cặp tướng + số trận */}
@@ -95,7 +95,7 @@ function DuoCard({ d, by }: { d: Duo; by: Map<number, DuoHero> }) {
             Thắng hơn dự đoán
             <span className="block text-[10.5px] text-text/40">so với các cặp có cùng mức souls</span>
           </dt>
-          <dd className={`font-display text-xl tabular-nums ${d.extra >= 0 ? "text-[#6ea0ff]" : "text-[#ef7a6c]"}`}>{signed(d.extra, "%")}</dd>
+          <dd className={`font-display text-xl tabular-nums ${d.extra >= 0 ? "text-win-hi" : "text-win-lo"}`}>{signed(d.extra, "%")}</dd>
         </div>
       </dl>
     </div>
@@ -180,7 +180,7 @@ function DuoChart({
             >
               <span
                 className={`absolute ${z.pos} rounded border px-1.5 py-0.5 text-[9.5px] font-black uppercase tracking-wider sm:text-[11px]`}
-                style={{ color: KIND[z.kind].color, borderColor: `${KIND[z.kind].color}66`, background: "rgba(10,12,12,0.6)" }}
+                style={{ color: KIND[z.kind].color, borderColor: `color-mix(in srgb, ${KIND[z.kind].color} 40%, transparent)`, background: "rgba(10,12,12,0.6)" }}
               >
                 {KIND[z.kind].label}
               </span>
@@ -360,7 +360,7 @@ function DuoTable({ duos: all, by, heroes, onPick }: { duos: Duo[]; by: Map<numb
                   <td className="px-3 py-2">
                     <span
                       className="whitespace-nowrap rounded-full px-2 py-0.5 text-[11px] font-bold"
-                      style={{ color: d.kind === "even" ? "#c9c3b6" : t.color, background: d.kind === "even" ? "rgba(255,255,255,0.06)" : `${t.color}1f` }}
+                      style={{ color: d.kind === "even" ? "var(--color-q-even)" : t.color, background: d.kind === "even" ? "rgba(255,255,255,0.06)" : `color-mix(in srgb, ${t.color} 12%, transparent)` }}
                     >
                       {t.label}
                     </span>
@@ -375,14 +375,14 @@ function DuoTable({ duos: all, by, heroes, onPick }: { duos: Duo[]; by: Map<numb
                           style={{
                             left: d.win >= 0.5 ? "50%" : `${50 - (Math.abs(d.win - 0.5) / winMax) * 50}%`,
                             width: `${(Math.abs(d.win - 0.5) / winMax) * 50}%`,
-                            background: d.win >= 0.5 ? "#5fd07a" : "#ef5a4c",
+                            background: d.win >= 0.5 ? "var(--color-lane-win)" : "var(--color-lane-loss)",
                           }}
                         />
                       </span>
                     </span>
                   </td>
-                  <td className={`px-3 py-2 font-bold tabular-nums ${d.souls >= 0 ? "text-[#5fd07a]" : "text-[#ef7a6c]"}`}>{signed(d.souls)}</td>
-                  <td className={`px-3 py-2 font-bold tabular-nums ${d.extra >= 0 ? "text-[#6ea0ff]" : "text-[#ef7a6c]"}`}>{signed(d.extra, "%")}</td>
+                  <td className={`px-3 py-2 font-bold tabular-nums ${d.souls >= 0 ? "text-lane-win" : "text-win-lo"}`}>{signed(d.souls)}</td>
+                  <td className={`px-3 py-2 font-bold tabular-nums ${d.extra >= 0 ? "text-win-hi" : "text-win-lo"}`}>{signed(d.extra, "%")}</td>
                 </tr>
               );
             })}
@@ -410,7 +410,7 @@ function HeroFilter({ heroes, value, onChange }: { heroes: MetaHero[]; value: nu
         type="button"
         onClick={() => onChange([])}
         aria-pressed={!value.length}
-        className={`h-9 shrink-0 rounded-lg px-3 text-xs font-black uppercase tracking-wider ${!value.length ? "bg-gold text-[#17130b]" : "bg-white/5 text-text/70 hover:text-white"}`}
+        className={`h-9 shrink-0 rounded-lg px-3 text-xs font-black uppercase tracking-wider ${!value.length ? "bg-gold text-on-gold" : "bg-white/5 text-text/70 hover:text-white"}`}
       >
         {value.length ? "Bỏ chọn" : "Tất cả"}
       </button>
@@ -513,7 +513,7 @@ export function MetaDuos({ duos, heroes }: { duos: Duo[]; heroes: MetaHero[] }) 
                       <span className="min-w-0 flex-1 truncate text-[13px] text-white">
                         {by.get(d.a)?.name} + {by.get(d.b)?.name}
                       </span>
-                      <span className={`text-xs font-bold tabular-nums ${d.souls >= 0 ? "text-[#5fd07a]" : "text-[#ef7a6c]"}`}>{signed(d.souls)}</span>
+                      <span className={`text-xs font-bold tabular-nums ${d.souls >= 0 ? "text-lane-win" : "text-win-lo"}`}>{signed(d.souls)}</span>
                     </button>
                   ))}
                   {!top[kd].length && <p className="text-xs text-text/40">Không có cặp nào.</p>}
@@ -568,7 +568,7 @@ export function HeroDuoChart({ heroId, heroName, duos, heroes }: { heroId: numbe
       </div>
       <div className="mb-3 flex flex-wrap gap-1.5">
         {ORDER.map((kd) => (
-          <span key={kd} className="rounded-full px-2.5 py-0.5 text-[11px] font-bold" style={{ color: KIND[kd].color, background: `${KIND[kd].color}1f` }}>
+          <span key={kd} className="rounded-full px-2.5 py-0.5 text-[11px] font-bold" style={{ color: KIND[kd].color, background: `color-mix(in srgb, ${KIND[kd].color} 12%, transparent)` }}>
             {KIND[kd].label} · {duos.filter((d) => d.kind === kd).length}
             <span className="font-normal text-text/55"> — {KIND[kd].desc}</span>
           </span>

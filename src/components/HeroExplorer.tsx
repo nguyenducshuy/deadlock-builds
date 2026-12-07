@@ -89,9 +89,9 @@ const bandColor = (v: number, bands: [number, string][], rest: string) => bands.
  * ≥ 2,5/6 vàng kim · ≥ 2/6 tím · ≥ 1,5/6 xanh đậm · ≥ 1/6 xanh nhạt · ≥ 0,5/6 trắng · dưới 0,5/6 đỏ
  */
 const pickColor = (v: number) =>
-  bandColor(v, [[2.5 / 6, "#ffd23d"], [2 / 6, "#e47bff"], [1.5 / 6, "#4d8dff"], [1 / 6, "#8fd3ff"], [0.5 / 6, "#e9e4d8"]], "#ff5546");
+  bandColor(v, [[2.5 / 6, "var(--color-pick-25)"], [2 / 6, "var(--color-pick-20)"], [1.5 / 6, "var(--color-pick-15)"], [1 / 6, "var(--color-pick-10)"], [0.5 / 6, "var(--color-pick-05)"]], "var(--color-pick-low)");
 /** Ban: ≥ 15% đỏ · ≥ 10% xanh đậm · ≥ 5% xanh nhạt · dưới 5% trắng */
-const banColor = (v: number) => bandColor(v, [[0.15, "#ff5546"], [0.1, "#4d8dff"], [0.05, "#8fd3ff"]], "#e9e4d8");
+const banColor = (v: number) => bandColor(v, [[0.15, "var(--color-ban-15)"], [0.1, "var(--color-ban-10)"], [0.05, "var(--color-ban-05)"]], "var(--color-ban-low)");
 
 /** Bảng winrate / laning / pick / ban cạnh tên tướng; winrate và laning tô theo màu tier của mình */
 function RateBoard({
@@ -452,7 +452,7 @@ export function HeroExplorer({
       }}
       className={`grid h-10 w-10 place-items-center rounded-l-full rounded-r-md transition sm:h-11 sm:w-12 ${
         panel === t.id
-          ? "bg-white text-[#17130b]"
+          ? "bg-white text-on-gold"
           : "bg-black/55 text-white/80 ring-1 ring-white/10 hover:bg-black/75 hover:text-white"
       }`}
     >

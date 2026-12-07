@@ -53,10 +53,10 @@ function AbilityDot({ ability, slot, className = "h-5 w-5", big = false }: { abi
 function ImbueBanner({ ability, slot, heroColor }: { ability?: Item; slot: number; heroColor: string | null }) {
   return (
     <div
-      className="mb-1.5 flex items-center gap-2 rounded-lg border border-[#8d7dd8]/60 bg-[#221c3a] px-3 py-2 text-sm shadow-lg"
+      className="mb-1.5 flex items-center gap-2 rounded-lg border border-imbue/60 bg-[#221c3a] px-3 py-2 text-sm shadow-lg"
       style={heroColor ? ({ "--hero": heroColor } as React.CSSProperties) : undefined}
     >
-      <span className="shrink-0 font-bold text-[#c9b8ff]">Phù phép cho:</span>
+      <span className="shrink-0 font-bold text-imbue-text">Phù phép cho:</span>
       <AbilityDot ability={ability} slot={slot} className="h-7 w-7" big />
       <span className="min-w-0 truncate">
         <b className="text-white">{ability?.name ?? `Chiêu ${slot + 1}`}</b>
@@ -130,7 +130,7 @@ function TimeInput({ value, onChange, label }: { value: string; onChange: (v: st
       placeholder="⏱ phút"
       title="Phút mua: 8 · 1-2 (khoảng) · -3 (trước phút 3) · 20+ (sau phút 20)"
       aria-label={`Thời gian mua ${label}`}
-      className="w-[64px] rounded-full bg-black/40 px-1 text-center text-[10.5px] font-bold text-[#8ff5d2] outline-none ring-1 ring-inset ring-[#8ff5d2]/30 placeholder:font-normal placeholder:text-text/35 focus:bg-black/70"
+      className="w-[64px] rounded-full bg-black/40 px-1 text-center text-[10.5px] font-bold text-souls outline-none ring-1 ring-inset ring-souls/30 placeholder:font-normal placeholder:text-text/35 focus:bg-black/70"
     />
   );
 }
@@ -140,7 +140,7 @@ function BuyTime({ raw }: { raw: string }) {
   return (
     <span
       title={long}
-      className="flex items-center gap-1 whitespace-nowrap rounded-full bg-[#8ff5d2]/12 px-1.5 py-px text-[10.5px] font-bold leading-[15px] text-[#8ff5d2] ring-1 ring-inset ring-[#8ff5d2]/30"
+      className="flex items-center gap-1 whitespace-nowrap rounded-full bg-souls/12 px-1.5 py-px text-[10.5px] font-bold leading-[15px] text-souls ring-1 ring-inset ring-souls/30"
     >
       <svg viewBox="0 0 24 24" className="h-3 w-3 shrink-0" fill="none" stroke="currentColor" strokeWidth="2.6" aria-hidden>
         <circle cx="12" cy="12" r="9" />
@@ -253,7 +253,7 @@ function ItemTile({
         )}
         {isImbue(item) && imbueSlot == null && onRemove && (
           <span
-            className="absolute -left-1.5 -top-1.5 grid h-5 w-5 animate-pulse place-items-center rounded-full bg-[#8d7dd8] text-[11px] font-black text-white ring-1 ring-black/60"
+            className="absolute -left-1.5 -top-1.5 grid h-5 w-5 animate-pulse place-items-center rounded-full bg-imbue text-[11px] font-black text-white ring-1 ring-black/60"
             title="Chưa chọn kỹ năng phù phép — bấm khung để chọn"
           >
             ?
@@ -274,7 +274,7 @@ function ItemTile({
             aria-pressed={Boolean(sell)}
             className={`absolute -bottom-1 -left-1.5 grid h-[18px] w-[18px] place-items-center rounded-full ring-2 ring-black/70 ${
               sell
-                ? "bg-[#d8392b] text-white shadow-[0_0_6px_rgba(216,57,43,0.7)]"
+                ? "bg-sell text-white shadow-[0_0_6px_rgba(216,57,43,0.7)]"
                 : "hidden bg-black/75 text-text/50 hover:text-white group-hover/tile:grid"
             } ${onToggleSell ? "cursor-pointer" : "cursor-default"}`}
           >
@@ -285,7 +285,7 @@ function ItemTile({
         {onPick && note && (
           <span
             title="Có chú thích"
-            className="absolute -top-2 left-1/2 z-10 grid h-4 w-4 -translate-x-1/2 place-items-center rounded-full bg-gold text-[9px] text-[#17130b] ring-2 ring-black/70"
+            className="absolute -top-2 left-1/2 z-10 grid h-4 w-4 -translate-x-1/2 place-items-center rounded-full bg-gold text-[9px] text-on-gold ring-2 ring-black/70"
             aria-hidden
           >
             ✎
@@ -327,7 +327,7 @@ function ItemTile({
             {sell && (
               <div className="mb-1.5 flex flex-wrap items-center gap-x-4 gap-y-1 rounded-lg border border-white/15 bg-[#171b1a] px-3 py-2 text-sm font-semibold shadow-lg">
                 <span className="flex items-center gap-1.5 text-[#ff8a7a]">
-                  <span className="grid h-5 w-5 place-items-center rounded-full bg-[#d8392b] text-white">
+                  <span className="grid h-5 w-5 place-items-center rounded-full bg-sell text-white">
                     <CartIcon />
                   </span>
                   Bán khi hết ô trang bị
@@ -381,9 +381,9 @@ function phaseCosts(groups: ItemGroup[], itemMap: Map<number, Item>) {
 const OPTIONAL_BOX = new Set(["alt", "antiheal", "spiritres", "bulletres", "cleanse", "opt"]);
 const SPLIT_MAX = 30000;
 const SPLIT: { slot: Slot; label: string; color: string }[] = [
-  { slot: "weapon", label: "Súng", color: "#f0a55a" },
-  { slot: "vitality", label: "Trâu", color: "#8fd35f" },
-  { slot: "spirit", label: "Phép", color: "#c79bff" },
+  { slot: "weapon", label: "Súng", color: "var(--color-weapon-text)" },
+  { slot: "vitality", label: "Trâu", color: "var(--color-vitality-text)" },
+  { slot: "spirit", label: "Phép", color: "var(--color-spirit-text)" },
 ];
 
 /** Tiền đổ vào từng loại đồ (món ghép từ mảnh chỉ tính phần chênh, mảnh đã tính khi mua) */
@@ -420,7 +420,7 @@ function SpendSplit({ groups, itemMap }: { groups: ItemGroup[]; itemMap: Map<num
     >
       <div className="mb-1.5 flex items-baseline justify-between text-sm">
         <span className="font-bold text-text/80">Chi tiêu theo loại đồ</span>
-        <span className="flex items-center gap-1 text-xs font-bold text-[#8ff5d2]">
+        <span className="flex items-center gap-1 text-xs font-bold text-souls">
           <SoulIcon className="h-3 w-3" />
           {total.toLocaleString("vi-VN")}
         </span>
@@ -915,7 +915,7 @@ export function ItemBoard({
                   )}
                   {cost && cost.total > 0 && (
                     <span className="flex shrink-0 items-center gap-2 whitespace-nowrap text-xs font-bold">
-                      <span className="flex items-center gap-1 text-[#8ff5d2]" title="Tiền mua đủ khung này (đã trừ mảnh mua từ trước)">
+                      <span className="flex items-center gap-1 text-souls" title="Tiền mua đủ khung này (đã trừ mảnh mua từ trước)">
                         <SoulIcon className="h-3 w-3" />
                         {cost.phase.toLocaleString("vi-VN")}
                       </span>
@@ -1153,7 +1153,7 @@ function ItemPicker({
               type="button"
               onClick={() => setSlot(s)}
               className={`flex-1 rounded px-2 py-1 text-xs font-semibold ${
-                slot === s ? "bg-gold text-[#17130b]" : `bg-white/5 ${s === "all" ? "text-text/80" : SLOT_STYLE[s].text}`
+                slot === s ? "bg-gold text-on-gold" : `bg-white/5 ${s === "all" ? "text-text/80" : SLOT_STYLE[s].text}`
               }`}
             >
               {s === "all" ? "Tất cả" : SLOT_STYLE[s].label}
@@ -1184,7 +1184,7 @@ function ItemPicker({
       </div>
       {imbued.length > 0 && (
         <div className="space-y-1.5 border-b border-white/10 bg-[#3a3560]/25 p-3">
-          <p className="text-xs font-bold text-[#c9b8ff]">Phù phép cho kỹ năng nào?</p>
+          <p className="text-xs font-bold text-imbue-text">Phù phép cho kỹ năng nào?</p>
           {imbued.map((i) => {
             const cur = group.imbue?.[i.id];
             return (
@@ -1244,7 +1244,7 @@ function ItemPicker({
                         {on && <span className="absolute right-0.5 top-0 text-xs font-black text-gold">✓</span>}
                         {!on && other && <span className="absolute right-0.5 top-0 text-[10px] font-black text-text/70">✓</span>}
                         {pct && (
-                          <span className="absolute bottom-0 left-0 rounded-tr rounded-bl-md bg-black/75 px-0.5 text-[9px] font-bold leading-[12px] text-[#8ff5d2]">
+                          <span className="absolute bottom-0 left-0 rounded-tr rounded-bl-md bg-black/75 px-0.5 text-[9px] font-bold leading-[12px] text-souls">
                             {pct}
                           </span>
                         )}
@@ -1358,7 +1358,7 @@ function ItemInspector({
         />
         {time.trim() && <BuyTime raw={time} />}
         {avg && avg !== time.trim() && (
-          <button type="button" className="text-xs font-semibold text-[#8ff5d2] hover:underline" onClick={() => onPatch({ times: { ...group.times, [key]: avg } })}>
+          <button type="button" className="text-xs font-semibold text-souls hover:underline" onClick={() => onPatch({ times: { ...group.times, [key]: avg } })}>
             Dùng TB: {avg} phút
           </button>
         )}
@@ -1376,7 +1376,7 @@ function ItemInspector({
 
       {isImbue(item) && (
         <div className="flex flex-wrap items-center gap-2">
-          <span className="w-16 shrink-0 text-xs font-semibold text-[#c9b8ff]">Phù phép</span>
+          <span className="w-16 shrink-0 text-xs font-semibold text-imbue-text">Phù phép</span>
           {[0, 1, 2, 3].map((s) => (
             <button
               key={s}

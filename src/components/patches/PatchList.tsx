@@ -9,9 +9,9 @@ import { KIND, ago } from "./style";
 const MONTHS = ["Tháng 1", "Tháng 2", "Tháng 3", "Tháng 4", "Tháng 5", "Tháng 6", "Tháng 7", "Tháng 8", "Tháng 9", "Tháng 10", "Tháng 11", "Tháng 12"];
 
 const KIND_TAG: Record<PatchSummary["kind"], { label: string; cls: string } | null> = {
-  big: { label: "Bản lớn", cls: "bg-gold text-[#17130b]" },
+  big: { label: "Bản lớn", cls: "bg-gold text-on-gold" },
   minor: null,
-  news: { label: "Thông báo", cls: "bg-[#7fa7d9]/20 text-[#a9c4e6]" },
+  news: { label: "Thông báo", cls: "bg-patch-fix/20 text-[#a9c4e6]" },
   old: { label: "Bản cũ", cls: "bg-white/10 text-text/60" },
 };
 

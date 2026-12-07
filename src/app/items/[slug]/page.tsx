@@ -22,7 +22,7 @@ const SLOT_BG = { weapon: "from-[#d17a26] to-[#7b4116]", spirit: "from-[#8b64cf]
 
 const pct = (n: number) => `${(n * 100).toLocaleString("vi-VN", { maximumFractionDigits: 1 })}%`;
 /** Cùng ngưỡng màu với Counter / Duo: từ 52% xanh dương, dưới 48% đỏ */
-const winColor = (w: number) => (w >= 0.52 ? "#6ea0ff" : w < 0.48 ? "#ef7a6c" : "#d6e4fb");
+const winColor = (w: number) => (w >= 0.52 ? "var(--color-win-hi)" : w < 0.48 ? "var(--color-win-lo)" : "var(--color-win-mid)");
 
 function Stat({ label, value, color, sub }: { label: string; value: string; color?: string; sub?: string }) {
   return (

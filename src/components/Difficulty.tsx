@@ -1,8 +1,8 @@
 const LEVELS = [
-  { label: "Dễ", color: "bg-[#3fa34d]" },
-  { label: "Bình thường", color: "bg-[#2f7fd6]" },
-  { label: "Thử thách", color: "bg-[#ef8a1c]" },
-  { label: "Khó", color: "bg-[#d63a3a]" },
+  { label: "Dễ", color: "bg-diff-1" },
+  { label: "Bình thường", color: "bg-diff-2" },
+  { label: "Thử thách", color: "bg-diff-3" },
+  { label: "Khó", color: "bg-diff-4" },
 ];
 
 /** 4 vạch độ khó như bảng phân loại tướng trong game, màu theo mức */

@@ -18,7 +18,7 @@ function load(heroId: number) {
 
 const pct = (n: number, d = 0) => `${(n * 100).toLocaleString("vi-VN", { maximumFractionDigits: d })}%`;
 /** Cùng ngưỡng màu với Counter / Duo: từ 52% xanh dương, dưới 48% đỏ */
-const winColor = (w: number) => (w >= 0.52 ? "#6ea0ff" : w < 0.48 ? "#ef7a6c" : "#d6e4fb");
+const winColor = (w: number) => (w >= 0.52 ? "var(--color-win-hi)" : w < 0.48 ? "var(--color-win-lo)" : "var(--color-win-mid)");
 
 const SHOW = 6;
 

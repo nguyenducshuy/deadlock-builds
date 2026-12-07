@@ -199,7 +199,7 @@ export function MetaPositions({ heroes }: { heroes: MetaHero[] }) {
             role="radio"
             aria-checked={view === v.id}
             onClick={() => setView(v.id)}
-            className={`rounded-lg px-3 py-1.5 text-left transition ${view === v.id ? "bg-gold text-[#14171a]" : "text-text/70 hover:text-white"}`}
+            className={`rounded-lg px-3 py-1.5 text-left transition ${view === v.id ? "bg-gold text-on-gold" : "text-text/70 hover:text-white"}`}
           >
             <span className="block text-sm font-bold">{v.label}</span>
             <span className={`hidden text-[10.5px] sm:block ${view === v.id ? "opacity-70" : "text-text/45"}`}>{v.hint}</span>

@@ -82,7 +82,7 @@ export function HeroPatches({ heroId, heroName, url: src }: { heroId: number; he
                   <div className="min-w-0">
                     <p className="text-[11px] font-semibold uppercase tracking-wider text-text/50">
                       {viDate(p.date)} · <span suppressHydrationWarning>{ago(p.date)}</span>
-                      {p.kind === "big" && <span className="ml-2 rounded bg-gold px-1.5 py-0.5 text-[10px] font-bold text-[#17130b]">Bản lớn</span>}
+                      {p.kind === "big" && <span className="ml-2 rounded bg-gold px-1.5 py-0.5 text-[10px] font-bold text-on-gold">Bản lớn</span>}
                     </p>
                     <Link href={`/patches/${p.slug}`} className="mt-0.5 block font-display text-lg leading-tight text-white hover:text-gold">
                       {p.title}
@@ -91,12 +91,12 @@ export function HeroPatches({ heroId, heroName, url: src }: { heroId: number; he
                   <div className="flex shrink-0 items-center gap-2 text-xs">
                     <span
                       className="rounded-md px-2 py-1 font-bold ring-1 ring-inset"
-                      style={{ color: k.color, background: `${k.color}14`, ["--tw-ring-color" as string]: `${k.color}40` }}
+                      style={{ color: k.color, background: `color-mix(in srgb, ${k.color} 8%, transparent)`, ["--tw-ring-color" as string]: `color-mix(in srgb, ${k.color} 25%, transparent)` }}
                     >
                       {k.sym} {k.short}
                     </span>
-                    {p.entity.buffs > 0 && <span className="font-bold text-[#5fd07a]">▲ {p.entity.buffs}</span>}
-                    {p.entity.nerfs > 0 && <span className="font-bold text-[#ef5a4c]">▼ {p.entity.nerfs}</span>}
+                    {p.entity.buffs > 0 && <span className="font-bold text-patch-buff">▲ {p.entity.buffs}</span>}
+                    {p.entity.nerfs > 0 && <span className="font-bold text-patch-nerf">▼ {p.entity.nerfs}</span>}
                   </div>
                 </header>
                 <EntityGroups e={p.entity} en={en} />

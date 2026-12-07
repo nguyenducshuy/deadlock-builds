@@ -186,7 +186,7 @@ export function Hover({
             else pin();
           }}
           className={`absolute ${pinClassName} z-30 grid h-6 w-6 place-items-center rounded-full shadow ring-1 transition ${
-            pinned ? "bg-[#6fe3f2] text-[#06282c] ring-white/70" : "bg-black/80 text-white ring-white/30 hover:bg-black hover:text-[#6fe3f2]"
+            pinned ? "bg-pin text-[#06282c] ring-white/70" : "bg-black/80 text-white ring-white/30 hover:bg-black hover:text-pin"
           }`}
         >
           <PinIcon className="h-3.5 w-3.5" />

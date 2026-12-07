@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bảng màu · Deadlock Builds</title>
+<style>
+  :root {
+    --ink:#0c0e0d; --panel:#151917; --panel-2:#1c211f; --line:#2b3330;
+    --text:#e9e4d8; --muted:#8e9993; --gold:#d8b36a; --gold-dim:#9c7f45;
+  }
+  * { box-sizing: border-box; }
+  html { color-scheme: dark; }
+  body {
+    margin: 0; color: var(--text); font: 15px/1.5 "Segoe UI", system-ui, sans-serif;
+    background:
+      radial-gradient(1100px 520px at 15% -180px, rgb(127 240 200 / .07), transparent 70%),
+      radial-gradient(1000px 500px at 95% -150px, rgb(216 179 106 / .08), transparent 70%),
+      var(--ink);
+    min-height: 100vh;
+  }
+  main { max-width: 1180px; margin: 0 auto; padding: 32px 20px 80px; }
+  h1 { font-size: 28px; margin: 0 0 4px; letter-spacing: .02em; }
+  h1 b { color: var(--gold); }
+  .lead { color: var(--muted); margin: 0 0 28px; }
+  nav.toc { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:32px; }
+  nav.toc a { color: var(--text); text-decoration:none; font-size:13px; padding:5px 11px; border-radius:999px; background:var(--panel-2); border:1px solid var(--line); }
+  nav.toc a:hover { border-color: var(--gold-dim); }
+  section { margin: 0 0 40px; }
+  h2 { font-size: 19px; margin: 0 0 4px; display:flex; align-items:center; gap:10px; }
+  h2::before { content:""; width:4px; height:20px; border-radius:4px; background:var(--gold); }
+  .src { color: var(--muted); font-size: 12.5px; margin: 0 0 14px; }
+  .src code, code { font-family: Consolas, ui-monospace, monospace; font-size: 12px; background: rgb(255 255 255 / .06); padding: 1px 5px; border-radius: 4px; }
+  .paper { background: linear-gradient(180deg, rgb(255 255 255 / .035), rgb(255 255 255 / .01)), #191d1c; border: 1px solid rgb(255 255 255 / .06); border-radius: 16px; padding: 18px; box-shadow: 0 20px 50px -20px rgb(0 0 0 / .7); }
+
+  /* Ô màu */
+  .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
+  .sw { border-radius: 12px; overflow:hidden; background: var(--panel); border:1px solid var(--line); cursor:pointer; transition: transform .12s, border-color .12s; }
+  .sw:hover { transform: translateY(-2px); border-color: var(--gold-dim); }
+  .sw .chip { height: 64px; position:relative; }
+  .sw .chip.alpha { background-image: linear-gradient(45deg,#333 25%,transparent 25%),linear-gradient(-45deg,#333 25%,transparent 25%),linear-gradient(45deg,transparent 75%,#333 75%),linear-gradient(-45deg,transparent 75%,#333 75%); background-size:12px 12px; background-position:0 0,0 6px,6px -6px,-6px 0; }
+  .sw .chip i { position:absolute; inset:0; }
+  .sw .meta { padding: 8px 10px 10px; }
+  .sw .name { font-weight: 600; font-size: 13.5px; }
+  .sw .hex { font-family: Consolas, monospace; font-size: 12px; color: var(--muted); }
+  .sw .note { font-size: 11.5px; color: rgb(233 228 216 / .55); margin-top: 2px; }
+
+  /* Tier */
+  .badge { display:inline-grid; place-items:center; width:34px; height:34px; border:2px solid; border-radius:8px; background:rgb(0 0 0 / .6); font-weight:900; font-size:17px; text-shadow:0 1px 2px rgba(0,0,0,.8); }
+  .badge.round { border-radius:999px; }
+  .badge sup { font-size:.62em; margin-left:-.05em; }
+  table { width:100%; border-collapse: collapse; font-size: 14px; }
+  th, td { text-align:left; padding: 9px 10px; border-bottom: 1px solid rgb(255 255 255 / .06); vertical-align: middle; }
+  th { color: var(--muted); font-weight:600; font-size: 12.5px; text-transform: uppercase; letter-spacing: .04em; }
+  td.hex { font-family: Consolas, monospace; font-size: 13px; }
+  .dot { display:inline-block; width:14px; height:14px; border-radius:4px; vertical-align:-2px; margin-right:6px; }
+
+  /* Thanh */
+  .bars { display:grid; grid-template-columns: repeat(auto-fill, minmax(240px,1fr)); gap: 14px 22px; }
+  .bar-row .lbl { display:flex; justify-content:space-between; font-size:13px; }
+  .bar-row .lbl b { font-variant-numeric: tabular-nums; }
+  .track { margin-top:5px; height:6px; border-radius:999px; background: rgb(255 255 255 / .1); overflow:hidden; }
+  .track > span { display:block; height:100%; border-radius:999px; }
+  .cbar { position:relative; margin-top:6px; height:6px; border-radius:999px; background: rgb(255 255 255 / .1); max-width:220px; }
+  .cbar::after { content:""; position:absolute; left:50%; top:-2px; bottom:-2px; width:1px; background: rgb(255 255 255 / .35); }
+  .cbar > span { position:absolute; top:0; bottom:0; border-radius:999px; }
+  .stack { display:flex; height:8px; border-radius:999px; overflow:hidden; margin-top:6px; }
+  .grad { height: 22px; border-radius: 8px; margin-top: 6px; }
+  .scale { display:flex; justify-content:space-between; font-size:11.5px; color: var(--muted); margin-top:3px; font-family: Consolas, monospace; }
+  .diff { display:inline-flex; gap:4px; align-items:center; }
+  .diff span { width:12px; height:6px; border-radius:999px; background: rgb(255 255 255 / .25); }
+  .row { display:flex; flex-wrap:wrap; gap: 16px; align-items:center; }
+  td .row { flex-wrap:nowrap; }
+  .pill { display:inline-flex; align-items:center; gap:6px; padding:4px 10px; border-radius:999px; font-size:13px; font-weight:700; }
+  .btn { display:inline-flex; align-items:center; gap:6px; border-radius:6px; border:1px solid var(--line); background:var(--panel-2); padding:7px 14px; font-size:14px; font-weight:500; color:var(--text); }
+  .btn-primary { background:var(--gold); border-color:var(--gold); color:#17130b; }
+  .btn-danger { color:#e0604f; }
+  .two { display:grid; grid-template-columns: repeat(auto-fit, minmax(320px,1fr)); gap:18px; }
+  h3 { font-size: 14.5px; margin: 0 0 10px; }
+  .toast { position:fixed; bottom:20px; left:50%; transform:translateX(-50%) translateY(80px); background:var(--gold); color:#17130b; font-weight:700; padding:8px 16px; border-radius:8px; transition: transform .2s; }
+  .toast.on { transform:translateX(-50%) translateY(0); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Bảng màu <b>Deadlock Builds</b></h1>
+  <p class="lead">Mọi màu, mã màu, tier và thanh màu đang dùng trên trang (lấy từ mã nguồn ngày 08/12/2026). Bấm vào ô màu để sao chép mã.</p>
+
+  <nav class="toc">
+    <a href="#nen">Màu nền &amp; chữ</a>
+    <a href="#tier">Tier</a>
+    <a href="#rate">Thẻ tỉ lệ (Winrate · Laning · Pick · Ban)</a>
+    <a href="#counter">Counter / Duo</a>
+    <a href="#meta">Trang Meta</a>
+    <a href="#patch">Cập nhật</a>
+    <a href="#slot">Súng · Trâu · Phép</a>
+    <a href="#khac">Màu khác</a>
+  </nav>
+
+  <!-- ====== NỀN ====== -->
+  <section id="nen">
+    <h2>Màu nền &amp; chữ (theme)</h2>
+    <p class="src">Biến <code>@theme</code> trong <code>src/app/globals.css</code> — dùng trong Tailwind như <code>bg-ink</code>, <code>text-gold</code>…</p>
+    <div class="grid" data-swatches='[
+      ["ink","#0c0e0d","Nền trang"],
+      ["panel","#151917","Khung"],
+      ["panel-2","#1c211f","Khung lồng / nút"],
+      ["line","#2b3330","Viền"],
+      ["text","#e9e4d8","Chữ chính"],
+      ["muted","#8e9993","Chữ phụ"],
+      ["gold","#d8b36a","Nhấn chính, nút chính"],
+      ["gold-dim","#9c7f45","Viền khi rê / focus"],
+      ["weapon","#e3913b","Súng"],
+      ["vitality","#78b84a","Trâu"],
+      ["spirit","#b47fe6","Phép"],
+      ["danger","#e0604f","Nguy hiểm / xoá"],
+      ["Chữ trên nền vàng","#17130b","btn-primary, tab đang chọn"],
+      ["Vàng khi rê","#e6c47f","btn-primary:hover"],
+      ["Nền .paper","#191d1c","Khung giấy"],
+      ["Nền hero","#0b0d0d","Màn chọn tướng"],
+      ["Popup","#151817","Hộp nổi / tooltip"],
+      ["Popup tối","#141716","Tìm kiếm, khung build"]
+    ]'></div>
+    <div class="row" style="margin-top:16px">
+      <span class="btn">.btn</span>
+      <span class="btn btn-primary">.btn-primary</span>
+      <span class="btn btn-danger">.btn-danger</span>
+    </div>
+  </section>
+
+  <!-- ====== TIER ====== -->
+  <section id="tier">
+    <h2>Tier</h2>
+    <p class="src"><code>TIER_COLOR</code> trong <code>src/components/TierBadge.tsx</code> · mốc trong <code>src/lib/meta.ts</code>. Ô tier: viền + chữ cùng màu, nền đen 60%.</p>
+    <div class="paper">
+      <table>
+        <thead><tr><th>Tier</th><th>Mã màu</th><th>Ý màu</th><th>Theo winrate (cả trận)</th><th>Theo laning (thắng đường phút 15, bỏ hoà)</th><th>Thanh</th></tr></thead>
+        <tbody id="tierRows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ====== THẺ TỈ LỆ ====== -->
+  <section id="rate">
+    <h2>Thẻ tỉ lệ ở màn chọn tướng</h2>
+    <p class="src"><code>RateBoard</code> trong <code>src/components/HeroExplorer.tsx</code> · thanh cao 6px, nền trắng 10%, tối thiểu 3% để luôn thấy.</p>
+    <div class="two">
+      <div class="paper">
+        <h3>Khoảng thanh (đầy 100% khi chạm mốc trên)</h3>
+        <table>
+          <thead><tr><th>Ô</th><th>Khoảng thanh</th><th>Màu thanh</th></tr></thead>
+          <tbody>
+            <tr><td>Winrate</td><td>40% → 55%</td><td>Màu tier winrate</td></tr>
+            <tr><td>Laning</td><td>30% → 60%</td><td>Màu tier laning (chưa có số liệu: trắng 50%)</td></tr>
+            <tr><td>Pick</td><td>0% → 50%</td><td>Theo mốc phần sáu ↓</td></tr>
+            <tr><td>Ban</td><td>0% → 25%</td><td>Theo mốc ↓ (chưa có: trắng 50%)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="paper">
+        <h3>Ví dụ</h3>
+        <div class="bars" id="rateDemo"></div>
+      </div>
+    </div>
+    <div class="two" style="margin-top:18px">
+      <div class="paper">
+        <h3>Pick — theo phần sáu (1/6 = được chọn đều như mọi tướng)</h3>
+        <table><thead><tr><th>Mốc</th><th>≈ %</th><th>Màu</th><th>Mã</th></tr></thead><tbody id="pickRows"></tbody></table>
+      </div>
+      <div class="paper">
+        <h3>Ban</h3>
+        <table><thead><tr><th>Mốc</th><th>Màu</th><th>Mã</th></tr></thead><tbody id="banRows"></tbody></table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== COUNTER / DUO ====== -->
+  <section id="counter">
+    <h2>Counter / Duo (trang tướng)</h2>
+    <p class="src"><code>src/components/HeroMatchups.tsx</code> · thanh hai chiều, vạch giữa là mốc, dải cố định cho mọi tướng.</p>
+    <div class="two">
+      <div class="paper">
+        <h3>Màu tỉ lệ thắng (chữ / thanh)</h3>
+        <table>
+          <thead><tr><th>Khoảng</th><th>Chữ</th><th>Thanh</th></tr></thead>
+          <tbody>
+            <tr><td>≥ 52%</td><td class="hex"><span class="dot" style="background:#6ea0ff"></span>#6ea0ff</td><td class="hex"><span class="dot" style="background:#6ea0ff"></span>#6ea0ff</td></tr>
+            <tr><td>48% – 52%</td><td class="hex"><span class="dot" style="background:#d6e4fb"></span>#d6e4fb</td><td class="hex"><span class="dot" style="background:#b9cdee"></span>#b9cdee</td></tr>
+            <tr><td>&lt; 48%</td><td class="hex"><span class="dot" style="background:#ef7a6c"></span>#ef7a6c</td><td class="hex"><span class="dot" style="background:#ef5a4c"></span>#ef5a4c</td></tr>
+          </tbody>
+        </table>
+        <h3 style="margin-top:16px">Dải thanh</h3>
+        <table>
+          <thead><tr><th>Thanh</th><th>Trái đầy</th><th>Mốc</th><th>Phải đầy</th></tr></thead>
+          <tbody>
+            <tr><td>Thắng trận</td><td>40%</td><td>50%</td><td>60%</td></tr>
+            <tr><td>Thắng đường</td><td>36%</td><td>50%</td><td>67%</td></tr>
+            <tr><td>Chênh sát thương</td><td>−3.600</td><td>0</td><td>+3.600</td></tr>
+          </tbody>
+        </table>
+        <h3 style="margin-top:16px">Màu nhấn cột</h3>
+        <div class="row">
+          <span class="pill" style="color:#6ea0ff;background:#6ea0ff1f"><span class="dot" style="background:#6ea0ff;margin:0"></span>blue #6ea0ff</span>
+          <span class="pill" style="color:#ef5a4c;background:#ef5a4c1f"><span class="dot" style="background:#ef5a4c;margin:0"></span>red #ef5a4c</span>
+          <span class="pill" style="color:#5fd07a;background:#5fd07a1f"><span class="dot" style="background:#5fd07a;margin:0"></span>green #5fd07a</span>
+        </div>
+      </div>
+      <div class="paper">
+        <h3>Ví dụ thanh hai chiều</h3>
+        <div id="centerDemo" style="display:grid;gap:12px"></div>
+        <h3 style="margin-top:18px">Chênh souls / sát thương — đậm dần theo độ lớn</h3>
+        <div style="font-size:13px">Dương: <code>rgb(170,230,185)</code> → <code>rgb(28,178,76)</code></div>
+        <div class="grad" style="background:linear-gradient(90deg,rgb(170,230,185),rgb(28,178,76))"></div>
+        <div class="scale"><span>0</span><span>+1.000 souls · +3.600 ST</span></div>
+        <div style="font-size:13px;margin-top:10px">Âm: <code>rgb(245,175,165)</code> → <code>rgb(222,52,40)</code></div>
+        <div class="grad" style="background:linear-gradient(90deg,rgb(245,175,165),rgb(222,52,40))"></div>
+        <div class="scale"><span>0</span><span>−1.000 souls · −3.600 ST</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== META ====== -->
+  <section id="meta">
+    <h2>Trang Meta</h2>
+    <p class="src"><code>MetaView.tsx</code>, <code>MetaDuos.tsx</code></p>
+    <div class="two">
+      <div class="paper">
+        <h3>Bốn góc biểu đồ (đường × trận / souls × sát thương)</h3>
+        <table>
+          <thead><tr><th>Màu</th><th>Đầu game – cuối game</th><th>Souls – sát thương</th><th>Duo</th></tr></thead>
+          <tbody>
+            <tr><td class="hex"><span class="dot" style="background:#5fd07a"></span>#5fd07a</td><td>Mạnh cả trận</td><td>Áp đảo</td><td>Mạnh cả trận</td></tr>
+            <tr><td class="hex"><span class="dot" style="background:#6ea0ff"></span>#6ea0ff</td><td>Mạnh cuối game</td><td>Chuyên farm</td><td>Ôm farm</td></tr>
+            <tr><td class="hex"><span class="dot" style="background:#f0b232"></span>#f0b232</td><td>Mạnh đầu game</td><td>Hổ báo</td><td>Chỉ đi đường</td></tr>
+            <tr><td class="hex"><span class="dot" style="background:#ef5a4c"></span>#ef5a4c</td><td>Yếu</td><td>Chật vật</td><td>Tan nát</td></tr>
+            <tr><td class="hex"><span class="dot" style="background:#c9c3b6"></span>#c9c3b6</td><td colspan="2" style="color:var(--muted)">—</td><td>Bình thường (vùng trắng 30%)</td></tr>
+          </tbody>
+        </table>
+        <p class="src" style="margin-top:10px">Nền vùng góc: màu + <code>42</code> (≈26% alpha) loang từ góc, trên nền <code>#121514</code>.</p>
+      </div>
+      <div class="paper">
+        <h3>Thanh cột bảng tướng</h3>
+        <div class="bars" id="metaBars"></div>
+        <h3 style="margin-top:18px">Kết quả đi đường (thắng / hoà / thua)</h3>
+        <div class="stack"><span style="width:52%;background:#5fd07a"></span><span style="width:9%;background:#f2c23a"></span><span style="width:39%;background:#ef5a4c"></span></div>
+        <div class="scale"><span style="color:#5fd07a">Thắng #5fd07a</span><span style="color:#f2c23a">Hoà #f2c23a</span><span style="color:#ef5a4c">Thua #ef5a4c</span></div>
+        <h3 style="margin-top:18px">Số lớn trong hộp nổi</h3>
+        <div class="row">
+          <span class="pill" style="color:#6ea0ff">Chọn #6ea0ff</span>
+          <span class="pill" style="color:#f0b232">Cấm #f0b232</span>
+          <span class="pill" style="color:#8ff5d2">Souls #8ff5d2</span>
+          <span class="pill" style="color:#e5574a">ST lên tướng #e5574a</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== CẬP NHẬT ====== -->
+  <section id="patch">
+    <h2>Trang Cập nhật</h2>
+    <p class="src"><code>src/components/patches/style.ts</code> · <code>PatchList.tsx</code> · <code>PatchView.tsx</code></p>
+    <div class="paper">
+      <div class="row">
+        <span class="pill" style="color:#ef5a4c;background:#ef5a4c1f">▼ Giảm sức mạnh · #ef5a4c</span>
+        <span class="pill" style="color:#d8b36a;background:#d8b36a1f">● Điều chỉnh · #d8b36a</span>
+        <span class="pill" style="color:#5fd07a;background:#5fd07a1f">▲ Tăng sức mạnh · #5fd07a</span>
+        <span class="pill" style="color:#7fa7d9;background:#7fa7d91f">✓ Sửa lỗi / hiển thị · #7fa7d9</span>
+      </div>
+      <div class="row" style="margin-top:14px">
+        <span class="pill" style="background:#2f9e4f;color:#fff;border-radius:4px">+3 nền tăng #2f9e4f</span>
+        <span class="pill" style="background:#d6453a;color:#fff;border-radius:4px">−2 nền giảm #d6453a</span>
+        <span class="pill" style="background:var(--gold);color:#17130b;border-radius:4px">Bản lớn</span>
+        <span class="pill" style="background:#7fa7d933;color:#a9c4e6;border-radius:4px">Thông báo #a9c4e6</span>
+        <span class="pill" style="background:#3a4440;color:var(--text);border-radius:4px">Bản cũ #3a4440</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== SLOT ====== -->
+  <section id="slot">
+    <h2>Súng · Trâu · Phép</h2>
+    <p class="src"><code>ItemShop.tsx</code>, <code>ItemCard.tsx</code>, <code>ItemBoard.tsx</code>, <code>tooltips.tsx</code>, <code>globals.css</code></p>
+    <div class="paper">
+      <table>
+        <thead><tr><th></th><th>Súng (weapon)</th><th>Trâu (vitality)</th><th>Phép (spirit)</th></tr></thead>
+        <tbody id="slotRows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ====== KHÁC ====== -->
+  <section id="khac">
+    <h2>Màu khác</h2>
+    <div class="two">
+      <div class="paper">
+        <h3>Độ khó tướng (<code>Difficulty.tsx</code>)</h3>
+        <div id="diffRows" style="display:grid;gap:8px"></div>
+      </div>
+      <div class="paper">
+        <h3>Tìm kiếm (<code>GlobalSearch.tsx</code>)</h3>
+        <div class="row">
+          <span class="pill" style="color:#d8b36a;background:#d8b36a1f">Tướng #d8b36a</span>
+          <span class="pill" style="color:#e08a3c;background:#e08a3c1f">Trang bị #e08a3c</span>
+          <span class="pill" style="color:#9d7be0;background:#9d7be01f">Kỹ năng #9d7be0</span>
+          <span class="pill" style="color:#5fb8d0;background:#5fb8d01f">Cập nhật #5fb8d0</span>
+        </div>
+        <h3 style="margin-top:18px">Winrate trang bị / kỹ năng</h3>
+        <div class="row">
+          <span class="pill" style="color:#6ea0ff">≥ 52% #6ea0ff</span>
+          <span class="pill" style="color:#d6e4fb">48–52% #d6e4fb</span>
+          <span class="pill" style="color:#ef7a6c">&lt; 48% #ef7a6c</span>
+        </div>
+        <p class="src" style="margin-top:6px">Trên thẻ trang bị sáng: <code>#8fe07a</code> / <code>#ff8a7a</code>; thẻ tối: <code>#2f7a26</code> / <code>#a8301f</code>.</p>
+      </div>
+    </div>
+    <div class="paper" style="margin-top:18px">
+      <h3>Màu điểm nhấn rải rác</h3>
+      <div class="grid" data-swatches='[
+        ["Souls / tiền","#8ff5d2","Số souls, giá"],
+        ["Chữ loại kỹ năng","#7ff0c8","Tooltip kỹ năng"],
+        ["Ghim tooltip","#6fe3f2","Đang ghim / đang chọn trang bị"],
+        ["Phù phép","#8d7dd8","Viền ô phù phép"],
+        ["Chữ phù phép","#c9b8ff","Phù phép cho…"],
+        ["Nền phù phép","#3a3560","Ô kỹ năng có phù phép"],
+        ["Nâng kỹ năng","#4d84e8","Viền ô nâng (SkillPath)"],
+        ["Bán trang bị","#d8392b","Huy hiệu bán"],
+        ["Chữ bán","#ff8a7a","Bán khi hết ô"],
+        ["Ân Huệ cuối","#ff6b4a","Khung nâng tối thượng"],
+        ["Dạng biến hình","#ffc58a","Tooltip"],
+        ["Chữ hero tag","#cfeee2","Vai trò dưới tên"],
+        ["Tab tier tắt","#8fa59c","Theo winrate / laning"],
+        ["Màu tướng mặc định","#3f9a78","--hero khi thiếu"],
+        ["Mốc giai đoạn: farm","#4fb3a0","ItemBoard"],
+        ["Kháng phép","#9d8cff","ItemBoard"],
+        ["Giải hiệu ứng / Choáng","#7fd1ff","ItemBoard, tooltip"]
+      ]'></div>
+    </div>
+  </section>
+</main>
+<div class="toast" id="toast">Đã chép</div>
+
+<script>
+const TIER = [
+  ["S+","#ffd23d","Vàng kim (như Legendary)","≥ 53,95%","≥ 60%"],
+  ["S","#e47bff","Tím (như Epic)","≥ 51,95%","≥ 55%"],
+  ["A","#4d8dff","Xanh đậm","≥ 49,95%","≥ 50%"],
+  ["B","#8fd3ff","Xanh nhạt","≥ 47,5%","≥ 45%"],
+  ["C","#b9c1ca","Xám","≥ 45%","≥ 40%"],
+  ["D","#ff5546","Đỏ","còn lại","còn lại"],
+];
+const badge = (t, c, round) => `<span class="badge${round ? " round" : ""}" style="border-color:${c};color:${c}">${t === "S+" ? "S<sup>+</sup>" : t}</span>`;
+const fills = [1, .85, .65, .45, .28, .12];
+document.getElementById("tierRows").innerHTML = TIER.map(([t, c, y, w, l], i) => `
+  <tr><td><span class="row" style="gap:8px">${badge(t, c)}${badge(t, c, true)}</span></td>
+  <td class="hex">${c}</td><td>${y}</td><td>${w}</td><td>${l}</td>
+  <td style="min-width:120px"><div class="track"><span style="width:${fills[i] * 100}%;background:${c}"></span></div></td></tr>`).join("");
+
+const PICK = [["≥ 2,5/6","41,7%","Vàng kim","#ffd23d"],["≥ 2/6","33,3%","Tím","#e47bff"],["≥ 1,5/6","25%","Xanh đậm","#4d8dff"],["≥ 1/6","16,7%","Xanh nhạt","#8fd3ff"],["≥ 0,5/6","8,3%","Trắng","#e9e4d8"],["dưới 0,5/6","< 8,3%","Đỏ","#ff5546"]];
+document.getElementById("pickRows").innerHTML = PICK.map(([m, p, n, c]) => `<tr><td>${m}</td><td>${p}</td><td><span class="dot" style="background:${c}"></span>${n}</td><td class="hex">${c}</td></tr>`).join("");
+const BAN = [["≥ 15%","Đỏ","#ff5546"],["≥ 10%","Xanh đậm","#4d8dff"],["≥ 5%","Xanh nhạt","#8fd3ff"],["dưới 5%","Trắng","#e9e4d8"]];
+document.getElementById("banRows").innerHTML = BAN.map(([m, n, c]) => `<tr><td>${m}</td><td><span class="dot" style="background:${c}"></span>${n}</td><td class="hex">${c}</td></tr>`).join("");
+
+const band = (v, bands, rest) => (bands.find(([min]) => v >= min) || [0, rest])[1];
+const tierOf = (v, cuts) => TIER[cuts.findIndex(m => v >= m)] || TIER[5];
+const pct = v => (v * 100).toLocaleString("vi-VN", { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + "%";
+const bar = (label, v, fill, color, extra = "") => `<div class="bar-row"><div class="lbl"><span>${label} ${extra}</span><b style="color:${color}">${pct(v)}</b></div>
+  <div class="track"><span style="width:${Math.max(3, Math.min(100, fill * 100))}%;background:${color}"></span></div></div>`;
+const winCuts = [.5395, .5195, .4995, .475, .45], laneCuts = [.6, .55, .5, .45, .4];
+const ex = [];
+for (const w of [.545, .52, .505, .48, .46, .43]) { const [t, c] = tierOf(w, winCuts); ex.push(bar("Winrate", w, (w - .4) / .15, c, t)); }
+for (const l of [.62, .53, .41]) { const [t, c] = tierOf(l, laneCuts); ex.push(bar("Laning", l, (l - .3) / .3, c, t)); }
+for (const p of [.45, .36, .27, .19, .1, .05]) ex.push(bar("Pick", p, p / .5, band(p, [[2.5/6,"#ffd23d"],[2/6,"#e47bff"],[1.5/6,"#4d8dff"],[1/6,"#8fd3ff"],[.5/6,"#e9e4d8"]], "#ff5546")));
+for (const b of [.2, .12, .07, .02]) ex.push(bar("Ban", b, b / .25, band(b, [[.15,"#ff5546"],[.1,"#4d8dff"],[.05,"#8fd3ff"]], "#e9e4d8")));
+document.getElementById("rateDemo").innerHTML = ex.join("");
+
+const winC = v => v >= .52 ? ["#6ea0ff","#6ea0ff"] : v >= .48 ? ["#d6e4fb","#b9cdee"] : ["#ef7a6c","#ef5a4c"];
+const mix = (a, b, t) => `rgb(${a.map((x, i) => Math.round(x + (b[i] - x) * Math.min(1, Math.max(0, t)))).join(",")})`;
+const soulsC = (v, max) => v >= 0 ? mix([170,230,185],[28,178,76], Math.abs(v)/max) : mix([245,175,165],[222,52,40], Math.abs(v)/max);
+const cbar = (v, mid, lo, hi, color) => {
+  const t = v >= mid ? (v - mid) / (hi - mid) : (mid - v) / (mid - lo);
+  const half = Math.min(1, Math.max(.03, t)) * 50;
+  return `<div class="cbar"><span style="background:${color};width:${half}%;${v >= mid ? "left:50%" : "right:50%"}"></span></div>`;
+};
+const cd = [];
+for (const v of [.58, .53, .5, .46, .41]) { const [tx, br] = winC(v); cd.push(`<div><div class="lbl" style="font-size:13px;display:flex;justify-content:space-between;max-width:220px"><span>Thắng trận</span><b style="color:${tx}">${pct(v)}</b></div>${cbar(v, .5, .4, .6, br)}</div>`); }
+for (const v of [.64, .45, .38]) { const [tx, br] = winC(v); cd.push(`<div><div class="lbl" style="font-size:13px;display:flex;justify-content:space-between;max-width:220px"><span>Thắng đường</span><b style="color:${tx}">${pct(v)}</b></div>${cbar(v, .5, .36, .67, br)}</div>`); }
+for (const v of [3000, 900, -1500, -3600]) { const c = soulsC(v, 3600); cd.push(`<div><div class="lbl" style="font-size:13px;display:flex;justify-content:space-between;max-width:220px"><span>Chênh sát thương</span><b style="color:${c}">${v > 0 ? "+" : "−"}${Math.abs(v).toLocaleString("vi-VN")}</b></div>${cbar(v, 0, -3600, 3600, c)}</div>`); }
+document.getElementById("centerDemo").innerHTML = cd.join("");
+
+document.getElementById("metaBars").innerHTML = [["ST lên tướng","#e5574a",.8],["ST nhận","#5fd07a",.6],["ST công trình","#f0b232",.45],["Souls","#8ff5d2",.7]]
+  .map(([n, c, f]) => `<div class="bar-row"><div class="lbl"><span>${n}</span><b style="color:${c}">${c}</b></div><div class="track"><span style="width:${f*100}%;background:${c}"></span></div></div>`).join("");
+
+const SLOT = [
+  ["Màu chủ đạo (theme)", "#e3913b", "#78b84a", "#b47fe6"],
+  ["Chữ nhãn / thanh lọc", "#f0a55a", "#8fd35f", "#c79bff"],
+  ["Nền tier trên thẻ", "#f0a24a", "#8fcf55", "#c79bf2"],
+  ["Tab shop", "#c06a22", "#5c9a35", "#7651b5"],
+  ["Đầu shop (gradient)", "#d17a26,#a85a1c,#7b4116", "#74b545,#548f31,#335a21", "#8b64cf,#6a49a8,#45306f"],
+  ["Thẻ trang bị (4 tông)", "#e0c48d,#bd9a65,#a67b4c,#3b322b", "#d7dd99,#a4ae7b,#8b9663,#3b3b2d", "#e3d1eb,#a29bb9,#827da8,#463f3f"],
+  ["Tooltip: đầu", "#c5762c,#9a561c", "#6aa53f,#4d8530", "#7c62b4,#5f4793"],
+  ["Tooltip: thân", "#6f4627", "#41632c", "#54447a"],
+  ["Tooltip: ô", "#5d3a1f", "#355424", "#463868"],
+  ["Tooltip: thanh", "#3d2512", "#223817", "#2e2447"],
+  ["Tooltip: chữ nhãn", "#ffe9d2", "#e8f8d8", "#e9e1ff"],
+  ["Khung chỉ số tướng", "#4b3a26", "#3c4630", "#47384f"],
+];
+document.getElementById("slotRows").innerHTML = SLOT.map(([n, ...cs]) => `<tr><td>${n}</td>${cs.map(c => {
+  const list = c.split(",");
+  const bg = list.length > 1 ? `linear-gradient(90deg,${c})` : c;
+  return `<td><div style="height:22px;border-radius:6px;background:${bg};margin-bottom:4px"></div><span class="hex" style="font-family:Consolas,monospace;font-size:11.5px;color:var(--muted)">${list.join(" · ")}</span></td>`;
+}).join("")}</tr>`).join("");
+
+const DIFF = [["Dễ","#3fa34d"],["Bình thường","#2f7fd6"],["Thử thách","#ef8a1c"],["Khó","#d63a3a"]];
+document.getElementById("diffRows").innerHTML = DIFF.map(([n, c], i) => `<div class="row" style="gap:10px"><span class="diff">${[0,1,2,3].map(j => `<span style="${j <= i ? `background:${c}` : ""}"></span>`).join("")}</span><span style="min-width:100px">${n}</span><code>${c}</code></div>`).join("");
+
+const toast = document.getElementById("toast");
+document.querySelectorAll("[data-swatches]").forEach(el => {
+  el.innerHTML = JSON.parse(el.dataset.swatches).map(([n, c, note]) => `
+    <div class="sw" data-c="${c}" title="Bấm để chép ${c}"><div class="chip"><i style="background:${c}"></i></div>
+    <div class="meta"><div class="name">${n}</div><div class="hex">${c}</div>${note ? `<div class="note">${note}</div>` : ""}</div></div>`).join("");
+});
+document.addEventListener("click", e => {
+  const sw = e.target.closest(".sw, td.hex");
+  if (!sw) return;
+  const c = sw.dataset.c || sw.textContent.trim();
+  navigator.clipboard?.writeText(c);
+  toast.textContent = "Đã chép " + c; toast.classList.add("on");
+  clearTimeout(toast._t); toast._t = setTimeout(() => toast.classList.remove("on"), 1200);
+});
+</script>
+</body>
+</html>

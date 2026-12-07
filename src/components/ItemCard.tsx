@@ -86,7 +86,7 @@ export function ItemTile({
         active ? (tiered ? DOME_TIER : DOME) : SQUARE
       } ${
         glow
-          ? "z-10 ring-[#6fe3f2] shadow-[0_0_0_1px_#6fe3f2,0_0_22px_6px_rgba(111,227,242,0.55)]"
+          ? "z-10 ring-pin shadow-[0_0_0_1px_var(--color-pin),0_0_22px_6px_color-mix(in_srgb,var(--color-pin)_55%,transparent)]"
           : `shadow-[4px_5px_0_rgba(0,0,0,0.35)] ring-transparent ${HOVER_RING[slot]}`
       } ${light ? "text-[#f1e9dc]" : "text-[#2a2015]"} ${dim ? "opacity-25 saturate-50" : ""} ${className}`}
       style={{ backgroundColor: TIER_CARD[slot][tierIndex(item.tier)] }}
@@ -161,7 +161,7 @@ export function ItemCard({
       className="@container block h-full"
       footer={
         href && (
-          <Link href={href} className="block rounded-lg bg-gold py-2.5 text-center text-sm font-bold text-[#17130b]">
+          <Link href={href} className="block rounded-lg bg-gold py-2.5 text-center text-sm font-bold text-on-gold">
             Xem chi tiết {item.name} →
           </Link>
         )

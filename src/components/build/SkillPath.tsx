@@ -147,7 +147,7 @@ export function SkillPath({
                         <span
                           tabIndex={0}
                           aria-label={`Phù phép: ${it.name}`}
-                          className="grid h-6 w-6 shrink-0 cursor-help place-items-center rounded-md bg-[#2c2550] ring-1 ring-[#8d7dd8]"
+                          className="grid h-6 w-6 shrink-0 cursor-help place-items-center rounded-md bg-[#2c2550] ring-1 ring-imbue"
                         >
                           {it.image && <img src={img(it.image, 64)} alt="" className="h-4 w-4 object-contain" />}
                         </span>
@@ -169,7 +169,7 @@ export function SkillPath({
                         className={`grid h-9 w-9 place-items-center rounded-md text-sm font-bold sm:h-10 sm:w-11 ${
                           filled
                             ? s.level === 0
-                              ? "bg-[#3a3560] text-[#c9b8ff] ring-1 ring-[#8d7dd8]/60"
+                              ? "bg-[#3a3560] text-imbue-text ring-1 ring-imbue/60"
                               : s.level === 3
                                 ? "bg-[#1f3a6b] text-white ring-1 ring-[#4d84e8]"
                                 : "bg-[#2a3045] text-white ring-1 ring-white/20"

@@ -2,10 +2,10 @@ import type { ChangeKind } from "@/lib/patches";
 
 /** Màu tăng / giảm / điều chỉnh dùng chung cho trang Cập nhật (khớp màu nhóm cặp ở trang Meta) */
 export const KIND: Record<ChangeKind, { color: string; label: string; short: string; sym: string }> = {
-  nerf: { color: "#ef5a4c", label: "Giảm sức mạnh", short: "Giảm", sym: "▼" },
-  adjust: { color: "#d8b36a", label: "Điều chỉnh", short: "Điều chỉnh", sym: "●" },
-  buff: { color: "#5fd07a", label: "Tăng sức mạnh", short: "Tăng", sym: "▲" },
-  fix: { color: "#7fa7d9", label: "Sửa lỗi / hiển thị", short: "sửa lỗi", sym: "✓" },
+  nerf: { color: "var(--color-patch-nerf)", label: "Giảm sức mạnh", short: "Giảm", sym: "▼" },
+  adjust: { color: "var(--color-patch-adjust)", label: "Điều chỉnh", short: "Điều chỉnh", sym: "●" },
+  buff: { color: "var(--color-patch-buff)", label: "Tăng sức mạnh", short: "Tăng", sym: "▲" },
+  fix: { color: "var(--color-patch-fix)", label: "Sửa lỗi / hiển thị", short: "sửa lỗi", sym: "✓" },
 };
 
 /** 2026-11-29 → 29/11/2026 */

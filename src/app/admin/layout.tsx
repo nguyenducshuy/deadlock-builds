@@ -30,7 +30,10 @@ export default async function AdminLayout({ children }: { children: React.ReactN
         <Link href="/admin" className="font-semibold text-gold">
           Quản lý build
         </Link>
-        <span className="text-muted">Tạo và sửa build ngay trên màn tướng</span>
+        <Link href="/admin/mau" className="font-semibold text-gold">
+          Bảng màu
+        </Link>
+        <span className="hidden text-muted sm:inline">Tạo và sửa build ngay trên màn tướng</span>
       </div>
       <div className="flex items-center gap-3 text-muted">
         <span>{user.email}</span>

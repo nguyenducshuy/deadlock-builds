@@ -81,3 +81,33 @@ create policy "builds: admin delete" on public.builds
 -- 3. Cấp quyền admin cho tài khoản của bạn (chạy SAU khi đã tạo user trong Authentication → Users):
 -- insert into public.admins (user_id)
 -- select id from auth.users where email = 'email-cua-ban@example.com';
+
+-- 4. Cài đặt trang (bảng màu chọn ở /admin/mau…): ai cũng đọc được, chỉ admin sửa
+create table if not exists public.site_settings (
+  key        text primary key,
+  value      jsonb not null default '{}'::jsonb,
+  updated_at timestamptz not null default now()
+);
+
+drop trigger if exists site_settings_touch_updated_at on public.site_settings;
+create trigger site_settings_touch_updated_at
+  before update on public.site_settings
+  for each row execute function public.touch_updated_at();
+
+alter table public.site_settings enable row level security;
+
+drop policy if exists "site_settings: public read" on public.site_settings;
+create policy "site_settings: public read" on public.site_settings
+  for select using (true);
+
+drop policy if exists "site_settings: admin insert" on public.site_settings;
+create policy "site_settings: admin insert" on public.site_settings
+  for insert with check (public.is_admin());
+
+drop policy if exists "site_settings: admin update" on public.site_settings;
+create policy "site_settings: admin update" on public.site_settings
+  for update using (public.is_admin()) with check (public.is_admin());
+
+drop policy if exists "site_settings: admin delete" on public.site_settings;
+create policy "site_settings: admin delete" on public.site_settings
+  for delete using (public.is_admin());

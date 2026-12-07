@@ -32,9 +32,9 @@ function Delta({ c, color }: { c: Change; color: string }) {
 
 function Row({ c, en, neutral = false }: { c: Change; en: boolean; neutral?: boolean }) {
   const k = KIND[c.kind];
-  const color = neutral && c.kind !== "fix" ? "#e9e4d8" : k.color;
+  const color = neutral && c.kind !== "fix" ? "var(--color-text)" : k.color;
   const plain = neutral && c.kind !== "fix";
-  const tone = plain ? "#8e9993" : k.color;
+  const tone = plain ? "var(--color-muted)" : k.color;
   return (
     <li className="flex items-start gap-2.5 rounded-lg bg-white/[0.025] px-2 py-2 text-[13px] leading-snug text-text/85 ring-1 ring-white/[0.04]">
       {/* Icon chỉ số + dấu tăng / giảm ở góc */}
@@ -120,8 +120,8 @@ function EntityCard({ e, en }: { e: Entity; en: boolean }) {
         <div className="min-w-0 flex-1">
           <div className="truncate font-display text-base leading-tight text-white">{e.name}</div>
           <div className="flex items-center gap-2 text-[11px]">
-            {e.buffs > 0 && <span className="font-bold text-[#5fd07a]">▲ {e.buffs}</span>}
-            {e.nerfs > 0 && <span className="font-bold text-[#ef5a4c]">▼ {e.nerfs}</span>}
+            {e.buffs > 0 && <span className="font-bold text-patch-buff">▲ {e.buffs}</span>}
+            {e.nerfs > 0 && <span className="font-bold text-patch-nerf">▼ {e.nerfs}</span>}
             {e.sub && <span className="truncate text-text/45">{e.sub}</span>}
           </div>
         </div>
@@ -179,8 +179,8 @@ function Tile({ e, en }: { e: Entity; en: boolean }) {
             )}
           </span>
           <span className="absolute -right-1.5 -top-1.5 flex gap-0.5">
-            {e.buffs > 0 && <span className="rounded bg-[#2f9e4f] px-1 text-[10px] font-black leading-4 text-white">+{e.buffs}</span>}
-            {e.nerfs > 0 && <span className="rounded bg-[#d6453a] px-1 text-[10px] font-black leading-4 text-white">−{e.nerfs}</span>}
+            {e.buffs > 0 && <span className="rounded bg-patch-buff-bg px-1 text-[10px] font-black leading-4 text-white">+{e.buffs}</span>}
+            {e.nerfs > 0 && <span className="rounded bg-patch-nerf-bg px-1 text-[10px] font-black leading-4 text-white">−{e.nerfs}</span>}
           </span>
         </span>
         <span className="line-clamp-2 text-center text-[11px] font-semibold leading-tight text-text/85">{e.name}</span>
@@ -198,7 +198,7 @@ function Section({ id, title, list, en }: { id: ChangeKind; title: string; list:
     <section id={`muc-${id}`} className="scroll-mt-32 overflow-hidden rounded-2xl border border-white/[0.08] bg-panel/70">
       <h2
         className="flex items-center gap-2 border-b px-3 py-2.5 font-display text-base uppercase tracking-wide sm:px-4 sm:text-lg"
-        style={{ color: k.color, borderColor: `${k.color}33`, background: `linear-gradient(90deg, ${k.color}26, transparent 70%)` }}
+        style={{ color: k.color, borderColor: `color-mix(in srgb, ${k.color} 20%, transparent)`, background: `linear-gradient(90deg, color-mix(in srgb, ${k.color} 15%, transparent), transparent 70%)` }}
       >
         <span className="text-sm">{k.sym}</span>
         <span className="truncate">{title}</span>
@@ -291,7 +291,7 @@ export function PatchView({ patch, newer, older }: { patch: Patch; newer: PatchS
         <div className="min-w-0">
           <p className="text-xs font-semibold uppercase tracking-wider text-text/50">
             {viDate(patch.date)} · <span suppressHydrationWarning>{ago(patch.date)}</span>
-            {patch.kind === "big" && <span className="ml-2 rounded bg-gold px-1.5 py-0.5 text-[10px] font-bold text-[#17130b]">Bản lớn</span>}
+            {patch.kind === "big" && <span className="ml-2 rounded bg-gold px-1.5 py-0.5 text-[10px] font-bold text-on-gold">Bản lớn</span>}
           </p>
           <h1 className="mt-1 font-display text-3xl text-white sm:text-4xl">{patch.title}</h1>
           {groups.length > 0 && (
@@ -301,7 +301,7 @@ export function PatchView({ patch, newer, older }: { patch: Patch; newer: PatchS
                   key={g.id}
                   href={`#muc-${g.id}`}
                   className="rounded-lg px-3 py-1.5 text-sm font-bold ring-1 ring-inset transition hover:brightness-125"
-                  style={{ color: KIND[g.id].color, background: `${KIND[g.id].color}14`, ["--tw-ring-color" as string]: `${KIND[g.id].color}40` }}
+                  style={{ color: KIND[g.id].color, background: `color-mix(in srgb, ${KIND[g.id].color} 8%, transparent)`, ["--tw-ring-color" as string]: `color-mix(in srgb, ${KIND[g.id].color} 25%, transparent)` }}
                 >
                   {KIND[g.id].sym} {g.list.length} {KIND[g.id].short.toLowerCase()}
                 </a>
@@ -315,7 +315,7 @@ export function PatchView({ patch, newer, older }: { patch: Patch; newer: PatchS
               type="button"
               onClick={() => setEn((v) => !v)}
               aria-pressed={en}
-              className={`rounded-lg px-3 py-1.5 text-sm font-semibold ring-1 ring-inset transition ${en ? "bg-gold text-[#17130b] ring-gold" : "text-text/70 ring-white/10 hover:text-white"}`}
+              className={`rounded-lg px-3 py-1.5 text-sm font-semibold ring-1 ring-inset transition ${en ? "bg-gold text-on-gold ring-gold" : "text-text/70 ring-white/10 hover:text-white"}`}
             >
               Câu gốc tiếng Anh
             </button>

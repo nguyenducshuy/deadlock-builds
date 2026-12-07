@@ -13,6 +13,70 @@
   --color-vitality: #78b84a;
   --color-spirit: #b47fe6;
   --color-danger: #e0604f;
+  /* Bảng màu chọn được ở /admin/mau (nguồn: src/lib/palette.ts; layout in đè lên :root) */
+  --color-gold-hover: #e6c47f;
+  --color-on-gold: #17130b;
+  --color-tier-sp: #ffd23d;
+  --color-tier-s: #e47bff;
+  --color-tier-a: #4d8dff;
+  --color-tier-b: #8fd3ff;
+  --color-tier-c: #b9c1ca;
+  --color-tier-d: #ff5546;
+  --color-pick-25: #ffd23d;
+  --color-pick-20: #e47bff;
+  --color-pick-15: #4d8dff;
+  --color-pick-10: #8fd3ff;
+  --color-pick-05: #e9e4d8;
+  --color-pick-low: #ff5546;
+  --color-ban-15: #ff5546;
+  --color-ban-10: #4d8dff;
+  --color-ban-05: #8fd3ff;
+  --color-ban-low: #e9e4d8;
+  --color-win-hi: #6ea0ff;
+  --color-win-mid: #d6e4fb;
+  --color-win-mid-bar: #b9cdee;
+  --color-win-lo: #ef7a6c;
+  --color-win-lo-bar: #ef5a4c;
+  --color-acc-blue: #6ea0ff;
+  --color-acc-red: #ef5a4c;
+  --color-acc-green: #5fd07a;
+  --color-gain-lo: #aae6b9;
+  --color-gain-hi: #1cb24c;
+  --color-loss-lo: #f5afa5;
+  --color-loss-hi: #de3428;
+  --color-q-good: #5fd07a;
+  --color-q-late: #6ea0ff;
+  --color-q-early: #f0b232;
+  --color-q-bad: #ef5a4c;
+  --color-q-even: #c9c3b6;
+  --color-lane-win: #5fd07a;
+  --color-lane-draw: #f2c23a;
+  --color-lane-loss: #ef5a4c;
+  --color-bar-dmg: #e5574a;
+  --color-bar-taken: #5fd07a;
+  --color-bar-tower: #f0b232;
+  --color-patch-nerf: #ef5a4c;
+  --color-patch-adjust: #d8b36a;
+  --color-patch-buff: #5fd07a;
+  --color-patch-fix: #7fa7d9;
+  --color-patch-buff-bg: #2f9e4f;
+  --color-patch-nerf-bg: #d6453a;
+  --color-weapon-text: #f0a55a;
+  --color-vitality-text: #8fd35f;
+  --color-spirit-text: #c79bff;
+  --color-souls: #8ff5d2;
+  --color-pin: #6fe3f2;
+  --color-imbue: #8d7dd8;
+  --color-imbue-text: #c9b8ff;
+  --color-sell: #d8392b;
+  --color-diff-1: #3fa34d;
+  --color-diff-2: #2f7fd6;
+  --color-diff-3: #ef8a1c;
+  --color-diff-4: #d63a3a;
+  --color-search-hero: #d8b36a;
+  --color-search-item: #e08a3c;
+  --color-search-ability: #9d7be0;
+  --color-search-patch: #5fb8d0;
 
   --font-sans: var(--font-radiance), "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
   --font-display: var(--font-radiance), "Segoe UI", system-ui, sans-serif;
@@ -61,7 +125,7 @@ html {
   padding: 8px 14px;
   border-radius: 8px;
   background: var(--color-gold);
-  color: #17130b;
+  color: var(--color-on-gold);
   font-weight: 700;
 }
 .skip-link:focus {
@@ -177,10 +241,10 @@ body {
 .btn-primary {
   background: var(--color-gold);
   border-color: var(--color-gold);
-  color: #17130b;
+  color: var(--color-on-gold);
 }
 .btn-primary:hover {
-  background: #e6c47f;
+  background: var(--color-gold-hover);
 }
 .btn-danger {
   color: var(--color-danger);
@@ -232,16 +296,16 @@ body {
 }
 .tt-desc .inline-attribute-label[class*="Spirit"],
 .tt-desc .inline-attribute-label[class*="Tech"] {
-  color: #c79bff;
+  color: var(--color-spirit-text);
 }
 .tt-desc .inline-attribute-label[class*="Weapon"],
 .tt-desc .inline-attribute-label[class*="Bullet"] {
-  color: #f0a55a;
+  color: var(--color-weapon-text);
 }
 .tt-desc .inline-attribute-label[class*="Heal"],
 .tt-desc .inline-attribute-label[class*="Health"],
 .tt-desc .inline-attribute-label[class*="Regen"] {
-  color: #8fd35f;
+  color: var(--color-vitality-text);
 }
 .tt-desc .inline-attribute-label[class*="Stun"],
 .tt-desc .inline-attribute-label[class*="Slow"],

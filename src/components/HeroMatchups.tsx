@@ -5,6 +5,7 @@ import { img } from "@/lib/img";
 import type { MatchupRow, Matchups } from "@/lib/matchups";
 import type { HeroTile } from "./HeroExplorer";
 import { HeroDuoChart } from "./MetaDuos";
+import { blend } from "@/lib/palette";
 
 /** Bộ nhớ đệm theo tướng: tab Counter và Duo dùng chung một lần tải */
 const cache = new Map<number, Promise<Matchups>>();
@@ -29,31 +30,22 @@ const souls = (v: number) =>
 
 type Tone = "blue" | "red" | "green";
 const ACCENT: Record<Tone, string> = {
-  blue: "#6ea0ff",
-  red: "#ef5a4c",
-  green: "#5fd07a",
+  blue: "var(--color-acc-blue)",
+  red: "var(--color-acc-red)",
+  green: "var(--color-acc-green)",
 };
 
 /** Màu tỉ lệ thắng: từ 52% xanh dương, 48–52% trắng xanh, dưới 48% đỏ */
 const winColor = (v: number) =>
   v >= 0.52
-    ? { text: "#6ea0ff", bar: "#6ea0ff" }
+    ? { text: "var(--color-win-hi)", bar: "var(--color-win-hi)" }
     : v >= 0.48
-      ? { text: "#d6e4fb", bar: "#b9cdee" }
-      : { text: "#ef7a6c", bar: "#ef5a4c" };
+      ? { text: "var(--color-win-mid)", bar: "var(--color-win-mid-bar)" }
+      : { text: "var(--color-win-lo)", bar: "var(--color-win-lo-bar)" };
 
-/** Pha màu a → b theo t (0-1) */
-const mix = (
-  a: [number, number, number],
-  b: [number, number, number],
-  t: number,
-) =>
-  `rgb(${a.map((x, i) => Math.round(x + (b[i] - x) * Math.min(1, Math.max(0, t)))).join(",")})`;
-/** Souls: dương xanh lá đậm dần, âm đỏ đậm dần theo độ lớn */
+/** Souls: dương xanh lá đậm dần, âm đỏ đậm dần theo độ lớn (màu chọn ở /admin/mau) */
 const soulsColor = (v: number, max: number) =>
-  v >= 0
-    ? mix([170, 230, 185], [28, 178, 76], Math.abs(v) / max)
-    : mix([245, 175, 165], [222, 52, 40], Math.abs(v) / max);
+  v >= 0 ? blend("gain-lo", "gain-hi", Math.abs(v) / max) : blend("loss-lo", "loss-hi", Math.abs(v) / max);
 
 type Column = {
   title: string;
