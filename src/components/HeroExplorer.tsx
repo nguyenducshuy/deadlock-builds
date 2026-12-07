@@ -84,11 +84,14 @@ const TIER_BADGE_SM = "h-4 w-4 text-[10px] sm:h-5 sm:w-5 sm:text-[11px]";
 
 /** Màu theo mốc: lấy màu của mốc đầu tiên mà giá trị đạt tới, không đạt mốc nào thì dùng màu cuối */
 const bandColor = (v: number, bands: [number, string][], rest: string) => bands.find(([min]) => v >= min)?.[1] ?? rest;
-/** Pick: ≥ 50% tím · ≥ 40% vàng · ≥ 30% xanh · ≥ 20% xanh nhạt · ≥ 10% trắng · dưới 10% đỏ */
+/**
+ * Pick theo phần sáu (mỗi đội 6 người, 1/6 = được chọn đều như mọi tướng):
+ * ≥ 3/6 tím · ≥ 2,5/6 vàng · ≥ 2/6 xanh đậm · ≥ 1,5/6 xanh nhạt · ≥ 1/6 trắng · dưới 1/6 đỏ
+ */
 const pickColor = (v: number) =>
-  bandColor(v, [[0.5, "#e47bff"], [0.4, "#f0b232"], [0.3, "#4d8dff"], [0.2, "#8fd3ff"], [0.1, "#e9e4d8"]], "#ff5546");
-/** Ban: ≥ 20% đỏ · ≥ 10% xanh đậm · ≥ 5% xanh nhạt · dưới 5% trắng */
-const banColor = (v: number) => bandColor(v, [[0.2, "#ff5546"], [0.1, "#4d8dff"], [0.05, "#8fd3ff"]], "#e9e4d8");
+  bandColor(v, [[3 / 6, "#e47bff"], [2.5 / 6, "#f0b232"], [2 / 6, "#4d8dff"], [1.5 / 6, "#8fd3ff"], [1 / 6, "#e9e4d8"]], "#ff5546");
+/** Ban: ≥ 15% đỏ · ≥ 10% xanh đậm · ≥ 5% xanh nhạt · dưới 5% trắng */
+const banColor = (v: number) => bandColor(v, [[0.15, "#ff5546"], [0.1, "#4d8dff"], [0.05, "#8fd3ff"]], "#e9e4d8");
 
 /** Bảng winrate / laning / pick / ban cạnh tên tướng; winrate và laning tô theo màu tier của mình */
 function RateBoard({
