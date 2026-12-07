@@ -49,22 +49,18 @@ const n = (v: unknown) => (typeof v === "number" && Number.isFinite(v) ? v : 0);
 const rows = (v: unknown) => (Array.isArray(v) ? (v as Raw[]) : []);
 
 /**
- * Chia tier theo mốc tỉ lệ thắng cố định: S+ ≥ 54% · S ≥ 52% · A ≥ 50% · B ≥ 48% · C ≥ 46% · D còn lại.
- * So với tỉ lệ thắng đã làm tròn 1 chữ số thập phân, đúng số hiện trên trang
- * (49,96% hiện "50,0%" là A; 53,93% hiện "53,9%" là S). Mốc tính theo phần nghìn để tránh lỗi số thực.
+ * Chia tier theo mốc tỉ lệ thắng thật (không làm tròn), đơn vị phần vạn để tránh lỗi số thực:
+ * S+ ≥ 53,95% · S ≥ 51,95% · A ≥ 49,95% · B ≥ 47,5% · C ≥ 45% · D còn lại.
  */
 const TIER_CUTS: [Tier, number][] = [
-  ["S+", 540],
-  ["S", 520],
-  ["A", 500],
-  ["B", 480],
-  ["C", 460],
+  ["S+", 5395],
+  ["S", 5195],
+  ["A", 4995],
+  ["B", 4750],
+  ["C", 4500],
 ];
 
-const tierOf = (win: number): Tier => {
-  const shown = Math.round(win * 1000);
-  return TIER_CUTS.find(([, min]) => shown >= min)?.[0] ?? "D";
-};
+const tierOf = (win: number): Tier => TIER_CUTS.find(([, min]) => win * 10000 >= min)?.[0] ?? "D";
 
 /** Tier của mọi tướng đang mở, theo tỉ lệ thắng từ bản lớn gần nhất (tối đa 30 ngày) */
 export const getHeroTiers = cache(async (): Promise<Map<number, Tier>> => {
