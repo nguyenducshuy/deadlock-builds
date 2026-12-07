@@ -48,9 +48,12 @@ type Raw = Record<string, unknown>;
 const n = (v: unknown) => (typeof v === "number" && Number.isFinite(v) ? v : 0);
 const rows = (v: unknown) => (Array.isArray(v) ? (v as Raw[]) : []);
 
-/** Chia tier theo mốc tỉ lệ thắng cố định: S ≥ 53% · A ≥ 50% · B ≥ 47,5% · C ≥ 45% · D còn lại */
+/**
+ * Chia tier theo mốc tỉ lệ thắng cố định: S ≥ 52,5% · A ≥ 50% · B ≥ 47,5% · C ≥ 45% · D còn lại.
+ * So với tỉ lệ thắng thật, không phải số đã làm tròn (49,96% hiện "50,0%" vẫn là B).
+ */
 const TIER_CUTS: [Tier, number][] = [
-  ["S", 0.53],
+  ["S", 0.525],
   ["A", 0.5],
   ["B", 0.475],
   ["C", 0.45],
