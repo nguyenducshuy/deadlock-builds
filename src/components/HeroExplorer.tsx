@@ -4,7 +4,7 @@ import { img } from "@/lib/img";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import type { HeroPayload, Item } from "@/lib/types";
-import { games, withUsage } from "@/lib/usage";
+import { withUsage } from "@/lib/usage";
 import { heroPath } from "@/lib/slug";
 import { HeroBuilds } from "./build/HeroBuilds";
 import { Difficulty } from "./Difficulty";
@@ -44,7 +44,6 @@ function RateRow({
   fill,
   color,
   extra,
-  sub,
 }: {
   label: string;
   short: string;
@@ -52,8 +51,6 @@ function RateRow({
   fill: number;
   color: string;
   extra?: React.ReactNode;
-  /** Số phụ nhỏ dưới thanh (vd số trận) */
-  sub?: string;
 }) {
   return (
     <div className="min-w-0">
@@ -79,7 +76,6 @@ function RateRow({
           }}
         />
       </div>
-      {sub && <div className="mt-1 truncate text-[10px] tabular-nums text-white/45 sm:text-[11px]">{sub}</div>}
     </div>
   );
 }
@@ -143,7 +139,6 @@ function RateBoard({
         // 0% → 50% phủ hết thanh
         fill={r.pick / 0.5}
         color={pickColor(r.pick)}
-        sub={games(r.matches)}
       />
       <RateRow
         label="Tỉ lệ cấm"
