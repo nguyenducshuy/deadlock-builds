@@ -2,6 +2,7 @@ import type { Tier } from "@/lib/meta";
 
 /** Màu tier (sáng để nổi trên nền tối: viền, chữ, vòng quanh ảnh tướng ở biểu đồ) */
 export const TIER_COLOR: Record<Tier, string> = {
+  "S+": "#e47bff",
   S: "#ffa53d",
   A: "#4d8dff",
   B: "#8fd3ff",
@@ -18,7 +19,14 @@ export function TierBadge({ tier, className = "h-5 w-5 text-[12px]", round = fal
       style={{ borderColor: c, color: c, textShadow: "0 1px 2px rgba(0,0,0,0.8)" }}
       title={`Tier ${tier} (theo tỉ lệ thắng)`}
     >
-      {tier}
+      {tier === "S+" ? (
+        // Dấu + nhỏ, nhô lên như số mũ để vừa ô vuông
+        <span className="inline-flex items-start">
+          S<span className="-ml-[0.05em] -mt-[0.2em] text-[0.62em]">+</span>
+        </span>
+      ) : (
+        tier
+      )}
     </span>
   );
 }

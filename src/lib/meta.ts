@@ -2,7 +2,7 @@ import { cache } from "react";
 import { getAnalytics, getHeroes } from "./deadlock";
 import { heroPath } from "./slug";
 
-export type Tier = "S" | "A" | "B" | "C" | "D";
+export type Tier = "S+" | "S" | "A" | "B" | "C" | "D";
 
 export type LaneStats = {
   /** Souls của riêng tướng ở phút 15 (đã tách khỏi đồng đội cùng đường) */
@@ -49,17 +49,22 @@ const n = (v: unknown) => (typeof v === "number" && Number.isFinite(v) ? v : 0);
 const rows = (v: unknown) => (Array.isArray(v) ? (v as Raw[]) : []);
 
 /**
- * Chia tier theo mốc tỉ lệ thắng cố định: S ≥ 52,5% · A ≥ 50% · B ≥ 47,5% · C ≥ 45% · D còn lại.
- * So với tỉ lệ thắng thật, không phải số đã làm tròn (49,96% hiện "50,0%" vẫn là B).
+ * Chia tier theo mốc tỉ lệ thắng cố định: S+ ≥ 54% · S ≥ 52% · A ≥ 50% · B ≥ 48% · C ≥ 46% · D còn lại.
+ * So với tỉ lệ thắng đã làm tròn 1 chữ số thập phân, đúng số hiện trên trang
+ * (49,96% hiện "50,0%" là A; 53,93% hiện "53,9%" là S). Mốc tính theo phần nghìn để tránh lỗi số thực.
  */
 const TIER_CUTS: [Tier, number][] = [
-  ["S", 0.525],
-  ["A", 0.5],
-  ["B", 0.475],
-  ["C", 0.45],
+  ["S+", 540],
+  ["S", 520],
+  ["A", 500],
+  ["B", 480],
+  ["C", 460],
 ];
 
-const tierOf = (win: number): Tier => TIER_CUTS.find(([, min]) => win >= min)?.[0] ?? "D";
+const tierOf = (win: number): Tier => {
+  const shown = Math.round(win * 1000);
+  return TIER_CUTS.find(([, min]) => shown >= min)?.[0] ?? "D";
+};
 
 /** Tier của mọi tướng đang mở, theo tỉ lệ thắng từ bản lớn gần nhất (tối đa 30 ngày) */
 export const getHeroTiers = cache(async (): Promise<Map<number, Tier>> => {
