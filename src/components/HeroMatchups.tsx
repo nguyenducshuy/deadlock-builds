@@ -64,9 +64,21 @@ type Column = {
   metric: "win" | "lane" | "dmg";
 };
 
-/** Thanh có mốc 0 ở giữa: dương chạy sang phải, âm sang trái */
-function CenterBar({ v, max }: { v: number; max: number }) {
-  const half = Math.max(0.03, Math.abs(v) / max) * 50;
+/**
+ * Thanh hai chiều cố định cho mọi tướng (so sánh được giữa các tướng):
+ * mốc ở giữa, lớn hơn chạy sang phải tới `hi` là đầy nửa phải, nhỏ hơn chạy sang trái tới `lo` là đầy nửa trái.
+ */
+const SCALE = {
+  win: { mid: 0.5, lo: 0.4, hi: 0.6 },
+  lane: { mid: 0.5, lo: 0.36, hi: 0.67 },
+  dmg: { mid: 0, lo: -3600, hi: 3600 },
+} as const;
+/** Chênh souls: ±1.000 là đậm nhất */
+const SOULS_MAX = 1000;
+
+function CenterBar({ v, mid, lo, hi, color }: { v: number; mid: number; lo: number; hi: number; color: string }) {
+  const t = v >= mid ? (v - mid) / (hi - mid) : (mid - v) / (mid - lo);
+  const half = Math.min(1, Math.max(0.03, t)) * 50;
   return (
     <span className="relative mt-1.5 block h-1.5 w-full max-w-[140px] rounded-full bg-white/10">
       <span
@@ -76,9 +88,9 @@ function CenterBar({ v, max }: { v: number; max: number }) {
       <span
         className="absolute inset-y-0 rounded-full"
         style={{
-          background: soulsColor(v, max),
+          background: color,
           width: `${half}%`,
-          ...(v >= 0 ? { left: "50%" } : { right: "50%" }),
+          ...(v >= mid ? { left: "50%" } : { right: "50%" }),
         }}
       />
     </span>
@@ -96,8 +108,6 @@ function MatchupColumn({
   onSelect: (id: number) => void;
   hidden?: boolean;
 }) {
-  const maxSouls = Math.max(1, ...col.rows.map((r) => Math.abs(r.souls ?? 0)));
-  const maxDmg = Math.max(1, ...col.rows.map((r) => Math.abs(r.dmg ?? 0)));
   return (
     <section
       className={`paper min-w-0 flex-col overflow-hidden rounded-2xl ${hidden ? "hidden lg:flex" : "flex"}`}
@@ -128,8 +138,7 @@ function MatchupColumn({
             const v = col.metric === "lane" ? (r.lane ?? 0.5) : r.win;
             // Màu chữ: tỉ lệ theo ngưỡng 52% / 48%; sát thương xanh lá / đỏ đậm dần
             const text =
-              col.metric === "dmg" ? soulsColor(dm, maxDmg) : winColor(v).text;
-            const fill = Math.min(1, Math.max(0.04, (v - 0.4) / 0.2));
+              col.metric === "dmg" ? soulsColor(dm, SCALE.dmg.hi) : winColor(v).text;
             const strong = col.metric !== "dmg" && v >= 0.52;
             return (
               <li key={r.id}>
@@ -158,23 +167,12 @@ function MatchupColumn({
                     <span className="block break-words font-bold leading-tight text-white">
                       {h?.name ?? `#${r.id}`}
                     </span>
-                    {col.metric === "win" ? (
-                      <span className="mt-1.5 block h-1.5 w-full max-w-[140px] overflow-hidden rounded-full bg-white/10">
-                        <span
-                          className="block h-full rounded-full"
-                          style={{
-                            background: winColor(v).bar,
-                            width: `${fill * 100}%`,
-                          }}
-                        />
-                      </span>
-                    ) : (
-                      // Đi đường: thanh là chênh souls; sát thương: thanh là chênh sát thương (mốc 0 ở giữa)
-                      <CenterBar
-                        v={col.metric === "lane" ? s : dm}
-                        max={col.metric === "lane" ? maxSouls : maxDmg}
-                      />
-                    )}
+                    {/* Thắng trận 40–60% · thắng đường 36–67% (mốc 50%) · sát thương ±3.600 (mốc 0) */}
+                    <CenterBar
+                      v={col.metric === "dmg" ? dm : v}
+                      {...SCALE[col.metric]}
+                      color={col.metric === "dmg" ? soulsColor(dm, SCALE.dmg.hi) : winColor(v).bar}
+                    />
                   </span>
                   <span className="shrink-0 text-right">
                     <span
@@ -191,7 +189,7 @@ function MatchupColumn({
                       {col.metric === "lane" ? (
                         <b
                           className="font-semibold"
-                          style={{ color: soulsColor(s, maxSouls) }}
+                          style={{ color: soulsColor(s, SOULS_MAX) }}
                         >
                           {souls(s)} souls ·{" "}
                         </b>
@@ -281,7 +279,7 @@ export function HeroMatchups({
           {
             title: `Ai thắng đường ${heroName}?`,
             short: "Thắng đường",
-            note: `Tỉ lệ thắng đường của tướng địch khi chung đường với ${heroName} (phút 15, lệch dưới 2.000 souls coi là hoà). Thanh và số xanh / đỏ là chênh souls: lệch phải là địch hơn souls. Đường đi theo cặp nên tính cho cả cặp.`,
+            note: `Tỉ lệ thắng đường của tướng địch khi chung đường với ${heroName} (phút 15, lệch dưới 2.000 souls coi là hoà). Thanh là tỉ lệ thắng đường, mốc 50% ở giữa; số xanh / đỏ nhỏ là chênh souls (dương là địch hơn souls). Đường đi theo cặp nên tính cho cả cặp.`,
             tone: "green",
             rows: d.laneWins ?? [],
             metric: "lane",
@@ -307,7 +305,7 @@ export function HeroMatchups({
           {
             title: `Đi cùng ai thắng đường?`,
             short: "Thắng đường",
-            note: `Tỉ lệ thắng đường của cặp với ${heroName} (phút 15, lệch dưới 2.000 souls coi là hoà), gộp mọi đối thủ. Thanh và số xanh / đỏ là chênh souls của cặp.`,
+            note: `Tỉ lệ thắng đường của cặp với ${heroName} (phút 15, lệch dưới 2.000 souls coi là hoà), gộp mọi đối thủ. Thanh là tỉ lệ thắng đường, mốc 50% ở giữa; số xanh / đỏ nhỏ là chênh souls của cặp.`,
             tone: "green",
             rows: d.laneWinDuos ?? [],
             metric: "lane",
