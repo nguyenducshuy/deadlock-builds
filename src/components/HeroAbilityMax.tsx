@@ -7,7 +7,7 @@ import type { Item } from "@/lib/types";
 import { useStatsMode } from "./StatsMode";
 
 const cache = new Map<number, Promise<AbilityMax>>();
-function load(heroId: number) {
+export function loadAbilityMax(heroId: number) {
   let p = cache.get(heroId);
   if (!p) {
     p = fetch(`/api/heroes/${heroId}/ability-max`).then((r) => (r.ok ? r.json() : Promise.reject(r.status)));
@@ -106,7 +106,7 @@ export function HeroAbilityMax({ heroId, abilities }: { heroId: number; abilitie
   useEffect(() => {
     let alive = true;
     setError(false);
-    load(heroId)
+    loadAbilityMax(heroId)
       .then((v) => alive && setData({ id: heroId, v }))
       .catch(() => alive && setError(true));
     return () => {

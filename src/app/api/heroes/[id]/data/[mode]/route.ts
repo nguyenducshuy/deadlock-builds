@@ -1,11 +1,14 @@
+import { getHeroes } from "@/lib/deadlock";
 import { getHeroPayload } from "@/lib/heroPayload";
-import { parseStatsMode } from "@/lib/statsMode";
+import { STATS_MODES, parseStatsMode } from "@/lib/statsMode";
 
-// Dữ liệu tướng theo chế độ trận (all / unranked / ranked): mở lần đầu thì tạo rồi giữ cache 5 phút như trang tướng
+// Dữ liệu tướng theo chế độ trận (all / unranked / ranked), làm mới mỗi 5 phút như trang tướng
 export const revalidate = 300;
 
+// Tạo sẵn mọi tướng × 3 chế độ khi build → bấm đổi tướng / đổi chế độ trả về ngay, không chờ server
 export async function generateStaticParams() {
-  return [];
+  const heroes = await getHeroes();
+  return heroes.flatMap((h) => STATS_MODES.map((m) => ({ id: String(h.id), mode: m.id })));
 }
 
 export async function GET(_req: Request, { params }: { params: Promise<{ id: string; mode: string }> }) {

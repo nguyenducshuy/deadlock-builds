@@ -65,13 +65,20 @@ export function StatsModeSwitch({ className = "" }: { className?: string }) {
         onClick={() => setOpen((v) => !v)}
         aria-haspopup="listbox"
         aria-expanded={open}
-        aria-label={`Số liệu theo chế độ trận: ${cur.label}`}
-        title={`Số liệu từ ${cur.desc} · bấm để đổi`}
+        aria-label={`Số liệu theo chế độ trận: ${cur.label}${pending ? ", đang tải" : ""}`}
+        aria-busy={pending}
+        title={pending ? "Đang tải số liệu mới…" : `Số liệu từ ${cur.desc} · bấm để đổi`}
         className={`flex items-center gap-1.5 rounded-lg py-1.5 pl-2.5 pr-2 text-xs font-bold leading-5 ring-1 ring-inset transition ${
           open ? "bg-white/[0.07] text-white ring-gold/50" : "text-text ring-white/10 hover:bg-white/5"
-        } ${pending ? "animate-pulse" : ""}`}
+        }`}
       >
-        <span className={`h-1.5 w-1.5 rounded-full ${mode === "all" ? "bg-text/40" : "bg-gold"}`} aria-hidden />
+        {/* Đang tải số liệu chế độ mới: vòng xoay; xoay xong (mất đi) là trang đã có số liệu mới */}
+        {pending && (
+          <svg viewBox="0 0 16 16" className="h-3.5 w-3.5 animate-spin text-gold motion-reduce:animate-none" aria-hidden>
+            <circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" strokeOpacity="0.25" strokeWidth="2" />
+            <path d="M8 2a6 6 0 0 1 6 6" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+          </svg>
+        )}
         {cur.label}
         {/* Tam giác: nút mở danh sách (xoay ngược khi đang mở) */}
         <svg viewBox="0 0 10 6" className={`h-1.5 w-2.5 text-muted transition-transform ${open ? "rotate-180" : ""}`} aria-hidden>
@@ -82,7 +89,7 @@ export function StatsModeSwitch({ className = "" }: { className?: string }) {
         <ul
           role="listbox"
           aria-label="Số liệu theo chế độ trận"
-          className="absolute right-0 top-[calc(100%+6px)] z-50 w-max min-w-[12rem] overflow-hidden rounded-xl bg-[#151817] p-1 shadow-2xl ring-1 ring-white/12"
+          className="absolute right-0 top-[calc(100%+6px)] z-50 w-max min-w-[8.5rem] overflow-hidden rounded-xl bg-[#151817] p-1 shadow-2xl ring-1 ring-white/12"
         >
           {STATS_MODES.map((m) => {
             const on = m.id === mode;
@@ -94,12 +101,9 @@ export function StatsModeSwitch({ className = "" }: { className?: string }) {
                     setOpen(false);
                     setMode(m.id);
                   }}
-                  className={`flex w-full items-center gap-2.5 rounded-lg px-2.5 py-2 text-left ${on ? "bg-gold/12" : "hover:bg-white/[0.06]"}`}
+                  className={`flex w-full items-center gap-2.5 rounded-lg px-2.5 py-1.5 text-left ${on ? "bg-gold/12" : "hover:bg-white/[0.06]"}`}
                 >
-                  <span className="min-w-0 flex-1">
-                    <span className={`block text-sm font-bold ${on ? "text-gold" : "text-white"}`}>{m.label}</span>
-                    <span className="block whitespace-nowrap text-[11px] leading-tight text-text/50 first-letter:uppercase">{m.desc}</span>
-                  </span>
+                  <span className={`min-w-0 flex-1 text-sm font-bold ${on ? "text-gold" : "text-white"}`}>{m.label}</span>
                   {on && (
                     <svg viewBox="0 0 16 16" className="h-4 w-4 shrink-0 text-gold" aria-hidden>
                       <path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />

@@ -51,6 +51,8 @@ const stat = (r: Num, k: string) => (r.stats as Num | undefined)?.[k] as Num | u
  * Trong Deadlock mỗi đường có 2 người mỗi bên, nên số liệu đi đường là của cả cặp.
  */
 export async function getMatchups(heroId: number, mode: StatsMode = "all"): Promise<Matchups | null> {
+  // Biểu đồ cặp (bảng đi đường của mọi cặp, gọi lâu nhất) chạy song song với các bảng dưới thay vì đợi chúng xong
+  const duosP = getDuos(mode).catch((): Duo[] => []);
   const [heroes, counter, synergy, laneVsEnemy, laneDuo] = await Promise.all([
     getHeroes(),
     // Cả trận, không cần chung đường: giống "Best / Worst Picks" của u.gg
@@ -147,6 +149,6 @@ export async function getMatchups(heroId: number, mode: StatsMode = "all"): Prom
   const laneWinDuos = laneDuoAll.filter((r) => r.lane != null).sort(byLane);
   const damageDuos = laneDuoAll.filter((r) => r.dmg != null).sort(byDmg);
 
-  const chart = (await getDuos(mode).catch((): Duo[] => [])).filter((d) => d.a === heroId || d.b === heroId);
+  const chart = (await duosP).filter((d) => d.a === heroId || d.b === heroId);
   return { counters, laneWins, laneDamage, bestDuos, laneWinDuos, damageDuos, chart };
 }

@@ -288,12 +288,35 @@ export async function getAnalytics(path: string, mode: StatsMode = "all"): Promi
     if (!path.includes("match_mode=")) q.set("match_mode", matchModeOf(mode));
     if (!path.includes("min_matches=") && MIN_MATCHES.some((e) => path.startsWith(e))) q.set("min_matches", "1");
     const url = `${ANALYTICS}${path}${path.includes("?") ? "&" : "?"}${q.toString().replace(/%2C/g, ",")}`;
-    const res = await fetch(url, { next: { revalidate: 6 * 3600 } });
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    return await res.json();
+    // deadlock-api: tối đa 16 yêu cầu cùng lúc, quá thì trả 429 + Retry-After → tự xếp hàng và thử lại
+    for (let attempt = 0; ; attempt++) {
+      const res = await limited(() => fetch(url, { next: { revalidate: 6 * 3600 } }));
+      if (res.status === 429 && attempt < 5) {
+        const wait = Number(res.headers.get("retry-after")) || 1;
+        await new Promise((r) => setTimeout(r, wait * 1000 * (attempt + 1)));
+        continue;
+      }
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      return await res.json();
+    }
   } catch (err) {
     console.error(`[deadlock-api] analytics ${path} lỗi:`, err);
     return null;
+  }
+}
+
+/** Hàng đợi: tối đa ANALYTICS_CONCURRENCY yêu cầu analytics chạy cùng lúc (vd khi build tạo sẵn hàng trăm trang) */
+const ANALYTICS_CONCURRENCY = 8;
+let running = 0;
+const queue: (() => void)[] = [];
+async function limited<T>(fn: () => Promise<T>): Promise<T> {
+  if (running >= ANALYTICS_CONCURRENCY) await new Promise<void>((r) => queue.push(r));
+  running++;
+  try {
+    return await fn();
+  } finally {
+    running--;
+    queue.shift()?.();
   }
 }
 

@@ -11,7 +11,7 @@ import { useStatsMode } from "./StatsMode";
 
 /** Bộ nhớ đệm theo tướng + chế độ trận: tab Counter và Duo dùng chung một lần tải */
 const cache = new Map<string, Promise<Matchups>>();
-function loadMatchups(heroId: number, mode: StatsMode) {
+export function loadMatchups(heroId: number, mode: StatsMode) {
   const key = `${heroId}:${mode}`;
   let p = cache.get(key);
   if (!p) {
