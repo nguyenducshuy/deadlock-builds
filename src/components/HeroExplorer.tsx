@@ -104,7 +104,7 @@ function RateBoard({
   return (
     <a
       href="/meta"
-      title="Theo trận rank từ bản 26-11 (hoặc bản lớn mới hơn) · bấm để xem bảng Meta"
+      title="Theo trận rank và đánh thường từ bản 31-10 · bấm để xem bảng Meta"
       className={`grid w-full grid-cols-4 gap-2 rounded-2xl bg-black/55 px-2.5 py-3 ring-1 ring-white/10 backdrop-blur-md transition hover:bg-black/70 hover:ring-white/25 sm:w-[500px] sm:gap-4 sm:px-4 lg:w-[520px] ${className}`}
     >
       <RateRow

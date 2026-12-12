@@ -539,8 +539,11 @@ export function MetaView({ heroes, duos, since }: { heroes: MetaHero[]; duos: Du
 
   return (
     <div className="space-y-6">
-      <header>
+      <header className="flex flex-wrap items-end justify-between gap-x-4 gap-y-1">
         <h1 className="font-display text-3xl text-white sm:text-4xl">Meta</h1>
+        <p className="text-sm text-text/60">
+          Số liệu từ <b className="text-white">{since}</b> (bản Halloween 2026 + Gameplay Update) tới nay · trận rank và đánh thường
+        </p>
       </header>
 
       <div role="tablist" aria-label="Mục Meta" className="sticky top-14 z-30 -mx-3 flex gap-1 overflow-x-auto border-b border-white/10 bg-ink/85 px-3 backdrop-blur-xl [scrollbar-width:none] sm:top-16 sm:-mx-4 sm:px-4">

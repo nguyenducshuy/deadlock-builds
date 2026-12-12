@@ -265,50 +265,28 @@ function buildShopItems(raw: unknown): Item[] {
 // ---------- Thống kê mua trang bị (deadlock-api analytics) ----------
 
 const ANALYTICS = "https://api.deadlock-api.com/v1/analytics";
-/** Ghi chú cập nhật dài cỡ này trở lên = bản lớn (đổi cân bằng hàng loạt); bản sửa nhỏ không đặt lại mốc */
-const BIG_PATCH_CHARS = 15000;
+/** Mốc cố định: lúc ra bản Halloween 2026 + Gameplay Update (03:51 ngày 31-10-2026 giờ Việt Nam, giờ đăng trên Steam) */
+export const STATS_BASE = Math.floor(Date.parse("2026-10-30T20:51:49Z") / 1000);
 
-/** Thời điểm ra bản cập nhật lớn gần nhất (giây), theo ghi chú trên Steam qua deadlock-api */
-export const getLatestBigPatch = cache(async (): Promise<number | null> => {
-  try {
-    // /v1/patches đã ngừng cập nhật, /v2 mới có các bản gần đây
-    const res = await fetch("https://api.deadlock-api.com/v2/patches", { next: { revalidate: 6 * 3600 } });
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    const list = (await res.json()) as unknown;
-    if (!Array.isArray(list)) return null;
-    const times = list
-      .map((p) => obj(p))
-      .filter((p) => str(p.content).length >= BIG_PATCH_CHARS)
-      .map((p) => Date.parse(str(p.pub_date)) / 1000)
-      .filter((t) => Number.isFinite(t));
-    return times.length ? Math.max(...times) : null;
-  } catch (err) {
-    console.error("[deadlock-api] patches lỗi:", err);
-    return null;
-  }
-});
+/** Mốc bắt đầu tính số liệu trận: cố định từ bản 31-10-2026 tới nay, không giới hạn số ngày, không tự dời theo bản mới */
+export const getStatsSince = cache(async (): Promise<number> => STATS_BASE);
 
-/** Mốc cố định: lúc ra bản Minor Update 26-11-2026 (giờ đăng trên Steam) */
-export const STATS_BASE = Date.parse("2026-11-26T17:21:48Z") / 1000;
+/** Các bảng có ngưỡng số trận tối thiểu (mặc định 10–20 trận) → hạ về 1 để không bỏ sót */
+const MIN_MATCHES = ["/item-stats", "/hero-counter-stats", "/hero-synergy-stats", "/lane-matchup-stats"];
 
 /**
- * Mốc bắt đầu tính số liệu trận: từ bản Minor Update 26-11-2026, không giới hạn số ngày;
- * khi có bản lớn mới hơn thì tự dời mốc sang bản đó.
- */
-export const getStatsSince = cache(async (): Promise<number> => {
-  const patch = await getLatestBigPatch();
-  return Math.floor(patch && patch > STATS_BASE ? patch : STATS_BASE);
-});
-
-/**
- * Số liệu trận chỉ tính trận rank (chất lượng trận cao hơn), trừ khi path tự ghi match_mode
- * (vd thứ tự nâng kỹ năng có cả tab đánh thường lẫn đánh rank).
+ * Số liệu trận tính cả trận rank lẫn đánh thường, chỉ chế độ chính (bỏ Street Brawl, phòng riêng, đấu bot,
+ * hướng dẫn, Hero Labs…), trừ khi path tự ghi match_mode (vd thứ tự nâng kỹ năng có tab đánh thường / đánh rank riêng).
+ * Không giới hạn số trận mỗi dòng, trừ thứ tự nâng kỹ năng: hạ ngưỡng ở bảng đó làm phản hồi phình lên
+ * hàng chục MB mỗi tướng nên giữ mặc định của API (10 trận).
  */
 export async function getAnalytics(path: string): Promise<unknown> {
   try {
     const since = await getStatsSince();
-    const mode = path.includes("match_mode=") ? "" : "&match_mode=ranked";
-    const url = `${ANALYTICS}${path}${path.includes("?") ? "&" : "?"}min_unix_timestamp=${since}${mode}`;
+    const q = new URLSearchParams({ min_unix_timestamp: String(since), game_mode: "normal" });
+    if (!path.includes("match_mode=")) q.set("match_mode", "ranked,unranked");
+    if (!path.includes("min_matches=") && MIN_MATCHES.some((e) => path.startsWith(e))) q.set("min_matches", "1");
+    const url = `${ANALYTICS}${path}${path.includes("?") ? "&" : "?"}${q.toString().replace(/%2C/g, ",")}`;
     const res = await fetch(url, { next: { revalidate: 6 * 3600 } });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     return await res.json();

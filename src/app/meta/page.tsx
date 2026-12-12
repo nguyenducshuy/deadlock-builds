@@ -8,7 +8,7 @@ export const revalidate = 21600;
 
 export const metadata: Metadata = {
   title: "Meta",
-  description: "Tier tướng, souls và sát thương đi đường, chỉ số trung bình mỗi trận của mọi tướng Deadlock.",
+  description: "Tier tướng, souls và sát thương đi đường, chỉ số trung bình mỗi trận của mọi tướng Deadlock (trận rank và đánh thường từ bản 31-10-2026).",
 };
 
 export default async function MetaPage() {

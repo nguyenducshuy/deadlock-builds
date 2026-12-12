@@ -46,7 +46,7 @@ const byDmg = (a: MatchupRow, b: MatchupRow) => (b.dmg ?? 0) - (a.dmg ?? 0);
 const stat = (r: Num, k: string) => (r.stats as Num | undefined)?.[k] as Num | undefined;
 
 /**
- * Số liệu counter / duo của một tướng từ deadlock-api (từ bản lớn gần nhất, tối đa 30 ngày; mọi rank).
+ * Số liệu counter / duo của một tướng từ deadlock-api (từ mốc số liệu bản 31-10; mọi rank, cả đánh thường).
  * Trong Deadlock mỗi đường có 2 người mỗi bên, nên số liệu đi đường là của cả cặp.
  */
 export async function getMatchups(heroId: number): Promise<Matchups | null> {

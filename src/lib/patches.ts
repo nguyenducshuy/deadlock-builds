@@ -99,7 +99,7 @@ export type Block = { t: "p" | "h" | "li"; text: string } | { t: "img"; src: str
 type Raw = Record<string, unknown>;
 const str = (v: unknown) => (typeof v === "string" ? v : "");
 
-/** Ghi chú dài cỡ này trở lên = bản lớn (khớp với mốc tính số liệu trong deadlock.ts) */
+/** Ghi chú dài cỡ này trở lên = bản lớn */
 const BIG_PATCH_CHARS = 15000;
 
 // ---------------- HTML → các dòng ----------------

@@ -74,7 +74,7 @@ function finish(a: Acc): LaneVs {
 }
 
 /**
- * Cặp ta đấu cặp địch ở từng đường (trận rank từ mốc số liệu). Mỗi bên 1–2 tướng: 2 tướng = đúng cặp đó,
+ * Cặp ta đấu cặp địch ở từng đường (trận rank và đánh thường từ mốc số liệu). Mỗi bên 1–2 tướng: 2 tướng = đúng cặp đó,
  * 1 tướng = mọi cặp có tướng đó, bỏ trống = mọi cặp. Trả về 3 đường (Green, Blue, Yellow) và dòng gộp (lane 0).
  * null khi API lỗi.
  */

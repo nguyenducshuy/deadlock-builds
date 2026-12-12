@@ -254,7 +254,7 @@ export function DuoVsDuo({ heroes }: { heroes: MetaHero[] }) {
       <div>
         <h2 className="font-display text-2xl text-white">Cặp đấu cặp</h2>
         <p className="text-sm text-text/60">
-          Chọn cặp của bạn và cặp địch để xem đi đường ở từng đường (trận rank, đọc ở phút 15). Chỉ chọn 1 tướng một bên = gộp mọi đồng đội của tướng đó.
+          Chọn cặp của bạn và cặp địch để xem đi đường ở từng đường (trận rank và đánh thường, đọc ở phút 15). Chỉ chọn 1 tướng một bên = gộp mọi đồng đội của tướng đó.
         </p>
       </div>
 
