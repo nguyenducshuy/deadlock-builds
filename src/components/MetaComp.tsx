@@ -6,6 +6,9 @@ import { compact } from "@/lib/usage";
 import { useStatsMode } from "./StatsMode";
 import type { Comp, LanePair, PairWL, WL } from "@/lib/comp";
 import { LANES } from "@/lib/lanes";
+import type { CompRow } from "@/lib/compTiers";
+import type { Tier } from "@/lib/meta";
+import { TIER_COLOR, TierBadge } from "./TierBadge";
 import type { MetaHero } from "@/lib/meta";
 import { Face } from "./MetaDuos";
 
@@ -106,7 +109,47 @@ const laneOf = (id: number) => LANES.find((l) => l.id === id);
 const signed = (v: number) => `${v > 0 ? "+" : v < 0 ? "−" : ""}${Math.abs(v).toLocaleString("vi-VN", { maximumFractionDigits: 0 })}`;
 
 /** Cách chia cặp + xếp đường đề xuất cho một đội (4 hoặc 6 tướng) */
-function LanePlan({ title, plan, by, color }: { title: string; plan: LanePair[] | null; by: Map<number, MetaHero>; color: string }) {
+const pp = (v: number) => `${v > 0 ? "+" : v < 0 ? "−" : ""}${Math.abs(v).toLocaleString("vi-VN", { maximumFractionDigits: 1 })}`;
+const pmTxt = (v: number) => `±${(v * 100).toLocaleString("vi-VN", { maximumFractionDigits: 0 })}`;
+
+/** Dải Thắng / Hoà / Thua đường ở phút 15 */
+function LaneBar({ w, d, l }: { w: number; d: number; l: number }) {
+  const parts = [
+    { v: w, c: "var(--color-lane-win)", t: "Thắng" },
+    { v: d, c: "var(--color-lane-draw)", t: "Hoà" },
+    { v: l, c: "var(--color-lane-loss)", t: "Thua" },
+  ];
+  return (
+    <div>
+      <div className="flex h-2 overflow-hidden rounded-full bg-white/5">
+        {parts.map((p) => (
+          <span key={p.t} style={{ width: `${p.v * 100}%`, background: p.c }} />
+        ))}
+      </div>
+      <div className="mt-0.5 flex justify-between text-[10px] font-bold tabular-nums">
+        {parts.map((p) => (
+          <span key={p.t} style={{ color: p.c }}>
+            {p.t} {pct(p.v)}
+          </span>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+/** Một con số có nhãn nhỏ phía trên */
+function Stat({ label, children, sub }: { label: string; children: React.ReactNode; sub?: React.ReactNode }) {
+  return (
+    <div className="min-w-0">
+      <p className="text-[10px] uppercase tracking-wider text-text/50">{label}</p>
+      <p className="font-display text-xl leading-tight tabular-nums">{children}</p>
+      {sub && <p className="text-[10px] tabular-nums text-text/45">{sub}</p>}
+    </div>
+  );
+}
+
+/** Cách chia cặp + xếp đường đề xuất cho một đội (4 hoặc 6 tướng); có đội địch thì mỗi đường là cặp đấu cặp */
+function LanePlan({ title, hint, plan, by, color }: { title: string; hint: string; plan: LanePair[] | null; by: Map<number, MetaHero>; color: string }) {
   if (!plan) return null;
   return (
     <div className="overflow-hidden rounded-xl bg-black/25 ring-1 ring-white/[0.07]">
@@ -114,26 +157,82 @@ function LanePlan({ title, plan, by, color }: { title: string; plan: LanePair[] 
         <h3 className="text-sm font-bold" style={{ color }}>
           {title}
         </h3>
-        <p className="text-[11px] text-text/50">Chọn cách chia cặp + đường có tổng tỉ lệ thắng cả trận cao nhất cho cả đội</p>
+        <p className="text-[11px] text-text/50">{hint}</p>
       </div>
       <ul className="divide-y divide-white/[0.05]">
         {plan.map((p) => {
           const ln = laneOf(p.lane)!;
+          const h = p.head;
           return (
-            <li key={`${p.a}-${p.b}`} className="space-y-2 px-3.5 py-3" style={{ boxShadow: `inset 3px 0 0 ${ln.color}` }}>
-              <div className="flex items-center gap-2.5">
+            <li key={`${p.a}-${p.b}`} className="space-y-2.5 px-3.5 py-3" style={{ boxShadow: `inset 3px 0 0 ${ln.color}` }}>
+              {/* Cặp (bên trái) — đường — cặp địch cùng đường (bên phải); hẹp thì xuống hai dòng */}
+              <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1.5">
+                <span className="flex min-w-[12rem] flex-1 items-center gap-2.5">
                 <span className="flex shrink-0 -space-x-1.5">
                   <Face h={by.get(p.a)} size="h-9 w-9" ring={ln.color} />
                   <Face h={by.get(p.b)} size="h-9 w-9" ring={ln.color} />
                 </span>
-                <span className="min-w-0 flex-1 truncate text-sm font-bold text-white">
-                  {by.get(p.a)?.name} + {by.get(p.b)?.name}
+                <span className="min-w-0 flex-1">
+                  <span className="block truncate text-sm font-bold text-white">
+                    {by.get(p.a)?.name} + {by.get(p.b)?.name}
+                  </span>
+                  <span className="text-[11px] text-text/55" title="Tỉ lệ thắng thật của cặp (cả 3 đường) trừ mức kỳ vọng từ tỉ lệ thắng riêng của hai tướng">
+                    Độ hợp <b className={`whitespace-nowrap ${p.synergy >= 1 ? "text-win-hi" : p.synergy <= -1 ? "text-win-lo" : "text-text/80"}`}>{pp(p.synergy)} điểm %</b>
+                  </span>
                 </span>
+                </span>
+                <span className="ml-auto flex items-center gap-2">
                 <span className="shrink-0 rounded-md px-2 py-0.5 text-xs font-black uppercase tracking-wider text-[#0b0d0d]" style={{ background: ln.color }}>
-                  Đi {ln.name}
+                  {ln.name}
+                </span>
+                {h && (
+                  <>
+                    <span className="text-xs font-bold text-text/45">gặp</span>
+                    <span className="min-w-0 text-right">
+                      <span className="block truncate text-sm font-bold text-white">
+                        {by.get(h.enemy[0])?.name} + {by.get(h.enemy[1])?.name}
+                      </span>
+                    </span>
+                    <span className="flex shrink-0 -space-x-1.5">
+                      <Face h={by.get(h.enemy[0])} size="h-9 w-9" ring="var(--color-q-bad)" />
+                      <Face h={by.get(h.enemy[1])} size="h-9 w-9" ring="var(--color-q-bad)" />
+                    </span>
+                  </>
+                )}
                 </span>
               </div>
-              {/* Cặp này ở cả 3 đường: thắng cả trận, số trận, souls hơn / kém cặp địch ở phút 15; đường đề xuất có viền */}
+
+              {h && (
+                <div className="space-y-2 rounded-lg bg-white/[0.03] px-3 py-2.5">
+                  <div className="grid grid-cols-2 gap-3">
+                    <Stat label="Thắng cả trận dự kiến" sub={`${pmTxt(h.pm)} điểm % (95%)`}>
+                      <span style={{ color: winColor(h.win) }}>{pct(h.win)}</span>
+                    </Stat>
+                    <Stat label="Souls phút 15 dự kiến">
+                      <span className={h.souls >= 0 ? "text-lane-win" : "text-win-lo"}>{signed(h.souls)}</span>
+                    </Stat>
+                  </div>
+                  <LaneBar w={h.laneWin} d={h.laneDraw} l={h.laneLoss} />
+                  <p className="text-[11px] leading-snug text-text/60">
+                    {h.direct ? (
+                      <>
+                        Đã gặp nhau <b className="text-white">{num(h.direct.matches)}</b> trận (mọi đường), thắng{" "}
+                        <b style={{ color: winColor(rate(h.direct)) }}>{pct(rate(h.direct))}</b>
+                        {h.direct.sample > 0 && (
+                          <>
+                            {" "}· phút 15: souls <b className="text-white">{signed(h.direct.souls)}</b>, hạ gục <b className="text-white">{pp(h.direct.kills)}</b>, bị hạ{" "}
+                            <b className="text-white">{pp(h.direct.deaths)}</b>, sát thương <b className="text-white">{signed(h.direct.damage)}</b>
+                          </>
+                        )}
+                      </>
+                    ) : (
+                      "Hai cặp chưa gặp nhau trận nào — dự kiến từ sức từng cặp và 4 cặp 1 đấu 1 cùng đường."
+                    )}
+                  </p>
+                </div>
+              )}
+
+              {/* Cặp này ở cả 3 đường, gặp mọi đối thủ; đường được xếp có viền */}
               <div className="grid grid-cols-3 gap-1.5">
                 {p.byLane.map((l) => {
                   const o = laneOf(l.lane)!;
@@ -147,6 +246,7 @@ function LanePlan({ title, plan, by, color }: { title: string; plan: LanePair[] 
                         background: `color-mix(in srgb, ${o.color} ${on ? 16 : 7}%, transparent)`,
                         boxShadow: on ? `inset 0 0 0 1.5px ${o.color}` : undefined,
                       }}
+                      title={`${o.name}, gặp mọi đối thủ: thắng cả trận ${pct(w)} ${pmTxt(l.pm)} · thắng đường phút 15 (bỏ hoà) ${pct(l.laneWin)} · souls ${signed(l.souls)}`}
                     >
                       <p className="text-[10px] font-black uppercase tracking-wider" style={{ color: o.color }}>
                         {o.name}
@@ -154,10 +254,14 @@ function LanePlan({ title, plan, by, color }: { title: string; plan: LanePair[] 
                       </p>
                       <p className="font-display text-lg tabular-nums" style={{ color: l.matches ? winColor(w) : undefined }}>
                         {l.matches ? pct(w) : "—"}
+                        {l.matches > 0 && <span className="ml-0.5 font-sans text-[10px] text-text/45">{pmTxt(l.pm)}</span>}
                       </p>
                       <p className="text-[10px] tabular-nums text-text/50">{l.matches ? `${compact(l.matches)} trận` : "chưa có trận"}</p>
-                      {l.matches > 0 && (
-                        <p className={`text-[10px] tabular-nums ${l.souls >= 0 ? "text-lane-win" : "text-win-lo"}`}>{signed(l.souls)} souls ph.15</p>
+                      {l.sample > 0 && (
+                        <p className="text-[10px] tabular-nums text-text/60">
+                          đường <b style={{ color: winColor(l.laneWin) }}>{pct(l.laneWin)}</b> ·{" "}
+                          <span className={l.souls >= 0 ? "text-lane-win" : "text-win-lo"}>{signed(l.souls)}</span>
+                        </p>
                       )}
                     </div>
                   );
@@ -275,6 +379,7 @@ function TeamStats({ ally, enemy, by }: { ally: number[]; enemy: number[]; by: M
   const avg = (hs: MetaHero[], f: (h: MetaHero) => number) => (hs.length ? hs.reduce((s, h) => s + f(h), 0) / hs.length : 0);
   const rowsDef: { label: string; f: (hs: MetaHero[]) => number; fmt: (v: number) => string; lower?: boolean }[] = [
     { label: "Tỉ lệ thắng", f: (hs) => avg(hs, (h) => h.win), fmt: pct },
+    { label: "Thắng đường phút 15 (bỏ hoà)", f: (hs) => avg(hs, (h) => (h.lane && h.lane.win + h.lane.loss > 0 ? h.lane.win / (h.lane.win + h.lane.loss) : 0.5)), fmt: pct },
     { label: "Sát thương lên tướng", f: (hs) => avg(hs, (h) => h.playerDamage), fmt: (v) => compact(v) },
     { label: "Sát thương nhận", f: (hs) => avg(hs, (h) => h.damageTaken), fmt: (v) => compact(v), lower: true },
     { label: "Hạ gục", f: (hs) => avg(hs, (h) => h.kills), fmt: (v) => num(v, 1) },
@@ -318,6 +423,132 @@ function TeamStats({ ally, enemy, by }: { ally: number[]; enemy: number[]; by: M
     </div>
   );
 }
+
+type TierData = { tiers: { tier: Tier; count: number; rows: CompRow[] }[]; total: number; min: number };
+
+/**
+ * Bảng tier đội hình đủ 6 tướng. Lọc theo tướng đội bạn đang chọn (1–5 tướng = đội hình có các tướng đó).
+ * Bấm một đội hình để đưa vào đội bạn.
+ */
+function CompTiers({ filter, by, onPick }: { filter: number[]; by: Map<number, MetaHero>; onPick: (ids: number[]) => void }) {
+  const statsMode = useStatsMode();
+  const co = filter.length >= 1 && filter.length <= 5 ? [...filter].sort((a, b) => a - b) : [];
+  const q = `${co.length ? `co=${co.join(",")}&` : ""}mode=${statsMode}`;
+  const [data, setData] = useState<{ q: string; v: TierData } | null>(null);
+  const [error, setError] = useState(false);
+  const [tier, setTier] = useState<Tier>("S+");
+  const [more, setMore] = useState(false);
+  const cache = useRef(new Map<string, TierData>());
+  useEffect(() => {
+    const hit = cache.current.get(q);
+    if (hit) return setData({ q, v: hit });
+    setError(false);
+    const ctl = new AbortController();
+    const t = setTimeout(() => {
+      fetch(`/api/comp-tiers?${q}`, { signal: ctl.signal })
+        .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
+        .then((v: TierData) => {
+          cache.current.set(q, v);
+          setData({ q, v });
+        })
+        .catch((e) => e.name !== "AbortError" && setError(true));
+    }, 300);
+    return () => {
+      clearTimeout(t);
+      ctl.abort();
+    };
+  }, [q]);
+  const d = data?.v ?? null;
+  const cur = d?.tiers.find((t) => t.tier === tier);
+  const rows = cur ? (more ? cur.rows : cur.rows.slice(0, 10)) : [];
+  return (
+    <section className="paper space-y-3 rounded-2xl p-4">
+      <div className="flex flex-wrap items-baseline justify-between gap-x-3">
+        <h2 className="font-display text-2xl text-white">
+          Tier đội hình 6 tướng
+          {co.length > 0 && (
+            <span className="ml-2 font-sans text-sm font-semibold text-text/60">có {co.map((id) => by.get(id)?.name).join(", ")}</span>
+          )}
+        </h2>
+        <span className="text-xs text-text/50">
+          {d ? `${num(d.total)} đội hình từ ${d.min} trận` : ""} · tier theo tỉ lệ thắng đã kéo về 50% khi ít trận (S+ ≥ 54% · S ≥ 52% · A ≥ 50% · B ≥ 48% · C ≥ 46%)
+        </span>
+      </div>
+      <p className="text-xs text-text/55">Chọn 1–5 tướng ở đội bạn để xem đội hình có các tướng đó · bấm một đội hình để đưa vào đội bạn. Mỗi tier xếp đội hình nhiều trận nhất trước.</p>
+
+      <div className="flex flex-wrap gap-1.5" role="tablist" aria-label="Chọn tier">
+        {(d?.tiers ?? (["S+", "S", "A", "B", "C", "D"] as Tier[]).map((t) => ({ tier: t, count: 0, rows: [] }))).map((t) => (
+          <button
+            key={t.tier}
+            type="button"
+            role="tab"
+            aria-selected={tier === t.tier}
+            onClick={() => {
+              setTier(t.tier);
+              setMore(false);
+            }}
+            className={`flex items-center gap-2 rounded-lg px-2.5 py-1.5 text-sm font-bold transition ${tier === t.tier ? "bg-white/12 ring-1" : "bg-white/[0.04] hover:bg-white/[0.08]"}`}
+            style={tier === t.tier ? { boxShadow: `inset 0 0 0 1.5px ${TIER_COLOR[t.tier]}` } : undefined}
+          >
+            <TierBadge tier={t.tier} basis="theo tỉ lệ thắng của đội hình" />
+            <span className="tabular-nums text-text/70">{d ? num(t.count) : "…"}</span>
+          </button>
+        ))}
+      </div>
+
+      {error ? (
+        <p className="text-sm text-win-lo">Không tải được số liệu từ deadlock-api. Hãy thử lại sau ít phút.</p>
+      ) : !d || data?.q !== q ? (
+        <div className="h-40 animate-pulse rounded-xl bg-white/[0.03]" aria-busy />
+      ) : !rows.length ? (
+        <p className="text-sm text-text/50">Không có đội hình nào ở tier này.</p>
+      ) : (
+        <>
+          <ul className="divide-y divide-white/[0.05] overflow-hidden rounded-xl bg-black/25 ring-1 ring-white/[0.07]">
+            {rows.map((r) => {
+              const w = r.wins / r.matches;
+              return (
+                <li key={r.ids.join("-")}>
+                  <button
+                    type="button"
+                    onClick={() => onPick(r.ids)}
+                    title="Đưa đội hình này vào đội bạn"
+                    className="flex w-full flex-wrap items-center gap-x-3 gap-y-1.5 px-3 py-2 text-left hover:bg-white/[0.04]"
+                  >
+                    <TierBadge tier={r.tier} basis="theo tỉ lệ thắng của đội hình" />
+                    <span className="flex gap-1">
+                      {r.ids.map((id) => (
+                        <span key={id} title={by.get(id)?.name}>
+                          <Face h={by.get(id)} size="h-8 w-8 sm:h-9 sm:w-9" ring={co.includes(id) ? SIDE.ta.color : undefined} />
+                        </span>
+                      ))}
+                    </span>
+                    <span className="hidden min-w-0 flex-1 truncate text-xs text-text/60 lg:block">{r.ids.map((id) => by.get(id)?.name).join(" · ")}</span>
+                    <span className="ml-auto text-right leading-tight">
+                      <span className="block text-sm font-bold tabular-nums" style={{ color: winColor(w) }}>
+                        {pct(w)} <span className="text-[10px] font-normal text-text/45">{pmTxt(pm95(w, r.matches))}</span>
+                      </span>
+                      <span className="block text-[11px] tabular-nums text-text/45">
+                        {num(r.wins)} / {num(r.matches)} trận
+                      </span>
+                    </span>
+                  </button>
+                </li>
+              );
+            })}
+          </ul>
+          {cur && cur.rows.length > 10 && (
+            <button type="button" className="btn w-full" onClick={() => setMore((v) => !v)}>
+              {more ? "Thu gọn" : `Xem thêm (${cur.rows.length - 10} đội hình nhiều trận nhất tiếp theo)`}
+            </button>
+          )}
+        </>
+      )}
+    </section>
+  );
+}
+
+const pm95 = (p: number, m: number) => (m > 0 ? 1.96 * Math.sqrt((p * (1 - p)) / m) : 0.5);
 
 /** Chọn tối đa 6 tướng mỗi đội: tỉ lệ thắng của đúng đội hình, các cặp đi chung, đối đầu từng tướng, chỉ số cả đội */
 export function MetaComp({ heroes }: { heroes: MetaHero[] }) {
@@ -401,6 +632,7 @@ export function MetaComp({ heroes }: { heroes: MetaHero[] }) {
   const d = data;
 
   return (
+    <div className="space-y-6">
     <section className="paper space-y-4 rounded-2xl p-4">
       <div className="flex flex-wrap items-baseline justify-between gap-x-3">
         <h2 className="font-display text-2xl text-white">Đội hình đấu đội hình</h2>
@@ -473,9 +705,25 @@ export function MetaComp({ heroes }: { heroes: MetaHero[] }) {
             <Big title={`Đội địch (${enemy.length} tướng)`} wl={d.enemy} color={SIDE.dich.color} />
           </div>
           {(d.allyLanes || d.enemyLanes) && (
-            <div className="grid gap-3 lg:grid-cols-2">
-              <LanePlan title="Chia đường đề xuất · đội bạn" plan={d.allyLanes} by={by} color={SIDE.ta.color} />
-              <LanePlan title="Chia đường đề xuất · đội địch" plan={d.enemyLanes} by={by} color={SIDE.dich.color} />
+            <div className={`grid gap-3 ${d.allyLanes?.some((p) => p.head) ? "xl:grid-cols-[3fr_2fr]" : "lg:grid-cols-2"}`}>
+              <LanePlan
+                title="Chia đường đề xuất · đội bạn"
+                hint={
+                  d.allyLanes?.some((p) => p.head)
+                    ? "Chọn cách chia có tổng tỉ lệ thắng cả trận dự kiến cao nhất khi từng cặp gặp đúng cặp địch cùng đường"
+                    : "Chọn cách chia cặp + đường có tổng tỉ lệ thắng cả trận cao nhất (gặp mọi đối thủ)"
+                }
+                plan={d.allyLanes}
+                by={by}
+                color={SIDE.ta.color}
+              />
+              <LanePlan
+                title="Đội địch có thể chia"
+                hint="Cách chia cặp + đường có tổng tỉ lệ thắng cả trận cao nhất (gặp mọi đối thủ)"
+                plan={d.enemyLanes}
+                by={by}
+                color={SIDE.dich.color}
+              />
             </div>
           )}
           <div className="grid gap-3 lg:grid-cols-2">
@@ -487,5 +735,20 @@ export function MetaComp({ heroes }: { heroes: MetaHero[] }) {
         </div>
       )}
     </section>
+    <CompTiers
+      filter={sel.ta}
+      by={by}
+      onPick={(ids) => {
+        const next = { ta: ids, dich: selRef.current.dich.filter((x) => !ids.includes(x)) };
+        selRef.current = next;
+        setSel(next);
+        if (next.dich.length < SIZE) {
+          activeRef.current = "dich";
+          setActive("dich");
+        }
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }}
+    />
+    </div>
   );
 }

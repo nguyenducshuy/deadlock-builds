@@ -61,7 +61,7 @@ const TIER_CUTS: [Tier, number][] = [
   ["C", 4600],
 ];
 
-const tierOf = (win: number): Tier => TIER_CUTS.find(([, min]) => win * 10000 >= min)?.[0] ?? "D";
+export const tierOf = (win: number): Tier => TIER_CUTS.find(([, min]) => win * 10000 >= min)?.[0] ?? "D";
 
 /**
  * Tier đi đường theo tỉ lệ thắng đường thật (bỏ hoà, không làm tròn):

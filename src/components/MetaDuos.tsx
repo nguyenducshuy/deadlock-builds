@@ -203,7 +203,8 @@ function DuoChart({
                 onClick={() => setFocus(d)}
                 aria-label={`${by.get(d.a)?.name} + ${by.get(d.b)?.name}: ${signed(d.souls)} souls, thắng ${pct(d.win)}`}
                 className={`absolute -translate-x-1/2 -translate-y-1/2 rounded-full transition ${f ? "z-30 scale-125" : pic ? "z-20" : on ? "z-10" : "z-0"}`}
-                style={{ left: `${X(d.souls)}%`, top: `${Y(d.extra)}%`, opacity: on ? 1 : 0.12 }}
+                // Cặp "Bình thường" mờ hơn để bốn nhóm nổi lên
+                style={{ left: `${X(d.souls)}%`, top: `${Y(d.extra)}%`, opacity: !on ? 0.12 : d.kind === "even" && !pic && !f ? 0.4 : 1 }}
               >
                 {pic ? (
                   <Pair d={d} by={by} size="h-6 w-6 sm:h-8 sm:w-8" self={self} />
@@ -442,6 +443,11 @@ function HeroFilter({ heroes, value, onChange }: { heroes: MetaHero[]; value: nu
 
 // ---------------- Tab Cặp đi đường ----------------
 
+/** Số cặp hiện ở mỗi nhóm dưới biểu đồ */
+const TOP_N = 5;
+/** Thứ tự ô dưới biểu đồ theo đúng góc trên biểu đồ: trên trái, trên phải, dưới trái, dưới phải */
+const GRID: DuoKind[] = ["scales", "snowball", "struggles", "bully"];
+
 export function MetaDuos({ duos, heroes }: { duos: Duo[]; heroes: MetaHero[] }) {
   const by = useMemo(() => new Map(heroes.map((h) => [h.id, h])), [heroes]);
   const [sel, setSel] = useState<number[]>([]);
@@ -454,7 +460,7 @@ export function MetaDuos({ duos, heroes }: { duos: Duo[]; heroes: MetaHero[] }) 
     for (const kd of ORDER) {
       const inKind = shown.filter((d) => d.kind === kd);
       const solid = inKind.filter((d) => d.matches >= 3 * DUO_MIN_MATCHES);
-      out[kd] = (solid.length >= 3 ? solid : inKind).sort((a, b) => Math.abs(b.extra) - Math.abs(a.extra)).slice(0, 3);
+      out[kd] = (solid.length >= TOP_N ? solid : inKind).sort((a, b) => Math.abs(b.extra) - Math.abs(a.extra)).slice(0, TOP_N);
     }
     return out;
   }, [shown]);
@@ -484,37 +490,60 @@ export function MetaDuos({ duos, heroes }: { duos: Duo[]; heroes: MetaHero[] }) 
         }}
       />
 
-      <div className="grid gap-4 xl:grid-cols-[minmax(0,1fr)_300px]">
-        <div ref={chartRef} className="min-w-0 scroll-mt-32">
-          <DuoChart duos={duos} by={by} sel={sel} marked={marked} focus={focus} setFocus={setFocus} />
-        </div>
-        <aside className="grid gap-3 sm:grid-cols-2 xl:grid-cols-1 xl:content-start">
-          {ORDER.map((kd) => {
+      <div ref={chartRef} className="min-w-0 scroll-mt-32">
+        <DuoChart duos={duos} by={by} sel={sel} marked={marked} focus={focus} setFocus={setFocus} />
+      </div>
+
+      {/* Bốn nhóm, xếp đúng vị trí góc trên biểu đồ */}
+      <div>
+        <p className="mb-2 text-xs text-text/55">
+          Mỗi nhóm: {TOP_N} cặp lệch khỏi dự đoán nhiều nhất (trục dọc, ưu tiên cặp từ {(3 * DUO_MIN_MATCHES).toLocaleString("vi-VN")} trận). Nhóm theo souls phút 15
+          (hơn / kém từ {DUO_SOULS} souls) và thắng hơn / kém dự đoán từ {DUO_EXTRA} điểm %; dự đoán = tỉ lệ thắng mà mức souls đó thường mang lại.
+        </p>
+        <div className="grid gap-3 md:grid-cols-2">
+          {GRID.map((kd) => {
             const t = KIND[kd];
             return (
-              <section key={kd} className="paper rounded-xl p-3">
-                <div className="flex items-baseline justify-between">
+              <section key={kd} className="paper rounded-xl p-3" style={{ borderTop: `3px solid ${t.color}` }}>
+                <div className="flex items-baseline justify-between gap-2">
                   <h3 className="text-sm font-black uppercase tracking-wider" style={{ color: t.color }}>
                     {t.label}
+                    <span className="ml-2 font-sans text-xs font-normal normal-case tracking-normal text-text/55">{t.desc}</span>
                   </h3>
-                  <span className="text-sm font-bold text-text/70">{shown.filter((d) => d.kind === kd).length}</span>
+                  <span className="text-sm font-bold text-text/70" title="Số cặp trong nhóm">
+                    {shown.filter((d) => d.kind === kd).length}
+                  </span>
                 </div>
-                <p className="text-xs text-text/55">{t.desc}</p>
-                <div className="mt-2 space-y-1.5">
+                <div className="mt-2 grid grid-cols-[minmax(0,1fr)_64px_64px_56px] gap-x-2 px-2 text-[10px] font-semibold uppercase tracking-wider text-text/45">
+                  <span>Cặp</span>
+                  <span className="text-right">Souls 15&apos;</span>
+                  <span className="text-right">Hơn dự đoán</span>
+                  <span className="text-right">Thắng</span>
+                </div>
+                <div className="mt-1 space-y-1">
                   {top[kd].map((d) => (
                     <button
                       key={key(d)}
                       type="button"
-                      onClick={() => setFocus(d)}
+                      onClick={() => {
+                        setFocus(d);
+                        chartRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+                      }}
                       onPointerEnter={() => setFocus(d)}
-                      className="flex w-full items-center gap-2.5 rounded-lg border-l-2 bg-white/[0.03] px-2 py-1.5 text-left hover:bg-white/[0.07]"
-                      style={{ borderColor: t.color }}
+                      className="grid w-full grid-cols-[minmax(0,1fr)_64px_64px_56px] items-center gap-x-2 rounded-lg bg-white/[0.03] px-2 py-1.5 text-left hover:bg-white/[0.07]"
                     >
-                      <Pair d={d} by={by} />
-                      <span className="min-w-0 flex-1 truncate text-[13px] text-white">
-                        {by.get(d.a)?.name} + {by.get(d.b)?.name}
+                      <span className="flex min-w-0 items-center gap-2">
+                        <Pair d={d} by={by} />
+                        <span className="min-w-0 truncate text-[13px] text-white">
+                          {by.get(d.a)?.name} + {by.get(d.b)?.name}
+                          <span className="block text-[10px] tabular-nums text-text/45">{k(d.matches)} trận</span>
+                        </span>
                       </span>
-                      <span className={`text-xs font-bold tabular-nums ${d.souls >= 0 ? "text-lane-win" : "text-win-lo"}`}>{signed(d.souls)}</span>
+                      <span className={`text-right text-xs font-bold tabular-nums ${d.souls >= 0 ? "text-lane-win" : "text-win-lo"}`}>{signed(d.souls)}</span>
+                      <span className="text-right text-xs font-bold tabular-nums" style={{ color: t.color }}>
+                        {signed(d.extra, "%")}
+                      </span>
+                      <span className="text-right text-xs font-bold tabular-nums text-white">{pct(d.win)}</span>
                     </button>
                   ))}
                   {!top[kd].length && <p className="text-xs text-text/40">Không có cặp nào.</p>}
@@ -522,7 +551,7 @@ export function MetaDuos({ duos, heroes }: { duos: Duo[]; heroes: MetaHero[] }) 
               </section>
             );
           })}
-        </aside>
+        </div>
       </div>
 
       <section>
