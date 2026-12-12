@@ -1,10 +1,11 @@
 "use client";
 
-import Link from "next/link";
 import { useMemo, useRef, useState } from "react";
 import { img } from "@/lib/img";
 import { compact } from "@/lib/usage";
 import { DUO_EXTRA, DUO_MIN_MATCHES, DUO_SOULS, type Duo, type DuoKind, type MetaHero } from "@/lib/meta";
+import { TIERS, type Tier } from "@/lib/tiers";
+import { TIER_COLOR, TierBadge } from "./TierBadge";
 
 const KIND: Record<DuoKind, { label: string; desc: string; color: string; zone?: string }> = {
   snowball: { label: "Mạnh cả trận", desc: "Thắng đường, thắng luôn cả trận", color: "var(--color-q-good)", zone: "color-mix(in srgb, var(--color-q-good) 9%, transparent)" },
@@ -255,148 +256,117 @@ function DuoChart({
   );
 }
 
-// ---------------- Bảng cặp ----------------
+// ---------------- Tier cặp: theo winrate / theo laning (như màn chọn tướng) ----------------
 
-type Col = { key: string; label: string; get: (d: Duo) => number; title?: string };
-const COLS: Col[] = [
-  { key: "matches", label: "Trận", get: (d) => d.matches },
-  { key: "win", label: "Thắng", get: (d) => d.win },
-  { key: "souls", label: "Souls phút 15", get: (d) => d.souls, title: "Souls cả cặp hơn cặp địch ở phút 15" },
-  { key: "extra", label: "Hơn dự đoán", get: (d) => d.extra, title: "Tỉ lệ thắng hơn các cặp có cùng mức souls ở phút 15 (điểm %)" },
-];
-const PAGE = 25;
+type Basis = "win" | "lane";
+/** Số cặp hiện mỗi tier trước khi bấm "Xem thêm" */
+const PER_TIER = 12;
 
-function DuoTable({ duos: all, by, heroes, onPick }: { duos: Duo[]; by: Map<number, MetaHero>; heroes: MetaHero[]; onPick: (d: Duo) => void }) {
-  // Bộ lọc tướng riêng của bảng (không dính bộ lọc biểu đồ phía trên)
-  const [sel, setSel] = useState<number[]>([]);
-  const duos = useMemo(() => all.filter((d) => matchSel(d, sel)), [all, sel]);
-  const [sort, setSort] = useState<{ key: string; dir: 1 | -1 }>({ key: "win", dir: -1 });
-  const [kind, setKind] = useState<DuoKind | "all">("all");
-  const [shown, setShown] = useState(PAGE);
-  const col = COLS.find((c) => c.key === sort.key)!;
-  const list = useMemo(
-    () => duos.filter((d) => kind === "all" || d.kind === kind).sort((a, b) => (col.get(a) - col.get(b)) * sort.dir),
-    [duos, kind, col, sort.dir],
-  );
-  const winMax = Math.max(...duos.map((d) => Math.abs(d.win - 0.5)), 0.01);
-
+/** Ô một cặp: ảnh + tên, winrate và laning tô màu theo tier của mình, souls phút 15, số trận */
+function DuoTierCard({ d, by, basis, onPick }: { d: Duo; by: Map<number, MetaHero>; basis: Basis; onPick: (d: Duo) => void }) {
   return (
-    <div>
-      <div className="mb-3">
-        <HeroFilter
-          heroes={heroes}
-          value={sel}
-          onChange={(v) => {
-            setSel(v);
-            setShown(PAGE);
-          }}
-        />
-      </div>
-      <div className="mb-3 flex flex-wrap gap-1.5">
-        {(["all", ...ORDER, "even"] as const).map((x) => {
-          const on = kind === x;
-          const c = x === "all" ? "#d6aa54" : KIND[x].color;
+    <button
+      type="button"
+      onClick={() => onPick(d)}
+      title="Xem cặp này trên biểu đồ"
+      className="flex min-w-0 items-center gap-2.5 rounded-lg bg-white/[0.03] px-2.5 py-2 text-left ring-1 ring-white/[0.06] hover:bg-white/[0.07]"
+    >
+      <span className="flex shrink-0 -space-x-2">
+        <Face h={by.get(d.a)} size="h-9 w-9" ring={TIER_COLOR[basis === "win" ? d.tier : d.laneTier]} />
+        <Face h={by.get(d.b)} size="h-9 w-9" ring={TIER_COLOR[basis === "win" ? d.tier : d.laneTier]} />
+      </span>
+      <span className="min-w-0 flex-1">
+        <span className="block truncate text-[13px] font-bold text-white">
+          {by.get(d.a)?.name} + {by.get(d.b)?.name}
+        </span>
+        <span className="block text-[10.5px] tabular-nums text-text/45">
+          {k(d.matches)} trận · <span className={d.souls >= 0 ? "text-lane-win" : "text-win-lo"}>{signed(d.souls)}</span> souls 15&apos;
+        </span>
+      </span>
+      {/* HUD nhỏ: Winrate | Laning, mỗi ô màu theo tier riêng; ô đang xếp theo to hơn */}
+      <span className="grid shrink-0 grid-cols-2 gap-2 text-right leading-tight">
+        {(["win", "lane"] as const).map((b) => {
+          const v = b === "win" ? d.win : d.laneWin;
+          const t = b === "win" ? d.tier : d.laneTier;
           return (
-            <button
-              key={x}
-              type="button"
-              onClick={() => {
-                setKind(x);
-                setShown(PAGE);
-              }}
-              aria-pressed={on}
-              className={`rounded-full border px-3 py-1 text-xs font-bold transition ${on ? "text-[#121514]" : "text-text/75 hover:text-white"}`}
-              style={{ borderColor: on ? c : "rgba(255,255,255,0.12)", background: on ? c : "transparent" }}
-            >
-              {x === "all" ? "Tất cả" : KIND[x].label} <span className="opacity-70">{x === "all" ? duos.length : duos.filter((d) => d.kind === x).length}</span>
-            </button>
+            <span key={b} className={b === basis ? "" : "opacity-70"}>
+              <span className="block text-[9px] font-bold uppercase tracking-wider text-text/45">{b === "win" ? "Winrate" : "Laning"}</span>
+              <span className={`block font-bold tabular-nums ${b === basis ? "text-[15px]" : "text-xs"}`} style={{ color: TIER_COLOR[t] }}>
+                {pct(v)}
+              </span>
+            </span>
           );
         })}
+      </span>
+    </button>
+  );
+}
+
+function DuoTiers({ duos, by, onPick }: { duos: Duo[]; by: Map<number, MetaHero>; onPick: (d: Duo) => void }) {
+  const [basis, setBasis] = useState<Basis>("win");
+  const [open, setOpen] = useState<Partial<Record<Tier, boolean>>>({});
+  const groups = useMemo(
+    () =>
+      TIERS.map((t) => ({
+        tier: t,
+        list: duos.filter((d) => (basis === "win" ? d.tier : d.laneTier) === t).sort((a, b) => (basis === "win" ? b.win - a.win : b.laneWin - a.laneWin)),
+      })),
+    [duos, basis],
+  );
+  return (
+    <div className="paper space-y-4 rounded-2xl p-4">
+      <div className="flex flex-wrap items-end justify-between gap-3">
+        <div role="tablist" aria-label="Xếp tier cặp theo" className="flex gap-5">
+          {(
+            [
+              ["win", "Theo winrate"],
+              ["lane", "Theo laning"],
+            ] as const
+          ).map(([id, label]) => (
+            <button
+              key={id}
+              type="button"
+              role="tab"
+              aria-selected={basis === id}
+              onClick={() => setBasis(id)}
+              className={`border-b-2 pb-1 font-display text-xl uppercase tracking-wide transition ${basis === id ? "border-gold text-white" : "border-transparent text-white/40 hover:text-white/70"}`}
+            >
+              {label}
+            </button>
+          ))}
+        </div>
+        <p className="text-xs text-text/50">
+          {basis === "win"
+            ? "Tỉ lệ thắng cả trận khi đi chung đường · S+ ≥ 54% · S ≥ 52% · A ≥ 50% · B ≥ 48% · C ≥ 46%"
+            : "Tỉ lệ thắng đường phút 15 (bỏ hoà, lệch dưới 2.000 souls là hoà) · S+ ≥ 60% · S ≥ 55% · A ≥ 50% · B ≥ 45% · C ≥ 40%"}
+          {` · cặp từ ${DUO_MIN_MATCHES.toLocaleString("vi-VN")} trận`}
+        </p>
       </div>
-      <div className="paper overflow-x-auto rounded-2xl">
-        <table className="w-full min-w-[680px] text-sm">
-          <thead>
-            <tr className="border-b border-white/10 text-left text-[11px] font-bold uppercase tracking-wider text-text/55">
-              <th className="px-4 py-3">Cặp</th>
-              <th className="px-3 py-3">Kiểu</th>
-              {COLS.map((c) => (
-                <th key={c.key} className="px-3 py-3" aria-sort={sort.key === c.key ? (sort.dir === 1 ? "ascending" : "descending") : undefined}>
-                  <button
-                    type="button"
-                    title={c.title}
-                    onClick={() => setSort((s) => ({ key: c.key, dir: s.key === c.key ? (-s.dir as 1 | -1) : -1 }))}
-                    className={`flex items-center gap-1 uppercase hover:text-white ${sort.key === c.key ? "text-white" : ""}`}
-                  >
-                    {c.label}
-                    <span className="text-[9px]">{sort.key === c.key ? (sort.dir === -1 ? "▼" : "▲") : ""}</span>
+      <div className="space-y-3">
+        {groups.map(({ tier, list }) =>
+          list.length ? (
+            <div key={tier} className="flex gap-3">
+              <div className="flex w-12 shrink-0 flex-col items-center gap-1 pt-1">
+                <TierBadge tier={tier} className="h-9 w-9 text-base" basis={basis === "win" ? "theo tỉ lệ thắng" : "theo thắng đường"} />
+                <span className="text-[11px] tabular-nums text-text/50">{list.length}</span>
+              </div>
+              <div className="min-w-0 flex-1">
+                <div className="grid gap-1.5 sm:grid-cols-2 xl:grid-cols-3">
+                  {(open[tier] ? list : list.slice(0, PER_TIER)).map((d) => (
+                    <DuoTierCard key={key(d)} d={d} by={by} basis={basis} onPick={onPick} />
+                  ))}
+                </div>
+                {list.length > PER_TIER && (
+                  <button type="button" className="mt-1.5 text-xs font-semibold text-gold hover:underline" onClick={() => setOpen((o) => ({ ...o, [tier]: !o[tier] }))}>
+                    {open[tier] ? "Thu gọn" : `Xem thêm ${list.length - PER_TIER} cặp`}
                   </button>
-                </th>
-              ))}
-            </tr>
-          </thead>
-          <tbody>
-            {list.slice(0, shown).map((d, i) => {
-              const t = KIND[d.kind];
-              const A = by.get(d.a);
-              const B = by.get(d.b);
-              return (
-                <tr
-                  key={key(d)}
-                  onClick={() => onPick(d)}
-                  className={`cursor-pointer border-b border-white/5 hover:bg-white/[0.05] ${i % 2 ? "bg-white/[0.015]" : ""}`}
-                >
-                  <td className="px-4 py-2">
-                    <span className="flex items-center gap-3">
-                      <Pair d={d} by={by} size="h-8 w-8" />
-                      <span className="text-[13px] leading-tight">
-                        <Link href={A?.href ?? "#"} onClick={(e) => e.stopPropagation()} className="font-bold text-white hover:text-gold">
-                          {A?.name}
-                        </Link>
-                        <span className="text-text/40"> + </span>
-                        <Link href={B?.href ?? "#"} onClick={(e) => e.stopPropagation()} className="font-bold text-white hover:text-gold">
-                          {B?.name}
-                        </Link>
-                      </span>
-                    </span>
-                  </td>
-                  <td className="px-3 py-2">
-                    <span
-                      className="whitespace-nowrap rounded-full px-2 py-0.5 text-[11px] font-bold"
-                      style={{ color: d.kind === "even" ? "var(--color-q-even)" : t.color, background: d.kind === "even" ? "rgba(255,255,255,0.06)" : `color-mix(in srgb, ${t.color} 12%, transparent)` }}
-                    >
-                      {t.label}
-                    </span>
-                  </td>
-                  <td className="px-3 py-2 tabular-nums text-text/75">{k(d.matches)}</td>
-                  <td className="px-3 py-2">
-                    <span className="flex items-center gap-2 tabular-nums">
-                      <b className="w-12" style={{ color: winColor(d.kind) }}>{pct(d.win)}</b>
-                      <span className="relative h-1.5 w-16 rounded-full bg-white/10">
-                        <span
-                          className="absolute top-0 h-full rounded-full"
-                          style={{
-                            left: d.win >= 0.5 ? "50%" : `${50 - (Math.abs(d.win - 0.5) / winMax) * 50}%`,
-                            width: `${(Math.abs(d.win - 0.5) / winMax) * 50}%`,
-                            background: d.win >= 0.5 ? "var(--color-lane-win)" : "var(--color-lane-loss)",
-                          }}
-                        />
-                      </span>
-                    </span>
-                  </td>
-                  <td className={`px-3 py-2 font-bold tabular-nums ${d.souls >= 0 ? "text-lane-win" : "text-win-lo"}`}>{signed(d.souls)}</td>
-                  <td className={`px-3 py-2 font-bold tabular-nums ${d.extra >= 0 ? "text-win-hi" : "text-win-lo"}`}>{signed(d.extra, "%")}</td>
-                </tr>
-              );
-            })}
-          </tbody>
-        </table>
-        {!list.length && <p className="px-4 py-6 text-sm text-text/50">Không có cặp nào.</p>}
+                )}
+              </div>
+            </div>
+          ) : null,
+        )}
+        {!duos.length && <p className="text-sm text-text/50">Không có cặp nào.</p>}
       </div>
-      {shown < list.length && (
-        <button type="button" onClick={() => setShown((s) => s + PAGE * 2)} className="btn mt-3 w-full">
-          Xem thêm ({list.length - shown} cặp)
-        </button>
-      )}
     </div>
   );
 }
@@ -555,11 +525,11 @@ export function MetaDuos({ duos, heroes }: { duos: Duo[]; heroes: MetaHero[] }) 
       </div>
 
       <section>
-        <h2 className="mb-3 font-display text-2xl text-white">Bảng cặp đi đường</h2>
-        <DuoTable
-          duos={duos}
+        <h2 className="mb-1 font-display text-2xl text-white">Tier cặp đi đường</h2>
+        <p className="mb-3 text-sm text-text/60">{sel.length ? `Cặp có ${sel.map((id) => by.get(id)?.name).join(" + ")} (theo bộ lọc tướng ở trên).` : "Mọi cặp — chọn tướng ở bộ lọc phía trên để thu hẹp."}</p>
+        <DuoTiers
+          duos={shown}
           by={by}
-          heroes={sorted}
           onPick={(d) => {
             // Cặp không thuộc tướng đang lọc ở biểu đồ → bỏ lọc để thấy cặp đó
             if (!matchSel(d, sel)) setSel([]);

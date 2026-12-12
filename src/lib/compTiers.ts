@@ -7,9 +7,9 @@ export type CompRow = { ids: number[]; matches: number; wins: number; /** tỉ l
 
 /** Đội hình ít trận dễ lệch: kéo tỉ lệ thắng về 50% như thêm PRIOR trận hoà, rồi mới xếp tier */
 const PRIOR = 100;
-/** Không lọc tướng: chỉ lấy đội hình từ MIN_ALL trận (phản hồi ~1MB); có lọc tướng: từ MIN_FILTERED trận */
-const MIN_ALL = 50;
-const MIN_FILTERED = 20;
+/** Chỉ lấy đội hình từ 100 trận (ít hơn thì tỉ lệ thắng quá dao động) */
+const MIN_ALL = 100;
+const MIN_FILTERED = 100;
 /** Mỗi tier gửi về tối đa chừng này đội hình (nhiều trận nhất trong tier) */
 const PER_TIER = 40;
 const TIERS: Tier[] = ["S+", "S", "A", "B", "C", "D"];

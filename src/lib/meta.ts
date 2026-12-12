@@ -3,7 +3,8 @@ import { getAnalytics, getHeroes } from "./deadlock";
 import type { StatsMode } from "./statsMode";
 import { heroPath } from "./slug";
 
-export type Tier = "S+" | "S" | "A" | "B" | "C" | "D";
+import { laneTierOf, tierOf, type Tier } from "./tiers";
+export { laneTierOf, tierOf, type Tier } from "./tiers";
 
 export type LaneStats = {
   /** Souls của riêng tướng ở phút 15 (đã tách khỏi đồng đội cùng đường) */
@@ -49,35 +50,8 @@ type Raw = Record<string, unknown>;
 const n = (v: unknown) => (typeof v === "number" && Number.isFinite(v) ? v : 0);
 const rows = (v: unknown) => (Array.isArray(v) ? (v as Raw[]) : []);
 
-/**
- * Chia tier theo mốc tỉ lệ thắng thật (không làm tròn), đơn vị phần vạn để tránh lỗi số thực:
- * S+ ≥ 54% · S ≥ 52% · A ≥ 50% · B ≥ 48% · C ≥ 46% · D còn lại (mốc cứng: 53,99% vẫn là S).
- */
-const TIER_CUTS: [Tier, number][] = [
-  ["S+", 5400],
-  ["S", 5200],
-  ["A", 5000],
-  ["B", 4800],
-  ["C", 4600],
-];
-
-export const tierOf = (win: number): Tier => TIER_CUTS.find(([, min]) => win * 10000 >= min)?.[0] ?? "D";
-
-/**
- * Tier đi đường theo tỉ lệ thắng đường thật (bỏ hoà, không làm tròn):
- * S+ ≥ 60% · S ≥ 55% · A ≥ 50% · B ≥ 45% · C ≥ 40% · D còn lại.
- */
-const LANE_TIER_CUTS: [Tier, number][] = [
-  ["S+", 6000],
-  ["S", 5500],
-  ["A", 5000],
-  ["B", 4500],
-  ["C", 4000],
-];
-
 /** Tỉ lệ thắng đường, bỏ trận hoà (giống biểu đồ "Đầu game hay cuối game") */
 const laneWinOf = (l: LaneStats) => l.win / Math.max(1e-9, l.win + l.loss);
-const laneTierOf = (win: number): Tier => LANE_TIER_CUTS.find(([, min]) => win * 10000 >= min)?.[0] ?? "D";
 
 /** Tier của mọi tướng đang mở, theo tỉ lệ thắng từ mốc số liệu (bản 26-11) */
 export const getHeroTiers = cache(async (mode: StatsMode = "all"): Promise<Map<number, Tier>> => {
@@ -307,6 +281,11 @@ export type Duo = {
   /** Thắng hơn mức kỳ vọng từ lợi thế đường (điểm %) */
   extra: number;
   kind: DuoKind;
+  /** Tỉ lệ thắng đường phút 15 (bỏ hoà, hơn / kém từ LANE_DRAW_SOULS souls) */
+  laneWin: number;
+  /** Tier theo tỉ lệ thắng cả trận / theo thắng đường (cùng mốc với tier tướng) */
+  tier: Tier;
+  laneTier: Tier;
 };
 
 /** Ngưỡng phân nhóm: hơn/kém từ 400 souls ở phút 15, thắng hơn/kém kỳ vọng từ 4 điểm % */
@@ -343,6 +322,7 @@ export async function getDuos(mode: StatsMode = "all"): Promise<Duo[]> {
         m: n(r.matches_played),
         w: n(r.wins),
         d: n(r.net_worth_diff),
+        sd: n(((r.stats as Raw | undefined)?.net_worth as Raw | undefined)?.diff_std),
       };
     })
     .filter((r) => active.has(r.a) && active.has(r.b) && r.a !== r.b && r.m > 0);
@@ -368,7 +348,15 @@ export async function getDuos(mode: StatsMode = "all"): Promise<Duo[]> {
     .map((r) => {
       const win = r.w / r.m;
       const extra = (win - (base + slope * r.d)) * 100;
+      // Chênh souls ~ phân phối chuẩn → thắng / thua đường, bỏ hoà
+      const sd = Math.max(1, r.sd);
+      const lw = 1 - normCdf((LANE_DRAW_SOULS - r.d) / sd);
+      const ll = normCdf((-LANE_DRAW_SOULS - r.d) / sd);
+      const laneWin = lw + ll > 0 ? lw / (lw + ll) : 0.5;
       return {
+        laneWin,
+        tier: tierOf(win),
+        laneTier: laneTierOf(laneWin),
         a: r.a,
         b: r.b,
         matches: r.m,

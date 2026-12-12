@@ -7,7 +7,7 @@ import { useStatsMode } from "./StatsMode";
 import type { Comp, LanePair, PairWL, WL } from "@/lib/comp";
 import { LANES } from "@/lib/lanes";
 import type { CompRow } from "@/lib/compTiers";
-import type { Tier } from "@/lib/meta";
+import { laneTierOf, tierOf, type Tier } from "@/lib/tiers";
 import { TIER_COLOR, TierBadge } from "./TierBadge";
 import type { MetaHero } from "@/lib/meta";
 import { Face } from "./MetaDuos";
@@ -101,6 +101,69 @@ function Big({ title, wl, color }: { title: string; wl: WL | null; color?: strin
       ) : (
         <p className="mt-1 text-sm text-text/50">Chưa có trận nào</p>
       )}
+    </div>
+  );
+}
+
+/** Trung bình chỉ số từng tướng của một đội (bảng Meta: mọi trận của tướng, không riêng đội hình này) */
+function teamAvg(ids: number[], by: Map<number, MetaHero>) {
+  const hs = ids.map((id) => by.get(id)).filter((h): h is MetaHero => Boolean(h));
+  const avg = (f: (h: MetaHero) => number | null) => {
+    const v = hs.map(f).filter((x): x is number => x != null);
+    return v.length ? v.reduce((a, b) => a + b, 0) / v.length : null;
+  };
+  return {
+    win: avg((h) => h.win),
+    lane: avg((h) => (h.lane && h.lane.win + h.lane.loss > 0 ? h.lane.win / (h.lane.win + h.lane.loss) : null)),
+    pick: avg((h) => h.pick),
+    ban: avg((h) => h.ban),
+  };
+}
+
+/** Một ô HUD: nhãn, số to màu theo tier (nếu có), thanh, chú thích nhỏ */
+function HudCell({ label, value, tier, fill, sub, title }: { label: string; value: number | null; tier?: Tier | null; fill: number; sub?: string; title?: string }) {
+  const c = tier ? TIER_COLOR[tier] : "rgba(255,255,255,0.85)";
+  return (
+    <div className="min-w-0" title={title}>
+      <div className="flex items-center justify-between gap-1">
+        <span className="truncate text-[10px] font-bold uppercase tracking-[0.1em] text-white/55">{label}</span>
+        {tier && <TierBadge tier={tier} className="h-4 w-4 text-[10px]" />}
+      </div>
+      <p className="font-display text-xl leading-tight tabular-nums sm:text-2xl" style={{ color: c }}>
+        {value == null ? "—" : pct(value)}
+      </p>
+      <div className="mt-1 h-1.5 overflow-hidden rounded-full bg-white/10">
+        <div className="h-full rounded-full" style={{ width: `${Math.max(3, Math.min(100, fill * 100))}%`, background: c }} />
+      </div>
+      {sub && <p className="mt-0.5 truncate text-[10px] tabular-nums text-text/45">{sub}</p>}
+    </div>
+  );
+}
+
+/** HUD một đội (như bảng Winrate / Laning / Pick / Ban của trang tướng) */
+function TeamHud({ title, ids, wl, by, color }: { title: string; ids: number[]; wl: WL | null; by: Map<number, MetaHero>; color: string }) {
+  if (!ids.length) return null;
+  const a = teamAvg(ids, by);
+  const w = wl && wl.matches ? rate(wl) : null;
+  return (
+    <div className="flex-1 rounded-xl bg-black/40 px-3.5 py-3 ring-1 ring-white/10" style={{ borderTop: `3px solid ${color}` }}>
+      <p className="mb-2 text-[11px] font-black uppercase tracking-wider" style={{ color }}>
+        {title}
+      </p>
+      <div className="grid grid-cols-2 gap-x-4 gap-y-3 sm:grid-cols-5">
+        <HudCell
+          label="Đội hình"
+          value={w}
+          tier={w == null ? null : tierOf(w)}
+          fill={w == null ? 0 : (w - 0.4) / 0.3}
+          sub={wl ? (wl.matches ? `${num(wl.wins)} / ${num(wl.matches)} trận` : "chưa có trận") : undefined}
+          title="Tỉ lệ thắng của đúng các tướng này cùng một đội"
+        />
+        <HudCell label="Winrate TB" value={a.win} tier={a.win == null ? null : tierOf(a.win)} fill={a.win == null ? 0 : (a.win - 0.4) / 0.15} sub="trung bình từng tướng" title="Trung bình tỉ lệ thắng của từng tướng (mọi trận)" />
+        <HudCell label="Laning TB" value={a.lane} tier={a.lane == null ? null : laneTierOf(a.lane)} fill={a.lane == null ? 0 : (a.lane - 0.3) / 0.3} sub="thắng đường phút 15" title="Trung bình tỉ lệ thắng đường phút 15 (bỏ hoà) của từng tướng" />
+        <HudCell label="Pick TB" value={a.pick} fill={(a.pick ?? 0) / 0.5} sub="tỉ lệ chọn" />
+        <HudCell label="Ban TB" value={a.ban} fill={(a.ban ?? 0) / 0.25} sub="tỉ lệ cấm" />
+      </div>
     </div>
   );
 }
@@ -524,8 +587,28 @@ function CompTiers({ filter, by, onPick }: { filter: number[]; by: Map<number, M
                       ))}
                     </span>
                     <span className="hidden min-w-0 flex-1 truncate text-xs text-text/60 lg:block">{r.ids.map((id) => by.get(id)?.name).join(" · ")}</span>
-                    <span className="ml-auto text-right leading-tight">
-                      <span className="block text-sm font-bold tabular-nums" style={{ color: winColor(w) }}>
+                    {(() => {
+                      const t = teamAvg(r.ids, by);
+                      return (
+                        <span className="ml-auto grid grid-cols-2 gap-3 text-right leading-tight">
+                          <span title="Trung bình tỉ lệ thắng đường phút 15 (bỏ hoà) của từng tướng">
+                            <span className="block text-[9px] font-bold uppercase tracking-wider text-text/45">Laning TB</span>
+                            <span className="text-xs font-bold tabular-nums" style={{ color: t.lane == null ? undefined : TIER_COLOR[laneTierOf(t.lane)] }}>
+                              {t.lane == null ? "—" : pct(t.lane)}
+                            </span>
+                          </span>
+                          <span title="Trung bình tỉ lệ thắng của từng tướng (mọi trận)">
+                            <span className="block text-[9px] font-bold uppercase tracking-wider text-text/45">Winrate TB</span>
+                            <span className="text-xs font-bold tabular-nums" style={{ color: t.win == null ? undefined : TIER_COLOR[tierOf(t.win)] }}>
+                              {t.win == null ? "—" : pct(t.win)}
+                            </span>
+                          </span>
+                        </span>
+                      );
+                    })()}
+                    <span className="text-right leading-tight">
+                      <span className="block text-[9px] font-bold uppercase tracking-wider text-text/45">Winrate đội hình</span>
+                      <span className="block text-sm font-bold tabular-nums" style={{ color: TIER_COLOR[r.tier] }}>
                         {pct(w)} <span className="text-[10px] font-normal text-text/45">{pmTxt(pm95(w, r.matches))}</span>
                       </span>
                       <span className="block text-[11px] tabular-nums text-text/45">
@@ -699,11 +782,11 @@ export function MetaComp({ heroes }: { heroes: MetaHero[] }) {
         <p className="text-sm text-text/50">Đang tải…</p>
       ) : (
         <div className={`space-y-3 transition-opacity ${state === "loading" ? "opacity-50" : ""}`} aria-busy={state === "loading"}>
-          <div className="flex flex-col gap-3 sm:flex-row">
-            <Big title={`Đội bạn (${ally.length} tướng)`} wl={d.ally} color={SIDE.ta.color} />
-            <Big title="Đội bạn gặp đội địch" wl={d.versus} />
-            <Big title={`Đội địch (${enemy.length} tướng)`} wl={d.enemy} color={SIDE.dich.color} />
+          <div className="grid gap-3 xl:grid-cols-2">
+            <TeamHud title={`Đội bạn (${ally.length} tướng)`} ids={ally} wl={d.ally} by={by} color={SIDE.ta.color} />
+            <TeamHud title={`Đội địch (${enemy.length} tướng)`} ids={enemy} wl={d.enemy} by={by} color={SIDE.dich.color} />
           </div>
+          {d.versus && <Big title="Đội bạn gặp đội địch (đúng hai đội hình)" wl={d.versus} />}
           {(d.allyLanes || d.enemyLanes) && (
             <div className={`grid gap-3 ${d.allyLanes?.some((p) => p.head) ? "xl:grid-cols-[3fr_2fr]" : "lg:grid-cols-2"}`}>
               <LanePlan
