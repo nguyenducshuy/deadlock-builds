@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { img } from "@/lib/img";
 import { BOARD_COLS, BOARD_ROW, type Item, type ItemGroup, type Slot, type UsageStat } from "@/lib/types";
 import { Hover } from "../Hover";
@@ -336,8 +336,9 @@ function ItemTile({
         )
       }
       tapToOpen={!onRemove}
-      // Tooltip chung của trang bị: nút ghim góc trên phải khi rê chuột
+      // Tooltip chung của trang bị: nút ghim góc trên phải khi rê chuột; khi sửa, góc đó là nút × bỏ món → ghim xuống dưới nút ×
       pinnable
+      pinClassName={onRemove ? "-right-1 top-5" : undefined}
     >
       {tile}
     </Hover>
@@ -494,7 +495,18 @@ export function ItemBoard({
   const [picked, setPicked] = useState<number | null>(null);
   const itemMap = useMemo(() => new Map((items ?? []).map((i) => [i.id, i])), [items]);
   const costs = useMemo(() => phaseCosts(groups, itemMap), [groups, itemMap]);
-  const rows = Math.max(0, ...groups.map((g) => g.y + g.h)) + (edit ? 3 : 0);
+  /**
+   * Số hàng lưới mỗi khung cần để hiện hết món ở bề ngang hiện tại (đo trên trang, chỉ khi sửa trên máy tính).
+   * Khung thấp hơn số này thì được giãn ra khi hiện (không lưu), để món không bị che / phải cuộn —
+   * kể cả khi bảng chọn đồ mở làm bảng hẹp lại, món xuống dòng.
+   */
+  const [need, setNeed] = useState<Record<string, number>>({});
+  const view = useMemo(() => {
+    if (!edit) return groups;
+    const grown = groups.map((g) => (need[g.id] > g.h ? { ...g, h: need[g.id] } : g));
+    return grown.some((g, i) => g !== groups[i]) ? arrange(grown, drag.current?.id) : groups;
+  }, [edit, groups, need]);
+  const rows = Math.max(0, ...view.map((g) => g.y + g.h)) + (edit ? 3 : 0);
 
   // ----- Hoàn tác / làm lại: lưu các bảng trước đó; gõ chữ liên tục trong một ô chỉ tính một bước -----
   const past = useRef<ItemGroup[][]>([]);
@@ -582,6 +594,43 @@ export function ItemBoard({
     if (next.some((g, i) => g.items.join() !== groups[i].items.join())) commit(next);
   };
 
+  /** Số hàng lưới khung cần: từ đỉnh khung tới đáy món thấp nhất + lề dưới vùng món + viền + 8px khe giữa các khung */
+  const needRows = (box: HTMLElement) => {
+    const body = box.querySelector<HTMLElement>("[data-box-body]");
+    if (!body) return null;
+    const top = box.getBoundingClientRect().top;
+    const kids = [...body.children].map((c) => c.getBoundingClientRect().bottom + body.scrollTop);
+    // Khung trống giữ chỗ cho một hàng món
+    const bottom = kids.length ? Math.max(...kids) : body.getBoundingClientRect().top + 60;
+    const px = bottom - top + parseFloat(getComputedStyle(body).paddingBottom) + 2 + 8;
+    return Math.max(2, Math.ceil(px / BOARD_ROW));
+  };
+
+  const measure = useRef(() => {});
+  measure.current = () => {
+    const board = boardRef.current;
+    if (!edit || !board || !matchMedia("(min-width: 768px)").matches) return;
+    const next: Record<string, number> = {};
+    for (const box of board.querySelectorAll<HTMLElement>("[data-box]")) {
+      const n = needRows(box);
+      if (n) next[box.dataset.box!] = n;
+    }
+    setNeed((old) => {
+      const ka = Object.keys(old);
+      const kb = Object.keys(next);
+      return ka.length === kb.length && kb.every((k) => old[k] === next[k]) ? old : next;
+    });
+  };
+  // Đo lại sau mỗi lần vẽ (thêm / bớt món, sửa chú thích) và khi bảng đổi bề ngang
+  useLayoutEffect(() => measure.current());
+  useEffect(() => {
+    const board = boardRef.current;
+    if (!edit || !board) return;
+    const ro = new ResizeObserver(() => measure.current());
+    ro.observe(board);
+    return () => ro.disconnect();
+  }, [edit]);
+
   /**
    * Chỉnh chiều cao từng khung cho vừa khít các món bên trong (đo trên bảng đang hiện, giữ bề ngang),
    * rồi dồn bảng lại cho hết chỗ trống / chồng lấn. Trả về số khung đổi cỡ.
@@ -592,17 +641,8 @@ export function ItemBoard({
     let changed = 0;
     const next = groups.map((g) => {
       const box = board.querySelector<HTMLElement>(`[data-box="${CSS.escape(g.id)}"]`);
-      const body = box?.querySelector<HTMLElement>("[data-box-body]");
-      if (!box || !body) return g;
-      // Chiều cao cần = từ đỉnh khung tới đáy món thấp nhất + lề dưới vùng món + viền; khung trừ 8px khe giữa các khung.
-      // Khung trống giữ chỗ cho một hàng món.
-      body.scrollTop = 0;
-      const top = box.getBoundingClientRect().top;
-      const kids = [...body.children].map((c) => c.getBoundingClientRect().bottom);
-      const bottom = kids.length ? Math.max(...kids) : body.getBoundingClientRect().top + 60;
-      const need = bottom - top + parseFloat(getComputedStyle(body).paddingBottom) + 2 + 8;
-      const h = Math.max(2, Math.ceil(need / BOARD_ROW));
-      if (h === g.h) return g;
+      const h = box && needRows(box);
+      if (!h || h === g.h) return g;
       changed++;
       return { ...g, h };
     });
@@ -770,7 +810,7 @@ export function ItemBoard({
   const sel = groups.find((g) => g.id === selected) ?? null;
   // Người xem: mỗi giá trị y là một hàng lưới, chiều cao tự giãn theo nội dung
   // Khung tuỳ trận (khắc chế, thay thế, tuỳ chọn) hiện luôn, không thu gọn
-  const shown = groups;
+  const shown = view;
   const rowOf = useMemo(() => {
     const ys = [...new Set(shown.map((g) => g.y))].sort((a, b) => a - b);
     return new Map(ys.map((y, i) => [y, i + 1]));
@@ -906,7 +946,7 @@ export function ItemBoard({
               >
                 <header
                   onPointerDown={(e) => start(e, g, "move")}
-                  className={`flex items-center gap-2 border-b border-white/5 bg-white/[0.03] px-3 py-1.5 ${edit ? "md:cursor-move md:touch-none" : ""}`}
+                  className={`flex items-center gap-2 border-b border-white/5 bg-white/[0.03] px-3 py-1.5 ${edit ? "flex-wrap gap-y-0.5 md:cursor-move md:touch-none" : ""}`}
                 >
                   {edit ? (
                     <>
@@ -917,8 +957,9 @@ export function ItemBoard({
                         value={g.name}
                         onChange={(e) => update(g.id, { name: e.target.value }, `name:${g.id}`)}
                         onPointerDown={(e) => e.stopPropagation()}
-                        className="min-w-0 flex-1 cursor-text rounded bg-transparent px-1 text-sm font-bold text-white outline-none focus:bg-black/40 md:field-sizing-content md:max-w-[60%] md:flex-none"
+                        className="min-w-0 flex-1 cursor-text rounded bg-transparent px-1 text-sm font-bold text-white outline-none focus:bg-black/40 md:field-sizing-content md:max-w-[calc(100%-1.25rem)] md:flex-none"
                         aria-label="Tên khung"
+                        title={g.name}
                       />
                       <span className="hidden flex-1 md:block" />
                     </>
@@ -926,7 +967,7 @@ export function ItemBoard({
                     <h4 className="min-w-0 flex-1 text-sm font-bold leading-tight text-white">{g.name}</h4>
                   )}
                   {cost && cost.total > 0 && (
-                    <span className="flex shrink-0 items-center gap-2 whitespace-nowrap text-xs font-bold">
+                    <span className={`flex shrink-0 items-center gap-2 whitespace-nowrap text-xs font-bold ${edit ? "ml-auto" : ""}`}>
                       <span className="flex items-center gap-1 text-souls" title="Tiền mua đủ khung này (đã trừ mảnh mua từ trước)">
                         <SoulIcon className="h-3 w-3" />
                         {cost.phase.toLocaleString("vi-VN")}
