@@ -4,13 +4,14 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { img } from "@/lib/img";
+import { compact } from "@/lib/usage";
 import type { Duo, MetaHero } from "@/lib/meta";
 import { DuoVsDuo } from "./DuoVsDuo";
 import { MetaDuos } from "./MetaDuos";
 import { MetaPositions } from "./MetaPositions";
 import { TIER_COLOR, TierBadge } from "./TierBadge";
 
-const k = (v: number) => (v >= 1000 ? `${(v / 1000).toLocaleString("vi-VN", { maximumFractionDigits: 1 })}k` : Math.round(v).toLocaleString("vi-VN"));
+const k = compact;
 const pct = (v: number, d = 1) => `${(v * 100).toLocaleString("vi-VN", { minimumFractionDigits: d, maximumFractionDigits: d })}%`;
 const num = (v: number, d = 1) =>
   v.toLocaleString("vi-VN", {
@@ -542,7 +543,7 @@ export function MetaView({ heroes, duos, since }: { heroes: MetaHero[]; duos: Du
       <header className="flex flex-wrap items-end justify-between gap-x-4 gap-y-1">
         <h1 className="font-display text-3xl text-white sm:text-4xl">Meta</h1>
         <p className="text-sm text-text/60">
-          Số liệu từ <b className="text-white">{since}</b> (bản Halloween 2026 + Gameplay Update) tới nay · trận rank và đánh thường
+          Số liệu từ <b className="text-white">{since}</b> (bản Minor Update 26-11) tới nay · trận rank và đánh thường
         </p>
       </header>
 

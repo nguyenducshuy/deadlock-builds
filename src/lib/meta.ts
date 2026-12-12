@@ -78,7 +78,7 @@ const LANE_TIER_CUTS: [Tier, number][] = [
 const laneWinOf = (l: LaneStats) => l.win / Math.max(1e-9, l.win + l.loss);
 const laneTierOf = (win: number): Tier => LANE_TIER_CUTS.find(([, min]) => win * 10000 >= min)?.[0] ?? "D";
 
-/** Tier của mọi tướng đang mở, theo tỉ lệ thắng từ mốc số liệu (bản 31-10) */
+/** Tier của mọi tướng đang mở, theo tỉ lệ thắng từ mốc số liệu (bản 26-11) */
 export const getHeroTiers = cache(async (): Promise<Map<number, Tier>> => {
   const [heroes, stats] = await Promise.all([getHeroes(), getAnalytics("/hero-stats")]);
   const active = new Set(heroes.map((h) => h.id));

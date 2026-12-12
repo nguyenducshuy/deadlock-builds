@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useMemo, useRef, useState } from "react";
 import { img } from "@/lib/img";
+import { compact } from "@/lib/usage";
 import { DUO_EXTRA, DUO_MIN_MATCHES, DUO_SOULS, type Duo, type DuoKind, type MetaHero } from "@/lib/meta";
 
 const KIND: Record<DuoKind, { label: string; desc: string; color: string; zone?: string }> = {
@@ -16,7 +17,7 @@ const KIND: Record<DuoKind, { label: string; desc: string; color: string; zone?:
 const winColor = (kind: DuoKind) => (kind === "even" ? "var(--color-q-even)" : KIND[kind].color);
 const ORDER: DuoKind[] = ["snowball", "scales", "bully", "struggles"];
 
-const k = (v: number) => (Math.abs(v) >= 1000 ? `${(v / 1000).toLocaleString("vi-VN", { maximumFractionDigits: 1 })}k` : Math.round(v).toLocaleString("vi-VN"));
+const k = compact;
 const signed = (v: number, unit = "") =>
   `${v > 0 ? "+" : v < 0 ? "−" : ""}${Math.abs(v).toLocaleString("vi-VN", { maximumFractionDigits: unit ? 1 : 0 })}${unit}`;
 const pct = (v: number) => `${(v * 100).toLocaleString("vi-VN", { minimumFractionDigits: 1, maximumFractionDigits: 1 })}%`;

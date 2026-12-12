@@ -4,12 +4,16 @@ import type { Item, UsageStat } from "./types";
 
 const pct = (n: number) => `${(n * 100).toLocaleString("vi-VN", { maximumFractionDigits: n < 0.1 ? 1 : 0 })}%`;
 
-/** Số trận rút gọn: 950 → "950 trận", 12345 → "12,3k trận", 1123456 → "1,1tr trận" */
-export const games = (v: number) => {
+/** Số rút gọn: 950 → "950", 12345 → "12,3k", 213456 → "213k", 1123456 → "1,1m" (giữ dấu âm) */
+export const compact = (v: number) => {
   const f = (x: number, d: number) => x.toLocaleString("vi-VN", { maximumFractionDigits: d });
-  const s = v >= 1e6 ? `${f(v / 1e6, 1)}tr` : v >= 1000 ? `${f(v / 1000, v >= 100000 ? 0 : 1)}k` : f(Math.round(v), 0);
-  return `${s} trận`;
+  const a = Math.abs(v);
+  const s = a >= 1e6 ? `${f(a / 1e6, a >= 1e8 ? 0 : 1)}m` : a >= 1000 ? `${f(a / 1000, a >= 100000 ? 0 : 1)}k` : f(Math.round(a), 0);
+  return v < 0 && s !== "0" ? `−${s}` : s;
 };
+
+/** Số trận rút gọn: 950 → "950 trận", 12345 → "12,3k trận", 1123456 → "1,1m trận" */
+export const games = (v: number) => `${compact(v)} trận`;
 
 type UsageMap = Map<number, UsageStat> | Record<number, UsageStat>;
 

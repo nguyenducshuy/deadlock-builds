@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import { LANES } from "@/lib/lanes";
+import { compact } from "@/lib/usage";
 import type { LaneVs, VsStat } from "@/lib/laneVs";
 import type { MetaHero } from "@/lib/meta";
 import { Face } from "./MetaDuos";
@@ -18,7 +19,7 @@ const FEW = 30;
 const fmt = (v: number, d = 0) => Math.abs(v).toLocaleString("vi-VN", { maximumFractionDigits: d });
 const signed = (v: number, d = 0) => `${v > 0 ? "+" : v < 0 ? "−" : ""}${fmt(v, d)}`;
 const pct = (v: number) => `${(v * 100).toLocaleString("vi-VN", { maximumFractionDigits: 1 })}%`;
-const k = (v: number) => (v >= 1000 ? `${(v / 1000).toLocaleString("vi-VN", { maximumFractionDigits: 1 })}k` : String(Math.round(v)));
+const k = compact;
 
 /** Đọc / ghi lựa chọn trên URL (?ta=1,2&dich=3,4) để gửi link cho bạn */
 const readIds = (v: string | null) =>

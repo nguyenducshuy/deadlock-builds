@@ -35,8 +35,9 @@ function Orb({ a, slot }: { a: Item; slot: number }) {
   );
 }
 
-function Board({ title, rows, abilities }: { title: string; rows: AbilityMaxRow[]; abilities: Item[] }) {
-  const total = rows.reduce((s, r) => s + r.matches, 0);
+function Board({ title, rows, total: allTotal, abilities }: { title: string; rows: AbilityMaxRow[]; total?: number; abilities: Item[] }) {
+  // Mẫu số: mọi trận có thứ tự rõ ràng, kể cả các thứ tự bị ẩn vì dưới 1.000 trận
+  const total = allTotal || rows.reduce((s, r) => s + r.matches, 0);
   const all = rows.filter((r) => r.order.every((id) => abilities.some((a) => a.id === id)));
   // Có tới 24 thứ tự: hiện 6 dòng phổ biến nhất, còn lại bấm "Xem thêm"
   const [more, setMore] = useState(false);
@@ -82,7 +83,7 @@ function Board({ title, rows, abilities }: { title: string; rows: AbilityMaxRow[
           })}
         </ul>
       ) : (
-        <p className="px-4 py-3 text-sm text-text/50">Chưa đủ số trận.</p>
+        <p className="px-4 py-3 text-sm text-text/50">Chưa có thứ tự nào đủ 1.000 trận.</p>
       )}
       {all.length > SHOW && (
         <button
@@ -115,7 +116,10 @@ export function HeroAbilityMax({ heroId, abilities }: { heroId: number; abilitie
   const d = data?.id === heroId ? data.v : null;
   return (
     <div className="mb-5">
-      <h3 className="mb-3 font-display text-lg uppercase tracking-wide text-gold">Thứ tự nâng tối đa kỹ năng</h3>
+      <div className="mb-3 flex flex-wrap items-baseline justify-between gap-x-3">
+        <h3 className="font-display text-lg uppercase tracking-wide text-gold">Thứ tự nâng tối đa kỹ năng</h3>
+        <span className="text-[11px] text-text/45">Ẩn thứ tự dưới 1.000 trận · tỉ lệ chọn tính trên mọi trận</span>
+      </div>
       {error ? (
         <p className="text-sm text-text/60">Không tải được số liệu. Hãy thử lại sau.</p>
       ) : !d ? (
@@ -126,8 +130,8 @@ export function HeroAbilityMax({ heroId, abilities }: { heroId: number; abilitie
         </div>
       ) : (
         <div className="grid gap-3 md:grid-cols-2">
-          <Board title="Đánh thường" rows={d.unranked} abilities={abilities} />
-          <Board title="Đánh rank" rows={d.ranked} abilities={abilities} />
+          <Board title="Đánh thường" rows={d.unranked} total={d.totals?.unranked} abilities={abilities} />
+          <Board title="Đánh rank" rows={d.ranked} total={d.totals?.ranked} abilities={abilities} />
         </div>
       )}
     </div>

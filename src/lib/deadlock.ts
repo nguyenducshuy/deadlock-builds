@@ -265,10 +265,10 @@ function buildShopItems(raw: unknown): Item[] {
 // ---------- Thống kê mua trang bị (deadlock-api analytics) ----------
 
 const ANALYTICS = "https://api.deadlock-api.com/v1/analytics";
-/** Mốc cố định: lúc ra bản Halloween 2026 + Gameplay Update (03:51 ngày 31-10-2026 giờ Việt Nam, giờ đăng trên Steam) */
-export const STATS_BASE = Math.floor(Date.parse("2026-10-30T20:51:49Z") / 1000);
+/** Mốc cố định: lúc ra bản Minor Update 26-11-2026 (00:21 ngày 27-11 giờ Việt Nam, giờ đăng trên Steam) */
+export const STATS_BASE = Math.floor(Date.parse("2026-11-26T17:21:48Z") / 1000);
 
-/** Mốc bắt đầu tính số liệu trận: cố định từ bản 31-10-2026 tới nay, không giới hạn số ngày, không tự dời theo bản mới */
+/** Mốc bắt đầu tính số liệu trận: cố định từ bản 26-11-2026 tới nay, không giới hạn số ngày, không tự dời theo bản mới */
 export const getStatsSince = cache(async (): Promise<number> => STATS_BASE);
 
 /** Các bảng có ngưỡng số trận tối thiểu (mặc định 10–20 trận) → hạ về 1 để không bỏ sót */

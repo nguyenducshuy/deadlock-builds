@@ -777,7 +777,7 @@ export function ItemBoard({
   }, [shown]);
 
   return (
-    <div>
+    <div className="item-board">
       {edit && (
         <div className="mb-2 space-y-1.5">
           <div className="flex flex-wrap items-center gap-2">

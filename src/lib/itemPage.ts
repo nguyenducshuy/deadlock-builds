@@ -25,8 +25,8 @@ const loadByHero = unstable_cache(
     }
     return out;
   },
-  // v2: số liệu chỉ tính trận rank · v3: mốc từ bản 26-11 · v4: mốc bản 31-10, cả rank lẫn đánh thường
-  ["item-by-hero-v4"],
+  // v2: số liệu chỉ tính trận rank · v3: mốc từ bản 26-11 · v4: mốc bản 31-10, cả rank lẫn đánh thường · v5: mốc bản 26-11, cả rank lẫn đánh thường
+  ["item-by-hero-v5"],
   { revalidate: 6 * 3600 },
 );
 

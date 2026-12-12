@@ -140,10 +140,11 @@ html {
   top: 12px;
 }
 
-/* Bảng lắp trang bị đang mở (màn rộng): chừa chỗ bên phải để khung trang bị không bị che */
+/* Bảng lắp trang bị đang mở (màn rộng): chỉ bảng khung trang bị chừa chỗ bên phải, đúng phần bị bảng 380px che
+   (trang rộng tối đa 80rem căn giữa, lề 16px, tính cả thanh cuộn ~15px) → phần khác của trang không bị đẩy */
 @media (min-width: 1024px) {
-  body.item-picker-open {
-    padding-right: 380px;
+  body.item-picker-open .item-board {
+    padding-right: clamp(0px, 1012px - 50vw, 364px);
   }
 }
 
