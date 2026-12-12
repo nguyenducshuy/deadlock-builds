@@ -2,7 +2,6 @@
 
 import { useEffect, useMemo, useRef, useState, useTransition } from "react";
 import { deleteBuild, saveBuild, setRecommended } from "@/app/admin/actions";
-import { createClient } from "@/lib/supabase/client";
 import type { Build, Item, ItemGroup, UsageStat } from "@/lib/types";
 import { useIsAdmin } from "@/lib/useIsAdmin";
 import { Hover } from "../Hover";
@@ -86,11 +85,8 @@ export function HeroBuilds({
   // Admin thấy cả bản nháp (RLS cho phép admin đọc mọi build)
   useEffect(() => {
     if (!isAdmin) return;
-    createClient()
-      .from("builds")
-      .select("*")
-      .eq("hero_id", heroId)
-      .order("created_at")
+    import("@/lib/supabase/client")
+      .then(({ createClient }) => createClient().from("builds").select("*").eq("hero_id", heroId).order("created_at"))
       .then(({ data }) => {
         if (!data) return;
         const sorted = sortBuilds((data as Build[]).map(prep));

@@ -352,10 +352,8 @@ export type Duo = {
   damageDiff: number;
 };
 
-/** Ngưỡng phân nhóm: hơn/kém từ 400 souls ở phút 15, thắng hơn/kém kỳ vọng từ 4 điểm % */
-export const DUO_SOULS = 400;
-export const DUO_EXTRA = 4;
-export const DUO_MIN_MATCHES = 1000;
+import { DUO_EXTRA, DUO_MIN_MATCHES, DUO_SOULS } from "./duoConst";
+export { DUO_EXTRA, DUO_MIN_MATCHES, DUO_SOULS } from "./duoConst";
 
 export function duoKind(souls: number, extra: number): DuoKind {
   if (extra >= DUO_EXTRA) return souls >= DUO_SOULS ? "snowball" : "scales";

@@ -20,6 +20,7 @@ import { Hover } from "./Hover";
 import { TIER_COLOR, TierBadge } from "./TierBadge";
 import type { HeroRates, Tier } from "@/lib/meta";
 import { AbilityTooltipCard } from "./tooltips";
+import { loadItems } from "@/lib/itemsClient";
 
 export type HeroTile = {
   id: number;
@@ -360,9 +361,8 @@ export function HeroExplorer({
       (entries) => {
         if (!entries.some((e) => e.isIntersecting)) return;
         io.disconnect();
-        fetch("/api/items")
-          .then((r) => r.json())
-          .then((data: Item[]) => setItems(data))
+        loadItems()
+          .then((data) => setItems(data))
           .catch(() => setItems([]));
       },
       { rootMargin: "800px" },

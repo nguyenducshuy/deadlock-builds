@@ -1,4 +1,4 @@
-import { getPublishedBuilds } from "@/lib/builds";
+import { fetchPublishedBuilds } from "@/lib/builds";
 import { getPatch, getPatchList } from "@/lib/patches";
 
 /**
@@ -16,7 +16,7 @@ export async function GET(req: Request) {
     return Response.json({ ok: false }, { status: 401 });
   }
   const [builds, patches] = await Promise.all([
-    getPublishedBuilds({ limit: 1 }).catch(() => null),
+    fetchPublishedBuilds({ limit: 1 }).catch(() => null),
     getPatchList().catch(() => []),
   ]);
   // Dịch dần mọi bản, từ mới nhất đổ về; phần đã dịch nằm sẵn trong cache nên lượt sau đi tiếp được xa hơn.

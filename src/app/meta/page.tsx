@@ -3,6 +3,7 @@ import { MetaView } from "@/components/MetaView";
 import { StatsModeSync } from "@/components/StatsMode";
 import { getStatsSince } from "@/lib/deadlock";
 import { getDuos, getMeta } from "@/lib/meta";
+import { slim } from "@/lib/slim";
 import { getStatsMode } from "@/lib/statsModeServer";
 
 // Số liệu theo chế độ trận người xem chọn (cookie) → dựng mỗi lần mở; số liệu deadlock-api vẫn cache 6 giờ
@@ -22,7 +23,7 @@ export default async function MetaPage() {
   return (
     <>
       <StatsModeSync mode={mode} />
-      <MetaView heroes={heroes} duos={duos} since={label} mode={mode} />
+      <MetaView heroes={slim(heroes)} duos={slim(duos)} since={label} mode={mode} />
     </>
   );
 }

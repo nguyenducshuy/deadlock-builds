@@ -7,6 +7,7 @@ import { AndOrSwitch, ShopFilter, selectedGroups } from "./ShopFilter";
 import { SoulIcon } from "./tooltips";
 import { itemSlug } from "@/lib/slug";
 import { SEP, fold, hasAllWords, itemSearchText } from "@/lib/searchText";
+import { loadItems } from "@/lib/itemsClient";
 
 const COLUMNS: { slot: Slot; title: string; vi: string; tagline: string; head: string; tab: string }[] = [
   {
@@ -40,9 +41,8 @@ export function ItemShop({ items: lite }: { items: Item[] }) {
   const [full, setFull] = useState<Map<number, Item> | null>(null);
   useEffect(() => {
     let off = false;
-    fetch("/api/items")
-      .then((r) => (r.ok ? r.json() : []))
-      .then((all: Item[]) => !off && setFull(new Map(all.map((i) => [i.id, i]))))
+    loadItems()
+      .then((all) => !off && setFull(new Map(all.map((i) => [i.id, i]))))
       .catch(() => {});
     return () => {
       off = true;

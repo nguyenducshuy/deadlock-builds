@@ -4,6 +4,7 @@ import { revalidatePath, revalidateTag } from "next/cache";
 import { redirect } from "next/navigation";
 import { fitBoard, layoutBoard } from "@/lib/boardFit";
 import { cleanPalette } from "@/lib/palette";
+import { BUILDS_TAG } from "@/lib/builds";
 import { PALETTE_TAG } from "@/lib/paletteServer";
 import { createClient } from "@/lib/supabase/server";
 import { BOARD_COLS, normalizeOrder, type BuildInput, type ItemGroup } from "@/lib/types";
@@ -79,6 +80,7 @@ function revalidateBuild(id: string, heroId: number) {
   revalidatePath("/heroes/[id]", "page");
   revalidatePath(`/api/heroes/${heroId}`);
   revalidatePath("/admin");
+  revalidateTag(BUILDS_TAG);
 }
 
 export async function saveBuild(input: BuildInput): Promise<Result> {
@@ -184,6 +186,7 @@ export async function importSuggestedBuilds(): Promise<
   revalidatePath("/");
   revalidatePath("/heroes/[id]", "page");
   revalidatePath("/admin");
+  revalidateTag(BUILDS_TAG);
   return { ok: true, created: rows.length, replaced: stale.length, heroes: Object.keys(data).length - skipped.length, skipped };
 }
 
@@ -251,6 +254,7 @@ export async function syncSuggestedBuilds(
     revalidatePath("/heroes/[id]", "page");
     for (const id of heroIds) revalidatePath(`/api/heroes/${id}`);
     revalidatePath("/admin");
+    revalidateTag(BUILDS_TAG);
   }
   return { ok: true, updated, unchanged, unmatched };
 }
@@ -268,6 +272,7 @@ export async function publishSuggestedDrafts(): Promise<{ ok: true; published: n
   revalidatePath("/");
   revalidatePath("/heroes/[id]", "page");
   revalidatePath("/admin");
+  revalidateTag(BUILDS_TAG);
   return { ok: true, published: data?.length ?? 0 };
 }
 
@@ -284,6 +289,7 @@ export async function setPublished(id: string, published: boolean): Promise<Resu
   if (!data) return { ok: false, error: "Không tìm thấy build hoặc không có quyền sửa." };
   revalidateBuild(id, data.hero_id);
   revalidatePath("/admin");
+  revalidateTag(BUILDS_TAG);
   return { ok: true, id };
 }
 
@@ -301,6 +307,7 @@ export async function setRecommended(heroId: number, id: string, on: boolean): P
   }
   revalidateBuild(id, heroId);
   revalidatePath("/admin");
+  revalidateTag(BUILDS_TAG);
   return { ok: true, id };
 }
 
@@ -327,6 +334,7 @@ export async function titleCaseBuilds(): Promise<{ ok: true; changed: number } |
   revalidatePath("/");
   revalidatePath("/heroes/[id]", "page");
   revalidatePath("/admin");
+  revalidateTag(BUILDS_TAG);
   return { ok: true, changed };
 }
 
@@ -379,6 +387,7 @@ export async function fitBuildLayouts(how: "fit" | "pretty" = "fit"): Promise<{ 
   revalidatePath("/heroes/[id]", "page");
   for (const id of heroes) revalidatePath(`/api/heroes/${id}`);
   revalidatePath("/admin");
+  revalidateTag(BUILDS_TAG);
   return { ok: true, changed, skipped };
 }
 
@@ -423,6 +432,7 @@ export async function restoreBuilds(
   revalidatePath("/heroes/[id]", "page");
   for (const id of new Set(clean.map((r) => r.hero_id))) revalidatePath(`/api/heroes/${id}`);
   revalidatePath("/admin");
+  revalidateTag(BUILDS_TAG);
   return { ok: true, restored: clean.length };
 }
 

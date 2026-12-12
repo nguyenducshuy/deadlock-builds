@@ -4,7 +4,8 @@ import Link from "next/link";
 import { useMemo, useRef, useState } from "react";
 import { img } from "@/lib/img";
 import { compact } from "@/lib/usage";
-import { DUO_EXTRA, DUO_MIN_MATCHES, DUO_SOULS, type Duo, type DuoKind, type MetaHero } from "@/lib/meta";
+import { DUO_EXTRA, DUO_MIN_MATCHES, DUO_SOULS } from "@/lib/duoConst";
+import type { Duo, DuoKind, MetaHero } from "@/lib/meta";
 import { duoLaneTierOf, duoTierOf } from "@/lib/tiers";
 import { TIER_COLOR, TierBadge } from "./TierBadge";
 

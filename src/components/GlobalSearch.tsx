@@ -10,6 +10,7 @@ import type { Item } from "@/lib/types";
 import { SLOT_STYLE } from "./ItemIcon";
 import { AbilityTooltipCard, SoulIcon } from "./tooltips";
 import { ItemTooltip } from "./ItemTooltip";
+import { loadItems } from "@/lib/itemsClient";
 
 const KIND: Record<SearchEntry["kind"], { label: string; color: string }> = {
   hero: { label: "Tướng", color: "var(--color-search-hero)" },
@@ -23,9 +24,8 @@ let itemsP: Promise<Map<number, Item>> | null = null;
 const heroP = new Map<number, Promise<Item[]>>();
 function loadPreview(e: SearchEntry): Promise<Item | null> {
   if (e.kind === "item" && e.id != null) {
-    itemsP ??= fetch("/api/items")
-      .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
-      .then((all: Item[]) => new Map(all.map((i) => [i.id, i])))
+    itemsP ??= loadItems()
+      .then((all) => new Map(all.map((i) => [i.id, i])))
       .catch((err) => {
         itemsP = null;
         throw err;

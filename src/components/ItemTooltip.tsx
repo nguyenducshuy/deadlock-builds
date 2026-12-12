@@ -6,6 +6,7 @@ import type { Item } from "@/lib/types";
 import { Hover } from "./Hover";
 import { ItemTooltipCard } from "./tooltips";
 import { UpgradeTree } from "./UpgradeTree";
+import { loadItems } from "@/lib/itemsClient";
 
 /**
  * Một bộ quy tắc tooltip trang bị cho mọi trang (shop, trang tướng, trang build, đường kỹ năng, icon,
@@ -24,9 +25,8 @@ export const ItemIndex = createContext<Map<string, Item> | null>(null);
 let cache: Map<string, Item> | null = null;
 let loading: Promise<Map<string, Item>> | null = null;
 const loadIndex = () =>
-  (loading ??= fetch("/api/items")
-    .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
-    .then((all: Item[]) => (cache = new Map(all.map((i) => [i.name, i]))))
+  (loading ??= loadItems()
+    .then((all) => (cache = new Map(all.map((i) => [i.name, i]))))
     .catch((err) => {
       loading = null;
       throw err;
