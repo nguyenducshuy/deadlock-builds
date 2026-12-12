@@ -43,6 +43,12 @@ export type MetaHero = {
   netWorth: number;
   lastHits: number;
   denies: number;
+  /** Tỉ lệ bắn trúng 0-1 (null khi chưa có số liệu) */
+  accuracy: number | null;
+  /** Máu tối đa cuối trận (trung bình) */
+  maxHealth: number;
+  /** Tỉ lệ thắng đường phút 15, bỏ hoà (null khi chưa có số liệu đường) */
+  laneWin: number | null;
   lane: LaneStats | null;
 };
 
@@ -261,6 +267,12 @@ export async function getMeta(mode: StatsMode = "all"): Promise<MetaHero[] | nul
         netWorth: per("total_net_worth"),
         lastHits: per("total_last_hits"),
         denies: per("total_denies"),
+        accuracy: n(r.total_shots_hit) + n(r.total_shots_missed) > 0 ? n(r.total_shots_hit) / (n(r.total_shots_hit) + n(r.total_shots_missed)) : null,
+        maxHealth: per("total_max_health"),
+        laneWin: (() => {
+          const l = lane.get(h.id);
+          return l && l.win + l.loss > 0 ? laneWinOf(l) : null;
+        })(),
         lane: lane.get(h.id) ?? null,
       };
     });
@@ -286,6 +298,9 @@ export type Duo = {
   /** Tier theo tỉ lệ thắng cả trận / theo thắng đường (cùng mốc với tier tướng) */
   tier: Tier;
   laneTier: Tier;
+  /** Souls và sát thương lên tướng của cả cặp ở phút 15 (tổng hai người) */
+  soulsValue: number;
+  damage: number;
 };
 
 /** Ngưỡng phân nhóm: hơn/kém từ 400 souls ở phút 15, thắng hơn/kém kỳ vọng từ 4 điểm % */
@@ -312,6 +327,9 @@ export async function getDuos(mode: StatsMode = "all"): Promise<Duo[]> {
     // Cùng URL với số liệu đi đường của tướng → dùng chung cache
     getAnalytics("/lane-matchup-stats?group_by=hero_ids&stats=net_worth", mode),
   ]);
+  // Gọi sau (gọi cùng lúc hay bị 504), cùng URL với số liệu đi đường của tướng
+  const dmg = duoRows(await getAnalytics("/lane-matchup-stats?group_by=hero_ids&stats=player_damage", mode), "player_damage");
+  const dmgBy = new Map(dmg.map((r) => [`${Math.min(r.a, r.b)}-${Math.max(r.a, r.b)}`, r.value]));
   const active = new Set(heroes.map((h) => h.id));
   const list = rows(data)
     .map((r) => {
@@ -323,6 +341,7 @@ export async function getDuos(mode: StatsMode = "all"): Promise<Duo[]> {
         w: n(r.wins),
         d: n(r.net_worth_diff),
         sd: n(((r.stats as Raw | undefined)?.net_worth as Raw | undefined)?.diff_std),
+        sv: n(((r.stats as Raw | undefined)?.net_worth as Raw | undefined)?.value),
       };
     })
     .filter((r) => active.has(r.a) && active.has(r.b) && r.a !== r.b && r.m > 0);
@@ -364,6 +383,8 @@ export async function getDuos(mode: StatsMode = "all"): Promise<Duo[]> {
         souls: r.d,
         extra,
         kind: duoKind(r.d, extra),
+        soulsValue: r.sv,
+        damage: dmgBy.get(`${Math.min(r.a, r.b)}-${Math.max(r.a, r.b)}`) ?? 0,
       };
     });
 }
