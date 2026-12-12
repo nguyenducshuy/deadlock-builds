@@ -236,13 +236,15 @@ function HeroScatter({
           {ax.ticks.map((v) => (
             <span key={`gx${v}`} className="pointer-events-none absolute inset-y-0 border-l border-white/[0.04]" style={{ left: `${X(v)}%` }} />
           ))}
+          {/* Tên 4 góc: chỉ chữ màu */}
           {quads.map((q, i) => (
-            <div key={q.title} className={`pointer-events-none absolute z-30 rounded-md bg-[#0d0f0f]/70 px-1.5 py-0.5 backdrop-blur-[2px] ${CORNER[i]}`}>
-              <p className="text-xs font-black uppercase tracking-wider sm:text-sm" style={{ color: q.color }}>
-                {q.title}
-              </p>
-              <p className="hidden text-[10px] uppercase tracking-wide text-text/40 sm:block">{q.sub}</p>
-            </div>
+            <p
+              key={q.title}
+              className={`pointer-events-none absolute z-30 text-xs font-black uppercase tracking-wider [text-shadow:0_1px_3px_#000] sm:text-sm ${CORNER[i]}`}
+              style={{ color: q.color }}
+            >
+              {q.title}
+            </p>
           ))}
           {/* Đường chia vùng */}
           <span className="absolute inset-y-0 border-l border-dashed border-white/25" style={{ left: `${X(mx)}%` }} />
@@ -414,7 +416,7 @@ const COLS: Col[] = [
           <TierBadge tier={laneTierOf(h.laneWin)} basis="theo thắng đường" className="h-5 w-5 text-[10px]" />
         </span>
       ),
-    title: "Tỉ lệ thắng đường phút 15 (bỏ hoà, lệch dưới 2.000 souls là hoà) và tier đường",
+    title: "Tỉ lệ thắng đường phút 15 (bỏ hoà, lệch dưới 2.000 souls là hoà) và tier đường (S+ ≥ 55% · S ≥ 52,5% · A ≥ 50% · B ≥ 47,5% · C ≥ 45%)",
   },
   {
     key: "pick",

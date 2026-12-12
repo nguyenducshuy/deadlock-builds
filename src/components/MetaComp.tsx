@@ -8,10 +8,10 @@ import { useStatsMode } from "./StatsMode";
 import type { Comp, LanePair, PairWL, WL } from "@/lib/comp";
 import { LANES } from "@/lib/lanes";
 import type { CompRow } from "@/lib/compTiers";
-import { laneTierOf, tierOf, type Tier } from "@/lib/tiers";
+import { compTierOf, teamTierOf, type Tier } from "@/lib/tiers";
 import { TIER_COLOR, TierBadge } from "./TierBadge";
 import type { MetaHero } from "@/lib/meta";
-import { Face } from "./MetaDuos";
+import { AT, CORNER, Face, niceAxis, tint } from "./MetaDuos";
 
 type Side = "ta" | "dich";
 const SIDE = {
@@ -155,13 +155,13 @@ function TeamHud({ title, ids, wl, by, color }: { title: string; ids: number[]; 
         <HudCell
           label="Đội hình"
           value={w}
-          tier={w == null ? null : tierOf(w)}
+          tier={w == null ? null : compTierOf(w)}
           fill={w == null ? 0 : (w - 0.4) / 0.3}
           sub={wl ? (wl.matches ? `${num(wl.wins)} / ${num(wl.matches)} trận` : "chưa có trận") : undefined}
           title="Tỉ lệ thắng của đúng các tướng này cùng một đội"
         />
-        <HudCell label="Winrate TB" value={a.win} tier={a.win == null ? null : tierOf(a.win)} fill={a.win == null ? 0 : (a.win - 0.4) / 0.15} sub="trung bình từng tướng" title="Trung bình tỉ lệ thắng của từng tướng (mọi trận)" />
-        <HudCell label="Laning TB" value={a.lane} tier={a.lane == null ? null : laneTierOf(a.lane)} fill={a.lane == null ? 0 : (a.lane - 0.3) / 0.3} sub="thắng đường phút 15" title="Trung bình tỉ lệ thắng đường phút 15 (bỏ hoà) của từng tướng" />
+        <HudCell label="Winrate TB" value={a.win} tier={a.win == null ? null : teamTierOf(a.win)} fill={a.win == null ? 0 : (a.win - 0.4) / 0.15} sub="trung bình từng tướng" title="Trung bình tỉ lệ thắng của từng tướng (mọi trận)" />
+        <HudCell label="Laning TB" value={a.lane} tier={a.lane == null ? null : teamTierOf(a.lane)} fill={a.lane == null ? 0 : (a.lane - 0.3) / 0.3} sub="thắng đường phút 15" title="Trung bình tỉ lệ thắng đường phút 15 (bỏ hoà) của từng tướng" />
         <HudCell label="Pick TB" value={a.pick} fill={(a.pick ?? 0) / 0.5} sub="tỉ lệ chọn" />
         <HudCell label="Ban TB" value={a.ban} fill={(a.ban ?? 0) / 0.25} sub="tỉ lệ cấm" />
       </div>
@@ -489,50 +489,300 @@ function TeamStats({ ally, enemy, by }: { ally: number[]; enemy: number[]; by: M
 }
 
 type CompData = { rows: CompRow[]; min: number };
-type CompSort = "matches" | "win" | "low" | "extra" | "syn" | "lane" | "avg";
-const COMP_COLS: { key: CompSort; label: string; title: string }[] = [
-  { key: "matches", label: "Trận", title: "Số trận có đủ 6 tướng này cùng một đội (cỡ mẫu)" },
-  { key: "win", label: "Thắng", title: "Tỉ lệ thắng của đúng đội hình này, ± sai số 95% (thanh: khoảng tin cậy)" },
-  { key: "low", label: "Thắng tối thiểu", title: "Cận dưới khoảng tin cậy 95%: đội hình vừa thắng nhiều vừa đủ trận mới cao. Xếp mặc định theo cột này" },
-  { key: "extra", label: "Hơn kỳ vọng", title: "Thắng của đội hình trừ Winrate TB của 6 tướng: dương là đội hình mạnh hơn tổng sức từng tướng" },
-  { key: "syn", label: "Hợp cặp TB", title: "Trung bình 15 cặp trong đội: tỉ lệ thắng khi chung đội trừ trung bình tỉ lệ thắng riêng của hai tướng (điểm %)" },
-  { key: "lane", label: "Laning TB", title: "Trung bình tỉ lệ thắng đường phút 15 (bỏ hoà) của 6 tướng" },
-  { key: "avg", label: "Winrate TB", title: "Trung bình tỉ lệ thắng của 6 tướng (mọi trận)" },
-];
 const MIN_OPTIONS = [100, 200, 300, 500];
 
-/** Kiểu đội: thắng đường (Laning TB) so với thắng trận (của đội hình), như biểu đồ "Đầu game hay cuối game" */
-function phaseOf(lane: number | null, win: number) {
-  if (lane == null) return null;
-  if (lane >= 0.5 && win >= 0.5) return { label: "Mạnh cả trận", color: "var(--color-q-good)" };
-  if (lane < 0.5 && win >= 0.5) return { label: "Mạnh cuối", color: "var(--color-q-late)" };
-  if (lane >= 0.5) return { label: "Mạnh đầu", color: "var(--color-q-early)" };
-  return { label: "Yếu", color: "var(--color-q-bad)" };
-}
+type CompPoint = CompRow & { win: number; pm: number; low: number; lane: number | null; avg: number | null; extra: number | null };
 
-/** Ô tỉ lệ + huy hiệu tier (như bảng cặp) */
-function RateTier({ v, tier, basis }: { v: number | null; tier: Tier | null; basis?: string }) {
-  if (v == null || !tier) return <span className="text-text/35">—</span>;
+const COMP_QUADS = [
+  { title: "Mạnh cuối game", sub: "Thua đường · vẫn thắng trận", color: "var(--color-q-late)" },
+  { title: "Mạnh cả trận", sub: "Thắng đường · thắng trận", color: "var(--color-q-good)" },
+  { title: "Yếu", sub: "Thua đường · thua trận", color: "var(--color-q-bad)" },
+  { title: "Mạnh đầu game", sub: "Thắng đường · hụt hơi về sau", color: "var(--color-q-early)" },
+];
+
+/** Thẻ đội hình khi rê chuột trên sơ đồ: số trận rõ ràng, mỗi chỉ số kèm một câu giải thích cho người mới */
+function CompCard({ r, by }: { r: CompPoint; by: Map<number, MetaHero> }) {
+  const p1 = (v: number) => v.toLocaleString("vi-VN", { maximumFractionDigits: 1 });
+  const row = (label: string, value: React.ReactNode, explain: React.ReactNode, color?: string) => (
+    <div className="border-t border-white/[0.07] pt-1.5">
+      <div className="flex items-baseline justify-between gap-3">
+        <span className="font-semibold text-text/80">{label}</span>
+        <span className={`font-display text-lg tabular-nums ${color ?? "text-white"}`}>{value}</span>
+      </div>
+      <p className="text-[11.5px] leading-snug text-text/55">{explain}</p>
+    </div>
+  );
   return (
-    <span className="flex items-center gap-1.5">
-      <b className="tabular-nums" style={{ color: TIER_COLOR[tier] }}>
-        {pct(v)}
-      </b>
-      <TierBadge tier={tier} basis={basis} className="h-5 w-5 text-[10px]" />
-    </span>
+    <div className="w-[320px] rounded-xl border border-white/15 bg-[#151817]/95 p-3.5 text-sm shadow-2xl backdrop-blur">
+      <div className="flex gap-1">
+        {r.ids.map((id) => (
+          <Face key={id} h={by.get(id)} size="h-9 w-9" />
+        ))}
+      </div>
+      <p className="mt-1.5 text-[11.5px] leading-snug text-text/65">{r.ids.map((id) => by.get(id)?.name).join(" · ")}</p>
+
+      {/* Hai số chính: thắng bao nhiêu, trên bao nhiêu trận */}
+      <div className="mt-2.5 grid grid-cols-2 gap-2">
+        <div className="rounded-lg bg-white/[0.05] px-2.5 py-1.5">
+          <p className="text-[10px] font-bold uppercase tracking-wider text-text/50">Tỉ lệ thắng</p>
+          <p className="font-display text-2xl tabular-nums" style={{ color: TIER_COLOR[compTierOf(r.win)] }}>
+            {pct(r.win)}
+          </p>
+        </div>
+        <div className="rounded-lg bg-white/[0.05] px-2.5 py-1.5">
+          <p className="text-[10px] font-bold uppercase tracking-wider text-text/50">Số trận</p>
+          <p className="font-display text-2xl tabular-nums text-white">{num(r.matches)}</p>
+        </div>
+      </div>
+
+      <div className="mt-2.5 space-y-1.5">
+        {r.lane != null &&
+          row(
+            "Tỉ lệ thắng đường",
+            pct(r.lane),
+            `Trung bình ${r.lanePairs}/15 cặp trong đội khi đi chung đường: ${
+              r.lane >= 0.52 ? "thường thắng đường" : r.lane <= 0.48 ? "thường thua đường" : "đi đường ngang ngửa"
+            } ở phút 15.`,
+          )}
+        {r.pairWin != null &&
+          row(
+            "Tỉ lệ thắng kỳ vọng",
+            pct(r.pairWin),
+            "Trung bình tỉ lệ thắng của 15 cặp tướng trong đội khi chung một đội: đội hình này đáng lẽ thắng khoảng chừng này.",
+            r.pairWin >= 0.52 ? "text-win-hi" : r.pairWin < 0.48 ? "text-win-lo" : undefined,
+          )}
+        {r.pairWin != null &&
+          (() => {
+            // Tỉ lệ thắng thật của đội hình trừ tỉ lệ thắng kỳ vọng (điểm %)
+            const diff = (r.win - r.pairWin) * 100;
+            return row(
+              "So với kỳ vọng",
+              `${diff >= 0 ? "+" : "−"}${p1(Math.abs(diff))}%`,
+              diff >= 1
+                ? `Đội này thắng nhiều hơn kỳ vọng ${p1(diff)} điểm % (${pct(r.win)} so với ${pct(r.pairWin)}).`
+                : diff <= -1
+                  ? `Đội này thắng ít hơn kỳ vọng ${p1(-diff)} điểm % (${pct(r.win)} so với ${pct(r.pairWin)}).`
+                  : "Đội này thắng đúng như kỳ vọng.",
+              diff >= 1 ? "text-win-hi" : diff <= -1 ? "text-win-lo" : undefined,
+            );
+          })()}
+      </div>
+      <p className="mt-2 text-[11px] text-gold/80">Bấm để so với đội địch ở trang Tool</p>
+    </div>
   );
 }
 
-/** Số điểm % có dấu, xanh / đỏ */
-const ppCell = (v: number | null) =>
-  v == null ? (
-    <span className="text-text/35">—</span>
-  ) : (
-    <b className={`tabular-nums ${v >= 1 ? "text-win-hi" : v <= -1 ? "text-win-lo" : "text-text/70"}`}>
-      {v > 0 ? "+" : v < 0 ? "−" : ""}
-      {Math.abs(v).toLocaleString("vi-VN", { maximumFractionDigits: 1 })}
-    </b>
+type CompCol = "win" | "matches" | "lane" | "expect" | "diff";
+const COMP_TABLE_COLS: { key: CompCol; label: string; title: string; get: (r: CompPoint) => number }[] = [
+  { key: "win", label: "Tỉ lệ thắng", title: "Tỉ lệ thắng của đúng đội hình này", get: (r) => r.win },
+  { key: "matches", label: "Số trận", title: "Số trận có đủ 6 tướng này cùng một đội", get: (r) => r.matches },
+  { key: "lane", label: "Tỉ lệ thắng đường", title: "Trung bình thắng đường phút 15 (bỏ hoà) của 15 cặp trong đội khi đi chung đường", get: (r) => r.lane ?? -1 },
+  { key: "expect", label: "Tỉ lệ thắng kỳ vọng", title: "Trung bình tỉ lệ thắng của 15 cặp tướng trong đội khi chung một đội", get: (r) => r.pairWin ?? -1 },
+  { key: "diff", label: "So với kỳ vọng", title: "Tỉ lệ thắng trừ tỉ lệ thắng kỳ vọng (điểm %)", get: (r) => (r.pairWin == null ? -999 : r.win - r.pairWin) },
+];
+
+/** Bảng 5 chỉ số như thẻ của sơ đồ (dưới sơ đồ đội hình): sắp xếp theo cột, bấm dòng để mở trang Tool */
+function CompTable({ list, by, onPick }: { list: CompPoint[]; by: Map<number, MetaHero>; onPick: (ids: number[]) => void }) {
+  const [sort, setSort] = useState<{ key: CompCol; dir: 1 | -1 }>({ key: "win", dir: -1 });
+  const col = COMP_TABLE_COLS.find((c) => c.key === sort.key)!;
+  const rows = useMemo(() => [...list].sort((a, b) => (col.get(a) - col.get(b)) * sort.dir), [list, col, sort.dir]);
+  const p1 = (v: number) => v.toLocaleString("vi-VN", { maximumFractionDigits: 1 });
+  const rate = (v: number | null, tier: Tier | null, basis?: string) =>
+    v == null || !tier ? (
+      <span className="text-text/35">—</span>
+    ) : (
+      <span className="flex items-center gap-1.5">
+        <b className="tabular-nums" style={{ color: TIER_COLOR[tier] }}>
+          {pct(v)}
+        </b>
+        <TierBadge tier={tier} basis={basis} className="h-5 w-5 text-[10px]" />
+      </span>
+    );
+  return (
+    <div className="table-box mt-4 rounded-xl bg-black/25 ring-1 ring-white/[0.07]">
+      <table className="w-full min-w-[820px] text-sm">
+        <thead>
+          <tr className="border-b border-white/10 text-left text-[11px] font-bold uppercase tracking-wider text-text/55">
+            <th className="px-3 py-3">Đội hình</th>
+            {COMP_TABLE_COLS.map((c) => (
+              <th key={c.key} className="px-3 py-3" aria-sort={sort.key === c.key ? (sort.dir === 1 ? "ascending" : "descending") : undefined}>
+                <button
+                  type="button"
+                  title={c.title}
+                  onClick={() => setSort((x) => ({ key: c.key, dir: x.key === c.key ? (-x.dir as 1 | -1) : -1 }))}
+                  className={`flex items-center gap-1 text-left uppercase hover:text-white ${sort.key === c.key ? "text-white" : ""}`}
+                >
+                  {c.label}
+                  <span className="text-[9px]">{sort.key === c.key ? (sort.dir === -1 ? "▼" : "▲") : ""}</span>
+                </button>
+              </th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map((r, i) => {
+            const diff = r.pairWin == null ? null : (r.win - r.pairWin) * 100;
+            return (
+              <tr
+                key={r.ids.join("-")}
+                onClick={() => onPick(r.ids)}
+                title={`${r.ids.map((id) => by.get(id)?.name).join(" · ")} — bấm để so với đội địch ở trang Tool`}
+                className={`cursor-pointer border-b border-white/5 ${i % 2 ? "bg-white/[0.015]" : ""}`}
+              >
+                <td className="px-3 py-2">
+                  <span className="flex gap-1">
+                    {r.ids.map((id) => (
+                      <span key={id} title={by.get(id)?.name}>
+                        <Face h={by.get(id)} size="h-8 w-8" />
+                      </span>
+                    ))}
+                  </span>
+                </td>
+                <td className="px-3 py-2">{rate(r.win, compTierOf(r.win))}</td>
+                <td className="px-3 py-2 tabular-nums text-text/80">{num(r.matches)}</td>
+                <td className="px-3 py-2">{rate(r.lane, r.lane == null ? null : teamTierOf(r.lane), "theo thắng đường")}</td>
+                <td className="px-3 py-2">{rate(r.pairWin, r.pairWin == null ? null : teamTierOf(r.pairWin))}</td>
+                <td className="px-3 py-2">
+                  {diff == null ? (
+                    <span className="text-text/35">—</span>
+                  ) : (
+                    <b className={`tabular-nums ${diff >= 1 ? "text-win-hi" : diff <= -1 ? "text-win-lo" : "text-text/70"}`}>
+                      {diff >= 0 ? "+" : "−"}
+                      {p1(Math.abs(diff))}
+                    </b>
+                  )}
+                </td>
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
+    </div>
   );
+}
+
+/**
+ * Sơ đồ đội hình như biểu đồ cặp "Đầu game hay cuối game": ngang = Laning TB (thắng đường phút 15 trung bình của 6 tướng),
+ * dọc = tỉ lệ thắng của đội hình; chia ở mốc 50%. Diện tích chấm tỉ lệ số trận. Rê vào chấm hiện thẻ, bấm để mở Tool.
+ */
+function CompScatter({ list, by, onPick }: { list: CompPoint[]; by: Map<number, MetaHero>; onPick: (ids: number[]) => void }) {
+  const [focus, setFocus] = useState<CompPoint | null>(null);
+  const pts = list.filter((r) => r.lane != null);
+  const ax = niceAxis(Math.min(...pts.map((r) => r.lane!)), Math.max(...pts.map((r) => r.lane!)), 0.5);
+  const ay = niceAxis(Math.min(...pts.map((r) => r.win)), Math.max(...pts.map((r) => r.win)), 0.5);
+  const X = (v: number) => ((v - ax.a) / (ax.b - ax.a)) * 100;
+  const Y = (v: number) => 100 - ((v - ay.a) / (ay.b - ay.a)) * 100;
+  const maxM = Math.max(...pts.map((r) => r.matches), 1);
+  // Diện tích chấm tỉ lệ đúng với số trận (đường kính ∝ √trận): gấp 4 lần số trận = to gấp đôi đường kính
+  const MAX_D = 22;
+  const size = (m: number) => Math.sqrt(m / maxM) * MAX_D;
+  const quad = (r: CompPoint) => (r.win >= 0.5 ? 0 : 2) + (r.lane! >= 0.5 ? 1 : 0);
+  const fx = (v: number) => `${Math.round(v * 100)}%`;
+  const key = (r: CompPoint) => r.ids.join("-");
+  return (
+    <div className="flex gap-2">
+      <div className="hidden w-12 shrink-0 pb-9 sm:block">
+        <div className="relative h-full">
+          <span className="absolute left-0 top-1/2 -translate-x-[38%] -translate-y-1/2 -rotate-90 whitespace-nowrap text-[11px] font-bold uppercase tracking-wider text-text/50">
+            Thắng của đội hình
+          </span>
+          {ay.ticks.map((v) => (
+            <span key={v} className="absolute right-1 -translate-y-1/2 text-[10px] tabular-nums text-text/45" style={{ top: `${Y(v)}%` }}>
+              {fx(v)}
+            </span>
+          ))}
+        </div>
+      </div>
+      <div className="min-w-0 flex-1">
+        <div
+          className="relative isolate h-[460px] overflow-hidden rounded-xl border border-white/10 [--k:0.6] sm:h-[640px] sm:[--k:1]"
+          style={{ background: `${COMP_QUADS.map((q, i) => `radial-gradient(circle at ${AT[i]}, ${tint(q.color)}, transparent 58%)`).join(", ")}, #121514` }}
+          onPointerLeave={(e) => e.pointerType === "mouse" && setFocus(null)}
+        >
+          {ay.ticks.map((v) => (
+            <span key={`gy${v}`} className="pointer-events-none absolute inset-x-0 border-t border-white/[0.04]" style={{ top: `${Y(v)}%` }}>
+              <span className="absolute left-1 -translate-y-full text-[9px] tabular-nums text-text/40 sm:hidden">{fx(v)}</span>
+            </span>
+          ))}
+          {ax.ticks.map((v) => (
+            <span key={`gx${v}`} className="pointer-events-none absolute inset-y-0 border-l border-white/[0.04]" style={{ left: `${X(v)}%` }} />
+          ))}
+          {/* Tên 4 góc: chỉ chữ màu */}
+          {COMP_QUADS.map((q, i) => (
+            <p
+              key={q.title}
+              className={`pointer-events-none absolute z-30 text-xs font-black uppercase tracking-wider [text-shadow:0_1px_3px_#000] sm:text-sm ${CORNER[i]}`}
+              style={{ color: q.color }}
+            >
+              {q.title}
+            </p>
+          ))}
+          <span className="absolute inset-y-0 border-l border-dashed border-white/25" style={{ left: `${X(0.5)}%` }} />
+          <span className="absolute inset-x-0 border-t border-dashed border-white/25" style={{ top: `${Y(0.5)}%` }} />
+          {pts.map((r) => {
+            const f = focus != null && key(focus) === key(r);
+            const s = size(r.matches);
+            return (
+              <button
+                key={key(r)}
+                type="button"
+                onPointerEnter={() => setFocus(r)}
+                onPointerLeave={(e) => e.pointerType === "mouse" && setFocus(null)}
+                onFocus={() => setFocus(r)}
+                onClick={() => (f || focus == null ? onPick(r.ids) : setFocus(r))}
+                aria-label={r.ids.map((id) => by.get(id)?.name).join(", ")}
+                className={`absolute -translate-x-1/2 -translate-y-1/2 rounded-full ${f ? "z-30" : "z-10"}`}
+                style={{ left: `${X(r.lane!)}%`, top: `${Y(r.win)}%` }}
+              >
+                <span
+                  className="block rounded-full"
+                  style={{
+                    width: `calc(${s}px * var(--k))`,
+                    height: `calc(${s}px * var(--k))`,
+                    background: COMP_QUADS[quad(r)].color,
+                    opacity: f ? 1 : 0.7,
+                    // Chấm đang rê: chỉ viền trắng, không phóng to (giữ đúng tỉ lệ số trận)
+                    boxShadow: f ? "0 0 0 2px #fff, 0 0 10px rgba(255,255,255,0.6)" : "0 0 0 1px rgba(0,0,0,0.5)",
+                  }}
+                />
+              </button>
+            );
+          })}
+          {focus && focus.lane != null && (
+            <div
+              className="pointer-events-none absolute z-40 hidden sm:block"
+              style={{
+                left: X(focus.lane) > 55 ? undefined : `calc(${X(focus.lane)}% + 20px)`,
+                right: X(focus.lane) > 55 ? `calc(${100 - X(focus.lane)}% + 20px)` : undefined,
+                top: `clamp(8px, calc(${Y(focus.win)}% - 140px), calc(100% - 560px))`,
+              }}
+            >
+              <CompCard r={focus} by={by} />
+            </div>
+          )}
+        </div>
+        <div className="relative mt-1 h-8">
+          {ax.ticks.map((v) => (
+            <span key={v} className="absolute -translate-x-1/2 text-[10px] tabular-nums text-text/45" style={{ left: `${X(v)}%` }}>
+              {fx(v)}
+            </span>
+          ))}
+          <span className="absolute bottom-0 left-1/2 -translate-x-1/2 whitespace-nowrap text-[11px] font-bold uppercase tracking-wider text-text/50">
+            Thắng đường của các cặp trong đội (phút 15) →
+          </span>
+        </div>
+        {focus && (
+          <div className="mt-2 space-y-2 sm:hidden">
+            <CompCard r={focus} by={by} />
+            <button type="button" className="btn btn-primary w-[300px]" onClick={() => onPick(focus.ids)}>
+              So với đội địch ở trang Tool →
+            </button>
+          </div>
+        )}
+      </div>
+    </div>
+  );
+}
 
 /**
  * Bảng mọi đội hình đủ 6 tướng: độ tin cậy (trận, thắng ± sai số, thắng tối thiểu), độ hợp (hơn kỳ vọng, hợp cặp TB),
@@ -542,7 +792,6 @@ function CompTiers({ heroes, by, onPick }: { heroes: MetaHero[]; by: Map<number,
   const statsMode = useStatsMode();
   const [data, setData] = useState<{ mode: string; v: CompData } | null>(null);
   const [error, setError] = useState(false);
-  const [sort, setSort] = useState<{ key: CompSort; dir: 1 | -1 }>({ key: "low", dir: -1 });
   const [inc, setInc] = useState<number[]>([]);
   const [exc, setExc] = useState<number[]>([]);
   const [minM, setMinM] = useState(100);
@@ -552,7 +801,7 @@ function CompTiers({ heroes, by, onPick }: { heroes: MetaHero[]; by: Map<number,
     if (hit) return setData({ mode: statsMode, v: hit });
     setError(false);
     const ctl = new AbortController();
-    fetch(`/api/comp-tiers?mode=${statsMode}&v=2`, { signal: ctl.signal })
+    fetch(`/api/comp-tiers?mode=${statsMode}&v=4`, { signal: ctl.signal })
       .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
       .then((v: CompData) => {
         cache.current.set(statsMode, v);
@@ -570,16 +819,15 @@ function CompTiers({ heroes, by, onPick }: { heroes: MetaHero[]; by: Map<number,
         const t = teamAvg(r.ids, by);
         const win = r.wins / r.matches;
         const pm = pm95(win, r.matches);
-        return { ...r, win, pm, low: win - pm, lane: t.lane, avg: t.win, extra: t.win == null ? null : (win - t.win) * 100 };
+        // Đi đường: trung bình thắng đường của các cặp trong đội khi đi chung đường (server), không phải 6 tướng lẻ
+        return { ...r, win, pm, low: win - pm, avg: t.win, extra: t.win == null ? null : (win - t.win) * 100 };
       }),
     [d, by],
   );
-  const list = useMemo(() => {
-    const get = (r: (typeof all)[number]) => r[sort.key] ?? -999;
-    return all
-      .filter((r) => r.matches >= minM && inc.every((id) => r.ids.includes(id)) && !exc.some((id) => r.ids.includes(id)))
-      .sort((a, b) => (get(a) - get(b)) * sort.dir);
-  }, [all, minM, inc, exc, sort]);
+  const list = useMemo(
+    () => all.filter((r) => r.matches >= minM && inc.every((id) => r.ids.includes(id)) && !exc.some((id) => r.ids.includes(id))),
+    [all, minM, inc, exc],
+  );
 
   // Bấm ảnh tướng: chưa chọn → có tướng (vàng) → không có tướng (đỏ) → bỏ
   const cycle = (id: number) => {
@@ -596,6 +844,10 @@ function CompTiers({ heroes, by, onPick }: { heroes: MetaHero[]; by: Map<number,
         <h2 className="font-display text-2xl text-white">Đội hình 6 tướng</h2>
         <span className="text-xs text-text/50">{d ? `${num(list.length)} / ${num(all.length)} đội hình` : ""}</span>
       </div>
+      <p className="text-sm text-text/60">
+        Ngang: thắng đường phút 15 trung bình của các cặp trong đội khi đi chung đường · dọc: tỉ lệ thắng của đúng đội hình · chia ở mốc 50%. Chấm càng to càng
+        nhiều trận; rê chuột vào chấm để xem đội hình, bấm để so với đội địch ở trang Tool.
+      </p>
 
       {/* Bộ lọc */}
       <div className="space-y-2 rounded-xl bg-black/25 p-3 ring-1 ring-white/[0.07]">
@@ -656,95 +908,10 @@ function CompTiers({ heroes, by, onPick }: { heroes: MetaHero[]; by: Map<number,
       ) : !list.length ? (
         <p className="text-sm text-text/50">Không có đội hình nào khớp bộ lọc.</p>
       ) : (
-        <div className="table-box rounded-xl bg-black/25 ring-1 ring-white/[0.07]">
-          <table className="w-full min-w-[980px] text-sm">
-            <thead>
-              <tr className="border-b border-white/10 text-left text-[11px] font-bold uppercase tracking-wider text-text/55">
-                <th className="px-3 py-3">Đội hình</th>
-                {COMP_COLS.map((c) => (
-                  <th key={c.key} className="px-3 py-3" aria-sort={sort.key === c.key ? (sort.dir === 1 ? "ascending" : "descending") : undefined}>
-                    <button
-                      type="button"
-                      title={c.title}
-                      onClick={() => setSort((s) => ({ key: c.key, dir: s.key === c.key ? (-s.dir as 1 | -1) : -1 }))}
-                      className={`flex items-center gap-1 text-left uppercase hover:text-white ${sort.key === c.key ? "text-white" : ""}`}
-                    >
-                      {c.label}
-                      <span className="text-[9px]">{sort.key === c.key ? (sort.dir === -1 ? "▼" : "▲") : ""}</span>
-                    </button>
-                  </th>
-                ))}
-                <th className="px-3 py-3" title="Laning TB so với thắng của đội hình (như biểu đồ Đầu game hay cuối game)">
-                  Kiểu đội
-                </th>
-              </tr>
-            </thead>
-            <tbody>
-              {list.map((r, i) => {
-                const ph = phaseOf(r.lane, r.win);
-                return (
-                  <tr
-                    key={r.ids.join("-")}
-                    onClick={() => onPick(r.ids)}
-                    title={`${r.ids.map((id) => by.get(id)?.name).join(" · ")} — bấm để so với đội địch ở trang Tool`}
-                    className={`cursor-pointer border-b border-white/5 ${i % 2 ? "bg-white/[0.015]" : ""}`}
-                  >
-                    <td className="px-3 py-2">
-                      <span className="flex gap-1">
-                        {r.ids.map((id) => (
-                          <span key={id} title={by.get(id)?.name}>
-                            <Face h={by.get(id)} size="h-8 w-8" ring={inc.includes(id) ? "#d6aa54" : undefined} />
-                          </span>
-                        ))}
-                      </span>
-                    </td>
-                    <td className="px-3 py-2 tabular-nums text-text/80">{num(r.matches)}</td>
-                    <td className="px-3 py-2">
-                      <RateTier v={r.win} tier={tierOf(r.win)} />
-                      {/* Khoảng tin cậy 95% trên thang 30–90% */}
-                      <span className="relative mt-1 block h-1 w-24 rounded-full bg-white/10" title={`${pct(r.low)} – ${pct(r.win + r.pm)}`}>
-                        <span
-                          className="absolute top-0 h-full rounded-full"
-                          style={{
-                            left: `${Math.max(0, ((r.low - 0.3) / 0.6) * 100)}%`,
-                            width: `${Math.min(100, ((2 * r.pm) / 0.6) * 100)}%`,
-                            background: TIER_COLOR[tierOf(r.win)],
-                            opacity: 0.7,
-                          }}
-                        />
-                        <span className="absolute -top-0.5 h-2 w-px bg-white/60" style={{ left: `${((0.5 - 0.3) / 0.6) * 100}%` }} />
-                      </span>
-                      <span className="block text-[10px] tabular-nums text-text/45">{pmTxt(r.pm)} điểm %</span>
-                    </td>
-                    <td className="px-3 py-2">
-                      <RateTier v={r.low} tier={tierOf(r.low)} />
-                    </td>
-                    <td className="px-3 py-2">{ppCell(r.extra)}</td>
-                    <td className="px-3 py-2">{ppCell(r.syn)}</td>
-                    <td className="px-3 py-2">
-                      <RateTier v={r.lane} tier={r.lane == null ? null : laneTierOf(r.lane)} basis="theo thắng đường" />
-                    </td>
-                    <td className="px-3 py-2">
-                      <RateTier v={r.avg} tier={r.avg == null ? null : tierOf(r.avg)} />
-                    </td>
-                    <td className="px-3 py-2">
-                      {ph ? (
-                        <span
-                          className="whitespace-nowrap rounded-full px-2 py-0.5 text-[11px] font-bold"
-                          style={{ color: ph.color, background: `color-mix(in srgb, ${ph.color} 14%, transparent)` }}
-                        >
-                          {ph.label}
-                        </span>
-                      ) : (
-                        <span className="text-text/35">—</span>
-                      )}
-                    </td>
-                  </tr>
-                );
-              })}
-            </tbody>
-          </table>
-        </div>
+        <>
+          <CompScatter list={list} by={by} onPick={onPick} />
+          <CompTable list={list} by={by} onPick={onPick} />
+        </>
       )}
     </section>
   );

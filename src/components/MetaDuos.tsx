@@ -5,7 +5,7 @@ import { useMemo, useRef, useState } from "react";
 import { img } from "@/lib/img";
 import { compact } from "@/lib/usage";
 import { DUO_EXTRA, DUO_MIN_MATCHES, DUO_SOULS, type Duo, type DuoKind, type MetaHero } from "@/lib/meta";
-import { laneTierOf, tierOf } from "@/lib/tiers";
+import { duoLaneTierOf, duoTierOf } from "@/lib/tiers";
 import { TIER_COLOR, TierBadge } from "./TierBadge";
 
 const KIND: Record<DuoKind, { label: string; desc: string; color: string; zone?: string }> = {
@@ -182,8 +182,8 @@ function DuoChart({
               style={{ left: `${z.l}%`, width: `${z.r - z.l}%`, top: `${z.t}%`, height: `${z.b - z.t}%`, background: KIND[z.kind].zone }}
             >
               <span
-                className={`absolute ${z.pos} rounded border px-1.5 py-0.5 text-[9.5px] font-black uppercase tracking-wider sm:text-[11px]`}
-                style={{ color: KIND[z.kind].color, borderColor: `color-mix(in srgb, ${KIND[z.kind].color} 40%, transparent)`, background: "rgba(10,12,12,0.6)" }}
+                className={`absolute ${z.pos} text-[9.5px] font-black uppercase tracking-wider [text-shadow:0_1px_3px_#000] sm:text-[11px]`}
+                style={{ color: KIND[z.kind].color }}
               >
                 {KIND[z.kind].label}
               </span>
@@ -259,8 +259,8 @@ function DuoChart({
 type Col = { key: string; label: string; get: (d: Duo) => number; title?: string };
 const COLS: Col[] = [
   { key: "matches", label: "Trận", get: (d) => d.matches, title: "Số trận hai tướng đi chung đường" },
-  { key: "win", label: "Thắng", get: (d) => d.win, title: "Tỉ lệ thắng cả trận" },
-  { key: "lane", label: "Thắng đường", get: (d) => d.laneWin, title: "Tỉ lệ thắng đường ở phút 15 (bỏ hoà: lệch dưới 2.000 souls là hoà)" },
+  { key: "win", label: "Thắng", get: (d) => d.win, title: "Tỉ lệ thắng cả trận · tier cặp: S+ ≥ 55% · S ≥ 52,5% · A ≥ 50% · B ≥ 47,5% · C ≥ 45%" },
+  { key: "lane", label: "Thắng đường", get: (d) => d.laneWin, title: "Tỉ lệ thắng đường ở phút 15 (bỏ hoà: lệch dưới 2.000 souls là hoà) · tier: S+ ≥ 60% · S ≥ 55% · A ≥ 50% · B ≥ 45% · C ≥ 40%" },
   { key: "dmg", label: "Sát thương ph.15", get: (d) => d.damage, title: "Sát thương lên tướng của cả cặp tới phút 15" },
   { key: "dmgDiff", label: "Chênh sát thương", get: (d) => d.damageDiff, title: "Sát thương lên tướng của cả cặp hơn / kém cặp địch tới phút 15 (thanh: lệch phải là hơn)" },
 ];
@@ -353,18 +353,18 @@ function DuoTable({ duos: all, by, heroes, onPick }: { duos: Duo[]; by: Map<numb
                   <td className="px-3 py-2 tabular-nums text-text/80">{k(d.matches)}</td>
                   <td className="px-3 py-2">
                     <span className="flex items-center gap-1.5">
-                      <b className="tabular-nums" style={{ color: TIER_COLOR[tierOf(d.win)] }}>
+                      <b className="tabular-nums" style={{ color: TIER_COLOR[duoTierOf(d.win)] }}>
                         {pct(d.win)}
                       </b>
-                      <TierBadge tier={tierOf(d.win)} className="h-5 w-5 text-[10px]" />
+                      <TierBadge tier={duoTierOf(d.win)} className="h-5 w-5 text-[10px]" />
                     </span>
                   </td>
                   <td className="px-3 py-2">
                     <span className="flex items-center gap-1.5">
-                      <b className="tabular-nums" style={{ color: TIER_COLOR[laneTierOf(d.laneWin)] }}>
+                      <b className="tabular-nums" style={{ color: TIER_COLOR[duoLaneTierOf(d.laneWin)] }}>
                         {pct(d.laneWin)}
                       </b>
-                      <TierBadge tier={laneTierOf(d.laneWin)} basis="theo thắng đường" className="h-5 w-5 text-[10px]" />
+                      <TierBadge tier={duoLaneTierOf(d.laneWin)} basis="theo thắng đường" className="h-5 w-5 text-[10px]" />
                     </span>
                   </td>
                   <td className="px-3 py-2 font-bold tabular-nums text-white">{k(d.damage)}</td>
@@ -428,7 +428,7 @@ function HeroFilter({ heroes, value, onChange }: { heroes: MetaHero[]; value: nu
  * Khoảng trục sát dữ liệu: biên = giá trị nhỏ / lớn nhất ± 6% (không làm tròn ra xa), vạch tròn số theo bước
  * 1 / 2 / 2,5 / 5 × 10ⁿ nằm trong khoảng đó (khoảng 5–7 vạch). center: giữ đường chia vùng nằm trong khung.
  */
-function niceAxis(lo: number, hi: number, center?: number) {
+export function niceAxis(lo: number, hi: number, center?: number) {
   if (center != null) {
     lo = Math.min(lo, center);
     hi = Math.max(hi, center);
@@ -444,9 +444,9 @@ function niceAxis(lo: number, hi: number, center?: number) {
   return { a, b, ticks };
 }
 type Quad = { title: string; sub: string; color: string };
-const CORNER = ["left-3 top-2.5", "right-3 top-2.5 text-right", "left-3 bottom-2.5", "right-3 bottom-2.5 text-right"];
-const AT = ["0% 0%", "100% 0%", "0% 100%", "100% 100%"];
-const tint = (c: string) => `color-mix(in srgb, ${c} 26%, transparent)`;
+export const CORNER = ["left-3 top-2.5", "right-3 top-2.5 text-right", "left-3 bottom-2.5", "right-3 bottom-2.5 text-right"];
+export const AT = ["0% 0%", "100% 0%", "0% 100%", "100% 100%"];
+export const tint = (c: string) => `color-mix(in srgb, ${c} 26%, transparent)`;
 
 /** Thẻ chỉ số của một cặp khi rê chuột trên biểu đồ */
 function ScatterCard({ d, by }: { d: Duo; by: Map<number, DuoHero> }) {
@@ -585,13 +585,15 @@ function DuoScatter({
           {ax.ticks.map((v) => (
             <span key={`gx${v}`} className="pointer-events-none absolute inset-y-0 border-l border-white/[0.04]" style={{ left: `${X(v)}%` }} />
           ))}
+          {/* Tên 4 góc: chỉ chữ màu */}
           {quads.map((q, i) => (
-            <div key={q.title} className={`pointer-events-none absolute z-30 rounded-md bg-[#0d0f0f]/70 px-1.5 py-0.5 backdrop-blur-[2px] ${CORNER[i]}`}>
-              <p className="text-xs font-black uppercase tracking-wider sm:text-sm" style={{ color: q.color }}>
-                {q.title}
-              </p>
-              <p className="hidden text-[10px] uppercase tracking-wide text-text/40 sm:block">{q.sub}</p>
-            </div>
+            <p
+              key={q.title}
+              className={`pointer-events-none absolute z-30 text-xs font-black uppercase tracking-wider [text-shadow:0_1px_3px_#000] sm:text-sm ${CORNER[i]}`}
+              style={{ color: q.color }}
+            >
+              {q.title}
+            </p>
           ))}
           <span className="absolute inset-y-0 border-l border-dashed border-white/25" style={{ left: `${X(midX)}%` }} />
           <span className="absolute inset-x-0 border-t border-dashed border-white/25" style={{ top: `${Y(midY)}%` }} />

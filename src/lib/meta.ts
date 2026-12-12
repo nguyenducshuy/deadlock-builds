@@ -3,7 +3,7 @@ import { getAnalytics, getHeroes } from "./deadlock";
 import type { StatsMode } from "./statsMode";
 import { heroPath } from "./slug";
 
-import { laneTierOf, tierOf, type Tier } from "./tiers";
+import { duoLaneTierOf, duoTierOf, laneTierOf, tierOf, type Tier } from "./tiers";
 export { laneTierOf, tierOf, type Tier } from "./tiers";
 
 export type LaneStats = {
@@ -423,8 +423,8 @@ export async function getDuos(mode: StatsMode = "all"): Promise<Duo[]> {
       const laneWin = lw + ll > 0 ? lw / (lw + ll) : 0.5;
       return {
         laneWin,
-        tier: tierOf(win),
-        laneTier: laneTierOf(laneWin),
+        tier: duoTierOf(win),
+        laneTier: duoLaneTierOf(laneWin),
         a: r.a,
         b: r.b,
         matches: r.m,
