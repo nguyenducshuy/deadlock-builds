@@ -367,7 +367,7 @@ function LaneChart({ heroes }: { heroes: MetaHero[] }) {
 
 // ---------------- Bảng tướng ----------------
 
-type Group = "Tổng quan" | "Phút 15" | "Giao tranh · mỗi phút" | "Kinh tế" | "Khác";
+type Group = "Tổng quan" | "Phút 15" | "Cả trận";
 type Col = {
   key: string;
   label: string;
@@ -385,7 +385,6 @@ const two = (main: React.ReactNode, sub?: React.ReactNode) => (
     {sub != null && <span className="block whitespace-nowrap text-[11px] font-normal text-text/50">{sub}</span>}
   </span>
 );
-const mmss = (s: number) => `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, "0")}`;
 
 const COLS: Col[] = [
   // ----- Tổng quan -----
@@ -480,11 +479,19 @@ const COLS: Col[] = [
     show: (h) => (h.lane?.lastHits == null ? dash : two(num(h.lane.lastHits, 0))),
     title: "Last hit (lính) tới phút 15",
   },
-  // ----- Giao tranh (mỗi phút) -----
+  {
+    key: "deny15",
+    label: "Chặn lính",
+    group: "Phút 15",
+    get: (h) => h.lane?.denies ?? -1,
+    show: (h) => (h.lane?.denies == null ? dash : two(num(h.lane.denies, 1))),
+    title: "Số lính chặn (deny) tới phút 15",
+  },
+  // ----- Cả trận (mỗi trận hoặc mỗi phút, ghi ở tên cột) -----
   {
     key: "kda",
     label: "KDA",
-    group: "Giao tranh · mỗi phút",
+    group: "Cả trận",
     get: kda,
     show: (h) => two(num(kda(h), 2), `${num(h.kills)} / ${num(h.deaths)} / ${num(h.assists)}`),
     title: "(Hạ gục + hỗ trợ) / bị hạ (số dưới: hạ gục / bị hạ / hỗ trợ mỗi trận)",
@@ -492,31 +499,47 @@ const COLS: Col[] = [
   {
     key: "dpm",
     label: "DPM",
-    group: "Giao tranh · mỗi phút",
+    group: "Cả trận",
     get: (h) => h.dpm ?? -1,
     show: (h) => (h.dpm == null ? dash : two(num(h.dpm, 0), `${k(h.playerDamage)} / trận`)),
     title: "Sát thương lên tướng địch mỗi phút (số dưới: mỗi trận)",
   },
   {
     key: "taken",
-    label: "ST nhận",
-    group: "Giao tranh · mỗi phút",
+    label: "ST nhận/ph",
+    group: "Cả trận",
     get: (h) => h.takenPm ?? h.damageTaken,
-    show: (h) => two(h.takenPm == null ? k(h.damageTaken) : num(h.takenPm, 0), `gây/nhận ${num(h.playerDamage / Math.max(1, h.damageTaken), 2)}`),
-    title: "Sát thương nhận mỗi phút (số dưới: sát thương gây ra chia sát thương nhận)",
+    show: (h) => two(h.takenPm == null ? k(h.damageTaken) : num(h.takenPm, 0), `${k(h.damageTaken)} / trận`),
+    title: "Sát thương nhận mỗi phút (số dưới: mỗi trận)",
+  },
+  {
+    key: "ratio",
+    label: "Gây / nhận",
+    group: "Cả trận",
+    get: (h) => h.playerDamage / Math.max(1, h.damageTaken),
+    show: (h) => {
+      const r = h.playerDamage / Math.max(1, h.damageTaken);
+      return (
+        <span className="block leading-tight">
+          <b className={`whitespace-nowrap ${r >= 1.05 ? "text-lane-win" : r <= 0.95 ? "text-win-lo" : "text-white"}`}>×{num(r, 2)}</b>
+          <span className="block whitespace-nowrap text-[11px] text-text/50">{r >= 1.05 ? "gây nhiều hơn nhận" : r <= 0.95 ? "nhận nhiều hơn gây" : "gây ≈ nhận"}</span>
+        </span>
+      );
+    },
+    title: "Sát thương gây lên tướng địch chia sát thương nhận vào: trên 1 là gây nhiều hơn nhận (đổi máu có lời), dưới 1 là chịu đòn nhiều hơn (thường là tướng đỡ đòn)",
   },
   {
     key: "heal",
-    label: "Hồi máu",
-    group: "Giao tranh · mỗi phút",
+    label: "Hồi máu/ph",
+    group: "Cả trận",
     get: (h) => h.healPm ?? -1,
     show: (h) => (h.healPm == null ? dash : two(num(h.healPm, 0))),
     title: "Lượng máu hồi mỗi phút (cho mình và đồng đội)",
   },
   {
     key: "obj",
-    label: "ST công trình",
-    group: "Giao tranh · mỗi phút",
+    label: "ST công trình/ph",
+    group: "Cả trận",
     get: (h) => h.objPm ?? h.towerDamage,
     show: (h) => two(h.objPm == null ? k(h.towerDamage) : num(h.objPm, 0), `${k(h.towerDamage)} / trận`),
     title: "Sát thương lên công trình và boss mỗi phút (số dưới: mỗi trận)",
@@ -525,7 +548,7 @@ const COLS: Col[] = [
   {
     key: "spm",
     label: "Souls/ph",
-    group: "Kinh tế",
+    group: "Cả trận",
     get: (h) => h.spm ?? h.netWorth,
     show: (h) => two(h.spm == null ? k(h.netWorth) : num(h.spm, 0), `${k(h.netWorth)} cuối trận`),
     title: "Souls mỗi phút (số dưới: souls cuối trận)",
@@ -533,35 +556,10 @@ const COLS: Col[] = [
   {
     key: "lh",
     label: "Last hit",
-    group: "Kinh tế",
+    group: "Cả trận",
     get: (h) => h.lastHits,
-    show: (h) => two(num(h.lastHits, 0), `chặn ${num(h.denies, 1)}`),
-    title: "Last hit mỗi trận (số dưới: chặn lính)",
-  },
-  // ----- Khác -----
-  {
-    key: "acc",
-    label: "Chính xác",
-    group: "Khác",
-    get: (h) => h.accuracy ?? -1,
-    show: (h) => (h.accuracy == null ? dash : two(pct(h.accuracy), h.crit != null ? `chí mạng ${pct(h.crit)}` : undefined)),
-    title: "Tỉ lệ đạn bắn trúng (số dưới: tỉ lệ chí mạng / headshot)",
-  },
-  {
-    key: "hp",
-    label: "Máu",
-    group: "Khác",
-    get: (h) => h.maxHealth,
-    show: (h) => two(k(h.maxHealth), h.level ? `cấp ${num(h.level, 0)}` : undefined),
-    title: "Máu tối đa cuối trận (số dưới: cấp cuối trận)",
-  },
-  {
-    key: "dur",
-    label: "Trận dài",
-    group: "Khác",
-    get: (h) => h.duration ?? -1,
-    show: (h) => (h.duration == null ? dash : two(mmss(h.duration))),
-    title: "Thời lượng trận trung bình khi có tướng này (tướng mạnh cuối game thường trận dài hơn)",
+    show: (h) => two(num(h.lastHits, 0)),
+    title: "Last hit (lính, quái) mỗi trận",
   },
 ];
 
@@ -585,7 +583,7 @@ function HeroTable({ heroes }: { heroes: MetaHero[] }) {
 
   return (
     <div className="paper relative overflow-x-auto rounded-2xl" onPointerLeave={(e) => e.pointerType === "mouse" && setHover(null)}>
-      <table className="w-full min-w-[1400px] text-[13px]">
+      <table className="w-full min-w-[1240px] text-[13px]">
         <thead>
           {/* Hàng nhóm cột */}
           <tr className="text-left text-[10px] font-black uppercase tracking-[0.14em] text-gold/80">
@@ -722,7 +720,7 @@ export function MetaView({ heroes, duos, since, mode = "all" }: { heroes: MetaHe
         </section>
         <section>
           <h2 className="mb-1 font-display text-2xl text-white">Chỉ số tướng</h2>
-          <p className="mb-3 text-sm text-text/60">Trung bình mỗi trận (nhóm Phút 15: tới phút 15; nhóm Giao tranh: mỗi phút) · bấm tiêu đề cột để sắp xếp · bấm một tướng để xem build · cuộn ngang để xem hết các cột.</p>
+          <p className="mb-3 text-sm text-text/60">Phút 15: của riêng tướng, tới phút 15 · Cả trận: mỗi trận, hoặc mỗi phút nếu tên cột có “/ph” (DPM = sát thương lên tướng mỗi phút) · bấm tiêu đề cột để sắp xếp · bấm một tướng để xem build · cuộn ngang để xem hết các cột.</p>
           <HeroTable heroes={heroes} />
         </section>
       </div>

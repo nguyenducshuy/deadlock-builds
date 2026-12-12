@@ -5,6 +5,8 @@ import { useMemo, useRef, useState } from "react";
 import { img } from "@/lib/img";
 import { compact } from "@/lib/usage";
 import { DUO_EXTRA, DUO_MIN_MATCHES, DUO_SOULS, type Duo, type DuoKind, type MetaHero } from "@/lib/meta";
+import { laneTierOf, tierOf } from "@/lib/tiers";
+import { TIER_COLOR, TierBadge } from "./TierBadge";
 
 const KIND: Record<DuoKind, { label: string; desc: string; color: string; zone?: string }> = {
   snowball: { label: "Mạnh cả trận", desc: "Thắng đường, thắng luôn cả trận", color: "var(--color-q-good)", zone: "color-mix(in srgb, var(--color-q-good) 9%, transparent)" },
@@ -140,7 +142,8 @@ function DuoChart({
   const X = (v: number) => 50 + (v / xm) * 50;
   const Y = (v: number) => 50 - (v / ym) * 50;
   const maxM = Math.max(...duos.map((d) => d.matches));
-  const size = (m: number) => 5 + Math.sqrt(m / maxM) * 11;
+  // Diện tích chấm tỉ lệ thuận với số trận (đường kính ∝ √trận), chấm nhỏ nhất vẫn đủ thấy
+  const size = (m: number) => Math.max(3, Math.sqrt(m / maxM) * 18);
   const xTicks = niceTicks(xm);
   const yTicks = niceTicks(ym);
   const hit = (d: Duo) => matchSel(d, sel);
@@ -191,7 +194,8 @@ function DuoChart({
           <span className="absolute inset-x-0 border-t border-dashed border-white/20" style={{ top: "50%" }} />
           {list.map((d) => {
             const on = hit(d);
-            const pic = on && marked.has(key(d));
+            // Ảnh cặp chỉ hiện khi đang rê / chạm vào chấm đó
+            const pic = on && focus != null && key(focus) === key(d);
             const s = size(d.matches);
             const f = focus && key(focus) === key(d);
             return (
@@ -199,6 +203,8 @@ function DuoChart({
                 key={key(d)}
                 type="button"
                 onPointerEnter={() => setFocus(d)}
+                // Rời chấm là tắt thẻ ngay (chuột); màn cảm ứng giữ tới khi chạm chấm khác
+                onPointerLeave={(e) => e.pointerType === "mouse" && setFocus(null)}
                 onFocus={() => setFocus(d)}
                 onClick={() => setFocus(d)}
                 aria-label={`${by.get(d.a)?.name} + ${by.get(d.b)?.name}: ${signed(d.souls)} souls, thắng ${pct(d.win)}`}
@@ -259,10 +265,11 @@ function DuoChart({
 
 type Col = { key: string; label: string; get: (d: Duo) => number; title?: string };
 const COLS: Col[] = [
-  { key: "matches", label: "Trận", get: (d) => d.matches },
-  { key: "win", label: "Thắng", get: (d) => d.win },
-  { key: "souls", label: "Souls phút 15", get: (d) => d.souls, title: "Souls cả cặp hơn cặp địch ở phút 15" },
-  { key: "extra", label: "Hơn dự đoán", get: (d) => d.extra, title: "Tỉ lệ thắng hơn các cặp có cùng mức souls ở phút 15 (điểm %)" },
+  { key: "matches", label: "Trận", get: (d) => d.matches, title: "Số trận hai tướng đi chung đường" },
+  { key: "win", label: "Thắng", get: (d) => d.win, title: "Tỉ lệ thắng cả trận" },
+  { key: "lane", label: "Thắng đường", get: (d) => d.laneWin, title: "Tỉ lệ thắng đường ở phút 15 (bỏ hoà: lệch dưới 2.000 souls là hoà)" },
+  { key: "souls", label: "Souls phút 15", get: (d) => d.soulsValue, title: "Souls của cả cặp ở phút 15 (số dưới: hơn / kém cặp địch)" },
+  { key: "dmg", label: "Sát thương phút 15", get: (d) => d.damage, title: "Sát thương lên tướng của cả cặp tới phút 15 (số dưới: hơn / kém cặp địch)" },
 ];
 const PAGE = 25;
 
@@ -271,14 +278,12 @@ function DuoTable({ duos: all, by, heroes, onPick }: { duos: Duo[]; by: Map<numb
   const [sel, setSel] = useState<number[]>([]);
   const duos = useMemo(() => all.filter((d) => matchSel(d, sel)), [all, sel]);
   const [sort, setSort] = useState<{ key: string; dir: 1 | -1 }>({ key: "win", dir: -1 });
-  const [kind, setKind] = useState<DuoKind | "all">("all");
   const [shown, setShown] = useState(PAGE);
   const col = COLS.find((c) => c.key === sort.key)!;
   const list = useMemo(
-    () => duos.filter((d) => kind === "all" || d.kind === kind).sort((a, b) => (col.get(a) - col.get(b)) * sort.dir),
-    [duos, kind, col, sort.dir],
+    () => [...duos].sort((a, b) => (col.get(a) - col.get(b)) * sort.dir),
+    [duos, col, sort.dir],
   );
-  const winMax = Math.max(...duos.map((d) => Math.abs(d.win - 0.5)), 0.01);
 
   return (
     <div>
@@ -292,33 +297,11 @@ function DuoTable({ duos: all, by, heroes, onPick }: { duos: Duo[]; by: Map<numb
           }}
         />
       </div>
-      <div className="mb-3 flex flex-wrap gap-1.5">
-        {(["all", ...ORDER, "even"] as const).map((x) => {
-          const on = kind === x;
-          const c = x === "all" ? "#d6aa54" : KIND[x].color;
-          return (
-            <button
-              key={x}
-              type="button"
-              onClick={() => {
-                setKind(x);
-                setShown(PAGE);
-              }}
-              aria-pressed={on}
-              className={`rounded-full border px-3 py-1 text-xs font-bold transition ${on ? "text-[#121514]" : "text-text/75 hover:text-white"}`}
-              style={{ borderColor: on ? c : "rgba(255,255,255,0.12)", background: on ? c : "transparent" }}
-            >
-              {x === "all" ? "Tất cả" : KIND[x].label} <span className="opacity-70">{x === "all" ? duos.length : duos.filter((d) => d.kind === x).length}</span>
-            </button>
-          );
-        })}
-      </div>
       <div className="paper overflow-x-auto rounded-2xl">
         <table className="w-full min-w-[680px] text-sm">
           <thead>
             <tr className="border-b border-white/10 text-left text-[11px] font-bold uppercase tracking-wider text-text/55">
               <th className="px-4 py-3">Cặp</th>
-              <th className="px-3 py-3">Kiểu</th>
               {COLS.map((c) => (
                 <th key={c.key} className="px-3 py-3" aria-sort={sort.key === c.key ? (sort.dir === 1 ? "ascending" : "descending") : undefined}>
                   <button
@@ -336,7 +319,6 @@ function DuoTable({ duos: all, by, heroes, onPick }: { duos: Duo[]; by: Map<numb
           </thead>
           <tbody>
             {list.slice(0, shown).map((d, i) => {
-              const t = KIND[d.kind];
               const A = by.get(d.a);
               const B = by.get(d.b);
               return (
@@ -359,32 +341,31 @@ function DuoTable({ duos: all, by, heroes, onPick }: { duos: Duo[]; by: Map<numb
                       </span>
                     </span>
                   </td>
+                  <td className="px-3 py-2 tabular-nums text-text/80">{k(d.matches)}</td>
                   <td className="px-3 py-2">
-                    <span
-                      className="whitespace-nowrap rounded-full px-2 py-0.5 text-[11px] font-bold"
-                      style={{ color: d.kind === "even" ? "var(--color-q-even)" : t.color, background: d.kind === "even" ? "rgba(255,255,255,0.06)" : `color-mix(in srgb, ${t.color} 12%, transparent)` }}
-                    >
-                      {t.label}
+                    <span className="flex items-center gap-1.5">
+                      <b className="tabular-nums" style={{ color: TIER_COLOR[tierOf(d.win)] }}>
+                        {pct(d.win)}
+                      </b>
+                      <TierBadge tier={tierOf(d.win)} className="h-5 w-5 text-[10px]" />
                     </span>
                   </td>
-                  <td className="px-3 py-2 tabular-nums text-text/75">{k(d.matches)}</td>
                   <td className="px-3 py-2">
-                    <span className="flex items-center gap-2 tabular-nums">
-                      <b className="w-12" style={{ color: winColor(d.kind) }}>{pct(d.win)}</b>
-                      <span className="relative h-1.5 w-16 rounded-full bg-white/10">
-                        <span
-                          className="absolute top-0 h-full rounded-full"
-                          style={{
-                            left: d.win >= 0.5 ? "50%" : `${50 - (Math.abs(d.win - 0.5) / winMax) * 50}%`,
-                            width: `${(Math.abs(d.win - 0.5) / winMax) * 50}%`,
-                            background: d.win >= 0.5 ? "var(--color-lane-win)" : "var(--color-lane-loss)",
-                          }}
-                        />
-                      </span>
+                    <span className="flex items-center gap-1.5">
+                      <b className="tabular-nums" style={{ color: TIER_COLOR[laneTierOf(d.laneWin)] }}>
+                        {pct(d.laneWin)}
+                      </b>
+                      <TierBadge tier={laneTierOf(d.laneWin)} basis="theo thắng đường" className="h-5 w-5 text-[10px]" />
                     </span>
                   </td>
-                  <td className={`px-3 py-2 font-bold tabular-nums ${d.souls >= 0 ? "text-lane-win" : "text-win-lo"}`}>{signed(d.souls)}</td>
-                  <td className={`px-3 py-2 font-bold tabular-nums ${d.extra >= 0 ? "text-win-hi" : "text-win-lo"}`}>{signed(d.extra, "%")}</td>
+                  <td className="px-3 py-2 tabular-nums leading-tight">
+                    <b className="text-white">{k(d.soulsValue)}</b>
+                    <span className={`block text-[11px] ${d.souls >= 0 ? "text-lane-win" : "text-win-lo"}`}>{signed(d.souls)} so với địch</span>
+                  </td>
+                  <td className="px-3 py-2 tabular-nums leading-tight">
+                    <b className="text-white">{k(d.damage)}</b>
+                    <span className={`block text-[11px] ${d.damageDiff >= 0 ? "text-lane-win" : "text-win-lo"}`}>{signed(d.damageDiff)} so với địch</span>
+                  </td>
                 </tr>
               );
             })}
@@ -572,7 +553,8 @@ function DuoScatter({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [duos, sel, midX, midY, x0, x1, y0, y1]);
   const maxM = Math.max(...duos.map((d) => d.matches));
-  const size = (m: number) => 4 + Math.sqrt(m / maxM) * 9;
+  // Diện tích chấm tỉ lệ thuận với số trận (đường kính ∝ √trận), chấm nhỏ nhất vẫn đủ thấy
+  const size = (m: number) => Math.max(3, Math.sqrt(m / maxM) * 18);
   const list = [...duos].sort((a, b) => Number(hit(a)) - Number(hit(b)) || Number(marked.has(key(a))) - Number(marked.has(key(b))));
 
   return (
@@ -615,7 +597,8 @@ function DuoScatter({
           <span className="absolute inset-x-0 border-t border-dashed border-white/25" style={{ top: `${Y(midY)}%` }} />
           {list.map((d) => {
             const on = hit(d);
-            const pic = on && marked.has(key(d));
+            // Ảnh cặp chỉ hiện khi đang rê / chạm vào chấm đó
+            const pic = on && focus != null && key(focus) === key(d);
             const f = focus && key(focus) === key(d);
             const c = quads[quadOf(d)].color;
             const s = size(d.matches);
@@ -624,6 +607,8 @@ function DuoScatter({
                 key={key(d)}
                 type="button"
                 onPointerEnter={() => setFocus(d)}
+                // Rời chấm là tắt thẻ ngay (chuột); màn cảm ứng giữ tới khi chạm chấm khác
+                onPointerLeave={(e) => e.pointerType === "mouse" && setFocus(null)}
                 onFocus={() => setFocus(d)}
                 onClick={() => setFocus(d)}
                 aria-label={`${by.get(d.a)?.name} + ${by.get(d.b)?.name}`}
@@ -701,7 +686,7 @@ export function MetaDuos({ duos, heroes }: { duos: Duo[]; heroes: MetaHero[] }) 
       <div ref={chartRef} className="min-w-0 scroll-mt-32 space-y-8">
         <section>
           <h3 className="mb-1 font-display text-2xl text-white">Đầu game hay cuối game</h3>
-          <p className="mb-3 text-sm text-text/60">Ngang: tỉ lệ thắng đường của cặp ở phút 15 (bỏ hoà) · dọc: tỉ lệ thắng cả trận · chia ở mốc 50%. Ảnh: các cặp nổi bật nhất mỗi góc (từ 3.000 trận).</p>
+          <p className="mb-3 text-sm text-text/60">Ngang: tỉ lệ thắng đường của cặp ở phút 15 (bỏ hoà) · dọc: tỉ lệ thắng cả trận · chia ở mốc 50%. Rê chuột vào chấm để xem cặp; chấm càng to càng nhiều trận.</p>
           <DuoScatter
             duos={duos}
             by={by}

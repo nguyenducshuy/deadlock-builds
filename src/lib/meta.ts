@@ -11,10 +11,11 @@ export type LaneStats = {
   souls: number;
   /** Sát thương lên tướng địch tới phút 15 */
   damage: number;
-  /** Hạ gục / bị hạ / last hit tới phút 15 (của riêng tướng, tách từ số liệu cặp; null khi chưa có) */
+  /** Hạ gục / bị hạ / last hit / chặn lính tới phút 15 (của riêng tướng, tách từ số liệu cặp; null khi chưa có) */
   kills: number | null;
   deaths: number | null;
   lastHits: number | null;
+  denies: number | null;
   /** Tỉ lệ kết quả đi đường (0-1): thắng / hoà / thua */
   win: number;
   draw: number;
@@ -207,7 +208,7 @@ const getLaneStats = cache(async (mode: StatsMode): Promise<Map<number, LaneStat
   // Gọi lần lượt: gọi cùng lúc cả bảng nhiều chỉ số hay bị deadlock-api trả 504
   const souls = await getAnalytics("/lane-matchup-stats?group_by=hero_ids&stats=net_worth", mode);
   const dmg = await getAnalytics("/lane-matchup-stats?group_by=hero_ids&stats=player_damage", mode);
-  const kd = await getAnalytics("/lane-matchup-stats?group_by=hero_ids&stats=kills,deaths,creep_kills", mode);
+  const kd = await getAnalytics("/lane-matchup-stats?group_by=hero_ids&stats=kills,deaths,creep_kills,denies", mode);
   const sRows = duoRows(souls, "net_worth");
   const dRows = duoRows(dmg, "player_damage");
   const out = new Map<number, LaneStats>();
@@ -221,6 +222,7 @@ const getLaneStats = cache(async (mode: StatsMode): Promise<Map<number, LaneStat
   const killsBy = split15("kills");
   const deathsBy = split15("deaths");
   const lhBy = split15("creep_kills");
+  const denyBy = split15("denies");
   // Kết quả đường: coi chênh souls của mỗi cặp ~ phân phối chuẩn (trung bình, độ lệch chuẩn từ API)
   const acc = new Map<number, { win: number; draw: number; loss: number; w: number }>();
   for (const r of sRows) {
@@ -243,6 +245,7 @@ const getLaneStats = cache(async (mode: StatsMode): Promise<Map<number, LaneStat
       kills: killsBy.get(id) ?? null,
       deaths: deathsBy.get(id) ?? null,
       lastHits: lhBy.get(id) ?? null,
+      denies: denyBy.get(id) ?? null,
       win: x.win / x.w,
       draw: x.draw / x.w,
       loss: x.loss / x.w,
@@ -345,6 +348,8 @@ export type Duo = {
   /** Souls và sát thương lên tướng của cả cặp ở phút 15 (tổng hai người) */
   soulsValue: number;
   damage: number;
+  /** Sát thương lên tướng của cả cặp hơn cặp địch tới phút 15 */
+  damageDiff: number;
 };
 
 /** Ngưỡng phân nhóm: hơn/kém từ 400 souls ở phút 15, thắng hơn/kém kỳ vọng từ 4 điểm % */
@@ -373,7 +378,7 @@ export async function getDuos(mode: StatsMode = "all"): Promise<Duo[]> {
   ]);
   // Gọi sau (gọi cùng lúc hay bị 504), cùng URL với số liệu đi đường của tướng
   const dmg = duoRows(await getAnalytics("/lane-matchup-stats?group_by=hero_ids&stats=player_damage", mode), "player_damage");
-  const dmgBy = new Map(dmg.map((r) => [`${Math.min(r.a, r.b)}-${Math.max(r.a, r.b)}`, r.value]));
+  const dmgBy = new Map(dmg.map((r) => [`${Math.min(r.a, r.b)}-${Math.max(r.a, r.b)}`, r]));
   const active = new Set(heroes.map((h) => h.id));
   const list = rows(data)
     .map((r) => {
@@ -428,7 +433,8 @@ export async function getDuos(mode: StatsMode = "all"): Promise<Duo[]> {
         extra,
         kind: duoKind(r.d, extra),
         soulsValue: r.sv,
-        damage: dmgBy.get(`${Math.min(r.a, r.b)}-${Math.max(r.a, r.b)}`) ?? 0,
+        damage: dmgBy.get(`${Math.min(r.a, r.b)}-${Math.max(r.a, r.b)}`)?.value ?? 0,
+        damageDiff: dmgBy.get(`${Math.min(r.a, r.b)}-${Math.max(r.a, r.b)}`)?.diff ?? 0,
       };
     });
 }
