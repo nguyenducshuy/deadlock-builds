@@ -5,6 +5,7 @@ import { img } from "@/lib/img";
 import { BOARD_COLS, BOARD_ROW, type Item, type ItemGroup, type Slot, type UsageStat } from "@/lib/types";
 import { Hover } from "../Hover";
 import { SLOT_STYLE } from "../ItemIcon";
+import { ItemTile as ItemCardTile } from "../ItemCard";
 import { ItemHover, ItemTooltip } from "../ItemTooltip";
 import { SoulIcon } from "../tooltips";
 import { games } from "@/lib/usage";
@@ -190,7 +191,6 @@ function ItemTile({
   onTime?: (v: string) => void;
   onToggleSell?: () => void;
 }) {
-  const style = item.slot ? SLOT_STYLE[item.slot] : null;
   const ability = imbueSlot == null ? undefined : abilities[imbueSlot];
   const tile = (
     <div
@@ -201,7 +201,7 @@ function ItemTile({
           onPick();
         })
       }
-      className={`group/tile relative flex w-[60px] shrink-0 snap-start sm:w-[76px] flex-col items-center gap-0.5 rounded-md ${
+      className={`group/tile relative flex w-[60px] shrink-0 snap-start sm:w-[76px] flex-col items-center gap-1.5 rounded-md ${
         dnd?.over ? "shadow-[-5px_0_0_-2px_var(--color-gold)]" : ""
       } ${picked ? "bg-gold/15 outline-2 outline-offset-2 outline-gold" : ""}`}
       onDragOver={
@@ -235,26 +235,20 @@ function ItemTile({
         }
         onDragEnd={dnd && (() => dnd.onEnd())}
         title={dnd ? "Bấm để sửa món · kéo để đổi thứ tự / chuyển sang khung khác" : undefined}
-        className={`relative grid h-12 w-12 place-items-center rounded-md border ${style?.border ?? "border-line"} ${style?.bg ?? "bg-panel-2"} ${
-          dnd ? "cursor-grab active:cursor-grabbing" : ""
-        }`}
+        className={`@container relative w-full ${dnd ? "cursor-grab active:cursor-grabbing" : ""}`}
       >
-        {item.image && <img src={img(item.image, 96)} alt="" loading="lazy" className="h-9 w-9 object-contain" />}
-        {/* Góc dưới phải: bậc */}
-        {item.tier && (
-          <span className={`absolute bottom-0 right-0 rounded-tl rounded-br-md bg-black/75 px-1 text-[9px] font-black leading-[13px] ${style?.text ?? "text-white"}`}>
-            {["I", "II", "III", "IV"][item.tier - 1]}
-          </span>
-        )}
+        {/* Thẻ trang bị dùng chung (ảnh + tên + dải bậc góc trên phải) như ở Meta / trang tướng; số liệu xem trong tooltip */}
+        <ItemCardTile item={item} showTier draggable={false} />
+
         {/* Góc trên trái: kỹ năng được phù phép + số chiêu */}
         {isImbue(item) && imbueSlot != null && (
-          <span className="absolute -left-2 -top-2" title={`Phù phép cho chiêu ${imbueSlot + 1}${ability ? `: ${ability.name}` : ""}`}>
+          <span className="absolute -left-2 -top-2 z-20" title={`Phù phép cho chiêu ${imbueSlot + 1}${ability ? `: ${ability.name}` : ""}`}>
             <AbilityDot ability={ability} slot={imbueSlot} className="h-6 w-6" big />
           </span>
         )}
         {isImbue(item) && imbueSlot == null && onRemove && (
           <span
-            className="absolute -left-1.5 -top-1.5 grid h-5 w-5 animate-pulse place-items-center rounded-full bg-imbue text-[11px] font-black text-white ring-1 ring-black/60"
+            className="absolute -left-1.5 -top-1.5 z-20 grid h-5 w-5 animate-pulse place-items-center rounded-full bg-imbue text-[11px] font-black text-white ring-1 ring-black/60"
             title="Chưa chọn kỹ năng phù phép — bấm khung để chọn"
           >
             ?
@@ -273,7 +267,7 @@ function ItemTile({
             title={sell ? "Bán khi hết ô trang bị" : "Đánh dấu: bán khi hết ô trang bị"}
             aria-label={sell ? `Bỏ đánh dấu bán ${item.name}` : `Đánh dấu bán ${item.name}`}
             aria-pressed={Boolean(sell)}
-            className={`absolute -bottom-1 -left-1.5 grid h-[18px] w-[18px] place-items-center rounded-full ring-2 ring-black/70 ${
+            className={`absolute -bottom-1 -left-1.5 z-20 grid h-[18px] w-[18px] place-items-center rounded-full ring-2 ring-black/70 ${
               sell
                 ? "bg-sell text-white shadow-[0_0_6px_rgba(216,57,43,0.7)]"
                 : "hidden bg-black/75 text-text/50 hover:text-white group-hover/tile:grid"
@@ -286,14 +280,13 @@ function ItemTile({
         {onPick && note && (
           <span
             title="Có chú thích"
-            className="absolute -top-2 left-1/2 z-10 grid h-4 w-4 -translate-x-1/2 place-items-center rounded-full bg-gold text-[9px] text-on-gold ring-2 ring-black/70"
+            className="absolute -top-2 left-1/2 z-20 grid h-4 w-4 -translate-x-1/2 place-items-center rounded-full bg-gold text-[9px] text-on-gold ring-2 ring-black/70"
             aria-hidden
           >
             ✎
           </span>
         )}
       </div>
-      <span className="-mx-1 line-clamp-2 min-h-[2.5em] w-[calc(100%+8px)] text-center text-[10.5px] leading-tight text-text/80 [overflow-wrap:break-word] sm:text-[11px]">{item.name}</span>
       {/* Thời gian mua: admin nhập, người xem chỉ thấy khi có */}
       {onTime ? (
         <TimeInput value={time ?? ""} onChange={onTime} label={item.name} />
@@ -308,7 +301,7 @@ function ItemTile({
             onRemove();
           }}
           aria-label={`Bỏ ${item.name}`}
-          className="absolute -right-1 -top-1 hidden h-5 w-5 place-items-center rounded-full bg-danger text-xs font-bold text-white group-hover/tile:grid"
+          className="absolute -right-1 -top-1 z-20 hidden h-5 w-5 place-items-center rounded-full bg-danger text-xs font-bold text-white group-hover/tile:grid"
         >
           ×
         </button>
