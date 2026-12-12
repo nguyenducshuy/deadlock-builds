@@ -73,7 +73,11 @@
     "Slamming the target into the ground deals spirit damage, applying slow and prevents Stamina and movement-based items and abilities": "Đập mục tiêu xuống đất gây sát thương phép, làm chậm và không cho dùng Thể Lực cùng các trang bị, kỹ năng di chuyển",
     "Attacking or using an ability will end your stealth and start an ambush, temporarily granting you bonus Weapon Damage and Spirit Power.": "Tấn công hoặc dùng kỹ năng sẽ kết thúc tàng hình và bắt đầu phục kích, tạm thời cho bạn thêm Sát Thương Vũ Khí và Sức Mạnh Phép.",
     "This effect can only trigger once per target per ultimate.": "Hiệu ứng này chỉ kích hoạt một lần trên mỗi mục tiêu cho mỗi lần dùng chiêu cuối.",
-    "+# Moves +# Square Range": "+# Lượt Di Chuyển +# Tầm Ô"
+    "+# Moves +# Square Range": "+# Lượt Di Chuyển +# Tầm Ô",
+    "All suits are improved and higher chance for Jokers +#% Card Summon Rate": "Mọi chất bài đều mạnh hơn và tăng tỉ lệ ra lá <span class=\"highlight\">Joker</span><br>+#% Tỉ Lệ Rút Bài",
+    "On Hero Hit: Set Grapple Arm cooldown to # and restores +#% of your missing health": "Khi Trúng Tướng: Đặt <span class=\"highlight\">hồi chiêu Móc Câu Gắp Địch về #</span> và hồi <span class=\"highlight\">+#%</span> lượng máu đã mất",
+    "+# DPS -#s Cooldown +#% Hero Lifesteal": "+# Sát Thương Mỗi Giây<br>-#s Hồi Chiêu<br>+#% Hút Máu Lên Tướng",
+    "+#m Move Speed -#s Cooldown": "+#m Tốc Độ Di Chuyển<br>-#s Hồi Chiêu"
   },
   "labels": {
     "Spirit Stolen per Hit": "Sức Mạnh Phép Cướp Mỗi Đòn",

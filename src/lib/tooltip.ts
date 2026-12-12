@@ -302,6 +302,16 @@ function sanitize(html: string): string {
     .trim();
 }
 
+/**
+ * Chỉnh câu sau khi dịch: thêm dấu cách sau dấu chấm câu dính liền chữ (API nối câu không cách: "vĩnh viễn.Giữ"),
+ * viết hoa chữ cái đầu đoạn (câu tách từ mô tả chung có thể bắt đầu bằng chữ thường).
+ */
+function tidy(html: string): string {
+  const L = "A-Za-zÀ-ỹĐđ";
+  const spaced = html.replace(new RegExp(`([.!?])((?:<[^>]+>)*)([${L}])`, "g"), "$1 $2$3");
+  return spaced.replace(new RegExp(`^((?:\\s|<[^>]+>)*)([a-zà-ỹđ])`), (_, pre: string, c: string) => pre + c.toUpperCase());
+}
+
 /** Các con số trong bản tiếng Anh (API đã điền sẵn số), theo thứ tự xuất hiện */
 function numbersIn(english: string): string[] {
   const text = english.replace(/<svg[\s\S]*?<\/svg>/gi, "").replace(/<[^>]+>/g, " ");
@@ -335,7 +345,9 @@ function fill(template: string, value: (key: string) => string | null, english =
         return sentenceStart ? "Bạn" : "bạn";
       }
       const i = index++;
-      return value(k) ?? fallback[i] ?? "?";
+      // Giá trị 0 = thông số chỉ có khi nâng cấp / tên biến trỏ nhầm → lấy số cùng vị trí trong bản tiếng Anh
+      const v = value(k);
+      return (v && v !== "0" ? v : null) ?? fallback[i] ?? "?";
     });
 }
 
@@ -379,8 +391,31 @@ function sentenceVi(english: string): string | undefined {
 }
 
 /** Bản dịch gói Việt hoá nếu còn khớp game, không thì bản dịch bổ sung, cuối cùng giữ tiếng Anh */
-function translate(viTemplate: string | undefined, value: (key: string) => string | null, english: string): string {
-  const tpl = viTemplate && !staleVi(viTemplate, value, english) ? viTemplate : sentenceVi(english);
+/** Bộ số trong câu (bỏ thẻ; số kiểu Việt 1.234,5 hoặc kiểu Anh 1234.5), bỏ số của phím "Ability 1" */
+function numberBag(html: string, vi: boolean): string {
+  const t = html
+    .replace(/<svg[\s\S]*?<\/svg>/gi, "")
+    .replace(/<span class="keycap">[^<]*<\/span>/g, " ")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/Ability\s*\d/gi, " ");
+  const re = vi ? /\d+(?:\.\d{3})*(?:,\d+)?/g : /\d+(?:\.\d+)?/g;
+  return [...t.matchAll(re)]
+    .map((m) => Math.round(parseFloat(vi ? m[0].replace(/\./g, "").replace(",", ".") : m[0]) * 100) / 100)
+    .sort((a, b) => a - b)
+    .join(",");
+}
+
+function translate(viTemplate: string | undefined, value: (key: string) => string | null, englishRaw: string): string {
+  // API chưa có câu tiếng Anh (chỉ trả mã chuỗi "#ability_…_desc") → coi như trống, dùng bản dịch
+  const english = /^\s*#[a-z0-9_]+\s*$/i.test(englishRaw) ? "" : englishRaw;
+  // Bản dịch của gói Việt hoá có thể đã cũ (game đổi hiệu ứng, thêm / bớt chỉ số; bảng câu đôi khi ghép nhầm câu
+  // Anh mới với câu Việt cũ): số trong câu dịch khác số trong câu gốc → bỏ, thử bản kế tiếp, cuối cùng giữ tiếng Anh
+  // (rồi bổ sung bản dịch ở vi-extra.json). Câu gốc trống (API thiếu mô tả bậc) thì tin bản dịch.
+  const ok = (t: string | undefined) =>
+    Boolean(t) && (!english.trim() || numberBag(fill(t!, value, english), true) === numberBag(english, false));
+  const first = viTemplate && !staleVi(viTemplate, value, english) ? viTemplate : undefined;
+  const second = sentenceVi(english);
+  const tpl = ok(first) ? first : ok(second) ? second : !english.trim() ? first : undefined;
   const out = tpl ? fill(tpl, value, english) : fill(english, value, english);
   // Bản dịch bổ sung áp lên câu đang hiện (kể cả câu trong gói Việt hoá còn sót tiếng Anh)
   return extraVi(out) ?? out;
@@ -401,6 +436,9 @@ export function buildItemTooltip(r: Raw): ItemTooltip {
   const shown = new Set<string>(HEADER_KEYS);
   let usedViDesc = false;
 
+  // Mô tả của gói Việt hoá là một đoạn cho cả trang bị: chỉ dùng khi trang bị có đúng một câu mô tả. Trang bị nhiều câu
+  // (Crushing Fists, Silencer…) dịch từng câu theo nội dung, tránh gán đoạn mô tả chung vào sai câu.
+  const locCount = arr(r.tooltip_sections).reduce<number>((n, sec) => n + arr(obj(sec).section_attributes).filter((a) => str(obj(a).loc_string)).length, 0);
   const blocks: TooltipBlock[] = [];
   for (const section of arr(r.tooltip_sections)) {
     const s = obj(section);
@@ -412,9 +450,10 @@ export function buildItemTooltip(r: Raw): ItemTooltip {
       const a = obj(attr);
       const loc = str(a.loc_string);
       if (loc) {
-        const text = !usedViDesc && viDesc ? translate(viDesc, propValue, loc) : translate(undefined, propValue, loc);
+        const useDesc = !usedViDesc && viDesc && locCount === 1;
+        const text = useDesc ? translate(viDesc, propValue, loc) : translate(undefined, propValue, loc);
         usedViDesc ||= Boolean(viDesc);
-        block.html += (block.html ? "<br>" : "") + sanitize(text);
+        block.html += (block.html ? "<br>" : "") + tidy(sanitize(text));
       }
       block.important.push(...stats(props, arr(a.important_properties)), ...stats(props, arr(a.elevated_properties)));
       for (const key of arr(a.properties)) {
@@ -434,7 +473,7 @@ export function buildItemTooltip(r: Raw): ItemTooltip {
   if (!blocks.length) {
     const en = str(obj(r.description).desc);
     const text = translate(viDesc, propValue, en);
-    if (text) blocks.push({ kind: "passive", cooldown: null, html: sanitize(text), important: [], basic: [] });
+    if (text) blocks.push({ kind: "passive", cooldown: null, html: tidy(sanitize(text)), important: [], basic: [] });
   }
   // Hồi chiêu của trang bị nội tại không nằm trong section "active"
   const cooldown = formatProp(obj(props.AbilityCooldown));
@@ -493,12 +532,12 @@ export function buildAbilityTooltip(r: Raw): AbilityTooltip {
     [...groups.flatMap((g) => g.stats), ...basic].forEach((st) => shown.add(st.key));
     const en = str(s.loc_string);
     const loc = i === 0 ? translate(viDesc.desc, propValue, en) : translate(undefined, propValue, en);
-    sections.push({ html: sanitize(loc), groups, basic });
+    sections.push({ html: tidy(sanitize(loc)), groups, basic });
   });
   if (!sections.length) {
     const en = str(description.desc);
     const loc = translate(viDesc.desc, propValue, en);
-    sections.push({ html: sanitize(loc), groups: [], basic: [] });
+    sections.push({ html: tidy(sanitize(loc)), groups: [], basic: [] });
   }
 
   const tiers = arr(r.upgrades)
@@ -519,7 +558,7 @@ export function buildAbilityTooltip(r: Raw): AbilityTooltip {
       });
       return {
         cost: TIER_COSTS[i],
-        html: sanitize(translate(viDesc[key], (k) => bonus.get(k) ?? null, en) + scaleNotes.join("")),
+        html: tidy(sanitize(translate(viDesc[key], (k) => bonus.get(k) ?? null, en) + scaleNotes.join(""))),
         changes: bonusStats(props, plain),
       };
     });
