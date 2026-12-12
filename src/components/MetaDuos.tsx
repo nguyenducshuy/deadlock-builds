@@ -443,16 +443,23 @@ function HeroFilter({ heroes, value, onChange }: { heroes: MetaHero[]; value: nu
 
 // ---------------- Tab Cặp đi đường ----------------
 
-/** Khoảng trục tròn số: vạch cách đều theo bước 1 / 2 / 2,5 / 5 × 10ⁿ (khoảng 4–6 vạch), có lề để chấm không chạm mép */
-function niceAxis(lo: number, hi: number) {
+/**
+ * Khoảng trục sát dữ liệu: biên = giá trị nhỏ / lớn nhất ± 6% (không làm tròn ra xa), vạch tròn số theo bước
+ * 1 / 2 / 2,5 / 5 × 10ⁿ nằm trong khoảng đó (khoảng 5–7 vạch). center: giữ đường chia vùng nằm trong khung.
+ */
+function niceAxis(lo: number, hi: number, center?: number) {
+  if (center != null) {
+    lo = Math.min(lo, center);
+    hi = Math.max(hi, center);
+  }
   const span = hi - lo || Math.abs(hi) || 1;
-  const raw = span / 4;
+  const a = lo - span * 0.06;
+  const b = hi + span * 0.06;
+  const raw = (b - a) / 6;
   const p = 10 ** Math.floor(Math.log10(raw));
   const step = [1, 2, 2.5, 5, 10].map((m) => m * p).find((s) => s >= raw) ?? 10 * p;
-  const a = Math.floor((lo - span * 0.08) / step) * step;
-  const b = Math.ceil((hi + span * 0.08) / step) * step;
   const ticks: number[] = [];
-  for (let v = a; v <= b + step / 1000; v += step) ticks.push(Math.round(v / step) * step);
+  for (let v = Math.ceil(a / step) * step; v <= b + step / 1000; v += step) ticks.push(Math.round(v / step) * step);
   return { a, b, ticks };
 }
 type Quad = { title: string; sub: string; color: string };
@@ -532,8 +539,8 @@ function DuoScatter({
   const [focus, setFocus] = useState<Duo | null>(null);
   const xs = duos.map(x);
   const ys = duos.map(y);
-  const ax = niceAxis(Math.min(...xs), Math.max(...xs));
-  const ay = niceAxis(Math.min(...ys), Math.max(...ys));
+  const ax = niceAxis(Math.min(...xs), Math.max(...xs), midX);
+  const ay = niceAxis(Math.min(...ys), Math.max(...ys), midY);
   const [x0, x1] = [ax.a, ax.b];
   const [y0, y1] = [ay.a, ay.b];
   const X = (v: number) => ((v - x0) / (x1 - x0)) * 100;
@@ -584,7 +591,7 @@ function DuoScatter({
       </div>
       <div className="min-w-0 flex-1">
         <div
-          className="relative isolate h-[400px] overflow-hidden rounded-xl border border-white/10 [--k:0.6] sm:h-[500px] sm:[--k:1]"
+          className="relative isolate h-[460px] overflow-hidden rounded-xl border border-white/10 [--k:0.6] sm:h-[640px] sm:[--k:1]"
           style={{ background: `${quads.map((q, i) => `radial-gradient(circle at ${AT[i]}, ${tint(q.color)}, transparent 58%)`).join(", ")}, #121514` }}
           onPointerLeave={(e) => e.pointerType === "mouse" && setFocus(null)}
         >

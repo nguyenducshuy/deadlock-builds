@@ -136,16 +136,23 @@ type Quad = { title: string; sub: string; color: string };
 type Lane = NonNullable<MetaHero["lane"]>;
 type LaneHero = MetaHero & { lane: Lane };
 
-/** Khoảng trục tròn số: vạch cách đều theo bước 1 / 2 / 2,5 / 5 × 10ⁿ (khoảng 4–6 vạch), có lề để chấm không chạm mép */
-function niceAxis(lo: number, hi: number) {
+/**
+ * Khoảng trục sát dữ liệu: biên = giá trị nhỏ / lớn nhất ± 6% (không làm tròn ra xa), vạch tròn số theo bước
+ * 1 / 2 / 2,5 / 5 × 10ⁿ nằm trong khoảng đó (khoảng 5–7 vạch). center: giữ đường chia vùng nằm trong khung.
+ */
+function niceAxis(lo: number, hi: number, center?: number) {
+  if (center != null) {
+    lo = Math.min(lo, center);
+    hi = Math.max(hi, center);
+  }
   const span = hi - lo || Math.abs(hi) || 1;
-  const raw = span / 4;
+  const a = lo - span * 0.06;
+  const b = hi + span * 0.06;
+  const raw = (b - a) / 6;
   const p = 10 ** Math.floor(Math.log10(raw));
   const step = [1, 2, 2.5, 5, 10].map((m) => m * p).find((s) => s >= raw) ?? 10 * p;
-  const a = Math.floor((lo - span * 0.08) / step) * step;
-  const b = Math.ceil((hi + span * 0.08) / step) * step;
   const ticks: number[] = [];
-  for (let v = a; v <= b + step / 1000; v += step) ticks.push(Math.round(v / step) * step);
+  for (let v = Math.ceil(a / step) * step; v <= b + step / 1000; v += step) ticks.push(Math.round(v / step) * step);
   return { a, b, ticks };
 }
 const CORNER = ["left-3 top-2.5", "right-3 top-2.5 text-right", "left-3 bottom-2.5", "right-3 bottom-2.5 text-right"];
@@ -185,8 +192,8 @@ function HeroScatter({
   const touch = useRef(false);
   const xs = heroes.map(x);
   const ys = heroes.map(y);
-  const ax = niceAxis(Math.min(...xs), Math.max(...xs));
-  const ay = niceAxis(Math.min(...ys), Math.max(...ys));
+  const ax = niceAxis(Math.min(...xs), Math.max(...xs), midX);
+  const ay = niceAxis(Math.min(...ys), Math.max(...ys), midY);
   const [x0, x1] = [ax.a, ax.b];
   const [y0, y1] = [ay.a, ay.b];
   const X = (v: number) => ((v - x0) / (x1 - x0)) * 100;
@@ -213,7 +220,7 @@ function HeroScatter({
       </div>
       <div className="min-w-0 flex-1">
         <div
-          className="relative isolate h-[400px] overflow-hidden rounded-xl border border-white/10 sm:h-[500px]"
+          className="relative isolate h-[460px] overflow-hidden rounded-xl border border-white/10 sm:h-[640px]"
           style={{
             // Mỗi góc nhuộm theo màu vùng
             background: `${quads.map((q, i) => `radial-gradient(circle at ${AT[i]}, ${tint(q.color)}, transparent 58%)`).join(", ")}, #121514`,
@@ -360,35 +367,49 @@ function LaneChart({ heroes }: { heroes: MetaHero[] }) {
 
 // ---------------- Bảng tướng ----------------
 
+type Group = "Tổng quan" | "Phút 15" | "Giao tranh · mỗi phút" | "Kinh tế" | "Khác";
 type Col = {
   key: string;
   label: string;
+  group: Group;
   get: (h: MetaHero) => number;
   show: (h: MetaHero) => React.ReactNode;
   title?: string;
 };
 
+const dash = <span className="text-text/35">—</span>;
+/** Số chính (đậm) + dòng phụ nhỏ bên dưới */
+const two = (main: React.ReactNode, sub?: React.ReactNode) => (
+  <span className="block leading-tight">
+    <b className="whitespace-nowrap text-white">{main}</b>
+    {sub != null && <span className="block whitespace-nowrap text-[11px] font-normal text-text/50">{sub}</span>}
+  </span>
+);
+const mmss = (s: number) => `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, "0")}`;
+
 const COLS: Col[] = [
-  {
-    key: "tier",
-    label: "Tier",
-    get: (h) => h.win,
-    show: (h) => <TierBadge tier={h.tier} className="h-6 w-6 text-xs" />,
-    title: "Xếp theo tỉ lệ thắng",
-  },
+  // ----- Tổng quan -----
   {
     key: "win",
     label: "Thắng",
+    group: "Tổng quan",
     get: (h) => h.win,
-    show: (h) => <b style={{ color: TIER_COLOR[h.tier] }}>{pct(h.win)}</b>,
+    show: (h) => (
+      <span className="flex items-center gap-1.5">
+        <b style={{ color: TIER_COLOR[h.tier] }}>{pct(h.win)}</b>
+        <TierBadge tier={h.tier} className="h-5 w-5 text-[10px]" />
+      </span>
+    ),
+    title: "Tỉ lệ thắng cả trận và tier (S+ ≥ 54% · S ≥ 52% · A ≥ 50% · B ≥ 48% · C ≥ 46%)",
   },
   {
     key: "lane",
     label: "Laning",
+    group: "Tổng quan",
     get: (h) => h.laneWin ?? -1,
     show: (h) =>
       h.laneWin == null ? (
-        <span className="text-text/35">—</span>
+        dash
       ) : (
         <span className="flex items-center gap-1.5">
           <b style={{ color: TIER_COLOR[laneTierOf(h.laneWin)] }}>{pct(h.laneWin)}</b>
@@ -400,110 +421,161 @@ const COLS: Col[] = [
   {
     key: "pick",
     label: "Chọn",
+    group: "Tổng quan",
     get: (h) => h.pick,
-    show: (h) => (
-      <span className="block leading-tight">
-        {pct(h.pick)}
-        <span className="block whitespace-nowrap text-xs text-text/50">{k(h.matches)} trận</span>
-      </span>
-    ),
+    show: (h) => two(pct(h.pick), `${k(h.matches)} trận`),
     title: "Tỉ lệ trận có tướng này (số dưới: số trận)",
   },
   {
     key: "ban",
     label: "Cấm",
+    group: "Tổng quan",
     get: (h) => h.ban ?? -1,
-    show: (h) => (h.ban == null ? <span className="text-text/35">—</span> : pct(h.ban)),
+    show: (h) => (h.ban == null ? dash : two(pct(h.ban))),
     title: "Tỉ lệ trận tướng này bị cấm (chế độ có cấm tướng)",
   },
+  // ----- Phút 15 (đi đường; của riêng tướng, tách từ số liệu cặp cùng đường) -----
+  {
+    key: "s15",
+    label: "Souls",
+    group: "Phút 15",
+    get: (h) => h.lane?.souls ?? -1,
+    show: (h) => (h.lane?.souls ? two(k(h.lane.souls)) : dash),
+    title: "Souls của riêng tướng ở phút 15",
+  },
+  {
+    key: "dpm15",
+    label: "DPM",
+    group: "Phút 15",
+    get: (h) => h.lane?.damage ?? -1,
+    show: (h) => (h.lane?.damage ? two(num(h.lane.damage / 15, 0), `${k(h.lane.damage)} tổng`) : dash),
+    title: "Sát thương lên tướng mỗi phút trong 15 phút đầu (số dưới: tổng tới phút 15)",
+  },
+  {
+    key: "kd15",
+    label: "Hạ / bị hạ",
+    group: "Phút 15",
+    get: (h) => (h.lane?.kills ?? 0) - (h.lane?.deaths ?? 0),
+    show: (h) =>
+      h.lane?.kills == null || h.lane.deaths == null ? (
+        dash
+      ) : (
+        <span className="block leading-tight">
+          <b className="whitespace-nowrap text-white">
+            {num(h.lane.kills)} / {num(h.lane.deaths)}
+          </b>
+          <span className={`block whitespace-nowrap text-[11px] ${h.lane.kills >= h.lane.deaths ? "text-lane-win" : "text-win-lo"}`}>
+            {h.lane.kills - h.lane.deaths >= 0 ? "+" : "−"}
+            {num(Math.abs(h.lane.kills - h.lane.deaths))}
+          </span>
+        </span>
+      ),
+    title: "Hạ gục / bị hạ tới phút 15 (số dưới: chênh lệch; sắp xếp theo chênh lệch)",
+  },
+  {
+    key: "lh15",
+    label: "Last hit",
+    group: "Phút 15",
+    get: (h) => h.lane?.lastHits ?? -1,
+    show: (h) => (h.lane?.lastHits == null ? dash : two(num(h.lane.lastHits, 0))),
+    title: "Last hit (lính) tới phút 15",
+  },
+  // ----- Giao tranh (mỗi phút) -----
   {
     key: "kda",
     label: "KDA",
+    group: "Giao tranh · mỗi phút",
     get: kda,
-    show: (h) => (
-      <span className="flex items-baseline gap-2 whitespace-nowrap">
-        <b className="text-white">{num(kda(h), 2)}</b>
-        <span className="text-[11px] text-text/45">
-          {num(h.kills)} / {num(h.deaths)} / {num(h.assists)}
-        </span>
-      </span>
-    ),
+    show: (h) => two(num(kda(h), 2), `${num(h.kills)} / ${num(h.deaths)} / ${num(h.assists)}`),
+    title: "(Hạ gục + hỗ trợ) / bị hạ (số dưới: hạ gục / bị hạ / hỗ trợ mỗi trận)",
   },
   {
-    key: "dmg",
-    label: "ST lên tướng",
-    get: (h) => h.playerDamage,
-    show: (h) => (
-      <span className="block leading-tight">
-        <b className="text-white">{k(h.playerDamage)}</b>
-        {h.lane?.damage ? <span className="block whitespace-nowrap text-xs text-text/50">{k(h.lane.damage)} tới ph.15</span> : null}
-      </span>
-    ),
-    title: "Sát thương lên tướng địch mỗi trận (số dưới: tới phút 15, của riêng tướng)",
+    key: "dpm",
+    label: "DPM",
+    group: "Giao tranh · mỗi phút",
+    get: (h) => h.dpm ?? -1,
+    show: (h) => (h.dpm == null ? dash : two(num(h.dpm, 0), `${k(h.playerDamage)} / trận`)),
+    title: "Sát thương lên tướng địch mỗi phút (số dưới: mỗi trận)",
   },
   {
     key: "taken",
     label: "ST nhận",
-    get: (h) => h.damageTaken,
-    show: (h) => (
-      <span className="block leading-tight">
-        <b className="text-white">{k(h.damageTaken)}</b>
-        <span className="block whitespace-nowrap text-xs text-text/50">gây/nhận {num(h.playerDamage / Math.max(1, h.damageTaken), 2)}</span>
-      </span>
-    ),
-    title: "Sát thương nhận mỗi trận (số dưới: sát thương gây ra chia sát thương nhận)",
+    group: "Giao tranh · mỗi phút",
+    get: (h) => h.takenPm ?? h.damageTaken,
+    show: (h) => two(h.takenPm == null ? k(h.damageTaken) : num(h.takenPm, 0), `gây/nhận ${num(h.playerDamage / Math.max(1, h.damageTaken), 2)}`),
+    title: "Sát thương nhận mỗi phút (số dưới: sát thương gây ra chia sát thương nhận)",
   },
   {
-    key: "tower",
+    key: "heal",
+    label: "Hồi máu",
+    group: "Giao tranh · mỗi phút",
+    get: (h) => h.healPm ?? -1,
+    show: (h) => (h.healPm == null ? dash : two(num(h.healPm, 0))),
+    title: "Lượng máu hồi mỗi phút (cho mình và đồng đội)",
+  },
+  {
+    key: "obj",
     label: "ST công trình",
-    get: (h) => h.towerDamage,
-    show: (h) => <b className="text-white">{k(h.towerDamage)}</b>,
-    title: "Sát thương lên công trình và boss mỗi trận",
+    group: "Giao tranh · mỗi phút",
+    get: (h) => h.objPm ?? h.towerDamage,
+    show: (h) => two(h.objPm == null ? k(h.towerDamage) : num(h.objPm, 0), `${k(h.towerDamage)} / trận`),
+    title: "Sát thương lên công trình và boss mỗi phút (số dưới: mỗi trận)",
   },
+  // ----- Kinh tế -----
   {
-    key: "nw",
-    label: "Souls",
-    get: (h) => h.netWorth,
-    show: (h) => (
-      <span className="block leading-tight">
-        <b className="text-white">{k(h.netWorth)}</b>
-        {h.lane?.souls ? <span className="block whitespace-nowrap text-xs text-text/50">{k(h.lane.souls)} ở ph.15</span> : null}
-      </span>
-    ),
-    title: "Souls cuối trận (số dưới: ở phút 15, của riêng tướng)",
+    key: "spm",
+    label: "Souls/ph",
+    group: "Kinh tế",
+    get: (h) => h.spm ?? h.netWorth,
+    show: (h) => two(h.spm == null ? k(h.netWorth) : num(h.spm, 0), `${k(h.netWorth)} cuối trận`),
+    title: "Souls mỗi phút (số dưới: souls cuối trận)",
   },
   {
     key: "lh",
     label: "Last hit",
+    group: "Kinh tế",
     get: (h) => h.lastHits,
-    show: (h) => (
-      <span className="block leading-tight">
-        <b className="text-white">{num(h.lastHits)}</b>
-        <span className="block whitespace-nowrap text-xs text-text/50">chặn {num(h.denies, 1)}</span>
-      </span>
-    ),
+    show: (h) => two(num(h.lastHits, 0), `chặn ${num(h.denies, 1)}`),
     title: "Last hit mỗi trận (số dưới: chặn lính)",
   },
+  // ----- Khác -----
   {
     key: "acc",
     label: "Chính xác",
+    group: "Khác",
     get: (h) => h.accuracy ?? -1,
-    show: (h) => (h.accuracy == null ? <span className="text-text/35">—</span> : <b className="text-white">{pct(h.accuracy)}</b>),
-    title: "Tỉ lệ đạn bắn trúng",
+    show: (h) => (h.accuracy == null ? dash : two(pct(h.accuracy), h.crit != null ? `chí mạng ${pct(h.crit)}` : undefined)),
+    title: "Tỉ lệ đạn bắn trúng (số dưới: tỉ lệ chí mạng / headshot)",
   },
   {
     key: "hp",
     label: "Máu",
+    group: "Khác",
     get: (h) => h.maxHealth,
-    show: (h) => <b className="text-white">{k(h.maxHealth)}</b>,
-    title: "Máu tối đa cuối trận (trung bình)",
+    show: (h) => two(k(h.maxHealth), h.level ? `cấp ${num(h.level, 0)}` : undefined),
+    title: "Máu tối đa cuối trận (số dưới: cấp cuối trận)",
+  },
+  {
+    key: "dur",
+    label: "Trận dài",
+    group: "Khác",
+    get: (h) => h.duration ?? -1,
+    show: (h) => (h.duration == null ? dash : two(mmss(h.duration))),
+    title: "Thời lượng trận trung bình khi có tướng này (tướng mạnh cuối game thường trận dài hơn)",
   },
 ];
+
+const GROUPS: { g: Group; n: number }[] = COLS.reduce<{ g: Group; n: number }[]>((out, c) => {
+  const last = out[out.length - 1];
+  if (last?.g === c.group) last.n++;
+  else out.push({ g: c.group, n: 1 });
+  return out;
+}, []);
 
 function HeroTable({ heroes }: { heroes: MetaHero[] }) {
   const router = useRouter();
   const [sort, setSort] = useState<{ key: string; dir: 1 | -1 }>({
-    key: "tier",
+    key: "win",
     dir: -1,
   });
   const col = COLS.find((c) => c.key === sort.key) ?? COLS[0];
@@ -513,12 +585,21 @@ function HeroTable({ heroes }: { heroes: MetaHero[] }) {
 
   return (
     <div className="paper relative overflow-x-auto rounded-2xl" onPointerLeave={(e) => e.pointerType === "mouse" && setHover(null)}>
-      <table className="w-full min-w-[1100px] text-sm">
+      <table className="w-full min-w-[1400px] text-[13px]">
         <thead>
+          {/* Hàng nhóm cột */}
+          <tr className="text-left text-[10px] font-black uppercase tracking-[0.14em] text-gold/80">
+            <th className="sticky left-0 z-10 bg-[#1b1f1e]" />
+            {GROUPS.map(({ g, n }) => (
+              <th key={g} colSpan={n} className="border-l border-white/10 px-2 pt-3 pb-1">
+                {g}
+              </th>
+            ))}
+          </tr>
           <tr className="border-b border-white/10 text-left text-[11px] font-bold uppercase tracking-wider text-text/55">
-            <th className="sticky left-0 z-10 bg-[#161a19] px-4 py-3 sm:static sm:bg-transparent">Tướng</th>
-            {COLS.map((c) => (
-              <th key={c.key} className="px-3 py-3" aria-sort={sort.key === c.key ? (sort.dir === 1 ? "ascending" : "descending") : undefined}>
+            <th className="sticky left-0 z-10 bg-[#1b1f1e] px-3 py-3">Tướng</th>
+            {COLS.map((c, i) => (
+              <th key={c.key} className={`px-2 py-3 ${i && COLS[i - 1].group !== c.group ? "border-l border-white/10" : ""}`} aria-sort={sort.key === c.key ? (sort.dir === 1 ? "ascending" : "descending") : undefined}>
                 <button
                   type="button"
                   title={c.title}
@@ -550,16 +631,16 @@ function HeroTable({ heroes }: { heroes: MetaHero[] }) {
               }
               className={`cursor-pointer border-b border-white/5 transition hover:bg-white/[0.05] ${i % 2 ? "bg-white/[0.015]" : ""}`}
             >
-              <td className="sticky left-0 z-10 bg-[#161a19] px-4 py-2 sm:static sm:bg-transparent">
+              <td className="sticky left-0 z-10 bg-[#1b1f1e] px-3 py-2 shadow-[1px_0_0_rgba(255,255,255,0.08)]">
                 <Link href={h.href} className="flex items-center gap-3" onClick={(e) => e.stopPropagation()}>
-                  <span className="h-10 w-10 shrink-0 overflow-hidden rounded-md bg-white/5 ring-1 ring-white/10">
+                  <span className="h-9 w-9 shrink-0 overflow-hidden rounded-md bg-white/5 ring-1 ring-white/10">
                     {face(h) && <img src={face(h)!} alt="" loading="lazy" className="h-full w-full object-cover object-top" />}
                   </span>
-                  <span className="font-bold text-white">{h.name}</span>
+                  <span className="whitespace-nowrap font-bold text-white">{h.name}</span>
                 </Link>
               </td>
-              {COLS.map((c) => (
-                <td key={c.key} className="px-3 py-2 tabular-nums text-text/85">
+              {COLS.map((c, i) => (
+                <td key={c.key} className={`px-2 py-2 tabular-nums text-text/85 ${i && COLS[i - 1].group !== c.group ? "border-l border-white/10" : ""}`}>
                   {c.show(h)}
                 </td>
               ))}
@@ -641,7 +722,7 @@ export function MetaView({ heroes, duos, since, mode = "all" }: { heroes: MetaHe
         </section>
         <section>
           <h2 className="mb-1 font-display text-2xl text-white">Chỉ số tướng</h2>
-          <p className="mb-3 text-sm text-text/60">Trung bình mỗi trận · bấm tiêu đề cột để sắp xếp · bấm một tướng để xem build.</p>
+          <p className="mb-3 text-sm text-text/60">Trung bình mỗi trận (nhóm Phút 15: tới phút 15; nhóm Giao tranh: mỗi phút) · bấm tiêu đề cột để sắp xếp · bấm một tướng để xem build · cuộn ngang để xem hết các cột.</p>
           <HeroTable heroes={heroes} />
         </section>
       </div>

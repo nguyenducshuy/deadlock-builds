@@ -11,6 +11,10 @@ export type LaneStats = {
   souls: number;
   /** Sát thương lên tướng địch tới phút 15 */
   damage: number;
+  /** Hạ gục / bị hạ / last hit tới phút 15 (của riêng tướng, tách từ số liệu cặp; null khi chưa có) */
+  kills: number | null;
+  deaths: number | null;
+  lastHits: number | null;
   /** Tỉ lệ kết quả đi đường (0-1): thắng / hoà / thua */
   win: number;
   draw: number;
@@ -49,6 +53,16 @@ export type MetaHero = {
   maxHealth: number;
   /** Tỉ lệ thắng đường phút 15, bỏ hoà (null khi chưa có số liệu đường) */
   laneWin: number | null;
+  /** Theo phút (chia thời lượng trận trung bình của tướng; null khi chưa có số liệu game-stats) */
+  duration: number | null;
+  dpm: number | null;
+  takenPm: number | null;
+  healPm: number | null;
+  objPm: number | null;
+  spm: number | null;
+  /** Tỉ lệ chí mạng 0-1, cấp cuối trận */
+  crit: number | null;
+  level: number | null;
   lane: LaneStats | null;
 };
 
@@ -193,12 +207,20 @@ const getLaneStats = cache(async (mode: StatsMode): Promise<Map<number, LaneStat
   // Gọi lần lượt: gọi cùng lúc cả bảng nhiều chỉ số hay bị deadlock-api trả 504
   const souls = await getAnalytics("/lane-matchup-stats?group_by=hero_ids&stats=net_worth", mode);
   const dmg = await getAnalytics("/lane-matchup-stats?group_by=hero_ids&stats=player_damage", mode);
+  const kd = await getAnalytics("/lane-matchup-stats?group_by=hero_ids&stats=kills,deaths,creep_kills", mode);
   const sRows = duoRows(souls, "net_worth");
   const dRows = duoRows(dmg, "player_damage");
   const out = new Map<number, LaneStats>();
   if (!sRows.length) return out;
   const soulsBy = splitDuo(sRows.map((r) => ({ a: r.a, b: r.b, v: r.value, w: r.w })));
   const dmgBy = dRows.length ? splitDuo(dRows.map((r) => ({ a: r.a, b: r.b, v: r.value, w: r.w }))) : new Map<number, number>();
+  const split15 = (stat: string) => {
+    const rs = duoRows(kd, stat);
+    return rs.length ? splitDuo(rs.map((r) => ({ a: r.a, b: r.b, v: r.value, w: r.w }))) : new Map<number, number>();
+  };
+  const killsBy = split15("kills");
+  const deathsBy = split15("deaths");
+  const lhBy = split15("creep_kills");
   // Kết quả đường: coi chênh souls của mỗi cặp ~ phân phối chuẩn (trung bình, độ lệch chuẩn từ API)
   const acc = new Map<number, { win: number; draw: number; loss: number; w: number }>();
   for (const r of sRows) {
@@ -218,6 +240,9 @@ const getLaneStats = cache(async (mode: StatsMode): Promise<Map<number, LaneStat
     out.set(id, {
       souls: soulsBy.get(id) ?? 0,
       damage: dmgBy.get(id) ?? 0,
+      kills: killsBy.get(id) ?? null,
+      deaths: deathsBy.get(id) ?? null,
+      lastHits: lhBy.get(id) ?? null,
       win: x.win / x.w,
       draw: x.draw / x.w,
       loss: x.loss / x.w,
@@ -228,15 +253,18 @@ const getLaneStats = cache(async (mode: StatsMode): Promise<Map<number, LaneStat
 
 /** Toàn bộ số liệu trang Meta */
 export async function getMeta(mode: StatsMode = "all"): Promise<MetaHero[] | null> {
-  const [heroes, stats, bans, tiers, lane] = await Promise.all([
+  const [heroes, stats, bans, tiers, lane, game] = await Promise.all([
     getHeroes(),
     getAnalytics("/hero-stats", mode),
     getAnalytics("/hero-ban-stats", mode),
     getHeroTiers(mode),
     getLaneStats(mode).catch(() => new Map<number, LaneStats>()),
+    // Trung bình mỗi người chơi theo tướng, kèm thời lượng trận → tính chỉ số mỗi phút
+    getAnalytics("/game-stats?bucket=hero", mode),
   ]);
   const list = rows(stats);
   if (!heroes.length || !list.length) return null;
+  const gameBy = new Map(rows(game).map((r) => [n(r.bucket), r]));
   const byId = new Map(list.map((r) => [n(r.hero_id), r]));
   const banBy = new Map(rows(bans).filter((r) => n(r.matches) > 0).map((r) => [n(r.hero_id), n(r.bans) / n(r.matches)]));
   // Mỗi trận 12 người → tổng lượt chọn / 12 = số trận
@@ -247,6 +275,9 @@ export async function getMeta(mode: StatsMode = "all"): Promise<MetaHero[] | nul
       const r = byId.get(h.id)!;
       const m = n(r.matches);
       const per = (k: string) => n(r[k]) / m;
+      const g = gameBy.get(h.id);
+      const mins = g && n(g.avg_duration_s) > 0 ? n(g.avg_duration_s) / 60 : null;
+      const pm = (k: string) => (g && mins ? n(g[k]) / mins : null);
       return {
         id: h.id,
         name: h.name,
@@ -267,7 +298,20 @@ export async function getMeta(mode: StatsMode = "all"): Promise<MetaHero[] | nul
         netWorth: per("total_net_worth"),
         lastHits: per("total_last_hits"),
         denies: per("total_denies"),
-        accuracy: n(r.total_shots_hit) + n(r.total_shots_missed) > 0 ? n(r.total_shots_hit) / (n(r.total_shots_hit) + n(r.total_shots_missed)) : null,
+        accuracy:
+          g && n(g.avg_accuracy) > 0
+            ? n(g.avg_accuracy)
+            : n(r.total_shots_hit) + n(r.total_shots_missed) > 0
+              ? n(r.total_shots_hit) / (n(r.total_shots_hit) + n(r.total_shots_missed))
+              : null,
+        duration: g ? n(g.avg_duration_s) || null : null,
+        dpm: pm("avg_player_damage"),
+        takenPm: pm("avg_player_damage_taken"),
+        healPm: pm("avg_player_healing"),
+        objPm: pm("avg_boss_damage"),
+        spm: pm("avg_net_worth"),
+        crit: g ? n(g.avg_crit_rate) : null,
+        level: g ? n(g.avg_ending_level) || null : null,
         maxHealth: per("total_max_health"),
         laneWin: (() => {
           const l = lane.get(h.id);
