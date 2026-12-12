@@ -62,3 +62,75 @@ export function fitHeight(g: ItemGroup): number {
 export function fitBoard(groups: ItemGroup[]): ItemGroup[] {
   return arrange(groups.map((g) => ({ ...g, h: fitHeight(g) })));
 }
+
+/** Bề ngang tối thiểu một khung (cột lưới): đủ chỗ tên khung + tiền và ít nhất 3 món một hàng */
+const MIN_W = 3;
+/** Chỗ trống (ô lưới) bị phạt nặng hơn chiều cao bảng bao nhiêu lần: bảng đều đẹp hơn bảng thấp mà lởm chởm */
+export const WASTE_PENALTY = 2;
+/** Tối đa số khung một hàng */
+const MAX_PER_ROW = 4;
+
+/** Mọi cách chia BOARD_COLS cột cho k khung, mỗi khung ≥ MIN_W */
+function widths(k: number, total = BOARD_COLS): number[][] {
+  if (k === 1) return total >= MIN_W ? [[total]] : [];
+  const out: number[][] = [];
+  for (let w = MIN_W; w <= total - MIN_W * (k - 1); w++) for (const rest of widths(k - 1, total - w)) out.push([w, ...rest]);
+  return out;
+}
+
+/** Điểm (càng thấp càng tốt): diện tích hàng + phạt chỗ trống trong khung (khung thấp hơn hàng) */
+const cost = (h: number, waste: number) => h * BOARD_COLS + WASTE_PENALTY * waste;
+
+/** Cách đặt một hàng tốt nhất: điểm thấp nhất, rồi bề ngang đều nhất */
+function bestRow(row: ItemGroup[]) {
+  let best: { ws: number[]; h: number; waste: number; spread: number } | null = null;
+  for (const ws of widths(row.length)) {
+    const hs = row.map((g, i) => fitHeight({ ...g, w: ws[i] }));
+    const h = Math.max(...hs);
+    const waste = hs.reduce((s, x, i) => s + (h - x) * ws[i], 0);
+    const spread = Math.max(...ws) - Math.min(...ws);
+    const c = cost(h, waste);
+    const bc = best && cost(best.h, best.waste);
+    if (!best || c < bc! || (c === bc && spread < best.spread)) best = { ws, h, waste, spread };
+  }
+  return best;
+}
+
+/**
+ * Xếp bảng gọn và đều nhất, giữ thứ tự khung (trên → dưới, trái → phải):
+ * chia các khung thành từng hàng 1–4 khung liền nhau, mỗi hàng chia đủ 12 cột theo số món của từng khung
+ * (khung nhiều món rộng hơn), mọi khung trong hàng cao bằng nhau. Chọn cách chia hàng (quy hoạch động) có điểm thấp nhất:
+ * diện tích cả bảng + WASTE_PENALTY × chỗ trống trong khung (để khung ít món không bị kéo dài theo khung nhiều món).
+ */
+export function layoutBoard(groups: ItemGroup[]): ItemGroup[] {
+  const list = [...groups].sort((a, b) => a.y - b.y || a.x - b.x);
+  const N = list.length;
+  type Best = { h: number; waste: number; rows: { from: number; ws: number[]; h: number }[] };
+  const dp: (Best | null)[] = Array(N + 1).fill(null);
+  dp[0] = { h: 0, waste: 0, rows: [] };
+  for (let i = 1; i <= N; i++) {
+    for (let k = 1; k <= Math.min(MAX_PER_ROW, i); k++) {
+      const prev = dp[i - k];
+      const row = bestRow(list.slice(i - k, i));
+      if (!prev || !row) continue;
+      const h = prev.h + row.h;
+      const waste = prev.waste + row.waste;
+      const cur = dp[i];
+      if (!cur || cost(h, waste) < cost(cur.h, cur.waste)) dp[i] = { h, waste, rows: [...prev.rows, { from: i - k, ws: row.ws, h: row.h }] };
+    }
+  }
+  const plan = dp[N];
+  if (!plan) return groups;
+  const placed = new Map<string, ItemGroup>();
+  let y = 0;
+  for (const r of plan.rows) {
+    let x = 0;
+    r.ws.forEach((w, j) => {
+      const g = list[r.from + j];
+      placed.set(g.id, { ...g, x, y, w, h: r.h });
+      x += w;
+    });
+    y += r.h;
+  }
+  return groups.map((g) => placed.get(g.id) ?? g);
+}

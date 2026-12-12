@@ -2,7 +2,7 @@
 
 import { revalidatePath, revalidateTag } from "next/cache";
 import { redirect } from "next/navigation";
-import { fitBoard } from "@/lib/boardFit";
+import { fitBoard, layoutBoard } from "@/lib/boardFit";
 import { cleanPalette } from "@/lib/palette";
 import { PALETTE_TAG } from "@/lib/paletteServer";
 import { createClient } from "@/lib/supabase/server";
@@ -335,7 +335,8 @@ export async function titleCaseBuilds(): Promise<{ ok: true; changed: number } |
  * rồi dồn bảng lại. Bỏ qua bản nháp chưa ai sửa (updated_at ≈ created_at) để nút nhập build đề xuất vẫn nhận ra
  * và thay được chúng (ghi vào build là trigger đặt lại updated_at).
  */
-export async function fitBuildLayouts(): Promise<{ ok: true; changed: number; skipped: number } | { ok: false; error: string }> {
+/** how: "fit" = chỉ chỉnh chiều cao cho vừa món · "pretty" = xếp lại cả bảng (chia hàng + bề ngang, khung trong hàng cao bằng nhau) */
+export async function fitBuildLayouts(how: "fit" | "pretty" = "fit"): Promise<{ ok: true; changed: number; skipped: number } | { ok: false; error: string }> {
   const supabase = await createClient();
   const {
     data: { user },
@@ -361,7 +362,7 @@ export async function fitBuildLayouts(): Promise<{ ok: true; changed: number; sk
       w: g.w ?? 4,
       h: g.h ?? 5,
     })) as ItemGroup[];
-    const next = fitBoard(groups);
+    const next = how === "pretty" ? layoutBoard(groups) : fitBoard(groups);
     if (next.every((g, i) => g.h === raw[i].h && g.y === raw[i].y && g.x === raw[i].x && g.w === raw[i].w)) continue;
     const untouchedDraft =
       !b.is_published && Math.abs(new Date(b.updated_at as string).getTime() - new Date(b.created_at as string).getTime()) < 5000;

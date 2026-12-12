@@ -110,52 +110,56 @@ function LanePlan({ title, plan, by, color }: { title: string; plan: LanePair[] 
   if (!plan) return null;
   return (
     <div className="overflow-hidden rounded-xl bg-black/25 ring-1 ring-white/[0.07]">
-      <h3 className="border-b border-white/[0.07] px-3.5 py-2.5 text-sm font-bold" style={{ color }}>
-        {title}
-      </h3>
+      <div className="border-b border-white/[0.07] px-3.5 py-2.5">
+        <h3 className="text-sm font-bold" style={{ color }}>
+          {title}
+        </h3>
+        <p className="text-[11px] text-text/50">Chọn cách chia cặp + đường có tổng tỉ lệ thắng cả trận cao nhất cho cả đội</p>
+      </div>
       <ul className="divide-y divide-white/[0.05]">
         {plan.map((p) => {
           const ln = laneOf(p.lane)!;
-          const cur = p.byLane.find((l) => l.lane === p.lane)!;
-          const w = rate(cur);
           return (
-            <li key={`${p.a}-${p.b}`} className="px-3.5 py-2.5" style={{ boxShadow: `inset 3px 0 0 ${ln.color}` }}>
+            <li key={`${p.a}-${p.b}`} className="space-y-2 px-3.5 py-3" style={{ boxShadow: `inset 3px 0 0 ${ln.color}` }}>
               <div className="flex items-center gap-2.5">
                 <span className="flex shrink-0 -space-x-1.5">
                   <Face h={by.get(p.a)} size="h-9 w-9" ring={ln.color} />
                   <Face h={by.get(p.b)} size="h-9 w-9" ring={ln.color} />
                 </span>
-                <span className="min-w-0 flex-1">
-                  <span className="block truncate text-sm font-bold text-white">
-                    {by.get(p.a)?.name} + {by.get(p.b)?.name}
-                  </span>
-                  <span className="text-xs font-black uppercase tracking-wider" style={{ color: ln.color }}>
-                    {ln.name} <span className="font-semibold normal-case tracking-normal text-text/45">{ln.alt}</span>
-                  </span>
+                <span className="min-w-0 flex-1 truncate text-sm font-bold text-white">
+                  {by.get(p.a)?.name} + {by.get(p.b)?.name}
                 </span>
-                <span className="text-right leading-tight">
-                  <span className="block font-display text-xl tabular-nums" style={{ color: cur.matches ? winColor(w) : undefined }}>
-                    {cur.matches ? pct(w) : "—"}
-                  </span>
-                  <span className="block text-[11px] tabular-nums text-text/45">
-                    {compact(cur.matches)} trận{cur.matches ? ` · ${signed(cur.souls)} souls` : ""}
-                  </span>
+                <span className="shrink-0 rounded-md px-2 py-0.5 text-xs font-black uppercase tracking-wider text-[#0b0d0d]" style={{ background: ln.color }}>
+                  Đi {ln.name}
                 </span>
               </div>
-              {/* Cặp này ở cả 3 đường (đường được xếp tô đậm) */}
-              <div className="mt-1.5 flex gap-1.5 pl-[3.25rem]">
+              {/* Cặp này ở cả 3 đường: thắng cả trận, số trận, souls hơn / kém cặp địch ở phút 15; đường đề xuất có viền */}
+              <div className="grid grid-cols-3 gap-1.5">
                 {p.byLane.map((l) => {
                   const o = laneOf(l.lane)!;
                   const on = l.lane === p.lane;
+                  const w = rate(l);
                   return (
-                    <span
+                    <div
                       key={l.lane}
-                      className={`flex-1 rounded px-1.5 py-0.5 text-center text-[11px] tabular-nums ${on ? "font-bold text-white" : "text-text/55"}`}
-                      style={{ background: `color-mix(in srgb, ${o.color} ${on ? 28 : 10}%, transparent)` }}
-                      title={`${o.name}: ${l.matches ? pct(rate(l)) : "chưa có trận"} · ${num(l.matches)} trận`}
+                      className={`rounded-lg px-2 py-1.5 text-center leading-tight ${on ? "" : "opacity-60"}`}
+                      style={{
+                        background: `color-mix(in srgb, ${o.color} ${on ? 16 : 7}%, transparent)`,
+                        boxShadow: on ? `inset 0 0 0 1.5px ${o.color}` : undefined,
+                      }}
                     >
-                      {o.name} {l.matches ? pct(rate(l)) : "—"}
-                    </span>
+                      <p className="text-[10px] font-black uppercase tracking-wider" style={{ color: o.color }}>
+                        {o.name}
+                        {on && " ✓"}
+                      </p>
+                      <p className="font-display text-lg tabular-nums" style={{ color: l.matches ? winColor(w) : undefined }}>
+                        {l.matches ? pct(w) : "—"}
+                      </p>
+                      <p className="text-[10px] tabular-nums text-text/50">{l.matches ? `${compact(l.matches)} trận` : "chưa có trận"}</p>
+                      {l.matches > 0 && (
+                        <p className={`text-[10px] tabular-nums ${l.souls >= 0 ? "text-lane-win" : "text-win-lo"}`}>{signed(l.souls)} souls ph.15</p>
+                      )}
+                    </div>
                   );
                 })}
               </div>

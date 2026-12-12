@@ -9,7 +9,7 @@ import { ItemTile as ItemCardTile } from "../ItemCard";
 import { ItemHover, ItemTooltip } from "../ItemTooltip";
 import { SoulIcon } from "../tooltips";
 import { games } from "@/lib/usage";
-import { arrange } from "@/lib/boardFit";
+import { arrange, layoutBoard } from "@/lib/boardFit";
 
 const fold = (s: string) =>
   s
@@ -853,6 +853,20 @@ export function ItemBoard({
               title="Chỉnh chiều cao mỗi khung cho vừa khít các món bên trong rồi dồn bảng lại"
             >
               ⤓ Xếp lại khung
+            </button>
+            <button
+              type="button"
+              className="btn hidden md:inline-flex"
+              onClick={() => {
+                const next = layoutBoard(groups);
+                const same = next.every((g, i) => (["x", "y", "w", "h"] as const).every((k) => g[k] === groups[i][k]));
+                if (same) return flash("Bảng đã gọn đẹp.");
+                commit(next);
+                flash("Đã xếp lại bảng: chia hàng, chia bề ngang theo số món, khung trong hàng cao bằng nhau (Ctrl+Z để hoàn tác).");
+              }}
+              title="Giữ thứ tự khung, tự chia hàng (1–4 khung) và bề ngang theo số món sao cho khung trong hàng cao bằng nhau, ít chỗ trống nhất"
+            >
+              ✦ Xếp gọn đẹp
             </button>
             <button type="button" className="btn" onClick={sortByTime} title="Xếp món trong mỗi khung theo giờ mua, sớm trước">
               ⇅ Xếp theo giờ

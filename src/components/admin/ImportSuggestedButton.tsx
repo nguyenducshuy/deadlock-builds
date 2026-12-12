@@ -76,6 +76,21 @@ export function ImportSuggestedButton() {
       >
         Xếp lại khung mọi build
       </button>
+      <button
+        type="button"
+        className="btn"
+        disabled={pending}
+        onClick={() => {
+          if (!confirm("Xếp gọn đẹp bảng trang bị của mọi build (giữ thứ tự khung, tự chia hàng và bề ngang, khung trong hàng cao bằng nhau)? Nên sao lưu trước; bản nháp chưa ai sửa được bỏ qua.")) return;
+          startTransition(async () => {
+            const res = await fitBuildLayouts("pretty");
+            setMsg(res.ok ? `Đã xếp gọn đẹp ${res.changed} build${res.skipped ? ` · bỏ qua ${res.skipped} bản nháp chưa sửa` : ""}.` : `Lỗi: ${res.error}`);
+            router.refresh();
+          });
+        }}
+      >
+        ✦ Xếp gọn đẹp mọi build
+      </button>
       {msg && <span className="text-sm text-muted">{msg}</span>}
     </div>
   );
