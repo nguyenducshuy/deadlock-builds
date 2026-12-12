@@ -1,11 +1,13 @@
 import { HeroExplorer } from "@/components/HeroExplorer";
 import { getExplorerData } from "@/lib/explorerData";
+import { getStatsMode } from "@/lib/statsModeServer";
 
-export const revalidate = 300;
+// Số liệu theo chế độ trận người xem chọn (cookie) → dựng mỗi lần mở; số liệu deadlock-api vẫn cache 6 giờ
 
 /** Trang chủ: màn chọn tướng như trong game */
 export default async function HomePage() {
-  const data = await getExplorerData();
+  const mode = await getStatsMode();
+  const data = await getExplorerData(undefined, mode);
   if (!data) {
     return (
       <p className="rounded-xl border border-line bg-panel p-4 text-sm text-muted">
@@ -13,5 +15,6 @@ export default async function HomePage() {
       </p>
     );
   }
-  return <HeroExplorer heroes={data.tiles} initial={data.initial} />;
+  // key: đổi chế độ thì dựng lại màn chọn tướng với số liệu mới
+  return <HeroExplorer key={mode} heroes={data.tiles} initial={data.initial} mode={mode} />;
 }

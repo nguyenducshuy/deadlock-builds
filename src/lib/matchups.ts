@@ -1,3 +1,4 @@
+import type { StatsMode } from "./statsMode";
 import { getAnalytics, getHeroes } from "./deadlock";
 import { getDuos, LANE_DRAW_SOULS, normCdf, type Duo } from "./meta";
 
@@ -49,17 +50,17 @@ const stat = (r: Num, k: string) => (r.stats as Num | undefined)?.[k] as Num | u
  * Số liệu counter / duo của một tướng từ deadlock-api (từ mốc số liệu bản 26-11; mọi rank, cả đánh thường).
  * Trong Deadlock mỗi đường có 2 người mỗi bên, nên số liệu đi đường là của cả cặp.
  */
-export async function getMatchups(heroId: number): Promise<Matchups | null> {
+export async function getMatchups(heroId: number, mode: StatsMode = "all"): Promise<Matchups | null> {
   const [heroes, counter, synergy, laneVsEnemy, laneDuo] = await Promise.all([
     getHeroes(),
     // Cả trận, không cần chung đường: giống "Best / Worst Picks" của u.gg
-    getAnalytics("/hero-counter-stats?same_lane_filter=false"),
+    getAnalytics("/hero-counter-stats?same_lane_filter=false", mode),
     // Đồng đội cùng đường (mặc định same_lane_filter=true)
-    getAnalytics("/hero-synergy-stats"),
+    getAnalytics("/hero-synergy-stats", mode),
     // Cặp có tướng này đấu từng cặp địch, chênh souls phút 15 theo phía cặp có tướng này
-    getAnalytics(`/lane-matchup-stats?hero_ids=${heroId}&group_by=enemy_hero_ids&stats=net_worth,player_damage`),
+    getAnalytics(`/lane-matchup-stats?hero_ids=${heroId}&group_by=enemy_hero_ids&stats=net_worth,player_damage`, mode),
     // Từng cặp có tướng này, gộp mọi đối thủ
-    getAnalytics(`/lane-matchup-stats?hero_ids=${heroId}&group_by=hero_ids&stats=net_worth,player_damage`),
+    getAnalytics(`/lane-matchup-stats?hero_ids=${heroId}&group_by=hero_ids&stats=net_worth,player_damage`, mode),
   ]);
   if (!Array.isArray(counter) && !Array.isArray(synergy)) return null;
   const active = new Set(heroes.map((h) => h.id));
@@ -146,6 +147,6 @@ export async function getMatchups(heroId: number): Promise<Matchups | null> {
   const laneWinDuos = laneDuoAll.filter((r) => r.lane != null).sort(byLane);
   const damageDuos = laneDuoAll.filter((r) => r.dmg != null).sort(byDmg);
 
-  const chart = (await getDuos().catch((): Duo[] => [])).filter((d) => d.a === heroId || d.b === heroId);
+  const chart = (await getDuos(mode).catch((): Duo[] => [])).filter((d) => d.a === heroId || d.b === heroId);
   return { counters, laneWins, laneDamage, bestDuos, laneWinDuos, damageDuos, chart };
 }

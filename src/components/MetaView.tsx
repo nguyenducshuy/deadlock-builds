@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { img } from "@/lib/img";
+import { statsModeDesc, type StatsMode } from "@/lib/statsMode";
 import { compact } from "@/lib/usage";
 import type { Duo, MetaHero } from "@/lib/meta";
 import { DuoVsDuo } from "./DuoVsDuo";
@@ -521,7 +522,7 @@ const TABS = [
 ] as const;
 type TabId = (typeof TABS)[number]["id"];
 
-export function MetaView({ heroes, duos, since }: { heroes: MetaHero[]; duos: Duo[]; since: string }) {
+export function MetaView({ heroes, duos, since, mode = "all" }: { heroes: MetaHero[]; duos: Duo[]; since: string; mode?: StatsMode }) {
   const [tab, setTab] = useState<TabId>("tuong");
   // Mở đúng tab theo #cap / #vitri khi vào trang / chia sẻ link
   useEffect(() => {
@@ -543,7 +544,7 @@ export function MetaView({ heroes, duos, since }: { heroes: MetaHero[]; duos: Du
       <header className="flex flex-wrap items-end justify-between gap-x-4 gap-y-1">
         <h1 className="font-display text-3xl text-white sm:text-4xl">Meta</h1>
         <p className="text-sm text-text/60">
-          Số liệu từ <b className="text-white">{since}</b> (bản Minor Update 26-11) tới nay · trận rank và đánh thường
+          Số liệu từ <b className="text-white">{since}</b> (bản Minor Update 26-11) tới nay · {statsModeDesc(mode)}
         </p>
       </header>
 

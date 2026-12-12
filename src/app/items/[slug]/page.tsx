@@ -7,9 +7,10 @@ import { getItemUsage, getShopItems, withUsage } from "@/lib/deadlock";
 import { img } from "@/lib/img";
 import { games } from "@/lib/usage";
 import { findItem, getItemHeroes } from "@/lib/itemPage";
+import { getStatsMode } from "@/lib/statsModeServer";
 import { upgradeLine } from "@/lib/upgradeTree";
 
-export const revalidate = 3600;
+// Số liệu theo chế độ trận người xem chọn (cookie) → dựng mỗi lần mở; số liệu deadlock-api vẫn cache 6 giờ
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -40,7 +41,8 @@ function Stat({ label, value, color, sub }: { label: string; value: string; colo
 export default async function ItemPage({ params }: Props) {
   const base = await findItem((await params).slug);
   if (!base) notFound();
-  const [all, usage, heroes] = await Promise.all([getShopItems(), getItemUsage(), getItemHeroes(base.id)]);
+  const mode = await getStatsMode();
+  const [all, usage, heroes] = await Promise.all([getShopItems(), getItemUsage(undefined, mode), getItemHeroes(base.id, mode)]);
   const [item] = withUsage([base], usage, "");
   const byName = new Map(all.map((i) => [i.name, i]));
   // Dòng thẳng của món (mọi đời cần có + mọi đời nâng cấp thành) cho cây nâng cấp trong tooltip

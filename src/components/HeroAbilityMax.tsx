@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import type { AbilityMax, AbilityMaxRow } from "@/lib/abilityMax";
 import { img } from "@/lib/img";
 import type { Item } from "@/lib/types";
+import { useStatsMode } from "./StatsMode";
 
 const cache = new Map<number, Promise<AbilityMax>>();
 function load(heroId: number) {
@@ -114,6 +115,9 @@ export function HeroAbilityMax({ heroId, abilities }: { heroId: number; abilitie
   }, [heroId]);
 
   const d = data?.id === heroId ? data.v : null;
+  // Chế độ trận trên thanh đầu trang: Tất cả = cả hai bảng, Thường / Rank = một bảng
+  const statsMode = useStatsMode();
+  const boards = statsMode === "all" ? (["unranked", "ranked"] as const) : ([statsMode] as const);
   return (
     <div className="mb-5">
       <div className="mb-3 flex flex-wrap items-baseline justify-between gap-x-3">
@@ -123,15 +127,16 @@ export function HeroAbilityMax({ heroId, abilities }: { heroId: number; abilitie
       {error ? (
         <p className="text-sm text-text/60">Không tải được số liệu. Hãy thử lại sau.</p>
       ) : !d ? (
-        <div className="grid gap-3 md:grid-cols-2" aria-busy>
-          {[0, 1].map((i) => (
+        <div className={`grid gap-3 ${boards.length > 1 ? "md:grid-cols-2" : ""}`} aria-busy>
+          {boards.map((i) => (
             <div key={i} className="h-[230px] animate-pulse rounded-xl bg-white/[0.03]" />
           ))}
         </div>
       ) : (
-        <div className="grid gap-3 md:grid-cols-2">
-          <Board title="Đánh thường" rows={d.unranked} total={d.totals?.unranked} abilities={abilities} />
-          <Board title="Đánh rank" rows={d.ranked} total={d.totals?.ranked} abilities={abilities} />
+        <div className={`grid gap-3 ${boards.length > 1 ? "md:grid-cols-2" : ""}`}>
+          {boards.map((b) => (
+            <Board key={b} title={b === "ranked" ? "Đánh rank" : "Đánh thường"} rows={d[b]} total={d.totals?.[b]} abilities={abilities} />
+          ))}
         </div>
       )}
     </div>

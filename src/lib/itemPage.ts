@@ -1,6 +1,7 @@
 import { unstable_cache } from "next/cache";
 import { getAnalytics, getHeroes, getShopItems } from "./deadlock";
 import { heroPath, itemPath, itemSlug } from "./slug";
+import type { StatsMode } from "./statsMode";
 
 export { itemPath };
 
@@ -11,9 +12,10 @@ export async function findItem(slug: string) {
 /** Số trận có mua / thắng của mỗi trang bị theo từng tướng: { itemId: [[heroId, trận, thắng], …] } */
 type Raw = Record<string, unknown>;
 const loadByHero = unstable_cache(
-  async (): Promise<Record<number, [number, number, number][]>> => {
+  // Tham số mode là một phần khoá cache (mỗi chế độ trận một bản)
+  async (mode: StatsMode): Promise<Record<number, [number, number, number][]>> => {
     // Kết quả gốc ~1,7MB (quá giới hạn cache 2MB khi cộng thêm) → chỉ cache bản đã rút gọn
-    const raw = await getAnalytics("/item-stats?bucket=hero");
+    const raw = await getAnalytics("/item-stats?bucket=hero", mode);
     const out: Record<number, [number, number, number][]> = {};
     if (!Array.isArray(raw)) return out;
     for (const r of raw as Raw[]) {
@@ -33,8 +35,12 @@ const loadByHero = unstable_cache(
 export type ItemHeroRow = { id: number; name: string; image: string | null; href: string; pick: number; win: number; matches: number };
 
 /** Tướng mua trang bị này nhiều nhất (tỉ lệ trận có mua trong các trận của tướng đó) */
-export async function getItemHeroes(itemId: number): Promise<ItemHeroRow[]> {
-  const [byHero, heroStats, heroes] = await Promise.all([loadByHero().catch(() => ({}) as Record<number, never>), getAnalytics("/hero-stats"), getHeroes()]);
+export async function getItemHeroes(itemId: number, mode: StatsMode = "all"): Promise<ItemHeroRow[]> {
+  const [byHero, heroStats, heroes] = await Promise.all([
+    loadByHero(mode).catch(() => ({}) as Record<number, never>),
+    getAnalytics("/hero-stats", mode),
+    getHeroes(),
+  ]);
   const rows = (byHero as Record<number, [number, number, number][]>)[itemId] ?? [];
   const total = new Map<number, number>();
   if (Array.isArray(heroStats)) for (const h of heroStats as Raw[]) total.set(Number(h.hero_id), Number(h.matches) || 0);

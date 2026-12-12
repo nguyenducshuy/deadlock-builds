@@ -4,7 +4,9 @@ import { img } from "@/lib/img";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import type { HeroPayload, Item } from "@/lib/types";
+import { statsModeDesc, type StatsMode } from "@/lib/statsMode";
 import { withUsage } from "@/lib/usage";
+import { useStatsMode } from "./StatsMode";
 import { heroPath } from "@/lib/slug";
 import { HeroBuilds } from "./build/HeroBuilds";
 import { Difficulty } from "./Difficulty";
@@ -101,10 +103,11 @@ function RateBoard({
   r: HeroRates;
   className?: string;
 }) {
+  const mode = useStatsMode();
   return (
     <a
       href="/meta"
-      title="Theo trận rank và đánh thường từ bản 26-11 · bấm để xem bảng Meta"
+      title={`Theo ${statsModeDesc(mode)} từ bản 26-11 · bấm để xem bảng Meta`}
       className={`grid w-full grid-cols-4 gap-2 rounded-2xl bg-black/55 px-2.5 py-3 ring-1 ring-white/10 backdrop-blur-md transition hover:bg-black/70 hover:ring-white/25 sm:w-[500px] sm:gap-4 sm:px-4 lg:w-[520px] ${className}`}
     >
       <RateRow
@@ -270,9 +273,12 @@ const isWide = () => matchMedia("(min-width: 1024px)").matches;
 export function HeroExplorer({
   heroes,
   initial,
+  mode = "all",
 }: {
   heroes: HeroTile[];
   initial: HeroPayload;
+  /** Chế độ trận của số liệu (trang dựng lại màn này khi đổi chế độ) */
+  mode?: StatsMode;
 }) {
   const [payload, setPayload] = useState<HeroPayload>(initial);
   const [loadingId, setLoadingId] = useState<number | null>(null);
@@ -294,7 +300,7 @@ export function HeroExplorer({
   const load = useCallback((id: number) => {
     let p = cacheRef.current.get(id);
     if (!p) {
-      p = fetch(`/api/heroes/${id}`).then((res) => {
+      p = fetch(`/api/heroes/${id}/data/${mode}`).then((res) => {
         if (!res.ok) throw new Error(String(res.status));
         return res.json() as Promise<HeroPayload>;
       });
@@ -308,7 +314,7 @@ export function HeroExplorer({
       cacheRef.current.set(id, p);
     }
     return p;
-  }, []);
+  }, [mode]);
 
   const select = useCallback(
     async (id: number) => {

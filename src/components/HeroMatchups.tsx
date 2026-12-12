@@ -6,18 +6,21 @@ import type { MatchupRow, Matchups } from "@/lib/matchups";
 import type { HeroTile } from "./HeroExplorer";
 import { HeroDuoChart } from "./MetaDuos";
 import { blend } from "@/lib/palette";
+import type { StatsMode } from "@/lib/statsMode";
+import { useStatsMode } from "./StatsMode";
 
-/** Bộ nhớ đệm theo tướng: tab Counter và Duo dùng chung một lần tải */
-const cache = new Map<number, Promise<Matchups>>();
-function loadMatchups(heroId: number) {
-  let p = cache.get(heroId);
+/** Bộ nhớ đệm theo tướng + chế độ trận: tab Counter và Duo dùng chung một lần tải */
+const cache = new Map<string, Promise<Matchups>>();
+function loadMatchups(heroId: number, mode: StatsMode) {
+  const key = `${heroId}:${mode}`;
+  let p = cache.get(key);
   if (!p) {
-    p = fetch(`/api/heroes/${heroId}/matchups`).then((r) => {
+    p = fetch(`/api/heroes/${heroId}/matchups/${mode}`).then((r) => {
       if (!r.ok) throw new Error(String(r.status));
       return r.json() as Promise<Matchups>;
     });
-    p.catch(() => cache.delete(heroId));
-    cache.set(heroId, p);
+    p.catch(() => cache.delete(key));
+    cache.set(key, p);
   }
   return p;
 }
@@ -221,8 +224,11 @@ export function HeroMatchups({
   heroes: HeroTile[];
   onSelect: (id: number) => void;
 }) {
+  // Chế độ trận (Tất cả / Thường / Rank) chọn trên thanh đầu trang
+  const statsMode = useStatsMode();
+  const key = `${heroId}:${statsMode}`;
   const [state, setState] = useState<{
-    id: number;
+    key: string;
     data: Matchups | null;
     error: boolean;
   } | null>(null);
@@ -244,16 +250,16 @@ export function HeroMatchups({
 
   useEffect(() => {
     let alive = true;
-    loadMatchups(heroId)
-      .then((data) => alive && setState({ id: heroId, data, error: false }))
-      .catch(() => alive && setState({ id: heroId, data: null, error: true }));
+    loadMatchups(heroId, statsMode)
+      .then((data) => alive && setState({ key, data, error: false }))
+      .catch(() => alive && setState({ key, data: null, error: true }));
     return () => {
       alive = false;
     };
-  }, [heroId]);
+  }, [heroId, statsMode, key]);
 
   const byId = new Map(heroes.map((h) => [h.id, h]));
-  const current = state?.id === heroId ? state : null;
+  const current = state?.key === key ? state : null;
   const d = current?.data;
 
   const cols: Column[] = !d

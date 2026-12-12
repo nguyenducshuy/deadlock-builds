@@ -1,4 +1,5 @@
 import { unstable_cache } from "next/cache";
+import { matchModeOf, type StatsMode } from "./statsMode";
 import { cache } from "react";
 import vi from "@/data/vi.json";
 import viExtra from "@/data/vi-extra.json";
@@ -275,16 +276,16 @@ export const getStatsSince = cache(async (): Promise<number> => STATS_BASE);
 const MIN_MATCHES = ["/item-stats", "/hero-counter-stats", "/hero-synergy-stats", "/lane-matchup-stats"];
 
 /**
- * Số liệu trận tính cả trận rank lẫn đánh thường, chỉ chế độ chính (bỏ Street Brawl, phòng riêng, đấu bot,
+ * Số liệu trận theo chế độ người xem chọn (mặc định cả trận rank lẫn đánh thường), chỉ chế độ chính (bỏ Street Brawl, phòng riêng, đấu bot,
  * hướng dẫn, Hero Labs…), trừ khi path tự ghi match_mode (vd thứ tự nâng kỹ năng có tab đánh thường / đánh rank riêng).
  * Không giới hạn số trận mỗi dòng, trừ thứ tự nâng kỹ năng: hạ ngưỡng ở bảng đó làm phản hồi phình lên
  * hàng chục MB mỗi tướng nên giữ mặc định của API (10 trận).
  */
-export async function getAnalytics(path: string): Promise<unknown> {
+export async function getAnalytics(path: string, mode: StatsMode = "all"): Promise<unknown> {
   try {
     const since = await getStatsSince();
     const q = new URLSearchParams({ min_unix_timestamp: String(since), game_mode: "normal" });
-    if (!path.includes("match_mode=")) q.set("match_mode", "ranked,unranked");
+    if (!path.includes("match_mode=")) q.set("match_mode", matchModeOf(mode));
     if (!path.includes("min_matches=") && MIN_MATCHES.some((e) => path.startsWith(e))) q.set("min_matches", "1");
     const url = `${ANALYTICS}${path}${path.includes("?") ? "&" : "?"}${q.toString().replace(/%2C/g, ",")}`;
     const res = await fetch(url, { next: { revalidate: 6 * 3600 } });
@@ -297,10 +298,10 @@ export async function getAnalytics(path: string): Promise<unknown> {
 }
 
 /** Tỉ lệ mua / thắng của từng trang bị, toàn bộ hoặc theo tướng */
-export const getItemUsage = cache(async (heroId?: number): Promise<Map<number, UsageStat>> => {
+export const getItemUsage = cache(async (heroId?: number, mode: StatsMode = "all"): Promise<Map<number, UsageStat>> => {
   const [items, heroStats, shop] = await Promise.all([
-    getAnalytics(`/item-stats${heroId ? `?hero_id=${heroId}` : ""}`),
-    getAnalytics("/hero-stats"),
+    getAnalytics(`/item-stats${heroId ? `?hero_id=${heroId}` : ""}`, mode),
+    getAnalytics("/hero-stats", mode),
     getShopItems(),
   ]);
   const usage = new Map<number, UsageStat>();

@@ -5,13 +5,9 @@ import { getHeroes } from "@/lib/deadlock";
 import { getExplorerData } from "@/lib/explorerData";
 import { og } from "@/lib/seo";
 import { heroPath, heroSlug } from "@/lib/slug";
+import { getStatsMode } from "@/lib/statsModeServer";
 
-export const revalidate = 300;
-
-// Tạo sẵn cho mọi tướng khi build → lần mở / bấm đầu tiên không phải chờ server
-export async function generateStaticParams() {
-  return (await getHeroes()).map((h) => ({ id: heroSlug(h.name) }));
-}
+// Số liệu theo chế độ trận người xem chọn (cookie) → dựng mỗi lần mở; số liệu deadlock-api vẫn cache 6 giờ
 
 type Props = { params: Promise<{ id: string }> };
 
@@ -40,7 +36,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function HeroPage({ params }: Props) {
   const hero = await findHero((await params).id);
   if (!hero) notFound();
-  const data = await getExplorerData(hero.id);
+  const mode = await getStatsMode();
+  const data = await getExplorerData(hero.id, mode);
   if (!data) notFound();
-  return <HeroExplorer heroes={data.tiles} initial={data.initial} />;
+  // key: đổi chế độ thì dựng lại màn chọn tướng với số liệu mới
+  return <HeroExplorer key={mode} heroes={data.tiles} initial={data.initial} mode={mode} />;
 }

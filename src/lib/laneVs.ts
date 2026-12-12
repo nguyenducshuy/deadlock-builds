@@ -1,3 +1,4 @@
+import type { StatsMode } from "./statsMode";
 import { getAnalytics } from "./deadlock";
 import { LANES } from "./lanes";
 import { LANE_DRAW_SOULS, normCdf } from "./meta";
@@ -78,11 +79,11 @@ function finish(a: Acc): LaneVs {
  * 1 tướng = mọi cặp có tướng đó, bỏ trống = mọi cặp. Trả về 3 đường (Green, Blue, Yellow) và dòng gộp (lane 0).
  * null khi API lỗi.
  */
-export async function getLaneVs(ally: number[], enemy: number[]): Promise<LaneVs[] | null> {
+export async function getLaneVs(ally: number[], enemy: number[], mode: StatsMode = "all"): Promise<LaneVs[] | null> {
   const q = new URLSearchParams({ group_by: "assigned_lane", stats: STATS.join(","), min_matches: "1" });
   if (ally.length) q.set("hero_ids", ally.join(","));
   if (enemy.length) q.set("enemy_hero_ids", enemy.join(","));
-  const data = await getAnalytics(`/lane-matchup-stats?${q}`);
+  const data = await getAnalytics(`/lane-matchup-stats?${q}`, mode);
   if (!Array.isArray(data)) return null;
   const by = new Map<number, Acc>();
   for (const r of data as Raw[]) {

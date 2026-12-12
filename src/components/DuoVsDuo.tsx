@@ -2,7 +2,9 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import { LANES } from "@/lib/lanes";
+import { statsModeDesc } from "@/lib/statsMode";
 import { compact } from "@/lib/usage";
+import { useStatsMode } from "./StatsMode";
 import type { LaneVs, VsStat } from "@/lib/laneVs";
 import type { MetaHero } from "@/lib/meta";
 import { Face } from "./MetaDuos";
@@ -181,6 +183,8 @@ export function DuoVsDuo({ heroes }: { heroes: MetaHero[] }) {
   const [data, setData] = useState<LaneVs[] | null>(null);
   const [state, setState] = useState<"idle" | "loading" | "error">("idle");
   const cacheRef = useRef(new Map<string, LaneVs[]>());
+  // Chế độ trận chọn trên thanh đầu trang: gửi kèm khi tải, không ghi lên link (link chỉ giữ cặp tướng)
+  const statsMode = useStatsMode();
 
   // Mở link có sẵn lựa chọn
   useEffect(() => {
@@ -205,7 +209,8 @@ export function DuoVsDuo({ heroes }: { heroes: MetaHero[] }) {
       setState("idle");
       return;
     }
-    const hit = cacheRef.current.get(query);
+    const key = `${query}&mode=${statsMode}`;
+    const hit = cacheRef.current.get(key);
     if (hit) {
       setData(hit);
       setState("idle");
@@ -215,10 +220,10 @@ export function DuoVsDuo({ heroes }: { heroes: MetaHero[] }) {
     const ctl = new AbortController();
     // Chờ chút để chọn liền 2–4 tướng chỉ gọi một lần
     const t = setTimeout(() => {
-      fetch(`/api/lane-vs?${query}`, { signal: ctl.signal })
+      fetch(`/api/lane-vs?${key}`, { signal: ctl.signal })
         .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
         .then((j: { lanes: LaneVs[] }) => {
-          cacheRef.current.set(query, j.lanes);
+          cacheRef.current.set(key, j.lanes);
           setData(j.lanes);
           setState("idle");
         })
@@ -230,7 +235,7 @@ export function DuoVsDuo({ heroes }: { heroes: MetaHero[] }) {
       clearTimeout(t);
       ctl.abort();
     };
-  }, [query]);
+  }, [query, statsMode]);
 
   const pick = (id: number) => {
     const other: Side = active === "ta" ? "dich" : "ta";
@@ -255,7 +260,7 @@ export function DuoVsDuo({ heroes }: { heroes: MetaHero[] }) {
       <div>
         <h2 className="font-display text-2xl text-white">Cặp đấu cặp</h2>
         <p className="text-sm text-text/60">
-          Chọn cặp của bạn và cặp địch để xem đi đường ở từng đường (trận rank và đánh thường, đọc ở phút 15). Chỉ chọn 1 tướng một bên = gộp mọi đồng đội của tướng đó.
+          Chọn cặp của bạn và cặp địch để xem đi đường ở từng đường ({statsModeDesc(statsMode)}, đọc ở phút 15). Chỉ chọn 1 tướng một bên = gộp mọi đồng đội của tướng đó.
         </p>
       </div>
 
