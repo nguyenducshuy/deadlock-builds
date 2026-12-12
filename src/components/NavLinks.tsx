@@ -7,6 +7,7 @@ const LINKS = [
   { href: "/", label: "Tướng", match: (p: string) => p === "/" || p.startsWith("/heroes") },
   { href: "/items", label: "Trang bị", match: (p: string) => p.startsWith("/items") },
   { href: "/meta", label: "Meta", match: (p: string) => p.startsWith("/meta") },
+  { href: "/tool", label: "Tool", match: (p: string) => p.startsWith("/tool") },
   { href: "/patches", label: "Cập nhật", match: (p: string) => p.startsWith("/patches") },
 ];
 
@@ -21,7 +22,7 @@ export function NavLinks() {
             key={l.href}
             href={l.href}
             aria-current={active ? "page" : undefined}
-            className={`whitespace-nowrap rounded-lg px-2 py-1.5 text-[13px] font-semibold transition sm:px-3.5 sm:text-sm ${
+            className={`whitespace-nowrap rounded-lg px-1.5 py-1.5 text-[12.5px] font-semibold transition sm:px-3.5 sm:text-sm ${
               active ? "bg-gold text-on-gold shadow" : "text-muted hover:bg-white/5 hover:text-text"
             }`}
           >

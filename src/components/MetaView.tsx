@@ -8,8 +8,7 @@ import { statsModeDesc, type StatsMode } from "@/lib/statsMode";
 import { compact } from "@/lib/usage";
 import type { Duo, MetaHero } from "@/lib/meta";
 import { laneTierOf } from "@/lib/tiers";
-import { DuoVsDuo } from "./DuoVsDuo";
-import { MetaComp } from "./MetaComp";
+import { MetaCompTable } from "./MetaComp";
 import { MetaDuos } from "./MetaDuos";
 import { MetaPositions } from "./MetaPositions";
 import { TIER_COLOR, TierBadge } from "./TierBadge";
@@ -662,7 +661,7 @@ function HeroTable({ heroes }: { heroes: MetaHero[] }) {
 const TABS = [
   { id: "tuong", label: "Tướng", hint: "Tier, đi đường, chỉ số" },
   { id: "cap", label: "Cặp đi đường", hint: "Đầu / cuối game, đi đường" },
-  { id: "doihinh", label: "Đội hình", hint: "6 tướng đấu 6 tướng" },
+  { id: "doihinh", label: "Đội hình", hint: "Đội hình 6 tướng" },
   { id: "vitri", label: "Vị trí", hint: "Vai trò chính và linh hoạt" },
 ] as const;
 type TabId = (typeof TABS)[number]["id"];
@@ -730,7 +729,6 @@ export function MetaView({ heroes, duos, since, mode = "all" }: { heroes: MetaHe
       </div>
 
       <div id="panel-cap" role="tabpanel" aria-labelledby="tab-cap" hidden={tab !== "cap"} className="space-y-8">
-        {tab === "cap" && <DuoVsDuo heroes={heroes} />}
         <div>
           <h2 className="mb-1 font-display text-2xl text-white">Biểu đồ cặp đi đường</h2>
           {tab === "cap" && <MetaDuos duos={duos} heroes={heroes} />}
@@ -738,7 +736,7 @@ export function MetaView({ heroes, duos, since, mode = "all" }: { heroes: MetaHe
       </div>
 
       <div id="panel-doihinh" role="tabpanel" aria-labelledby="tab-doihinh" hidden={tab !== "doihinh"}>
-        {tab === "doihinh" && <MetaComp heroes={heroes} />}
+        {tab === "doihinh" && <MetaCompTable heroes={heroes} />}
       </div>
 
       <div id="panel-vitri" role="tabpanel" aria-labelledby="tab-vitri" hidden={tab !== "vitri"}>

@@ -205,7 +205,13 @@ export function DuoVsDuo({ heroes }: { heroes: MetaHero[] }) {
   // Ghi cặp tướng lên link (?ta=&dich=) khi cặp đổi; đường dẫn đã đúng thì thôi — viết lại đường dẫn lúc trang đang
   // làm mới vì đổi chế độ trận khiến Next.js bỏ lần làm mới đó (trang kẹt ở số liệu chế độ cũ)
   useEffect(() => {
-    const url = `${window.location.pathname}${query ? `?${query}` : ""}${window.location.hash}`;
+    // Chỉ đổi ta / dich, giữ tham số khác trên link (vd ?doi= của Đội hình đấu đội hình cùng trang Tool)
+    const sp = new URLSearchParams(window.location.search);
+    sp.delete("ta");
+    sp.delete("dich");
+    for (const [k, v] of new URLSearchParams(query)) sp.set(k, v);
+    const qs = sp.toString().replace(/%2C/g, ",");
+    const url = `${window.location.pathname}${qs ? `?${qs}` : ""}${window.location.hash}`;
     if (url !== window.location.pathname + window.location.search + window.location.hash) window.history.replaceState(null, "", url);
   }, [query]);
 

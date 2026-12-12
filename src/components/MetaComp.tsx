@@ -1,5 +1,6 @@
 "use client";
 
+import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { statsModeDesc } from "@/lib/statsMode";
 import { compact } from "@/lib/usage";
@@ -685,7 +686,7 @@ function CompTiers({ heroes, by, onPick }: { heroes: MetaHero[]; by: Map<number,
                   <tr
                     key={r.ids.join("-")}
                     onClick={() => onPick(r.ids)}
-                    title={`${r.ids.map((id) => by.get(id)?.name).join(" · ")} — bấm để đưa vào đội bạn`}
+                    title={`${r.ids.map((id) => by.get(id)?.name).join(" · ")} — bấm để so với đội địch ở trang Tool`}
                     className={`cursor-pointer border-b border-white/5 ${i % 2 ? "bg-white/[0.015]" : ""}`}
                   >
                     <td className="px-3 py-2">
@@ -752,6 +753,17 @@ function CompTiers({ heroes, by, onPick }: { heroes: MetaHero[]; by: Map<number,
 const pm95 = (p: number, m: number) => (m > 0 ? 1.96 * Math.sqrt((p * (1 - p)) / m) : 0.5);
 
 /** Chọn tối đa 6 tướng mỗi đội: tỉ lệ thắng của đúng đội hình, các cặp đi chung, đối đầu từng tướng, chỉ số cả đội */
+/**
+ * Bảng đội hình 6 tướng (tab Đội hình của Meta). Bấm một đội hình → mở trang Tool với đội hình đó ở đội bạn.
+ */
+export function MetaCompTable({ heroes }: { heroes: MetaHero[] }) {
+  const by = useMemo(() => new Map(heroes.map((h) => [h.id, h])), [heroes]);
+  const sorted = useMemo(() => [...heroes].sort((a, b) => a.name.localeCompare(b.name)), [heroes]);
+  const router = useRouter();
+  return <CompTiers heroes={sorted} by={by} onPick={(ids) => router.push(`/tool?doi=${ids.join(",")}#doihinh`)} />;
+}
+
+/** Đội hình đấu đội hình (trang Tool). Mở link /tool?doi=1,2,3 → đội bạn có sẵn các tướng đó */
 export function MetaComp({ heroes }: { heroes: MetaHero[] }) {
   const by = useMemo(() => new Map(heroes.map((h) => [h.id, h])), [heroes]);
   const sorted = useMemo(() => [...heroes].sort((a, b) => a.name.localeCompare(b.name)), [heroes]);
@@ -831,6 +843,19 @@ export function MetaComp({ heroes }: { heroes: MetaHero[] }) {
   const full = sel[active].length >= SIZE;
   // Số liệu đang hiện có khớp lựa chọn hiện tại không (đang tải lựa chọn mới thì làm mờ)
   const d = data;
+
+  // Mở từ bảng đội hình (Meta) hoặc link: /tool?doi=1,2,3 → đội bạn có sẵn các tướng đó, chuyển sang chọn đội địch
+  useEffect(() => {
+    const ids = [...new Set((new URLSearchParams(window.location.search).get("doi") ?? "").split(",").map(Number))]
+      .filter((id) => by.has(id))
+      .slice(0, SIZE);
+    if (!ids.length) return;
+    const next = { ta: ids, dich: [] };
+    selRef.current = next;
+    setSel(next);
+    activeRef.current = "dich";
+    setActive("dich");
+  }, [by]);
 
   return (
     <div className="space-y-6">
@@ -936,20 +961,6 @@ export function MetaComp({ heroes }: { heroes: MetaHero[] }) {
         </div>
       )}
     </section>
-    <CompTiers
-      heroes={sorted}
-      by={by}
-      onPick={(ids) => {
-        const next = { ta: ids, dich: selRef.current.dich.filter((x) => !ids.includes(x)) };
-        selRef.current = next;
-        setSel(next);
-        if (next.dich.length < SIZE) {
-          activeRef.current = "dich";
-          setActive("dich");
-        }
-        window.scrollTo({ top: 0, behavior: "smooth" });
-      }}
-    />
     </div>
   );
 }
