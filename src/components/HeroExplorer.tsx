@@ -12,7 +12,7 @@ import { HeroBuilds } from "./build/HeroBuilds";
 import { Difficulty } from "./Difficulty";
 import { HeroItems } from "./HeroItems";
 import { HeroMatchups, loadMatchups } from "./HeroMatchups";
-import { HeroAbilityMax, loadAbilityMax } from "./HeroAbilityMax";
+import { HeroAbilityMax } from "./HeroAbilityMax";
 import { HeroPatches } from "./HeroPatches";
 import { StatPanel, type PanelId } from "./HeroStatPanels";
 import { Hover } from "./Hover";
@@ -295,13 +295,12 @@ export function HeroExplorer({
   const d = payload.detail;
   const hero = d.hero;
 
-  // Chọn tướng xong: tải ngầm Counter / Duo và thứ tự nâng kỹ năng (lần đầu mỗi tướng mất vài giây ở server)
+  // Chọn tướng xong: tải ngầm Counter / Duo (lần đầu mỗi tướng mất vài giây ở server)
   // để bấm sang tab là có ngay; đợi trang rảnh rồi mới tải, không tranh với ảnh / dữ liệu đang hiện
   useEffect(() => {
     const id = hero.id;
     const go = () => {
       loadMatchups(id, mode).catch(() => {});
-      loadAbilityMax(id).catch(() => {});
     };
     const t = setTimeout(go, 1200);
     return () => clearTimeout(t);

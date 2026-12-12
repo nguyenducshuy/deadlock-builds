@@ -14,20 +14,25 @@ const SLOTS: { id: Slot | "all"; label: string }[] = [
   { id: "vitality", label: "Phòng Thủ" },
 ];
 
+/** Bậc trang bị (0 = mọi bậc) */
+const TIERS = [0, 1, 2, 3, 4] as const;
+const ROMAN = ["", "I", "II", "III", "IV"];
+
 /** Trang bị kèm tỉ lệ mua / thắng của riêng một tướng (deadlock-api analytics) */
 export function HeroItems({ items, heroName }: { items: Item[]; heroName: string }) {
   const [sort, setSort] = useState<Sort>("pick");
   const [slot, setSlot] = useState<Slot | "all">("all");
+  const [tier, setTier] = useState<number>(0);
   const [showAll, setShowAll] = useState(false);
 
   const list = useMemo(() => {
-    const withUsage = items.filter((i) => i.usage && (slot === "all" || i.slot === slot));
+    const withUsage = items.filter((i) => i.usage && (slot === "all" || i.slot === slot) && (!tier || i.tier === tier));
     // Tỉ lệ thắng chỉ đáng tin khi trang bị được mua đủ nhiều
     const pool = sort === "win" ? withUsage.filter((i) => i.usage!.pickN >= 0.02) : withUsage;
     return pool.sort((a, b) =>
       sort === "pick" ? b.usage!.pickN - a.usage!.pickN : b.usage!.winN - a.usage!.winN,
     );
-  }, [items, sort, slot]);
+  }, [items, sort, slot, tier]);
 
   // Tooltip của mỗi ô hiện cây nâng cấp cả dòng họ (dùng toàn bộ trang bị, kể cả món ngoài danh sách đang hiện)
   const index = useMemo(() => new Map(items.map((i) => [i.name, i])), [items]);
@@ -74,6 +79,22 @@ export function HeroItems({ items, heroName }: { items: Item[]; heroName: string
               }`}
             >
               {s.label}
+            </button>
+          ))}
+        </div>
+        <div className="flex flex-wrap gap-1" role="group" aria-label="Bậc trang bị">
+          {TIERS.map((t) => (
+            <button
+              key={t}
+              type="button"
+              aria-pressed={tier === t}
+              onClick={() => setTier(t)}
+              title={t ? `Chỉ trang bị bậc ${ROMAN[t]}` : "Mọi bậc"}
+              className={`min-w-9 rounded-md px-2.5 py-1.5 text-sm font-semibold transition ${
+                tier === t ? "bg-white/15 text-white" : "bg-white/5 text-text/65 hover:text-white"
+              }`}
+            >
+              {t ? ROMAN[t] : "Mọi bậc"}
             </button>
           ))}
         </div>
