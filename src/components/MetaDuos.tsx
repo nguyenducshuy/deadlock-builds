@@ -267,6 +267,10 @@ const COLS: Col[] = [
   { key: "dmgDiff", label: "Chênh sát thương", get: (d) => d.damageDiff, title: "Sát thương lên tướng của cả cặp hơn / kém cặp địch tới phút 15 (thanh: lệch phải là hơn)" },
 ];
 
+/** Thang cố định của thanh chênh lệch: hết nửa thanh ở ±1.500 souls / ±5.000 sát thương (lệch hơn thì thanh đầy) */
+const SOULS_BAR = 1500;
+const DMG_BAR = 5000;
+
 /** Số chênh lệch + thanh hai phía (mốc 0 ở giữa): lệch phải xanh là hơn địch, lệch trái đỏ là kém */
 function DiffBar({ v, max }: { v: number; max: number }) {
   const w = Math.min(50, (Math.abs(v) / Math.max(1, max)) * 50);
@@ -288,9 +292,6 @@ function DuoTable({ duos: all, by, heroes, onPick }: { duos: Duo[]; by: Map<numb
   const duos = useMemo(() => all.filter((d) => matchSel(d, sel)), [all, sel]);
   const [sort, setSort] = useState<{ key: string; dir: 1 | -1 }>({ key: "win", dir: -1 });
   const col = COLS.find((c) => c.key === sort.key)!;
-  // Độ dài thanh chênh lệch: so với cặp lệch nhiều nhất trong danh sách đang lọc
-  const soulsMax = Math.max(...duos.map((d) => Math.abs(d.souls)), 1);
-  const dmgMax = Math.max(...duos.map((d) => Math.abs(d.damageDiff)), 1);
   const list = useMemo(
     () => [...duos].sort((a, b) => (col.get(a) - col.get(b)) * sort.dir),
     [duos, col, sort.dir],
@@ -371,11 +372,11 @@ function DuoTable({ duos: all, by, heroes, onPick }: { duos: Duo[]; by: Map<numb
                   </td>
                   <td className="px-3 py-2 font-bold tabular-nums text-white">{k(d.soulsValue)}</td>
                   <td className="px-3 py-2">
-                    <DiffBar v={d.souls} max={soulsMax} />
+                    <DiffBar v={d.souls} max={SOULS_BAR} />
                   </td>
                   <td className="px-3 py-2 font-bold tabular-nums text-white">{k(d.damage)}</td>
                   <td className="px-3 py-2">
-                    <DiffBar v={d.damageDiff} max={dmgMax} />
+                    <DiffBar v={d.damageDiff} max={DMG_BAR} />
                   </td>
                 </tr>
               );
