@@ -27,7 +27,7 @@ const matchSel = (d: Duo, sel: number[]) => sel.every((id) => d.a === id || d.b 
 /** Thông tin tướng tối thiểu để vẽ (trang Meta dùng MetaHero, trang tướng dùng ô tướng) */
 export type DuoHero = { name: string; card: string | null; icon?: string | null };
 
-function Face({ h, size = "h-7 w-7", ring }: { h?: DuoHero; size?: string; ring?: string }) {
+export function Face({ h, size = "h-7 w-7", ring }: { h?: DuoHero; size?: string; ring?: string }) {
   const src = h ? img(h.icon ?? h.card, 96, 75) : null;
   return (
     <span className={`block shrink-0 overflow-hidden rounded-full bg-[#2b2f2f] ${size}`} style={{ boxShadow: `0 0 0 2px ${ring ?? "rgba(0,0,0,0.6)"}` }}>

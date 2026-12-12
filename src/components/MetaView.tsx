@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { img } from "@/lib/img";
 import type { Duo, MetaHero } from "@/lib/meta";
+import { DuoVsDuo } from "./DuoVsDuo";
 import { MetaDuos } from "./MetaDuos";
 import { MetaPositions } from "./MetaPositions";
 import { TIER_COLOR, TierBadge } from "./TierBadge";
@@ -533,7 +534,7 @@ export function MetaView({ heroes, duos, since }: { heroes: MetaHero[]; duos: Du
   }, []);
   const open = (id: TabId) => {
     setTab(id);
-    window.history.replaceState(null, "", `${window.location.pathname}${id === "tuong" ? "" : `#${id}`}`);
+    window.history.replaceState(null, "", `${window.location.pathname}${id === "cap" ? window.location.search : ""}${id === "tuong" ? "" : `#${id}`}`);
   };
 
   return (
@@ -575,9 +576,12 @@ export function MetaView({ heroes, duos, since }: { heroes: MetaHero[]; duos: Du
         </section>
       </div>
 
-      <div id="panel-cap" role="tabpanel" aria-labelledby="tab-cap" hidden={tab !== "cap"}>
-        <h2 className="mb-1 font-display text-2xl text-white">Đường so với cả trận</h2>
-        {tab === "cap" && <MetaDuos duos={duos} heroes={heroes} />}
+      <div id="panel-cap" role="tabpanel" aria-labelledby="tab-cap" hidden={tab !== "cap"} className="space-y-8">
+        {tab === "cap" && <DuoVsDuo heroes={heroes} />}
+        <div>
+          <h2 className="mb-1 font-display text-2xl text-white">Đường so với cả trận</h2>
+          {tab === "cap" && <MetaDuos duos={duos} heroes={heroes} />}
+        </div>
       </div>
 
       <div id="panel-vitri" role="tabpanel" aria-labelledby="tab-vitri" hidden={tab !== "vitri"}>
