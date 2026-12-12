@@ -1,3 +1,4 @@
+import BUILDUP from "@/data/buildup.json";
 import { img } from "@/lib/img";
 import type { AbilityRef, AbilityTooltip, Item, ItemUsage, Slot, Stat } from "@/lib/types";
 
@@ -165,6 +166,7 @@ function StatBox({ s, box, label = "text-white/90" }: { s: Stat; box: string; la
         {s.value && <Value v={s.value} />}
       </div>
       <div className={`mt-1.5 text-[14px] font-semibold leading-tight ${label}`}>{s.label}</div>
+      {s.note && <div className="mt-0.5 text-[11px] leading-tight text-white/55">{s.note}</div>}
     </div>
   );
 }
@@ -176,7 +178,10 @@ function StatLine({ s, label = "text-white/80" }: { s: Stat; label?: string }) {
       <span className="font-bold text-white">
         <Value v={s.value} />
       </span>
-      <span className={label}>{s.label}</span>
+      <span className={label}>
+        {s.label}
+        {s.note && <span className="block text-[11px] leading-snug text-white/50">{s.note}</span>}
+      </span>
     </div>
   );
 }
@@ -211,8 +216,30 @@ function SectionTitle({ children, className = "text-white/60" }: { children: Rea
 // ---------------- Trang bị ----------------
 
 /** `tree`: cây nâng cấp (UpgradeTree) thay cho hai mục "Cần có / Nâng cấp thành" */
-export function ItemTooltipCard({ item, tree }: { item: Item; tree?: React.ReactNode }) {
-  const t = item.tooltip;
+/**
+ * Trang bị tích dần (Silencer, Toxic Bullets…): game đổi % tích dần mỗi viên theo vũ khí của từng tướng, API chỉ có số gốc.
+ * Có tướng đang xem (trang tướng, bảng build) → thay bằng số của đúng tướng đó (bảng wiki, src/data/buildup.json),
+ * kèm số phát để kích hoạt và số giây ở tốc độ bắn gốc (trang bị tốc độ bắn về sau làm nhanh hơn).
+ */
+function withHeroBuildup(t: Item["tooltip"], cls: string, hero: string | null | undefined): Item["tooltip"] {
+  const row = hero ? (BUILDUP.items as Record<string, Record<string, { pct: number; bullets: number; shots: number }>>)[cls]?.[hero] : undefined;
+  if (!t || !row || !hero) return t;
+  const sps = (BUILDUP.heroes as Record<string, { sps: number }>)[hero]?.sps;
+  const secs = sps ? row.shots / sps : null;
+  const fix = (st: Stat): Stat =>
+    st.key !== "BuildUpPerShot"
+      ? st
+      : {
+          ...st,
+          value: `${row.pct.toLocaleString("vi-VN")}%`,
+          label: row.bullets > 1 ? `Tích Dần Mỗi Viên (${row.bullets} viên/phát)` : "Tích Dần Mỗi Viên",
+          note: `${hero}: ${row.shots} phát để kích hoạt${secs ? ` · ~${secs.toLocaleString("vi-VN", { maximumFractionDigits: 1 })}s ở tốc độ bắn gốc` : ""}`,
+        };
+  return { ...t, blocks: t.blocks.map((b) => ({ ...b, important: b.important.map(fix), basic: b.basic.map(fix) })) };
+}
+
+export function ItemTooltipCard({ item, tree, hero }: { item: Item; tree?: React.ReactNode; hero?: string | null }) {
+  const t = withHeroBuildup(item.tooltip, item.className, hero);
   const p = ITEM_PALETTE[item.slot ?? "weapon"];
   const innate = t?.blocks.filter((b) => b.kind === "innate") ?? [];
   const sections = t?.blocks.filter((b) => b.kind !== "innate") ?? [];

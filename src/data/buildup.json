@@ -1,0 +1,1502 @@
+{
+ "source": "deadlock.wiki",
+ "fetched": "2026-12-12",
+ "items": {
+  "upgrade_weighted_shots": {
+   "Abrams": {
+    "pct": 6.1,
+    "bullets": 9,
+    "shots": 2
+   },
+   "Apollo": {
+    "pct": 39.3,
+    "bullets": 1,
+    "shots": 3
+   },
+   "Baba": {
+    "pct": 11.3,
+    "bullets": 3,
+    "shots": 3
+   },
+   "Bebop": {
+    "pct": 11.1,
+    "bullets": 1,
+    "shots": 10
+   },
+   "Billy": {
+    "pct": 11.2,
+    "bullets": 1,
+    "shots": 9
+   },
+   "Calico": {
+    "pct": 2.8,
+    "bullets": 9,
+    "shots": 5
+   },
+   "Celeste": {
+    "pct": 52.4,
+    "bullets": 1,
+    "shots": 2
+   },
+   "Deadman Danny": {
+    "pct": 28.6,
+    "bullets": 1,
+    "shots": 4
+   },
+   "The Doorman": {
+    "pct": 55.2,
+    "bullets": 1,
+    "shots": 2
+   },
+   "Drifter": {
+    "pct": 14.6,
+    "bullets": 3,
+    "shots": 3
+   },
+   "Dynamo": {
+    "pct": 29.7,
+    "bullets": 1,
+    "shots": 4
+   },
+   "Graves": {
+    "pct": 13.9,
+    "bullets": 1,
+    "shots": 8
+   },
+   "Grey Talon": {
+    "pct": 53.6,
+    "bullets": 1,
+    "shots": 2
+   },
+   "Haze": {
+    "pct": 13.6,
+    "bullets": 1,
+    "shots": 8
+   },
+   "Holliday": {
+    "pct": 45.8,
+    "bullets": 1,
+    "shots": 3
+   },
+   "Infernus": {
+    "pct": 13.6,
+    "bullets": 1,
+    "shots": 8
+   },
+   "Ivy": {
+    "pct": 9.8,
+    "bullets": 1,
+    "shots": 11
+   },
+   "Kelvin": {
+    "pct": 29.7,
+    "bullets": 1,
+    "shots": 4
+   },
+   "Lady Geist": {
+    "pct": 45.8,
+    "bullets": 1,
+    "shots": 3
+   },
+   "Lash": {
+    "pct": 20.9,
+    "bullets": 1,
+    "shots": 5
+   },
+   "McGinnis": {
+    "pct": 11.1,
+    "bullets": 1,
+    "shots": 10
+   },
+   "Mina": {
+    "pct": 28.8,
+    "bullets": 1,
+    "shots": 4
+   },
+   "Mirage": {
+    "pct": 38.4,
+    "bullets": 1,
+    "shots": 3
+   },
+   "Mo & Krill": {
+    "pct": 5.7,
+    "bullets": 4,
+    "shots": 5
+   },
+   "Nurse Harrow": {
+    "pct": 39.3,
+    "bullets": 1,
+    "shots": 3
+   },
+   "Paige": {
+    "pct": 47.6,
+    "bullets": 1,
+    "shots": 3
+   },
+   "Paradox": {
+    "pct": 16.7,
+    "bullets": 1,
+    "shots": 6
+   },
+   "Pocket": {
+    "pct": 7,
+    "bullets": 7,
+    "shots": 3
+   },
+   "Rat King": {
+    "pct": 11.9,
+    "bullets": 2,
+    "shots": 5
+   },
+   "Rem": {
+    "pct": 29.5,
+    "bullets": 1,
+    "shots": 4
+   },
+   "Seven": {
+    "pct": 20.9,
+    "bullets": 1,
+    "shots": 5
+   },
+   "Shiv": {
+    "pct": 8.5,
+    "bullets": 6,
+    "shots": 2
+   },
+   "Silver": {
+    "pct": 9.4,
+    "bullets": 7,
+    "shots": 2
+   },
+   "Silver (Transformed)": {
+    "pct": 67.7,
+    "bullets": 1,
+    "shots": 2
+   },
+   "Sinclair": {
+    "pct": 38.4,
+    "bullets": 1,
+    "shots": 3
+   },
+   "Solomon": {
+    "pct": 47.6,
+    "bullets": 1,
+    "shots": 3
+   },
+   "Venator": {
+    "pct": 16,
+    "bullets": 1,
+    "shots": 7
+   },
+   "Victor": {
+    "pct": 20.9,
+    "bullets": 1,
+    "shots": 5
+   },
+   "Vindicta": {
+    "pct": 26.8,
+    "bullets": 1,
+    "shots": 4
+   },
+   "Violet": {
+    "pct": 56.3,
+    "bullets": 1,
+    "shots": 2
+   },
+   "Viscous": {
+    "pct": 24.8,
+    "bullets": 1,
+    "shots": 5
+   },
+   "Vyper": {
+    "pct": 9.3,
+    "bullets": 1,
+    "shots": 11
+   },
+   "Warden": {
+    "pct": 29.7,
+    "bullets": 1,
+    "shots": 4
+   },
+   "Wraith": {
+    "pct": 12.3,
+    "bullets": 1,
+    "shots": 9
+   },
+   "Yamato": {
+    "pct": 8.5,
+    "bullets": 5,
+    "shots": 3
+   }
+  },
+  "upgrade_slowing_bullets": {
+   "Abrams": {
+    "pct": 6.1,
+    "bullets": 9,
+    "shots": 2
+   },
+   "Apollo": {
+    "pct": 39.3,
+    "bullets": 1,
+    "shots": 3
+   },
+   "Baba": {
+    "pct": 11.3,
+    "bullets": 3,
+    "shots": 3
+   },
+   "Bebop": {
+    "pct": 11.1,
+    "bullets": 1,
+    "shots": 10
+   },
+   "Billy": {
+    "pct": 11.2,
+    "bullets": 1,
+    "shots": 9
+   },
+   "Calico": {
+    "pct": 2.8,
+    "bullets": 9,
+    "shots": 5
+   },
+   "Celeste": {
+    "pct": 52.4,
+    "bullets": 1,
+    "shots": 2
+   },
+   "Deadman Danny": {
+    "pct": 28.6,
+    "bullets": 1,
+    "shots": 4
+   },
+   "The Doorman": {
+    "pct": 55.2,
+    "bullets": 1,
+    "shots": 2
+   },
+   "Drifter": {
+    "pct": 14.6,
+    "bullets": 3,
+    "shots": 3
+   },
+   "Dynamo": {
+    "pct": 29.7,
+    "bullets": 1,
+    "shots": 4
+   },
+   "Graves": {
+    "pct": 13.9,
+    "bullets": 1,
+    "shots": 8
+   },
+   "Grey Talon": {
+    "pct": 53.6,
+    "bullets": 1,
+    "shots": 2
+   },
+   "Haze": {
+    "pct": 13.6,
+    "bullets": 1,
+    "shots": 8
+   },
+   "Holliday": {
+    "pct": 45.8,
+    "bullets": 1,
+    "shots": 3
+   },
+   "Infernus": {
+    "pct": 13.6,
+    "bullets": 1,
+    "shots": 8
+   },
+   "Ivy": {
+    "pct": 9.8,
+    "bullets": 1,
+    "shots": 11
+   },
+   "Kelvin": {
+    "pct": 29.7,
+    "bullets": 1,
+    "shots": 4
+   },
+   "Lady Geist": {
+    "pct": 45.8,
+    "bullets": 1,
+    "shots": 3
+   },
+   "Lash": {
+    "pct": 20.9,
+    "bullets": 1,
+    "shots": 5
+   },
+   "McGinnis": {
+    "pct": 11.1,
+    "bullets": 1,
+    "shots": 10
+   },
+   "Mina": {
+    "pct": 28.8,
+    "bullets": 1,
+    "shots": 4
+   },
+   "Mirage": {
+    "pct": 38.4,
+    "bullets": 1,
+    "shots": 3
+   },
+   "Mo & Krill": {
+    "pct": 5.7,
+    "bullets": 4,
+    "shots": 5
+   },
+   "Nurse Harrow": {
+    "pct": 39.3,
+    "bullets": 1,
+    "shots": 3
+   },
+   "Paige": {
+    "pct": 47.6,
+    "bullets": 1,
+    "shots": 3
+   },
+   "Paradox": {
+    "pct": 16.7,
+    "bullets": 1,
+    "shots": 6
+   },
+   "Pocket": {
+    "pct": 7,
+    "bullets": 7,
+    "shots": 3
+   },
+   "Rat King": {
+    "pct": 11.9,
+    "bullets": 2,
+    "shots": 5
+   },
+   "Rem": {
+    "pct": 29.5,
+    "bullets": 1,
+    "shots": 4
+   },
+   "Seven": {
+    "pct": 20.9,
+    "bullets": 1,
+    "shots": 5
+   },
+   "Shiv": {
+    "pct": 8.5,
+    "bullets": 6,
+    "shots": 2
+   },
+   "Silver": {
+    "pct": 9.4,
+    "bullets": 7,
+    "shots": 2
+   },
+   "Silver (Transformed)": {
+    "pct": 67.7,
+    "bullets": 1,
+    "shots": 2
+   },
+   "Sinclair": {
+    "pct": 38.4,
+    "bullets": 1,
+    "shots": 3
+   },
+   "Solomon": {
+    "pct": 47.6,
+    "bullets": 1,
+    "shots": 3
+   },
+   "Venator": {
+    "pct": 16,
+    "bullets": 1,
+    "shots": 7
+   },
+   "Victor": {
+    "pct": 20.9,
+    "bullets": 1,
+    "shots": 5
+   },
+   "Vindicta": {
+    "pct": 26.8,
+    "bullets": 1,
+    "shots": 4
+   },
+   "Violet": {
+    "pct": 56.3,
+    "bullets": 1,
+    "shots": 2
+   },
+   "Viscous": {
+    "pct": 24.8,
+    "bullets": 1,
+    "shots": 5
+   },
+   "Vyper": {
+    "pct": 9.3,
+    "bullets": 1,
+    "shots": 11
+   },
+   "Warden": {
+    "pct": 29.7,
+    "bullets": 1,
+    "shots": 4
+   },
+   "Wraith": {
+    "pct": 12.3,
+    "bullets": 1,
+    "shots": 9
+   },
+   "Yamato": {
+    "pct": 8.5,
+    "bullets": 5,
+    "shots": 3
+   }
+  },
+  "upgrade_inhibitor": {
+   "Abrams": {
+    "pct": 5.6,
+    "bullets": 9,
+    "shots": 2
+   },
+   "Apollo": {
+    "pct": 35.8,
+    "bullets": 1,
+    "shots": 3
+   },
+   "Baba": {
+    "pct": 10.2,
+    "bullets": 3,
+    "shots": 4
+   },
+   "Bebop": {
+    "pct": 10.1,
+    "bullets": 1,
+    "shots": 10
+   },
+   "Billy": {
+    "pct": 10.2,
+    "bullets": 1,
+    "shots": 10
+   },
+   "Calico": {
+    "pct": 2.5,
+    "bullets": 9,
+    "shots": 5
+   },
+   "Celeste": {
+    "pct": 47.7,
+    "bullets": 1,
+    "shots": 3
+   },
+   "Deadman Danny": {
+    "pct": 26,
+    "bullets": 1,
+    "shots": 4
+   },
+   "The Doorman": {
+    "pct": 50.2,
+    "bullets": 1,
+    "shots": 2
+   },
+   "Drifter": {
+    "pct": 13.2,
+    "bullets": 3,
+    "shots": 3
+   },
+   "Dynamo": {
+    "pct": 27,
+    "bullets": 1,
+    "shots": 4
+   },
+   "Graves": {
+    "pct": 12.6,
+    "bullets": 1,
+    "shots": 8
+   },
+   "Grey Talon": {
+    "pct": 48.7,
+    "bullets": 1,
+    "shots": 3
+   },
+   "Haze": {
+    "pct": 12.3,
+    "bullets": 1,
+    "shots": 9
+   },
+   "Holliday": {
+    "pct": 41.7,
+    "bullets": 1,
+    "shots": 3
+   },
+   "Infernus": {
+    "pct": 12.3,
+    "bullets": 1,
+    "shots": 9
+   },
+   "Ivy": {
+    "pct": 8.9,
+    "bullets": 1,
+    "shots": 12
+   },
+   "Kelvin": {
+    "pct": 27,
+    "bullets": 1,
+    "shots": 4
+   },
+   "Lady Geist": {
+    "pct": 41.7,
+    "bullets": 1,
+    "shots": 3
+   },
+   "Lash": {
+    "pct": 19,
+    "bullets": 1,
+    "shots": 6
+   },
+   "McGinnis": {
+    "pct": 10.1,
+    "bullets": 1,
+    "shots": 10
+   },
+   "Mina": {
+    "pct": 26.1,
+    "bullets": 1,
+    "shots": 4
+   },
+   "Mirage": {
+    "pct": 34.9,
+    "bullets": 1,
+    "shots": 3
+   },
+   "Mo & Krill": {
+    "pct": 5.2,
+    "bullets": 4,
+    "shots": 5
+   },
+   "Nurse Harrow": {
+    "pct": 35.8,
+    "bullets": 1,
+    "shots": 3
+   },
+   "Paige": {
+    "pct": 43.3,
+    "bullets": 1,
+    "shots": 3
+   },
+   "Paradox": {
+    "pct": 15.2,
+    "bullets": 1,
+    "shots": 7
+   },
+   "Pocket": {
+    "pct": 6.4,
+    "bullets": 7,
+    "shots": 3
+   },
+   "Rat King": {
+    "pct": 10.8,
+    "bullets": 2,
+    "shots": 5
+   },
+   "Rem": {
+    "pct": 26.8,
+    "bullets": 1,
+    "shots": 4
+   },
+   "Seven": {
+    "pct": 19,
+    "bullets": 1,
+    "shots": 6
+   },
+   "Shiv": {
+    "pct": 7.7,
+    "bullets": 6,
+    "shots": 3
+   },
+   "Silver": {
+    "pct": 8.5,
+    "bullets": 7,
+    "shots": 2
+   },
+   "Silver (Transformed)": {
+    "pct": 61.5,
+    "bullets": 1,
+    "shots": 2
+   },
+   "Sinclair": {
+    "pct": 34.9,
+    "bullets": 1,
+    "shots": 3
+   },
+   "Solomon": {
+    "pct": 43.3,
+    "bullets": 1,
+    "shots": 3
+   },
+   "Venator": {
+    "pct": 14.5,
+    "bullets": 1,
+    "shots": 7
+   },
+   "Victor": {
+    "pct": 19,
+    "bullets": 1,
+    "shots": 6
+   },
+   "Vindicta": {
+    "pct": 24.4,
+    "bullets": 1,
+    "shots": 5
+   },
+   "Violet": {
+    "pct": 51.2,
+    "bullets": 1,
+    "shots": 2
+   },
+   "Viscous": {
+    "pct": 22.5,
+    "bullets": 1,
+    "shots": 5
+   },
+   "Vyper": {
+    "pct": 8.5,
+    "bullets": 1,
+    "shots": 12
+   },
+   "Warden": {
+    "pct": 27,
+    "bullets": 1,
+    "shots": 4
+   },
+   "Wraith": {
+    "pct": 11.2,
+    "bullets": 1,
+    "shots": 9
+   },
+   "Yamato": {
+    "pct": 7.7,
+    "bullets": 5,
+    "shots": 3
+   }
+  },
+  "upgrade_proc_silence": {
+   "Abrams": {
+    "pct": 4.1,
+    "bullets": 9,
+    "shots": 3
+   },
+   "Apollo": {
+    "pct": 26.5,
+    "bullets": 1,
+    "shots": 4
+   },
+   "Baba": {
+    "pct": 7.6,
+    "bullets": 3,
+    "shots": 5
+   },
+   "Bebop": {
+    "pct": 7.5,
+    "bullets": 1,
+    "shots": 14
+   },
+   "Billy": {
+    "pct": 7.5,
+    "bullets": 1,
+    "shots": 14
+   },
+   "Calico": {
+    "pct": 1.9,
+    "bullets": 9,
+    "shots": 6
+   },
+   "Celeste": {
+    "pct": 35.3,
+    "bullets": 1,
+    "shots": 3
+   },
+   "Deadman Danny": {
+    "pct": 19.2,
+    "bullets": 1,
+    "shots": 6
+   },
+   "The Doorman": {
+    "pct": 37.2,
+    "bullets": 1,
+    "shots": 3
+   },
+   "Drifter": {
+    "pct": 9.8,
+    "bullets": 3,
+    "shots": 4
+   },
+   "Dynamo": {
+    "pct": 20,
+    "bullets": 1,
+    "shots": 6
+   },
+   "Graves": {
+    "pct": 9.3,
+    "bullets": 1,
+    "shots": 11
+   },
+   "Grey Talon": {
+    "pct": 36.1,
+    "bullets": 1,
+    "shots": 3
+   },
+   "Haze": {
+    "pct": 9.1,
+    "bullets": 1,
+    "shots": 11
+   },
+   "Holliday": {
+    "pct": 30.9,
+    "bullets": 1,
+    "shots": 4
+   },
+   "Infernus": {
+    "pct": 9.1,
+    "bullets": 1,
+    "shots": 11
+   },
+   "Ivy": {
+    "pct": 6.6,
+    "bullets": 1,
+    "shots": 16
+   },
+   "Kelvin": {
+    "pct": 20,
+    "bullets": 1,
+    "shots": 6
+   },
+   "Lady Geist": {
+    "pct": 30.9,
+    "bullets": 1,
+    "shots": 4
+   },
+   "Lash": {
+    "pct": 14.1,
+    "bullets": 1,
+    "shots": 8
+   },
+   "McGinnis": {
+    "pct": 7.5,
+    "bullets": 1,
+    "shots": 14
+   },
+   "Mina": {
+    "pct": 19.4,
+    "bullets": 1,
+    "shots": 6
+   },
+   "Mirage": {
+    "pct": 25.8,
+    "bullets": 1,
+    "shots": 4
+   },
+   "Mo & Krill": {
+    "pct": 3.8,
+    "bullets": 4,
+    "shots": 7
+   },
+   "Nurse Harrow": {
+    "pct": 26.5,
+    "bullets": 1,
+    "shots": 4
+   },
+   "Paige": {
+    "pct": 32.1,
+    "bullets": 1,
+    "shots": 4
+   },
+   "Paradox": {
+    "pct": 11.2,
+    "bullets": 1,
+    "shots": 9
+   },
+   "Pocket": {
+    "pct": 4.7,
+    "bullets": 7,
+    "shots": 4
+   },
+   "Rat King": {
+    "pct": 8,
+    "bullets": 2,
+    "shots": 7
+   },
+   "Rem": {
+    "pct": 19.8,
+    "bullets": 1,
+    "shots": 6
+   },
+   "Seven": {
+    "pct": 14.1,
+    "bullets": 1,
+    "shots": 8
+   },
+   "Shiv": {
+    "pct": 5.7,
+    "bullets": 6,
+    "shots": 3
+   },
+   "Silver": {
+    "pct": 6.3,
+    "bullets": 7,
+    "shots": 3
+   },
+   "Silver (Transformed)": {
+    "pct": 45.5,
+    "bullets": 1,
+    "shots": 3
+   },
+   "Sinclair": {
+    "pct": 25.8,
+    "bullets": 1,
+    "shots": 4
+   },
+   "Solomon": {
+    "pct": 32.1,
+    "bullets": 1,
+    "shots": 4
+   },
+   "Venator": {
+    "pct": 10.8,
+    "bullets": 1,
+    "shots": 10
+   },
+   "Victor": {
+    "pct": 14,
+    "bullets": 1,
+    "shots": 8
+   },
+   "Vindicta": {
+    "pct": 18,
+    "bullets": 1,
+    "shots": 6
+   },
+   "Violet": {
+    "pct": 37.9,
+    "bullets": 1,
+    "shots": 3
+   },
+   "Viscous": {
+    "pct": 16.7,
+    "bullets": 1,
+    "shots": 6
+   },
+   "Vyper": {
+    "pct": 6.3,
+    "bullets": 1,
+    "shots": 16
+   },
+   "Warden": {
+    "pct": 20,
+    "bullets": 1,
+    "shots": 6
+   },
+   "Wraith": {
+    "pct": 8.3,
+    "bullets": 1,
+    "shots": 13
+   },
+   "Yamato": {
+    "pct": 5.7,
+    "bullets": 5,
+    "shots": 4
+   }
+  },
+  "upgrade_toxic_bullets": {
+   "Abrams": {
+    "pct": 3.4,
+    "bullets": 9,
+    "shots": 4
+   },
+   "Apollo": {
+    "pct": 21.5,
+    "bullets": 1,
+    "shots": 5
+   },
+   "Baba": {
+    "pct": 6.2,
+    "bullets": 3,
+    "shots": 6
+   },
+   "Bebop": {
+    "pct": 6.1,
+    "bullets": 1,
+    "shots": 17
+   },
+   "Billy": {
+    "pct": 6.1,
+    "bullets": 1,
+    "shots": 17
+   },
+   "Calico": {
+    "pct": 1.5,
+    "bullets": 9,
+    "shots": 8
+   },
+   "Celeste": {
+    "pct": 28.7,
+    "bullets": 1,
+    "shots": 4
+   },
+   "Deadman Danny": {
+    "pct": 15.6,
+    "bullets": 1,
+    "shots": 7
+   },
+   "The Doorman": {
+    "pct": 30.2,
+    "bullets": 1,
+    "shots": 4
+   },
+   "Drifter": {
+    "pct": 8,
+    "bullets": 3,
+    "shots": 5
+   },
+   "Dynamo": {
+    "pct": 16.2,
+    "bullets": 1,
+    "shots": 7
+   },
+   "Graves": {
+    "pct": 7.6,
+    "bullets": 1,
+    "shots": 14
+   },
+   "Grey Talon": {
+    "pct": 29.3,
+    "bullets": 1,
+    "shots": 4
+   },
+   "Haze": {
+    "pct": 7.4,
+    "bullets": 1,
+    "shots": 14
+   },
+   "Holliday": {
+    "pct": 25.1,
+    "bullets": 1,
+    "shots": 4
+   },
+   "Infernus": {
+    "pct": 7.4,
+    "bullets": 1,
+    "shots": 14
+   },
+   "Ivy": {
+    "pct": 5.3,
+    "bullets": 1,
+    "shots": 19
+   },
+   "Kelvin": {
+    "pct": 16.2,
+    "bullets": 1,
+    "shots": 7
+   },
+   "Lady Geist": {
+    "pct": 25.1,
+    "bullets": 1,
+    "shots": 4
+   },
+   "Lash": {
+    "pct": 11.4,
+    "bullets": 1,
+    "shots": 9
+   },
+   "McGinnis": {
+    "pct": 6.1,
+    "bullets": 1,
+    "shots": 17
+   },
+   "Mina": {
+    "pct": 15.7,
+    "bullets": 1,
+    "shots": 7
+   },
+   "Mirage": {
+    "pct": 21,
+    "bullets": 1,
+    "shots": 5
+   },
+   "Mo & Krill": {
+    "pct": 3.1,
+    "bullets": 4,
+    "shots": 9
+   },
+   "Nurse Harrow": {
+    "pct": 21.5,
+    "bullets": 1,
+    "shots": 5
+   },
+   "Paige": {
+    "pct": 26,
+    "bullets": 1,
+    "shots": 4
+   },
+   "Paradox": {
+    "pct": 9.1,
+    "bullets": 1,
+    "shots": 11
+   },
+   "Pocket": {
+    "pct": 3.8,
+    "bullets": 7,
+    "shots": 4
+   },
+   "Rat King": {
+    "pct": 6.5,
+    "bullets": 2,
+    "shots": 8
+   },
+   "Rem": {
+    "pct": 16.1,
+    "bullets": 1,
+    "shots": 7
+   },
+   "Seven": {
+    "pct": 11.4,
+    "bullets": 1,
+    "shots": 9
+   },
+   "Shiv": {
+    "pct": 4.6,
+    "bullets": 6,
+    "shots": 4
+   },
+   "Silver": {
+    "pct": 5.1,
+    "bullets": 7,
+    "shots": 3
+   },
+   "Silver (Transformed)": {
+    "pct": 37,
+    "bullets": 1,
+    "shots": 3
+   },
+   "Sinclair": {
+    "pct": 21,
+    "bullets": 1,
+    "shots": 5
+   },
+   "Solomon": {
+    "pct": 26,
+    "bullets": 1,
+    "shots": 4
+   },
+   "Venator": {
+    "pct": 8.7,
+    "bullets": 1,
+    "shots": 12
+   },
+   "Victor": {
+    "pct": 11.4,
+    "bullets": 1,
+    "shots": 9
+   },
+   "Vindicta": {
+    "pct": 14.7,
+    "bullets": 1,
+    "shots": 7
+   },
+   "Violet": {
+    "pct": 30.8,
+    "bullets": 1,
+    "shots": 4
+   },
+   "Viscous": {
+    "pct": 13.6,
+    "bullets": 1,
+    "shots": 8
+   },
+   "Vyper": {
+    "pct": 5.1,
+    "bullets": 1,
+    "shots": 20
+   },
+   "Warden": {
+    "pct": 16.2,
+    "bullets": 1,
+    "shots": 7
+   },
+   "Wraith": {
+    "pct": 6.7,
+    "bullets": 1,
+    "shots": 15
+   },
+   "Yamato": {
+    "pct": 4.6,
+    "bullets": 5,
+    "shots": 5
+   }
+  },
+  "upgrade_tech_overflow": {
+   "Abrams": {
+    "pct": 4,
+    "bullets": 9,
+    "shots": 3
+   },
+   "Apollo": {
+    "pct": 25.5,
+    "bullets": 1,
+    "shots": 4
+   },
+   "Baba": {
+    "pct": 7.3,
+    "bullets": 3,
+    "shots": 5
+   },
+   "Bebop": {
+    "pct": 7.2,
+    "bullets": 1,
+    "shots": 14
+   },
+   "Billy": {
+    "pct": 7.3,
+    "bullets": 1,
+    "shots": 14
+   },
+   "Calico": {
+    "pct": 1.8,
+    "bullets": 9,
+    "shots": 7
+   },
+   "Celeste": {
+    "pct": 34,
+    "bullets": 1,
+    "shots": 3
+   },
+   "Deadman Danny": {
+    "pct": 18.5,
+    "bullets": 1,
+    "shots": 6
+   },
+   "The Doorman": {
+    "pct": 35.8,
+    "bullets": 1,
+    "shots": 3
+   },
+   "Drifter": {
+    "pct": 9.4,
+    "bullets": 3,
+    "shots": 4
+   },
+   "Dynamo": {
+    "pct": 19.3,
+    "bullets": 1,
+    "shots": 6
+   },
+   "Graves": {
+    "pct": 9,
+    "bullets": 1,
+    "shots": 12
+   },
+   "Grey Talon": {
+    "pct": 34.7,
+    "bullets": 1,
+    "shots": 3
+   },
+   "Haze": {
+    "pct": 8.8,
+    "bullets": 1,
+    "shots": 12
+   },
+   "Holliday": {
+    "pct": 29.7,
+    "bullets": 1,
+    "shots": 4
+   },
+   "Infernus": {
+    "pct": 8.8,
+    "bullets": 1,
+    "shots": 12
+   },
+   "Ivy": {
+    "pct": 6.3,
+    "bullets": 1,
+    "shots": 16
+   },
+   "Kelvin": {
+    "pct": 19.3,
+    "bullets": 1,
+    "shots": 6
+   },
+   "Lady Geist": {
+    "pct": 29.7,
+    "bullets": 1,
+    "shots": 4
+   },
+   "Lash": {
+    "pct": 13.6,
+    "bullets": 1,
+    "shots": 8
+   },
+   "McGinnis": {
+    "pct": 7.2,
+    "bullets": 1,
+    "shots": 14
+   },
+   "Mina": {
+    "pct": 18.6,
+    "bullets": 1,
+    "shots": 6
+   },
+   "Mirage": {
+    "pct": 24.9,
+    "bullets": 1,
+    "shots": 5
+   },
+   "Mo & Krill": {
+    "pct": 3.7,
+    "bullets": 4,
+    "shots": 7
+   },
+   "Nurse Harrow": {
+    "pct": 25.5,
+    "bullets": 1,
+    "shots": 4
+   },
+   "Paige": {
+    "pct": 30.9,
+    "bullets": 1,
+    "shots": 4
+   },
+   "Paradox": {
+    "pct": 10.8,
+    "bullets": 1,
+    "shots": 10
+   },
+   "Pocket": {
+    "pct": 4.6,
+    "bullets": 7,
+    "shots": 4
+   },
+   "Rat King": {
+    "pct": 7.7,
+    "bullets": 2,
+    "shots": 7
+   },
+   "Rem": {
+    "pct": 19.1,
+    "bullets": 1,
+    "shots": 6
+   },
+   "Seven": {
+    "pct": 13.6,
+    "bullets": 1,
+    "shots": 8
+   },
+   "Shiv": {
+    "pct": 5.5,
+    "bullets": 6,
+    "shots": 4
+   },
+   "Silver": {
+    "pct": 6.1,
+    "bullets": 7,
+    "shots": 3
+   },
+   "Silver (Transformed)": {
+    "pct": 43.9,
+    "bullets": 1,
+    "shots": 3
+   },
+   "Sinclair": {
+    "pct": 24.9,
+    "bullets": 1,
+    "shots": 5
+   },
+   "Solomon": {
+    "pct": 30.9,
+    "bullets": 1,
+    "shots": 4
+   },
+   "Venator": {
+    "pct": 10.4,
+    "bullets": 1,
+    "shots": 10
+   },
+   "Victor": {
+    "pct": 13.5,
+    "bullets": 1,
+    "shots": 8
+   },
+   "Vindicta": {
+    "pct": 17.4,
+    "bullets": 1,
+    "shots": 6
+   },
+   "Violet": {
+    "pct": 36.5,
+    "bullets": 1,
+    "shots": 3
+   },
+   "Viscous": {
+    "pct": 16.1,
+    "bullets": 1,
+    "shots": 7
+   },
+   "Vyper": {
+    "pct": 6.1,
+    "bullets": 1,
+    "shots": 17
+   },
+   "Warden": {
+    "pct": 19.3,
+    "bullets": 1,
+    "shots": 6
+   },
+   "Wraith": {
+    "pct": 8,
+    "bullets": 1,
+    "shots": 13
+   },
+   "Yamato": {
+    "pct": 5.5,
+    "bullets": 5,
+    "shots": 4
+   }
+  }
+ },
+ "heroes": {
+  "Infernus": {
+   "sps": 5.061
+  },
+  "Seven": {
+   "sps": 3.965
+  },
+  "Vindicta": {
+   "sps": 2.516
+  },
+  "Lady Geist": {
+   "sps": 1.27
+  },
+  "Abrams": {
+   "sps": 1.435
+  },
+  "Wraith": {
+   "sps": 6.513
+  },
+  "McGinnis": {
+   "sps": 3.793
+  },
+  "Paradox": {
+   "sps": 4.967
+  },
+  "Dynamo": {
+   "sps": 2.548
+  },
+  "Kelvin": {
+   "sps": 2.151
+  },
+  "Haze": {
+   "sps": 4.785
+  },
+  "Holliday": {
+   "sps": 1.18
+  },
+  "Bebop": {
+   "sps": 8.104
+  },
+  "Calico": {
+   "sps": 2.235
+  },
+  "Grey Talon": {
+   "sps": 1.328
+  },
+  "Mo & Krill": {
+   "sps": 3.207
+  },
+  "Shiv": {
+   "sps": 1.168
+  },
+  "Ivy": {
+   "sps": 6.446
+  },
+  "Warden": {
+   "sps": 2.229
+  },
+  "Yamato": {
+   "sps": 1.552
+  },
+  "Lash": {
+   "sps": 3.965
+  },
+  "Viscous": {
+   "sps": 2.878
+  },
+  "Pocket": {
+   "sps": 1.244
+  },
+  "Mirage": {
+   "sps": 1.833
+  },
+  "Vyper": {
+   "sps": 6.799
+  },
+  "Sinclair": {
+   "sps": 1.877
+  },
+  "Mina": {
+   "sps": 2.413
+  },
+  "Drifter": {
+   "sps": 1.503
+  },
+  "Venator": {
+   "sps": 4.578
+  },
+  "Victor": {
+   "sps": 3.242
+  },
+  "Paige": {
+   "sps": 1.436
+  },
+  "The Doorman": {
+   "sps": 1.04
+  },
+  "Billy": {
+   "sps": 5.263
+  },
+  "Graves": {
+   "sps": 5.442
+  },
+  "Apollo": {
+   "sps": 1.775
+  },
+  "Deadman Danny": {
+   "sps": 2.014
+  },
+  "Rem": {
+   "sps": 2.309
+  },
+  "Silver": {
+   "sps": 1.077
+  },
+  "Celeste": {
+   "sps": 1.161
+  },
+  "Rat King": {
+   "sps": 3.152
+  },
+  "Solomon": {
+   "sps": 1.103
+  },
+  "Violet": {
+   "sps": 1.181
+  },
+  "Nurse Harrow": {
+   "sps": 1.738
+  },
+  "Baba": {
+   "sps": 2.027
+  }
+ }
+}

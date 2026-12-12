@@ -210,9 +210,12 @@ function scaleOf(p: Raw): Stat["scale"] {
   return null;
 }
 
+/** Thông số API không ghi nhãn nhưng game có hiện (Bullet / Spirit Resilience: "50% Ngưỡng Máu") */
+const KEY_LABEL_VI: Record<string, string> = { HealthThreshold: "Ngưỡng Máu" };
+
 function labelOf(props: Raw, key: string) {
   const en = str(obj(props[key]).label).trim();
-  return VI_LABELS[key] ?? VI_LABELS_EN[en] ?? LABEL_VI[en] ?? VI_EXTRA.labels[en] ?? en;
+  return VI_LABELS[key] ?? VI_LABELS_EN[en] ?? LABEL_VI[en] ?? VI_EXTRA.labels[en] ?? (en || KEY_LABEL_VI[key] || "");
 }
 
 /** Tiêu đề nhóm thông số ("On Wall Hit:") → tiếng Việt */
@@ -223,7 +226,8 @@ function stat(props: Raw, key: string, override?: { value: unknown; forceSign?: 
   const p = obj(props[key]);
   const raw = override ? override.value : p.value;
   if (parseVal(raw).n === -1 && !override) return null; // -1 = giá trị "không dùng" trong dữ liệu game
-  const value = formatProp(p, raw, override?.forceSign);
+  // Ngưỡng máu API không ghi đơn vị, game hiện "50%"
+  const value = formatProp(key === "HealthThreshold" && !str(p.postfix) ? { ...p, postfix: "%" } : p, raw, override?.forceSign);
   const label = labelOf(props, key);
   if (!value || !label) return null;
   return {
@@ -233,6 +237,38 @@ function stat(props: Raw, key: string, override?: { value: unknown; forceSign?: 
     icon: str(p.icon).startsWith("http") ? str(p.icon) : null,
     tone: toneOf(p),
     scale: override ? null : scaleOf(p),
+    // Tích dần mỗi phát: game đổi theo vũ khí của từng tướng (vd Silencer: Ivy 6,6%, Seven 14,1%, Paige 32,1% mỗi viên)
+    ...(str(obj(p.scale_function).specific_stat_scale_type) === "EBuildUpRate" ? { note: "tuỳ vũ khí của tướng" } : {}),
+  };
+}
+
+/**
+ * Ô hiệu ứng trạng thái của trang bị (StatusEffectEMP → "Bị Câm Lặng 2,5s"). API không ghi thông số thời gian đi kèm:
+ * lấy thông số thời gian riêng của hiệu ứng, không có thì thời gian chung của trang bị.
+ */
+const ITEM_STATUS: Record<string, { label: string; keys: string[] }> = {
+  StatusEffectEMP: { label: "Bị Câm Lặng", keys: ["SilenceDuration", "EMPDuration", "AbilityDuration"] },
+  StatusEffectDisarmed: { label: "Bị Tước Vũ Khí", keys: ["DisarmDuration", "AbilityDuration"] },
+  StatusEffectStun: { label: "Choáng", keys: ["StunDuration", "AbilityDuration"] },
+  StatusEffectImmobilize: { label: "Bất Động", keys: ["TetherDuration", "ImmobilizeDuration", "AbilityDuration"] },
+  StatusEffectInvisible: { label: "Tàng Hình", keys: ["InvisDuration", "AbilityDuration"] },
+  StatusEffectInfiniteClip: { label: "Đạn Vô Hạn", keys: ["AbilityDuration"] },
+};
+function itemStatusStat(props: Raw, key: string, withIcon: unknown[], shownHere: string[] = []): Stat | null {
+  const def = ITEM_STATUS[key];
+  const ic = obj(withIcon.find((w) => str(obj(w).name) === key));
+  if (!def && !str(ic.localized_name)) return null;
+  // Thông số thời gian đã có ô / dòng riêng trong cùng đoạn (vd Shadow Weave "13s Thời Gian Tàng Hình") → ô hiệu ứng chỉ ghi tên
+  const found = def?.keys.find((k) => (parseVal(obj(props[k]).value).n ?? 0) > 0);
+  const valueKey = found && !shownHere.includes(found) ? found : undefined;
+  const name = str(ic.localized_name);
+  return {
+    key,
+    value: valueKey ? (formatProp(obj(props[valueKey])) ?? "") : "",
+    label: def?.label ?? STATUS_VI[name] ?? name,
+    icon: str(ic.icon).startsWith("http") ? str(ic.icon) : null,
+    tone: "default",
+    scale: null,
   };
 }
 
@@ -455,7 +491,12 @@ export function buildItemTooltip(r: Raw): ItemTooltip {
         usedViDesc ||= Boolean(viDesc);
         block.html += (block.html ? "<br>" : "") + tidy(sanitize(text));
       }
-      block.important.push(...stats(props, arr(a.important_properties)), ...stats(props, arr(a.elevated_properties)));
+      // Ô quan trọng: thông số thường, hoặc hiệu ứng trạng thái (không nằm trong properties)
+      for (const k of [...arr(a.important_properties), ...arr(a.elevated_properties)].map(str)) {
+        const here = [...arr(a.important_properties), ...arr(a.elevated_properties), ...arr(a.properties)].map(str);
+        const st = props[k] ? stat(props, k) : k.startsWith("StatusEffect") ? itemStatusStat(props, k, arr(a.important_properties_with_icon), here) : null;
+        if (st && !block.important.some((x) => x.key === st.key)) block.important.push(st);
+      }
       for (const key of arr(a.properties)) {
         if (str(key) === "AbilityCooldown") {
           block.cooldown = formatProp(obj(props.AbilityCooldown));

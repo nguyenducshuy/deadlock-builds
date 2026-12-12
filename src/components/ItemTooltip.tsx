@@ -15,6 +15,9 @@ import { UpgradeTree } from "./UpgradeTree";
  * - Ô trong cây bấm được để mở món đó, rê vào có tooltip theo đúng quy tắc này.
  */
 
+/** Tướng đang xem (trang tướng, bảng build): tooltip trang bị hiện chỉ số theo đúng tướng đó (vd tích dần mỗi viên) */
+export const TooltipHero = createContext<string | null>(null);
+
 /** Danh sách trang bị theo tên do trang có sẵn cung cấp (ItemShop / HeroItems); không có thì tự tải */
 export const ItemIndex = createContext<Map<string, Item> | null>(null);
 
@@ -51,8 +54,9 @@ function useItemIndex(given?: Map<string, Item> | Item[]) {
 /** Thay cho ItemTooltipCard: tooltip đầy đủ + cây nâng cấp */
 export function ItemTooltip({ item, index }: { item: Item; index?: Map<string, Item> | Item[] }) {
   const map = useItemIndex(index);
+  const hero = useContext(TooltipHero);
   const tree = map && upgradeLine(item, map).size > 1 ? <UpgradeTree item={item} index={map} /> : undefined;
-  return <ItemTooltipCard item={item} tree={tree} />;
+  return <ItemTooltipCard item={item} tree={tree} hero={hero} />;
 }
 
 /** Hover của trang bị: tooltip ItemTooltip, có nút ghim */

@@ -1,5 +1,6 @@
 "use client";
 
+import { TooltipHero } from "./ItemTooltip";
 import { img } from "@/lib/img";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
@@ -478,7 +479,9 @@ export function HeroExplorer({
   ));
 
   return (
-    // --hero: màu tướng cho vòng tròn kỹ năng (màn chọn tướng, bảng nâng kỹ năng, trang bị phù phép)
+    // Tooltip trang bị trong trang tướng / bảng build hiện chỉ số theo đúng tướng này (vd tích dần mỗi viên)
+    <TooltipHero.Provider value={hero.name}>
+    {/* --hero: màu tướng cho vòng tròn kỹ năng (màn chọn tướng, bảng nâng kỹ năng, trang bị phù phép) */}
     <div
       className="space-y-8"
       style={
@@ -932,5 +935,6 @@ export function HeroExplorer({
         )}
       </div>
     </div>
+    </TooltipHero.Provider>
   );
 }

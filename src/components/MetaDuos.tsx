@@ -261,14 +261,11 @@ const COLS: Col[] = [
   { key: "matches", label: "Trận", get: (d) => d.matches, title: "Số trận hai tướng đi chung đường" },
   { key: "win", label: "Thắng", get: (d) => d.win, title: "Tỉ lệ thắng cả trận" },
   { key: "lane", label: "Thắng đường", get: (d) => d.laneWin, title: "Tỉ lệ thắng đường ở phút 15 (bỏ hoà: lệch dưới 2.000 souls là hoà)" },
-  { key: "souls", label: "Souls ph.15", get: (d) => d.soulsValue, title: "Souls của cả cặp ở phút 15" },
-  { key: "soulsDiff", label: "Chênh souls", get: (d) => d.souls, title: "Souls cả cặp hơn / kém cặp địch ở phút 15 (thanh: lệch phải là hơn)" },
   { key: "dmg", label: "Sát thương ph.15", get: (d) => d.damage, title: "Sát thương lên tướng của cả cặp tới phút 15" },
   { key: "dmgDiff", label: "Chênh sát thương", get: (d) => d.damageDiff, title: "Sát thương lên tướng của cả cặp hơn / kém cặp địch tới phút 15 (thanh: lệch phải là hơn)" },
 ];
 
-/** Thang cố định của thanh chênh lệch: hết nửa thanh ở ±1.500 souls / ±5.000 sát thương (lệch hơn thì thanh đầy) */
-const SOULS_BAR = 1500;
+/** Thang cố định của thanh chênh lệch sát thương: hết nửa thanh ở ±5.000 (lệch hơn thì thanh đầy) */
 const DMG_BAR = 5000;
 
 /** Số chênh lệch + thanh hai phía (mốc 0 ở giữa): lệch phải xanh là hơn địch, lệch trái đỏ là kém */
@@ -310,7 +307,7 @@ function DuoTable({ duos: all, by, heroes, onPick }: { duos: Duo[]; by: Map<numb
       </div>
       <p className="mb-2 text-xs text-text/50">{list.length.toLocaleString("vi-VN")} cặp · bảng cuộn trong khung (Shift + lăn chuột để cuộn ngang)</p>
       <div className="paper table-box rounded-2xl">
-        <table className="w-full min-w-[860px] text-sm">
+        <table className="w-full min-w-[700px] text-sm">
           <thead>
             <tr className="border-b border-white/10 text-left text-[11px] font-bold uppercase tracking-wider text-text/55">
               <th className="px-4 py-3">Cặp</th>
@@ -369,10 +366,6 @@ function DuoTable({ duos: all, by, heroes, onPick }: { duos: Duo[]; by: Map<numb
                       </b>
                       <TierBadge tier={laneTierOf(d.laneWin)} basis="theo thắng đường" className="h-5 w-5 text-[10px]" />
                     </span>
-                  </td>
-                  <td className="px-3 py-2 font-bold tabular-nums text-white">{k(d.soulsValue)}</td>
-                  <td className="px-3 py-2">
-                    <DiffBar v={d.souls} max={SOULS_BAR} />
                   </td>
                   <td className="px-3 py-2 font-bold tabular-nums text-white">{k(d.damage)}</td>
                   <td className="px-3 py-2">

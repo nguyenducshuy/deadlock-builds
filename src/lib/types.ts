@@ -100,6 +100,8 @@ export type Stat = {
   tone: StatTone;
   /** Hệ số nhân theo Phép / Vũ Khí, ví dụ ×1,3 */
   scale: { factor: string; kind: "spirit" | "weapon" } | null;
+  /** Ghi chú nhỏ cạnh thông số (vd chỉ số game nhân theo vũ khí của tướng) */
+  note?: string;
 };
 
 export type TooltipBlock = {
