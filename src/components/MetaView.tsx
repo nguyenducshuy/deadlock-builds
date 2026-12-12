@@ -582,12 +582,16 @@ function HeroTable({ heroes }: { heroes: MetaHero[] }) {
   const cur = heroes.find((h) => h.id === hover?.id);
 
   return (
-    <div className="paper relative overflow-x-auto rounded-2xl" onPointerLeave={(e) => e.pointerType === "mouse" && setHover(null)}>
+    <div
+      // Khung cuộn riêng cao vừa màn hình: thanh cuộn ngang luôn ở đáy khung, hàng tiêu đề và cột tên đứng yên
+      className="paper table-box rounded-2xl"
+      onPointerLeave={(e) => e.pointerType === "mouse" && setHover(null)}
+    >
       <table className="w-full min-w-[1240px] text-[13px]">
         <thead>
           {/* Hàng nhóm cột */}
           <tr className="text-left text-[10px] font-black uppercase tracking-[0.14em] text-gold/80">
-            <th className="sticky left-0 z-10 bg-[#1b1f1e]" />
+            <th />
             {GROUPS.map(({ g, n }) => (
               <th key={g} colSpan={n} className="border-l border-white/10 px-2 pt-3 pb-1">
                 {g}
@@ -595,7 +599,7 @@ function HeroTable({ heroes }: { heroes: MetaHero[] }) {
             ))}
           </tr>
           <tr className="border-b border-white/10 text-left text-[11px] font-bold uppercase tracking-wider text-text/55">
-            <th className="sticky left-0 z-10 bg-[#1b1f1e] px-3 py-3">Tướng</th>
+            <th className="px-3 py-3">Tướng</th>
             {COLS.map((c, i) => (
               <th key={c.key} className={`px-2 py-3 ${i && COLS[i - 1].group !== c.group ? "border-l border-white/10" : ""}`} aria-sort={sort.key === c.key ? (sort.dir === 1 ? "ascending" : "descending") : undefined}>
                 <button
@@ -629,7 +633,7 @@ function HeroTable({ heroes }: { heroes: MetaHero[] }) {
               }
               className={`cursor-pointer border-b border-white/5 transition hover:bg-white/[0.05] ${i % 2 ? "bg-white/[0.015]" : ""}`}
             >
-              <td className="sticky left-0 z-10 bg-[#1b1f1e] px-3 py-2 shadow-[1px_0_0_rgba(255,255,255,0.08)]">
+              <td className="px-3 py-2">
                 <Link href={h.href} className="flex items-center gap-3" onClick={(e) => e.stopPropagation()}>
                   <span className="h-9 w-9 shrink-0 overflow-hidden rounded-md bg-white/5 ring-1 ring-white/10">
                     {face(h) && <img src={face(h)!} alt="" loading="lazy" className="h-full w-full object-cover object-top" />}
@@ -720,7 +724,7 @@ export function MetaView({ heroes, duos, since, mode = "all" }: { heroes: MetaHe
         </section>
         <section>
           <h2 className="mb-1 font-display text-2xl text-white">Chỉ số tướng</h2>
-          <p className="mb-3 text-sm text-text/60">Phút 15: của riêng tướng, tới phút 15 · Cả trận: mỗi trận, hoặc mỗi phút nếu tên cột có “/ph” (DPM = sát thương lên tướng mỗi phút) · bấm tiêu đề cột để sắp xếp · bấm một tướng để xem build · cuộn ngang để xem hết các cột.</p>
+          <p className="mb-3 text-sm text-text/60">Phút 15: của riêng tướng, tới phút 15 · Cả trận: mỗi trận, hoặc mỗi phút nếu tên cột có “/ph” (DPM = sát thương lên tướng mỗi phút) · bấm tiêu đề cột để sắp xếp · bấm một tướng để xem build · bảng cuộn trong khung (Shift + lăn chuột để cuộn ngang).</p>
           <HeroTable heroes={heroes} />
         </section>
       </div>

@@ -380,7 +380,7 @@ function Matchups({ comp, ally, enemy, by }: { comp: Comp; ally: number[]; enemy
   if (!comp.matchups.length) return null;
   const cell = new Map(comp.matchups.map((m) => [`${m.a}>${m.b}`, m]));
   return (
-    <div className="overflow-x-auto rounded-xl bg-black/25 ring-1 ring-white/[0.07]">
+    <div className="table-box rounded-xl bg-black/25 ring-1 ring-white/[0.07]">
       <table className="w-full min-w-[480px] text-sm">
         <caption className="border-b border-white/[0.07] px-3.5 py-2.5 text-left text-sm font-bold text-white">
           Đối đầu từng tướng <span className="font-normal text-text/50">· tỉ lệ thắng của tướng đội bạn</span>
@@ -500,7 +500,6 @@ function CompTiers({ filter, by, onPick }: { filter: number[]; by: Map<number, M
   const [data, setData] = useState<{ q: string; v: TierData } | null>(null);
   const [error, setError] = useState(false);
   const [tier, setTier] = useState<Tier>("S+");
-  const [more, setMore] = useState(false);
   const cache = useRef(new Map<string, TierData>());
   useEffect(() => {
     const hit = cache.current.get(q);
@@ -523,7 +522,7 @@ function CompTiers({ filter, by, onPick }: { filter: number[]; by: Map<number, M
   }, [q]);
   const d = data?.v ?? null;
   const cur = d?.tiers.find((t) => t.tier === tier);
-  const rows = cur ? (more ? cur.rows : cur.rows.slice(0, 10)) : [];
+  const rows = cur ? cur.rows : [];
   return (
     <section className="paper space-y-3 rounded-2xl p-4">
       <div className="flex flex-wrap items-baseline justify-between gap-x-3">
@@ -548,7 +547,6 @@ function CompTiers({ filter, by, onPick }: { filter: number[]; by: Map<number, M
             aria-selected={tier === t.tier}
             onClick={() => {
               setTier(t.tier);
-              setMore(false);
             }}
             className={`flex items-center gap-2 rounded-lg px-2.5 py-1.5 text-sm font-bold transition ${tier === t.tier ? "bg-white/12 ring-1" : "bg-white/[0.04] hover:bg-white/[0.08]"}`}
             style={tier === t.tier ? { boxShadow: `inset 0 0 0 1.5px ${TIER_COLOR[t.tier]}` } : undefined}
@@ -567,7 +565,7 @@ function CompTiers({ filter, by, onPick }: { filter: number[]; by: Map<number, M
         <p className="text-sm text-text/50">Không có đội hình nào ở tier này.</p>
       ) : (
         <>
-          <ul className="divide-y divide-white/[0.05] overflow-hidden rounded-xl bg-black/25 ring-1 ring-white/[0.07]">
+          <ul className="max-h-[calc(100vh-220px)] divide-y divide-white/[0.05] overflow-y-auto rounded-xl bg-black/25 ring-1 ring-white/[0.07] [scrollbar-color:rgba(255,255,255,0.25)_transparent]">
             {rows.map((r) => {
               const w = r.wins / r.matches;
               return (
@@ -620,11 +618,6 @@ function CompTiers({ filter, by, onPick }: { filter: number[]; by: Map<number, M
               );
             })}
           </ul>
-          {cur && cur.rows.length > 10 && (
-            <button type="button" className="btn w-full" onClick={() => setMore((v) => !v)}>
-              {more ? "Thu gọn" : `Xem thêm (${cur.rows.length - 10} đội hình nhiều trận nhất tiếp theo)`}
-            </button>
-          )}
         </>
       )}
     </section>

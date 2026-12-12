@@ -334,3 +334,38 @@ body {
   background: rgba(255, 255, 255, 0.22);
   border-radius: 9999px;
 }
+
+/*
+ * Khung bảng dùng chung (trang Meta): cuộn riêng trong khung cao vừa màn hình → thanh cuộn ngang luôn ở đáy khung;
+ * hàng tiêu đề đứng yên khi cuộn dọc, cột đầu (tên tướng / cặp) đứng yên khi cuộn ngang.
+ */
+.table-box {
+  position: relative;
+  max-height: calc(100vh - 150px);
+  overflow: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-color: rgb(255 255 255 / 0.25) transparent;
+}
+.table-box thead {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: #1b1f1e;
+  box-shadow: 0 1px 0 rgb(255 255 255 / 0.1);
+}
+.table-box :is(th, td):first-child {
+  position: sticky;
+  left: 0;
+  z-index: 10;
+  background: #1b1f1e;
+  box-shadow: 1px 0 0 rgb(255 255 255 / 0.08);
+}
+.table-box thead th:first-child {
+  z-index: 30;
+}
+.table-box tbody tr:hover > td {
+  background-color: rgb(255 255 255 / 0.04);
+}
+.table-box tbody tr:hover > td:first-child {
+  background-color: #232827;
+}

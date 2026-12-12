@@ -124,7 +124,6 @@ function DuoChart({
   marked,
   focus,
   setFocus,
-  self,
 }: {
   duos: Duo[];
   by: Map<number, DuoHero>;
@@ -194,8 +193,6 @@ function DuoChart({
           <span className="absolute inset-x-0 border-t border-dashed border-white/20" style={{ top: "50%" }} />
           {list.map((d) => {
             const on = hit(d);
-            // Ảnh cặp chỉ hiện khi đang rê / chạm vào chấm đó
-            const pic = on && focus != null && key(focus) === key(d);
             const s = size(d.matches);
             const f = focus && key(focus) === key(d);
             return (
@@ -208,14 +205,11 @@ function DuoChart({
                 onFocus={() => setFocus(d)}
                 onClick={() => setFocus(d)}
                 aria-label={`${by.get(d.a)?.name} + ${by.get(d.b)?.name}: ${signed(d.souls)} souls, thắng ${pct(d.win)}`}
-                className={`absolute -translate-x-1/2 -translate-y-1/2 rounded-full transition ${f ? "z-30 scale-125" : pic ? "z-20" : on ? "z-10" : "z-0"}`}
+                className={`absolute -translate-x-1/2 -translate-y-1/2 rounded-full transition ${f ? "z-30 scale-125" : on ? "z-10" : "z-0"}`}
                 // Cặp "Bình thường" mờ hơn để bốn nhóm nổi lên
-                style={{ left: `${X(d.souls)}%`, top: `${Y(d.extra)}%`, opacity: !on ? 0.12 : d.kind === "even" && !pic && !f ? 0.4 : 1 }}
+                style={{ left: `${X(d.souls)}%`, top: `${Y(d.extra)}%`, opacity: !on ? 0.12 : d.kind === "even" && !f ? 0.4 : 1 }}
               >
-                {pic ? (
-                  <Pair d={d} by={by} size="h-6 w-6 sm:h-8 sm:w-8" self={self} />
-                ) : (
-                  <span
+                <span
                     className="block rounded-full"
                     style={{
                       width: `calc(${s}px * var(--k))`,
@@ -224,7 +218,6 @@ function DuoChart({
                       boxShadow: f ? "0 0 0 2px #fff" : "0 0 0 1px rgba(0,0,0,0.5)",
                     }}
                   />
-                )}
               </button>
             );
           })}
@@ -268,18 +261,36 @@ const COLS: Col[] = [
   { key: "matches", label: "Trận", get: (d) => d.matches, title: "Số trận hai tướng đi chung đường" },
   { key: "win", label: "Thắng", get: (d) => d.win, title: "Tỉ lệ thắng cả trận" },
   { key: "lane", label: "Thắng đường", get: (d) => d.laneWin, title: "Tỉ lệ thắng đường ở phút 15 (bỏ hoà: lệch dưới 2.000 souls là hoà)" },
-  { key: "souls", label: "Souls phút 15", get: (d) => d.soulsValue, title: "Souls của cả cặp ở phút 15 (số dưới: hơn / kém cặp địch)" },
-  { key: "dmg", label: "Sát thương phút 15", get: (d) => d.damage, title: "Sát thương lên tướng của cả cặp tới phút 15 (số dưới: hơn / kém cặp địch)" },
+  { key: "souls", label: "Souls ph.15", get: (d) => d.soulsValue, title: "Souls của cả cặp ở phút 15" },
+  { key: "soulsDiff", label: "Chênh souls", get: (d) => d.souls, title: "Souls cả cặp hơn / kém cặp địch ở phút 15 (thanh: lệch phải là hơn)" },
+  { key: "dmg", label: "Sát thương ph.15", get: (d) => d.damage, title: "Sát thương lên tướng của cả cặp tới phút 15" },
+  { key: "dmgDiff", label: "Chênh sát thương", get: (d) => d.damageDiff, title: "Sát thương lên tướng của cả cặp hơn / kém cặp địch tới phút 15 (thanh: lệch phải là hơn)" },
 ];
-const PAGE = 25;
+
+/** Số chênh lệch + thanh hai phía (mốc 0 ở giữa): lệch phải xanh là hơn địch, lệch trái đỏ là kém */
+function DiffBar({ v, max }: { v: number; max: number }) {
+  const w = Math.min(50, (Math.abs(v) / Math.max(1, max)) * 50);
+  const c = v >= 0 ? "var(--color-lane-win)" : "var(--color-lane-loss)";
+  return (
+    <span className="block min-w-[96px]">
+      <b className={`block text-right tabular-nums ${v >= 0 ? "text-lane-win" : "text-win-lo"}`}>{signed(v)}</b>
+      <span className="relative mt-1 block h-1.5 rounded-full bg-white/10">
+        <span className="absolute inset-y-[-2px] left-1/2 w-px bg-white/30" />
+        <span className="absolute top-0 h-full rounded-full" style={{ left: v >= 0 ? "50%" : `${50 - w}%`, width: `${w}%`, background: c }} />
+      </span>
+    </span>
+  );
+}
 
 function DuoTable({ duos: all, by, heroes, onPick }: { duos: Duo[]; by: Map<number, MetaHero>; heroes: MetaHero[]; onPick: (d: Duo) => void }) {
   // Bộ lọc tướng riêng của bảng (không dính bộ lọc biểu đồ phía trên)
   const [sel, setSel] = useState<number[]>([]);
   const duos = useMemo(() => all.filter((d) => matchSel(d, sel)), [all, sel]);
   const [sort, setSort] = useState<{ key: string; dir: 1 | -1 }>({ key: "win", dir: -1 });
-  const [shown, setShown] = useState(PAGE);
   const col = COLS.find((c) => c.key === sort.key)!;
+  // Độ dài thanh chênh lệch: so với cặp lệch nhiều nhất trong danh sách đang lọc
+  const soulsMax = Math.max(...duos.map((d) => Math.abs(d.souls)), 1);
+  const dmgMax = Math.max(...duos.map((d) => Math.abs(d.damageDiff)), 1);
   const list = useMemo(
     () => [...duos].sort((a, b) => (col.get(a) - col.get(b)) * sort.dir),
     [duos, col, sort.dir],
@@ -293,12 +304,12 @@ function DuoTable({ duos: all, by, heroes, onPick }: { duos: Duo[]; by: Map<numb
           value={sel}
           onChange={(v) => {
             setSel(v);
-            setShown(PAGE);
           }}
         />
       </div>
-      <div className="paper overflow-x-auto rounded-2xl">
-        <table className="w-full min-w-[680px] text-sm">
+      <p className="mb-2 text-xs text-text/50">{list.length.toLocaleString("vi-VN")} cặp · bảng cuộn trong khung (Shift + lăn chuột để cuộn ngang)</p>
+      <div className="paper table-box rounded-2xl">
+        <table className="w-full min-w-[860px] text-sm">
           <thead>
             <tr className="border-b border-white/10 text-left text-[11px] font-bold uppercase tracking-wider text-text/55">
               <th className="px-4 py-3">Cặp</th>
@@ -318,7 +329,7 @@ function DuoTable({ duos: all, by, heroes, onPick }: { duos: Duo[]; by: Map<numb
             </tr>
           </thead>
           <tbody>
-            {list.slice(0, shown).map((d, i) => {
+            {list.map((d, i) => {
               const A = by.get(d.a);
               const B = by.get(d.b);
               return (
@@ -358,13 +369,13 @@ function DuoTable({ duos: all, by, heroes, onPick }: { duos: Duo[]; by: Map<numb
                       <TierBadge tier={laneTierOf(d.laneWin)} basis="theo thắng đường" className="h-5 w-5 text-[10px]" />
                     </span>
                   </td>
-                  <td className="px-3 py-2 tabular-nums leading-tight">
-                    <b className="text-white">{k(d.soulsValue)}</b>
-                    <span className={`block text-[11px] ${d.souls >= 0 ? "text-lane-win" : "text-win-lo"}`}>{signed(d.souls)} so với địch</span>
+                  <td className="px-3 py-2 font-bold tabular-nums text-white">{k(d.soulsValue)}</td>
+                  <td className="px-3 py-2">
+                    <DiffBar v={d.souls} max={soulsMax} />
                   </td>
-                  <td className="px-3 py-2 tabular-nums leading-tight">
-                    <b className="text-white">{k(d.damage)}</b>
-                    <span className={`block text-[11px] ${d.damageDiff >= 0 ? "text-lane-win" : "text-win-lo"}`}>{signed(d.damageDiff)} so với địch</span>
+                  <td className="px-3 py-2 font-bold tabular-nums text-white">{k(d.damage)}</td>
+                  <td className="px-3 py-2">
+                    <DiffBar v={d.damageDiff} max={dmgMax} />
                   </td>
                 </tr>
               );
@@ -373,11 +384,6 @@ function DuoTable({ duos: all, by, heroes, onPick }: { duos: Duo[]; by: Map<numb
         </table>
         {!list.length && <p className="px-4 py-6 text-sm text-text/50">Không có cặp nào.</p>}
       </div>
-      {shown < list.length && (
-        <button type="button" onClick={() => setShown((s) => s + PAGE * 2)} className="btn mt-3 w-full">
-          Xem thêm ({list.length - shown} cặp)
-        </button>
-      )}
     </div>
   );
 }
@@ -597,8 +603,6 @@ function DuoScatter({
           <span className="absolute inset-x-0 border-t border-dashed border-white/25" style={{ top: `${Y(midY)}%` }} />
           {list.map((d) => {
             const on = hit(d);
-            // Ảnh cặp chỉ hiện khi đang rê / chạm vào chấm đó
-            const pic = on && focus != null && key(focus) === key(d);
             const f = focus && key(focus) === key(d);
             const c = quads[quadOf(d)].color;
             const s = size(d.matches);
@@ -612,16 +616,10 @@ function DuoScatter({
                 onFocus={() => setFocus(d)}
                 onClick={() => setFocus(d)}
                 aria-label={`${by.get(d.a)?.name} + ${by.get(d.b)?.name}`}
-                className={`absolute -translate-x-1/2 -translate-y-1/2 rounded-full transition ${f ? "z-30 scale-125" : pic ? "z-20" : on ? "z-10" : "z-0"}`}
+                className={`absolute -translate-x-1/2 -translate-y-1/2 rounded-full transition ${f ? "z-30 scale-125" : on ? "z-10" : "z-0"}`}
                 style={{ left: `${X(x(d))}%`, top: `${Y(y(d))}%`, opacity: on ? 1 : 0.1 }}
               >
-                {pic ? (
-                  <span className="flex -space-x-2">
-                    <Face h={by.get(d.a)} size="h-6 w-6 sm:h-8 sm:w-8" ring={c} />
-                    <Face h={by.get(d.b)} size="h-6 w-6 sm:h-8 sm:w-8" ring={c} />
-                  </span>
-                ) : (
-                  <span
+                <span
                     className="block rounded-full"
                     style={{
                       width: `calc(${s}px * var(--k))`,
@@ -631,7 +629,6 @@ function DuoScatter({
                       boxShadow: f ? "0 0 0 2px #fff" : "0 0 0 1px rgba(0,0,0,0.5)",
                     }}
                   />
-                )}
               </button>
             );
           })}
