@@ -2,7 +2,7 @@
 
 import { useRouter } from "next/navigation";
 import { useState, useTransition } from "react";
-import { importSuggestedBuilds, publishSuggestedDrafts, titleCaseBuilds } from "@/app/admin/actions";
+import { fitBuildLayouts, importSuggestedBuilds, publishSuggestedDrafts, titleCaseBuilds } from "@/app/admin/actions";
 
 /** Nhập các lối build đề xuất theo số liệu (bản nháp) cho các tướng chưa có build */
 export function ImportSuggestedButton() {
@@ -60,6 +60,21 @@ export function ImportSuggestedButton() {
         }}
       >
         Viết hoa tên build
+      </button>
+      <button
+        type="button"
+        className="btn"
+        disabled={pending}
+        onClick={() => {
+          if (!confirm("Chỉnh chiều cao khung trang bị của mọi build cho vừa thẻ trang bị rồi dồn bảng lại? (nên sao lưu trước; bản nháp chưa ai sửa được bỏ qua)")) return;
+          startTransition(async () => {
+            const res = await fitBuildLayouts();
+            setMsg(res.ok ? `Đã xếp lại khung cho ${res.changed} build${res.skipped ? ` · bỏ qua ${res.skipped} bản nháp chưa sửa` : ""}.` : `Lỗi: ${res.error}`);
+            router.refresh();
+          });
+        }}
+      >
+        Xếp lại khung mọi build
       </button>
       {msg && <span className="text-sm text-muted">{msg}</span>}
     </div>

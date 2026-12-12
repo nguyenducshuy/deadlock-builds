@@ -2,6 +2,7 @@
 
 import { revalidatePath, revalidateTag } from "next/cache";
 import { redirect } from "next/navigation";
+import { fitBoard } from "@/lib/boardFit";
 import { cleanPalette } from "@/lib/palette";
 import { PALETTE_TAG } from "@/lib/paletteServer";
 import { createClient } from "@/lib/supabase/server";
@@ -327,6 +328,57 @@ export async function titleCaseBuilds(): Promise<{ ok: true; changed: number } |
   revalidatePath("/heroes/[id]", "page");
   revalidatePath("/admin");
   return { ok: true, changed };
+}
+
+/**
+ * Mọi build: chỉnh chiều cao từng khung trang bị cho vừa thẻ trang bị (theo số món, bề ngang khung, chú thích)
+ * rồi dồn bảng lại. Bỏ qua bản nháp chưa ai sửa (updated_at ≈ created_at) để nút nhập build đề xuất vẫn nhận ra
+ * và thay được chúng (ghi vào build là trigger đặt lại updated_at).
+ */
+export async function fitBuildLayouts(): Promise<{ ok: true; changed: number; skipped: number } | { ok: false; error: string }> {
+  const supabase = await createClient();
+  const {
+    data: { user },
+  } = await supabase.auth.getUser();
+  if (!user) return { ok: false, error: "Phiên đăng nhập đã hết hạn, hãy đăng nhập lại." };
+  const { data, error } = await supabase.from("builds").select("id, hero_id, item_groups, is_published, created_at, updated_at");
+  if (error) return { ok: false, error: error.message };
+  let changed = 0;
+  let skipped = 0;
+  const heroes = new Set<number>();
+  for (const b of data ?? []) {
+    const raw = (Array.isArray(b.item_groups) ? b.item_groups : []) as Partial<ItemGroup>[];
+    if (!raw.length) continue;
+    // Build cũ chưa có vị trí khung: xếp 3 khung một hàng như khi hiện trên trang
+    const groups = raw.map((g, i) => ({
+      ...g,
+      id: g.id ?? `g${i}`,
+      name: g.name ?? `Khung ${i + 1}`,
+      note: g.note ?? "",
+      items: g.items ?? [],
+      x: g.x ?? (i % 3) * 4,
+      y: g.y ?? Math.floor(i / 3) * 5,
+      w: g.w ?? 4,
+      h: g.h ?? 5,
+    })) as ItemGroup[];
+    const next = fitBoard(groups);
+    if (next.every((g, i) => g.h === raw[i].h && g.y === raw[i].y && g.x === raw[i].x && g.w === raw[i].w)) continue;
+    const untouchedDraft =
+      !b.is_published && Math.abs(new Date(b.updated_at as string).getTime() - new Date(b.created_at as string).getTime()) < 5000;
+    if (untouchedDraft) {
+      skipped++;
+      continue;
+    }
+    const { error: e } = await supabase.from("builds").update({ item_groups: next }).eq("id", b.id);
+    if (e) return { ok: false, error: `${e.message} (kiểm tra quyền admin trong bảng admins)` };
+    changed++;
+    heroes.add(b.hero_id as number);
+  }
+  revalidatePath("/");
+  revalidatePath("/heroes/[id]", "page");
+  for (const id of heroes) revalidatePath(`/api/heroes/${id}`);
+  revalidatePath("/admin");
+  return { ok: true, changed, skipped };
 }
 
 /** Sao lưu: toàn bộ build (cả bản nháp) để admin tải về thành file JSON */

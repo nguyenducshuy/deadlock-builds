@@ -9,6 +9,7 @@ import { ItemTile as ItemCardTile } from "../ItemCard";
 import { ItemHover, ItemTooltip } from "../ItemTooltip";
 import { SoulIcon } from "../tooltips";
 import { games } from "@/lib/usage";
+import { arrange } from "@/lib/boardFit";
 
 const fold = (s: string) =>
   s
@@ -439,31 +440,7 @@ function SpendSplit({ groups, itemMap }: { groups: ItemGroup[]; itemMap: Map<num
   );
 }
 
-const overlap = (a: ItemGroup, b: ItemGroup) => a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h;
-
-/**
- * Xếp lại bảng như trình soạn build trong game: khung `fixedId` (đang kéo) giữ chỗ, khung bị lấn
- * bị đẩy xuống dưới (dây chuyền), rồi mọi khung khác trôi lên lấp chỗ trống.
- */
-export function arrange(groups: ItemGroup[], fixedId?: string): ItemGroup[] {
-  const fixed = groups.find((g) => g.id === fixedId);
-  const rest = groups.filter((g) => g !== fixed).sort((a, b) => a.y - b.y || a.x - b.x);
-  // Đẩy xuống
-  const pushed: ItemGroup[] = fixed ? [fixed] : [];
-  for (const g of rest) {
-    const n = { ...g };
-    for (let hit; (hit = pushed.find((o) => overlap(n, o))); ) n.y = hit.y + hit.h;
-    pushed.push(n);
-  }
-  // Trôi lên
-  const placed: ItemGroup[] = fixed ? [fixed] : [];
-  for (const g of pushed.filter((g) => g !== fixed).sort((a, b) => a.y - b.y || a.x - b.x)) {
-    const n = { ...g };
-    while (n.y > 0 && !placed.some((o) => overlap({ ...n, y: n.y - 1 }, o))) n.y--;
-    placed.push(n);
-  }
-  return groups.map((g) => placed.find((p) => p.id === g.id)!);
-}
+export { arrange };
 
 /** Màu viền trên của khung theo mục đích (khung đề xuất), khung khác viền trung tính */
 const ACCENT: Record<string, string> = {
@@ -603,6 +580,35 @@ export function ItemBoard({
         .map((x) => x.id),
     }));
     if (next.some((g, i) => g.items.join() !== groups[i].items.join())) commit(next);
+  };
+
+  /**
+   * Chỉnh chiều cao từng khung cho vừa khít các món bên trong (đo trên bảng đang hiện, giữ bề ngang),
+   * rồi dồn bảng lại cho hết chỗ trống / chồng lấn. Trả về số khung đổi cỡ.
+   */
+  const fitBoxes = () => {
+    const board = boardRef.current;
+    if (!board) return 0;
+    let changed = 0;
+    const next = groups.map((g) => {
+      const box = board.querySelector<HTMLElement>(`[data-box="${CSS.escape(g.id)}"]`);
+      const body = box?.querySelector<HTMLElement>("[data-box-body]");
+      if (!box || !body) return g;
+      // Chiều cao cần = từ đỉnh khung tới đáy món thấp nhất + lề dưới vùng món + viền; khung trừ 8px khe giữa các khung.
+      // Khung trống giữ chỗ cho một hàng món.
+      body.scrollTop = 0;
+      const top = box.getBoundingClientRect().top;
+      const kids = [...body.children].map((c) => c.getBoundingClientRect().bottom);
+      const bottom = kids.length ? Math.max(...kids) : body.getBoundingClientRect().top + 60;
+      const need = bottom - top + parseFloat(getComputedStyle(body).paddingBottom) + 2 + 8;
+      const h = Math.max(2, Math.ceil(need / BOARD_ROW));
+      if (h === g.h) return g;
+      changed++;
+      return { ...g, h };
+    });
+    const arranged = arrange(next);
+    if (changed || arranged.some((g, i) => g.y !== groups[i].y)) commit(arranged);
+    return changed;
   };
 
   const pickedGroup = picked == null ? null : groups.find((g) => g.id === selected && g.items.includes(picked)) ?? groups.find((g) => g.items.includes(picked)) ?? null;
@@ -797,6 +803,17 @@ export function ItemBoard({
                 ⏱ Điền giờ trung bình
               </button>
             )}
+            <button
+              type="button"
+              className="btn hidden md:inline-flex"
+              onClick={() => {
+                const n = fitBoxes();
+                flash(n ? `Đã chỉnh cỡ ${n} khung cho vừa món (Ctrl+Z để hoàn tác).` : "Các khung đã vừa món.");
+              }}
+              title="Chỉnh chiều cao mỗi khung cho vừa khít các món bên trong rồi dồn bảng lại"
+            >
+              ⤓ Xếp lại khung
+            </button>
             <button type="button" className="btn" onClick={sortByTime} title="Xếp món trong mỗi khung theo giờ mua, sớm trước">
               ⇅ Xếp theo giờ
             </button>
@@ -834,6 +851,7 @@ export function ItemBoard({
             return (
               <section
                 key={g.id}
+                data-box={g.id}
                 onClick={() => {
                   if (dragged.current) dragged.current = false;
                   else if (edit) {
@@ -949,6 +967,7 @@ export function ItemBoard({
                   g.note && <p className="whitespace-pre-line px-3 pt-2 text-[12.5px] leading-snug text-text/65 [overflow-wrap:anywhere]">{g.note}</p>
                 )}
                 <div
+                  data-box-body
                   className={`flex flex-1 content-start gap-2 p-2.5 ${
                     edit ? "flex-wrap overflow-auto" : "flex-wrap"
                   } ${dropAt === `${g.id}:end` ? "bg-gold/10" : ""}`}
