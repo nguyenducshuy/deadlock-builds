@@ -202,8 +202,14 @@ export function DuoVsDuo({ heroes }: { heroes: MetaHero[] }) {
     return q.toString().replace(/%2C/g, ",");
   }, [sel]);
 
+  // Ghi cặp tướng lên link (?ta=&dich=) khi cặp đổi; đường dẫn đã đúng thì thôi — viết lại đường dẫn lúc trang đang
+  // làm mới vì đổi chế độ trận khiến Next.js bỏ lần làm mới đó (trang kẹt ở số liệu chế độ cũ)
   useEffect(() => {
-    window.history.replaceState(null, "", `${window.location.pathname}${query ? `?${query}` : ""}${window.location.hash}`);
+    const url = `${window.location.pathname}${query ? `?${query}` : ""}${window.location.hash}`;
+    if (url !== window.location.pathname + window.location.search + window.location.hash) window.history.replaceState(null, "", url);
+  }, [query]);
+
+  useEffect(() => {
     if (!query) {
       setData(null);
       setState("idle");

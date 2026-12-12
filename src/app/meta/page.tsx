@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { MetaView } from "@/components/MetaView";
+import { StatsModeSync } from "@/components/StatsMode";
 import { getStatsSince } from "@/lib/deadlock";
 import { getDuos, getMeta } from "@/lib/meta";
 import { getStatsMode } from "@/lib/statsModeServer";
@@ -18,5 +19,10 @@ export default async function MetaPage() {
     return <p className="rounded-xl border border-line bg-panel p-4 text-sm text-muted">Không tải được số liệu từ deadlock-api. Hãy thử lại sau ít phút.</p>;
   }
   const label = new Date(since * 1000).toLocaleDateString("vi-VN", { timeZone: "Asia/Ho_Chi_Minh" });
-  return <MetaView heroes={heroes} duos={duos} since={label} mode={mode} />;
+  return (
+    <>
+      <StatsModeSync mode={mode} />
+      <MetaView heroes={heroes} duos={duos} since={label} mode={mode} />
+    </>
+  );
 }

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound, permanentRedirect } from "next/navigation";
 import { HeroExplorer } from "@/components/HeroExplorer";
+import { StatsModeSync } from "@/components/StatsMode";
 import { getHeroes } from "@/lib/deadlock";
 import { getExplorerData } from "@/lib/explorerData";
 import { og } from "@/lib/seo";
@@ -40,5 +41,10 @@ export default async function HeroPage({ params }: Props) {
   const data = await getExplorerData(hero.id, mode);
   if (!data) notFound();
   // key: đổi chế độ thì dựng lại màn chọn tướng với số liệu mới
-  return <HeroExplorer key={mode} heroes={data.tiles} initial={data.initial} mode={mode} />;
+  return (
+    <>
+      <StatsModeSync mode={mode} />
+      <HeroExplorer key={mode} heroes={data.tiles} initial={data.initial} mode={mode} />
+    </>
+  );
 }

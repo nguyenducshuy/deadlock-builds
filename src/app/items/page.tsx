@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { ItemShop } from "@/components/ItemShop";
+import { StatsModeSync } from "@/components/StatsMode";
 import { getItemUsage, getShopItems, withUsage } from "@/lib/deadlock";
 import { liteItem } from "@/lib/usage";
 import { og } from "@/lib/seo";
@@ -10,9 +11,11 @@ const DESC = "Toàn bộ trang bị trong shop Deadlock kèm thông số.";
 export const metadata: Metadata = { title: "Trang bị", description: DESC, openGraph: og("/items", "Trang bị · Deadlock Builds", DESC) };
 
 export default async function ItemsPage() {
-  const [items, usage] = await Promise.all([getShopItems(), getItemUsage(undefined, await getStatsMode())]);
+  const mode = await getStatsMode();
+  const [items, usage] = await Promise.all([getShopItems(), getItemUsage(undefined, mode)]);
   return (
     <div className="space-y-6">
+      <StatsModeSync mode={mode} />
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
           <p className="text-xs font-bold uppercase tracking-[0.2em] text-gold">Cửa hàng</p>

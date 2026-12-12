@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { HeroPatches } from "@/components/HeroPatches";
 import { ItemTooltip } from "@/components/ItemTooltip";
+import { StatsModeSync } from "@/components/StatsMode";
 import { getItemUsage, getShopItems, withUsage } from "@/lib/deadlock";
 import { img } from "@/lib/img";
 import { games } from "@/lib/usage";
@@ -52,6 +53,7 @@ export default async function ItemPage({ params }: Props) {
 
   return (
     <div className="space-y-6">
+      <StatsModeSync mode={mode} />
       <div>
         <Link href="/items" className="text-sm font-semibold text-gold hover:underline">
           ← Trang bị

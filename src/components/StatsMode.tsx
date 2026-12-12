@@ -4,10 +4,11 @@ import { useRouter } from "next/navigation";
 import { createContext, useContext, useEffect, useRef, useState, useTransition } from "react";
 import { STATS_MODE_COOKIE, STATS_MODES, parseStatsMode, type StatsMode } from "@/lib/statsMode";
 
-const Ctx = createContext<{ mode: StatsMode; pending: boolean; setMode: (m: StatsMode) => void }>({
+const Ctx = createContext<{ mode: StatsMode; pending: boolean; setMode: (m: StatsMode) => void; resync: () => void }>({
   mode: "all",
   pending: false,
   setMode: () => {},
+  resync: () => {},
 });
 
 /** Chế độ trận đang chọn (Tất cả / Thường / Rank) cho các phần tải số liệu từ trình duyệt */
@@ -33,7 +34,28 @@ export function StatsModeProvider({ initial, children }: { initial: StatsMode; c
     setModeState(m);
     start(() => router.refresh());
   };
-  return <Ctx.Provider value={{ mode, pending, setMode }}>{children}</Ctx.Provider>;
+  const resync = () => start(() => router.refresh());
+  return <Ctx.Provider value={{ mode, pending, setMode, resync }}>{children}</Ctx.Provider>;
+}
+
+/**
+ * Đặt trong trang có số liệu do server dựng: số liệu đang hiện (mode) khác chế độ đang chọn — vd lần làm mới bị
+ * ngắt giữa chừng, hay bấm lùi về trang cũ — thì làm mới lại để lấy đúng số liệu (tối đa 2 lần, tránh lặp).
+ */
+export function StatsModeSync({ mode }: { mode: StatsMode }) {
+  const ctx = useContext(Ctx);
+  const tries = useRef(0);
+  useEffect(() => {
+    if (ctx.pending) return;
+    if (mode === ctx.mode) {
+      tries.current = 0;
+      return;
+    }
+    if (tries.current >= 2) return;
+    tries.current++;
+    ctx.resync();
+  }, [mode, ctx]);
+  return null;
 }
 
 /**

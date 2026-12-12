@@ -1,4 +1,5 @@
 import { HeroExplorer } from "@/components/HeroExplorer";
+import { StatsModeSync } from "@/components/StatsMode";
 import { getExplorerData } from "@/lib/explorerData";
 import { getStatsMode } from "@/lib/statsModeServer";
 
@@ -16,5 +17,10 @@ export default async function HomePage() {
     );
   }
   // key: đổi chế độ thì dựng lại màn chọn tướng với số liệu mới
-  return <HeroExplorer key={mode} heroes={data.tiles} initial={data.initial} mode={mode} />;
+  return (
+    <>
+      <StatsModeSync mode={mode} />
+      <HeroExplorer key={mode} heroes={data.tiles} initial={data.initial} mode={mode} />
+    </>
+  );
 }
