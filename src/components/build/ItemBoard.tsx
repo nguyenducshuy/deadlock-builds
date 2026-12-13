@@ -765,7 +765,7 @@ export function ItemBoard({
                 commit(next);
                 flash("Đã xếp lại bảng: chia hàng, chia bề ngang theo số món, khung trong hàng cao bằng nhau (Ctrl+Z để hoàn tác).");
               }}
-              title="Giữ thứ tự khung, tự chia hàng (1–4 khung) và bề ngang theo số món sao cho khung trong hàng cao bằng nhau, ít chỗ trống nhất"
+              title="Giữ thứ tự khung, tự chia hàng (1–6 khung, khung 1–2 món chỉ rộng 2 cột) và bề ngang theo số món sao cho khung trong hàng cao bằng nhau, ít chỗ trống nhất"
             >
               ✦ Xếp gọn đẹp
             </button>
@@ -861,31 +861,34 @@ export function ItemBoard({
               >
                 <header
                   onPointerDown={(e) => start(e, g, "move")}
-                  className={`flex items-center gap-2 border-b border-white/5 bg-white/[0.03] px-3 py-1.5 ${edit ? "flex-wrap gap-y-0.5 md:cursor-move md:touch-none" : ""}`}
+                  className={`flex items-center gap-1.5 border-b border-white/5 bg-white/[0.03] px-2 py-1.5 @[14rem]:gap-2 @[14rem]:px-3 ${edit ? "md:cursor-move md:touch-none" : ""}`}
                 >
                   {edit ? (
                     <>
-                      <span className="hidden select-none text-text/40 md:inline" aria-hidden>
+                      <span className="hidden select-none text-text/40 md:@[14rem]:inline" aria-hidden>
                         ⠿
                       </span>
                       <input
                         value={g.name}
                         onChange={(e) => update(g.id, { name: e.target.value }, `name:${g.id}`)}
                         onPointerDown={(e) => e.stopPropagation()}
-                        className="min-w-0 flex-1 cursor-text rounded bg-transparent px-1 text-sm font-bold text-white outline-none focus:bg-black/40 md:field-sizing-content md:max-w-[calc(100%-1.25rem)] md:flex-none"
+                        className="w-0 min-w-0 flex-1 cursor-text truncate rounded bg-transparent px-1 text-sm font-bold text-white outline-none focus:bg-black/40"
                         aria-label="Tên khung"
                         title={g.name}
                       />
-                      <span className="hidden flex-1 md:block" />
                     </>
                   ) : (
-                    <h4 className="min-w-0 flex-1 text-sm font-bold leading-tight text-white">{g.name}</h4>
+                    <h4 className="min-w-0 flex-1 truncate text-sm font-bold leading-tight text-white" title={g.name}>
+                      {g.name}
+                    </h4>
                   )}
                   {cost && cost.total > 0 && (
-                    <span className={`flex shrink-0 items-center gap-2 whitespace-nowrap text-xs font-bold ${edit ? "ml-auto" : ""}`}>
+                    <span className="flex shrink-0 items-center gap-2 whitespace-nowrap text-xs font-bold">
                       <span className="flex items-center gap-1 text-souls" title="Tiền mua đủ khung này (đã trừ mảnh mua từ trước)">
                         <SoulIcon className="h-3 w-3" />
-                        {cost.phase.toLocaleString("vi-VN")}
+                        <span className="hidden @[14rem]:inline">{cost.phase.toLocaleString("vi-VN")}</span>
+                        {/* Khung hẹp: tiền rút gọn "6,4k" để tên khung đủ chỗ */}
+                        <span className="@[14rem]:hidden">{(cost.phase / 1000).toLocaleString("vi-VN", { maximumFractionDigits: 1 })}k</span>
                       </span>
                       <span className="hidden text-text/50 @[19rem]:inline" title="Tổng tiền tính đến hết khung này">
                         Σ {cost.total.toLocaleString("vi-VN")}
@@ -902,7 +905,7 @@ export function ItemBoard({
                         if (selected === g.id) setSelected(null);
                         flash(`Đã xoá khung “${g.name}” (Ctrl+Z để hoàn tác).`);
                       }}
-                      className="text-text/40 hover:text-danger"
+                      className="shrink-0 text-text/40 hover:text-danger"
                       aria-label={`Xoá khung ${g.name}`}
                       title="Xoá khung (hoàn tác được)"
                     >

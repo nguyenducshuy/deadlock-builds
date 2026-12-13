@@ -63,18 +63,23 @@ export function fitBoard(groups: ItemGroup[]): ItemGroup[] {
   return arrange(groups.map((g) => ({ ...g, h: fitHeight(g) })));
 }
 
-/** Bề ngang tối thiểu một khung (cột lưới): đủ chỗ tên khung + tiền và ít nhất 3 món một hàng */
-const MIN_W = 3;
+/**
+ * Bề ngang tối thiểu một khung (cột lưới): khung 1–2 món chỉ cần 2 cột (đủ tên khung ngắn + tiền, 2 món một hàng),
+ * khung nhiều món cần 3 cột (ít nhất 3 món một hàng)
+ */
+const minW = (g: ItemGroup) => (g.items.length <= 2 ? 2 : 3);
 /** Chỗ trống (ô lưới) bị phạt nặng hơn chiều cao bảng bao nhiêu lần: bảng đều đẹp hơn bảng thấp mà lởm chởm */
 export const WASTE_PENALTY = 2;
-/** Tối đa số khung một hàng */
-const MAX_PER_ROW = 4;
+/** Tối đa số khung một hàng (6 khung 2 cột = đủ 12 cột) */
+const MAX_PER_ROW = 6;
 
-/** Mọi cách chia BOARD_COLS cột cho k khung, mỗi khung ≥ MIN_W */
-function widths(k: number, total = BOARD_COLS): number[][] {
-  if (k === 1) return total >= MIN_W ? [[total]] : [];
+/** Mọi cách chia BOARD_COLS cột cho các khung theo thứ tự, mỗi khung ≥ bề ngang tối thiểu của nó */
+function widths(mins: number[], total = BOARD_COLS): number[][] {
+  const [m, ...rest] = mins;
+  if (!rest.length) return total >= m ? [[total]] : [];
+  const need = rest.reduce((a, b) => a + b, 0);
   const out: number[][] = [];
-  for (let w = MIN_W; w <= total - MIN_W * (k - 1); w++) for (const rest of widths(k - 1, total - w)) out.push([w, ...rest]);
+  for (let w = m; w <= total - need; w++) for (const r of widths(rest, total - w)) out.push([w, ...r]);
   return out;
 }
 
@@ -84,7 +89,7 @@ const cost = (h: number, waste: number) => h * BOARD_COLS + WASTE_PENALTY * wast
 /** Cách đặt một hàng tốt nhất: điểm thấp nhất, rồi bề ngang đều nhất */
 function bestRow(row: ItemGroup[]) {
   let best: { ws: number[]; h: number; waste: number; spread: number } | null = null;
-  for (const ws of widths(row.length)) {
+  for (const ws of widths(row.map(minW))) {
     const hs = row.map((g, i) => fitHeight({ ...g, w: ws[i] }));
     const h = Math.max(...hs);
     const waste = hs.reduce((s, x, i) => s + (h - x) * ws[i], 0);
@@ -98,7 +103,7 @@ function bestRow(row: ItemGroup[]) {
 
 /**
  * Xếp bảng gọn và đều nhất, giữ thứ tự khung (trên → dưới, trái → phải):
- * chia các khung thành từng hàng 1–4 khung liền nhau, mỗi hàng chia đủ 12 cột theo số món của từng khung
+ * chia các khung thành từng hàng 1–6 khung liền nhau, mỗi hàng chia đủ 12 cột theo số món của từng khung
  * (khung nhiều món rộng hơn), mọi khung trong hàng cao bằng nhau. Chọn cách chia hàng (quy hoạch động) có điểm thấp nhất:
  * diện tích cả bảng + WASTE_PENALTY × chỗ trống trong khung (để khung ít món không bị kéo dài theo khung nhiều món).
  */
