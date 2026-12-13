@@ -167,8 +167,6 @@ export type ItemGroup = {
   items: number[];
   /** Trang bị phù phép → kỹ năng được phù phép (id trang bị → ô kỹ năng 0-3) */
   imbue?: Record<string, number>;
-  /** Thời gian mua gợi ý theo trang bị (id → chữ tự do, vd "8:00", "10p") */
-  times?: Record<string, string>;
   /** Trang bị nên bán khi hết ô trang bị */
   sell?: number[];
   /** Chú thích riêng cho từng trang bị (id → lý do mua, khi nào mua, khắc chế gì…) */

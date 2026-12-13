@@ -10,6 +10,8 @@ import { ItemHover, ItemTooltip } from "../ItemTooltip";
 import { SoulIcon } from "../tooltips";
 import { games } from "@/lib/usage";
 import { arrange, layoutBoard } from "@/lib/boardFit";
+import { statsModeDesc } from "@/lib/statsMode";
+import { useStatsMode } from "../StatsMode";
 
 const fold = (s: string) =>
   s
@@ -26,7 +28,6 @@ export function withLayout(groups: Partial<ItemGroup>[]): ItemGroup[] {
     note: g.note ?? "",
     items: g.items ?? [],
     imbue: g.imbue ?? {},
-    times: g.times ?? {},
     sell: g.sell ?? [],
     itemNotes: g.itemNotes ?? {},
     x: g.x ?? (i % 3) * 4,
@@ -83,73 +84,19 @@ function CartIcon() {
   );
 }
 
-/**
- * Chữ thời gian admin nhập → nhãn dễ đọc:
- * "8" → "~8 phút" · "1-2" → "~1–2 phút" · "-3" → "≤3 phút" · "20+" → "20+ phút" · "8:30" → "~8:30 phút"
- */
-export function formatBuyTime(raw: string): { short: string; long: string } {
-  const s = raw.trim().replace(/^~\s*/, "").replace(/\s*(phút|ph|p|min|m)\.?$/i, "");
-  const t = String.raw`(\d{1,2}(?::\d{2})?)`;
-  let m;
-  if ((m = new RegExp(`^${t}\\s*[-–~]\\s*${t}$`).exec(s))) return { short: `${m[1]}–${m[2]} phút`, long: `Mua trong khoảng phút ${m[1]} đến phút ${m[2]} của trận` };
-  if ((m = new RegExp(`^(?:[-–<≤]|trước)\\s*${t}$`, "i").exec(s))) return { short: `≤${m[1]} phút`, long: `Mua trước phút ${m[1]} của trận` };
-  if ((m = new RegExp(`^(?:${t}\\s*\\+|(?:[>≥]|sau)\\s*${t})$`, "i").exec(s))) {
-    const v = m[1] ?? m[2];
-    return { short: `${v}+ phút`, long: `Mua sau phút ${v} của trận` };
-  }
-  if ((m = new RegExp(`^${t}$`).exec(s))) return { short: `${m[1]} phút`, long: `Mua vào khoảng phút ${m[1]} của trận` };
-  return { short: raw.trim(), long: `Thời gian mua: ${raw.trim()}` };
-}
-
-/** Admin nhập phút: đang gõ thì là ô chữ, gõ xong (rời ô) tự hiện thành nhãn "⏱ ~8 phút"; bấm nhãn để sửa */
-function TimeInput({ value, onChange, label }: { value: string; onChange: (v: string) => void; label: string }) {
-  const [editing, setEditing] = useState(false);
-  if (value.trim() && !editing)
-    return (
-      <button
-        type="button"
-        onClick={(e) => {
-          stop(e);
-          setEditing(true);
-        }}
-        onPointerDown={stop}
-        aria-label={`Sửa thời gian mua ${label}`}
-        className="cursor-text rounded-full hover:ring-1 hover:ring-gold/60"
-      >
-        <BuyTime raw={value} />
-      </button>
-    );
-  return (
-    <input
-      autoFocus={editing}
-      value={value}
-      onChange={(e) => onChange(e.target.value)}
-      onFocus={() => setEditing(true)}
-      onBlur={() => setEditing(false)}
-      onKeyDown={(e) => e.key === "Enter" && (e.target as HTMLInputElement).blur()}
-      onClick={stop}
-      onPointerDown={stop}
-      maxLength={8}
-      placeholder="⏱ phút"
-      title="Phút mua: 8 · 1-2 (khoảng) · -3 (trước phút 3) · 20+ (sau phút 20)"
-      aria-label={`Thời gian mua ${label}`}
-      className="w-[64px] rounded-full bg-black/40 px-1 text-center text-[10.5px] font-bold text-souls outline-none ring-1 ring-inset ring-souls/30 placeholder:font-normal placeholder:text-text/35 focus:bg-black/70"
-    />
-  );
-}
-
-function BuyTime({ raw }: { raw: string }) {
-  const { short, long } = formatBuyTime(raw);
+/** Đồng hồ giờ mua đề xuất: giờ mua trung bình của tướng theo chế độ trận đang chọn */
+function BuyTime({ min }: { min: string }) {
+  const statsMode = useStatsMode();
   return (
     <span
-      title={long}
+      title={`Mua vào khoảng phút ${min} của trận\nGiờ mua trung bình của tướng (${statsModeDesc(statsMode)})`}
       className="flex items-center gap-1 whitespace-nowrap rounded-full bg-souls/12 px-1.5 py-px text-[10.5px] font-bold leading-[15px] text-souls ring-1 ring-inset ring-souls/30"
     >
       <svg viewBox="0 0 24 24" className="h-3 w-3 shrink-0" fill="none" stroke="currentColor" strokeWidth="2.6" aria-hidden>
         <circle cx="12" cy="12" r="9" />
         <path d="M12 7v5l3 2" strokeLinecap="round" />
       </svg>
-      {short}
+      {min} phút
     </span>
   );
 }
@@ -166,7 +113,6 @@ function ItemTile({
   sell,
   note,
   onRemove,
-  onTime,
   onToggleSell,
   picked,
   onPick,
@@ -182,14 +128,13 @@ function ItemTile({
   imbueSlot?: number;
   abilities: Item[];
   heroColor: string | null;
-  /** Thời gian mua gợi ý ("8:00") */
-  time?: string;
+  /** Giờ mua đề xuất (phút, giờ mua trung bình của tướng theo chế độ trận đang chọn) */
+  time?: string | null;
   /** Bán khi hết ô trang bị */
   sell?: boolean;
   /** Chú thích của người làm build cho món này */
   note?: string;
   onRemove?: () => void;
-  onTime?: (v: string) => void;
   onToggleSell?: () => void;
 }) {
   const ability = imbueSlot == null ? undefined : abilities[imbueSlot];
@@ -288,12 +233,8 @@ function ItemTile({
           </span>
         )}
       </div>
-      {/* Thời gian mua: admin nhập, người xem chỉ thấy khi có */}
-      {onTime ? (
-        <TimeInput value={time ?? ""} onChange={onTime} label={item.name} />
-      ) : (
-        time && <BuyTime raw={time} />
-      )}
+      {/* Giờ mua đề xuất: giờ TB của tướng theo chế độ trận đang chọn, không có số liệu thì không hiện */}
+      {time && <BuyTime min={time} />}
       {onRemove && (
         <button
           type="button"
@@ -555,39 +496,14 @@ export function ItemBoard({
     const s = usage?.[id]?.buy;
     return s == null ? null : String(Math.max(1, Math.round(s / 60)));
   };
-  /** Thêm món vào khung, tự điền giờ trung bình nếu có số liệu */
-  const withItem = (g: ItemGroup, id: number, list: number[]): Partial<ItemGroup> => {
-    const t = avgMin(id);
-    return { items: list, times: t && !g.times?.[String(id)] ? { ...g.times, [id]: t } : g.times };
-  };
 
-  /** Điền giờ trung bình cho mọi món chưa có giờ */
-  const fillTimes = () => {
-    let n = 0;
-    const next = groups.map((g) => {
-      const times = { ...g.times };
-      for (const id of g.items) {
-        const t = avgMin(id);
-        if (t && !times[String(id)]?.trim()) {
-          times[String(id)] = t;
-          n++;
-        }
-      }
-      return { ...g, times };
-    });
-    if (n) commit(next);
-    return n;
-  };
   /** Xếp món trong từng khung theo giờ mua (món chưa có giờ giữ thứ tự, đứng sau) */
   const sortByTime = () => {
-    const num = (v?: string) => {
-      const m = v?.match(/(\d{1,2})(?::(\d{2}))?/);
-      return m ? Number(m[1]) + Number(m[2] ?? 0) / 60 : Infinity;
-    };
+    const num = (id: number) => usage?.[id]?.buy ?? Infinity;
     const next = groups.map((g) => ({
       ...g,
       items: g.items
-        .map((id, i) => ({ id, i, t: num(g.times?.[String(id)]) }))
+        .map((id, i) => ({ id, i, t: num(id) }))
         .sort((a, b) => a.t - b.t || a.i - b.i)
         .map((x) => x.id),
     }));
@@ -655,7 +571,7 @@ export function ItemBoard({
   const removeItem = (g: ItemGroup, id: number) => {
     const key = String(id);
     const omit = <T,>(r: Record<string, T> | undefined) => Object.fromEntries(Object.entries(r ?? {}).filter(([k]) => k !== key));
-    update(g.id, { items: g.items.filter((x) => x !== id), times: omit(g.times), imbue: omit(g.imbue), itemNotes: omit(g.itemNotes), sell: g.sell?.filter((x) => x !== id) });
+    update(g.id, { items: g.items.filter((x) => x !== id), imbue: omit(g.imbue), itemNotes: omit(g.itemNotes), sell: g.sell?.filter((x) => x !== id) });
     if (picked === id) setPicked(null);
   };
   /** Đổi chỗ món đang chọn sang trái / phải trong khung */
@@ -768,7 +684,7 @@ export function ItemBoard({
     if (!from) {
       const rest = to.items;
       const at = beforeId == null ? -1 : rest.indexOf(beforeId);
-      return update(to.id, withItem(to, d.id, at < 0 ? [...rest, d.id] : [...rest.slice(0, at), d.id, ...rest.slice(at)]));
+      return update(to.id, { items: at < 0 ? [...rest, d.id] : [...rest.slice(0, at), d.id, ...rest.slice(at)] });
     }
     if (from !== to && to.items.includes(d.id)) return;
     const insert = (list: number[]) => {
@@ -788,7 +704,6 @@ export function ItemBoard({
           ? {
               ...g,
               items: g.items.filter((x) => x !== d.id),
-              times: omit(g.times),
               imbue: omit(g.imbue),
               itemNotes: omit(g.itemNotes),
               sell: g.sell?.filter((x) => x !== d.id),
@@ -797,7 +712,6 @@ export function ItemBoard({
             ? {
                 ...g,
                 items: insert(g.items),
-                times: carry(from.times, g.times),
                 imbue: carry(from.imbue, g.imbue),
                 itemNotes: carry(from.itemNotes, g.itemNotes),
                 sell: sold ? [...(g.sell ?? []), d.id] : g.sell,
@@ -830,19 +744,6 @@ export function ItemBoard({
             <button type="button" className="btn" onClick={redo} disabled={!future.current.length} title="Làm lại (Ctrl+Shift+Z)">
               ↷ Làm lại
             </button>
-            {usage && (
-              <button
-                type="button"
-                className="btn"
-                onClick={() => {
-                  const n = fillTimes();
-                  flash(n ? `Đã điền giờ cho ${n} món (Ctrl+Z để hoàn tác).` : "Món nào cũng đã có giờ mua.");
-                }}
-                title="Điền giờ mua trung bình của tướng (số liệu deadlock-api) cho các món chưa có giờ"
-              >
-                ⏱ Điền giờ trung bình
-              </button>
-            )}
             <button
               type="button"
               className="btn hidden md:inline-flex"
@@ -868,12 +769,12 @@ export function ItemBoard({
             >
               ✦ Xếp gọn đẹp
             </button>
-            <button type="button" className="btn" onClick={sortByTime} title="Xếp món trong mỗi khung theo giờ mua, sớm trước">
+            <button type="button" className="btn" onClick={sortByTime} title="Xếp món trong mỗi khung theo giờ mua đề xuất (chế độ trận đang chọn), sớm trước">
               ⇅ Xếp theo giờ
             </button>
           </div>
           <p className="text-xs text-text/50">
-            Bấm khung để lắp trang bị · bấm một món để sửa giờ, bán, phù phép, chú thích, chuyển khung
+            Bấm khung để lắp trang bị · bấm một món để sửa bán, phù phép, chú thích, chuyển khung
             <span className="hidden md:inline"> · kéo tiêu đề để dời khung, kéo góc ◢ để đổi cỡ · kéo món (cả từ bảng chọn) thả vào khung bất kỳ · món đang chọn: ← → đổi chỗ, Delete bỏ</span>
             <span className="md:hidden"> · sắp xếp khung trên máy tính</span>
           </p>
@@ -1034,7 +935,7 @@ export function ItemBoard({
                       imbueSlot={g.imbue?.[item.id]}
                       abilities={abilities}
                       heroColor={heroColor}
-                      time={g.times?.[item.id]}
+                      time={avgMin(item.id)}
                       sell={g.sell?.includes(item.id)}
                       dnd={
                         edit
@@ -1062,7 +963,6 @@ export function ItemBoard({
                             }
                           : undefined
                       }
-                      onTime={edit ? (v) => update(g.id, { times: { ...g.times, [item.id]: v } }, `time:${g.id}:${item.id}`) : undefined}
                       onToggleSell={
                         edit
                           ? () =>
@@ -1108,7 +1008,7 @@ export function ItemBoard({
           onToggle={(id) => {
             if (sel.items.includes(id)) removeItem(sel, id);
             else {
-              update(sel.id, withItem(sel, id, [...sel.items, id]));
+              update(sel.id, { items: [...sel.items, id] });
               setPicked(id);
             }
           }}
@@ -1352,7 +1252,7 @@ function ItemInspector({
   groups: ItemGroup[];
   abilities: Item[];
   stat?: UsageStat;
-  /** Giờ mua trung bình (phút) để điền nhanh */
+  /** Giờ mua đề xuất (phút) */
   avg: string | null;
   onPatch: (p: Partial<ItemGroup>, key?: string) => void;
   onShift: (dir: -1 | 1) => void;
@@ -1361,7 +1261,6 @@ function ItemInspector({
   onClose: () => void;
 }) {
   const key = String(item.id);
-  const time = group.times?.[key] ?? "";
   const note = group.itemNotes?.[key] ?? "";
   const sold = group.sell?.includes(item.id) ?? false;
   const idx = group.items.indexOf(item.id);
@@ -1401,7 +1300,7 @@ function ItemInspector({
           value={group.id}
           onChange={(e) => onMove(e.target.value)}
           aria-label="Chuyển sang khung"
-          title="Chuyển sang khung khác (giữ giờ, bán, phù phép, chú thích)"
+          title="Chuyển sang khung khác (giữ bán, phù phép, chú thích)"
         >
           {[...groups]
             .sort((a, b) => a.y - b.y || a.x - b.x)
@@ -1415,21 +1314,8 @@ function ItemInspector({
 
       <div className="flex flex-wrap items-center gap-2">
         <span className="w-16 shrink-0 text-xs font-semibold text-text/60">Giờ mua</span>
-        <input
-          className="input !w-20 !py-1 text-center text-sm"
-          value={time}
-          maxLength={8}
-          placeholder="phút"
-          onChange={(e) => onPatch({ times: { ...group.times, [key]: e.target.value } }, `time:${group.id}:${key}`)}
-          title="8 · 1-2 (khoảng) · -3 (trước phút 3) · 20+ (sau phút 20)"
-          aria-label="Giờ mua (phút)"
-        />
-        {time.trim() && <BuyTime raw={time} />}
-        {avg && avg !== time.trim() && (
-          <button type="button" className="text-xs font-semibold text-souls hover:underline" onClick={() => onPatch({ times: { ...group.times, [key]: avg } })}>
-            Dùng TB: {avg} phút
-          </button>
-        )}
+        {avg ? <BuyTime min={avg} /> : <span className="text-xs text-text/45">Chưa có số liệu</span>}
+        <span className="text-[11px] text-text/45">tự lấy giờ mua TB, đổi theo chế độ trận người xem chọn</span>
       </div>
 
       <label className="flex cursor-pointer items-center gap-2 text-sm">
