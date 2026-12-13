@@ -12,6 +12,7 @@ import { games } from "@/lib/usage";
 import { arrange, layoutBoard } from "@/lib/boardFit";
 import { statsModeDesc } from "@/lib/statsMode";
 import { useStatsMode } from "../StatsMode";
+import { BOX_COLORS, boxColorHex } from "@/lib/boxColors";
 
 const fold = (s: string) =>
   s
@@ -30,6 +31,7 @@ export function withLayout(groups: Partial<ItemGroup>[]): ItemGroup[] {
     imbue: g.imbue ?? {},
     sell: g.sell ?? [],
     itemNotes: g.itemNotes ?? {},
+    ...(g.color ? { color: g.color } : {}),
     x: g.x ?? (i % 3) * 4,
     y: g.y ?? Math.floor(i / 3) * 5,
     w: g.w ?? 4,
@@ -396,8 +398,45 @@ const ACCENT: Record<string, string> = {
   bulletres: "#f0a55a",
   cleanse: "#7fd1ff",
 };
-// Khung đề xuất: lane, farm, mid-*, late, late-surv, alt, khắc chế
-const accentOf = (g: ItemGroup) => ACCENT[g.id] ?? ACCENT[g.id.split("-")[0]] ?? "rgb(255 255 255 / 0.12)";
+// Màu admin chọn; chưa chọn thì theo id khung đề xuất: lane, farm, mid-*, late, late-surv, alt, khắc chế
+const accentOf = (g: ItemGroup) => boxColorHex(g.color) ?? ACCENT[g.id] ?? ACCENT[g.id.split("-")[0]] ?? "rgb(255 255 255 / 0.12)";
+
+/** Hàng chọn màu viền khung (hiện dưới đầu khung khi bấm chấm màu) */
+function ColorRow({ value, onPick }: { value?: string; onPick: (c: string | undefined) => void }) {
+  return (
+    <div
+      className="flex flex-wrap items-center gap-1.5 border-b border-white/5 bg-black/30 px-2 py-1.5"
+      onClick={stop}
+      onPointerDown={stop}
+      role="radiogroup"
+      aria-label="Màu viền khung"
+    >
+      {BOX_COLORS.map((c) => (
+        <button
+          key={c.id}
+          type="button"
+          role="radio"
+          aria-checked={value === c.id}
+          title={c.label}
+          aria-label={c.label}
+          onClick={() => onPick(c.id)}
+          className={`h-4 w-4 rounded-full ring-1 ring-inset ring-white/25 ${value === c.id ? "outline-2 outline-offset-1 outline-white" : "hover:scale-110"}`}
+          style={{ background: c.id === "none" ? "repeating-linear-gradient(45deg,#444 0 3px,#222 3px 6px)" : c.hex }}
+        />
+      ))}
+      <button
+        type="button"
+        role="radio"
+        aria-checked={value == null}
+        onClick={() => onPick(undefined)}
+        title="Theo loại khung đề xuất (đi lane xanh lá, cuối trận cam…), khung tự tạo không màu"
+        className={`rounded px-1 text-[11px] ${value == null ? "bg-white/15 text-white" : "text-text/50 hover:text-white"}`}
+      >
+        Tự động
+      </button>
+    </div>
+  );
+}
 
 /** base: bảng lúc bắt đầu kéo — mỗi lần chuột di chuyển xếp lại từ đây nên khung bị đẩy sẽ về chỗ cũ khi kéo lui */
 /** Nguồn kéo: bảng chọn trang bị bên phải (không phải một khung) */
@@ -432,6 +471,8 @@ export function ItemBoard({
   // Vừa kéo xong thì cú "click" khi thả chuột không mở bảng chọn trang bị
   const dragged = useRef(false);
   const [selected, setSelected] = useState<string | null>(null);
+  /** Khung đang mở hàng chọn màu viền */
+  const [coloring, setColoring] = useState<string | null>(null);
   /** Món đang chọn để sửa (giờ, bán, phù phép, chú thích, chuyển khung) */
   const [picked, setPicked] = useState<number | null>(null);
   const itemMap = useMemo(() => new Map((items ?? []).map((i) => [i.id, i])), [items]);
@@ -868,6 +909,19 @@ export function ItemBoard({
                       <span className="hidden select-none text-text/40 md:@[14rem]:inline" aria-hidden>
                         ⠿
                       </span>
+                      <button
+                        type="button"
+                        onPointerDown={stop}
+                        onClick={(e) => {
+                          stop(e);
+                          setColoring((v) => (v === g.id ? null : g.id));
+                        }}
+                        className="h-3.5 w-3.5 shrink-0 rounded-full ring-1 ring-inset ring-white/30 hover:scale-110"
+                        style={{ background: accentOf(g) }}
+                        title="Đổi màu viền khung"
+                        aria-label={`Đổi màu viền khung ${g.name}`}
+                        aria-expanded={coloring === g.id}
+                      />
                       <input
                         value={g.name}
                         onChange={(e) => update(g.id, { name: e.target.value }, `name:${g.id}`)}
@@ -913,6 +967,16 @@ export function ItemBoard({
                     </button>
                   )}
                 </header>
+                {edit && coloring === g.id && (
+                  <ColorRow
+                    value={g.color}
+                    onPick={(c) => {
+                      const { color: _old, ...rest } = g;
+                      void _old;
+                      commit(groups.map((x) => (x.id === g.id ? (c ? { ...rest, color: c } : rest) : x)));
+                    }}
+                  />
+                )}
                 {edit ? (
                   <textarea
                     value={g.note ?? ""}

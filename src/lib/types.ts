@@ -171,6 +171,8 @@ export type ItemGroup = {
   sell?: number[];
   /** Chú thích riêng cho từng trang bị (id → lý do mua, khi nào mua, khắc chế gì…) */
   itemNotes?: Record<string, string>;
+  /** Màu viền khung admin chọn (mã trong BOX_COLORS); không có thì màu theo id khung đề xuất */
+  color?: string;
   x: number;
   y: number;
   w: number;

@@ -8,6 +8,7 @@ import { BUILDS_TAG } from "@/lib/builds";
 import { PALETTE_TAG } from "@/lib/paletteServer";
 import { createClient } from "@/lib/supabase/server";
 import { BOARD_COLS, normalizeOrder, type BuildInput, type ItemGroup } from "@/lib/types";
+import { isBoxColor } from "@/lib/boxColors";
 
 type Result = { ok: true; id: string } | { ok: false; error: string };
 
@@ -47,6 +48,7 @@ function sanitize(input: BuildInput) {
         imbue,
         sell: Array.from(new Set(sell)),
         itemNotes,
+        ...(isBoxColor(g.color) ? { color: g.color } : {}),
         x: int(g.x, 0, BOARD_COLS - w, 0),
         y: int(g.y, 0, 200, 0),
         w,
