@@ -470,7 +470,7 @@ export async function fetchAnalytics(
   const started = Date.now();
   let busy = 0;
   for (let attempt = 0; ; attempt++) {
-    const res = await limited(() => fetch(url, init));
+    const res = await (HEAVY.test(path) ? heavyQueue : lightQueue)(() => fetch(url, init));
     if (res.status === 429 && attempt < 5) {
       const wait = Number(res.headers.get("retry-after")) || 1;
       await new Promise((r) => setTimeout(r, wait * 1000 * (attempt + 1)));
@@ -487,25 +487,80 @@ export async function fetchAnalytics(
   }
 }
 
-/** Hàng đợi: tối đa ANALYTICS_CONCURRENCY yêu cầu analytics chạy cùng lúc (vd khi build tạo sẵn hàng trăm trang) */
-const ANALYTICS_CONCURRENCY = 8;
-let running = 0;
-const queue: (() => void)[] = [];
-async function limited<T>(fn: () => Promise<T>): Promise<T> {
-  if (running >= ANALYTICS_CONCURRENCY) await new Promise<void>((r) => queue.push(r));
-  running++;
-  try {
-    return await fn();
-  } finally {
-    running--;
-    queue.shift()?.();
-  }
+/** Hàng đợi: tối đa `limit` yêu cầu chạy cùng lúc (vd khi build tạo sẵn hàng trăm trang) */
+function makeQueue(limit: number) {
+  let running = 0;
+  const queue: (() => void)[] = [];
+  return async function limited<T>(fn: () => Promise<T>): Promise<T> {
+    if (running >= limit) await new Promise<void>((r) => queue.push(r));
+    running++;
+    try {
+      return await fn();
+    } finally {
+      running--;
+      queue.shift()?.();
+    }
+  };
+}
+
+/**
+ * Bảng nặng (mỗi lệnh 10–40 giây ở deadlock-api): đi đường, thứ tự nâng kỹ năng, counter / synergy / đội hình mọi tướng, trang bị theo mọi tướng.
+ * Đi hàng riêng: trước dùng chung một hàng 8 chỗ, bảng nặng chiếm hết chỗ nên truy vấn nhẹ (trang bị của một tướng, ~0,4 giây)
+ * phải xếp hàng quá thời gian chờ → tab Trang bị trống.
+ */
+const HEAVY = /^\/(lane-matchup-stats|ability-order-stats|hero-counter-stats|hero-synergy-stats|hero-comb-stats)|bucket=hero/;
+const heavyQueue = makeQueue(4);
+const lightQueue = makeQueue(8);
+
+/** Một dòng trang bị đã rút gọn: [item_id, trận có mua, thắng, lần bán, giờ mua TB, giờ bán TB] */
+export type ItemRow = [number, number, number, number | null, number | null, number | null];
+
+/**
+ * Số liệu trang bị của MỌI tướng trong một lệnh gọi (item-stats?bucket=hero), rút gọn theo tướng rồi cache 6 giờ.
+ * Thay cho 43 tướng × 3 chế độ = 129 lệnh item-stats?hero_id riêng (mỗi lệnh lúc deadlock-api bận cũng mất >12 giây).
+ * Phản hồi gốc ~1,7MB (sát giới hạn cache 2MB) nên chỉ cache bản rút gọn (~270KB). Lỗi thì ném ra để không cache bản rỗng.
+ */
+export const getItemStatsByHero = unstable_cache(
+  async (mode: StatsMode): Promise<Record<number, ItemRow[]>> => {
+    const raw = await getAnalytics("/item-stats?bucket=hero", mode);
+    if (!Array.isArray(raw)) throw new Error("item-stats?bucket=hero lỗi");
+    const out: Record<number, ItemRow[]> = {};
+    for (const r of raw) {
+      const o = obj(r);
+      const hero = num(o.bucket);
+      const id = num(o.item_id);
+      const m = num(o.matches) ?? 0;
+      if (!hero || !id || !m) continue;
+      (out[hero] ??= []).push([id, m, num(o.wins) ?? 0, num(o.sold), num(o.avg_buy_time_s), num(o.avg_sell_time_s)]);
+    }
+    if (!Object.keys(out).length) throw new Error("item-stats?bucket=hero rỗng");
+    return out;
+  },
+  ["item-stats-by-hero-v1"],
+  { revalidate: 6 * 3600 },
+);
+
+/** Dòng trang bị của một tướng: lấy từ bảng mọi tướng, chưa có (deadlock-api lỗi) thì gọi riêng tướng đó */
+async function heroItemRows(heroId: number, mode: StatsMode): Promise<unknown[] | null> {
+  const all = await getItemStatsByHero(mode).catch(() => null);
+  const rows = all?.[heroId];
+  if (rows?.length)
+    return rows.map(([item_id, matches, wins, sold, avg_buy_time_s, avg_sell_time_s]) => ({
+      item_id,
+      matches,
+      wins,
+      sold,
+      avg_buy_time_s,
+      avg_sell_time_s,
+    }));
+  const one = await getAnalytics(`/item-stats?hero_id=${heroId}`, mode);
+  return Array.isArray(one) ? one : null;
 }
 
 /** Tỉ lệ mua / thắng của từng trang bị, toàn bộ hoặc theo tướng */
 export const getItemUsage = cache(async (heroId?: number, mode: StatsMode = "all"): Promise<Map<number, UsageStat>> => {
   const [items, heroStats, shop] = await Promise.all([
-    getAnalytics(`/item-stats${heroId ? `?hero_id=${heroId}` : ""}`, mode),
+    heroId ? heroItemRows(heroId, mode) : getAnalytics("/item-stats", mode),
     getAnalytics("/hero-stats", mode),
     getShopItems(),
   ]);

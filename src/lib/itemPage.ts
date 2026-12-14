@@ -1,37 +1,22 @@
-import { unstable_cache } from "next/cache";
-import { getAnalytics, getHeroes, getShopItems } from "./deadlock";
+import { getAnalytics, getHeroes, getItemStatsByHero, getShopItems } from "./deadlock";
 import { heroPath, itemPath, itemSlug } from "./slug";
 import type { StatsMode } from "./statsMode";
 
 export { itemPath };
 
+type Raw = Record<string, unknown>;
+
 export async function findItem(slug: string) {
   return (await getShopItems()).find((i) => itemSlug(i.name) === slug) ?? null;
 }
 
-/** Số trận có mua / thắng của mỗi trang bị theo từng tướng: { itemId: [[heroId, trận, thắng], …] } */
-type Raw = Record<string, unknown>;
-const loadByHero = unstable_cache(
-  // Tham số mode là một phần khoá cache (mỗi chế độ trận một bản)
-  async (mode: StatsMode): Promise<Record<number, [number, number, number][]>> => {
-    // Kết quả gốc ~1,7MB (quá giới hạn cache 2MB khi cộng thêm) → chỉ cache bản đã rút gọn
-    const raw = await getAnalytics("/item-stats?bucket=hero", mode);
-    // Lỗi thì ném ra: unstable_cache không giữ lỗi, còn trả {} thì trang trang bị mất bảng tướng suốt 6 giờ
-    if (!Array.isArray(raw)) throw new Error("item-stats?bucket=hero lỗi");
-    const out: Record<number, [number, number, number][]> = {};
-    for (const r of raw as Raw[]) {
-      const id = Number(r.item_id);
-      const hero = Number(r.bucket);
-      const m = Number(r.matches) || 0;
-      if (!id || !hero || !m) continue;
-      (out[id] ??= []).push([hero, m, Number(r.wins) || 0]);
-    }
-    return out;
-  },
-  // v2: số liệu chỉ tính trận rank · v3: mốc từ bản 26-11 · v4: mốc bản 31-10, cả rank lẫn đánh thường · v5: mốc bản 26-11, cả rank lẫn đánh thường
-  ["item-by-hero-v5"],
-  { revalidate: 6 * 3600 },
-);
+/** Số trận có mua / thắng của mỗi trang bị theo từng tướng: { itemId: [[heroId, trận, thắng], …] } — từ bảng trang bị mọi tướng dùng chung với tab Trang bị */
+async function loadByHero(mode: StatsMode): Promise<Record<number, [number, number, number][]>> {
+  const byHero = await getItemStatsByHero(mode);
+  const out: Record<number, [number, number, number][]> = {};
+  for (const [hero, rows] of Object.entries(byHero)) for (const [id, m, w] of rows) (out[id] ??= []).push([Number(hero), m, w]);
+  return out;
+}
 
 export type ItemHeroRow = { id: number; name: string; image: string | null; href: string; pick: number; win: number; matches: number };
 
