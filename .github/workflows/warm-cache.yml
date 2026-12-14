@@ -1,7 +1,7 @@
 name: Tải trước số liệu deadlock-api
 
-# Gọi /api/warm để các bảng nặng (đi đường, trang bị mọi tướng, counter, đội hình…) luôn có sẵn trong cache:
-# người xem không phải là người kích hoạt lần tải chậm khi cache trống.
+# Gọi /api/warm để các bảng nặng (đi đường, trang bị mọi tướng, counter, đội hình, tab Counter từng tướng…) luôn có sẵn
+# trong cache: người xem không phải là người kích hoạt lần tải chậm khi cache trống.
 # - Ngay sau mỗi lần Vercel deploy xong (lúc cache trống nhất)
 # - Định kỳ mỗi 2 giờ (GitHub chạy lịch không đúng giờ, có lúc trễ / bỏ lượt: lượt sau đi tiếp)
 on:
@@ -19,17 +19,33 @@ jobs:
     # Sự kiện status: chỉ khi Vercel báo deploy thành công
     if: github.event_name != 'status' || (github.event.context == 'Vercel' && github.event.state == 'success')
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
     steps:
-      - name: Tải trước từng phần, từng chế độ trận
+      - name: Bảng chung, từng chế độ trận
         run: |
           base=https://buildlock.vercel.app/api/warm
-          # Chạy lần lượt (không dồn deadlock-api); mỗi phần 2 vòng: vòng 2 lấy nốt bảng vòng 1 chưa kịp xong
+          # Chạy lần lượt (không dồn deadlock-api); 2 vòng: vòng 2 lấy nốt bảng vòng 1 chưa kịp xong
           for round in 1 2; do
             for part in core matchups tool; do
               for mode in all unranked ranked; do
                 out=$(curl -s --max-time 70 "$base?part=$part&mode=$mode" || echo '{"ok":false,"error":"curl"}')
                 echo "vòng $round · $part · $mode: $out"
               done
+            done
+          done
+
+      - name: Tab Counter / Duo từng tướng
+        run: |
+          base=https://buildlock.vercel.app/api/warm
+          # Mỗi lần gọi làm vài tướng tới gần hết giờ rồi trả "next"; gọi tiếp tới hết danh sách
+          for mode in all unranked ranked; do
+            from=0
+            while [ -n "$from" ] && [ "$from" != "null" ]; do
+              out=$(curl -s --max-time 70 "$base?part=heroes&mode=$mode&from=$from" || echo '{}')
+              echo "heroes · $mode · từ $from: $(echo "$out" | cut -c1-200)"
+              next=$(echo "$out" | grep -o '"next":[0-9a-z]*' | cut -d: -f2)
+              # Không có next (lỗi) hoặc không tiến được thì dừng chế độ này, lượt sau làm tiếp
+              if [ -z "$next" ] || [ "$next" = "$from" ]; then break; fi
+              from=$next
             done
           done
