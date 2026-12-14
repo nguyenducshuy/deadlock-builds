@@ -1,0 +1,35 @@
+name: Tải trước số liệu deadlock-api
+
+# Gọi /api/warm để các bảng nặng (đi đường, trang bị mọi tướng, counter, đội hình…) luôn có sẵn trong cache:
+# người xem không phải là người kích hoạt lần tải chậm khi cache trống.
+# - Ngay sau mỗi lần Vercel deploy xong (lúc cache trống nhất)
+# - Định kỳ mỗi 2 giờ (GitHub chạy lịch không đúng giờ, có lúc trễ / bỏ lượt: lượt sau đi tiếp)
+on:
+  status:
+  schedule:
+    - cron: "17 */2 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: warm-cache
+  cancel-in-progress: false
+
+jobs:
+  warm:
+    # Sự kiện status: chỉ khi Vercel báo deploy thành công
+    if: github.event_name != 'status' || (github.event.context == 'Vercel' && github.event.state == 'success')
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Tải trước từng phần, từng chế độ trận
+        run: |
+          base=https://buildlock.vercel.app/api/warm
+          # Chạy lần lượt (không dồn deadlock-api); mỗi phần 2 vòng: vòng 2 lấy nốt bảng vòng 1 chưa kịp xong
+          for round in 1 2; do
+            for part in core matchups tool; do
+              for mode in all unranked ranked; do
+                out=$(curl -s --max-time 70 "$base?part=$part&mode=$mode" || echo '{"ok":false,"error":"curl"}')
+                echo "vòng $round · $part · $mode: $out"
+              done
+            done
+          done

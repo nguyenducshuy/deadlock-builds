@@ -1,5 +1,6 @@
 import { unstable_cache } from "next/cache";
 import { after } from "next/server";
+import { AsyncLocalStorage } from "node:async_hooks";
 import { matchModeOf, type StatsMode } from "./statsMode";
 import { cache } from "react";
 import vi from "@/data/vi.json";
@@ -312,8 +313,9 @@ export async function getAnalytics(path: string, mode: StatsMode = "all"): Promi
 
   // Cache trống (lần đầu sau khi hết hạn / deploy) mà deadlock-api chậm: không bắt người xem chờ quá WAIT_MS.
   // Trả số liệu cũ (hoặc null) ngay, lệnh gọi vẫn chạy tiếp sau khi trả trang để điền cache cho lượt sau.
+  const waitMs = waitScope.getStore() ?? WAIT_MS;
   let timer: ReturnType<typeof setTimeout> | undefined;
-  const late = new Promise<typeof TIMEOUT>((r) => (timer = setTimeout(() => r(TIMEOUT), WAIT_MS)));
+  const late = new Promise<typeof TIMEOUT>((r) => (timer = setTimeout(() => r(TIMEOUT), waitMs)));
   const first = await Promise.race([job, late]);
   clearTimeout(timer);
   if (first !== TIMEOUT) return first;
@@ -322,11 +324,15 @@ export async function getAnalytics(path: string, mode: StatsMode = "all"): Promi
   } catch {
     // ngoài phạm vi request (vd trong unstable_cache): lệnh gọi vẫn chạy trong bộ nhớ máy chủ
   }
-  console.warn(`[deadlock-api] analytics ${path} chậm quá ${WAIT_MS / 1000}s, trả số liệu cũ, tải tiếp ở nền`);
+  console.warn(`[deadlock-api] analytics ${path} chậm quá ${waitMs / 1000}s, trả số liệu cũ, tải tiếp ở nền`);
   return lastGood.get(key) ?? null;
 }
 
 const TIMEOUT = Symbol("timeout");
+
+/** Thời gian chờ riêng cho một đoạn code (vd /api/warm chờ lâu hơn để tải xong bảng nặng, không ai phải ngồi đợi) */
+const waitScope = new AsyncLocalStorage<number>();
+export const withAnalyticsWait = <T>(ms: number, fn: () => Promise<T>) => waitScope.run(ms, fn);
 /** Chờ tối đa chừng này mỗi truy vấn khi dựng trang (giới hạn của Vercel là 60 giây cho cả trang) */
 const WAIT_MS = 12_000;
 /** Lỗi rồi thì 5 phút sau mới thử lại */
