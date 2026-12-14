@@ -27,6 +27,7 @@ const TERMS: Record<string, string> = {
   "Gun/AP": "Gun/AP (lai): vừa bắn vừa dùng chiêu, đồ chia đều súng và phép.",
   Melee: "Melee (cận chiến): áp sát đấm, đấm lao vào rồi hút máu đánh tiếp.",
   Tank: "Tank (lì đòn): nhiều máu, nhiều kháng, lao vào trước chịu đòn cho đồng đội.",
+  "Tank/AP": "Tank/AP (lì đòn + phép): đồ máu, kháng, hút máu phép đi kèm sức mạnh phép, lao vào giữa địch gây sát thương bằng chiêu.",
   "Hỗ trợ": "Hỗ trợ: hồi máu, tạo khiên, khống chế để đồng đội làm việc của họ.",
   "Kích hoạt": "Kích hoạt: dựa vào nhiều món phải bấm (khống chế, dịch chuyển, khiên) để tạo pha xử lý.",
   Burst: "Burst: dồn hết sát thương trong một pha, ít đồ trâu.",

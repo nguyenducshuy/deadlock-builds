@@ -1,6 +1,6 @@
 import type { StatsMode } from "./statsMode";
 import { getAnalytics, getHeroes } from "./deadlock";
-import { getDuos, LANE_DRAW_SOULS, normCdf, type Duo } from "./meta";
+import { getDuos, LANE_ALL, LANE_DRAW_SOULS, normCdf, type Duo } from "./meta";
 
 /** Một dòng trong bảng counter / duo: tướng kia + tỉ lệ thắng hoặc chênh souls phút 15 */
 export type MatchupRow = {
@@ -61,8 +61,9 @@ export async function getMatchups(heroId: number, mode: StatsMode = "all"): Prom
     getAnalytics("/hero-synergy-stats", mode),
     // Cặp có tướng này đấu từng cặp địch, chênh souls phút 15 theo phía cặp có tướng này
     getAnalytics(`/lane-matchup-stats?hero_ids=${heroId}&group_by=enemy_hero_ids&stats=net_worth,player_damage`, mode),
-    // Từng cặp có tướng này, gộp mọi đối thủ
-    getAnalytics(`/lane-matchup-stats?hero_ids=${heroId}&group_by=hero_ids&stats=net_worth,player_damage`, mode),
+    // Từng cặp có tướng này, gộp mọi đối thủ: lọc từ bảng đi đường mọi cặp (đã có cache, dùng chung với trang chủ / Meta)
+    // thay vì gọi riêng cho từng tướng — số liệu y hệt
+    getAnalytics(LANE_ALL, mode),
   ]);
   if (!Array.isArray(counter) && !Array.isArray(synergy)) return null;
   const active = new Set(heroes.map((h) => h.id));
@@ -128,6 +129,7 @@ export async function getMatchups(heroId: number, mode: StatsMode = "all"): Prom
   const bestDuos = [...duo].sort(byWin);
 
   const laneDuoAll = rows(laneDuo)
+    .filter((r) => ids(r.hero_ids).includes(heroId))
     .map((r) => {
       // Thắng đường của cặp: chênh souls ~ phân phối chuẩn, bỏ hoà (giống bảng Counter)
       const nw = stat(r, "net_worth");

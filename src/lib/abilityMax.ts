@@ -50,7 +50,7 @@ function addRow(groups: Groups, basic: number[], row: string) {
  */
 async function loadWindow(heroId: number, mode: AbilityMaxMode, basic: number[], from: number, to: number): Promise<Groups> {
   const path = `/ability-order-stats?hero_id=${heroId}&match_mode=${mode}&min_matches=1&min_unix_timestamp=${from}&max_unix_timestamp=${to}`;
-  const res = await fetchAnalytics(path, "all", { cache: "no-store" });
+  const res = await fetchAnalytics(path, "all", { cache: "no-store" }, false);
   const groups: Groups = new Map();
   // Mỗi dòng là một object phẳng (chỉ chứa mảng, không lồng object) → cắt theo cặp { }
   const reader = res.body!.pipeThrough(new TextDecoderStream()).getReader();
@@ -90,30 +90,52 @@ async function loadWindowSafe(heroId: number, mode: AbilityMaxMode, basic: numbe
   }
 }
 
+/** Một khoảng 3 ngày đã gộp thành bảng nhỏ (vài chục dòng) để cache được */
+async function windowRows(heroId: number, mode: AbilityMaxMode, basic: number[], from: number, to: number): Promise<AbilityMaxRow[]> {
+  const merged: Groups = new Map();
+  for (const part of await loadWindowSafe(heroId, mode, basic, from, to))
+    for (const [key, r] of part) {
+      const g = merged.get(key) ?? { order: r.order, matches: 0, wins: 0 };
+      g.matches += r.matches;
+      g.wins += r.wins;
+      merged.set(key, g);
+    }
+  return [...merged.values()];
+}
+
+/** Khoảng đã kết thúc quá 2 ngày (trận về muộn đã đủ) thì số liệu không đổi → cache 7 ngày, lần làm mới sau chỉ tải khoảng đang chạy */
+const SETTLED = 2 * 24 * 3600;
+const settledWindow = unstable_cache(
+  (heroId: number, mode: AbilityMaxMode, basic: number[], from: number, to: number) => windowRows(heroId, mode, basic, from, to),
+  ["ability-max-window-v1"],
+  { revalidate: 7 * 24 * 3600 },
+);
+
 /**
  * Lấy MỌI chuỗi nâng điểm (min_matches=1, không bỏ chuỗi hiếm) rồi gộp theo thứ tự nâng tối đa.
- * Tải từng khoảng 3 ngày (mỗi trận nằm đúng một khoảng) rồi cộng dồn; chỉ bảng đã gộp được cache.
+ * Tải từng khoảng 3 ngày (mỗi trận nằm đúng một khoảng, mốc cố định từ STATS_BASE) rồi cộng dồn.
  */
 async function load(heroId: number, mode: AbilityMaxMode, basic: number[]): Promise<AbilityMaxBoard> {
   if (basic.length < 4) return { rows: [], total: 0 };
   const now = Math.floor(Date.now() / 1000);
   const windows: [number, number][] = [];
-  for (let from = STATS_BASE; from <= now; from += WINDOW) windows.push([from, Math.min(from + WINDOW - 1, now)]);
+  for (let from = STATS_BASE; from <= now; from += WINDOW) windows.push([from, from + WINDOW - 1]);
 
-  const parts: Groups[] = [];
+  const parts: AbilityMaxRow[][] = [];
   let next = 0;
   await Promise.all(
     Array.from({ length: Math.min(PARALLEL, windows.length) }, async () => {
       while (next < windows.length) {
         const [from, to] = windows[next++];
-        parts.push(...(await loadWindowSafe(heroId, mode, basic, from, to)));
+        parts.push(await (to < now - SETTLED ? settledWindow : windowRows)(heroId, mode, basic, from, to));
       }
     }),
   );
 
   const groups: Groups = new Map();
   for (const part of parts)
-    for (const [key, r] of part) {
+    for (const r of part) {
+      const key = r.order.join(">");
       const g = groups.get(key) ?? { order: r.order, matches: 0, wins: 0 };
       g.matches += r.matches;
       g.wins += r.wins;

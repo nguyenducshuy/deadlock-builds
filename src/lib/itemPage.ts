@@ -16,8 +16,9 @@ const loadByHero = unstable_cache(
   async (mode: StatsMode): Promise<Record<number, [number, number, number][]>> => {
     // Kết quả gốc ~1,7MB (quá giới hạn cache 2MB khi cộng thêm) → chỉ cache bản đã rút gọn
     const raw = await getAnalytics("/item-stats?bucket=hero", mode);
+    // Lỗi thì ném ra: unstable_cache không giữ lỗi, còn trả {} thì trang trang bị mất bảng tướng suốt 6 giờ
+    if (!Array.isArray(raw)) throw new Error("item-stats?bucket=hero lỗi");
     const out: Record<number, [number, number, number][]> = {};
-    if (!Array.isArray(raw)) return out;
     for (const r of raw as Raw[]) {
       const id = Number(r.item_id);
       const hero = Number(r.bucket);

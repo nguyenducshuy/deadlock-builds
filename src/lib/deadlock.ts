@@ -1,4 +1,5 @@
 import { unstable_cache } from "next/cache";
+import { after } from "next/server";
 import { matchModeOf, type StatsMode } from "./statsMode";
 import { cache } from "react";
 import vi from "@/data/vi.json";
@@ -281,20 +282,184 @@ const MIN_MATCHES = ["/item-stats", "/hero-counter-stats", "/hero-synergy-stats"
  * Không giới hạn số trận mỗi dòng (thứ tự nâng kỹ năng tự ghi min_matches và đọc phản hồi theo luồng: xem abilityMax.ts).
  */
 export async function getAnalytics(path: string, mode: StatsMode = "all"): Promise<unknown> {
-  try {
-    const res = await fetchAnalytics(path, mode, { next: { revalidate: 6 * 3600 } });
-    return await res.json();
-  } catch (err) {
-    console.error(`[deadlock-api] analytics ${path} lỗi:`, err);
-    return null;
+  const key = `${mode}|${path}`;
+  // Vừa lỗi thì chưa gọi lại ngay: deadlock-api đang quá tải, gọi dồn chỉ làm nặng thêm (mỗi lần 504 giữ database ~25 giây)
+  if ((failedAt.get(key) ?? 0) > Date.now() - FAIL_COOLDOWN_MS) return lastGood.get(key) ?? null;
+
+  // Nhiều lượt xem cùng lúc cần cùng số liệu → chỉ một lệnh gọi
+  let job = inflight.get(key);
+  if (!job) {
+    job = (async () => {
+      try {
+        const data = splitLane(path)
+          ? await getLaneMatchupSplit(path, mode)
+          : await (await fetchAnalytics(path, mode, { next: { revalidate: 6 * 3600 } })).json();
+        lastGood.set(key, data);
+        failedAt.delete(key);
+        return data;
+      } catch (err) {
+        failedAt.set(key, Date.now());
+        // Bảng đi đường thiếu vài khoảng thời gian vẫn hơn không có gì
+        const old = lastGood.get(key) ?? (err as { partial?: unknown }).partial;
+        console.error(`[deadlock-api] analytics ${path} lỗi${old !== undefined ? " (dùng số liệu lần trước)" : ""}:`, err);
+        return old ?? null;
+      } finally {
+        inflight.delete(key);
+      }
+    })();
+    inflight.set(key, job);
   }
+
+  // Cache trống (lần đầu sau khi hết hạn / deploy) mà deadlock-api chậm: không bắt người xem chờ quá WAIT_MS.
+  // Trả số liệu cũ (hoặc null) ngay, lệnh gọi vẫn chạy tiếp sau khi trả trang để điền cache cho lượt sau.
+  let timer: ReturnType<typeof setTimeout> | undefined;
+  const late = new Promise<typeof TIMEOUT>((r) => (timer = setTimeout(() => r(TIMEOUT), WAIT_MS)));
+  const first = await Promise.race([job, late]);
+  clearTimeout(timer);
+  if (first !== TIMEOUT) return first;
+  try {
+    after(job);
+  } catch {
+    // ngoài phạm vi request (vd trong unstable_cache): lệnh gọi vẫn chạy trong bộ nhớ máy chủ
+  }
+  console.warn(`[deadlock-api] analytics ${path} chậm quá ${WAIT_MS / 1000}s, trả số liệu cũ, tải tiếp ở nền`);
+  return lastGood.get(key) ?? null;
 }
+
+const TIMEOUT = Symbol("timeout");
+/** Chờ tối đa chừng này mỗi truy vấn khi dựng trang (giới hạn của Vercel là 60 giây cho cả trang) */
+const WAIT_MS = 12_000;
+/** Lỗi rồi thì 5 phút sau mới thử lại */
+const FAIL_COOLDOWN_MS = 5 * 60_000;
+const inflight = new Map<string, Promise<unknown>>();
+const failedAt = new Map<string, number>();
+
+/**
+ * Bản lấy được gần nhất của mỗi truy vấn (trong bộ nhớ máy chủ): cache fetch của Next chỉ giữ phản hồi 200 dưới 2MB,
+ * nên khi cache trống hoặc phản hồi quá lớn mà deadlock-api lỗi thì vẫn còn số liệu cũ để hiện.
+ */
+const lastGood = new Map<string, unknown>();
+
+/** Gộp trung bình / độ lệch chuẩn của nhiều phần (trọng số w) thành một */
+export function pool(parts: { w: number; mean: number; std: number }[]) {
+  const W = parts.reduce((s, p) => s + p.w, 0);
+  if (!W) return { mean: 0, std: 0 };
+  const mean = parts.reduce((s, p) => s + p.w * p.mean, 0) / W;
+  const ex2 = parts.reduce((s, p) => s + p.w * (p.std * p.std + p.mean * p.mean), 0) / W;
+  return { mean, std: Math.sqrt(Math.max(0, ex2 - mean * mean)) };
+}
+
+/**
+ * Chỉ chia truy vấn đi đường rộng (mọi cặp, hoặc một tướng đấu mọi cặp địch).
+ * Truy vấn hẹp của Tool (lọc 2+ tướng, hoặc lọc cả phe địch) nhẹ sẵn: chia ra chỉ nhân số lệnh gọi.
+ */
+const splitLane = (path: string) =>
+  path.startsWith("/lane-matchup-stats") && !/[?&]enemy_hero_ids=/.test(path) && !/[?&]hero_ids=\d+,\d+/.test(path);
+
+/** lane-matchup-stats gọi cả giai đoạn thì deadlock-api hay trả 504 (vd Infernus, tuần đầu sau bản 26-11) → chia khoảng 3 ngày */
+const LANE_WINDOW = 3 * 24 * 3600;
+const LANE_PARALLEL = 2;
+/** Khoảng ngắn nhất còn chia đôi khi 504 */
+const LANE_MIN_SPLIT = 12 * 3600;
+/** Khoảng đã kết thúc quá chừng này (trận về muộn đã đủ) thì không đổi nữa → cache lâu */
+const SETTLED = 2 * 24 * 3600;
+
+type LaneStat = { value: number; value_std: number; diff: number; diff_std: number };
+type LaneRow = Record<string, unknown> & { stats?: Record<string, LaneStat> };
+
+/**
+ * lane-matchup-stats theo từng khoảng 3 ngày (mốc cố định từ STATS_BASE nên URL mỗi khoảng không đổi, cache riêng),
+ * rồi gộp: cộng số trận / thắng, trung bình và độ lệch chuẩn gộp theo sample_matches.
+ * Khoảng đã xong cache 7 ngày, chỉ khoảng đang chạy làm mới mỗi 6 giờ → deadlock-api đỡ tải hẳn.
+ */
+async function getLaneMatchupSplit(path: string, mode: StatsMode): Promise<LaneRow[]> {
+  const now = Math.floor(Date.now() / 1000);
+  const sep = path.includes("?") ? "&" : "?";
+  const windows: [number, number][] = [];
+  for (let from = STATS_BASE; from <= now; from += LANE_WINDOW) windows.push([from, from + LANE_WINDOW - 1]);
+  // Khoảng lỗi 504 (quá giờ) thì chia đôi; khoảng nào xong là vào cache fetch ngay, lần sau chỉ tải lại khoảng còn lỗi
+  const loadRange = async (from: number, to: number): Promise<LaneRow[]> => {
+    try {
+      const res = await fetchAnalytics(`${path}${sep}min_unix_timestamp=${from}&max_unix_timestamp=${to}`, mode, {
+        next: { revalidate: to < now - SETTLED ? 7 * 24 * 3600 : 6 * 3600 },
+      });
+      const rows = await res.json();
+      return Array.isArray(rows) ? (rows as LaneRow[]) : [];
+    } catch (e) {
+      if ((e as { status?: number }).status !== 504 || to - from < LANE_MIN_SPLIT) throw e;
+      const mid = from + Math.floor((to - from) / 2);
+      return [...(await loadRange(from, mid)), ...(await loadRange(mid + 1, to))];
+    }
+  };
+  // Tối đa LANE_PARALLEL khoảng cùng lúc: gọi dồn cả 7 khoảng bảng lớn là deadlock-api trả 504 / 503
+  const parts: LaneRow[][] = [];
+  let failed: unknown = null;
+  let next = 0;
+  await Promise.all(
+    Array.from({ length: Math.min(LANE_PARALLEL, windows.length) }, async () => {
+      while (next < windows.length) {
+        const [from, to] = windows[next++];
+        try {
+          parts.push(await loadRange(from, to));
+        } catch (e) {
+          failed = e;
+        }
+      }
+    }),
+  );
+  if (failed && !parts.length) throw failed;
+
+  const n = (v: unknown) => (typeof v === "number" ? v : 0);
+  const groups = new Map<string, LaneRow[]>();
+  for (const r of parts.flat()) {
+    const key = JSON.stringify([r.assigned_lane, r.hero_ids, r.enemy_hero_ids, r.hero_id, r.enemy_hero_id]);
+    const g = groups.get(key);
+    if (g) g.push(r);
+    else groups.set(key, [r]);
+  }
+  const merged = [...groups.values()].map((g) => {
+    if (g.length === 1) return g[0];
+    const w = (r: LaneRow) => n(r.sample_matches);
+    const sampleSum = g.reduce((s, r) => s + w(r), 0);
+    const avg = (f: (r: LaneRow) => number) => (sampleSum ? g.reduce((s, r) => s + w(r) * f(r), 0) / sampleSum : 0);
+    const out: LaneRow = { ...g[0] };
+    for (const k of ["wins", "matches_played", "sample_matches"]) out[k] = g.reduce((s, r) => s + n(r[k]), 0);
+    out.net_worth_diff = avg((r) => n(r.net_worth_diff));
+    const statKeys = new Set(g.flatMap((r) => Object.keys(r.stats ?? {})));
+    out.stats = Object.fromEntries(
+      [...statKeys].map((k) => {
+        const has = g.filter((r) => r.stats?.[k]);
+        const v = pool(has.map((r) => ({ w: w(r), mean: r.stats![k].value, std: r.stats![k].value_std })));
+        const d = pool(has.map((r) => ({ w: w(r), mean: r.stats![k].diff, std: r.stats![k].diff_std })));
+        return [k, { value: v.mean, value_std: v.std, diff: d.mean, diff_std: d.std }];
+      }),
+    );
+    return out;
+  });
+  // Thiếu vài khoảng (deadlock-api lỗi): vẫn dùng được (trung bình trên ít trận hơn), nhưng báo lỗi để 5 phút sau tải lại khoảng thiếu
+  if (failed) throw Object.assign(new Error("lane-matchup-stats thiếu khoảng"), { cause: failed, partial: merged });
+  return merged;
+}
+
+/**
+ * Lỗi tạm đáng thử lại: database bận (503, trả về nhanh) / cổng lỗi (502).
+ * Không thử lại 504: mỗi lần 504 là database đã chạy ~25 giây rồi bỏ, gọi lại ngay chỉ làm quá tải thêm.
+ */
+const TRANSIENT = new Set([502, 503]);
+/** Chỉ thử lại khi lần gọi đầu chưa quá chừng này, để cả trang không vượt giới hạn 60 giây của Vercel */
+const RETRY_BUDGET_MS = 25_000;
 
 /**
  * Gọi analytics (mốc số liệu, chế độ chính, chế độ trận) và trả nguyên Response, ném lỗi nếu hỏng.
  * deadlock-api: tối đa 16 yêu cầu cùng lúc, quá thì trả 429 + Retry-After → tự xếp hàng và thử lại.
  */
-export async function fetchAnalytics(path: string, mode: StatsMode = "all", init?: RequestInit): Promise<Response> {
+export async function fetchAnalytics(
+  path: string,
+  mode: StatsMode = "all",
+  init?: RequestInit,
+  /** Tự thử lại khi gặp 502/503/504 (abilityMax tự xử lý nên tắt) */
+  retryTransient = true,
+): Promise<Response> {
   const since = await getStatsSince();
   const q = new URLSearchParams({ game_mode: "normal" });
   // Path tự ghi mốc thời gian (vd thứ tự nâng kỹ năng chia nhiều khoảng) thì giữ nguyên
@@ -302,11 +467,19 @@ export async function fetchAnalytics(path: string, mode: StatsMode = "all", init
   if (!path.includes("match_mode=")) q.set("match_mode", matchModeOf(mode));
   if (!path.includes("min_matches=") && MIN_MATCHES.some((e) => path.startsWith(e))) q.set("min_matches", "1");
   const url = `${ANALYTICS}${path}${path.includes("?") ? "&" : "?"}${q.toString().replace(/%2C/g, ",")}`;
+  const started = Date.now();
+  let busy = 0;
   for (let attempt = 0; ; attempt++) {
     const res = await limited(() => fetch(url, init));
     if (res.status === 429 && attempt < 5) {
       const wait = Number(res.headers.get("retry-after")) || 1;
       await new Promise((r) => setTimeout(r, wait * 1000 * (attempt + 1)));
+      continue;
+    }
+    // deadlock-api bận thì hay lỗi chập chờn: lần sau thường qua → thử lại tối đa 2 lần nếu còn thời gian
+    if (retryTransient && TRANSIENT.has(res.status) && busy < 2 && Date.now() - started < RETRY_BUDGET_MS) {
+      busy++;
+      await new Promise((r) => setTimeout(r, 2000 * busy));
       continue;
     }
     if (!res.ok) throw Object.assign(new Error(`HTTP ${res.status}`), { status: res.status });

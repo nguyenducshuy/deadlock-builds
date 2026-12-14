@@ -1,5 +1,5 @@
 import type { StatsMode } from "./statsMode";
-import { getAnalytics } from "./deadlock";
+import { getAnalytics, pool } from "./deadlock";
 import { LANES } from "./lanes";
 import { LANE_DRAW_SOULS, normCdf } from "./meta";
 
@@ -40,14 +40,6 @@ function statOf(r: Raw, k: string): RawStat {
 }
 
 /** Gộp các đường: trung bình có trọng số; độ lệch chuẩn gộp cả độ lệch giữa các đường */
-function pool(parts: { w: number; mean: number; std: number }[]) {
-  const W = parts.reduce((s, p) => s + p.w, 0);
-  if (!W) return { mean: 0, std: 0 };
-  const mean = parts.reduce((s, p) => s + p.w * p.mean, 0) / W;
-  const ex2 = parts.reduce((s, p) => s + p.w * (p.std * p.std + p.mean * p.mean), 0) / W;
-  return { mean, std: Math.sqrt(Math.max(0, ex2 - mean * mean)) };
-}
-
 type Acc = { lane: number; matches: number; wins: number; sample: number; stats: Record<string, RawStat> };
 
 function finish(a: Acc): LaneVs {

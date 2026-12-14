@@ -203,20 +203,24 @@ function duoRows(data: unknown, stat: string): DuoRow[] {
     .filter((r) => r.a && r.b && r.w > 0 && r.a !== r.b);
 }
 
+/**
+ * Một truy vấn đi đường cho mọi cặp tướng, đủ mọi chỉ số (trước gọi 3 lần riêng souls / sát thương / hạ gục…, mỗi lần quét lại cùng các trận).
+ * Dùng chung cho số liệu đi đường của tướng, biểu đồ cặp và bảng cặp đi đường ở tab Counter / Duo.
+ * deadlock-api chia theo khoảng thời gian rồi gộp (xem getLaneMatchupSplit).
+ */
+export const LANE_ALL = "/lane-matchup-stats?group_by=hero_ids&stats=net_worth,player_damage,kills,deaths,creep_kills,denies";
+
 /** Số liệu đi đường (phút 15) theo tướng; cache trong một lượt render (trang Meta và màn chọn tướng dùng chung) */
 const getLaneStats = cache(async (mode: StatsMode): Promise<Map<number, LaneStats>> => {
-  // Gọi lần lượt: gọi cùng lúc cả bảng nhiều chỉ số hay bị deadlock-api trả 504
-  const souls = await getAnalytics("/lane-matchup-stats?group_by=hero_ids&stats=net_worth", mode);
-  const dmg = await getAnalytics("/lane-matchup-stats?group_by=hero_ids&stats=player_damage", mode);
-  const kd = await getAnalytics("/lane-matchup-stats?group_by=hero_ids&stats=kills,deaths,creep_kills,denies", mode);
-  const sRows = duoRows(souls, "net_worth");
-  const dRows = duoRows(dmg, "player_damage");
+  const all = await getAnalytics(LANE_ALL, mode);
+  const sRows = duoRows(all, "net_worth");
+  const dRows = duoRows(all, "player_damage");
   const out = new Map<number, LaneStats>();
   if (!sRows.length) return out;
   const soulsBy = splitDuo(sRows.map((r) => ({ a: r.a, b: r.b, v: r.value, w: r.w })));
   const dmgBy = dRows.length ? splitDuo(dRows.map((r) => ({ a: r.a, b: r.b, v: r.value, w: r.w }))) : new Map<number, number>();
   const split15 = (stat: string) => {
-    const rs = duoRows(kd, stat);
+    const rs = duoRows(all, stat);
     return rs.length ? splitDuo(rs.map((r) => ({ a: r.a, b: r.b, v: r.value, w: r.w }))) : new Map<number, number>();
   };
   const killsBy = split15("kills");
@@ -371,11 +375,10 @@ export function duoKind(souls: number, extra: number): DuoKind {
 export async function getDuos(mode: StatsMode = "all"): Promise<Duo[]> {
   const [heroes, data] = await Promise.all([
     getHeroes(),
-    // Cùng URL với số liệu đi đường của tướng → dùng chung cache
-    getAnalytics("/lane-matchup-stats?group_by=hero_ids&stats=net_worth", mode),
+    // Cùng truy vấn với số liệu đi đường của tướng → dùng chung cache
+    getAnalytics(LANE_ALL, mode),
   ]);
-  // Gọi sau (gọi cùng lúc hay bị 504), cùng URL với số liệu đi đường của tướng
-  const dmg = duoRows(await getAnalytics("/lane-matchup-stats?group_by=hero_ids&stats=player_damage", mode), "player_damage");
+  const dmg = duoRows(data, "player_damage");
   const dmgBy = new Map(dmg.map((r) => [`${Math.min(r.a, r.b)}-${Math.max(r.a, r.b)}`, r]));
   const active = new Set(heroes.map((h) => h.id));
   const list = rows(data)
