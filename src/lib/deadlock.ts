@@ -296,7 +296,9 @@ export async function getAnalytics(path: string, mode: StatsMode = "all"): Promi
  */
 export async function fetchAnalytics(path: string, mode: StatsMode = "all", init?: RequestInit): Promise<Response> {
   const since = await getStatsSince();
-  const q = new URLSearchParams({ min_unix_timestamp: String(since), game_mode: "normal" });
+  const q = new URLSearchParams({ game_mode: "normal" });
+  // Path tự ghi mốc thời gian (vd thứ tự nâng kỹ năng chia nhiều khoảng) thì giữ nguyên
+  if (!path.includes("min_unix_timestamp=")) q.set("min_unix_timestamp", String(since));
   if (!path.includes("match_mode=")) q.set("match_mode", matchModeOf(mode));
   if (!path.includes("min_matches=") && MIN_MATCHES.some((e) => path.startsWith(e))) q.set("min_matches", "1");
   const url = `${ANALYTICS}${path}${path.includes("?") ? "&" : "?"}${q.toString().replace(/%2C/g, ",")}`;
@@ -307,7 +309,7 @@ export async function fetchAnalytics(path: string, mode: StatsMode = "all", init
       await new Promise((r) => setTimeout(r, wait * 1000 * (attempt + 1)));
       continue;
     }
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    if (!res.ok) throw Object.assign(new Error(`HTTP ${res.status}`), { status: res.status });
     return res;
   }
 }
