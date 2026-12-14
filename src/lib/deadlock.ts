@@ -1,6 +1,7 @@
 import { unstable_cache } from "next/cache";
 import { after } from "next/server";
 import { AsyncLocalStorage } from "node:async_hooks";
+import { memo } from "./memo";
 import { matchModeOf, type StatsMode } from "./statsMode";
 import { cache } from "react";
 import vi from "@/data/vi.json";
@@ -284,32 +285,27 @@ const MIN_MATCHES = ["/item-stats", "/hero-counter-stats", "/hero-synergy-stats"
  */
 export async function getAnalytics(path: string, mode: StatsMode = "all"): Promise<unknown> {
   const key = `${mode}|${path}`;
-  // Vừa lỗi thì chưa gọi lại ngay: deadlock-api đang quá tải, gọi dồn chỉ làm nặng thêm (mỗi lần 504 giữ database ~25 giây)
-  if ((failedAt.get(key) ?? 0) > Date.now() - FAIL_COOLDOWN_MS) return lastGood.get(key) ?? null;
-
-  // Nhiều lượt xem cùng lúc cần cùng số liệu → chỉ một lệnh gọi
-  let job = inflight.get(key);
-  if (!job) {
-    job = (async () => {
+  const warming = waitScope.getStore() !== undefined;
+  const cooling = (failedAt.get(key) ?? 0) > Date.now() - FAIL_COOLDOWN_MS;
+  // Đã có trong bộ nhớ: trả ngay, không đọc lại cache fetch (mỗi lần đọc là tải + parse lại hàng trăm KB → hàng MB mỗi trang).
+  // Cũ hơn MEMO_MS thì vẫn trả bản đang có và làm mới ở nền (kiểu stale-while-revalidate); /api/warm thì chờ làm mới xong
+  const good = lastGood.get(key);
+  if (good !== undefined) {
+    const stale = Date.now() - (goodAt.get(key) ?? 0) > MEMO_MS;
+    if (!stale || cooling) return good;
+    if (!warming) {
+      const bg = refreshAnalytics(key, path, mode);
       try {
-        const data = splitLane(path)
-          ? await getLaneMatchupSplit(path, mode)
-          : await (await fetchAnalytics(path, mode, { next: { revalidate: 6 * 3600 } })).json();
-        lastGood.set(key, data);
-        failedAt.delete(key);
-        return data;
-      } catch (err) {
-        failedAt.set(key, Date.now());
-        // Bảng đi đường thiếu vài khoảng thời gian vẫn hơn không có gì
-        const old = lastGood.get(key) ?? (err as { partial?: unknown }).partial;
-        console.error(`[deadlock-api] analytics ${path} lỗi${old !== undefined ? " (dùng số liệu lần trước)" : ""}:`, err);
-        return old ?? null;
-      } finally {
-        inflight.delete(key);
+        after(bg);
+      } catch {
+        // ngoài phạm vi request: vẫn chạy trong bộ nhớ máy chủ
       }
-    })();
-    inflight.set(key, job);
+      return good;
+    }
   }
+  // Vừa lỗi thì chưa gọi lại ngay: deadlock-api đang quá tải, gọi dồn chỉ làm nặng thêm (mỗi lần 504 giữ database ~25 giây)
+  if (cooling) return null;
+  const job = refreshAnalytics(key, path, mode);
 
   // Cache trống (lần đầu sau khi hết hạn / deploy) mà deadlock-api chậm: không bắt người xem chờ quá WAIT_MS.
   // Trả số liệu cũ (hoặc null) ngay, lệnh gọi vẫn chạy tiếp sau khi trả trang để điền cache cho lượt sau.
@@ -326,6 +322,34 @@ export async function getAnalytics(path: string, mode: StatsMode = "all"): Promi
   }
   console.warn(`[deadlock-api] analytics ${path} chậm quá ${waitMs / 1000}s, trả số liệu cũ, tải tiếp ở nền`);
   return lastGood.get(key) ?? null;
+}
+
+/** Tải (hoặc dùng chung lệnh đang chạy) một truy vấn analytics, cập nhật bản trong bộ nhớ */
+function refreshAnalytics(key: string, path: string, mode: StatsMode): Promise<unknown> {
+  // Nhiều lượt xem cùng lúc cần cùng số liệu → chỉ một lệnh gọi
+  let job = inflight.get(key);
+  if (job) return job;
+  job = (async () => {
+    try {
+      const data = splitLane(path)
+        ? await getLaneMatchupSplit(path, mode)
+        : await (await fetchAnalytics(path, mode, { next: { revalidate: 6 * 3600 } })).json();
+      lastGood.set(key, data);
+      goodAt.set(key, Date.now());
+      failedAt.delete(key);
+      return data;
+    } catch (err) {
+      failedAt.set(key, Date.now());
+      // Bảng đi đường thiếu vài khoảng thời gian vẫn hơn không có gì
+      const old = lastGood.get(key) ?? (err as { partial?: unknown }).partial;
+      console.error(`[deadlock-api] analytics ${path} lỗi${old !== undefined ? " (dùng số liệu lần trước)" : ""}:`, err);
+      return old ?? null;
+    } finally {
+      inflight.delete(key);
+    }
+  })();
+  inflight.set(key, job);
+  return job;
 }
 
 const TIMEOUT = Symbol("timeout");
@@ -345,6 +369,9 @@ const failedAt = new Map<string, number>();
  * nên khi cache trống hoặc phản hồi quá lớn mà deadlock-api lỗi thì vẫn còn số liệu cũ để hiện.
  */
 const lastGood = new Map<string, unknown>();
+const goodAt = new Map<string, number>();
+/** Số liệu trong bộ nhớ coi là mới trong chừng này; cũ hơn thì vẫn dùng, làm mới ở nền */
+const MEMO_MS = 10 * 60_000;
 
 /** Gộp trung bình / độ lệch chuẩn của nhiều phần (trọng số w) thành một */
 export function pool(parts: { w: number; mean: number; std: number }[]) {
@@ -564,7 +591,8 @@ async function heroItemRows(heroId: number, mode: StatsMode): Promise<unknown[] 
 }
 
 /** Tỉ lệ mua / thắng của từng trang bị, toàn bộ hoặc theo tướng */
-export const getItemUsage = cache(async (heroId?: number, mode: StatsMode = "all"): Promise<Map<number, UsageStat>> => {
+/** Giữ 1 phút trong bộ nhớ (memo.ts), chỉ khi có số liệu */
+export const getItemUsage = cache(memo(async (heroId?: number, mode: StatsMode = "all"): Promise<Map<number, UsageStat>> => {
   const [items, heroStats, shop] = await Promise.all([
     heroId ? heroItemRows(heroId, mode) : getAnalytics("/item-stats", mode),
     getAnalytics("/hero-stats", mode),
@@ -609,7 +637,7 @@ export const getItemUsage = cache(async (heroId?: number, mode: StatsMode = "all
     });
   }
   return usage;
-});
+}, 60_000, (r) => r.size > 0));
 
 export { withUsage } from "./usage";
 

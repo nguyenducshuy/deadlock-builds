@@ -1,3 +1,4 @@
+import { memo } from "./memo";
 import type { StatsMode } from "./statsMode";
 import { getAnalytics, getHeroes } from "./deadlock";
 import { getDuos, LANE_ALL, LANE_DRAW_SOULS, normCdf, type Duo } from "./meta";
@@ -50,7 +51,7 @@ const stat = (r: Num, k: string) => (r.stats as Num | undefined)?.[k] as Num | u
  * Số liệu counter / duo của một tướng từ deadlock-api (từ mốc số liệu bản 26-11; mọi rank, cả đánh thường).
  * Trong Deadlock mỗi đường có 2 người mỗi bên, nên số liệu đi đường là của cả cặp.
  */
-export async function getMatchups(heroId: number, mode: StatsMode = "all"): Promise<Matchups | null> {
+async function computeMatchups(heroId: number, mode: StatsMode = "all"): Promise<Matchups | null> {
   // Biểu đồ cặp (bảng đi đường của mọi cặp, gọi lâu nhất) chạy song song với các bảng dưới thay vì đợi chúng xong
   const duosP = getDuos(mode).catch((): Duo[] => []);
   const [heroes, counter, synergy, laneVsEnemy, laneDuo] = await Promise.all([
@@ -154,3 +155,6 @@ export async function getMatchups(heroId: number, mode: StatsMode = "all"): Prom
   const chart = (await duosP).filter((d) => d.a === heroId || d.b === heroId);
   return { counters, laneWins, laneDamage, bestDuos, laneWinDuos, damageDuos, chart };
 }
+
+/** Counter / Duo của một tướng, giữ 1 phút trong bộ nhớ (chỉ khi đủ bảng counter và đi đường) */
+export const getMatchups = memo(computeMatchups, 60_000, (r) => !!r && r.counters.length > 0 && r.laneWins.length > 0);

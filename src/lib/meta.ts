@@ -2,6 +2,7 @@ import { cache } from "react";
 import { getAnalytics, getHeroes } from "./deadlock";
 import type { StatsMode } from "./statsMode";
 import { heroPath } from "./slug";
+import { memo } from "./memo";
 
 import { duoLaneTierOf, duoTierOf, laneTierOf, tierOf, type Tier } from "./tiers";
 export { laneTierOf, tierOf, type Tier } from "./tiers";
@@ -103,7 +104,8 @@ export type HeroRates = {
 };
 
 /** Tỉ lệ thắng / chọn / cấm từng tướng (màn chọn tướng) */
-export const getHeroRates = cache(async (mode: StatsMode = "all"): Promise<Map<number, HeroRates>> => {
+// Giữ 1 phút trong bộ nhớ (memo.ts): trang chủ / trang tướng không tính lại mỗi lượt xem
+export const getHeroRates = cache(memo(async (mode: StatsMode = "all"): Promise<Map<number, HeroRates>> => {
   const [heroes, stats, bans, tiers, lane] = await Promise.all([
     getHeroes(),
     getAnalytics("/hero-stats", mode),
@@ -134,7 +136,7 @@ export const getHeroRates = cache(async (mode: StatsMode = "all"): Promise<Map<n
     });
   });
   return out;
-});
+}, 60_000, (r) => r.size > 0));
 
 /** Hàm phân phối chuẩn (xấp xỉ erf của Abramowitz–Stegun) */
 export function normCdf(x: number) {
@@ -259,7 +261,7 @@ const getLaneStats = cache(async (mode: StatsMode): Promise<Map<number, LaneStat
 });
 
 /** Toàn bộ số liệu trang Meta */
-export async function getMeta(mode: StatsMode = "all"): Promise<MetaHero[] | null> {
+async function computeMeta(mode: StatsMode = "all"): Promise<MetaHero[] | null> {
   const [heroes, stats, bans, tiers, lane, game] = await Promise.all([
     getHeroes(),
     getAnalytics("/hero-stats", mode),
@@ -372,7 +374,7 @@ export function duoKind(souls: number, extra: number): DuoKind {
  * Mỗi cặp: chênh souls với cặp địch ở phút 15 và tỉ lệ thắng cả trận. "Thắng hơn kỳ vọng" = tỉ lệ thắng
  * trừ đi tỉ lệ thắng mà lợi thế souls đó thường mang lại (hồi quy tuyến tính trên mọi cặp, trọng số số trận).
  */
-export async function getDuos(mode: StatsMode = "all"): Promise<Duo[]> {
+async function computeDuos(mode: StatsMode = "all"): Promise<Duo[]> {
   const [heroes, data] = await Promise.all([
     getHeroes(),
     // Cùng truy vấn với số liệu đi đường của tướng → dùng chung cache
@@ -439,3 +441,8 @@ export async function getDuos(mode: StatsMode = "all"): Promise<Duo[]> {
       };
     });
 }
+
+/** Toàn bộ số liệu trang Meta, giữ 1 phút trong bộ nhớ */
+export const getMeta = memo(computeMeta, 60_000, (r) => !!r?.length);
+/** Các cặp đi đường, giữ 1 phút trong bộ nhớ */
+export const getDuos = memo(computeDuos, 60_000, (r) => r.length > 0);
