@@ -1257,16 +1257,16 @@ function ItemPicker({
           list.length ? (
             <div key={t}>
               <p className="mb-1.5 text-xs font-bold text-text/50">Bậc {["I", "II", "III", "IV"][t]}</p>
-              {/* 4 cột, khe như trang Trang bị: ô đủ rộng (~80px) để ảnh, tên và bóng đổ không chồng lên nhau */}
-              <div className="grid grid-cols-4 gap-x-2.5 gap-y-3">
+              <div className="grid grid-cols-5 gap-x-1.5 gap-y-2">
                 {list.map((i) => {
                   const on = group.items.includes(i.id);
+                  const st = i.slot ? SLOT_STYLE[i.slot] : null;
                   const other = elsewhere.get(i.id);
                   const pct = pickPct(i.id);
                   const u = usage?.[i.id];
                   const delta = u && deltaOf(u);
                   return (
-                    <ItemHover key={i.id} item={i} className="block h-full" tapToOpen={false}>
+                    <ItemHover key={i.id} item={i} className="block" tapToOpen={false}>
                       <button
                         type="button"
                         onClick={() => onToggle(i.id)}
@@ -1282,23 +1282,32 @@ function ItemPicker({
                         }${pct ? `\n${pct} số trận của tướng mua món này (${games(u!.matches)})` : ""}${
                           u ? `\nThắng ${Math.round(u.win * 100)}% khi mua${delta ? ` (${delta.text} điểm so với khi không mua)` : ""}` : ""
                         }`}
-                        className={`relative flex h-full w-full flex-col ${on ? "" : other ? "opacity-45 hover:opacity-100" : "opacity-90 hover:opacity-100"}`}
+                        className={`relative grid aspect-square w-full place-items-center rounded-md border ${st?.border ?? "border-line"} ${st?.bg ?? ""} ${
+                          on ? "ring-2 ring-gold" : other ? "opacity-45 hover:opacity-100" : "opacity-85 hover:opacity-100"
+                        }`}
                       >
-                        {/* Ô như shop (trang Trang bị), giữ nguyên ảnh; không dải bậc vì bảng đã chia theo bậc */}
-                        <span className={`@container relative block flex-1 rounded-[3px] ${on ? "ring-2 ring-gold" : ""}`}>
-                          <ItemCardTile item={i} />
-                          {on && <span className="absolute right-0.5 top-0 z-20 text-xs font-black text-gold drop-shadow">✓</span>}
-                          {!on && other && <span className="absolute right-0.5 top-0 z-20 text-[10px] font-black text-white/80 drop-shadow">✓</span>}
-                        </span>
+                        {i.image && <img src={img(i.image, 96)} alt={i.name} loading="lazy" className="h-[70%] w-[70%] object-contain" />}
+                        {on && <span className="absolute right-0.5 top-0 text-xs font-black text-gold">✓</span>}
+                        {!on && other && <span className="absolute right-0.5 top-0 text-[10px] font-black text-text/70">✓</span>}
+                        {/* Trên trái: chênh lệch thắng khi mua / không mua; dưới trái: % mua; dưới phải: % thắng */}
+                        {delta && (
+                          <span className={`absolute left-0 top-0 rounded-br rounded-tl-md bg-black/75 px-0.5 text-[9px] font-bold leading-[12px] ${delta.cls}`}>
+                            {delta.text}
+                          </span>
+                        )}
+                        {pct && (
+                          <span className="absolute bottom-0 left-0 rounded-tr rounded-bl-md bg-black/75 px-0.5 text-[9px] font-bold leading-[12px] text-souls">
+                            {pct}
+                          </span>
+                        )}
                         {u && (
-                          // Dải số dưới thẻ: trái % mua, giữa chênh lệch thắng khi mua / không mua, phải % thắng
-                          <span className="pointer-events-none mt-1.5 flex items-center justify-between rounded bg-black/60 px-1 text-[9px] font-bold leading-[13px]">
-                            <span className="text-souls">{pct}</span>
-                            {delta && <span className={delta.cls}>{delta.text}</span>}
-                            <span className={winColor(u.win, true)}>{Math.round(u.win * 100)}%</span>
+                          <span className={`absolute bottom-0 right-0 rounded-tl rounded-br-md bg-black/75 px-0.5 text-[9px] font-bold leading-[12px] ${winColor(u.win, true)}`}>
+                            {Math.round(u.win * 100)}%
                           </span>
                         )}
                       </button>
+                      {/* Tên dưới icon: điện thoại không rê chuột xem tooltip được */}
+                      <span className="mt-0.5 line-clamp-2 break-words text-center text-[10px] leading-tight text-text/60">{i.name}</span>
                     </ItemHover>
                   );
                 })}
