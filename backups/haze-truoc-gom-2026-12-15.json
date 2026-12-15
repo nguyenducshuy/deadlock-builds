@@ -1,0 +1,994 @@
+{
+ "taken_at": "2026-12-15T02:44:36.092Z",
+ "count": 3,
+ "builds": [
+  {
+   "id": "e4dae4d2-f045-4910-b83d-4e94f2977e59",
+   "hero_id": 13,
+   "title": "Vũ Khúc Đạn Đạo · Gun",
+   "summary": "Haze ru ngủ mục tiêu, khoá chặt rồi xả đạn đến khi đối thủ tỉnh dậy ở bệ hồi sinh. Lối súng thuần, cuối game nhảy Vũ Điệu Đạn giữa đám đông là cả team địch nhảy theo.",
+   "notes": "Ý đồ: Haze sống bằng súng. Khóa Mục Tiêu lấy hai điểm đầu để mỗi viên đạn vào cùng một người càng lúc càng đau, sau đó Dao Gây Ngủ được max để bắt lẻ và thoát thân. Bom Khói cho tàng hình để vào vị trí, Vũ Điệu Đạn là chiêu dọn giao tranh.\n\nĐi lane: Rapid Rounds, Extended Magazine, Swift Striker là bộ ba bắn nhanh bắn lâu. Active Reload phút 8 cho nạp đạn chớp nhoáng nếu bấm đúng nhịp. Ưu tiên bắn đầu vì Khóa Mục Tiêu nhận ba cộng dồn mỗi phát trúng đầu.\n\nMốc sức mạnh: Titanic Magazine phút 11 rồi Tesla Bullets với Bullet Resist Shredder quanh phút 17 đến 19 làm súng cấu máu thật sự. Burst Fire phút 20 là cú nhảy vọt. Cuối game Ricochet và Capacitor biến Vũ Điệu Đạn thành máy xay.\n\nGiao tranh: Đứng ngoài rìa, chờ địch tung chiêu rồi mới vào. Dùng Bom Khói để tiếp cận góc chết, mục tiêu là carry và tướng mỏng. Vũ Điệu Đạn chỉ bật khi địch đứng gần nhau và chiêu khống chế của họ đã dùng, không thì bị choáng là hết nhảy.\n\nCombo & mẹo: Dao Gây Ngủ mục tiêu, bước tới bắn đầu để chồng Khóa Mục Tiêu, rồi xả. Muốn thoát thì Dao ru ngủ kẻ đuổi rồi Bom Khói chạy. Surge of Power gắn vào Dao Gây Ngủ, ném dao là có thêm tốc bắn. Silencer khi gặp tướng phép như Lady Geist hay Pocket. Gặp khống chế dày như Dynamo thì Unstoppable trước khi bật ult. Slowing Hex là món tuỳ chọn để giữ chân kẻ hay chạy.\n\nNâng kỹ năng: max Dao Gây Ngủ, rồi Bom Khói, rồi Khóa Mục Tiêu, rồi Vũ Điệu Đạn.\nKhông nên mua: Ricochet, Capacitor, Spirit Shielding (thắng thấp hơn món cùng giá).\nBuild gốc: Haze - Gun Build [55% WR] [tracklock.gg] (20.941 trận).\nSố liệu từ bản 26/11: 6,6% số trận của tướng dùng build này, thắng 54,6%.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 6,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      968099481,
+      668299740,
+      1548066885,
+      4104549924,
+      381961617
+     ],
+     "times": {
+      "381961617": "8",
+      "668299740": "4",
+      "968099481": "4",
+      "1548066885": "5",
+      "4104549924": "8"
+     },
+     "itemNotes": {
+      "381961617": "Bấm đúng nhịp là nạp đạn tức thì kèm tốc bắn, tay nhanh thì cực sướng.",
+      "668299740": "Tốc bắn rẻ, xả nhanh là chồng Khóa Mục Tiêu nhanh.",
+      "968099481": "Chút phép rẻ cho Dao Gây Ngủ đau hơn, Haze vẫn cần một ít phép.",
+      "1548066885": "Băng đạn dài để bắn đủ lâu, cộng dồn Khóa Mục Tiêu không bị ngắt.",
+      "4104549924": "Thêm tốc bắn, đổi máu ở lane bắt đầu áp đảo."
+     }
+    },
+    {
+     "h": 7,
+     "w": 6,
+     "x": 6,
+     "y": 0,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương súng",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [],
+     "imbue": {
+      "1292979587": 0
+     },
+     "items": [
+      2356412290,
+      1292979587,
+      2971868509,
+      811521119,
+      2739107182
+     ],
+     "times": {
+      "811521119": "19",
+      "1292979587": "17",
+      "2356412290": "11",
+      "2739107182": "20",
+      "2971868509": "17"
+     },
+     "itemNotes": {
+      "811521119": "Đạn có lúc giật điện lan sang người bên cạnh, cực hợp Vũ Điệu Đạn.",
+      "1292979587": "Gắn vào Dao Gây Ngủ: có phép vĩnh viễn, ném dao là được thêm tốc bắn để xả ngay sau.",
+      "2356412290": "Băng đạn to hơn nữa, Vũ Điệu Đạn ít phải dừng nạp.",
+      "2739107182": "Mốc sức mạnh lớn: trúng tướng là thêm tốc bắn và tốc chạy.",
+      "2971868509": "Trừ kháng đạn khi gây sát thương phép, mở đường cho băng đạn ngay sau dao."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 7,
+     "id": "mid-surv",
+     "name": "Giữa trận: trâu & hồi máu",
+     "note": "Đủ trâu để vào giao tranh.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3633614685,
+      1235347618,
+      499683006,
+      3585132399
+     ],
+     "times": {
+      "499683006": "14",
+      "1235347618": "13",
+      "3585132399": "16",
+      "3633614685": "7"
+     },
+     "itemNotes": {
+      "499683006": "Hút máu từ súng, bắn nhiều là hồi nhiều, ít phải về nhà.",
+      "1235347618": "Kháng đạn khi máu cao, gặp lane súng thì rất đáng.",
+      "3585132399": "Không dính đòn một lúc là hồi máu nhanh, ngồi chờ thời cơ giữa hai pha.",
+      "3633614685": "Máu rẻ để trụ lane, tránh bị cấu chết sớm."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 4,
+     "y": 7,
+     "id": "mid-mob",
+     "name": "Giữa trận: cơ động",
+     "note": "Chạy map, đuổi và thoát.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3399065363,
+      3403085434,
+      2447176615
+     ],
+     "times": {
+      "2447176615": "17",
+      "3399065363": "13",
+      "3403085434": "13"
+     },
+     "itemNotes": {
+      "2447176615": "Đỡ bị làm chậm, kẻ đuổi khó bắt kịp sau khi bạn ném dao.",
+      "3399065363": "Giày để xoay lane và rút lui khi Bom Khói đang hồi.",
+      "3403085434": "Thêm cơ động khi đang bắn, chạy vị trí dễ hơn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 5,
+     "x": 7,
+     "y": 7,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2480592370,
+      3696726732,
+      710436191,
+      1396247347,
+      1113837674
+     ],
+     "times": {
+      "710436191": "26",
+      "1113837674": "32",
+      "1396247347": "31",
+      "2480592370": "25",
+      "3696726732": "26"
+     },
+     "itemNotes": {
+      "710436191": "Phát đạn làm chậm mạnh, ghim chân mục tiêu trước khi xả.",
+      "1113837674": "Đạn chồng câm lặng, gặp tướng phép như Lady Geist hay Pocket thì mua.",
+      "1396247347": "Đạn có lúc được cường hoá, mỗi băng đạn đau thêm một nấc.",
+      "2480592370": "Đạn nảy sang kẻ gần đó, Vũ Điệu Đạn giữa đám đông là xay cả đội.",
+      "3696726732": "Đạn gây chảy máu theo phần trăm máu, tank cũng phải sợ."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 14,
+     "id": "alt",
+     "name": "Thay thế mạnh",
+     "note": "Thay thế tốt khi cuối trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3919289022,
+      1282141666
+     ],
+     "times": {
+      "1282141666": "34",
+      "3919289022": "32"
+     },
+     "itemNotes": {
+      "1282141666": "Đạn hút máu tối đa của địch, trận kéo dài là càng bắn càng trâu.",
+      "3919289022": "Phù phép vào một chiêu: dùng là nạp đầy đạn và đạn được cường hoá."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 3,
+     "y": 14,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3884003354,
+      2037039379
+     ],
+     "times": {
+      "2037039379": "35",
+      "3884003354": "32"
+     },
+     "itemNotes": {
+      "2037039379": "Đạn làm địch gây ít sát thương và bị giảm hồi, gặp đội hồi máu thì lên.",
+      "3884003354": "Trúng đầu là trừ kháng hai loại và cắt hồi, Haze bắn đầu nhiều nên rất hợp."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 6,
+     "y": 14,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2163598980,
+      951866250,
+      1955841979
+     ],
+     "times": {
+      "951866250": "35",
+      "1955841979": "36",
+      "2163598980": "28"
+     },
+     "itemNotes": {
+      "951866250": "Chặn một chiêu không đoán được, giữ Vũ Điệu Đạn không bị cắt.",
+      "1955841979": "Gặp khống chế phép như Paradox hay Lady Geist thì mua.",
+      "2163598980": "Gặp đội nhiều phép thì lên, máu thấp là có thêm kháng phép."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 14,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1250307611
+     ],
+     "times": {
+      "1250307611": "33"
+     },
+     "itemNotes": {
+      "1250307611": "Gặp làm chậm kiểu Vyper hay carry súng thì lên cho trâu."
+     }
+    },
+    {
+     "h": 7,
+     "w": 6,
+     "x": 0,
+     "y": 21,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      1047818222,
+      3357231760
+     ],
+     "times": {
+      "1047818222": "29",
+      "1644605047": "24",
+      "3357231760": "35"
+     },
+     "itemNotes": {
+      "1047818222": "Rút ngắn mọi hiệu ứng bất lợi, bớt thời gian bị giữ chân.",
+      "1644605047": "Có lá chắn mỗi khi bị choáng hay câm lặng, sống qua pha bắt lẻ.",
+      "3357231760": "Gặp khống chế dày như Dynamo thì bấm trước khi bật Vũ Điệu Đạn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 6,
+     "x": 6,
+     "y": 21,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2829638276,
+      1813726886,
+      1409190604,
+      787198704,
+      1055679805,
+      673001892
+     ],
+     "times": {
+      "673001892": "36",
+      "787198704": "29",
+      "1055679805": "30",
+      "1409190604": "18",
+      "1813726886": "16",
+      "2829638276": "6"
+     },
+     "itemNotes": {
+      "787198704": "Thêm phép và giảm hồi chiêu, dao và khói về nhanh hơn.",
+      "1813726886": "Làm chậm và khoá kỹ năng di chuyển, giữ chân kẻ hay chạy."
+     }
+    }
+   ],
+   "ability_order": [
+    2,
+    2,
+    0,
+    1,
+    2,
+    0,
+    3,
+    0,
+    0,
+    1,
+    1,
+    1,
+    2,
+    3,
+    3,
+    3
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-12T12:27:30.51754+00:00"
+  },
+  {
+   "id": "15a61600-fec8-4807-a983-0d67c75b11d4",
+   "hero_id": 13,
+   "title": "Lối Build Của Quỷ · Gun",
+   "summary": "Haze bản quỷ dữ: ru ngủ, làm chậm, rồi khoá mục tiêu bắn cho tới khi nó không còn đường chạy. Lối súng tốc bắn cao, tự trụ tốt, đi rình bắt lẻ cực khó chịu.",
+   "notes": "Ý đồ: Khóa Mục Tiêu lấy hai điểm đầu để đạn vào một người cứ thế đau lên, rồi Dao Gây Ngủ được max để bắt và thoát. Bom Khói để tàng hình vào vị trí, Vũ Điệu Đạn để dọn giao tranh. Đồ thiên về tốc bắn, hút máu và các món làm chậm để mục tiêu không thoát.\n\nĐi lane: Rapid Rounds mua đầu để bắn nhanh, Extra Health cho trâu thêm chút. Swift Striker phút 8 là cú nhảy sớm cực ngon. Active Reload cho nạp đạn chớp nhoáng nếu bấm đúng nhịp. Gặp lane súng thì Battle Vest, lane phép thì đổi sang Enchanter's Emblem.\n\nMốc sức mạnh: Slowing Hex phút 16 giúp chốt mạng sớm, sau đó Capacitor quanh phút 26 thay hẳn vai trò làm chậm. Surge of Power gắn vào Dao Gây Ngủ phút 17, ném dao là có thêm tốc bắn để xả ngay. Burst Fire phút 20 là mốc súng thật sự.\n\nGiao tranh: Đi vòng bằng Bom Khói, tìm carry hoặc tướng mỏng đứng lẻ. Dùng Fortitude để giữ máu khi đi rình. Vũ Điệu Đạn chỉ bật khi khống chế của địch đã dùng hết. Vampiric Burst bấm giữa giao tranh cho tốc bắn, đạn và hút máu.\n\nCombo & mẹo: Dao Gây Ngủ, Slowing Hex hoặc Capacitor để làm chậm, bắn đầu chồng Khóa Mục Tiêu rồi xả. Muốn rút thì dao kẻ đuổi rồi Bom Khói. Gặp đội tank thì Siphon Bullets, gặp Plated Armor thì Armor Piercer. Gặp phép dồn thì Spirit Resilience hoặc Spellbreaker, gặp khống chế dày thì Unstoppable.\n\nNâng kỹ năng: max Dao Gây Ngủ, rồi Bom Khói, rồi Khóa Mục Tiêu, rồi Vũ Điệu Đạn.\nKhông nên mua: Rebuttal, Bullet Resilience, Dispel Magic, Capacitor, Ricochet, Vampiric Burst (thắng thấp hơn món cùng giá).\nBuild gốc: THE DEMON BUILD - deadlocked.gg (35.844 trận).\nSố liệu từ bản 26/11: 11,3% số trận của tướng dùng build này, thắng 54,1%.",
+   "item_groups": [
+    {
+     "h": 10,
+     "w": 3,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      668299740,
+      968099481,
+      3633614685,
+      4104549924
+     ],
+     "times": {
+      "668299740": "4",
+      "968099481": "4",
+      "3633614685": "7",
+      "4104549924": "8"
+     },
+     "itemNotes": {
+      "668299740": "Tốc bắn rẻ ngay từ đầu, chồng Khóa Mục Tiêu nhanh hơn.",
+      "968099481": "Chút phép cho dao đau hơn, nền cho Surge of Power.",
+      "3633614685": "Máu rẻ để trụ lane, đỡ bị cấu chết sớm.",
+      "4104549924": "Cú nhảy sớm cực ngon, đổi máu ở lane áp đảo hẳn."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 3,
+     "y": 0,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương súng",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [],
+     "imbue": {
+      "1292979587": 0
+     },
+     "items": [
+      381961617,
+      1813726886,
+      1292979587,
+      2971868509,
+      2739107182
+     ],
+     "times": {
+      "381961617": "8",
+      "1292979587": "17",
+      "1813726886": "16",
+      "2739107182": "20",
+      "2971868509": "17"
+     },
+     "itemNotes": {
+      "381961617": "Bấm đúng nhịp là nạp xong ngay kèm tốc bắn, giữ nhịp xả đạn.",
+      "1292979587": "Gắn vào Dao Gây Ngủ: ném dao là có tốc bắn để xả ngay sau.",
+      "1813726886": "Làm chậm và khoá kỹ năng di chuyển để chốt mạng sớm, có Capacitor thì nhường chỗ.",
+      "2739107182": "Mốc súng thật sự, trúng là thêm tốc bắn và tốc chạy.",
+      "2971868509": "Dao trúng là trừ kháng đạn, băng đạn sau đó đau hơn."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 6,
+     "y": 0,
+     "id": "mid-surv",
+     "name": "Giữa trận: trâu & hồi máu",
+     "note": "Đủ trâu để vào giao tranh.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1235347618,
+      499683006,
+      3585132399
+     ],
+     "times": {
+      "499683006": "14",
+      "1235347618": "13",
+      "3585132399": "16"
+     },
+     "itemNotes": {
+      "499683006": "Hút máu từ súng, bắn nhiều là hồi nhiều.",
+      "1235347618": "Lane gặp súng thì cực mạnh khi còn khoẻ.",
+      "3585132399": "Giữ máu khoẻ khi đi rình bắt lẻ khắp bản đồ."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 9,
+     "y": 0,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      811521119,
+      2480592370,
+      710436191,
+      1055679805,
+      1113837674
+     ],
+     "times": {
+      "710436191": "26",
+      "811521119": "19",
+      "1055679805": "30",
+      "1113837674": "32",
+      "2480592370": "25"
+     },
+     "itemNotes": {
+      "710436191": "Phát đạn làm chậm mạnh, thay vai trò của Slowing Hex.",
+      "811521119": "Đạn giật điện lan sang kẻ bên cạnh, Vũ Điệu Đạn càng ác.",
+      "1055679805": "Bấm giữa giao tranh để có tốc bắn, đạn và hút máu.",
+      "1113837674": "Đạn chồng câm lặng, tướng phép bị khoá mồm.",
+      "2480592370": "Đạn nảy sang kẻ gần đó, ult giữa đám đông là xay cả đội."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 10,
+     "id": "alt",
+     "name": "Thay thế mạnh",
+     "note": "Thay thế tốt khi cuối trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2717651715,
+      3919289022
+     ],
+     "times": {
+      "2717651715": "28",
+      "3919289022": "32"
+     },
+     "itemNotes": {
+      "2717651715": "Kéo dài hiệu lực chiêu và đồ, ngủ lâu hơn, nhảy lâu hơn.",
+      "3919289022": "Phù phép vào một chiêu: dùng là nạp đầy và đạn được cường hoá."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 3,
+     "y": 10,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3696726732,
+      3884003354,
+      2037039379
+     ],
+     "times": {
+      "2037039379": "35",
+      "3696726732": "26",
+      "3884003354": "32"
+     },
+     "itemNotes": {
+      "2037039379": "Gặp đội hồi máu thì lên, địch gây ít sát thương hơn.",
+      "3696726732": "Đạn gây chảy máu theo phần trăm máu, tank cũng tụt.",
+      "3884003354": "Trúng đầu là trừ kháng hai loại và cắt hồi."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 6,
+     "y": 10,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2163598980,
+      951866250,
+      1955841979
+     ],
+     "times": {
+      "951866250": "35",
+      "1955841979": "36",
+      "2163598980": "28"
+     },
+     "itemNotes": {
+      "951866250": "Chặn một chiêu khống chế, giữ Vũ Điệu Đạn không bị cắt.",
+      "1955841979": "Gặp phép dồn nặng thì mua, đòn lớn đầu tiên bị giảm mạnh.",
+      "2163598980": "Gặp phép dồn thì lên, máu thấp có thêm kháng phép."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 10,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1250307611
+     ],
+     "times": {
+      "1250307611": "33"
+     },
+     "itemNotes": {
+      "1250307611": "Gặp carry súng hay làm chậm nhiều thì lên cho trâu."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 17,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      1047818222,
+      3357231760
+     ],
+     "times": {
+      "1047818222": "29",
+      "1644605047": "24",
+      "3357231760": "35"
+     },
+     "itemNotes": {
+      "1047818222": "Gặp khống chế dày hay sát thương theo thời gian thì mua.",
+      "1644605047": "Có lá chắn khi bị choáng hay câm lặng.",
+      "3357231760": "Gặp khống chế dày thì bấm trước khi vào Vũ Điệu Đạn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 8,
+     "x": 4,
+     "y": 17,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2829638276,
+      2356412290,
+      3403085434,
+      1409190604,
+      3077079169,
+      787198704,
+      1396247347,
+      1282141666,
+      673001892
+     ],
+     "times": {
+      "673001892": "36",
+      "787198704": "29",
+      "1282141666": "34",
+      "1396247347": "31",
+      "1409190604": "18",
+      "2356412290": "11",
+      "2829638276": "6",
+      "3077079169": "21",
+      "3403085434": "13"
+     },
+     "itemNotes": {
+      "673001892": "Gặp Plated Armor hay kháng đạn dày thì đạn xuyên giáp.",
+      "1282141666": "Gặp tank thì mua, càng bắn càng hút máu tối đa của chúng.",
+      "1396247347": "Đạn có lúc được cường hoá, mỗi băng đạn đau thêm.",
+      "2829638276": "Hồi máu rẻ khi lane khó.",
+      "3077079169": "Đạn bay nhanh, last hit và ăn linh hồn ở lane dễ hơn."
+     }
+    }
+   ],
+   "ability_order": [
+    2,
+    2,
+    0,
+    1,
+    2,
+    0,
+    3,
+    0,
+    0,
+    1,
+    1,
+    1,
+    2,
+    3,
+    3,
+    3
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-12T12:27:30.042527+00:00"
+  },
+  {
+   "id": "50ee91dc-3c14-479f-94ff-306963ad168f",
+   "hero_id": 13,
+   "title": "★ Ngủ Ngon Mơ Đẹp Nha · Gun",
+   "summary": "Haze cầm súng đứng xa, khóa mục tiêu rồi xả đạn không ngừng. Đồ dồn tốc bắn và đạn hiệu ứng, cuối trận vào Vũ Điệu Đạn là cả team địch nhảy theo nhạc.",
+   "notes": "Ý đồ: Đây là Haze thuần súng. Bạn không cần lao vào mặt ai cả, cứ đứng tầm vừa, bám một mục tiêu và bắn cho tới khi nó bay màu. Mở Khóa Mục Tiêu sớm, sau đó dồn Dao Gây Ngủ lên tối đa trước, Bom Khói theo sau, Vũ Điệu Đạn nâng cuối.\n\nĐi lane: Extra Spirit với Rapid Rounds cho phát dao và đạn có lực ngay từ đầu. Active Reload là món để cấu máu: nạp đạn đúng nhịp là bắn tiếp liền, đổi máu với đối thủ cực sướng, đi farm bãi quái cũng đỡ mệt. Swift Striker chốt khung lane cho tốc bắn.\n\nMốc sức mạnh: Tesla Bullets tới sau thì đạn lan điện sang đứa đứng cạnh. Burst Fire quanh giữa trận là lúc Haze bắt đầu chạy nhảy bắn như máy khâu. Cuối trận có Ricochet với Silencer là lúc vào giao tranh tổng thật sự nguy hiểm.\n\nGiao tranh: Đứng sau tuyến đầu, chọn đứa máu giấy hoặc đứa đang gây sát thương chính. Ném Dao Gây Ngủ vào mục tiêu nguy hiểm để nó ngủ trong lúc bạn xử đứa khác. Bom Khói để vào vị trí hoặc rút, đừng dùng bừa. Bị tướng phép dồn thì nhìn khung kháng phép, bị súng bắn nát thì Juggernaut.\n\nCombo & mẹo: Dao Gây Ngủ ru ngủ, bắn vài viên dựng cộng dồn Khóa Mục Tiêu, cố trúng đầu để cộng nhanh, rồi mới bung Vũ Điệu Đạn giữa đám đông. Surge of Power phù phép vào Dao Gây Ngủ để mỗi lần ném lại có thêm tốc bắn. Địch hồi máu nhiều thì ưu tiên Silencer và Inhibitor trước, Crippling Headshot để xé kháng và cắt hồi khi đội địch trâu.\n\nNâng kỹ năng: max Dao Gây Ngủ, rồi Bom Khói, rồi Khóa Mục Tiêu, rồi Vũ Điệu Đạn.\nHết ô thì bán theo thứ tự: Slowing Hex, Swift Striker, Battle Vest.\nKhông nên mua: Spirit Shielding, Capacitor, Fury Trance, Metal Skin, Ricochet, Vampiric Burst, Plated Armor, Slowing Bullets, Opening Rounds, Restorative Shot, Healing Rite, Rusted Barrel (thắng thấp hơn món cùng giá).\nBuild gốc: Parzelion's Haze Build (50.216 trận).\nSố liệu từ bản 26/11: 15,8% số trận của tướng dùng build này, thắng 56,1%.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 6,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      4104549924
+     ],
+     "imbue": {},
+     "items": [
+      968099481,
+      668299740,
+      3633614685,
+      4104549924,
+      381961617
+     ],
+     "times": {
+      "381961617": "8",
+      "668299740": "4",
+      "968099481": "4",
+      "3633614685": "7",
+      "4104549924": "8"
+     },
+     "itemNotes": {
+      "381961617": "Nạp đạn đúng nhịp là bắn tiếp ngay, đổi máu ở lane và dọn bãi quái nhẹ nhàng hơn hẳn.",
+      "668299740": "Tốc bắn rẻ, món đầu tiên cho một Haze sống bằng súng.",
+      "968099481": "Chút sức mạnh phép đầu game để Dao Gây Ngủ ném ra có lực, cấu máu ở lane dễ hơn.",
+      "3633614685": "Thêm máu cho đỡ bay màu khi bị bắt lẻ ở lane.",
+      "4104549924": "Tốc bắn và băng đạn, chốt khung lane để Khóa Mục Tiêu cộng dồn nhanh."
+     }
+    },
+    {
+     "h": 7,
+     "w": 6,
+     "x": 6,
+     "y": 0,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương súng",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [
+      1813726886
+     ],
+     "imbue": {
+      "1292979587": 0
+     },
+     "items": [
+      1813726886,
+      1292979587,
+      811521119,
+      2739107182,
+      3776945997
+     ],
+     "times": {
+      "811521119": "19",
+      "1292979587": "17",
+      "1813726886": "16",
+      "2739107182": "20",
+      "3776945997": "22"
+     },
+     "itemNotes": {
+      "811521119": "Đạn giật điện lan sang đứa đứng cạnh, dọn lính và đánh cụm sướng hơn.",
+      "1292979587": "Phù phép vào Dao Gây Ngủ: mỗi lần ném dao là có thêm tốc bắn để xả đạn liền tay.",
+      "1813726886": "Làm chậm và khóa đồ di chuyển, giữ mục tiêu đứng yên cho bạn bắn cho đã.",
+      "2739107182": "Đạn trúng là tăng tốc bắn và tốc chạy, mốc giữa trận để Haze vừa chạy vừa bắn.",
+      "3776945997": "Thêm lượt dùng cho chiêu, có thêm dao hoặc thêm khói khi cần thoát."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 7,
+     "id": "mid-surv",
+     "name": "Giữa trận: trâu & hồi máu",
+     "note": "Đủ trâu để vào giao tranh.",
+     "sell": [
+      1235347618
+     ],
+     "imbue": {},
+     "items": [
+      1235347618,
+      3585132399
+     ],
+     "times": {
+      "1235347618": "13",
+      "3585132399": "16"
+     },
+     "itemNotes": {
+      "1235347618": "Còn khỏe thì có thêm kháng, đủ trụ để đứng bắn lâu hơn.",
+      "3585132399": "Đứng ngoài chiến đấu một lúc là hồi máu nhanh, hợp kiểu bắn rồi lùi của Haze."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 3,
+     "y": 7,
+     "id": "mid-mob",
+     "name": "Giữa trận: cơ động",
+     "note": "Chạy map, đuổi và thoát.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3399065363,
+      3403085434,
+      2447176615
+     ],
+     "times": {
+      "2447176615": "17",
+      "3399065363": "13",
+      "3403085434": "13"
+     },
+     "itemNotes": {
+      "2447176615": "Bớt bị làm chậm, Haze không bị thả diều khi đang đứng bắn.",
+      "3399065363": "Tốc chạy rẻ để đi farm và xoay map, sau nâng lên Enduring Speed.",
+      "3403085434": "Tốc chạy cho Haze xoay lane, đuổi người và chạy khỏi giao tranh xấu."
+     }
+    },
+    {
+     "h": 7,
+     "w": 6,
+     "x": 6,
+     "y": 7,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2971868509,
+      2480592370,
+      710436191,
+      2163598980,
+      787198704,
+      1113837674
+     ],
+     "times": {
+      "710436191": "26",
+      "787198704": "29",
+      "1113837674": "32",
+      "2163598980": "28",
+      "2480592370": "25",
+      "2971868509": "17"
+     },
+     "itemNotes": {
+      "710436191": "Phát bắn làm chậm mạnh và chặn thể lực, bắt được đứa định chạy.",
+      "787198704": "Nạp lượt chiêu nhanh hơn, Dao Gây Ngủ và Bom Khói quay vòng liên tục.",
+      "1113837674": "Đạn tích câm lặng, khóa chiêu của đứa đang dí bạn. Nên mua trước Crippling Headshot.",
+      "2163598980": "Kháng phép khi tụt máu, đỡ những pha dồn chiêu bất ngờ.",
+      "2480592370": "Đạn nảy sang đứa bên cạnh, Vũ Điệu Đạn giữa đám đông thành mưa đạn thật sự.",
+      "2971868509": "Đạn gây sát thương là giảm kháng đạn của địch, cả team bắn đau hơn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 14,
+     "id": "alt",
+     "name": "Thay thế mạnh",
+     "note": "Thay thế tốt khi cuối trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2226497419
+     ],
+     "times": {
+      "2226497419": "31"
+     },
+     "itemNotes": {
+      "2226497419": "Bắn trúng tích năng lượng ra tốc bắn, sức mạnh phép và hút máu phép, thay vào khi cuối trận đủ tiền."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 3,
+     "y": 14,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3696726732,
+      3884003354,
+      2037039379
+     ],
+     "times": {
+      "2037039379": "35",
+      "3696726732": "26",
+      "3884003354": "32"
+     },
+     "itemNotes": {
+      "2037039379": "Đạn làm địch đánh yếu đi và hồi ít đi, ngon khi gặp tướng súng mạnh.",
+      "3696726732": "Đạn gây chảy máu theo máu tối đa, xử tank béo và cắt hồi máu sớm.",
+      "3884003354": "Trúng đầu là xé kháng và cắt hồi máu. Mua khi địch dày kháng hoặc hồi nhiều."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 6,
+     "y": 14,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1414025773,
+      951866250,
+      1955841979
+     ],
+     "times": {
+      "951866250": "35",
+      "1414025773": "27",
+      "1955841979": "36"
+     },
+     "itemNotes": {
+      "951866250": "Lên khi bị tướng phép đuổi đánh liên tục, cho thêm lớp chống chịu.",
+      "1414025773": "Gạt đúng lúc là chặn trọn một chiêu hoặc món khống chế đang bay vào.",
+      "1955841979": "Cú dồn phép lớn tiếp theo bị giảm mạnh, chống mấy pha one-shot bằng chiêu."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 14,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1250307611
+     ],
+     "times": {
+      "1250307611": "33"
+     },
+     "itemNotes": {
+      "1250307611": "Gặp đội toàn súng bắn nát thì lên, cho Haze trụ lại trong giao tranh."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 21,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      1047818222,
+      3357231760
+     ],
+     "times": {
+      "1047818222": "29",
+      "1644605047": "24",
+      "3357231760": "35"
+     },
+     "itemNotes": {
+      "1047818222": "Rút ngắn mọi hiệu ứng bất lợi, mảnh rẻ khi gặp nhiều khống chế.",
+      "1644605047": "Dính choáng hay câm lặng là có lá chắn ngay, sống sót qua pha mở giao tranh.",
+      "3357231760": "Bấm ngay khi bị khống chế để miễn nhiễm, Vũ Điệu Đạn không bị cắt ngang."
+     }
+    },
+    {
+     "h": 7,
+     "w": 8,
+     "x": 4,
+     "y": 21,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2829638276,
+      2356412290,
+      499683006,
+      1409190604,
+      1055679805,
+      1396247347,
+      3919289022,
+      1282141666,
+      673001892
+     ],
+     "times": {
+      "499683006": "14",
+      "673001892": "36",
+      "1055679805": "30",
+      "1282141666": "34",
+      "1396247347": "31",
+      "1409190604": "18",
+      "2356412290": "11",
+      "2829638276": "6",
+      "3919289022": "32"
+     },
+     "itemNotes": {
+      "499683006": "Hút máu từ đạn, bắn là hồi, đánh lâu không cần về nhà.",
+      "673001892": "Đạn bỏ qua kháng đạn, mua khi địch lên giáp chống súng dày.",
+      "1055679805": "Hút máu đạn bản lớn, cho Haze sống dai trong giao tranh tổng.",
+      "1282141666": "Bắn trúng tướng là hút máu tối đa của nó, càng đánh lâu bạn càng trâu.",
+      "2829638276": "Hồi máu dần cho lane dài, mua khi bị cấu máu nhiều."
+     }
+    }
+   ],
+   "ability_order": [
+    2,
+    2,
+    0,
+    1,
+    2,
+    0,
+    3,
+    0,
+    0,
+    1,
+    1,
+    1,
+    2,
+    3,
+    3,
+    3
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-12T12:27:29.355992+00:00"
+  }
+ ]
+}
