@@ -5,7 +5,7 @@ import { img } from "@/lib/img";
 import { BOARD_COLS, BOARD_ROW, type Item, type ItemGroup, type Slot, type UsageStat } from "@/lib/types";
 import { Hover } from "../Hover";
 import { SLOT_STYLE } from "../ItemIcon";
-import { ItemTile as ItemCardTile } from "../ItemCard";
+import { ItemTile as ItemCardTile, winColor } from "../ItemCard";
 import { ItemHover, ItemTooltip } from "../ItemTooltip";
 import { SoulIcon } from "../tooltips";
 import { games } from "@/lib/usage";
@@ -1153,6 +1153,13 @@ function ItemPicker({
     const p = usage?.[id]?.pick;
     return p == null ? null : `${Math.round(p * 100)}%`;
   };
+  /** Chênh lệch tỉ lệ thắng khi mua so với khi không mua (điểm %), vd "+2,3" / "−1,5" */
+  const deltaOf = (u: UsageStat) => {
+    if (u.winNo == null) return null;
+    const d = (u.win - u.winNo) * 100;
+    const s = Math.abs(d).toLocaleString("vi-VN", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+    return { text: `${d >= 0 ? "+" : "−"}${s}`, cls: d >= 1 ? "text-[#8fe07a]" : d <= -1 ? "text-[#ff8a7a]" : "text-text/70" };
+  };
 
   // Đẩy trang sang trái bằng bề rộng bảng (màn rộng) để khung bên phải không bị che
   useEffect(() => {
@@ -1253,11 +1260,12 @@ function ItemPicker({
               <div className="grid grid-cols-5 gap-x-1.5 gap-y-2">
                 {list.map((i) => {
                   const on = group.items.includes(i.id);
-                  const st = i.slot ? SLOT_STYLE[i.slot] : null;
                   const other = elsewhere.get(i.id);
                   const pct = pickPct(i.id);
+                  const u = usage?.[i.id];
+                  const delta = u && deltaOf(u);
                   return (
-                    <ItemHover key={i.id} item={i} className="block" tapToOpen={false}>
+                    <ItemHover key={i.id} item={i} className="block h-full" tapToOpen={false}>
                       <button
                         type="button"
                         onClick={() => onToggle(i.id)}
@@ -1270,22 +1278,26 @@ function ItemPicker({
                         onDragEnd={() => onDragItem(null)}
                         title={`${on ? "Bấm để bỏ khỏi khung" : "Bấm để lắp vào khung đang chọn"} · kéo thả vào khung bất kỳ${
                           other ? `\nĐã có ở: ${other.join(", ")}` : ""
-                        }${pct ? `\n${pct} số trận của tướng mua món này (${games(usage![i.id].matches)})` : ""}`}
-                        className={`relative grid aspect-square w-full place-items-center rounded-md border ${st?.border ?? "border-line"} ${st?.bg ?? ""} ${
-                          on ? "ring-2 ring-gold" : other ? "opacity-45 hover:opacity-100" : "opacity-85 hover:opacity-100"
+                        }${pct ? `\n${pct} số trận của tướng mua món này (${games(u!.matches)})` : ""}${
+                          u ? `\nThắng ${Math.round(u.win * 100)}% khi mua${delta ? ` (${delta.text} điểm so với khi không mua)` : ""}` : ""
+                        }`}
+                        className={`@container relative block h-full w-full rounded-[3px] ${
+                          on ? "ring-2 ring-gold" : other ? "opacity-45 hover:opacity-100" : "opacity-90 hover:opacity-100"
                         }`}
                       >
-                        {i.image && <img src={img(i.image, 96)} alt={i.name} loading="lazy" className="h-[70%] w-[70%] object-contain" />}
-                        {on && <span className="absolute right-0.5 top-0 text-xs font-black text-gold">✓</span>}
-                        {!on && other && <span className="absolute right-0.5 top-0 text-[10px] font-black text-text/70">✓</span>}
-                        {pct && (
-                          <span className="absolute bottom-0 left-0 rounded-tr rounded-bl-md bg-black/75 px-0.5 text-[9px] font-bold leading-[12px] text-souls">
-                            {pct}
+                        {/* Ô như shop (trang Trang bị); không dải bậc vì bảng đã chia theo bậc */}
+                        <ItemCardTile item={i} />
+                        {on && <span className="absolute right-0.5 top-0 z-20 text-xs font-black text-gold drop-shadow">✓</span>}
+                        {!on && other && <span className="absolute right-0.5 top-0 z-20 text-[10px] font-black text-white/80 drop-shadow">✓</span>}
+                        {u && (
+                          // Dải số dưới ảnh: trái % mua, giữa chênh lệch thắng khi mua / không mua, phải % thắng
+                          <span className="pointer-events-none absolute inset-x-0 z-20 flex items-center justify-between bg-black/75 px-0.5 text-[9px] font-bold leading-[12px] [top:calc(100cqw-12px)]">
+                            <span className="text-souls">{pct}</span>
+                            {delta && <span className={delta.cls}>{delta.text}</span>}
+                            <span className={winColor(u.win, true)}>{Math.round(u.win * 100)}%</span>
                           </span>
                         )}
                       </button>
-                      {/* Tên dưới icon: điện thoại không rê chuột xem tooltip được */}
-                      <span className="mt-0.5 line-clamp-2 break-words text-center text-[10px] leading-tight text-text/60">{i.name}</span>
                     </ItemHover>
                   );
                 })}
