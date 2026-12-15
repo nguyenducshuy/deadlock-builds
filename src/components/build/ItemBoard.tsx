@@ -1257,7 +1257,8 @@ function ItemPicker({
           list.length ? (
             <div key={t}>
               <p className="mb-1.5 text-xs font-bold text-text/50">Bậc {["I", "II", "III", "IV"][t]}</p>
-              <div className="grid grid-cols-5 gap-x-1.5 gap-y-2">
+              {/* 4 cột, khe như trang Trang bị: ô đủ rộng (~80px) để ảnh, tên và bóng đổ không chồng lên nhau */}
+              <div className="grid grid-cols-4 gap-x-2.5 gap-y-3">
                 {list.map((i) => {
                   const on = group.items.includes(i.id);
                   const other = elsewhere.get(i.id);
@@ -1281,17 +1282,17 @@ function ItemPicker({
                         }${pct ? `\n${pct} số trận của tướng mua món này (${games(u!.matches)})` : ""}${
                           u ? `\nThắng ${Math.round(u.win * 100)}% khi mua${delta ? ` (${delta.text} điểm so với khi không mua)` : ""}` : ""
                         }`}
-                        className={`@container relative block h-full w-full rounded-[3px] ${
-                          on ? "ring-2 ring-gold" : other ? "opacity-45 hover:opacity-100" : "opacity-90 hover:opacity-100"
-                        }`}
+                        className={`relative flex h-full w-full flex-col ${on ? "" : other ? "opacity-45 hover:opacity-100" : "opacity-90 hover:opacity-100"}`}
                       >
-                        {/* Ô như shop (trang Trang bị); không dải bậc vì bảng đã chia theo bậc */}
-                        <ItemCardTile item={i} />
-                        {on && <span className="absolute right-0.5 top-0 z-20 text-xs font-black text-gold drop-shadow">✓</span>}
-                        {!on && other && <span className="absolute right-0.5 top-0 z-20 text-[10px] font-black text-white/80 drop-shadow">✓</span>}
+                        {/* Ô như shop (trang Trang bị), giữ nguyên ảnh; không dải bậc vì bảng đã chia theo bậc */}
+                        <span className={`@container relative block flex-1 rounded-[3px] ${on ? "ring-2 ring-gold" : ""}`}>
+                          <ItemCardTile item={i} />
+                          {on && <span className="absolute right-0.5 top-0 z-20 text-xs font-black text-gold drop-shadow">✓</span>}
+                          {!on && other && <span className="absolute right-0.5 top-0 z-20 text-[10px] font-black text-white/80 drop-shadow">✓</span>}
+                        </span>
                         {u && (
-                          // Dải số dưới ảnh: trái % mua, giữa chênh lệch thắng khi mua / không mua, phải % thắng
-                          <span className="pointer-events-none absolute inset-x-0 z-20 flex items-center justify-between bg-black/75 px-0.5 text-[9px] font-bold leading-[12px] [top:calc(100cqw-12px)]">
+                          // Dải số dưới thẻ: trái % mua, giữa chênh lệch thắng khi mua / không mua, phải % thắng
+                          <span className="pointer-events-none mt-1.5 flex items-center justify-between rounded bg-black/60 px-1 text-[9px] font-bold leading-[13px]">
                             <span className="text-souls">{pct}</span>
                             {delta && <span className={delta.cls}>{delta.text}</span>}
                             <span className={winColor(u.win, true)}>{Math.round(u.win * 100)}%</span>
