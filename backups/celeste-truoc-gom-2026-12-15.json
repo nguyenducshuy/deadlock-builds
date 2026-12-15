@@ -1,0 +1,1259 @@
+{
+ "taken_at": "2026-12-15T07:56:06.822Z",
+ "count": 4,
+ "builds": [
+  {
+   "id": "fa04762e-dc38-4ced-ad33-b2d8d3de9181",
+   "hero_id": 81,
+   "title": "Celeste Kiểu Oses · AP",
+   "summary": "Celeste phép thuần kiểu Oses: Dao Găm Rực Rỡ rơi từ trời xuống liên tục, Lăng Kính Hộ Vệ dày cộm, đứng giữa giao tranh như đèn sân khấu, ai lại gần là chói mắt và mất máu.",
+   "notes": "Ý đồ: Lối AP này dồn Dao Găm Rực Rỡ trước, vì mỗi lần trúng tướng Celeste nhận cộng dồn tăng sát thương phép, đánh càng lâu càng đau. Lăng Kính Hộ Vệ được nâng đầy ngay sau, lá chắn dày để đứng gần, vỡ ra là câm lặng kẻ đứng sát. Torment Pulse thêm một nguồn đốt máu khi đứng gần.\n\nĐi lane: Extra Regen để trụ, High-Velocity Rounds cho đạn dễ trúng. Mystic Expansion phút 8 nên phù phép vào Dao Găm Rực Rỡ cho vùng nổ rộng, dọn lính và cấu cùng lúc. Mystic Burst làm mỗi cú nổ to hơn. Luồng Sáng Hút Hồn mở một điểm để có hút máu phép.\n\nMốc sức mạnh: Grit, Torment Pulse, Spirit Shielding quanh phút 9 đến 16 cho Celeste đủ cứng để đứng tầm gần. Spirit Lifesteal phút 18 giúp hồi máu đều. Greater Expansion phút 21 và Mystic Vulnerability phút 23 là lúc vùng dao găm phủ cả giao tranh.\n\nGiao tranh: Đứng ở rìa giao tranh, gần đủ để Torment Pulse chạm hai người. Bật Lăng Kính Hộ Vệ trước khi bị dồn, lá chắn vỡ là câm lặng cả đám. Gọi Dao Găm Rực Rỡ lên chỗ địch tụ, ưu tiên tướng đứng yên lâu. Ma Cầu Định Vị để cắt đường lướt của kẻ chạy.\n\nCombo & mẹo: Luồng Sáng Hút Hồn mở pha, Dao Găm Rực Rỡ ngay chân mục tiêu, Lăng Kính Hộ Vệ khi bị lao vào, Ma Cầu Định Vị chốt. Spellslinger cuối game cho mỗi lần dùng chiêu thêm tốc bắn. Cold Front lên Arctic Blast nếu cần giữ người trong vùng nổ. Gặp đội súng thì Weapon Shielding sớm, Plated Armor sau. Gặp phép rải đều thì Witchmail. Cần ô cho đồ bấm lớn hơn thì tác giả sẵn sàng bán Counterspell.\n\nNâng kỹ năng: max Lăng Kính Hộ Vệ, rồi Dao Găm Rực Rỡ, rồi Luồng Sáng Hút Hồn, rồi Ma Cầu Định Vị.\nHết ô thì bán theo thứ tự: Extra Regen, Mystic Burst.\nKhông nên mua: Cold Front, Bullet Resilience, Metal Skin (thắng thấp hơn món cùng giá).\nBuild gốc: twitch.tv/oses (18.662 trận).\nSố liệu từ bản 26/11: 7,5% số trận của tướng dùng build này, thắng 51,6%.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      2829638276,
+      1998374645
+     ],
+     "imbue": {},
+     "items": [
+      2829638276,
+      3077079169,
+      1998374645,
+      754480263
+     ],
+     "times": {
+      "754480263": "8",
+      "1998374645": "7",
+      "2829638276": "3",
+      "3077079169": "3"
+     },
+     "itemNotes": {
+      "754480263": "Phù phép vào Dao Găm Rực Rỡ cho vùng nổ rộng, dọn lính và cấu cùng lúc.",
+      "1998374645": "Mỗi cú nổ dao găm đủ mạnh là thêm sát thương.",
+      "2829638276": "Hồi máu đều để đứng lane cấu bằng chiêu.",
+      "3077079169": "Đạn bay nhanh, bắn xen giữa các chiêu dễ trúng."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 4,
+     "y": 0,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương chiêu",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2064029594,
+      395944548,
+      1193964439
+     ],
+     "times": {
+      "395944548": "16",
+      "1193964439": "21",
+      "2064029594": "10"
+     },
+     "itemNotes": {
+      "395944548": "Đứng gần là tự đốt hai kẻ địch, hợp lối đứng rìa giao tranh.",
+      "1193964439": "Vùng dao găm, luồng sáng và cầu đều rộng, phủ cả giao tranh.",
+      "2064029594": "Súng đau hơn lên mục tiêu còn nhiều máu khi bắn mở pha."
+     }
+    },
+    {
+     "h": 7,
+     "w": 5,
+     "x": 7,
+     "y": 0,
+     "id": "mid-surv",
+     "name": "Giữa trận: trâu & hồi máu",
+     "note": "Đủ trâu để vào giao tranh.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1672893796,
+      112198670,
+      2603935618,
+      876563814,
+      499683006
+     ],
+     "times": {
+      "112198670": "12",
+      "499683006": "29",
+      "876563814": "18",
+      "1672893796": "9",
+      "2603935618": "15"
+     },
+     "itemNotes": {
+      "112198670": "Bị dồn phép là có khiên, đứng gần mà không bay màu.",
+      "499683006": "Hút máu từ súng khi trận kéo dài và bạn bắn nhiều hơn.",
+      "876563814": "Hút máu phép cộng hút máu từ luồng sáng, hồi máu đều cả pha.",
+      "1672893796": "Khiên rẻ để chồng thêm lên Lăng Kính Hộ Vệ.",
+      "2603935618": "Chiêu trúng là cắt hồi máu, gặp đội hồi nhiều thì lên."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 7,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2081037738,
+      2221211450,
+      3005970438,
+      865846625
+     ],
+     "times": {
+      "865846625": "32",
+      "2081037738": "23",
+      "2221211450": "30",
+      "3005970438": "31"
+     },
+     "itemNotes": {
+      "865846625": "Hút máu cả đạn lẫn phép và chống bị cắt hồi cuối game.",
+      "2081037738": "Chiêu trúng là trừ kháng phép, dao găm và cầu đau hơn.",
+      "2221211450": "Mỗi lần dùng chiêu là thêm tốc bắn, súng nối chiêu không nghỉ.",
+      "3005970438": "Dao găm trúng liên tục nên khuếch đại phép cộng dồn nhanh."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 4,
+     "y": 7,
+     "id": "alt",
+     "name": "Thay thế mạnh",
+     "note": "Thay thế tốt khi cuối trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      4075861416
+     ],
+     "times": {
+      "4075861416": "29"
+     },
+     "itemNotes": {
+      "4075861416": "Thay thế cuối trận khi cần thêm sức nặng cho bộ chiêu phép."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 8,
+     "y": 7,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      343572757
+     ],
+     "times": {
+      "343572757": "35"
+     },
+     "itemNotes": {
+      "343572757": "Dồn đủ sát thương là nổ và cắt hồi máu."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 14,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1414025773,
+      3028234315,
+      951866250
+     ],
+     "times": {
+      "951866250": "36",
+      "1414025773": "23",
+      "3028234315": "29"
+     },
+     "itemNotes": {
+      "951866250": "Chịu lần khống chế đầu khi bị bắt lẻ.",
+      "1414025773": "Gạt chặn chiêu nguy hiểm, cần ô cho đồ bấm lớn hơn thì bán.",
+      "3028234315": "Gặp phép rải đều thì lên, ăn phép là chiêu về nhanh."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 4,
+     "y": 14,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      805079544,
+      3491236900
+     ],
+     "times": {
+      "805079544": "13",
+      "3491236900": "36"
+     },
+     "itemNotes": {
+      "805079544": "Bị dồn đạn là có khiên, gặp đội súng thì mua sớm.",
+      "3491236900": "Đội nhiều súng và hiệu ứng trên đạn thì lên cuối game."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 8,
+     "y": 14,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      3731635960,
+      1047818222
+     ],
+     "times": {
+      "1047818222": "28",
+      "1644605047": "22",
+      "3731635960": "26"
+     },
+     "itemNotes": {
+      "1047818222": "Rút ngắn khống chế, cần ô thì bán để đổi món bấm lớn hơn.",
+      "1644605047": "Có khiên khi bị khống chế, chồng với lăng kính.",
+      "3731635960": "Giải hiệu ứng tích dần như của Infernus hay Mirage."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 21,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1925087134,
+      2059712766,
+      1976391348,
+      2947183272,
+      787198704,
+      2121044373,
+      334300056,
+      3812615317,
+      2163598980,
+      2226497419,
+      2519598785,
+      915014646,
+      677738769
+     ],
+     "times": {
+      "334300056": "24",
+      "677738769": "37",
+      "787198704": "20",
+      "915014646": "34",
+      "1925087134": "12",
+      "1976391348": "15",
+      "2059712766": "14",
+      "2121044373": "23",
+      "2163598980": "29",
+      "2226497419": "31",
+      "2519598785": "32",
+      "2947183272": "18",
+      "3812615317": "27"
+     },
+     "itemNotes": {
+      "334300056": "Thêm thể lực để giữ vị trí và né chiêu.",
+      "677738769": "Làm mới cả bộ để xả thêm một vòng dao găm và cầu.",
+      "1976391348": "Thêm cú nổ và làm chậm, giữ người trong vùng dao găm.",
+      "2163598980": "Máu thấp thì cứng phép hơn khi gặp đội phép.",
+      "3812615317": "Đóng băng cả vùng để dao găm rơi xuống trúng chắc."
+     }
+    }
+   ],
+   "ability_order": [
+    0,
+    2,
+    2,
+    1,
+    2,
+    1,
+    3,
+    1,
+    1,
+    0,
+    0,
+    2,
+    0,
+    3,
+    3,
+    3
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-12T12:27:51.992075+00:00"
+  },
+  {
+   "id": "1445361e-0f3c-4fff-a46a-0468be0d165c",
+   "hero_id": 81,
+   "title": "Celeste Của Dew · AP",
+   "summary": "Celeste hệ phép của Dew: chiếu Luồng Sáng Hút Hồn như đèn pha ô tô, gọi Dao Găm Rực Rỡ từ trời rơi xuống rồi thả Ma Cầu Định Vị dọn dẹp. Lối dồn phép đứng tầm trung, trâu nhờ khiên.",
+   "notes": "Ý đồ: Luồng Sáng Hút Hồn nâng trước để cấu và hút máu ở tầm gần, sau đó Dao Găm Rực Rỡ là nguồn dame diện rộng. Lăng Kính Hộ Vệ là khiên kiêm câm lặng khi bị phá. Đồ dồn AP, tầm chiêu và khiên.\n\nĐi lane: Extra Regen và Grit để trụ, High-Velocity Rounds cho súng cấu xen. Spirit Shielding phút 12 cho khiên khi bị phép dồn. Celeste lane không cần ăn thua, cứ chiếu sáng và giữ máu.\n\nMốc sức mạnh: Mystic Burst phút 7 làm chiêu nổ thêm dame. Mystic Expansion phù phép vào Dao Găm Rực Rỡ phút 8 cho vùng nổ to hơn, Torment Pulse phút 16 đánh đều hai đứa gần nhất. Tankbuster phút 23 cho chiêu xuyên kháng phép.\n\nGiao tranh: Đứng tầm trung, gọi Dao Găm Rực Rỡ vào chỗ địch tụ, chiếu Luồng Sáng vào đứa gần. Bị lao vào thì bật Lăng Kính Hộ Vệ, đứa nào phá được là bị câm lặng. Ma Cầu Định Vị để rút ngắn cú lướt của đứa định chạy.\n\nCombo & mẹo: Dao Găm Rực Rỡ, Luồng Sáng Hút Hồn khi chúng còn đứng trong vùng, Ma Cầu Định Vị chốt. Refresher làm mới mọi chiêu cho combo thứ hai. Tác giả dặn: gặp đội có Curse thì mua các món khác cùng hàng trước Spellslinger, muốn Unstoppable thì bán Counterspell hoặc Debuff Reducer lấy chỗ.\n\nNâng kỹ năng: max Luồng Sáng Hút Hồn, rồi Lăng Kính Hộ Vệ, rồi Ma Cầu Định Vị, rồi Dao Găm Rực Rỡ.\nHết ô thì bán theo thứ tự: Extra Regen.\nBuild gốc: Dew (25.055 trận).\nSố liệu từ bản 26/11: 10,1% số trận của tướng dùng build này, thắng 51,6%.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      2829638276
+     ],
+     "imbue": {},
+     "items": [
+      2829638276,
+      3077079169,
+      1672893796,
+      112198670
+     ],
+     "times": {
+      "112198670": "12",
+      "1672893796": "9",
+      "2829638276": "3",
+      "3077079169": "3"
+     },
+     "itemNotes": {
+      "112198670": "Ăn nhiều phép trong chớp mắt là có khiên, lane gặp phép thì lên sớm.",
+      "1672893796": "Khiên bấm tay khi bị lao vào lúc Lăng Kính đang hồi.",
+      "2829638276": "Hồi máu rẻ để trụ lane khi chưa có hút máu.",
+      "3077079169": "Đạn bay nhanh, bắn xen giữa các lần chiếu sáng dễ trúng hơn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 5,
+     "x": 4,
+     "y": 0,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương chiêu",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1998374645,
+      2064029594,
+      1925087134,
+      395944548,
+      2081037738
+     ],
+     "times": {
+      "395944548": "16",
+      "1925087134": "12",
+      "1998374645": "7",
+      "2064029594": "10",
+      "2081037738": "23"
+     },
+     "itemNotes": {
+      "395944548": "Đứng tầm gần chiếu sáng thì xung đánh đều thêm hai đứa gần nhất.",
+      "1925087134": "Dame phép làm địch bắn chậm lại, gặp carry súng thì ngon.",
+      "1998374645": "Chiêu đủ đau là nổ thêm dame, Dao Găm Rực Rỡ cực hợp.",
+      "2064029594": "Thêm dame súng lên đứa còn nhiều máu, mở màn bằng súng trước khi xả chiêu.",
+      "2081037738": "Chiêu làm địch giảm kháng phép, cả team đánh đau hơn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 0,
+     "id": "mid-cdr",
+     "name": "Giữa trận: hồi chiêu & tầm chiêu",
+     "note": "Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn.",
+     "sell": [],
+     "imbue": {
+      "754480263": 2
+     },
+     "items": [
+      754480263,
+      1193964439
+     ],
+     "times": {
+      "754480263": "8",
+      "1193964439": "21"
+     },
+     "itemNotes": {
+      "754480263": "Phù phép vào Dao Găm Rực Rỡ cho tầm và vùng nổ to hơn.",
+      "1193964439": "Tăng tầm và vùng mọi chiêu lẫn đồ, Luồng Sáng chiếu được rộng hơn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 7,
+     "id": "mid-surv",
+     "name": "Giữa trận: trâu & hồi máu",
+     "note": "Đủ trâu để vào giao tranh.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      805079544,
+      2603935618,
+      876563814
+     ],
+     "times": {
+      "805079544": "13",
+      "876563814": "18",
+      "2603935618": "15"
+     },
+     "itemNotes": {
+      "805079544": "Ăn nhiều đạn trong chớp mắt là có khiên, đỡ carry súng nhắm.",
+      "876563814": "Hút máu từ chiêu, chiếu sáng vào đám đông là hồi đầy.",
+      "2603935618": "Cắt hồi máu, hạ đứa đang dính là được hồi lại. Gặp healer thì cầm sớm."
+     }
+    },
+    {
+     "h": 7,
+     "w": 5,
+     "x": 3,
+     "y": 7,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2121044373,
+      3028234315,
+      2221211450,
+      2226497419,
+      3005970438
+     ],
+     "times": {
+      "2121044373": "23",
+      "2221211450": "30",
+      "2226497419": "31",
+      "3005970438": "31",
+      "3028234315": "29"
+     },
+     "itemNotes": {
+      "2121044373": "Chiêu đủ đau là nổ thêm dame xuyên kháng phép, tank cũng phải chảy máu.",
+      "2221211450": "Mỗi lần bấm chiêu hay đồ là cộng tốc bắn và tốc chạy. Gặp đội có Curse thì để món này sau.",
+      "2226497419": "Bắn trúng tướng là tích tốc bắn, AP và hút máu phép.",
+      "3005970438": "Mỗi lần gây phép là cộng dồn khuếch đại, đứa đứng lâu trong vùng sáng càng đau.",
+      "3028234315": "Ăn phép nặng là một chiêu hồi nhanh, hợp khi đội địch phép đều tay."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 8,
+     "y": 7,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      343572757
+     ],
+     "times": {
+      "343572757": "35"
+     },
+     "itemNotes": {
+      "343572757": "Gây đủ phép là nổ đốt và cắt hồi máu, chống hồi máu cuối game."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 14,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1414025773,
+      951866250,
+      1955841979
+     ],
+     "times": {
+      "951866250": "36",
+      "1414025773": "23",
+      "1955841979": "37"
+     },
+     "itemNotes": {
+      "951866250": "Chặn một lần khống chế cứng, giữ combo không bị cắt.",
+      "1414025773": "Gạt đúng lúc chặn chiêu và đồ của địch. Muốn Unstoppable thì bán món này lấy ô.",
+      "1955841979": "Giảm mạnh cú burst phép lớn kế tiếp, gặp đội dồn phép thì lấy."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 4,
+     "y": 14,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3491236900
+     ],
+     "times": {
+      "3491236900": "36"
+     },
+     "itemNotes": {
+      "3491236900": "Làm lệch đạn và chặn hiệu ứng trên đạn, gặp đội súng nặng thì mua."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 8,
+     "y": 14,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      3731635960,
+      1047818222
+     ],
+     "times": {
+      "1047818222": "28",
+      "1644605047": "22",
+      "3731635960": "26"
+     },
+     "itemNotes": {
+      "1047818222": "Rút ngắn hiệu ứng xấu, đội nhiều khóa thì cầm.",
+      "1644605047": "Có lá chắn khi dính choáng, trói hay câm lặng.",
+      "3731635960": "Xóa sạch hiệu ứng xấu, gặp Infernus hay Mirage thì lấy."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 21,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2059712766,
+      2947183272,
+      787198704,
+      334300056,
+      3261353684,
+      2163598980,
+      865846625,
+      2519598785,
+      915014646,
+      677738769
+     ],
+     "times": {
+      "334300056": "24",
+      "677738769": "37",
+      "787198704": "20",
+      "865846625": "32",
+      "915014646": "34",
+      "2059712766": "14",
+      "2163598980": "29",
+      "2519598785": "32",
+      "2947183272": "18",
+      "3261353684": "26"
+     },
+     "itemNotes": {
+      "334300056": "Thêm thể lực và lướt để chạy khi bị dí.",
+      "677738769": "Làm mới mọi chiêu, xả hết combo xong bấm là có combo thứ hai.",
+      "865846625": "Chống bị cắt hồi máu kèm hút máu, gặp đội nhiều chống hồi thì lấy.",
+      "2519598785": "AP lớn cuối game, chiêu nào cũng to ra.",
+      "3261353684": "Mọi chiêu về sớm hơn, Dao Găm và Lăng Kính dày hơn."
+     }
+    }
+   ],
+   "ability_order": [
+    0,
+    0,
+    1,
+    2,
+    0,
+    2,
+    3,
+    2,
+    0,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3,
+    2
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-12T12:27:51.717348+00:00"
+  },
+  {
+   "id": "b8a0fbc1-9701-4f14-b6e3-8d8c24301aea",
+   "hero_id": 81,
+   "title": "★ Build Cầu Sáng Của Pinnkpawz · AP",
+   "summary": "Celeste phép ánh sáng: thả Dao Găm Rực Rỡ từ trời xuống, chiếu Luồng Sáng Hút Hồn, rồi phóng Ma Cầu Định Vị nảy khắp đội hình địch. Ném chiêu từ xa, đốt cả cụm, có lăng kính che chắn khi bị lao vào.",
+   "notes": "Ý đồ: Max Dao Găm Rực Rỡ trước vì đây là cú nổ diện rộng chính để cấu máu và dọn lính. Luồng Sáng Hút Hồn nâng tiếp, rồi Ma Cầu Định Vị. Đồ phép, tầm chiêu và hồi chiêu để mưa ánh sáng không ngớt.\n\nĐi lane: Extra Regen trụ lane, High-Velocity Rounds và Opening Rounds khi đang thắng lane để đi nhịp nhanh. Mystic Burst cho mỗi cú Dao Găm Rực Rỡ nổ thêm, Mystic Expansion gắn vào Dao Găm Rực Rỡ cho vùng nổ to.\n\nMốc sức mạnh: Torment Pulse phút 16 thêm sát thương lan quanh mình. Greater Expansion phút 21 làm mọi chiêu phủ rộng. Tankbuster phút 23 biến mỗi cú nổ thành phát đau. Cuối trận Escalating Exposure là món sát thương số một theo tác giả, Boundless Spirit cho thêm phép.\n\nGiao tranh: Đứng tuyến giữa, thả dao vào chỗ địch dồn cụm, chiếu luồng sáng vào hàng đầu. Lăng Kính Hộ Vệ bật khi bị lao vào, lá chắn bị phá là câm lặng kẻ gần đó. Ma Cầu Định Vị dành cho lúc địch đông, cầu nảy qua nhiều người và giảm lướt để chúng khó thoát.\n\nCombo & mẹo: Dao Găm Rực Rỡ, Luồng Sáng Hút Hồn, Ma Cầu Định Vị, rồi Lăng Kính Hộ Vệ khi bị phản đòn. Refresher cuối trận để ném lại cả bộ. Gặp Mo hay Doorman thì đổi Spirit Shielding sang Reactive Barrier. Gặp Shiv, Mirage thì Dispel Magic, gặp Lash hay Rem thì Counterspell. Không có ai đồng đội kích chống hồi thì mới lên Spirit Burn.\n\nNâng kỹ năng: max Luồng Sáng Hút Hồn, rồi Ma Cầu Định Vị, rồi Dao Găm Rực Rỡ, rồi Lăng Kính Hộ Vệ.\nHết ô thì bán theo thứ tự: Extra Regen.\nKhông nên mua: Healing Rite, Metal Skin, Transcendent Cooldown (thắng thấp hơn món cùng giá).\nBuild gốc: pinnkpawz on TTV | ball build 11 / 20 (16.962 trận).\nSố liệu từ bản 26/11: 6,8% số trận của tướng dùng build này, thắng 51,8%.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 5,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      2829638276
+     ],
+     "imbue": {
+      "754480263": 2
+     },
+     "items": [
+      2829638276,
+      3077079169,
+      1998374645,
+      754480263,
+      2064029594
+     ],
+     "times": {
+      "754480263": "8",
+      "1998374645": "7",
+      "2064029594": "10",
+      "2829638276": "3",
+      "3077079169": "3"
+     },
+     "itemNotes": {
+      "754480263": "Gắn vào Dao Găm Rực Rỡ cho vùng nổ rộng, dễ trúng cả cụm.",
+      "1998374645": "Mỗi cú Dao Găm Rực Rỡ đủ to là nổ thêm, cấu máu từ sớm.",
+      "2064029594": "Mua theo nhịp khi đang thắng lane, cấu mạnh lên đứa còn nhiều máu.",
+      "2829638276": "Hồi máu rẻ để trụ lane đầu trận.",
+      "3077079169": "Đạn bay nhanh, chỉ cần khi lane khó, thắng lane thì bỏ qua."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 5,
+     "y": 0,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương chiêu",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      395944548,
+      7409189,
+      2121044373,
+      2081037738
+     ],
+     "times": {
+      "7409189": "18",
+      "395944548": "16",
+      "2081037738": "23",
+      "2121044373": "23"
+     },
+     "itemNotes": {
+      "7409189": "Phép cho mọi chiêu ánh sáng đau hơn.",
+      "395944548": "Tự động đánh hai kẻ gần nhất, thêm sát thương lan quanh mình.",
+      "2081037738": "Chiêu trúng là địch giảm kháng phép, cả đội ăn theo.",
+      "2121044373": "Mỗi cú nổ to là đau thêm và xuyên kháng phép."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 0,
+     "id": "mid-cdr",
+     "name": "Giữa trận: hồi chiêu & tầm chiêu",
+     "note": "Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      380806748,
+      1193964439
+     ],
+     "times": {
+      "380806748": "21",
+      "1193964439": "21"
+     },
+     "itemNotes": {
+      "380806748": "Gắn vào chiêu chủ lực để ném thường xuyên hơn.",
+      "1193964439": "Mọi chiêu phủ rộng hơn, mốc lớn giữa trận."
+     }
+    },
+    {
+     "h": 7,
+     "w": 6,
+     "x": 0,
+     "y": 7,
+     "id": "mid-surv",
+     "name": "Giữa trận: trâu & hồi máu",
+     "note": "Đủ trâu để vào giao tranh.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1672893796,
+      112198670,
+      805079544,
+      2603935618,
+      1644605047
+     ],
+     "times": {
+      "112198670": "12",
+      "805079544": "13",
+      "1644605047": "22",
+      "1672893796": "9",
+      "2603935618": "15"
+     },
+     "itemNotes": {
+      "112198670": "Có khiên khi ăn phép dồn, sống qua pha cấu ở lane.",
+      "805079544": "Có khiên khi ăn đạn dồn, chống lane súng.",
+      "1644605047": "Gặp Mo hay Doorman thì đổi sang món này để có khiên khi dính khống chế.",
+      "1672893796": "Khiên bấm tay khi bị dồn bất ngờ.",
+      "2603935618": "Cắt hồi máu sớm khi gặp đội hồi máu."
+     }
+    },
+    {
+     "h": 7,
+     "w": 6,
+     "x": 6,
+     "y": 7,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3261353684,
+      3028234315,
+      3005970438,
+      2519598785,
+      915014646,
+      677738769
+     ],
+     "times": {
+      "677738769": "37",
+      "915014646": "34",
+      "2519598785": "32",
+      "3005970438": "31",
+      "3028234315": "29",
+      "3261353684": "26"
+     },
+     "itemNotes": {
+      "677738769": "Làm mới cả bộ chiêu, ném lại combo ngay lập tức.",
+      "915014646": "Chiêu lẫn món đều hồi nhanh, mưa ánh sáng liên tục.",
+      "2519598785": "Phép lớn, mọi chiêu đều đau hơn.",
+      "3005970438": "Món sát thương số một, đốt một đứa càng lâu càng khuếch đại.",
+      "3028234315": "Ăn phép nặng là chiêu hồi nhanh, không kích được thì bỏ qua.",
+      "3261353684": "Chiêu hồi nhanh hơn khi đối thủ có đồ giải hiệu ứng."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 14,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      343572757
+     ],
+     "times": {
+      "343572757": "35"
+     },
+     "itemNotes": {
+      "343572757": "Chống hồi máu, chỉ lấy khi đồng đội chưa có ai kích được."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 3,
+     "y": 14,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1414025773,
+      951866250,
+      1955841979
+     ],
+     "times": {
+      "951866250": "36",
+      "1414025773": "23",
+      "1955841979": "37"
+     },
+     "itemNotes": {
+      "951866250": "Bị khống chế nặng thì lấy để còn đứng ném chiêu.",
+      "1414025773": "Gặp Lash, Rem hay ult đoán trước được thì gạt chặn.",
+      "1955841979": "Chặn cú phép dồn lớn kế tiếp."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 6,
+     "y": 14,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3491236900
+     ],
+     "times": {
+      "3491236900": "36"
+     },
+     "itemNotes": {
+      "3491236900": "Gặp Vyper, Haze hay đội súng thì lấy."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 14,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3731635960,
+      1047818222
+     ],
+     "times": {
+      "1047818222": "28",
+      "3731635960": "26"
+     },
+     "itemNotes": {
+      "1047818222": "Gặp lời nguyền của Mo hay nhiều khống chế thì lấy.",
+      "3731635960": "Gặp Shiv, Mirage hay hiệu ứng hất ngã thì cần."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 21,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1925087134,
+      2059712766,
+      2947183272,
+      787198704,
+      334300056,
+      2163598980,
+      2221211450,
+      2226497419,
+      865846625
+     ],
+     "times": {
+      "334300056": "24",
+      "787198704": "20",
+      "865846625": "32",
+      "1925087134": "12",
+      "2059712766": "14",
+      "2163598980": "29",
+      "2221211450": "30",
+      "2226497419": "31",
+      "2947183272": "18"
+     },
+     "itemNotes": {
+      "2163598980": "Đối thủ dồn phép nặng thì lấy cho dai.",
+      "2226497419": "Bắn trúng tướng là tích tốc bắn, phép và hút máu, thêm sát thương kèm hồi."
+     }
+    }
+   ],
+   "ability_order": [
+    2,
+    2,
+    0,
+    1,
+    2,
+    0,
+    3,
+    0,
+    0,
+    3,
+    3,
+    3,
+    1,
+    1,
+    2,
+    1
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-12T12:27:51.227281+00:00"
+  },
+  {
+   "id": "566e8c11-f61d-4281-8909-3ee597fcba24",
+   "hero_id": 81,
+   "title": "Celeste Nửa Súng Nửa Phép · Gun/AP",
+   "summary": "Celeste chiếu đèn pha vào mặt địch rồi bắn: Luồng Sáng Hút Hồn làm mục tiêu ăn đòn đau hơn, Dao Găm Rực Rỡ nổ từ trời rơi xuống, súng và chiêu thay phiên nhau cấu máu.",
+   "notes": "Ý đồ: Lối lai này lấy Luồng Sáng Hút Hồn làm chìa khóa. Ai dính luồng sáng sẽ ăn đòn đau hơn và Celeste hút máu phép từ họ, nên mở pha bằng luồng sáng rồi mới xả đạn và chiêu. Dao Găm Rực Rỡ trúng tướng cho cộng dồn tăng sát thương phép, càng đánh lâu càng đau.\n\nĐi lane: Extra Regen để trụ lane, High-Velocity Rounds cho đạn bay nhanh dễ trúng. Mystic Expansion phút 8 phù phép vào Dao Găm Rực Rỡ cho vùng nổ rộng, dễ trúng cả lính lẫn tướng. Grit lót khiên, Mystic Burst thêm nhịp nổ khi cấu.\n\nMốc sức mạnh: Opening Rounds và Suppressor quanh phút 10 đến 12 làm súng có trọng lượng. Torment Pulse phút 16 cho bạn tự đốt máu người đứng gần. Spellslinger tầm phút 30 là mốc lớn, dùng chiêu liên tục là tăng tốc bắn.\n\nGiao tranh: Đứng tầm trung, sau tuyến đầu một chút. Bật Lăng Kính Hộ Vệ trước khi bị lao vào, lá chắn vỡ là câm lặng kẻ đứng sát. Mục tiêu là tướng máu giấy hoặc kẻ đang dính luồng sáng. Ma Cầu Định Vị ném vào giữa cụm để nó nảy qua nhiều người và giảm khoảng cách lướt của họ.\n\nCombo & mẹo: Luồng Sáng Hút Hồn, gọi Dao Găm Rực Rỡ ngay chỗ địch đứng, xả đạn trong lúc chờ nổ, Ma Cầu Định Vị chặn đường chạy. Compress Cooldown nên phù phép vào chiêu bạn dùng nhiều nhất, thường là Luồng Sáng Hút Hồn. Gặp đội phép như McGinnis, Victor thì Witchmail. Gặp Lash, Rem thì Counterspell. Gặp tướng trâu thì Tankbuster và Escalating Exposure. Đội súng dồn thì Weapon Shielding, cuối game Plated Armor.\n\nNâng kỹ năng: max Luồng Sáng Hút Hồn, rồi Lăng Kính Hộ Vệ, rồi Ma Cầu Định Vị, rồi Dao Găm Rực Rỡ.\nHết ô thì bán theo thứ tự: Extra Regen.\nBuild gốc: Celeste - Hybrid Build [58% WR] [tracklock.gg] (28.151 trận).\nSố liệu từ bản 26/11: 11,4% số trận của tướng dùng build này, thắng 48,7%.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 5,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      2829638276
+     ],
+     "imbue": {
+      "754480263": 2
+     },
+     "items": [
+      2829638276,
+      3077079169,
+      1998374645,
+      754480263,
+      1672893796
+     ],
+     "times": {
+      "754480263": "8",
+      "1672893796": "9",
+      "1998374645": "7",
+      "2829638276": "3",
+      "3077079169": "3"
+     },
+     "itemNotes": {
+      "754480263": "Phù phép vào Dao Găm Rực Rỡ để vùng nổ rộng hơn, dọn lính và trúng tướng dễ.",
+      "1672893796": "Khiên rẻ lót đường cho những pha đổi máu đầu game.",
+      "1998374645": "Dao Găm Rực Rỡ hay Luồng Sáng đủ mạnh là nổ thêm sát thương.",
+      "2829638276": "Hồi máu đều ở lane, trụ lâu để cấu bằng chiêu.",
+      "3077079169": "Đạn bay nhanh, dễ trúng khi đổi máu và cướp linh hồn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 5,
+     "y": 0,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2064029594,
+      1925087134,
+      395944548
+     ],
+     "times": {
+      "395944548": "16",
+      "1925087134": "12",
+      "2064029594": "10"
+     },
+     "itemNotes": {
+      "395944548": "Tự đốt máu hai kẻ địch gần nhất, đứng tầm trung vẫn cấu đều.",
+      "1925087134": "Chiêu trúng là địch bị giảm tốc bắn, carry súng đối diện chậm tay hẳn.",
+      "2064029594": "Đạn đau hơn lên mục tiêu còn nhiều máu, mở pha bằng súng rất lời."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 8,
+     "y": 0,
+     "id": "mid-cdr",
+     "name": "Giữa trận: hồi chiêu & tầm chiêu",
+     "note": "Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      380806748,
+      1193964439
+     ],
+     "times": {
+      "380806748": "21",
+      "1193964439": "21"
+     },
+     "itemNotes": {
+      "380806748": "Phù phép vào chiêu dùng nhiều nhất, thường là Luồng Sáng Hút Hồn, để mở pha thường xuyên.",
+      "1193964439": "Luồng sáng, vùng nổ và cầu đều với xa và rộng hơn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 6,
+     "x": 0,
+     "y": 7,
+     "id": "mid-surv",
+     "name": "Giữa trận: trâu & hồi máu",
+     "note": "Đủ trâu để vào giao tranh.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      112198670,
+      805079544,
+      2603935618,
+      876563814
+     ],
+     "times": {
+      "112198670": "12",
+      "805079544": "13",
+      "876563814": "18",
+      "2603935618": "15"
+     },
+     "itemNotes": {
+      "112198670": "Có khiên khi bị dồn phép, giữ mạng qua đợt nổ chiêu của địch.",
+      "805079544": "Có khiên khi bị dồn đạn, gặp đội súng thì mua.",
+      "876563814": "Hút máu phép cộng thêm hút máu từ luồng sáng, đứng giao tranh lâu hơn.",
+      "2603935618": "Chiêu và đạn đều cắt hồi máu, gặp lane hồi khỏe thì lên sớm."
+     }
+    },
+    {
+     "h": 7,
+     "w": 6,
+     "x": 6,
+     "y": 7,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2081037738,
+      2121044373,
+      3261353684,
+      3028234315,
+      2221211450,
+      3005970438
+     ],
+     "times": {
+      "2081037738": "23",
+      "2121044373": "23",
+      "2221211450": "30",
+      "3005970438": "31",
+      "3028234315": "29",
+      "3261353684": "26"
+     },
+     "itemNotes": {
+      "2081037738": "Chiêu trúng là trừ kháng phép, Dao Găm và Ma Cầu đau thêm.",
+      "2121044373": "Gặp tướng nhiều máu thì mua, mỗi cú nổ lớn xuyên kháng phép.",
+      "2221211450": "Mốc lớn của lối: mỗi lần dùng chiêu là thêm tốc bắn, súng và chiêu nối nhau liên tục.",
+      "3005970438": "Gặp tướng trâu thì lên, chiêu trúng là cộng dồn khuếch đại phép.",
+      "3028234315": "Gặp đội phép như McGinnis hay Victor thì lên, ăn phép là chiêu về nhanh.",
+      "3261353684": "Cả bộ chiêu về sớm, luồng sáng và dao găm dày hơn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 14,
+     "id": "alt",
+     "name": "Thay thế mạnh",
+     "note": "Thay thế tốt khi cuối trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      343572757
+     ],
+     "times": {
+      "343572757": "35"
+     },
+     "itemNotes": {
+      "343572757": "Dồn đủ sát thương là nổ và cắt hồi máu, thay Healbane cuối game."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 3,
+     "y": 14,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1414025773,
+      951866250,
+      1955841979
+     ],
+     "times": {
+      "951866250": "36",
+      "1414025773": "23",
+      "1955841979": "37"
+     },
+     "itemNotes": {
+      "951866250": "Chịu lần khống chế đầu khi bị bắt lẻ.",
+      "1414025773": "Gặp Lash hay Rem thì mua, gạt đúng lúc là chặn trọn chiêu nguy hiểm.",
+      "1955841979": "Chặn cú phép lớn kế tiếp khi gặp đội dồn phép."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 6,
+     "y": 14,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3491236900
+     ],
+     "times": {
+      "3491236900": "36"
+     },
+     "itemNotes": {
+      "3491236900": "Gặp Vyper hay Haze xả đạn thì mua, chặn cả hiệu ứng từ đạn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 14,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      3731635960,
+      1047818222
+     ],
+     "times": {
+      "1047818222": "28",
+      "1644605047": "22",
+      "3731635960": "26"
+     },
+     "itemNotes": {
+      "1047818222": "Rút ngắn khống chế khi gặp Paradox hay Lady Geist.",
+      "1644605047": "Có lá chắn mỗi khi bị khống chế, chồng thêm lên Lăng Kính Hộ Vệ.",
+      "3731635960": "Giải hiệu ứng tích dần của Infernus hay Mirage."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 21,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      4139877411,
+      2059712766,
+      4104549924,
+      7409189,
+      2947183272,
+      787198704,
+      334300056,
+      2163598980,
+      2226497419,
+      865846625,
+      2519598785,
+      915014646,
+      677738769
+     ],
+     "times": {
+      "7409189": "18",
+      "334300056": "24",
+      "677738769": "37",
+      "787198704": "20",
+      "865846625": "32",
+      "915014646": "34",
+      "2059712766": "14",
+      "2163598980": "29",
+      "2226497419": "31",
+      "2519598785": "32",
+      "2947183272": "18",
+      "4104549924": "15",
+      "4139877411": "13"
+     },
+     "itemNotes": {
+      "7409189": "AP thêm cho luồng sáng, dao găm và cầu.",
+      "677738769": "Làm mới cả bộ để xả thêm một vòng luồng sáng, dao găm và cầu.",
+      "865846625": "Hút máu cả đạn lẫn phép và chống bị cắt hồi khi trận kéo dài.",
+      "2163598980": "Máu thấp thì cứng phép hơn, sống sót qua đợt dồn chiêu.",
+      "4104549924": "Tốc bắn và chạy nhanh, hợp khi trận nghiêng về súng.",
+      "4139877411": "Thêm một lượt lướt để giữ tầm đứng và né chiêu."
+     }
+    }
+   ],
+   "ability_order": [
+    0,
+    0,
+    1,
+    2,
+    0,
+    2,
+    3,
+    2,
+    0,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3,
+    2
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-12T12:26:59.129032+00:00"
+  }
+ ]
+}
