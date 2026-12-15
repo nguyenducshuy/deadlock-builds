@@ -1,0 +1,611 @@
+{
+ "taken_at": "2026-12-15T03:32:38.911Z",
+ "count": 2,
+ "builds": [
+  {
+   "id": "70900275-1d01-46c6-a2f4-18fe5af5ccd7",
+   "hero_id": 77,
+   "title": "★ Quỷ Cũng Phải Nể · AP",
+   "summary": "Apollo kiếm sĩ phép: lao Tiến Công Hoàn Hảo xuyên qua đội hình, gạt đòn bằng Phản Đòn, rồi chém Thời Không Phán Quyết khóa mục tiêu tại chỗ. Đồ toàn phép và hồi chiêu, lướt liên tục tới mức quỷ cũng phải nể.",
+   "notes": "Ý đồ: Max Tiến Công Hoàn Hảo trước, đây là nguồn sát thương và cũng là đôi chân của Apollo. Phản Đòn nâng thứ hai để gạt đòn và miễn nhiễm sát thương trong chốc lát. Toàn bộ đồ đổ vào phép, hồi chiêu và tầm cho chuỗi lao đâm.\n\nĐi lane: Mystic Burst ngay phút 5 cho mỗi chuỗi lao nổ thêm. Extra Spirit và Improved Spirit tăng phép, Mystic Expansion gắn vào Tiến Công Hoàn Hảo để nhát đâm dài và dễ trúng.\n\nMốc sức mạnh: Spirit Lifesteal và Healing Booster phút 14 đến 15 cho đủ hồi máu để đánh lâu, tác giả rất khen Spirit Lifesteal từ giữa trận. Compress Cooldown gắn vào Tiến Công Hoàn Hảo phút 17 là lúc Apollo lao không nghỉ. Tankbuster rồi Boundless Spirit quanh phút 21 đến 23 là mốc đi săn.\n\nGiao tranh: Đứng rìa chờ địch dùng chiêu, rồi lao vào carry hoặc tướng phép máu giấy. Phản Đòn khi bị bắn tập trung, gạt trúng là có khoảng miễn nhiễm để đâm tiếp. Ấn Thoát Thân để nhảy lùi khi cần thoát. Thời Không Phán Quyết dành cho đứa nguy hiểm nhất vì nó không thể hành động hay hồi máu.\n\nCombo & mẹo: Thời Không Phán Quyết khóa mục tiêu, Tiến Công Hoàn Hảo đâm xuyên, Phản Đòn khi bị phản công, Ấn Thoát Thân nhảy ra. Healbane cuối trận có thể bán khi đã có Spirit Burn. Torment Pulse có thể bỏ nếu muốn món khác. Mystic Reverb gắn vào Tiến Công Hoàn Hảo nếu đi thêm đồ phép. Gặp đội súng thì Battle Vest hoặc Plated Armor, đội nhiều khống chế thì Unstoppable.\n\nNâng kỹ năng: max Tiến Công Hoàn Hảo, rồi Phản Đòn, rồi Thời Không Phán Quyết, rồi Ấn Thoát Thân.\nKhông nên mua: Boundless Spirit, Transcendent Cooldown (thắng thấp hơn món cùng giá).\nBuild gốc: SN|P3R : ϟ Devil May Care ϟ (18.754 trận).\nSố liệu từ bản 26/11: 10,4% số trận của tướng dùng build này, thắng 49,1%.",
+   "item_groups": [
+    {
+     "h": 10,
+     "w": 3,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải.",
+     "sell": [],
+     "imbue": {
+      "754480263": 2
+     },
+     "items": [
+      968099481,
+      1998374645,
+      754480263,
+      7409189
+     ],
+     "times": {
+      "7409189": "8",
+      "754480263": "7",
+      "968099481": "4",
+      "1998374645": "5"
+     },
+     "itemNotes": {
+      "7409189": "Phép cho mọi chiêu, đủ để đổi máu ở lane bằng nhát đâm.",
+      "754480263": "Gắn vào Tiến Công Hoàn Hảo cho nhát đâm dài hơn, dễ trúng.",
+      "968099481": "Phép rẻ cho chuỗi lao đau hơn, mảnh của Improved Spirit.",
+      "1998374645": "Mỗi chuỗi lao đâm kích được cú nổ thêm, cấu máu từ phút đầu."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 3,
+     "y": 0,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương chiêu",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [],
+     "imbue": {
+      "380806748": 2
+     },
+     "items": [
+      380806748,
+      2121044373
+     ],
+     "times": {
+      "380806748": "17",
+      "2121044373": "21"
+     },
+     "itemNotes": {
+      "380806748": "Gắn vào Tiến Công Hoàn Hảo để lao đâm liên tục, mốc đầu của lối.",
+      "2121044373": "Chuỗi lao đủ to là nổ thêm sát thương xuyên kháng phép."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 6,
+     "y": 0,
+     "id": "mid-surv",
+     "name": "Giữa trận: trâu & hồi máu",
+     "note": "Đủ trâu để vào giao tranh.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2603935618,
+      876563814,
+      2566692615
+     ],
+     "times": {
+      "876563814": "14",
+      "2566692615": "15",
+      "2603935618": "14"
+     },
+     "itemNotes": {
+      "876563814": "Hút máu từ sát thương phép, lao vào lao ra mà máu vẫn về.",
+      "2566692615": "Tăng lượng hồi máu nhận vào, đi cùng hút máu phép cho dai.",
+      "2603935618": "Cắt hồi máu sớm, có Spirit Burn rồi thì bán lấy ô."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 9,
+     "y": 0,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      395944548,
+      3261353684,
+      2519598785,
+      3731635960,
+      1193964439,
+      343572757
+     ],
+     "times": {
+      "343572757": "32",
+      "395944548": "19",
+      "1193964439": "25",
+      "2519598785": "23",
+      "3261353684": "23",
+      "3731635960": "24"
+     },
+     "itemNotes": {
+      "343572757": "Chuỗi lao dồn đủ phép là kích nổ đốt thêm và cắt hồi.",
+      "395944548": "Đứng gần là tự động đánh hai kẻ địch gần nhất, hợp Apollo đâm vào giữa.",
+      "1193964439": "Tầm và bán kính mọi chiêu to hơn, lao xa và đâm rộng hơn.",
+      "2519598785": "Phép lớn cuối trận, mỗi nhát đâm đau hẳn.",
+      "3261353684": "Mọi chiêu hồi nhanh hơn, Phản Đòn và Ấn Thoát Thân sẵn sàng thường hơn.",
+      "3731635960": "Xóa hiệu ứng xấu để còn lao đâm và thoát thân."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 10,
+     "id": "alt",
+     "name": "Thay thế mạnh",
+     "note": "Thay thế tốt khi cuối trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2717651715
+     ],
+     "times": {
+      "2717651715": "28"
+     },
+     "itemNotes": {
+      "2717651715": "Hiệu ứng của chiêu và món kéo dài hơn khi cần đánh lâu."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 3,
+     "y": 10,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2163598980,
+      3028234315,
+      951866250
+     ],
+     "times": {
+      "951866250": "37",
+      "2163598980": "28",
+      "3028234315": "36"
+     },
+     "itemNotes": {
+      "951866250": "Đội địch khóa người nặng thì lên để không bị giữ giữa trận.",
+      "2163598980": "Kháng phép khi máu thấp, đấu đội phép bền hơn.",
+      "3028234315": "Ăn phép nhiều là chiêu hồi nhanh, lao vào đội phép không sợ."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 6,
+     "y": 10,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1235347618,
+      3140772621,
+      3491236900
+     ],
+     "times": {
+      "1235347618": "15",
+      "3140772621": "30",
+      "3491236900": "36"
+     },
+     "itemNotes": {
+      "1235347618": "Gặp lane súng thì lấy sớm cho kháng đạn lúc còn khỏe.",
+      "3140772621": "Kháng đạn khi máu xuống thấp, đỡ bị carry súng dọn.",
+      "3491236900": "Gặp đội nhiều súng và hiệu ứng đạn thì lấy."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 10,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      1047818222,
+      3357231760
+     ],
+     "times": {
+      "1047818222": "29",
+      "1644605047": "26",
+      "3357231760": "39"
+     },
+     "itemNotes": {
+      "1047818222": "Mọi hiệu ứng xấu ngắn lại, sớm lấy lại quyền lao đâm.",
+      "1644605047": "Dính choáng là có khiên, đủ để chờ chiêu thoát.",
+      "3357231760": "Bật trước khi lao vào đội nhiều khống chế để không bị ngắt."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 17,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {
+      "3577481646": 2
+     },
+     "items": [
+      2829638276,
+      1342610602,
+      3074274290,
+      26002154,
+      3970837787,
+      2947183272,
+      3190916303,
+      1252627263,
+      334300056,
+      3812615317,
+      915014646,
+      3577481646,
+      3005970438,
+      1797283378
+     ],
+     "times": {
+      "26002154": "12",
+      "334300056": "23",
+      "915014646": "33",
+      "1252627263": "19",
+      "1342610602": "7",
+      "1797283378": "36",
+      "2829638276": "5",
+      "2947183272": "18",
+      "3005970438": "34",
+      "3074274290": "8",
+      "3190916303": "18",
+      "3577481646": "34",
+      "3812615317": "30",
+      "3970837787": "14"
+     },
+     "itemNotes": {
+      "334300056": "Thêm lướt và thể lực, Apollo càng trơn hơn khi né đòn.",
+      "915014646": "Giảm hồi chiêu cả chiêu lẫn món, lao đâm và ult ra liên tục.",
+      "1797283378": "Bật lên để có hút máu phép và phép, lao vào giữa mà vẫn hồi.",
+      "3005970438": "Đâm một đứa càng lâu càng khuếch đại phép lên nó.",
+      "3577481646": "Gắn vào Tiến Công Hoàn Hảo cho chuỗi đâm nổ thêm lần nữa."
+     }
+    }
+   ],
+   "ability_order": [
+    2,
+    2,
+    1,
+    0,
+    2,
+    3,
+    2,
+    1,
+    1,
+    0,
+    1,
+    3,
+    3,
+    3,
+    0,
+    0
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-12T12:27:48.705597+00:00"
+  },
+  {
+   "id": "2faa94f3-922a-4b21-ae48-3d85b6cdf54b",
+   "hero_id": 77,
+   "title": "HYBRID DUELIST APOLLO · Gun/AP",
+   "summary": "Apollo kiểu kiếm sĩ đấu tay đôi: lướt Tiến Công Hoàn Hảo đâm xuyên, đấm cận chiến cướp chỉ số, gạt đòn bằng Phản Đòn rồi chém Thời Không Phán Quyết cho đối thủ đứng hình. Lối lai súng phép, càng đánh gần càng sướng tay.",
+   "notes": "Ý đồ: Max Tiến Công Hoàn Hảo trước, giữ phím để canh nhịp, giữ càng lâu nhát đâm càng đau. Phản Đòn lên sớm để gạt đòn và miễn sát thương. Đồ là bộ đánh tay kinh điển: Spirit Strike, Melee Charge, Spirit Snatch, Lifestrike, kèm Mystic Burst và Tankbuster cho nhát lướt.\n\nĐi lane: Spirit Strike, Mystic Burst và Melee Lifesteal cùng về ở phút 5 đến 8. Mystic Burst làm cú lướt đầu game nổ rát, Melee Lifesteal cho đấm là hồi máu. Mystic Expansion đặt vào Tiến Công Hoàn Hảo cho lướt dài và đâm rộng. Close Quarters để đổi súng tầm gần nếu thích.\n\nMốc sức mạnh: Melee Charge phút 12 là mốc cận chiến đầu tiên. Compress Cooldown phút 17 vào Tiến Công Hoàn Hảo cho lướt dày hơn. Spirit Snatch phút 18 là mốc cốt lõi, đi mid thì vội món này đầu tiên. Tankbuster và Lifestrike quanh phút 19 đến 21 biến Apollo thành con quay biết hút máu.\n\nGiao tranh: Apollo đánh tay đôi giỏi, nên tìm đứa lạc đàn hoặc carry đứng cuối. Lướt vào đâm, đấm cận chiến mạnh, rồi lướt ra. Phản Đòn bật khi biết đối thủ sắp đánh hoặc sắp khống chế. Ấn Thoát Thân để nhảy lùi khi bị dồn. Thời Không Phán Quyết chém từ xa giữ đứa định chạy, nó không hồi máu được trong lúc kẹt.\n\nCombo & mẹo: Tiến Công Hoàn Hảo giữ lâu → đấm cận chiến mạnh kích Melee Charge, Spirit Strike, Spirit Snatch → Thời Không Phán Quyết → Ấn Thoát Thân để rút. Healing Booster tăng hồi từ lướt và Lifestrike. Gặp kèo cận chiến thì thử Rebuttal; nhiều khống chế thì bật Unstoppable trước khi lao vào. Đội phép thì Spirit Resilience rồi Witchmail, đội súng thì Bullet Resilience hoặc Plated Armor.\n\nNâng kỹ năng: max Tiến Công Hoàn Hảo, rồi Phản Đòn, rồi Thời Không Phán Quyết, rồi Ấn Thoát Thân.\nHết ô thì bán theo thứ tự: Extra Regen.\nKhông nên mua: Monster Rounds, Counterspell, Boundless Spirit, Transcendent Cooldown (thắng thấp hơn món cùng giá).\nBuild gốc: HYBRID DUELIST APOLLO - deadlocked.gg (11.569 trận).\nSố liệu từ bản 26/11: 6,4% số trận của tướng dùng build này, thắng 44,4%.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 5,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      2829638276
+     ],
+     "imbue": {
+      "754480263": 2
+     },
+     "items": [
+      2829638276,
+      1998374645,
+      1437614329,
+      754480263,
+      465043967
+     ],
+     "times": {
+      "465043967": "8",
+      "754480263": "7",
+      "1437614329": "6",
+      "1998374645": "5",
+      "2829638276": "5"
+     },
+     "itemNotes": {
+      "465043967": "Cú đấm thêm dame phép và giảm kháng phép, mảnh đầu của bộ đánh tay.",
+      "754480263": "Phù phép vào Tiến Công Hoàn Hảo cho lướt dài và đâm rộng hơn.",
+      "1437614329": "Đấm là hồi máu, trụ lane bằng tay.",
+      "1998374645": "Cú lướt Tiến Công Hoàn Hảo đầu game nổ rát hơn, sau lên Tankbuster.",
+      "2829638276": "Hồi máu đều trụ lane khi đổi máu liên tục."
+     }
+    },
+    {
+     "h": 7,
+     "w": 7,
+     "x": 5,
+     "y": 0,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [],
+     "imbue": {
+      "380806748": 2
+     },
+     "items": [
+      7409189,
+      26002154,
+      4139877411,
+      380806748,
+      3190916303,
+      1252627263,
+      2121044373
+     ],
+     "times": {
+      "7409189": "8",
+      "26002154": "12",
+      "380806748": "17",
+      "1252627263": "19",
+      "2121044373": "21",
+      "3190916303": "18",
+      "4139877411": "13"
+     },
+     "itemNotes": {
+      "7409189": "AP cho nhát lướt và dame phép của các món đánh tay.",
+      "26002154": "Mốc cận chiến đầu tiên, cú đánh mạnh kế tiếp đau thêm.",
+      "380806748": "Phù phép vào Tiến Công Hoàn Hảo để lướt dày hơn.",
+      "1252627263": "Đấm là làm chậm và hút máu, đối thủ khó chạy, mình khó chết.",
+      "2121044373": "Nhát lướt đủ mạnh là kích thêm dame xuyên kháng phép.",
+      "3190916303": "Mốc cốt lõi, mỗi cú đấm cướp sức mạnh phép và kháng phép, đi mid thì vội đầu tiên.",
+      "4139877411": "Thêm lượt lướt để áp sát hoặc rút khỏi giao tranh."
+     }
+    },
+    {
+     "h": 7,
+     "w": 5,
+     "x": 0,
+     "y": 7,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3261353684,
+      2519598785,
+      1193964439,
+      343572757,
+      915014646
+     ],
+     "times": {
+      "343572757": "32",
+      "915014646": "33",
+      "1193964439": "25",
+      "2519598785": "23",
+      "3261353684": "23"
+     },
+     "itemNotes": {
+      "343572757": "Dame dồn cuối trận kèm chống hồi máu nặng, có rồi thì bán Healbane.",
+      "915014646": "Giảm hồi chiêu cả chiêu lẫn đồ, xoay vòng combo liên tục.",
+      "1193964439": "Lướt dài hơn, đâm rộng hơn, nhát chém ult bắt xa hơn.",
+      "2519598785": "AP lớn cuối trận, lướt và các món phép đánh tay đều đau hơn.",
+      "3261353684": "Lướt, gạt đòn và chém ra nhiều hơn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 5,
+     "y": 7,
+     "id": "alt",
+     "name": "Thay thế mạnh",
+     "note": "Thay thế tốt khi cuối trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2717651715,
+      3577481646
+     ],
+     "times": {
+      "2717651715": "28",
+      "3577481646": "34"
+     },
+     "itemNotes": {
+      "2717651715": "Các hiệu ứng chiêu và đồ kéo dài hơn, đối thủ kẹt trong ult lâu hơn.",
+      "3577481646": "Thêm burst, làm chậm và hút máu cho chiêu được phù phép."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 8,
+     "y": 7,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2603935618
+     ],
+     "times": {
+      "2603935618": "14"
+     },
+     "itemNotes": {
+      "2603935618": "Gặp lane hồi máu nhiều thì lên, đứa chết khi dính là mình được hồi."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 14,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2163598980,
+      3028234315,
+      951866250
+     ],
+     "times": {
+      "951866250": "37",
+      "2163598980": "28",
+      "3028234315": "36"
+     },
+     "itemNotes": {
+      "951866250": "Chặn một lần khống chế để không bị khoá giữa pha lướt.",
+      "2163598980": "Gặp đội burst phép thì mua, xuống máu là có thêm kháng phép.",
+      "3028234315": "Gặp đội nhiều phép thì ăn đòn là chiêu hồi nhanh hơn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 4,
+     "y": 14,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1235347618,
+      3140772621,
+      3491236900
+     ],
+     "times": {
+      "1235347618": "15",
+      "3140772621": "30",
+      "3491236900": "36"
+     },
+     "itemNotes": {
+      "1235347618": "Kháng đạn khi còn nhiều máu, lane gặp súng thì mua.",
+      "3140772621": "Gặp burst súng thì lên, tụt máu là kháng đạn tăng.",
+      "3491236900": "Làm lệch đạn và chặn hiệu ứng trên đạn khi đội địch nhiều súng."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 8,
+     "y": 14,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3731635960,
+      1644605047,
+      1047818222
+     ],
+     "times": {
+      "1047818222": "29",
+      "1644605047": "26",
+      "3731635960": "24"
+     },
+     "itemNotes": {
+      "1047818222": "Gặp nhiều khống chế hay dame theo thời gian thì mua.",
+      "1644605047": "Có khiên khi bị choáng hay câm lặng.",
+      "3731635960": "Xoá hiệu ứng bất lợi, dame theo thời gian và hất ngã."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 21,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1342610602,
+      3074274290,
+      876563814,
+      3970837787,
+      2566692615,
+      2947183272,
+      395944548,
+      2095565695,
+      334300056,
+      2481177645,
+      3812615317,
+      800008313,
+      3005970438
+     ],
+     "times": {
+      "334300056": "23",
+      "395944548": "19",
+      "800008313": "31",
+      "876563814": "14",
+      "1342610602": "7",
+      "2095565695": "21",
+      "2481177645": "24",
+      "2566692615": "15",
+      "2947183272": "18",
+      "3005970438": "34",
+      "3074274290": "8",
+      "3812615317": "30",
+      "3970837787": "14"
+     },
+     "itemNotes": {
+      "334300056": "Thêm lượt lướt khi muốn cơ động hơn trong giao tranh.",
+      "800008313": "Đấm cận chiến hồi đạn và giảm kháng đạn, đủ cộng dồn là một cú nặng.",
+      "1342610602": "Đổi súng tầm gần mạnh hơn khi đứng sát.",
+      "2095565695": "Đứng gần là súng đau hơn và đạn làm chậm, hợp kiểu dính sát đối thủ.",
+      "2481177645": "Giảm kháng đạn và tốc bắn đứa đứng gần, cực hợp đấu tay đôi.",
+      "2566692615": "Tăng hồi từ Tiến Công Hoàn Hảo và Lifestrike."
+     }
+    }
+   ],
+   "ability_order": [
+    2,
+    2,
+    1,
+    0,
+    2,
+    3,
+    2,
+    1,
+    1,
+    0,
+    1,
+    3,
+    3,
+    3,
+    0,
+    0
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-12T12:27:48.259185+00:00"
+  }
+ ]
+}
