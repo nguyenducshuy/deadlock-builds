@@ -1,0 +1,1679 @@
+{
+ "taken_at": "2026-12-15T08:52:55.502Z",
+ "count": 5,
+ "builds": [
+  {
+   "id": "78aa2405-6b81-4753-b104-55b911f9563a",
+   "hero_id": 19,
+   "title": "Chọc Trước Xử Sau · AP",
+   "summary": "Shiv phép chính hiệu: ném dao cho địch chảy máu như vòi nước hỏng, đầy Cuồng Nộ rồi bấm Đòn Kết Liễu tiễn khách. Lối này dồn giảm hồi chiêu để dao bay không ngớt.",
+   "notes": "Ý đồ: Dao Găm Răng Cưa là trái tim của lối, nâng max trước. Mỗi con dao trúng là thêm cộng dồn chảy máu, dồn đủ thì Đòn Kết Liễu lo phần còn lại. Đồ phép và giảm hồi chiêu chỉ phục vụ một việc: ném nhiều dao hơn.\n\nĐi lane: Mở bằng Restorative Shot hoặc Extra Regen tuỳ tay ngắm, rồi Extra Charge để có thêm dao cấu máu. Ném hết dao rồi Lướt Chém vào ăn thua là nhịp quen thuộc. Mystic Regeneration giữ máu trâu khi dao trúng tướng.\n\nMốc sức mạnh: Decay quanh phút 15 cho Cuồng Nộ chắc tay dù dao trượt. Rapid Recharge phút 21 là lúc dao gần như vô hạn. Escalating Exposure phút 29 là món làm chảy máu đau thật sự.\n\nGiao tranh: Đứng tầm trung, ném dao vào đứa máu giấy hoặc đứa đang hồi. Khi có Đòn Kết Liễu thì nhắm đứa dưới ngưỡng, đừng phí vào tank đầy máu. Trì Hoãn Sát Thương bật lúc bị dồn để kéo dài sát thương, có Ethereal Shift thì dùng nó xóa phần hoãn khi đầy.\n\nCombo & mẹo: Dao, dao, Lướt Chém, dao tiếp, đủ Cuồng Nộ thì Đòn Kết Liễu. Compress Cooldown phù phép vào Dao Găm Răng Cưa, Mystic Reverb vào Lướt Chém. Đội nhiều hồi máu thì Healbane hợp với Đòn Kết Liễu, gặp Kelvin hay Geist có thể mua sớm. Bị khống chế nhiều thì đổi sang Debuff Reducer hoặc Unstoppable.\n\nNâng kỹ năng: max Dao Găm Răng Cưa, rồi Lướt Chém, rồi Đòn Kết Liễu, rồi Trì Hoãn Sát Thương.\nHết ô thì bán theo thứ tự: Restorative Shot, Healbane, Decay.\nKhông nên mua: Plated Armor, Arctic Blast (thắng thấp hơn món cùng giá).\nBuild gốc: FIRST I STICK EM THEN I FINISH EM (marky v4) (33.736 trận).\nSố liệu từ bản 26/11: 11,6% số trận của tướng dùng build này, thắng 47,9%.",
+   "item_groups": [
+    {
+     "h": 10,
+     "w": 3,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      3862866912
+     ],
+     "imbue": {},
+     "items": [
+      3862866912,
+      3776945997,
+      1439347412
+     ],
+     "times": {
+      "1439347412": "6",
+      "3776945997": "5",
+      "3862866912": "2"
+     },
+     "itemNotes": {
+      "1439347412": "Dao trúng tướng là hồi máu, trúng càng nhiều đứa càng sướng. Nền cho Radiant Regeneration.",
+      "3776945997": "Thêm một con dao để cấu, ném hết dao rồi Lướt Chém vào là kèo all-in chuẩn bài.",
+      "3862866912": "Bắn trúng là hồi máu, Shiv lane nào cũng muốn ăn thua nên món này giữ bình máu đầy. Lane êm thì bỏ qua."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 3,
+     "y": 0,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương chiêu",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [
+      3144988365
+     ],
+     "imbue": {},
+     "items": [
+      3144988365,
+      2081037738,
+      2947183272,
+      787198704,
+      395944548
+     ],
+     "times": {
+      "395944548": "21",
+      "787198704": "21",
+      "2081037738": "15",
+      "2947183272": "17",
+      "3144988365": "15"
+     },
+     "itemNotes": {
+      "395944548": "Đứng sát là xung điện đánh đều, giữ Cuồng Nộ luôn đầy trong giao tranh dài.",
+      "787198704": "Dao hồi lượt nhanh hơn, ném gần như không nghỉ. Mốc dao vô hạn của lối.",
+      "2081037738": "Bóc kháng phép địch, thêm kháng phép cho mình. Mảnh đầu để lên Escalating Exposure.",
+      "2947183272": "Shiv bấm chiêu liên tục nên mỗi lần xả dao hay Lướt Chém là thêm máu và tốc chạy.",
+      "3144988365": "Tích Cuồng Nộ đều kể cả khi tay run ném trượt, cứu cánh cho người mới cầm Shiv."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 6,
+     "y": 0,
+     "id": "mid-surv",
+     "name": "Giữa trận: trâu & hồi máu",
+     "note": "Đủ trâu để vào giao tranh.",
+     "sell": [
+      2603935618
+     ],
+     "imbue": {},
+     "items": [
+      3970837787,
+      2603935618,
+      876563814,
+      2566692615
+     ],
+     "times": {
+      "876563814": "16",
+      "2566692615": "17",
+      "2603935618": "13",
+      "3970837787": "12"
+     },
+     "itemNotes": {
+      "876563814": "Hút máu từ dao và Lướt Chém để đứng lì trong giao tranh. Nền cho Leech hoặc Infuser.",
+      "2566692615": "Mọi nguồn hồi máu của Shiv đều mạnh lên. Đi nhiều hút máu thì lấy.",
+      "2603935618": "Cắt hồi máu địch, hạ đứa đang dính là mình hồi lại, đi cùng Đòn Kết Liễu rất ăn ý.",
+      "3970837787": "Món xanh nhiều chỉ số: kháng phép, AP, giảm hồi chiêu khi còn khỏe. Lấy sớm khi lane gặp phép."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 9,
+     "y": 0,
+     "id": "late",
+     "name": "Cuối trận: đồ chủ lực",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {
+      "380806748": 0
+     },
+     "items": [
+      380806748,
+      3261353684,
+      3005970438,
+      915014646
+     ],
+     "times": {
+      "380806748": "21",
+      "915014646": "34",
+      "3005970438": "29",
+      "3261353684": "26"
+     },
+     "itemNotes": {
+      "380806748": "Phù phép vào Dao Găm Răng Cưa để có thêm dao, giữ chảy máu không bao giờ tắt.",
+      "915014646": "Giảm hồi chiêu cả chiêu lẫn đồ, chốt hạ cho lối ném dao không ngừng.",
+      "3005970438": "Mỗi lần gây phép là mục tiêu ăn đau hơn, chảy máu từ dao cộng dồn cực nhanh. Món dame mạnh nhất.",
+      "3261353684": "Thêm dao, Lướt Chém hồi nhanh, Đòn Kết Liễu về sớm hơn. Bước đệm lên Transcendent Cooldown."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 10,
+     "id": "late-surv",
+     "name": "Cuối trận: sống sót",
+     "note": "Trận kéo dài thì lên để không bị bắt chết.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3731635960,
+      1414025773
+     ],
+     "times": {
+      "1414025773": "24",
+      "3731635960": "21"
+     },
+     "itemNotes": {
+      "1414025773": "Gạt đúng lúc là chặn chiêu nhắm thẳng. Gặp Lash hay tướng phép bắn thẳng thì rất đáng.",
+      "3731635960": "Xóa Decay, Slowing Hex, câm lặng trên người mình. Địch mua đồ khóa Shiv thì cầm ngay."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 3,
+     "y": 10,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      343572757
+     ],
+     "times": {
+      "343572757": "39"
+     },
+     "itemNotes": {
+      "343572757": "Đội địch hồi máu khủng cuối trận thì thay Healbane bằng món này. Gặp Victor thì giữ Healbane."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 6,
+     "y": 10,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2163598980,
+      3028234315,
+      951866250
+     ],
+     "times": {
+      "951866250": "37",
+      "2163598980": "26",
+      "3028234315": "36"
+     },
+     "itemNotes": {
+      "951866250": "Giải cú choáng đầu tiên trên đường lao vào, giữ combo Lướt Chém không bị cắt ngang.",
+      "2163598980": "Kháng phép cơ bản khi gặp đội phép. Đã đủ kháng từ đồ khác thì bỏ.",
+      "3028234315": "Ăn phép là hồi chiêu nhanh hơn, có thêm dao và Lướt Chém. Hợp khi địch gây phép đều tay."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 10,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1235347618,
+      3140772621,
+      1250307611
+     ],
+     "times": {
+      "1235347618": "9",
+      "1250307611": "35",
+      "3140772621": "28"
+     },
+     "itemNotes": {
+      "1235347618": "Đầu trận ăn đạn là chính, giữ máu cao là có kháng và dame. Lane súng thì lấy thay Enchanter's Emblem.",
+      "1250307611": "Kháng đạn, chống làm chậm, hồi máu thêm khi giao tranh. Gặp đội súng thì lấy trước Plated Armor.",
+      "3140772621": "Tụt máu là kháng đạn tăng, ổn định khi bị carry súng nhắm."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 0,
+     "y": 17,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      1047818222,
+      3357231760
+     ],
+     "times": {
+      "1047818222": "27",
+      "1644605047": "23",
+      "3357231760": "37"
+     },
+     "itemNotes": {
+      "1047818222": "Rút ngắn mọi hiệu ứng xấu. Gặp Slowing Hex, Mo & Krill, Infernus thì lấy sớm.",
+      "1644605047": "Dính khống chế cứng là có lá chắn. Đầu trận bị choáng nhiều thì lấy, sau lên Indomitable.",
+      "3357231760": "Miễn khống chế khi lao vào và khi tranh Mid Boss. Bị khóa liên tục thì đây là vé sống."
+     }
+    },
+    {
+     "h": 10,
+     "w": 9,
+     "x": 3,
+     "y": 17,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {
+      "3577481646": 1
+     },
+     "items": [
+      2829638276,
+      465043967,
+      2971868509,
+      2481177645,
+      690458959,
+      2121044373,
+      2095565695,
+      3812615317,
+      1414319208,
+      3577481646,
+      865846625,
+      1797283378,
+      1396247347,
+      3491236900,
+      2533252781,
+      1955841979
+     ],
+     "times": {
+      "465043967": "8",
+      "690458959": "21",
+      "865846625": "33",
+      "1396247347": "33",
+      "1414319208": "27",
+      "1797283378": "33",
+      "1955841979": "36",
+      "2095565695": "24",
+      "2121044373": "23",
+      "2481177645": "19",
+      "2533252781": "35",
+      "2829638276": "4",
+      "2971868509": "11",
+      "3491236900": "34",
+      "3577481646": "32",
+      "3812615317": "27"
+     },
+     "itemNotes": {
+      "865846625": "Chống bị cắt hồi máu, hút máu cả đạn lẫn phép. Gặp đội nhiều đồ chống hồi máu thì lấy.",
+      "1797283378": "Bấm trước khi xả dao và Lướt Chém để có hút máu phép và AP, hồi máu ầm ầm.",
+      "2533252781": "Bấm để miễn sát thương và xóa phần đang hoãn từ Trì Hoãn Sát Thương lúc nó sắp đầy.",
+      "2829638276": "Hồi máu rẻ ở lane khi chưa tự tin ngắm Restorative Shot.",
+      "3491236900": "Làm lệch đạn và chặn hiệu ứng trên đạn. Chỉ lấy khi địch dựa vào đồ hiệu ứng đạn.",
+      "3577481646": "Phù phép vào Lướt Chém: đau hơn, làm chậm, tích Cuồng Nộ nhanh và hồi máu nhiều hơn."
+     }
+    }
+   ],
+   "ability_order": [
+    0,
+    0,
+    1,
+    2,
+    0,
+    3,
+    0,
+    3,
+    3,
+    1,
+    1,
+    1,
+    3,
+    2,
+    2,
+    2
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-12T12:27:33.34375+00:00"
+  },
+  {
+   "id": "a749be11-d97d-4548-8e54-86289c79bc24",
+   "hero_id": 19,
+   "title": "Một Dao Về Nhà Ngủ · AP",
+   "summary": "Shiv phép kiểu đồ tể: ném Dao Găm Răng Cưa cho chảy máu, Lướt Chém áp sát, gánh đòn bằng Trì Hoãn Sát Thương, rồi Đòn Kết Liễu tiễn đứa thấp máu về nhà ngủ. Lì đòn, lao vào, chém xong là đi.",
+   "notes": "Ý đồ: Max Dao Găm Răng Cưa trước để chảy máu cộng dồn và tích Cuồng Nộ đều đặn. Đòn Kết Liễu nâng sớm từ cấp 6 để mỗi lần chém đứa thấp máu thêm chắc. Trì Hoãn Sát Thương là bộ giáp, phần sát thương bị hoãn có thể xóa đi khi kích hoạt.\n\nĐi lane: Restorative Shot vì Shiv lúc nào cũng muốn đánh nhau. Close Quarters ăn thêm sát thương ngay sau Lướt Chém. Bullet Resist Shredder để dao và Lướt Chém cắt kháng đạn cho cả đội. Battle Vest vì đầu trận chủ yếu ăn đạn.\n\nMốc sức mạnh: Cold Front phút 9 làm chậm và tích Cuồng Nộ. Decay phút 15 là món phép chủ chốt, tích Cuồng Nộ chắc kể cả khi dao trượt. Hunter's Aura phút 19 và Express Shot phút 21 cho pha đấu tay đôi gần như thắng chắc. Arctic Blast phút 27 đóng băng rồi làm chậm.\n\nGiao tranh: Vào sau tank, ném dao vào đứa đứng ngoài rồi Lướt Chém áp sát. Mục tiêu là carry và tướng máu giấy. Ăn đòn bằng Trì Hoãn Sát Thương, khi phần hoãn quá nhiều thì kích hoạt để xóa. Đầy Cuồng Nộ là Đòn Kết Liễu đứa thấp máu nhất.\n\nCombo & mẹo: Tác giả chốt chuỗi đơn giản: Lướt Chém, Arctic Blast, rồi bắn. Dao Găm Răng Cưa mở màn, Decay lên mục tiêu, Đòn Kết Liễu khi nó đủ thấp. Healbane đi cùng Đòn Kết Liễu, hạ được đứa đang dính là hồi máu lớn. Bị choáng giữa đường lao là hỏng combo, nên đội nhiều khống chế thì Indomitable hoặc Unstoppable. Ethereal Shift vừa miễn sát thương vừa xóa phần đang hoãn.\n\nNâng kỹ năng: max Dao Găm Răng Cưa, rồi Đòn Kết Liễu, rồi Trì Hoãn Sát Thương, rồi Lướt Chém.\nHết ô thì bán theo thứ tự: Restorative Shot, Close Quarters.\nKhông nên mua: Arctic Blast, Plated Armor, Slowing Hex, Metal Skin, Titanic Magazine (thắng thấp hơn món cùng giá).\nBuild gốc: Lomein One Shot Shiv [Lockbuilds.com] (16.964 trận).\nSố liệu từ bản 26/11: 5,8% số trận của tướng dùng build này, thắng 44,8%.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      3862866912,
+      1342610602
+     ],
+     "imbue": {},
+     "items": [
+      3862866912,
+      1342610602,
+      1235347618,
+      2971868509
+     ],
+     "times": {
+      "1235347618": "9",
+      "1342610602": "5",
+      "2971868509": "11",
+      "3862866912": "2"
+     },
+     "itemNotes": {
+      "1235347618": "Đầu trận chủ yếu ăn đạn, còn khỏe là thêm kháng đạn và sát thương.",
+      "1342610602": "Lướt Chém kết thúc sát mặt địch, bắn từ đó là ăn thêm sát thương.",
+      "2971868509": "Dao và Lướt Chém trúng là địch giảm kháng đạn, cả đội ăn theo.",
+      "3862866912": "Shiv lúc nào cũng muốn đánh, bắn đúng lúc là hồi máu đều ở lane."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 4,
+     "y": 0,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương chiêu",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3144988365,
+      3077079169,
+      2481177645,
+      690458959
+     ],
+     "times": {
+      "690458959": "21",
+      "2481177645": "19",
+      "3077079169": "17",
+      "3144988365": "15"
+     },
+     "itemNotes": {
+      "690458959": "Phát kế tiếp bắn đôi sát thương lớn, dùng mở màn trước khi áp sát.",
+      "2481177645": "Địch quanh mình giảm kháng đạn và bắn chậm, đấu tay đôi càng mạnh.",
+      "3077079169": "Đạn bay nhanh, dễ trúng hơn khi đi thiên súng.",
+      "3144988365": "Đốt máu theo thời gian, tích Cuồng Nộ chắc kể cả khi dao trượt."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 8,
+     "y": 0,
+     "id": "mid-surv",
+     "name": "Giữa trận: trâu & hồi máu",
+     "note": "Đủ trâu để vào giao tranh.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2603935618,
+      3731635960
+     ],
+     "times": {
+      "2603935618": "13",
+      "3731635960": "21"
+     },
+     "itemNotes": {
+      "2603935618": "Cắt hồi máu, đi cùng Đòn Kết Liễu là hạ đứa đang dính thì hồi lớn.",
+      "3731635960": "Xóa Decay, Slowing Hex, câm lặng và cộng dồn hiệu ứng lên mình."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 7,
+     "id": "late",
+     "name": "Cuối trận: đồ chủ lực",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1414319208,
+      1396247347
+     ],
+     "times": {
+      "1396247347": "33",
+      "1414319208": "27"
+     },
+     "itemNotes": {
+      "1396247347": "Thêm sát thương súng đều tay, chỉ lấy khi cuối trận đi thiên súng.",
+      "1414319208": "Bị đánh liên tục là súng đau hơn, Shiv đứng giữa giao tranh rất hợp."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 3,
+     "y": 7,
+     "id": "late-surv",
+     "name": "Cuối trận: sống sót",
+     "note": "Trận kéo dài thì lên để không bị bắt chết.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2163598980,
+      3491236900
+     ],
+     "times": {
+      "2163598980": "26",
+      "3491236900": "34"
+     },
+     "itemNotes": {
+      "2163598980": "Kháng phép mặc định khi gặp đội phép.",
+      "3491236900": "Làm lệch đạn và chặn hiệu ứng trên đạn khi gặp đội súng."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 6,
+     "y": 7,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      343572757
+     ],
+     "times": {
+      "343572757": "39"
+     },
+     "itemNotes": {
+      "343572757": "Gặp đội hồi máu khủng cuối trận thì lấy thay Healbane."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 7,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1414025773,
+      3028234315,
+      951866250
+     ],
+     "times": {
+      "951866250": "37",
+      "1414025773": "24",
+      "3028234315": "36"
+     },
+     "itemNotes": {
+      "951866250": "Một cú choáng trên đường lao vào là hỏng combo, món này chặn nó.",
+      "1414025773": "Gạt đúng lúc chặn gần như mọi thứ, gặp Lash hay ult đoán trước được thì lấy.",
+      "3028234315": "Bị dồn phép là có thêm dao và Lướt Chém sớm hơn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 6,
+     "x": 0,
+     "y": 14,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      805079544,
+      3140772621,
+      1250307611
+     ],
+     "times": {
+      "805079544": "16",
+      "1250307611": "35",
+      "3140772621": "28"
+     },
+     "itemNotes": {
+      "805079544": "Bị dồn đạn là có khiên, lane gặp tướng súng thì lấy.",
+      "1250307611": "Kháng đạn, chống làm chậm và thêm hồi máu khi giao tranh.",
+      "3140772621": "Tụt máu là kháng đạn tăng, ổn định khi bị carry súng nhắm."
+     }
+    },
+    {
+     "h": 7,
+     "w": 6,
+     "x": 6,
+     "y": 14,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      1047818222,
+      3357231760
+     ],
+     "times": {
+      "1047818222": "27",
+      "1644605047": "23",
+      "3357231760": "37"
+     },
+     "itemNotes": {
+      "1047818222": "Kháng hiệu ứng lúc nào cũng có ích, gặp Slowing Hex nhiều thì lấy.",
+      "1644605047": "Đầu trận bị choáng nhiều thì có khiên mỗi lần dính.",
+      "3357231760": "Miễn khống chế khi lao vào, cũng dùng để tranh Mid Boss."
+     }
+    },
+    {
+     "h": 10,
+     "w": 12,
+     "x": 0,
+     "y": 21,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2829638276,
+      1976391348,
+      3970837787,
+      112198670,
+      2947183272,
+      2356412290,
+      395944548,
+      787198704,
+      2121044373,
+      2447176615,
+      3812615317,
+      3005970438,
+      3577481646,
+      865846625,
+      915014646,
+      2533252781
+     ],
+     "times": {
+      "112198670": "16",
+      "395944548": "21",
+      "787198704": "21",
+      "865846625": "33",
+      "915014646": "34",
+      "1976391348": "9",
+      "2121044373": "23",
+      "2356412290": "21",
+      "2447176615": "24",
+      "2533252781": "35",
+      "2829638276": "4",
+      "2947183272": "17",
+      "3005970438": "29",
+      "3577481646": "32",
+      "3812615317": "27",
+      "3970837787": "12"
+     },
+     "itemNotes": {
+      "112198670": "Bị dồn phép là có khiên, lane gặp tướng phép thì lấy.",
+      "1976391348": "Sát thương thẳng tích Cuồng Nộ kèm làm chậm, nối sau Lướt Chém.",
+      "2356412290": "Băng đạn to khi đi thiên súng, bắn lâu hơn sau Lướt Chém.",
+      "2447176615": "Bớt bị làm chậm để bám mục tiêu.",
+      "2533252781": "Miễn sát thương và xóa phần đang hoãn từ Trì Hoãn Sát Thương.",
+      "3812615317": "Đóng băng rồi làm chậm, Lướt Chém xong tung ngay rồi bắn."
+     }
+    }
+   ],
+   "ability_order": [
+    0,
+    0,
+    1,
+    2,
+    0,
+    3,
+    0,
+    3,
+    3,
+    1,
+    3,
+    2,
+    2,
+    2,
+    1,
+    1
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-12T12:27:26.393638+00:00"
+  },
+  {
+   "id": "48f8fcae-5136-41c0-bbb5-a23f51cbc983",
+   "hero_id": 19,
+   "title": "★ BLEEDING HEART · Gun",
+   "summary": "Shiv kiểu đồ tể chảy máu: ném dao cho đối thủ rỉ máu từng giọt, lướt chém vào cấu thêm, đủ Cuồng Nộ thì tung Đòn Kết Liễu dọn dẹp. Ăn đòn thì có Trì Hoãn Sát Thương lo, đau để mai tính.",
+   "notes": "Ý đồ: Max Dao Găm Răng Cưa trước. Mỗi con dao trúng thêm là cộng dồn chảy máu và làm mới thời gian, nên ném đều tay là đối thủ mất máu liên tục. Lướt Chém lo áp sát và giảm chỉ số đối thủ, Đòn Kết Liễu nâng sớm từ cấp 6. Đồ trộn món phép như Decay, Mystic Vulnerability với đồ lì để đứng giữa giao tranh.\n\nĐi lane: Restorative Shot hồi máu vì Shiv lúc nào cũng muốn đánh nhau. Extra Charge thêm một con dao, ném hết dao rồi Lướt Chém vào. Mystic Burst làm cú lướt đổi máu đau hơn. Cold Front phút 9 gây dame kèm làm chậm để tích Cuồng Nộ. Monster Rounds mua sớm để farm rừng nhanh.\n\nMốc sức mạnh: Healbane hoặc Enchanter's Emblem mua đầu tiên giữa trận, tác giả ưu tiên hai món này. Decay phút 15 tích Cuồng Nộ đều kể cả khi ném dao trượt. Compress Cooldown và Torment Pulse quanh phút 21 cho Shiv đứng gần mà tích nộ liên tục.\n\nGiao tranh: Đứng tầm trung ném dao cấu, khi đối thủ thấp máu thì Lướt Chém vào. Mục tiêu là đứa đang chảy máu nhiều nhất. Bật Trì Hoãn Sát Thương khi bị dồn để xoá bớt phần dame đang hoãn. Đủ Cuồng Nộ thì kết liễu đứa thấp máu rồi chọn đứa tiếp theo.\n\nCombo & mẹo: Dao Găm Răng Cưa vài lượt → Cold Front làm chậm → Lướt Chém → Đòn Kết Liễu → Trì Hoãn Sát Thương để xoá dame đang hoãn. Compress Cooldown đặt vào Lướt Chém cho lướt dày hơn. Ethereal Shift bấm để miễn sát thương khi phần dame hoãn đang dồn. Dispel Magic có thể đổi Counterspell tuỳ trận. Gặp đội súng thì Juggernaut, bị khoá nhiều thì Reactive Barrier hoặc Unstoppable.\n\nNâng kỹ năng: max Dao Găm Răng Cưa, rồi Lướt Chém, rồi Đòn Kết Liễu, rồi Trì Hoãn Sát Thương.\nHết ô thì bán theo thứ tự: Monster Rounds, Restorative Shot, Extra Charge.\nKhông nên mua: Arctic Blast, Plated Armor, Metal Skin (thắng thấp hơn món cùng giá).\nBuild gốc: ttvcrayon_fps BLEEDING HEART (34.783 trận).\nSố liệu từ bản 26/11: 11,9% số trận của tướng dùng build này, thắng 47,8%.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      3862866912,
+      3776945997
+     ],
+     "imbue": {},
+     "items": [
+      3862866912,
+      3776945997,
+      1998374645,
+      1976391348
+     ],
+     "times": {
+      "1976391348": "9",
+      "1998374645": "6",
+      "3776945997": "5",
+      "3862866912": "2"
+     },
+     "itemNotes": {
+      "1976391348": "Dame thẳng kèm làm chậm, tích Cuồng Nộ và giữ đối thủ trong tầm lướt.",
+      "1998374645": "Cú Lướt Chém đổi máu đau hơn hẳn đầu trận, sau lên Tankbuster.",
+      "3776945997": "Thêm một con dao để cấu, ném hết dao rồi Lướt Chém vào all-in.",
+      "3862866912": "Shiv lúc nào cũng muốn đánh nhau, bắn mỗi lần hồi chiêu là có máu về."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 4,
+     "y": 0,
+     "id": "farm",
+     "name": "Farm rừng",
+     "note": "Đẩy lane xong thì vào rừng farm.",
+     "sell": [
+      1009965641
+     ],
+     "imbue": {},
+     "items": [
+      1009965641
+     ],
+     "times": {
+      "1009965641": "3"
+     },
+     "itemNotes": {
+      "1009965641": "Farm rừng và dọn lính nhanh, Shiv vốn farm chậm nên cần món này."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 8,
+     "y": 0,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương súng",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3144988365,
+      2081037738
+     ],
+     "times": {
+      "2081037738": "15",
+      "3144988365": "15"
+     },
+     "itemNotes": {
+      "2081037738": "Dao và lướt đều là dame phép, đối thủ mất kháng phép nên chảy máu đau hơn.",
+      "3144988365": "Tích Cuồng Nộ đều kể cả khi ném dao trượt, dán lên đứa máu trâu."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 7,
+     "id": "mid-surv",
+     "name": "Giữa trận: trâu & hồi máu",
+     "note": "Đủ trâu để vào giao tranh.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3970837787,
+      2603935618,
+      876563814
+     ],
+     "times": {
+      "876563814": "16",
+      "2603935618": "13",
+      "3970837787": "12"
+     },
+     "itemNotes": {
+      "876563814": "Hút máu từ dao và Lướt Chém, đứng giao tranh lâu hơn.",
+      "2603935618": "Món ưu tiên đầu giữa trận, cắt hồi máu đứa đang chảy máu.",
+      "3970837787": "Kháng phép, AP, hồi chiêu khi còn khoẻ, gặp lane phép thì lấy sớm."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 3,
+     "y": 7,
+     "id": "mid-mob",
+     "name": "Giữa trận: cơ động",
+     "note": "Chạy map, đuổi và thoát.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3074274290,
+      3399065363
+     ],
+     "times": {
+      "3074274290": "12",
+      "3399065363": "19"
+     },
+     "itemNotes": {
+      "3074274290": "Mỗi lần hạ gục là thêm tốc chạy, tầm chiêu và hồn, Shiv dọn mạng nhiều nên rất hợp.",
+      "3399065363": "Tốc chạy và chút hồi máu, mảnh để lên đồ cơ động."
+     }
+    },
+    {
+     "h": 7,
+     "w": 6,
+     "x": 6,
+     "y": 7,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {
+      "380806748": 1
+     },
+     "items": [
+      380806748,
+      3731635960,
+      395944548,
+      3261353684,
+      3005970438,
+      915014646
+     ],
+     "times": {
+      "380806748": "21",
+      "395944548": "21",
+      "915014646": "34",
+      "3005970438": "29",
+      "3261353684": "26",
+      "3731635960": "21"
+     },
+     "itemNotes": {
+      "380806748": "Phù phép vào Lướt Chém, lướt vào lướt ra dày hơn.",
+      "395944548": "Đứng gần là gây dame liên tục, giữ Cuồng Nộ luôn đầy.",
+      "915014646": "Giảm hồi chiêu cả chiêu lẫn đồ, món cuối khi đã có Superior Cooldown.",
+      "3005970438": "Chảy máu tích dame phép đều nên cộng dồn khuếch đại phép rất nhanh.",
+      "3261353684": "Thêm dao, lướt hồi nhanh và nhiều lần dùng Đòn Kết Liễu hơn.",
+      "3731635960": "Gỡ làm chậm, câm lặng và các cộng dồn hiệu ứng, có thể đổi Counterspell."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 14,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      343572757
+     ],
+     "times": {
+      "343572757": "39"
+     },
+     "itemNotes": {
+      "343572757": "Gặp đội hồi máu khủng cuối trận thì lấy thay Healbane."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 3,
+     "y": 14,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1414025773,
+      2163598980,
+      3028234315
+     ],
+     "times": {
+      "1414025773": "24",
+      "2163598980": "26",
+      "3028234315": "36"
+     },
+     "itemNotes": {
+      "1414025773": "Gạt đúng lúc là chặn gần như mọi chiêu nhắm vào Shiv.",
+      "2163598980": "Kháng phép mặc định khi gặp đội phép, hợp gần như mọi trận.",
+      "3028234315": "Bị dồn phép là một chiêu hồi nhanh hơn, có thêm dao hoặc lướt."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 6,
+     "y": 14,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1235347618,
+      3140772621,
+      1250307611
+     ],
+     "times": {
+      "1235347618": "9",
+      "1250307611": "35",
+      "3140772621": "28"
+     },
+     "itemNotes": {
+      "1235347618": "Đầu trận dame chủ yếu là đạn, giữ máu cao là có thêm kháng và sức súng.",
+      "1250307611": "Kháng đạn và chống làm chậm, gặp đội súng thì lên.",
+      "3140772621": "Tụt máu là kháng đạn tăng, ổn định khi bị súng dồn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 14,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      1047818222,
+      3357231760
+     ],
+     "times": {
+      "1047818222": "27",
+      "1644605047": "23",
+      "3357231760": "37"
+     },
+     "itemNotes": {
+      "1047818222": "Gặp nhiều làm chậm, khống chế hay đốt thì lấy ngay, sau lên Unstoppable.",
+      "1644605047": "Dính khống chế cứng là có khiên, đầu trận bị choáng nhiều thì mua.",
+      "3357231760": "Miễn khống chế khi lao vào, cũng dùng khi tranh Mid Boss."
+     }
+    },
+    {
+     "h": 10,
+     "w": 12,
+     "x": 0,
+     "y": 21,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2829638276,
+      465043967,
+      2971868509,
+      2947183272,
+      2566692615,
+      2481177645,
+      787198704,
+      690458959,
+      2121044373,
+      2095565695,
+      3812615317,
+      1414319208,
+      3577481646,
+      865846625,
+      1797283378,
+      3491236900,
+      2533252781
+     ],
+     "times": {
+      "465043967": "8",
+      "690458959": "21",
+      "787198704": "21",
+      "865846625": "33",
+      "1414319208": "27",
+      "1797283378": "33",
+      "2095565695": "24",
+      "2121044373": "23",
+      "2481177645": "19",
+      "2533252781": "35",
+      "2566692615": "17",
+      "2829638276": "4",
+      "2947183272": "17",
+      "2971868509": "11",
+      "3491236900": "34",
+      "3577481646": "32",
+      "3812615317": "27"
+     },
+     "itemNotes": {
+      "865846625": "Chống bị cắt hồi máu, hút máu cả đạn lẫn phép, gặp đội nhiều chống hồi máu thì lấy.",
+      "1797283378": "Bấm lên trước khi xả dao và Lướt Chém để hút máu phép nhiều hơn.",
+      "2121044373": "Lướt Chém hay dao trúng có thêm nhát dame xuyên kháng phép.",
+      "2533252781": "Bấm để miễn sát thương trong lúc phần dame hoãn đang dồn lại.",
+      "3491236900": "Làm lệch đạn và chặn hiệu ứng trên đạn, gặp carry súng thì lên.",
+      "3577481646": "Thêm dame, làm chậm và hút máu cho chiêu được phù phép, tích Cuồng Nộ nhanh hơn.",
+      "3812615317": "Đóng băng rồi làm chậm, giữ đối thủ đứng yên cho dao và lướt."
+     }
+    }
+   ],
+   "ability_order": [
+    0,
+    0,
+    1,
+    2,
+    0,
+    3,
+    0,
+    3,
+    3,
+    1,
+    1,
+    1,
+    3,
+    2,
+    2,
+    2
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-12T12:27:25.942298+00:00"
+  },
+  {
+   "id": "feefd867-f19a-498a-b5e5-09894dff7fc6",
+   "hero_id": 19,
+   "title": "Đồ Tể Có Súng · Gun",
+   "summary": "Shiv đồ tể có súng: ném dao cho địch chảy máu, lướt chém sát mặt, xả đạn tầm gần rồi kết liễu đứa thấp máu. Vừa lì đòn vừa đau, kiểu đánh xáp lá cà.",
+   "notes": "Ý đồ: Shiv sống bằng việc đánh nhau liên tục. Dao Găm Răng Cưa cho chảy máu, Lướt Chém áp sát, Trì Hoãn Sát Thương giữ mạng, Đòn Kết Liễu dọn đứa thấp máu. Dồn Dao Găm Răng Cưa lên tối đa trước, kế đó Đòn Kết Liễu, Trì Hoãn Sát Thương, Lướt Chém nâng cuối.\n\nĐi lane: Restorative Shot cho hồi máu đều khi bắn đúng lúc hồi chiêu. Close Quarters ăn thêm sát thương vì Lướt Chém luôn kết thúc sát mặt địch. Cold Front làm chậm và tích Cuồng Nộ, đi với Lướt Chém cấp hai là lane rất khỏe. Battle Vest giữ trên ngưỡng máu để có thêm kháng khi đầu trận toàn đạn bay.\n\nMốc sức mạnh: Healbane cùng lúc cắt hồi máu, hạ được đứa đang dính là hồi một cục, ăn khớp với Đòn Kết Liễu. Decay quanh phút 15 tích Cuồng Nộ đều tay kể cả khi ném dao trượt. Express Shot và Hunter's Aura tầm phút 19 đến 21 là lúc Shiv bắt đầu bắt lẻ ai cũng thắng.\n\nGiao tranh: Đứng tuyến hai, chờ tank địch xả chiêu rồi lướt vào đứa máu giấy. Bị dồn thì kích Trì Hoãn Sát Thương để xóa bớt phần sát thương đang hoãn. Thấy ai thấp máu là Đòn Kết Liễu ngay. Bị khống chế nhiều thì nhìn khung giải khống chế, một cú choáng trên đường lao vào là hỏng combo.\n\nCombo & mẹo: Express Shot mở màn từ xa, Dao Găm Răng Cưa, Lướt Chém áp sát, bắn tầm gần cho Close Quarters ăn, Cold Front giữ chân, rồi Đòn Kết Liễu. Đội địch nhiều súng thì Metal Skin hoặc Bullet Resilience đều ổn, Juggernaut giờ mặc định trước Plated Armor. Mystic Reverb phù phép vào Lướt Chém để thêm sát thương, làm chậm và tích Cuồng Nộ nhanh hơn.\n\nNâng kỹ năng: max Dao Găm Răng Cưa, rồi Đòn Kết Liễu, rồi Trì Hoãn Sát Thương, rồi Lướt Chém.\nHết ô thì bán theo thứ tự: Restorative Shot, Close Quarters.\nKhông nên mua: Arctic Blast, Plated Armor (thắng thấp hơn món cùng giá).\nBuild gốc: Dew (41.831 trận).\nSố liệu từ bản 26/11: 14,4% số trận của tướng dùng build này, thắng 47,1%.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      3862866912,
+      1342610602
+     ],
+     "imbue": {},
+     "items": [
+      3862866912,
+      1342610602,
+      1235347618,
+      1976391348
+     ],
+     "times": {
+      "1235347618": "9",
+      "1342610602": "5",
+      "1976391348": "9",
+      "3862866912": "2"
+     },
+     "itemNotes": {
+      "1235347618": "Đầu trận toàn đạn bay, giữ trên ngưỡng máu là có thêm kháng và sát thương.",
+      "1342610602": "Lướt Chém kết thúc sát mặt địch, bắn từ đó là ăn thêm sát thương tầm gần.",
+      "1976391348": "Làm chậm kèm sát thương tích Cuồng Nộ, đi cùng Lướt Chém cấp hai là lane rất mạnh.",
+      "3862866912": "Shiv lúc nào cũng muốn đánh nhau, bắn đúng lúc hồi chiêu là hồi máu đều ở lane."
+     }
+    },
+    {
+     "h": 7,
+     "w": 5,
+     "x": 4,
+     "y": 0,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương súng",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2971868509,
+      3144988365,
+      3077079169,
+      2481177645,
+      690458959
+     ],
+     "times": {
+      "690458959": "21",
+      "2481177645": "19",
+      "2971868509": "11",
+      "3077079169": "17",
+      "3144988365": "15"
+     },
+     "itemNotes": {
+      "690458959": "Phát kế tiếp bắn đôi sát thương lớn, mở màn trước khi Lướt Chém vào.",
+      "2481177645": "Địch gần đó giảm kháng đạn và bắn chậm hơn, đấu tay đôi thì nhân đôi.",
+      "2971868509": "Dao và Lướt Chém trúng đều nên địch giảm kháng đạn, cả team bắn đau hơn.",
+      "3077079169": "Đạn bay nhanh hơn dễ trúng hơn, mảnh để lên Express Shot.",
+      "3144988365": "Tích Cuồng Nộ đều và chắc kể cả khi ném dao trượt, món phép hay lấy sớm."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 0,
+     "id": "mid-surv",
+     "name": "Giữa trận: trâu & hồi máu",
+     "note": "Đủ trâu để vào giao tranh.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2603935618,
+      3731635960
+     ],
+     "times": {
+      "2603935618": "13",
+      "3731635960": "21"
+     },
+     "itemNotes": {
+      "2603935618": "Cắt hồi máu, hạ được đứa đang dính là hồi máu lớn, ăn khớp với Đòn Kết Liễu.",
+      "3731635960": "Xóa làm chậm, câm lặng và cộng dồn hiệu ứng, kèm kháng phép khi bị nhắm bắt."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 7,
+     "id": "late",
+     "name": "Cuối trận: đồ chủ lực",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1414319208,
+      1396247347
+     ],
+     "times": {
+      "1396247347": "33",
+      "1414319208": "27"
+     },
+     "itemNotes": {
+      "1396247347": "Thêm sát thương súng đều tay, lấy khi cuối trận đi hướng súng.",
+      "1414319208": "Bị đánh liên tục là sát thương súng tăng, Shiv đứng giữa giao tranh nên cộng dồn dễ."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 3,
+     "y": 7,
+     "id": "late-surv",
+     "name": "Cuối trận: sống sót",
+     "note": "Trận kéo dài thì lên để không bị bắt chết.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2163598980,
+      3491236900
+     ],
+     "times": {
+      "2163598980": "26",
+      "3491236900": "34"
+     },
+     "itemNotes": {
+      "2163598980": "Kháng phép mặc định khi gặp đội phép, hợp gần như mọi đội hình.",
+      "3491236900": "Làm lệch đạn và chặn hiệu ứng trên đạn, lấy khi địch dựa vào đồ hiệu ứng trên đạn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 6,
+     "y": 7,
+     "id": "alt",
+     "name": "Thay thế mạnh",
+     "note": "Thay thế tốt khi cuối trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3261353684,
+      3577481646
+     ],
+     "times": {
+      "3261353684": "26",
+      "3577481646": "32"
+     },
+     "itemNotes": {
+      "3261353684": "Thêm dao, Lướt Chém hồi nhanh và nhiều dịp Đòn Kết Liễu hơn.",
+      "3577481646": "Phù phép vào Lướt Chém: thêm sát thương, làm chậm và tích Cuồng Nộ nhanh hơn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 7,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      343572757
+     ],
+     "times": {
+      "343572757": "39"
+     },
+     "itemNotes": {
+      "343572757": "Gặp đội hồi máu khủng cuối trận thì lấy thay Healbane để cắt hồi."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 14,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1414025773,
+      3028234315,
+      951866250
+     ],
+     "times": {
+      "951866250": "37",
+      "1414025773": "24",
+      "3028234315": "36"
+     },
+     "itemNotes": {
+      "951866250": "Giải cú khống chế đầu tiên trên đường lao vào, combo không bị cắt.",
+      "1414025773": "Gạt đúng lúc là chặn gần như mọi chiêu nhắm thẳng vào bạn.",
+      "3028234315": "Bị dồn phép đều là một chiêu hồi nhanh hơn, có thêm dao và Lướt Chém."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 4,
+     "y": 14,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      805079544,
+      3140772621,
+      1250307611
+     ],
+     "times": {
+      "805079544": "16",
+      "1250307611": "35",
+      "3140772621": "28"
+     },
+     "itemNotes": {
+      "805079544": "Bị dồn đạn là có lá chắn, lấy khi lane gặp tướng súng.",
+      "1250307611": "Kháng đạn, chống làm chậm và hồi máu khi giao tranh, mặc định trước Plated Armor.",
+      "3140772621": "Tụt máu là kháng đạn tăng, ổn định khi đội địch nhiều súng."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 8,
+     "y": 14,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      1047818222,
+      3357231760
+     ],
+     "times": {
+      "1047818222": "27",
+      "1644605047": "23",
+      "3357231760": "37"
+     },
+     "itemNotes": {
+      "1047818222": "Kháng hiệu ứng lúc nào cũng có ích, lấy ngay khi gặp nhiều làm chậm và khống chế.",
+      "1644605047": "Dính khống chế cứng là có lá chắn, đầu trận bị choáng nhiều thì lấy.",
+      "3357231760": "Miễn khống chế khi lao vào, cũng dùng để tranh Mid Boss."
+     }
+    },
+    {
+     "h": 10,
+     "w": 12,
+     "x": 0,
+     "y": 21,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2829638276,
+      465043967,
+      4204808176,
+      3970837787,
+      2947183272,
+      2566692615,
+      787198704,
+      395944548,
+      2121044373,
+      3812615317,
+      3005970438,
+      865846625,
+      1797283378,
+      915014646,
+      1955841979,
+      339443430
+     ],
+     "times": {
+      "339443430": "39",
+      "395944548": "21",
+      "465043967": "8",
+      "787198704": "21",
+      "865846625": "33",
+      "915014646": "34",
+      "1797283378": "33",
+      "1955841979": "36",
+      "2121044373": "23",
+      "2566692615": "17",
+      "2829638276": "4",
+      "2947183272": "17",
+      "3005970438": "29",
+      "3812615317": "27",
+      "3970837787": "12",
+      "4204808176": "11"
+     },
+     "itemNotes": {
+      "339443430": "Máu thấp là thêm sát thương và kháng hiệu ứng, khống chế ngắn hơn.",
+      "395944548": "Đứng gần là đánh liên tục, giữ Cuồng Nộ luôn đầy trong giao tranh dài.",
+      "787198704": "Lượt dao hồi nhanh hơn, ném dao gần như liên tục cho máu chảy không ngừng.",
+      "1955841979": "Cắt bớt cú phép lớn kế tiếp, lấy khi gặp tướng nổ phép.",
+      "3812615317": "Đóng băng rồi làm chậm kèm sát thương tích Cuồng Nộ, bản lớn của Cold Front.",
+      "4204808176": "Gạt đòn thành công là hồi máu và trả lại sát thương, hợp kiểu đánh xáp lá cà."
+     }
+    }
+   ],
+   "ability_order": [
+    0,
+    0,
+    1,
+    2,
+    0,
+    3,
+    0,
+    3,
+    3,
+    1,
+    3,
+    2,
+    2,
+    2,
+    1,
+    1
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-12T12:27:24.802532+00:00"
+  },
+  {
+   "id": "a5e503bc-de26-4890-87e1-da527cbf9fb8",
+   "hero_id": 19,
+   "title": "Săn Luôn Thằng Đi Săn · AP",
+   "summary": "Shiv phép rải dao chảy máu khắp nơi, lướt vào chém rồi chờ đối thủ tụt đủ máu là tung Đòn Kết Liễu. Lối này trâu nhờ hoãn sát thương và hồi máu từ chiêu, đánh càng lâu càng lì.",
+   "notes": "Ý đồ: Dao Găm Răng Cưa được max trước, mỗi con dao trúng là thêm một lớp chảy máu. Lướt Chém để vào và giảm chỉ số địch, Trì Hoãn Sát Thương để chịu đòn lì hơn, Đòn Kết Liễu nâng sớm để dứt điểm. Đồ dồn vào phép, hồi máu từ chiêu và giảm hồi chiêu để dao bay liên tục.\n\nĐi lane: Restorative Shot nếu bạn bắn trúng đều, không thì Extra Regen. Extra Charge cho thêm một con dao để cấu, ném hết dao rồi Lướt Chém vào là đổi máu cực lời. Spirit Strike thêm sát thương cho cú đấm sau khi lướt.\n\nMốc sức mạnh: Cold Front phút 9 cộng với Lướt Chém nâng cấp là mốc mạnh ở lane. Decay phút 15 cho sát thương đều đặn kể cả khi dao trượt. Radiant Regeneration phút 17 làm Shiv cứ bấm chiêu là hồi máu và chạy nhanh, đánh nhau dai như đỉa.\n\nGiao tranh: Đứng tuyến giữa, ném dao lên nhiều người để chồng chảy máu. Lướt Chém vào khi địch đã dùng khống chế. Ưu tiên kẻ máu thấp để kết liễu, có Trì Hoãn Sát Thương thì đừng ngại ăn đòn, nhưng nhớ kích hoạt để xoá phần đang hoãn trước khi nó trừ hết máu.\n\nCombo & mẹo: Ném dao, Cold Front làm chậm, Lướt Chém xuyên qua, đấm một cú, ném tiếp dao rồi Đòn Kết Liễu. Compress Cooldown gắn vào Dao Găm Răng Cưa để dao về nhanh. Ethereal Shift bấm lúc phần sát thương hoãn đầy là xoá sạch. Gặp đội hồi máu thì Healbane rồi Spirit Burn, gặp khống chế cứng thì Reactive Barrier lên Indomitable hoặc Unstoppable, gặp phép dồn thì Spellbreaker.\n\nNâng kỹ năng: max Dao Găm Răng Cưa, rồi Lướt Chém, rồi Đòn Kết Liễu, rồi Trì Hoãn Sát Thương.\nHết ô thì bán theo thứ tự: Extra Regen, Restorative Shot.\nKhông nên mua: Metal Skin, Healing Rite (thắng thấp hơn món cùng giá).\nBuild gốc: PREDATOR HUNTER (STAND STRONG SPIRIT SOLDIER) (34.553 trận).\nSố liệu từ bản 26/11: 11,9% số trận của tướng dùng build này, thắng 48,6%.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 5,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      3862866912,
+      2829638276
+     ],
+     "imbue": {},
+     "items": [
+      3862866912,
+      2829638276,
+      3776945997,
+      465043967
+     ],
+     "times": {
+      "465043967": "8",
+      "2829638276": "4",
+      "3776945997": "5",
+      "3862866912": "2"
+     },
+     "itemNotes": {
+      "465043967": "Cú đấm sau Lướt Chém thêm sát thương phép và trừ kháng phép.",
+      "2829638276": "Hồi máu rẻ khi chưa tự tin tận dụng Restorative Shot.",
+      "3776945997": "Thêm một con dao để cấu, ném hết dao rồi Lướt Chém vào là all-in đẹp.",
+      "3862866912": "Shiv lúc nào cũng muốn đánh, bắn đúng lúc hồi chiêu là hồi máu đều đặn ở lane."
+     }
+    },
+    {
+     "h": 7,
+     "w": 7,
+     "x": 5,
+     "y": 0,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương chiêu",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1439347412,
+      1976391348,
+      3144988365,
+      2081037738,
+      2947183272,
+      380806748,
+      395944548
+     ],
+     "times": {
+      "380806748": "21",
+      "395944548": "21",
+      "1439347412": "6",
+      "1976391348": "9",
+      "2081037738": "15",
+      "2947183272": "17",
+      "3144988365": "15"
+     },
+     "itemNotes": {
+      "380806748": "Gắn vào Dao Găm Răng Cưa để dao về nhanh, giữ chảy máu không bao giờ tắt.",
+      "395944548": "Đứng gần là tự đánh hai kẻ địch gần nhất, giao tranh dài càng ngon.",
+      "1439347412": "Dao trúng tướng là hồi máu, trúng nhiều đứa càng hồi nhiều.",
+      "1976391348": "Sát thương thẳng kèm làm chậm, cùng Lướt Chém nâng cấp là mốc mạnh lane.",
+      "2081037738": "Trừ kháng phép của địch, dao và Đòn Kết Liễu đau hơn.",
+      "2947183272": "Trong giao tranh mỗi lần bấm chiêu là hồi máu và tăng tốc, Shiv bấm liên tục nên cực lời.",
+      "3144988365": "Sát thương theo thời gian chắc ăn, dao trượt vẫn có sát thương ra."
+     }
+    },
+    {
+     "h": 7,
+     "w": 6,
+     "x": 0,
+     "y": 7,
+     "id": "mid-surv",
+     "name": "Giữa trận: trâu & hồi máu",
+     "note": "Đủ trâu để vào giao tranh.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3970837787,
+      2603935618,
+      112198670,
+      876563814,
+      3731635960,
+      1414025773
+     ],
+     "times": {
+      "112198670": "16",
+      "876563814": "16",
+      "1414025773": "24",
+      "2603935618": "13",
+      "3731635960": "21",
+      "3970837787": "12"
+     },
+     "itemNotes": {
+      "112198670": "Bị dồn phép là có lá chắn, lane gặp tướng phép thì lấy.",
+      "876563814": "Hút máu từ dao và Lướt Chém, đứng giao tranh lâu không sợ cạn.",
+      "1414025773": "Gạt đúng lúc là chặn gần như mọi chiêu, gặp Lash hay tướng phép có chiêu lớn thì mua.",
+      "2603935618": "Cắt hồi máu, hạ được kẻ đang dính thì bạn hồi lại máu, đi cùng Đòn Kết Liễu cực hợp.",
+      "3731635960": "Xoá Decay, Slowing Hex, câm lặng của địch. Bị nhắm bằng đồ khống chế thì lấy.",
+      "3970837787": "Kháng phép, phép và giảm hồi chiêu khi còn khỏe. Lane gặp phép thì lấy sớm."
+     }
+    },
+    {
+     "h": 7,
+     "w": 6,
+     "x": 6,
+     "y": 7,
+     "id": "late",
+     "name": "Cuối trận: đồ chủ lực",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      787198704,
+      3261353684,
+      3005970438,
+      915014646
+     ],
+     "times": {
+      "787198704": "21",
+      "915014646": "34",
+      "3005970438": "29",
+      "3261353684": "26"
+     },
+     "itemNotes": {
+      "787198704": "Lượt dao hồi nhanh hơn, dao bay gần như không ngớt.",
+      "915014646": "Giảm hồi chiêu cả kỹ năng lẫn đồ, món chốt sau Superior Cooldown.",
+      "3005970438": "Mỗi lần gây phép là địch chịu đau hơn, chảy máu từ dao chồng cực nhanh.",
+      "3261353684": "Dao, Lướt Chém và Đòn Kết Liễu đều về sớm hơn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 14,
+     "id": "late-surv",
+     "name": "Cuối trận: sống sót",
+     "note": "Trận kéo dài thì lên để không bị bắt chết.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2163598980,
+      3028234315
+     ],
+     "times": {
+      "2163598980": "26",
+      "3028234315": "36"
+     },
+     "itemNotes": {
+      "2163598980": "Kháng phép khi máu thấp, gặp đội phép gần như lúc nào cũng có ích.",
+      "3028234315": "Bị dồn phép là một chiêu hồi nhanh hơn, có thêm dao và lướt."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 3,
+     "y": 14,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      343572757
+     ],
+     "times": {
+      "343572757": "39"
+     },
+     "itemNotes": {
+      "343572757": "Gặp đội hồi máu khủng cuối trận thì lấy thay Healbane."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 6,
+     "y": 14,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1955841979,
+      951866250
+     ],
+     "times": {
+      "951866250": "37",
+      "1955841979": "36"
+     },
+     "itemNotes": {
+      "951866250": "Một cú choáng trên đường lướt vào là hỏng combo, món này giải cú đầu tiên.",
+      "1955841979": "Cắt cú phép lớn kế tiếp, gặp Pocket, Paradox hay Lady Geist phép thì lấy."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 14,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1235347618,
+      3140772621,
+      1250307611
+     ],
+     "times": {
+      "1235347618": "9",
+      "1250307611": "35",
+      "3140772621": "28"
+     },
+     "itemNotes": {
+      "1235347618": "Đầu trận sát thương chủ yếu là đạn, lane gặp tướng súng thì lấy.",
+      "1250307611": "Kháng đạn, chống làm chậm, thêm hồi máu khi giao tranh. Mặc định trước Plated Armor.",
+      "3140772621": "Tụt máu là thêm kháng đạn, giữ mạng ổn định trước đội súng."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 0,
+     "y": 21,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      1047818222,
+      3357231760
+     ],
+     "times": {
+      "1047818222": "27",
+      "1644605047": "23",
+      "3357231760": "37"
+     },
+     "itemNotes": {
+      "1047818222": "Gặp Slowing Hex, Mo & Krill hay Infernus nhiều thì lấy ngay.",
+      "1644605047": "Dính khống chế cứng là có lá chắn, đầu trận bị choáng nhiều thì lấy.",
+      "3357231760": "Miễn khống chế khi lướt vào, còn dùng được khi tranh Mid Boss."
+     }
+    },
+    {
+     "h": 10,
+     "w": 9,
+     "x": 3,
+     "y": 21,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1998374645,
+      2971868509,
+      1672893796,
+      2566692615,
+      2481177645,
+      3190916303,
+      690458959,
+      2121044373,
+      2095565695,
+      3812615317,
+      1414319208,
+      3577481646,
+      865846625,
+      1797283378,
+      1396247347,
+      3491236900,
+      2533252781
+     ],
+     "times": {
+      "690458959": "21",
+      "865846625": "33",
+      "1396247347": "33",
+      "1414319208": "27",
+      "1672893796": "14",
+      "1797283378": "33",
+      "1998374645": "6",
+      "2095565695": "24",
+      "2121044373": "23",
+      "2481177645": "19",
+      "2533252781": "35",
+      "2566692615": "17",
+      "2971868509": "11",
+      "3190916303": "21",
+      "3491236900": "34",
+      "3577481646": "32",
+      "3812615317": "27"
+     },
+     "itemNotes": {
+      "865846625": "Chống bị cắt hồi và hút máu cả đạn lẫn phép, gặp đội nhiều chống hồi máu thì lấy.",
+      "1672893796": "Lá chắn ngắn rẻ tiền, đỡ một pha cấu bất ngờ ở lane.",
+      "1998374645": "Cú Lướt Chém đổi máu đầu trận đau hơn hẳn, sau nâng lên Tankbuster.",
+      "2121044373": "Lướt Chém hay dao trúng là nổ thêm sát thương xuyên kháng phép.",
+      "2533252781": "Bấm để miễn sát thương và xoá phần đang hoãn từ Trì Hoãn Sát Thương, cứu mạng cực mạnh.",
+      "3190916303": "Đấm sau Lướt Chém để cướp kháng phép và sức mạnh phép của mục tiêu.",
+      "3491236900": "Làm lệch đạn và chặn hiệu ứng trên đạn, khi cần chặn đồ hiệu ứng của tướng súng."
+     }
+    }
+   ],
+   "ability_order": [
+    0,
+    0,
+    1,
+    2,
+    0,
+    3,
+    0,
+    3,
+    3,
+    1,
+    1,
+    1,
+    3,
+    2,
+    2,
+    2
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-12T12:27:24.573971+00:00"
+  }
+ ]
+}
