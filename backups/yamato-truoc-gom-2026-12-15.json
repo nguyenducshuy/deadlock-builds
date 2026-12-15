@@ -1,0 +1,1587 @@
+{
+ "taken_at": "2026-12-15T07:35:13.949Z",
+ "count": 5,
+ "builds": [
+  {
+   "id": "3a418edf-12a5-4595-b34d-5a0374e3ef51",
+   "hero_id": 27,
+   "title": "Yamato Của ABL · AP",
+   "summary": "Yamato bản băng giá: đu dây lao vào, thổi băng giữ chân rồi vận một nhát kiếm trọn vẹn lên kẻ đang đứng hình. Lối phép dồn sát thương có thêm khống chế, chém trúng là bay màu.",
+   "notes": "Ý đồ: Điểm khác của lối này là băng. Cold Front mua ngay từ lane, sau lên Arctic Blast, để giữ đối thủ đứng yên trong lúc bạn vận Tuyệt Kỹ Rút Kiếm. Đu Dây Tiếp Cận tính là đòn cận chiến, nên kéo tới là kích Spirit Strike, Spirit Snatch và cả Melee Lifesteal.\n\nĐi lane: Đu Dây Tiếp Cận ba cấp sớm, Tuyệt Kỹ Rút Kiếm max ngay sau. Restorative Shot, Stalker, Spirit Strike và Melee Lifesteal là bộ đổi máu: đu tới, đấm, bấm chuột phải bắn. Cold Front quanh phút 11 cho bạn một cú làm chậm diện rộng, từ đây nhát kiếm vận đủ lực dễ trúng hơn hẳn.\n\nMốc sức mạnh: Spirit Snatch quanh phút 15 cướp kháng phép và sức mạnh phép mỗi lần đu tới. Healbane phút 15 là đồ trâu ngon nhất giữa trận. Boundless Spirit phút 26 rồi Arctic Blast phút 30 là cặp đôi cuối trận: đóng băng cả nhóm, nhát kiếm to tướng chém trọn.\n\nGiao tranh: Rình ở rìa, chờ đối thủ dùng chiêu thoát rồi đu vào tướng máu giấy. Có Hunter's Aura thì cố tách một người ra đánh lẻ để hiệu ứng nhân đôi. Bật Hóa Thân Bóng Tối khi đã vào giữa cụm, Diviner's Kevlar cho thêm khiên và sức mạnh phép ngay lúc biến hình.\n\nCombo & mẹo: Đu Dây Tiếp Cận, Mystic Shot, Arctic Blast, vận Tuyệt Kỹ Rút Kiếm, Huyết Long Trảm hồi máu. Có ult thì làm lại cả chuỗi. Compress Cooldown gắn vào Huyết Long Trảm để hồi dày, hoặc vào Đu Dây Tiếp Cận để lao vào nhiều hơn. Mystic Reverb gắn vào Tuyệt Kỹ Rút Kiếm nếu muốn nhát chém nổ thêm. Bị cắt hồi thì Leech, bị khóa nhiều thì Reactive Barrier hay Dispel Magic.\n\nNâng kỹ năng: max Tuyệt Kỹ Rút Kiếm, rồi Huyết Long Trảm, rồi Hóa Thân Bóng Tối, rồi Đu Dây Tiếp Cận.\nHết ô thì bán theo thứ tự: Melee Lifesteal, Restorative Shot.\nKhông nên mua: Boundless Spirit, Transcendent Cooldown (thắng thấp hơn món cùng giá).\nBuild gốc: ABL (twitch ablkz) (17.849 trận).\nSố liệu từ bản 26/11: 8,9% số trận của tướng dùng build này, thắng 48,1%.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 5,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      3862866912,
+      1437614329
+     ],
+     "imbue": {},
+     "items": [
+      3862866912,
+      1437614329,
+      465043967,
+      98582110,
+      1976391348
+     ],
+     "times": {
+      "98582110": "7",
+      "465043967": "6",
+      "1437614329": "4",
+      "1976391348": "11",
+      "3862866912": "2"
+     },
+     "itemNotes": {
+      "98582110": "Đánh gần là tạo vết thương, mục tiêu lộ diện xuyên tường, bạn chạy nhanh hơn.",
+      "465043967": "Kéo tới là ăn thêm sát thương phép và trừ kháng, sau lên Spirit Snatch.",
+      "1437614329": "Đu Dây Tiếp Cận kích được nên đổi máu ở lane có lời, sau lên Lifestrike.",
+      "1976391348": "Làm chậm diện rộng giữ đối thủ trong tầm nhát kiếm, sau lên Arctic Blast.",
+      "3862866912": "Đu tới nơi bấm chuột phải bắn luôn để hồi máu, bắn lính cũng hồi."
+     }
+    },
+    {
+     "h": 7,
+     "w": 7,
+     "x": 5,
+     "y": 0,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương chiêu",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      968099481,
+      7409189,
+      1998374645,
+      395867183,
+      3190916303,
+      1144549437,
+      380806748
+     ],
+     "times": {
+      "7409189": "13",
+      "380806748": "22",
+      "395867183": "15",
+      "968099481": "11",
+      "1144549437": "19",
+      "1998374645": "14",
+      "3190916303": "15"
+     },
+     "itemNotes": {
+      "7409189": "Mốc sức mạnh phép giữa trận cho cả bộ chiêu.",
+      "380806748": "Gắn vào Huyết Long Trảm để hồi dày hơn, hoặc Đu Dây Tiếp Cận để lao vào nhiều hơn.",
+      "395867183": "Đu tới rồi bấm chuột phải là combo chuẩn, phát bắn kích luôn Healbane.",
+      "968099481": "Sức mạnh phép là sát thương chính, ba chiêu đầu đều ăn theo.",
+      "1144549437": "Đạn trừ kháng phép, cả đội hút máu phép lên mục tiêu.",
+      "1998374645": "Chiêu đủ nặng là nổ thêm sát thương, mảnh cho Tankbuster.",
+      "3190916303": "Đồ chủ lực: mỗi cú đu tới cướp kháng phép và sức mạnh phép."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 7,
+     "id": "mid-surv",
+     "name": "Giữa trận: trâu & hồi máu",
+     "note": "Đủ trâu để vào giao tranh.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      876563814,
+      2603935618,
+      2566692615,
+      499683006
+     ],
+     "times": {
+      "499683006": "28",
+      "876563814": "15",
+      "2566692615": "17",
+      "2603935618": "15"
+     },
+     "itemNotes": {
+      "499683006": "Hút máu từ đạn, thêm nguồn hồi khi bắn nhiều.",
+      "876563814": "Hút máu từ sát thương chiêu, món mặc định ổn áp.",
+      "2566692615": "Huyết Long Trảm và đồ hút máu hồi nhiều hơn.",
+      "2603935618": "Đồ trâu mạnh nhất giữa trận, kéo tới là đối thủ dính cắt hồi."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 4,
+     "y": 7,
+     "id": "late",
+     "name": "Cuối trận: đồ chủ lực",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2121044373,
+      2519598785,
+      3261353684,
+      3812615317
+     ],
+     "times": {
+      "2121044373": "25",
+      "2519598785": "26",
+      "3261353684": "27",
+      "3812615317": "30"
+     },
+     "itemNotes": {
+      "2121044373": "Thêm sát thương xuyên kháng phép cho nhát Tuyệt Kỹ Rút Kiếm.",
+      "2519598785": "Cục sức mạnh phép cuối trận, nhát chém và Huyết Long Trảm đều to.",
+      "3261353684": "Giảm hồi chiêu cả bộ, đu dây và Huyết Long Trảm quay lại nhanh.",
+      "3812615317": "Đóng băng cả nhóm, đứng yên là ăn trọn nhát kiếm vận đủ lực."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 8,
+     "y": 7,
+     "id": "late-surv",
+     "name": "Cuối trận: sống sót",
+     "note": "Trận kéo dài thì lên để không bị bắt chết.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      865846625,
+      2820116164
+     ],
+     "times": {
+      "865846625": "33",
+      "2820116164": "37"
+     },
+     "itemNotes": {
+      "865846625": "Đồ cắt hồi của đối thủ bớt tác dụng lên Huyết Long Trảm và hút máu.",
+      "2820116164": "Bật Hóa Thân Bóng Tối là có khiên và sức mạnh phép, vừa trâu vừa đau."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 14,
+     "id": "alt",
+     "name": "Thay thế mạnh",
+     "note": "Thay thế tốt khi cuối trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2481177645
+     ],
+     "times": {
+      "2481177645": "22"
+     },
+     "itemNotes": {
+      "2481177645": "Yamato hay đánh lẻ, gặp một người là giảm kháng đạn và tốc bắn gấp đôi."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 3,
+     "y": 14,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      343572757
+     ],
+     "times": {
+      "343572757": "35"
+     },
+     "itemNotes": {
+      "343572757": "Sát thương dồn kích rất dễ, cuối trận thay Healbane để cắt hồi."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 6,
+     "y": 14,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2163598980,
+      3028234315,
+      951866250
+     ],
+     "times": {
+      "951866250": "36",
+      "2163598980": "26",
+      "3028234315": "36"
+     },
+     "itemNotes": {
+      "951866250": "Tự chặn một lần khống chế, nhất là khống chế tầm xa khó né.",
+      "2163598980": "Yamato hay xuống máu nên kháng phép này kích liên tục.",
+      "3028234315": "Ăn phép đều mà không chết thì mỗi đòn giảm hồi chiêu cho bạn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 14,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1235347618,
+      3140772621,
+      1250307611
+     ],
+     "times": {
+      "1235347618": "16",
+      "1250307611": "35",
+      "3140772621": "28"
+     },
+     "itemNotes": {
+      "1235347618": "Đỡ súng đầu trận, đi kèm Stalker rất hợp.",
+      "1250307611": "Gặp Haze, Vyper hay tướng đấm tay thì mua, không ai giữ được bạn.",
+      "3140772621": "Kháng đạn khi máu thấp, gặp khống chế cứng thì hợp."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 21,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      3731635960,
+      1047818222
+     ],
+     "times": {
+      "1047818222": "27",
+      "1644605047": "22",
+      "3731635960": "26"
+     },
+     "itemNotes": {
+      "1047818222": "Rút ngắn đốt máu và khống chế, gặp Shiv hay Haze thì mua sớm.",
+      "1644605047": "Gặp nhiều khống chế cứng thì mua, sau lên Indomitable.",
+      "3731635960": "Gỡ câm lặng và đốt máu, đỡ phải bật ult sớm chỉ để giải."
+     }
+    },
+    {
+     "h": 7,
+     "w": 8,
+     "x": 4,
+     "y": 21,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {
+      "3577481646": 0
+     },
+     "items": [
+      2829638276,
+      26002154,
+      1252627263,
+      2947183272,
+      395944548,
+      2081037738,
+      3577481646,
+      915014646,
+      677738769
+     ],
+     "times": {
+      "26002154": "16",
+      "395944548": "22",
+      "677738769": "37",
+      "915014646": "33",
+      "1252627263": "20",
+      "2081037738": "24",
+      "2829638276": "6",
+      "2947183272": "21",
+      "3577481646": "30"
+     },
+     "itemNotes": {
+      "677738769": "Làm mới mọi chiêu, nhất là Hóa Thân Bóng Tối để miễn nhiễm thêm một lần.",
+      "915014646": "Giảm hồi chiêu mọi kỹ năng và trang bị, nâng từ Superior Cooldown.",
+      "2081037738": "Đối thủ chất kháng phép thì mua để trừ liên tục.",
+      "3577481646": "Gắn vào Tuyệt Kỹ Rút Kiếm, chém trúng là nổ thêm sát thương và hồi lại máu."
+     }
+    }
+   ],
+   "ability_order": [
+    2,
+    1,
+    1,
+    0,
+    1,
+    0,
+    3,
+    0,
+    0,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    1
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-12T12:27:33.800732+00:00"
+  },
+  {
+   "id": "23bfb7a1-c491-4a2f-8876-3841ccb7637c",
+   "hero_id": 27,
+   "title": "Kiếm Tẩm Phép Thơm Phức · AP",
+   "summary": "Yamato kiếm tẩm phép: đu dây lao vào, chém Huyết Long Trảm hút máu rồi gồng Tuyệt Kỹ Rút Kiếm một nhát bay màu. Lối full phép, đánh gần mà vẫn trâu nhờ hồi máu liên tục.",
+   "notes": "Ý đồ: Yamato bản phép không đứng bắn từ xa. Bạn đu dây áp sát, đánh cận chiến để kích đồ, rồi kết thúc bằng nhát kiếm tụ lực. Mở Huyết Long Trảm trước, dồn Tuyệt Kỹ Rút Kiếm lên tối đa sớm nhất, kế đó Huyết Long Trảm, Hóa Thân Bóng Tối nâng song song, Đu Dây Tiếp Cận lên cấp cuối.\n\nĐi lane: Restorative Shot và Melee Lifesteal là hai nguồn hồi máu ở lane. Đu Dây Tiếp Cận tính là đòn cận chiến, nên kéo tới là kích luôn Melee Lifesteal và Spirit Strike: vừa cấu máu vừa hồi, đổi máu có lời. Stalker đánh gần là làm địch lộ diện và chịu thêm sát thương.\n\nMốc sức mạnh: Improved Spirit và Spirit Snatch quanh phút 13 đến 15 là lúc ba chiêu đầu đều đau hẳn lên, mỗi cú kéo dây lại cướp kháng phép và sức mạnh phép của đối thủ. Healbane cùng lúc đó cho bạn thắng các pha đổi máu. Cuối trận Mystic Reverb phù phép vào Tuyệt Kỹ Rút Kiếm là mốc cuối của lối.\n\nGiao tranh: Đứng ngoài rìa, chờ một mục tiêu đứng lẻ hoặc dính làm chậm. Đu dây vào, chém, hồi máu, rồi gồng kiếm. Bị bắt bởi khống chế thì bật Hóa Thân Bóng Tối: biến hình bất khả xâm phạm, chiêu được làm mới, đánh tiếp. Đừng mở giao tranh trước tank địch, để chúng tiêu chiêu đã.\n\nCombo & mẹo: Cold Front làm chậm, Đu Dây Tiếp Cận, chuột phải ngay khi tới nơi để kích Restorative Shot và Mystic Shot, Huyết Long Trảm, rồi Tuyệt Kỹ Rút Kiếm. Compress Cooldown phù phép vào Huyết Long Trảm nếu cần hồi máu dày, hoặc vào Đu Dây Tiếp Cận nếu muốn lao nhiều hơn. Refresher cuối trận cho thêm một lần Hóa Thân Bóng Tối, cực đáng khi gặp ult khống chế.\n\nNâng kỹ năng: max Tuyệt Kỹ Rút Kiếm, rồi Huyết Long Trảm, rồi Hóa Thân Bóng Tối, rồi Đu Dây Tiếp Cận.\nHết ô thì bán theo thứ tự: Restorative Shot.\nKhông nên mua: Boundless Spirit, Plated Armor, Return Fire (thắng thấp hơn món cùng giá).\nBuild gốc: Yamato - Spirit Build [53% WR] [tracklock.gg] (11.031 trận).\nSố liệu từ bản 26/11: 5,5% số trận của tướng dùng build này, thắng 46,7%.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 5,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      3862866912
+     ],
+     "imbue": {},
+     "items": [
+      3862866912,
+      1437614329,
+      465043967,
+      98582110
+     ],
+     "times": {
+      "98582110": "7",
+      "465043967": "6",
+      "1437614329": "4",
+      "3862866912": "2"
+     },
+     "itemNotes": {
+      "98582110": "Đánh gần là tạo vết thương, địch lộ diện và chịu thêm sát thương, bạn chạy nhanh hơn.",
+      "465043967": "Kéo dây tới là ăn thêm sát thương phép và giảm kháng phép của đối thủ, cấu máu lane cực nhanh.",
+      "1437614329": "Đu Dây Tiếp Cận tính là cận chiến nên kích được món này, đổi máu ở lane có lời.",
+      "3862866912": "Bắn hồi máu, lính cũng tính. Đu dây tới nơi thì bấm chuột phải vào tướng ngay."
+     }
+    },
+    {
+     "h": 7,
+     "w": 7,
+     "x": 5,
+     "y": 0,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương chiêu",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      968099481,
+      1976391348,
+      7409189,
+      1998374645,
+      395867183,
+      3190916303,
+      1144549437,
+      380806748
+     ],
+     "times": {
+      "7409189": "13",
+      "380806748": "22",
+      "395867183": "15",
+      "968099481": "11",
+      "1144549437": "19",
+      "1976391348": "11",
+      "1998374645": "14",
+      "3190916303": "15"
+     },
+     "itemNotes": {
+      "7409189": "Mốc sức mạnh phép giữa trận, cả ba chiêu đầu đều mạnh lên.",
+      "380806748": "Phù phép vào Huyết Long Trảm để hồi máu dày hơn, hoặc Đu Dây Tiếp Cận để lao vào nhiều hơn.",
+      "395867183": "Đu dây tới nơi rồi bấm chuột phải là combo chuẩn, sát thương phép cũng kích Healbane.",
+      "968099481": "Sức mạnh phép rẻ, ba chiêu đầu của Yamato đều ăn theo.",
+      "1144549437": "Đạn giảm kháng phép mục tiêu, cả team hút máu phép lên nó.",
+      "1976391348": "Làm chậm diện rộng, giữ đối thủ đứng trong tầm nhát Tuyệt Kỹ Rút Kiếm.",
+      "1998374645": "Thêm cú sát thương khi chiêu đủ nặng, nhát kiếm tụ lực luôn kích.",
+      "3190916303": "Đồ chủ lực: kéo dây trúng là cướp kháng phép và sức mạnh phép của đối thủ."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 7,
+     "id": "mid-surv",
+     "name": "Giữa trận: trâu & hồi máu",
+     "note": "Đủ trâu để vào giao tranh.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2603935618,
+      876563814,
+      2566692615
+     ],
+     "times": {
+      "876563814": "15",
+      "2566692615": "17",
+      "2603935618": "15"
+     },
+     "itemNotes": {
+      "876563814": "Chiêu gây sát thương là hút máu, đánh gần mà vẫn đứng vững.",
+      "2566692615": "Huyết Long Trảm và đồ hút máu hồi mạnh hơn, mua khi thấy hồi chưa đủ.",
+      "2603935618": "Đồ trâu mạnh nhất giữa trận, kéo dây kèm Spirit Strike là địch dính giảm hồi máu ngay."
+     }
+    },
+    {
+     "h": 7,
+     "w": 6,
+     "x": 3,
+     "y": 7,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {
+      "3577481646": 0
+     },
+     "items": [
+      1252627263,
+      395944548,
+      2121044373,
+      2519598785,
+      3261353684,
+      3577481646
+     ],
+     "times": {
+      "395944548": "22",
+      "1252627263": "20",
+      "2121044373": "25",
+      "2519598785": "26",
+      "3261353684": "27",
+      "3577481646": "30"
+     },
+     "itemNotes": {
+      "395944548": "Yamato lúc nào cũng đứng gần nên đốt đều hai đứa gần nhất.",
+      "1252627263": "Đòn cận chiến làm chậm và hồi máu, đúng kiểu đánh gần của Yamato.",
+      "2121044373": "Thêm sát thương xuyên kháng phép cho nhát Tuyệt Kỹ Rút Kiếm, chuyên xử tank.",
+      "2519598785": "Mốc phép cuối trận, nhát kiếm và Huyết Long Trảm to theo.",
+      "3261353684": "Giảm hồi chiêu cả bộ, đu dây và Huyết Long Trảm quay lại nhanh hơn.",
+      "3577481646": "Phù phép vào Tuyệt Kỹ Rút Kiếm: chém trúng là nổ thêm sát thương và hồi lại máu, món chính của lối."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 7,
+     "id": "alt",
+     "name": "Thay thế mạnh",
+     "note": "Thay thế tốt khi cuối trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3028234315
+     ],
+     "times": {
+      "3028234315": "36"
+     },
+     "itemNotes": {
+      "3028234315": "Ăn phép đều đều là giảm hồi chiêu ngẫu nhiên, hợp khi địch cấu phép không đủ giết bạn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 14,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      343572757
+     ],
+     "times": {
+      "343572757": "35"
+     },
+     "itemNotes": {
+      "343572757": "Sát thương dồn của Yamato kích nổ rất dễ, cuối trận thay Healbane để cắt hồi."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 3,
+     "y": 14,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2163598980,
+      951866250,
+      1955841979
+     ],
+     "times": {
+      "951866250": "36",
+      "1955841979": "36",
+      "2163598980": "26"
+     },
+     "itemNotes": {
+      "951866250": "Tự chặn một lần khống chế tầm xa khó né trên đường lao vào.",
+      "1955841979": "Chặn một cú burst phép lớn, cần khi gặp tướng nổ phép một phát.",
+      "2163598980": "Yamato hay xuống máu nên kháng phép này kích thường xuyên khi gặp đội burst phép."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 6,
+     "y": 14,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1235347618,
+      3140772621,
+      1250307611
+     ],
+     "times": {
+      "1235347618": "16",
+      "1250307611": "35",
+      "3140772621": "28"
+     },
+     "itemNotes": {
+      "1235347618": "Đầu trận tướng phép vẫn bắn súng đau, món này đỡ được. Đi Stalker thì mua kèm.",
+      "1250307611": "Chống súng và chống làm chậm, không ai giữ được bạn khi gặp đội toàn súng.",
+      "3140772621": "Kháng đạn khi máu thấp, luôn có sẵn khi bị khống chế cứng."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 14,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      3731635960,
+      1047818222
+     ],
+     "times": {
+      "1047818222": "27",
+      "1644605047": "22",
+      "3731635960": "26"
+     },
+     "itemNotes": {
+      "1047818222": "Rút ngắn sát thương theo thời gian và khống chế, mua sớm khi gặp nhiều hiệu ứng bất lợi.",
+      "1644605047": "Dính khống chế cứng là có lá chắn, đi hướng này nếu tính lên Indomitable.",
+      "3731635960": "Gỡ câm lặng và hiệu ứng xấu, đỡ phải bật Hóa Thân Bóng Tối sớm."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 21,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2829638276,
+      1672893796,
+      26002154,
+      3970837787,
+      112198670,
+      2947183272,
+      2481177645,
+      3812615317,
+      915014646,
+      865846625,
+      677738769,
+      2820116164
+     ],
+     "times": {
+      "26002154": "16",
+      "112198670": "17",
+      "677738769": "37",
+      "865846625": "33",
+      "915014646": "33",
+      "1672893796": "13",
+      "2481177645": "22",
+      "2820116164": "37",
+      "2829638276": "6",
+      "2947183272": "21",
+      "3812615317": "30",
+      "3970837787": "17"
+     },
+     "itemNotes": {
+      "112198670": "Bị dồn phép là có lá chắn, mua khi lane gặp tướng phép.",
+      "677738769": "Làm mới mọi chiêu, nhất là thêm một lần Hóa Thân Bóng Tối để miễn hiệu ứng.",
+      "1672893796": "Lá chắn bấm tay khi đu dây lao vào đầu trận.",
+      "2481177645": "Đấu tay đôi là giảm kháng đạn và tốc bắn của đối thủ gấp đôi, hợp lối bắt lẻ.",
+      "3812615317": "Đóng băng cả nhóm, đứng yên là ăn trọn nhát kiếm tụ lực.",
+      "3970837787": "Gặp đội phép thì mua sớm, còn khỏe là có kháng phép, sức mạnh phép và giảm hồi chiêu."
+     }
+    }
+   ],
+   "ability_order": [
+    2,
+    1,
+    1,
+    0,
+    1,
+    0,
+    3,
+    0,
+    0,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    1
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-12T12:27:28.890682+00:00"
+  },
+  {
+   "id": "ed6a096f-d109-4b82-8053-02860e8eb39e",
+   "hero_id": 27,
+   "title": "Yamato Của Lystic · Melee",
+   "summary": "Yamato đu dây bay thẳng vào mặt đối thủ, cướp phép bằng một cú kéo rồi vận Tuyệt Kỹ Rút Kiếm chém một nhát nhớ đời. Lối cận chiến kiếm sĩ, lao vào là phải có người nằm.",
+   "notes": "Ý đồ: Lối này tận dụng việc Đu Dây Tiếp Cận được tính là đòn cận chiến, nên mỗi lần kéo tới là kích luôn đồ cận chiến và đồ phép. Nhát chém Tuyệt Kỹ Rút Kiếm là nguồn sát thương chính. Nâng: Huyết Long Trảm một điểm, Đu Dây Tiếp Cận ba điểm, rồi max Tuyệt Kỹ Rút Kiếm, sau đó Huyết Long Trảm, Hóa Thân Bóng Tối, cuối cùng điểm Đu Dây còn lại.\n\nĐi lane: Restorative Shot phút 2 vì bắn lính cũng hồi máu. Melee Lifesteal nếu bạn đấm nhiều ở lane. Spirit Strike phút 6: kéo tới là vừa gây cận chiến vừa gây phép. Stalker cho vết thương và tốc chạy, tác giả không mê dùng súng lên tướng nên có thể đổi.\n\nMốc sức mạnh: Mystic Shot phút 15 và Spirit Snatch phút 15 là đồ chủ lực. Healbane phút 15 rất quan trọng: Đu Dây Tiếp Cận kèm Spirit Strike là đối thủ dính giảm hồi ngay, không hồi kịp lúc bạn đang vận kiếm. Lifestrike phút 20 cho mỗi cú cận chiến hồi máu và làm chậm.\n\nGiao tranh: Yamato là sát thủ cận chiến, chờ địch dùng khống chế rồi mới đu vào. Mục tiêu là đứa máu giấy hàng sau hoặc đứa đứng lẻ. Bị dồn thì bật Hóa Thân Bóng Tối: biến hình bất khả xâm phạm, các chiêu được làm mới và hồi nhanh hơn, đánh tiếp hoặc rút đều được.\n\nCombo & mẹo: Đu Dây Tiếp Cận tới mục tiêu, bấm ngay chuột phải để kích Mystic Shot, Huyết Long Trảm hồi máu và giảm tốc bắn, rồi vận Tuyệt Kỹ Rút Kiếm. Mystic Reverb phù phép vào Tuyệt Kỹ Rút Kiếm, chém trúng là nổ thêm và hồi lại máu. Cold Front giữ đối thủ trong tầm kiếm. Gặp Dynamo, Pocket thì Refresher để ult thêm lần nữa, gặp Infernus, Mirage thì Dispel Magic.\n\nNâng kỹ năng: max Tuyệt Kỹ Rút Kiếm, rồi Huyết Long Trảm, rồi Hóa Thân Bóng Tối, rồi Đu Dây Tiếp Cận.\nHết ô thì bán theo thứ tự: Restorative Shot, Stalker.\nKhông nên mua: Boundless Spirit, Transcendent Cooldown (thắng thấp hơn món cùng giá).\nBuild gốc: Lystic's YAMATO [Lockbuilds.com] (10.353 trận).\nSố liệu từ bản 26/11: 5,2% số trận của tướng dùng build này, thắng 48,7%.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 5,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      3862866912,
+      98582110
+     ],
+     "imbue": {},
+     "items": [
+      3862866912,
+      1437614329,
+      465043967,
+      98582110
+     ],
+     "times": {
+      "98582110": "7",
+      "465043967": "6",
+      "1437614329": "4",
+      "3862866912": "2"
+     },
+     "itemNotes": {
+      "98582110": "Đánh gần tạo vết thương, lộ vị trí địch và thêm tốc chạy.",
+      "465043967": "Đu Dây tính là cận chiến, kéo tới là ăn luôn phép và trừ kháng phép.",
+      "1437614329": "Đu Dây gây cận chiến nên kích được, đổi máu ở lane có lời.",
+      "3862866912": "Bắn lính cũng hồi máu, đu tới rồi bắn vào tướng là hồi thêm."
+     }
+    },
+    {
+     "h": 7,
+     "w": 7,
+     "x": 5,
+     "y": 0,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương cận chiến",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1439347412,
+      7409189,
+      1998374645,
+      395867183,
+      3190916303,
+      1252627263,
+      395944548,
+      380806748
+     ],
+     "times": {
+      "7409189": "13",
+      "380806748": "22",
+      "395867183": "15",
+      "395944548": "22",
+      "1252627263": "20",
+      "1439347412": "9",
+      "1998374645": "14",
+      "3190916303": "15"
+     },
+     "itemNotes": {
+      "7409189": "Mốc AP giữa trận, cả ba chiêu đầu mạnh lên.",
+      "380806748": "Dùng cho Huyết Long Trảm để hồi dày hơn hoặc Đu Dây để lao vào nhiều hơn.",
+      "395867183": "Đu tới rồi bấm chuột phải là combo chuẩn, phép của nó còn kích Healbane.",
+      "395944548": "Đốt đều hai đứa gần nhất, Yamato lúc nào cũng đứng sát.",
+      "1252627263": "Cận chiến hồi máu và làm chậm, Yamato đánh gần nên rất hợp.",
+      "1439347412": "Gây phép lên tướng là hồi máu, trúng nhiều đứa hồi càng nhiều.",
+      "1998374645": "Chiêu đủ nặng là nổ thêm, mảnh lên Tankbuster.",
+      "3190916303": "Đu Dây trúng là cướp kháng phép và AP. Món chủ lực."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 7,
+     "id": "mid-surv",
+     "name": "Giữa trận: trâu & hồi máu",
+     "note": "Đủ trâu để vào giao tranh.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      876563814,
+      2603935618,
+      2566692615
+     ],
+     "times": {
+      "876563814": "15",
+      "2566692615": "17",
+      "2603935618": "15"
+     },
+     "itemNotes": {
+      "876563814": "Hút máu từ chiêu, giữ máu khi lao vào.",
+      "2566692615": "Huyết Long Trảm và đồ hút máu hồi nhiều hơn.",
+      "2603935618": "Đu Dây kèm Spirit Strike là địch dính giảm hồi ngay, không hồi kịp lúc bạn vận kiếm."
+     }
+    },
+    {
+     "h": 7,
+     "w": 6,
+     "x": 3,
+     "y": 7,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {
+      "3577481646": 0
+     },
+     "items": [
+      2947183272,
+      2481177645,
+      2121044373,
+      2519598785,
+      3261353684,
+      3577481646
+     ],
+     "times": {
+      "2121044373": "25",
+      "2481177645": "22",
+      "2519598785": "26",
+      "2947183272": "21",
+      "3261353684": "27",
+      "3577481646": "30"
+     },
+     "itemNotes": {
+      "2121044373": "Nhát Tuyệt Kỹ Rút Kiếm nổ thêm xuyên kháng phép.",
+      "2481177645": "Yamato hay đánh tay đôi, aura mạnh gấp đôi khi chỉ có một đứa gần.",
+      "2519598785": "AP lớn cuối trận, nhát chém và Huyết Long Trảm đều to theo.",
+      "2947183272": "Mỗi lần dùng chiêu là hồi máu và chạy nhanh, lúc Hóa Thân Bóng Tối thì hồi liên tục.",
+      "3261353684": "Giảm hồi cả bộ, Đu Dây và Huyết Long Trảm quay lại nhanh.",
+      "3577481646": "Phù phép vào Tuyệt Kỹ Rút Kiếm, chém trúng nổ thêm và hồi lại máu."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 7,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      343572757
+     ],
+     "times": {
+      "343572757": "35"
+     },
+     "itemNotes": {
+      "343572757": "Cắt hồi mạnh, cuối trận thay Healbane."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 14,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2163598980,
+      3028234315,
+      951866250
+     ],
+     "times": {
+      "951866250": "36",
+      "2163598980": "26",
+      "3028234315": "36"
+     },
+     "itemNotes": {
+      "951866250": "Chặn một lần khống chế, nhất là loại tầm xa khó né.",
+      "2163598980": "Yamato hay xuống máu nên kháng phép khi thấp máu kích thường xuyên.",
+      "3028234315": "Ăn phép đều đều là giảm hồi chiêu, gặp đội rải phép thì lên."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 4,
+     "y": 14,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1235347618,
+      3140772621,
+      1250307611
+     ],
+     "times": {
+      "1235347618": "16",
+      "1250307611": "35",
+      "3140772621": "28"
+     },
+     "itemNotes": {
+      "1235347618": "Kháng đạn đầu trận, đi Stalker thì mua kèm.",
+      "1250307611": "Gặp Haze, Vyper, Wraith thì lên, chống làm chậm và chống đạn.",
+      "3140772621": "Thấp máu thì kháng đạn tăng, sống qua đợt bị bắn tập trung."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 8,
+     "y": 14,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      3731635960,
+      1047818222
+     ],
+     "times": {
+      "1047818222": "27",
+      "1644605047": "22",
+      "3731635960": "26"
+     },
+     "itemNotes": {
+      "1047818222": "Gặp Shiv, Mirage, Haze thì mua sớm.",
+      "1644605047": "Gặp Bebop, Haze, Abrams nhiều khống chế thì lên, tính đi Indomitable.",
+      "3731635960": "Gỡ câm lặng và đốt máu, gặp Infernus, Mirage thì cầm."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 21,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2829638276,
+      1976391348,
+      1672893796,
+      26002154,
+      112198670,
+      1144549437,
+      3812615317,
+      865846625,
+      915014646,
+      677738769,
+      2820116164
+     ],
+     "times": {
+      "26002154": "16",
+      "112198670": "17",
+      "677738769": "37",
+      "865846625": "33",
+      "915014646": "33",
+      "1144549437": "19",
+      "1672893796": "13",
+      "1976391348": "11",
+      "2820116164": "37",
+      "2829638276": "6",
+      "3812615317": "30"
+     },
+     "itemNotes": {
+      "112198670": "Có khiên khi bị dồn phép, lane gặp tướng phép thì lên.",
+      "677738769": "Làm mới mọi chiêu, nhất là Hóa Thân Bóng Tối. Gặp Dynamo, Pocket rất đáng.",
+      "865846625": "Đồ cắt hồi của địch bớt tác dụng lên bạn.",
+      "915014646": "Giảm hồi cả chiêu lẫn đồ cuối trận.",
+      "1672893796": "Khiên bấm tay khi đu dây lao vào đầu trận.",
+      "1976391348": "Làm chậm diện rộng, giữ đối thủ trong tầm Tuyệt Kỹ Rút Kiếm."
+     }
+    }
+   ],
+   "ability_order": [
+    2,
+    1,
+    1,
+    0,
+    1,
+    0,
+    3,
+    0,
+    0,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    1
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-12T12:27:27.783579+00:00"
+  },
+  {
+   "id": "4aa8c37b-483d-4e66-a609-669be7e6ebc0",
+   "hero_id": 27,
+   "title": "Một Nhát Là Đủ · AP",
+   "summary": "Yamato một nhát là đủ: đu dây tới mặt, chém Huyết Long Trảm hồi máu, rồi tụ lực Tuyệt Kỹ Rút Kiếm cho một nhát cắt đôi thanh máu. Lối phép áp sát, đánh nhanh rồi biến hình miễn tử.",
+   "notes": "Ý đồ: Lấy Huyết Long Trảm cấp một, rồi max Đu Dây Tiếp Cận để lao vào liên tục và tận dụng nó như một đòn cận chiến. Sau đó nâng Tuyệt Kỹ Rút Kiếm. AP là nguồn dame chính, đồ cận chiến phép ăn theo cú đu dây.\n\nĐi lane: Spirit Strike vì Đu Dây Tiếp Cận tính là cận chiến, kéo tới là trừ kháng phép luôn. Restorative Shot, Melee Lifesteal giữ máu. Đu tới nơi thì bắn ngay một phát vào tướng để kích hồi máu.\n\nMốc sức mạnh: Spirit Snatch phút 15 là đồ chủ lực, đu dây trúng là cướp kháng phép và AP. Healbane phút 15 cho đối thủ dính giảm hồi ngay khi bị kéo tới. Tankbuster phút 25 cho nhát chém tụ lực xuyên kháng phép.\n\nGiao tranh: Đừng đu vào đầu tiên khi địch còn đủ chiêu. Đợi chúng bắn hết khống chế, rồi đu vào đứa máu giấy. Hóa Thân Bóng Tối là lúc bất khả xâm phạm, dùng khi lao vào sâu. Bị ép bật ult sớm thì Dispel Magic để gỡ trước.\n\nCombo & mẹo: Đu Dây Tiếp Cận, Mystic Shot bắn ngay, Huyết Long Trảm, rồi Tuyệt Kỹ Rút Kiếm kết thúc. Compress Cooldown phù phép vào Hóa Thân Bóng Tối, Mystic Reverb vào Tuyệt Kỹ Rút Kiếm cho nhát chém nổ thêm và hồi máu. Refresher làm mới ult để biến hình lần hai, gặp Dynamo, Pocket rất đáng. Gặp Haze, Vyper, Wraith thì Juggernaut.\n\nNâng kỹ năng: max Tuyệt Kỹ Rút Kiếm, rồi Huyết Long Trảm, rồi Hóa Thân Bóng Tối, rồi Đu Dây Tiếp Cận.\nHết ô thì bán theo thứ tự: Restorative Shot, Melee Lifesteal.\nKhông nên mua: Metal Skin, Boundless Spirit, Transcendent Cooldown, Plated Armor (thắng thấp hơn món cùng giá).\nBuild gốc: ONE SLASH IS ENOUGH - deadlocked.gg (26.639 trận).\nSố liệu từ bản 26/11: 13,3% số trận của tướng dùng build này, thắng 45,7%.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 6,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      3862866912,
+      1437614329
+     ],
+     "imbue": {},
+     "items": [
+      3862866912,
+      1437614329,
+      465043967,
+      1998374645
+     ],
+     "times": {
+      "465043967": "6",
+      "1437614329": "4",
+      "1998374645": "14",
+      "3862866912": "2"
+     },
+     "itemNotes": {
+      "465043967": "Đu Dây Tiếp Cận tính là cận chiến, kéo tới là ăn dame phép và trừ kháng phép.",
+      "1437614329": "Đu dây gây dame cận chiến nên kích được, đổi máu ở lane có lời.",
+      "1998374645": "Chiêu đủ nặng là nổ thêm dame, mảnh cho Tankbuster.",
+      "3862866912": "Đu tới nơi bấm bắn ngay vào tướng để hồi máu."
+     }
+    },
+    {
+     "h": 7,
+     "w": 6,
+     "x": 6,
+     "y": 0,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương chiêu",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [],
+     "imbue": {
+      "380806748": 3
+     },
+     "items": [
+      98582110,
+      968099481,
+      7409189,
+      395867183,
+      3190916303,
+      380806748
+     ],
+     "times": {
+      "7409189": "13",
+      "98582110": "7",
+      "380806748": "22",
+      "395867183": "15",
+      "968099481": "11",
+      "3190916303": "15"
+     },
+     "itemNotes": {
+      "7409189": "Mốc AP giữa trận, cả ba chiêu đầu đều mạnh lên.",
+      "98582110": "Đánh gần là địch bị thương, lộ diện, bạn chạy nhanh hơn. Ít dùng súng thì có thể bỏ.",
+      "380806748": "Phù phép vào Hóa Thân Bóng Tối để biến hình miễn tử thường xuyên hơn.",
+      "395867183": "Đu dây tới rồi bắn ngay là combo chuẩn, dame phép còn kích Healbane.",
+      "968099481": "AP là dame chính, ba chiêu đầu đều ăn theo.",
+      "3190916303": "Đồ chủ lực: đu dây trúng là cướp kháng phép và AP của đối thủ."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 7,
+     "id": "mid-surv",
+     "name": "Giữa trận: trâu & hồi máu",
+     "note": "Đủ trâu để vào giao tranh.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      876563814,
+      2566692615
+     ],
+     "times": {
+      "876563814": "15",
+      "2566692615": "17"
+     },
+     "itemNotes": {
+      "876563814": "Hút máu từ dame chiêu, giữ Yamato sống khi lao vào.",
+      "2566692615": "Tăng hồi máu từ Huyết Long Trảm và đồ hút máu."
+     }
+    },
+    {
+     "h": 7,
+     "w": 6,
+     "x": 3,
+     "y": 7,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      395944548,
+      2121044373,
+      2519598785,
+      3261353684,
+      915014646,
+      343572757
+     ],
+     "times": {
+      "343572757": "35",
+      "395944548": "22",
+      "915014646": "33",
+      "2121044373": "25",
+      "2519598785": "26",
+      "3261353684": "27"
+     },
+     "itemNotes": {
+      "343572757": "Dame dồn của Yamato kích rất dễ, cuối trận thay Healbane.",
+      "395944548": "Yamato luôn đứng gần nên xung đốt đều hai đứa gần nhất.",
+      "915014646": "Giảm hồi chiêu mọi kỹ năng lẫn đồ cuối game.",
+      "2121044373": "Nhát chém tụ lực thêm dame xuyên kháng phép. Mốc dồn dame lớn.",
+      "2519598785": "AP cuối trận, nhát chém và Huyết Long Trảm đều to theo.",
+      "3261353684": "Đu dây và Huyết Long Trảm quay lại nhanh hơn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 7,
+     "id": "alt",
+     "name": "Thay thế mạnh",
+     "note": "Thay thế tốt khi cuối trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2481177645
+     ],
+     "times": {
+      "2481177645": "22"
+     },
+     "itemNotes": {
+      "2481177645": "Đánh gần và đơn lẻ, gặp một đứa thì giảm kháng đạn và tốc bắn gấp đôi."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 14,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2603935618
+     ],
+     "times": {
+      "2603935618": "15"
+     },
+     "itemNotes": {
+      "2603935618": "Đồ trâu mạnh nhất đầu và giữa trận, đu dây tới là đối thủ dính giảm hồi."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 3,
+     "y": 14,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2163598980,
+      3028234315,
+      951866250
+     ],
+     "times": {
+      "951866250": "36",
+      "2163598980": "26",
+      "3028234315": "36"
+     },
+     "itemNotes": {
+      "951866250": "Tự chặn một lần khống chế tầm xa khó né.",
+      "2163598980": "Yamato hay xuống máu nên kháng phép thêm này kích thường xuyên.",
+      "3028234315": "Gặp phép đánh đều không đủ giết bạn thì mua, ăn đòn là giảm hồi chiêu."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 6,
+     "y": 14,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1235347618,
+      3140772621,
+      1250307611
+     ],
+     "times": {
+      "1235347618": "16",
+      "1250307611": "35",
+      "3140772621": "28"
+     },
+     "itemNotes": {
+      "1235347618": "Đầu trận tướng phép vẫn bắn súng đau, món này đỡ được.",
+      "1250307611": "Gặp Haze, Vyper, Wraith hay tướng đấm thì mua, không ai giữ được bạn.",
+      "3140772621": "Kháng đạn khi máu thấp, luôn có sẵn kể cả khi bị khống chế cứng."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 14,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      3731635960,
+      1047818222
+     ],
+     "times": {
+      "1047818222": "27",
+      "1644605047": "22",
+      "3731635960": "26"
+     },
+     "itemNotes": {
+      "1047818222": "Rút ngắn dame theo thời gian và khống chế, gặp Shiv, Mirage, Haze thì mua sớm.",
+      "1644605047": "Gặp Bebop, Haze, Abrams nhiều khống chế thì mua, tính lên Indomitable.",
+      "3731635960": "Gỡ câm lặng và hiệu ứng xấu, khi địch ép bạn bật ult sớm thì cực cần."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 21,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {
+      "3577481646": 0
+     },
+     "items": [
+      2829638276,
+      1342610602,
+      26002154,
+      1144549437,
+      1252627263,
+      2947183272,
+      3577481646,
+      3812615317,
+      865846625,
+      677738769,
+      2820116164
+     ],
+     "times": {
+      "26002154": "16",
+      "677738769": "37",
+      "865846625": "33",
+      "1144549437": "19",
+      "1252627263": "20",
+      "1342610602": "10",
+      "2820116164": "37",
+      "2829638276": "6",
+      "2947183272": "21",
+      "3577481646": "30",
+      "3812615317": "30"
+     },
+     "itemNotes": {
+      "677738769": "Làm mới mọi chiêu, nhất là ult để biến hình thêm một lần.",
+      "865846625": "Đồ chống hồi máu của địch bớt tác dụng, Huyết Long Trảm hồi vẫn đủ.",
+      "1342610602": "Thêm dame súng khi đứng gần, Yamato hay đánh sát nên dùng được.",
+      "2820116164": "Bật Hóa Thân Bóng Tối là có khiên và AP, trâu hơn mà đau hơn.",
+      "3577481646": "Phù phép vào Tuyệt Kỹ Rút Kiếm: chém trúng là nổ thêm dame và hồi lại máu."
+     }
+    }
+   ],
+   "ability_order": [
+    2,
+    1,
+    1,
+    0,
+    1,
+    0,
+    3,
+    0,
+    0,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    1
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-12T12:27:26.859661+00:00"
+  },
+  {
+   "id": "3d96b2f3-56a5-4d51-b532-c14c2d58b7a3",
+   "hero_id": 27,
+   "title": "★ Kiếm Khách Biết Làm Phép · AP",
+   "summary": "Yamato kiếm khách biết phép: đu dây lao tới, đấm cướp phép, rồi vận một nhát Tuyệt Kỹ Rút Kiếm chém bay nửa thanh máu. Lối phép dồn sát thương, vào nhanh chém nhanh, có ult là gần như bất tử.",
+   "notes": "Ý đồ: Sát thương của Yamato ở đây đến từ chiêu. Đu Dây Tiếp Cận tính là đòn cận chiến, nên kéo tới nơi là kích luôn đồ cận chiến như Spirit Strike và Spirit Snatch. Tuyệt Kỹ Rút Kiếm được max sớm cho nhát chém kết liễu, Hóa Thân Bóng Tối làm mới mọi chiêu để làm lại lần hai.\n\nĐi lane: Đu Dây Tiếp Cận lên ba cấp sớm. Restorative Shot và Melee Lifesteal để đổi máu có lời: đu tới, đấm, bấm chuột phải bắn luôn. Stalker cho chạy nhanh và lộ vị trí mục tiêu, Spirit Strike thêm sát thương phép mỗi lần kéo tới.\n\nMốc sức mạnh: Spirit Snatch quanh phút 15 là đồ chủ lực, mỗi cú kéo cướp kháng phép và sức mạnh phép. Healbane phút 15 là món trâu mạnh nhất giữa trận vì đối thủ dính cắt hồi ngay khi bạn kéo tới. Mystic Reverb gắn vào Tuyệt Kỹ Rút Kiếm cuối trận cho nhát chém nổ thêm và hồi lại máu.\n\nGiao tranh: Đừng đu vào đầu tiên khi địch còn đủ khống chế. Chờ chúng dùng chiêu, rồi đu vào tướng máu giấy đứng sau. Huyết Long Trảm vừa giảm tốc bắn của chúng vừa hồi máu cho bạn. Tình thế căng thì bật Hóa Thân Bóng Tối để miễn nhiễm hiệu ứng bất lợi, hạ được ai là ult kéo dài.\n\nCombo & mẹo: Đu Dây Tiếp Cận, Mystic Shot bấm ngay chuột phải, đấm, Huyết Long Trảm, rồi vận Tuyệt Kỹ Rút Kiếm. Dính ult là combo lại từ đầu. Spirit Resilience rất mạnh vì Yamato hay xuống máu. Gặp nhiều khống chế cứng thì Reactive Barrier, gặp câm lặng và đốt máu thì Dispel Magic. Refresher cuối trận cho thêm một lần Hóa Thân Bóng Tối.\n\nNâng kỹ năng: max Tuyệt Kỹ Rút Kiếm, rồi Huyết Long Trảm, rồi Hóa Thân Bóng Tối, rồi Đu Dây Tiếp Cận.\nHết ô thì bán theo thứ tự: Restorative Shot, Melee Lifesteal.\nKhông nên mua: Boundless Spirit, Metal Skin, Plated Armor, Transcendent Cooldown (thắng thấp hơn món cùng giá).\nBuild gốc: FREDTHEFINCH YAMATO (43.127 trận).\nSố liệu từ bản 26/11: 21,6% số trận của tướng dùng build này, thắng 50,0%.",
+   "item_groups": [
+    {
+     "h": 10,
+     "w": 3,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      3862866912,
+      1437614329
+     ],
+     "imbue": {},
+     "items": [
+      3862866912,
+      1437614329,
+      465043967,
+      98582110
+     ],
+     "times": {
+      "98582110": "7",
+      "465043967": "6",
+      "1437614329": "4",
+      "3862866912": "2"
+     },
+     "itemNotes": {
+      "98582110": "Đánh gần là tạo vết thương, mục tiêu lộ diện và bạn chạy nhanh hơn.",
+      "465043967": "Kéo tới là ăn luôn sát thương phép và trừ kháng phép, sau lên Spirit Snatch.",
+      "1437614329": "Đu Dây Tiếp Cận tính là cận chiến nên kích được, đổi máu ở lane có lời.",
+      "3862866912": "Đu tới nơi rồi bấm chuột phải bắn luôn để hồi máu, bắn lính cũng hồi."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 3,
+     "y": 0,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương chiêu",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      968099481,
+      7409189,
+      1998374645,
+      395867183,
+      3190916303,
+      1144549437
+     ],
+     "times": {
+      "7409189": "13",
+      "395867183": "15",
+      "968099481": "11",
+      "1144549437": "19",
+      "1998374645": "14",
+      "3190916303": "15"
+     },
+     "itemNotes": {
+      "7409189": "Mốc sức mạnh phép giữa trận cho cả ba chiêu đầu.",
+      "395867183": "Đu tới rồi bấm chuột phải là combo chuẩn, phát bắn này cũng kích Healbane.",
+      "968099481": "Sức mạnh phép là sát thương chính, ba chiêu đầu đều ăn theo.",
+      "1144549437": "Đạn trừ kháng phép, cả đội hút máu phép lên mục tiêu.",
+      "1998374645": "Chiêu đủ nặng là nổ thêm sát thương, mảnh cho Tankbuster.",
+      "3190916303": "Đồ chủ lực: mỗi cú đu trúng cướp kháng phép và sức mạnh phép của đối thủ."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 6,
+     "y": 0,
+     "id": "mid-surv",
+     "name": "Giữa trận: trâu & hồi máu",
+     "note": "Đủ trâu để vào giao tranh.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2603935618,
+      876563814,
+      2566692615,
+      499683006
+     ],
+     "times": {
+      "499683006": "28",
+      "876563814": "15",
+      "2566692615": "17",
+      "2603935618": "15"
+     },
+     "itemNotes": {
+      "499683006": "Hút máu từ đạn, thêm nguồn hồi khi bạn bắn nhiều.",
+      "876563814": "Hút máu từ sát thương chiêu, món mặc định rất ổn.",
+      "2566692615": "Huyết Long Trảm và đồ hút máu hồi nhiều hơn.",
+      "2603935618": "Đồ trâu mạnh nhất giữa trận: kéo tới là đối thủ dính cắt hồi ngay."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 9,
+     "y": 0,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {
+      "3577481646": 0
+     },
+     "items": [
+      395944548,
+      2121044373,
+      2519598785,
+      3577481646,
+      865846625,
+      343572757
+     ],
+     "times": {
+      "343572757": "35",
+      "395944548": "22",
+      "865846625": "33",
+      "2121044373": "25",
+      "2519598785": "26",
+      "3577481646": "30"
+     },
+     "itemNotes": {
+      "343572757": "Sát thương dồn của Yamato kích rất dễ, cuối trận thay Healbane để cắt hồi.",
+      "395944548": "Yamato luôn đứng gần nên hai kẻ địch gần nhất bị đốt đều.",
+      "865846625": "Đồ cắt hồi của đối thủ bớt tác dụng lên Huyết Long Trảm và hút máu.",
+      "2121044373": "Thêm sát thương xuyên kháng phép cho nhát Tuyệt Kỹ Rút Kiếm.",
+      "2519598785": "Cục sức mạnh phép cuối trận, nhát chém và Huyết Long Trảm đều to ra.",
+      "3577481646": "Gắn vào Tuyệt Kỹ Rút Kiếm, chém trúng là nổ thêm sát thương và hồi lại máu."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 10,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2163598980,
+      3028234315,
+      1955841979
+     ],
+     "times": {
+      "1955841979": "36",
+      "2163598980": "26",
+      "3028234315": "36"
+     },
+     "itemNotes": {
+      "1955841979": "Chặn một cú burst phép lớn, gặp Paradox hay Lady Geist thì cần.",
+      "2163598980": "Yamato hay xuống máu nên kháng phép này kích liên tục, rất mạnh.",
+      "3028234315": "Ăn phép đều mà không chết thì mỗi đòn giảm hồi chiêu cho bạn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 4,
+     "y": 10,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1235347618,
+      3140772621,
+      1250307611
+     ],
+     "times": {
+      "1235347618": "16",
+      "1250307611": "35",
+      "3140772621": "28"
+     },
+     "itemNotes": {
+      "1235347618": "Tướng phép vẫn bắn súng đau đầu trận, món này đỡ được.",
+      "1250307611": "Gặp Haze, Vyper hay tướng đấm tay thì mua, không ai giữ được bạn.",
+      "3140772621": "Kháng đạn khi máu thấp, gặp khống chế cứng thì hợp."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 8,
+     "y": 10,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      3731635960,
+      1047818222
+     ],
+     "times": {
+      "1047818222": "27",
+      "1644605047": "22",
+      "3731635960": "26"
+     },
+     "itemNotes": {
+      "1047818222": "Rút ngắn đốt máu và khống chế, gặp Shiv hay Mirage thì mua sớm.",
+      "1644605047": "Gặp Bebop, Haze, Abrams nhiều khống chế cứng thì mua, sau lên Indomitable.",
+      "3731635960": "Gỡ câm lặng và đốt máu, đỡ phải bật ult sớm chỉ để giải."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 17,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2829638276,
+      26002154,
+      1252627263,
+      2947183272,
+      3812615317,
+      915014646,
+      2226497419,
+      677738769,
+      2820116164
+     ],
+     "times": {
+      "26002154": "16",
+      "677738769": "37",
+      "915014646": "33",
+      "1252627263": "20",
+      "2226497419": "35",
+      "2820116164": "37",
+      "2829638276": "6",
+      "2947183272": "21",
+      "3812615317": "30"
+     },
+     "itemNotes": {
+      "677738769": "Làm mới mọi chiêu, nhất là Hóa Thân Bóng Tối để miễn nhiễm thêm một lần.",
+      "2226497419": "Bắn trúng tướng là tích tốc bắn, sức mạnh phép và hút máu phép."
+     }
+    }
+   ],
+   "ability_order": [
+    2,
+    1,
+    1,
+    0,
+    1,
+    0,
+    3,
+    0,
+    0,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    1
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-12T12:27:26.615964+00:00"
+  }
+ ]
+}
