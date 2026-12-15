@@ -9,6 +9,9 @@ import { PALETTE_TAG } from "@/lib/paletteServer";
 import { createClient } from "@/lib/supabase/server";
 import { BOARD_COLS, normalizeOrder, type BuildInput, type ItemGroup } from "@/lib/types";
 import { isBoxColor } from "@/lib/boxColors";
+import { BUILD_DA_DUYET, REVIEWED_KEY, cleanReviewed } from "@/data/build-da-duyet";
+import { getHeroes } from "@/lib/deadlock";
+import { REVIEWED_TAG } from "@/lib/reviewed";
 
 type Result = { ok: true; id: string } | { ok: false; error: string };
 
@@ -486,4 +489,31 @@ export async function savePalette(
   revalidateTag(PALETTE_TAG);
   revalidatePath("/", "layout");
   return { ok: true, changed: Object.keys(value).length };
+}
+
+/**
+ * Đánh dấu / bỏ đánh dấu một build "Đã duyệt" (nút trên thẻ lối build). Tướng có build công khai đã duyệt
+ * thì hiện dấu V ở màn chọn tướng. Lần bấm đầu tiên: chép mọi build của các tướng trong danh sách khởi đầu.
+ */
+export async function setReviewed(id: string, on: boolean): Promise<{ ok: true; ids: string[] } | { ok: false; error: string }> {
+  const supabase = await createClient();
+  const { data: row, error } = await supabase.from("site_settings").select("value").eq("key", REVIEWED_KEY).maybeSingle();
+  if (error) return { ok: false, error: error.message };
+  let ids = cleanReviewed(row?.value);
+  if (!ids) {
+    const [heroes, all] = await Promise.all([getHeroes(), supabase.from("builds").select("id, hero_id")]);
+    if (all.error) return { ok: false, error: all.error.message };
+    const seedHeroes = new Set(heroes.filter((h) => BUILD_DA_DUYET.has(h.name)).map((h) => h.id));
+    ids = (all.data ?? []).filter((b) => seedHeroes.has(b.hero_id)).map((b) => b.id as string);
+  }
+  const next = new Set(ids);
+  if (on) next.add(id);
+  else next.delete(id);
+  const value = { ids: [...next] };
+  const { error: e } = await supabase.from("site_settings").upsert({ key: REVIEWED_KEY, value }, { onConflict: "key" });
+  if (e) return { ok: false, error: `${e.message} (kiểm tra quyền admin trong bảng admins)` };
+  revalidateTag(REVIEWED_TAG);
+  revalidatePath("/");
+  revalidatePath("/heroes/[id]", "page");
+  return { ok: true, ids: value.ids };
 }

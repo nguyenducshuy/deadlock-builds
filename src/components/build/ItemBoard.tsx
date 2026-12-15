@@ -224,16 +224,6 @@ function ItemTile({
             <CartIcon />
           </button>
         )}
-        {/* Admin: dấu có chú thích (sửa ở bảng bên phải khi bấm vào món) */}
-        {onPick && note && (
-          <span
-            title="Có chú thích"
-            className="absolute -top-2 left-1/2 z-20 grid h-4 w-4 -translate-x-1/2 place-items-center rounded-full bg-gold text-[9px] text-on-gold ring-2 ring-black/70"
-            aria-hidden
-          >
-            ✎
-          </span>
-        )}
       </div>
       {/* Giờ mua đề xuất: giờ TB của tướng theo chế độ trận đang chọn, không có số liệu thì không hiện */}
       {time && <BuyTime min={time} />}

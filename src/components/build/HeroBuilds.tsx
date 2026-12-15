@@ -1,7 +1,9 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState, useTransition } from "react";
-import { deleteBuild, saveBuild, setRecommended } from "@/app/admin/actions";
+import { useRouter } from "next/navigation";
+import { deleteBuild, saveBuild, setRecommended, setReviewed } from "@/app/admin/actions";
+import { BUILD_DA_DUYET, REVIEWED_KEY, cleanReviewed } from "@/data/build-da-duyet";
 import type { Build, Item, ItemGroup, UsageStat } from "@/lib/types";
 import { useIsAdmin } from "@/lib/useIsAdmin";
 import { Hover } from "../Hover";
@@ -82,6 +84,9 @@ export function HeroBuilds({
   const [dirty, setDirty] = useState<Set<string>>(new Set());
   const [pending, startTransition] = useTransition();
   const [error, setError] = useState("");
+  const router = useRouter();
+  /** Admin: id các build đã duyệt (null = chưa tải) */
+  const [reviewed, setReviewedIds] = useState<Set<string> | null>(null);
 
   // Admin thấy cả bản nháp (RLS cho phép admin đọc mọi build)
   useEffect(() => {
@@ -93,8 +98,15 @@ export function HeroBuilds({
         const sorted = sortBuilds((data as Build[]).map(prep));
         setBuilds(sorted);
         setActiveId((cur) => cur ?? sorted[0]?.id ?? null);
+        // Chưa bấm "Đã duyệt" lần nào: tướng trong danh sách khởi đầu coi như mọi build đã duyệt
+        import("@/lib/supabase/client")
+          .then(({ createClient }) => createClient().from("site_settings").select("value").eq("key", REVIEWED_KEY).maybeSingle())
+          .then(({ data: row }) => {
+            const ids = cleanReviewed(row?.value);
+            setReviewedIds(new Set(ids ?? (BUILD_DA_DUYET.has(heroName) ? sorted.map((b) => b.id) : [])));
+          });
       });
-  }, [isAdmin, heroId]);
+  }, [isAdmin, heroId, heroName]);
 
   const active = builds.find((b) => b.id === activeId) ?? builds[0] ?? null;
   // Hàng thẻ lối build cuộn ngang: nút mũi tên (máy tính) cuộn một nhịp ~ một thẻ
@@ -177,6 +189,15 @@ export function HeroBuilds({
       setBuilds((list) => sortBuilds(list.map((x) => ({ ...x, title: on && x.id === b.id ? `★ ${strip(x.title)}` : strip(x.title) }))));
     });
 
+  // Bật / tắt "Đã duyệt": tướng có build công khai đã duyệt thì hiện dấu V ở màn chọn tướng
+  const toggleReviewed = (b: Build) =>
+    run(async () => {
+      const res = await setReviewed(b.id, !reviewed?.has(b.id));
+      if (!res.ok) throw new Error(res.error);
+      setReviewedIds(new Set(res.ids));
+      router.refresh();
+    });
+
   const remove = (b: Build) => {
     if (!confirm(`Xoá vĩnh viễn build "${b.title}"? Không thể hoàn tác.`)) return;
     run(async () => {
@@ -244,9 +265,10 @@ export function HeroBuilds({
             {builds.map((b, i) => {
               const on = b.id === active?.id;
               const t = splitTitle(b.title);
+              const ok = reviewed?.has(b.id);
               return (
+                <div key={b.id} className="relative shrink-0 snap-start">
                 <button
-                  key={b.id}
                   type="button"
                   role="tab"
                   aria-selected={on}
@@ -254,7 +276,7 @@ export function HeroBuilds({
                     setActiveId(b.id);
                     e.currentTarget.scrollIntoView({ behavior: "smooth", block: "nearest", inline: "nearest" });
                   }}
-                  className={`group flex w-[76vw] max-w-[300px] shrink-0 snap-start items-center gap-2.5 rounded-xl border-2 px-3.5 py-2.5 text-left transition sm:w-[280px] ${
+                  className={`group flex h-full w-[76vw] max-w-[300px] items-center gap-2.5 rounded-xl border-2 px-3.5 py-2.5 text-left transition sm:w-[280px] ${
                     on
                       ? "border-gold bg-gold/15 shadow-[0_0_0_1px_rgba(0,0,0,0.4),0_6px_22px_-6px_rgba(214,170,84,0.55)]"
                       : "border-white/10 bg-white/[0.04] hover:border-gold/50 hover:bg-white/[0.07]"
@@ -279,6 +301,24 @@ export function HeroBuilds({
                     </span>
                   </span>
                 </button>
+                {isAdmin && reviewed && (
+                  <button
+                    type="button"
+                    disabled={pending}
+                    onClick={() => toggleReviewed(b)}
+                    aria-pressed={ok}
+                    title={ok ? "Bấm để bỏ Đã duyệt" : "Đánh dấu đã xem qua và chỉnh sửa build này (tướng sẽ có dấu V)"}
+                    className={`absolute bottom-2.5 right-3 flex items-center gap-1 rounded px-1.5 py-px text-[11px] font-bold transition disabled:opacity-50 ${
+                      ok ? "bg-[#5fd17a]/15 text-[#5fd17a] hover:bg-[#5fd17a]/25" : "bg-white/10 text-text/60 hover:bg-white/15 hover:text-white"
+                    }`}
+                  >
+                    <svg viewBox="0 0 16 16" className="h-3 w-3" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                      <path d="M3 8.5l3.2 3.2L13 4.5" />
+                    </svg>
+                    {ok ? "Đã duyệt" : "Duyệt"}
+                  </button>
+                )}
+                </div>
               );
             })}
             {isAdmin && (
