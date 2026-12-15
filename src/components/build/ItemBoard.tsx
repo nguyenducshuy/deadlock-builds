@@ -486,7 +486,8 @@ export function ItemBoard({
   const view = useMemo(() => {
     if (!edit) return groups;
     const grown = groups.map((g) => (need[g.id] > g.h ? { ...g, h: need[g.id] } : g));
-    return grown.some((g, i) => g !== groups[i]) ? arrange(grown, drag.current?.id) : groups;
+    // Không giữ cố định khung đang kéo: khung giãn ra phải đẩy khung bên dưới, không bị đẩy xuống dưới khung đó
+    return grown.some((g, i) => g !== groups[i]) ? arrange(grown) : groups;
   }, [edit, groups, need]);
   const rows = Math.max(0, ...view.map((g) => g.y + g.h)) + (edit ? 3 : 0);
 
@@ -681,7 +682,9 @@ export function ItemBoard({
     e.stopPropagation();
     dragged.current = false;
     (e.currentTarget as HTMLElement).setPointerCapture(e.pointerId);
-    drag.current = { id: g.id, mode, sx: e.clientX, sy: e.clientY, g, base: groups, colW: boardRef.current.clientWidth / BOARD_COLS };
+    // Kéo từ bảng đang hiện (khung đã giãn vừa món), không phải chiều cao đã lưu — nếu không, khung giãn sẽ chồng lên khung đang kéo
+    const vg = view.find((x) => x.id === g.id) ?? g;
+    drag.current = { id: g.id, mode, sx: e.clientX, sy: e.clientY, g: vg, base: view, colW: boardRef.current.clientWidth / BOARD_COLS };
   };
   const move = (e: React.PointerEvent) => {
     const d = drag.current;
