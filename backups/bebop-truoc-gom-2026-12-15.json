@@ -1,0 +1,1309 @@
+{
+ "taken_at": "2026-12-15T08:10:49.543Z",
+ "count": 4,
+ "builds": [
+  {
+   "id": "ab1301d5-7088-44e9-b1bd-e2774dca3e44",
+   "hero_id": 15,
+   "title": "DOUBLE BOMB CARRY BEBOP · AP",
+   "summary": "Bebop kiểu thợ dán bom: móc đối thủ về, dính hai quả Bom Dính liên tiếp nhờ Echo Shard, rồi đấm bay lên trời cho nổ cả đám. Lối AP gánh team, một pha móc trúng là đủ đổi cục diện.",
+   "notes": "Ý đồ: Lên Cú Đấm Bộc Phá hai điểm đầu, rồi dồn Bom Dính. Bom trúng hoặc hạ gục tướng là được cộng thêm sức mạnh vĩnh viễn, nên càng dán càng to. Combo trứ danh của lối: Bom Dính, Echo Shard, thêm quả bom thứ hai. Đồ dồn AP, hồi chiêu và các món đánh tay kích bằng cú đấm.\n\nĐi lane: Mystic Burst làm cú nổ bom đầu tiên rất rát. Spirit Strike chèn một cú đấm cận chiến vào combo. Extra Spirit cho bom mạnh hơn, Extra Regen trụ lane khi bị ép. Sprint Boots lên Trophy Collector phút 7 để rời lane đi gank, mỗi lần hỗ trợ là thêm tốc chạy, tầm chiêu và hồn.\n\nMốc sức mạnh: Improved Spirit phút 11 cho bom và ult đau thẳng. Enchanter's Emblem phút 12 rất mạnh khi còn khoẻ. Spirit Snatch phút 19 làm mỗi pha móc về đấm thêm là cướp chỉ số đối thủ. Echo Shard phút 24 mở ra combo hai bom, đây là lúc Bebop lên đồ là đi săn.\n\nGiao tranh: Đứng tầm trung, tìm góc móc đứa máu giấy hoặc carry đứng lạc. Móc về, dán bom rồi đấm hất lên. Móc Câu Gắp Địch và Cú Đấm Bộc Phá cũng dùng được lên đồng minh, kéo đồng đội bị bắt về là cứu một mạng. Tia Năng Lượng Tối Thượng dùng lúc địch dồn cụm và mình đứng an toàn.\n\nCombo & mẹo: Móc Câu Gắp Địch → Bom Dính → Echo Shard → Bom Dính lần hai → đấm cận chiến kích Spirit Snatch → Cú Đấm Bộc Phá. Compress Cooldown và Mystic Reverb đều đặt vào Bom Dính. Veil Walker cho tàng hình và hồi máu khi đi qua màn che. Đối thủ có Counterspell hay Dispel Magic thì đợi họ dùng rồi mới dán. Gặp làm chậm thì Juggernaut, bị khoá nhiều thì Unstoppable.\n\nNâng kỹ năng: max Cú Đấm Bộc Phá, rồi Móc Câu Gắp Địch, rồi Bom Dính, rồi Tia Năng Lượng Tối Thượng.\nHết ô thì bán theo thứ tự: Extra Regen.\nKhông nên mua: Echo Shard, Metal Skin, Bullet Resilience, Boundless Spirit, Cursed Relic, Plated Armor, Unstoppable, Refresher, Arcane Surge (thắng thấp hơn món cùng giá).\nBuild gốc: DOUBLE BOMB CARRY BEBOP - deadlocked.gg (52.615 trận).\nSố liệu từ bản 26/11: 17,8% số trận của tướng dùng build này, thắng 47,8%.",
+   "item_groups": [
+    {
+     "h": 10,
+     "w": 3,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      2829638276
+     ],
+     "imbue": {},
+     "items": [
+      1998374645,
+      2829638276,
+      465043967,
+      3399065363,
+      3074274290,
+      968099481
+     ],
+     "times": {
+      "465043967": "7",
+      "968099481": "8",
+      "1998374645": "4",
+      "2829638276": "4",
+      "3074274290": "7",
+      "3399065363": "7"
+     },
+     "itemNotes": {
+      "465043967": "Chèn một cú đấm vào combo để thêm dame và giảm kháng phép trước khi bom nổ.",
+      "968099481": "AP rẻ cho Bom Dính và tia ult.",
+      "1998374645": "Cú nổ bom đầu game đau hơn hẳn, sau lên Tankbuster.",
+      "2829638276": "Hồi máu trụ lane khi thua đường, bán đầu tiên khi cần chỗ.",
+      "3074274290": "Mỗi lần hỗ trợ hay hạ gục là thêm tốc chạy, tầm móc và hồn.",
+      "3399065363": "Chạy nhanh để rời lane đi gank, sau lên Trophy Collector."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 3,
+     "y": 0,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương chiêu",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      7409189,
+      3190916303,
+      380806748,
+      2121044373
+     ],
+     "times": {
+      "7409189": "11",
+      "380806748": "19",
+      "2121044373": "20",
+      "3190916303": "19"
+     },
+     "itemNotes": {
+      "7409189": "AP thẳng cho bom và ult.",
+      "380806748": "Đặt vào Bom Dính để mỗi trận ném được nhiều bom hơn.",
+      "2121044373": "Đối thủ lên nhiều kháng phép thì mua, bom có thêm nhát xuyên kháng.",
+      "3190916303": "Móc về đấm một phát là cướp sức mạnh phép và kháng phép đối thủ."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 6,
+     "y": 0,
+     "id": "mid-surv",
+     "name": "Giữa trận: trâu & hồi máu",
+     "note": "Đủ trâu để vào giao tranh.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3970837787,
+      2447176615,
+      865958998
+     ],
+     "times": {
+      "865958998": "17",
+      "2447176615": "15",
+      "3970837787": "12"
+     },
+     "itemNotes": {
+      "865958998": "Đi qua màn che là tàng hình, hồi máu và chạy nhanh, vào móc bất ngờ hơn.",
+      "2447176615": "Giữ tốc chạy khi đánh nhau để áp sát đủ gần dán bom.",
+      "3970837787": "Còn khoẻ là có kháng phép, AP và hồi chiêu, rất mạnh ở lane."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 9,
+     "y": 0,
+     "id": "late",
+     "name": "Cuối trận: đồ chủ lực",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {
+      "630839635": 1
+     },
+     "items": [
+      630839635,
+      3261353684,
+      2519598785,
+      915014646
+     ],
+     "times": {
+      "630839635": "24",
+      "915014646": "33",
+      "2519598785": "28",
+      "3261353684": "25"
+     },
+     "itemNotes": {
+      "630839635": "Phù phép vào Bom Dính, làm mới chiêu để dán quả bom thứ hai liền tay.",
+      "915014646": "Giảm hồi chiêu cả chiêu lẫn đồ, Echo Shard cũng về nhanh hơn.",
+      "2519598785": "AP lớn cuối game, bom và ult đều mạnh lên.",
+      "3261353684": "Móc, đấm, bom ra đều tay hơn, sau lên Transcendent Cooldown."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 10,
+     "id": "late-surv",
+     "name": "Cuối trận: sống sót",
+     "note": "Trận kéo dài thì lên để không bị bắt chết.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2163598980,
+      3028234315
+     ],
+     "times": {
+      "2163598980": "26",
+      "3028234315": "34"
+     },
+     "itemNotes": {
+      "2163598980": "Gặp đội burst phép thì mua, xuống máu là có thêm kháng phép.",
+      "3028234315": "Gặp đội nhiều dame phép thì ăn đòn là chiêu hồi nhanh hơn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 3,
+     "y": 10,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2603935618,
+      3884003354,
+      343572757
+     ],
+     "times": {
+      "343572757": "34",
+      "2603935618": "16",
+      "3884003354": "32"
+     },
+     "itemNotes": {
+      "343572757": "Bom nổ đủ dame là kích đốt, cắt hồi máu cuối trận, có rồi thì bán Healbane.",
+      "2603935618": "Gặp lane hồi máu nhiều thì lên, cuối trận bán khi đã có Spirit Burn.",
+      "3884003354": "Bắn trúng đầu là trừ kháng và cắt hồi máu."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 6,
+     "y": 10,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1414025773,
+      1955841979,
+      951866250
+     ],
+     "times": {
+      "951866250": "36",
+      "1414025773": "27",
+      "1955841979": "36"
+     },
+     "itemNotes": {
+      "951866250": "Đối thủ chỉ có một chiêu khống chế chính thì lên để chặn nó.",
+      "1414025773": "Gạt đúng lúc là chặn được choáng hay hất ngã có thể đoán trước.",
+      "1955841979": "Chặn một phát phép lớn khi đối thủ dồn burst."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 10,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1235347618,
+      1250307611
+     ],
+     "times": {
+      "1235347618": "10",
+      "1250307611": "34"
+     },
+     "itemNotes": {
+      "1235347618": "Lane gặp carry súng thì lên, kháng đạn khi còn nhiều máu.",
+      "1250307611": "Gặp làm chậm, đánh tay và carry bắn nhanh thì mua."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 0,
+     "y": 17,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      1047818222,
+      3731635960
+     ],
+     "times": {
+      "1047818222": "24",
+      "1644605047": "24",
+      "3731635960": "26"
+     },
+     "itemNotes": {
+      "1047818222": "Gặp đội nhiều khống chế hay dame theo thời gian thì mua.",
+      "1644605047": "Có khiên khi bị choáng, trói hay câm lặng.",
+      "3731635960": "Xoá hiệu ứng bất lợi, dame theo thời gian và hất ngã."
+     }
+    },
+    {
+     "h": 10,
+     "w": 9,
+     "x": 3,
+     "y": 17,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {
+      "3577481646": 1
+     },
+     "items": [
+      1710079648,
+      1437614329,
+      98582110,
+      1150006784,
+      4053935515,
+      1813726886,
+      2971868509,
+      3403085434,
+      3585132399,
+      1292979587,
+      1193964439,
+      3140772621,
+      1282141666,
+      3577481646,
+      3357231760
+     ],
+     "times": {
+      "98582110": "9",
+      "1150006784": "12",
+      "1193964439": "26",
+      "1282141666": "30",
+      "1292979587": "21",
+      "1437614329": "7",
+      "1710079648": "7",
+      "1813726886": "14",
+      "2971868509": "16",
+      "3140772621": "28",
+      "3357231760": "36",
+      "3403085434": "17",
+      "3577481646": "31",
+      "3585132399": "18",
+      "4053935515": "13"
+     },
+     "itemNotes": {
+      "1710079648": "Hồi phục và chạy nhanh cho mình hoặc đồng đội ngoài giao tranh.",
+      "1813726886": "Làm chậm và cấm chiêu di chuyển, đối thủ không chạy được trước khi bom nổ.",
+      "3140772621": "Xuống máu là có thêm kháng đạn, gặp đội toàn súng thì lên.",
+      "3357231760": "Bật để không bị choáng, câm lặng khi đang vào móc.",
+      "3577481646": "Phù phép vào Bom Dính để bom nổ thêm dame và hút máu, cực đậm lên tướng giấy."
+     }
+    }
+   ],
+   "ability_order": [
+    0,
+    0,
+    1,
+    1,
+    2,
+    1,
+    3,
+    0,
+    2,
+    0,
+    2,
+    2,
+    1,
+    3,
+    3,
+    3
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-12T12:27:30.756087+00:00"
+  },
+  {
+   "id": "770d4b5f-429a-4dea-bcd8-801eda49ec94",
+   "hero_id": 15,
+   "title": "★ Gắp Gắp Gắp, Nổ Nổ Nổ · AP",
+   "summary": "Bebop đúng nghĩa gắp gắp nổ nổ: móc một đứa về, dán Bom Dính lên mặt nó rồi đấm bay vào đồng bọn. Lối phép đi gank khắp bản đồ, bom càng to càng vui.",
+   "notes": "Ý đồ: Bom Dính nâng max trước, mọi món phù phép quan trọng đều dồn vào nó. Móc Câu Gắp Địch là chiêu mở màn và nâng thứ hai sau ult. Bebop lối này không ngồi lane, mà chạy khắp nơi đi gank.\n\nĐi lane: Mystic Burst ngay từ đầu cho cú nổ bom đau hẳn. Sprint Boots rồi Trophy Collector để có tốc chạy và tầm chiêu mỗi lần hỗ trợ, không mất khi chết. Mua Trophy Collector rồi thì phải chịu khó đi đánh nhau. Extra Spirit cho bom to hơn.\n\nMốc sức mạnh: Improved Spirit phút 11 và Enchanter's Emblem cho bom ra dày. Echo Shard phù phép vào Bom Dính phút 24 là ném bom đôi, địch phải mua đồ khắc chế. Mystic Reverb phút 31 cũng vào bom, nổ thêm dame và hút máu, ăn rất đậm lên tướng giấy.\n\nGiao tranh: Đứng ở rìa giao tranh hoặc rình trong bụi. Móc đứa máu giấy hoặc đứa đứng lẻ về phía team. Dán bom lên chính đồng đội đang lao vào cũng là một cách. Tia Năng Lượng Tối Thượng vận khi địch đang bận hoặc bị khống chế.\n\nCombo & mẹo: Móc Câu, Bom Dính, Cú Đấm Bộc Phá hất nó lên, đấm cận chiến kích Spirit Strike, rồi Tia Năng Lượng. Kéo về xong đấm là Spirit Snatch cướp kháng phép. Slowing Hex rất mạnh đầu game để địch không né được móc. Veil Walker để rình rồi móc bất ngờ. Đánh nhau kéo dài thì Spirit Burn thay Healbane.\n\nNâng kỹ năng: max Móc Câu Gắp Địch, rồi Tia Năng Lượng Tối Thượng, rồi Bom Dính, rồi Cú Đấm Bộc Phá.\nKhông nên mua: Echo Shard, Boundless Spirit, Cursed Relic, Plated Armor, Metal Skin, Headhunter, Refresher, Bullet Resilience (thắng thấp hơn món cùng giá).\nBuild gốc: prez54 Bomba (41.824 trận).\nSố liệu từ bản 26/11: 14,1% số trận của tướng dùng build này, thắng 49,9%.",
+   "item_groups": [
+    {
+     "h": 10,
+     "w": 3,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1998374645,
+      3399065363,
+      3074274290,
+      968099481
+     ],
+     "times": {
+      "968099481": "8",
+      "1998374645": "4",
+      "3074274290": "7",
+      "3399065363": "7"
+     },
+     "itemNotes": {
+      "968099481": "AP cho Bom Dính và Tia Năng Lượng, bom to hơn ngay.",
+      "1998374645": "Cú nổ đầu tiên của Bom Dính đau hẳn ở lane. Nền cho Tankbuster.",
+      "3074274290": "Mỗi hỗ trợ là thêm tốc chạy, tầm chiêu và tiền, không mất khi chết. Mua rồi thì phải đi đánh.",
+      "3399065363": "Chạy nhanh để rời lane đi gank, bám mục tiêu cho dễ dính bom."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 3,
+     "y": 0,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương chiêu",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      465043967,
+      7409189,
+      3190916303,
+      2121044373
+     ],
+     "times": {
+      "7409189": "11",
+      "465043967": "7",
+      "2121044373": "20",
+      "3190916303": "19"
+     },
+     "itemNotes": {
+      "7409189": "AP thẳng cho bom và ult giữa trận.",
+      "465043967": "Đấm một phát sau Cú Đấm Bộc Phá là trừ kháng phép, bom nổ đau hơn.",
+      "2121044373": "Địch lên nhiều kháng phép thì mua, dame xuyên kháng.",
+      "3190916303": "Móc về rồi đấm để cướp kháng phép và AP, bom sau đó đau hơn."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 6,
+     "y": 0,
+     "id": "mid-surv",
+     "name": "Giữa trận: trâu & hồi máu",
+     "note": "Đủ trâu để vào giao tranh.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3970837787,
+      2447176615,
+      2603935618
+     ],
+     "times": {
+      "2447176615": "15",
+      "2603935618": "16",
+      "3970837787": "12"
+     },
+     "itemNotes": {
+      "2447176615": "Giữ tốc chạy khi đánh nhau, không bị làm chậm nên dễ áp sát móc và dán bom.",
+      "2603935618": "Gặp lane hồi máu nhiều thì lên sớm, có Spirit Burn rồi thì bỏ.",
+      "3970837787": "Còn khỏe là có kháng phép và giảm hồi chiêu, quăng bom liên tục."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 9,
+     "y": 0,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {
+      "630839635": 1,
+      "1292979587": 1,
+      "3577481646": 1
+     },
+     "items": [
+      1292979587,
+      630839635,
+      3261353684,
+      2519598785,
+      3577481646,
+      343572757
+     ],
+     "times": {
+      "343572757": "34",
+      "630839635": "24",
+      "1292979587": "21",
+      "2519598785": "28",
+      "3261353684": "25",
+      "3577481646": "31"
+     },
+     "itemNotes": {
+      "343572757": "Đánh lâu hay địch hồi nhiều thì mua để cắt hồi máu, thay Healbane.",
+      "630839635": "Phù phép vào Bom Dính: dùng xong làm mới để ném thêm quả nữa. Bom đôi là địch hoảng.",
+      "1292979587": "Phù phép vào Bom Dính để có thêm AP vĩnh viễn và chạy nhanh khi ném bom.",
+      "2519598785": "AP lớn cuối game, bom và ult đều to ra.",
+      "3261353684": "Móc, đấm, bom ra đều tay hơn.",
+      "3577481646": "Phù phép vào Bom Dính: nổ thêm dame và có hút máu, tướng giấy dính là bay màu."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 10,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3884003354
+     ],
+     "times": {
+      "3884003354": "32"
+     },
+     "itemNotes": {
+      "3884003354": "Trúng đầu là trừ cả hai loại kháng và cắt hồi. Đắt, chỉ mua khi team rất cần."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 3,
+     "y": 10,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2163598980,
+      3028234315,
+      951866250
+     ],
+     "times": {
+      "951866250": "36",
+      "2163598980": "26",
+      "3028234315": "34"
+     },
+     "itemNotes": {
+      "951866250": "Chặn một lần khống chế cứng, gặp đội có một chiêu khóa chính thì lên.",
+      "2163598980": "Gặp đội burst phép thì mua, xuống máu là có thêm kháng phép.",
+      "3028234315": "Gặp đội nhiều phép như McGinnis, Victor thì lên, ăn chiêu là bom về nhanh."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 6,
+     "y": 10,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1235347618,
+      1250307611
+     ],
+     "times": {
+      "1235347618": "10",
+      "1250307611": "34"
+     },
+     "itemNotes": {
+      "1235347618": "Lane gặp Haze hay Wraith thì lên, có kháng đạn lúc còn máu.",
+      "1250307611": "Gặp làm chậm và carry bắn nhanh như Haze, Wraith, Vyper thì mua."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 10,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      1047818222,
+      3731635960
+     ],
+     "times": {
+      "1047818222": "24",
+      "1644605047": "24",
+      "3731635960": "26"
+     },
+     "itemNotes": {
+      "1047818222": "Gặp đội nhiều khống chế hay dame theo thời gian thì mua.",
+      "1644605047": "Có khiên khi bị choáng, đổi máu với Wraith, Abrams, Infernus dễ hơn.",
+      "3731635960": "Xóa hiệu ứng xấu, gặp Infernus, Mirage hay bị khống chế nhiều thì lấy."
+     }
+    },
+    {
+     "h": 10,
+     "w": 12,
+     "x": 0,
+     "y": 17,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2829638276,
+      1437614329,
+      98582110,
+      1150006784,
+      4053935515,
+      1813726886,
+      2971868509,
+      865958998,
+      3403085434,
+      3585132399,
+      876563814,
+      380806748,
+      1193964439,
+      1282141666,
+      915014646,
+      3005970438
+     ],
+     "times": {
+      "98582110": "9",
+      "380806748": "19",
+      "865958998": "17",
+      "876563814": "18",
+      "915014646": "33",
+      "1150006784": "12",
+      "1193964439": "26",
+      "1282141666": "30",
+      "1437614329": "7",
+      "1813726886": "14",
+      "2829638276": "4",
+      "2971868509": "16",
+      "3005970438": "35",
+      "3403085434": "17",
+      "3585132399": "18",
+      "4053935515": "13"
+     },
+     "itemNotes": {
+      "380806748": "Phù phép vào Bom Dính để ném bom dày hơn, cộng dồn dame nhanh.",
+      "865958998": "Đi qua màn che là tàng hình, hồi máu, chạy nhanh. Rình móc người cực ngon.",
+      "915014646": "Giảm hồi chiêu cả chiêu lẫn đồ, bom, móc và ult quay vòng nhanh cuối game.",
+      "1813726886": "Làm chậm và cấm kỹ năng di chuyển, địch khó né Móc Câu. Rất mạnh đầu game.",
+      "2829638276": "Hồi máu để trụ lane khi đang thua đường.",
+      "3005970438": "Mỗi phát phép trúng là cộng dồn khuếch đại, rất hợp với Tia Năng Lượng kéo dài."
+     }
+    }
+   ],
+   "ability_order": [
+    1,
+    1,
+    2,
+    0,
+    1,
+    0,
+    3,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    1,
+    0,
+    0
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-12T12:27:22.220717+00:00"
+  },
+  {
+   "id": "43a89ab3-d070-4778-ac71-50baca8f84e4",
+   "hero_id": 15,
+   "title": "Bebop? WE BEBOMBIN' THESE FOOLS · AP",
+   "summary": "Bebop ôm bom đi phát quà: dán Bom Dính liên tục, móc người về dưới trụ rồi cho nổ tung. Lối chiêu thức dồn sát thương, hồi chiêu càng nhanh càng nhiều bom.",
+   "notes": "Ý đồ: Bom Dính là con át chủ bài. Mỗi lần bom trúng hay hạ gục tướng, bom được cộng sát thương vĩnh viễn, nên càng ném nhiều càng to. Cả build dồn vào sức mạnh phép và giảm hồi chiêu để quả bom tiếp theo đến sớm nhất có thể.\n\nĐi lane: Max Bom Dính trước, Cú Đấm Bộc Phá lấy hai cấp sớm. Mystic Burst cho phát bom đầu cắn đau, Spirit Strike để chèn một cú đấm cận chiến trừ kháng phép. Trophy Collector bắt bạn phải chịu khó xoay đi đánh nhau để ăn cộng dồn, đừng ngồi một lane mãi.\n\nMốc sức mạnh: Slowing Hex quanh phút 14 là lúc lane bắt đầu nguy hiểm, móc được ai dưới trụ rồi làm chậm là gần như chắc mạng. Spirit Snatch giữa trận và Compress Cooldown gắn vào Bom Dính làm nhịp ném bom dày hẳn lên.\n\nGiao tranh: Đứng sau tuyến đầu, rình bằng Veil Walker để móc tướng máu giấy đứng lẻ. Móc về, dán bom, đấm, bỏ chạy. Tia Năng Lượng Tối Thượng xả khi địch bị kẹt trong hành lang hoặc đang giữ mục tiêu. Đừng đứng đầu hàng ăn đòn thay tank.\n\nCombo & mẹo: Móc Câu Gắp Địch, Slowing Hex, dán Bom Dính, đấm cận chiến để Spirit Snatch cướp kháng rồi chờ bom nổ. Lướt nhảy trước khi ném chiêu để Arcane Surge tăng tầm móc. Echo Shard là món chốt cuối game, không cần chạy vội. Gặp đối thủ có Counterspell thì dán bom lệch nhịp nhau. Đội địch hồi máu nhiều thì Healbane sớm rồi lên Spirit Burn.\n\nNâng kỹ năng: max Bom Dính, rồi Cú Đấm Bộc Phá, rồi Móc Câu Gắp Địch, rồi Tia Năng Lượng Tối Thượng.\nKhông nên mua: Arcane Surge, Echo Shard, Boundless Spirit, Cursed Relic (thắng thấp hơn món cùng giá).\nBuild gốc: Bebop? WE BEBOMBIN' THESE FOOLS (27.549 trận).\nSố liệu từ bản 26/11: 9,3% số trận của tướng dùng build này, thắng 46,5%.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1998374645,
+      465043967,
+      3074274290
+     ],
+     "times": {
+      "465043967": "7",
+      "1998374645": "4",
+      "3074274290": "7"
+     },
+     "itemNotes": {
+      "465043967": "Chèn cú đấm cận chiến vào combo để trừ kháng phép, bom nổ sau đó đau hơn.",
+      "1998374645": "Phát bom đầu tiên ở lane nổ to hơn hẳn, rẻ mà cầm lâu dài.",
+      "3074274290": "Mỗi lần hạ gục hay hỗ trợ là thêm tốc chạy, tầm chiêu và linh hồn, nhớ xoay đi đánh nhau."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 4,
+     "y": 0,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương chiêu",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      7409189,
+      1813726886,
+      3190916303
+     ],
+     "times": {
+      "7409189": "11",
+      "1813726886": "14",
+      "3190916303": "19"
+     },
+     "itemNotes": {
+      "7409189": "Sức mạnh phép thẳng cho bom và ult, món nền giữa trận.",
+      "1813726886": "Móc dưới trụ rồi làm chậm, cấm kỹ năng di chuyển là mục tiêu khó thoát.",
+      "3190916303": "Móc về xong đấm cận chiến để cướp kháng phép và sức mạnh phép trước khi bom nổ."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 8,
+     "y": 0,
+     "id": "mid-cdr",
+     "name": "Giữa trận: hồi chiêu & tầm chiêu",
+     "note": "Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn.",
+     "sell": [],
+     "imbue": {
+      "380806748": 1
+     },
+     "items": [
+      1150006784,
+      380806748
+     ],
+     "times": {
+      "380806748": "19",
+      "1150006784": "12"
+     },
+     "itemNotes": {
+      "380806748": "Gắn vào Bom Dính để ném bom dày hơn, cộng dồn sát thương nhanh hơn.",
+      "1150006784": "Lướt nhảy rồi tung chiêu là chiêu đó xa hơn, lâu hơn và mạnh hơn, rất hợp móc từ xa."
+     }
+    },
+    {
+     "h": 7,
+     "w": 6,
+     "x": 0,
+     "y": 7,
+     "id": "mid-surv",
+     "name": "Giữa trận: trâu & hồi máu",
+     "note": "Đủ trâu để vào giao tranh.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      4139877411,
+      3970837787,
+      865958998,
+      1047818222
+     ],
+     "times": {
+      "865958998": "17",
+      "1047818222": "24",
+      "3970837787": "12",
+      "4139877411": "10"
+     },
+     "itemNotes": {
+      "865958998": "Đi qua màn che là tàng hình kèm hồi máu, rình móc người cực khó chịu.",
+      "1047818222": "Rút ngắn khống chế và đi rất ăn ý với Bom Dính cấp cao.",
+      "3970837787": "Còn nhiều máu là có kháng phép và chiêu hồi nhanh, ném bom liên tục.",
+      "4139877411": "Thêm một lượt lướt để bám người và né chiêu, kết hợp Arcane Surge."
+     }
+    },
+    {
+     "h": 7,
+     "w": 6,
+     "x": 6,
+     "y": 7,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {
+      "630839635": 1
+     },
+     "items": [
+      2121044373,
+      3270001687,
+      630839635,
+      3261353684,
+      2519598785,
+      915014646
+     ],
+     "times": {
+      "630839635": "24",
+      "915014646": "33",
+      "2121044373": "20",
+      "2519598785": "28",
+      "3261353684": "25",
+      "3270001687": "24"
+     },
+     "itemNotes": {
+      "630839635": "Gắn vào Bom Dính để làm mới và dán thêm quả nữa ngay lập tức.",
+      "915014646": "Giảm hồi chiêu cả chiêu lẫn trang bị, cuối trận quay vòng liên tục.",
+      "2121044373": "Địch lên kháng phép nhiều thì mua, bom vẫn xuyên thẳng vào máu.",
+      "2519598785": "Cục sức mạnh phép cuối trận, bom và ult đều to ra.",
+      "3261353684": "Giảm hồi chiêu cả bộ, móc, đấm, bom ra đều tay.",
+      "3270001687": "Dịch chuyển thẳng tới trước để vào móc hoặc thoát hiểm, kèm chút kháng đạn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 14,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2603935618,
+      3884003354,
+      343572757
+     ],
+     "times": {
+      "343572757": "34",
+      "2603935618": "16",
+      "3884003354": "32"
+     },
+     "itemNotes": {
+      "343572757": "Bom nổ đủ đau là đốt và cắt hồi máu, lên rồi thì bán Healbane.",
+      "2603935618": "Gặp lane hồi máu dai thì mua sớm để cắt hồi.",
+      "3884003354": "Bắn trúng đầu là trừ cả hai loại kháng và cắt hồi, chỉ mua khi đội thật sự cần."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 3,
+     "y": 14,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2163598980,
+      3028234315,
+      1955841979
+     ],
+     "times": {
+      "1955841979": "36",
+      "2163598980": "26",
+      "3028234315": "34"
+     },
+     "itemNotes": {
+      "1955841979": "Chặn bớt một phát phép to, gặp Paradox hay Lady Geist thì mua.",
+      "2163598980": "Xuống máu là thêm kháng phép, sống sót trước đội dồn phép.",
+      "3028234315": "Ăn chiêu càng nhiều thì bom càng hồi nhanh, gặp đội phép nặng thì lên."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 6,
+     "y": 14,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1235347618,
+      1250307611
+     ],
+     "times": {
+      "1235347618": "10",
+      "1250307611": "34"
+     },
+     "itemNotes": {
+      "1235347618": "Lane gặp Haze hay Wraith thì lên sớm, cần ô thì bán đầu tiên.",
+      "1250307611": "Gặp carry bắn nhanh hay làm chậm nhiều thì lên để đứng vững."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 14,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      3731635960
+     ],
+     "times": {
+      "1644605047": "24",
+      "3731635960": "26"
+     },
+     "itemNotes": {
+      "1644605047": "Có khiên khi dính choáng hay trói, đổi máu với tướng khống chế dễ hơn.",
+      "3731635960": "Xóa hiệu ứng bất lợi kể cả đốt máu, gặp Infernus hay Mirage thì mua."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 21,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {
+      "3577481646": 1
+     },
+     "items": [
+      2829638276,
+      1437614329,
+      98582110,
+      4053935515,
+      2971868509,
+      3403085434,
+      3585132399,
+      1292979587,
+      395944548,
+      1193964439,
+      1282141666,
+      3577481646,
+      3005970438
+     ],
+     "times": {
+      "98582110": "9",
+      "395944548": "22",
+      "1193964439": "26",
+      "1282141666": "30",
+      "1292979587": "21",
+      "1437614329": "7",
+      "2829638276": "4",
+      "2971868509": "16",
+      "3005970438": "35",
+      "3403085434": "17",
+      "3577481646": "31",
+      "3585132399": "18",
+      "4053935515": "13"
+     },
+     "itemNotes": {
+      "395944548": "Tự gây sát thương phép lên hai kẻ gần nhất, hợp nếu bạn build trâu đứng giữa trận.",
+      "3005970438": "Mỗi phát phép trúng cộng dồn tăng sát thương, cần Spirit Burn hay Torment Pulse đi kèm.",
+      "3577481646": "Gắn vào Bom Dính cho bom nổ thêm lần nữa, tướng giấy dính là bay màu."
+     }
+    }
+   ],
+   "ability_order": [
+    1,
+    1,
+    0,
+    0,
+    2,
+    1,
+    3,
+    3,
+    3,
+    2,
+    2,
+    1,
+    0,
+    0,
+    2,
+    3
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-12T12:27:18.096724+00:00"
+  },
+  {
+   "id": "3957047b-917b-41ae-94ef-b054b0c06ce0",
+   "hero_id": 15,
+   "title": "AI Cầm Súng · Gun",
+   "summary": "Bebop phiên bản xạ thủ: móc một đứa về, đấm hất lên, xả đạn trúng đầu cho đến khi nó thành phế liệu. Lối súng cho người thích bắt lẻ và tự tin vào tay bắn đầu.",
+   "notes": "Ý đồ: Cú Đấm Bộc Phá được max trước để hất tung mục tiêu và gây sát thương lan khi nạn nhân tiếp đất. Bom Dính lên sớm để cấu, Móc Câu Gắp Địch là chiêu bắt người. Phần lớn sát thương sau đó đến từ súng và các món bắn đầu.\n\nĐi lane: Extra Regen để trụ khi lane khó, Headshot Booster cấu rẻ lúc móc đang hồi. Spirit Strike cho cú cận chiến chèn sau Cú Đấm Bộc Phá trừ kháng phép. Stalker phút 9 là món rất hợp: kéo người về sát mình là mở vết thương, trừ kháng và lộ vị trí.\n\nMốc sức mạnh: Headhunter phút 13 là cú nhảy cho tay bắn đầu tốt. Veil Walker và Spirit Snatch quanh phút 17 đến 19 cho Bebop đi rình bắt lẻ cực khó chịu. Cuối game Weakening Headshot lên Crippling Headshot và Silencer biến mỗi phát móc thành án tử.\n\nGiao tranh: Đứng ở rìa giao tranh, chờ mục tiêu mỏng hoặc tướng phép đứng lộ. Móc về, đấm hất, xả đạn. Đừng móc tank vào giữa đội mình nếu đội chưa sẵn sàng. Tia Năng Lượng Tối Thượng dùng khi địch đứng thành hàng hoặc đang bị khống chế.\n\nCombo & mẹo: Bom Dính gắn lên mục tiêu, Móc Câu Gắp Địch kéo về, Cú Đấm Bộc Phá hất lên, chèn đòn cận chiến kích Spirit Snatch rồi bắn đầu. Hunter's Aura rất hợp vì kẻ bị móc thường đứng một mình. Mystic Reverb gắn vào Bom Dính cho bom nổ thêm sát thương. Gặp đội súng như Haze, Wraith thì Battle Vest lên Juggernaut, gặp khống chế thì Reactive Barrier lên Indomitable, gặp đội hồi máu thì Healbane hoặc Inhibitor.\n\nNâng kỹ năng: max Cú Đấm Bộc Phá, rồi Móc Câu Gắp Địch, rồi Bom Dính, rồi Tia Năng Lượng Tối Thượng.\nHết ô thì bán theo thứ tự: Extra Regen.\nKhông nên mua: Headhunter, Cursed Relic, Restorative Shot, Disarming Hex, Knockdown, Plated Armor (thắng thấp hơn món cùng giá).\nBuild gốc: Erebus GunBebop (25.204 trận).\nSố liệu từ bản 26/11: 8,5% số trận của tướng dùng build này, thắng 49,0%.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 6,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      2829638276
+     ],
+     "imbue": {},
+     "items": [
+      2829638276,
+      2010028405,
+      465043967,
+      98582110
+     ],
+     "times": {
+      "98582110": "9",
+      "465043967": "7",
+      "2010028405": "4",
+      "2829638276": "4"
+     },
+     "itemNotes": {
+      "98582110": "Kéo người về sát mình là mở vết thương, trừ kháng, tăng tốc và lộ vị trí mục tiêu.",
+      "465043967": "Chèn cú cận chiến sau Cú Đấm Bộc Phá để trừ kháng phép, Bom Dính nổ đau hơn.",
+      "2010028405": "Cấu rẻ bằng súng khi Móc Câu Gắp Địch đang hồi, chỉ đáng nếu bạn hay bắn trúng đầu.",
+      "2829638276": "Hồi máu để trụ lane khi đang thua đường."
+     }
+    },
+    {
+     "h": 7,
+     "w": 6,
+     "x": 6,
+     "y": 0,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương súng",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      4053935515,
+      2971868509,
+      668299740,
+      865958998,
+      3190916303,
+      4104549924
+     ],
+     "times": {
+      "668299740": "17",
+      "865958998": "17",
+      "2971868509": "16",
+      "3190916303": "19",
+      "4053935515": "13",
+      "4104549924": "19"
+     },
+     "itemNotes": {
+      "668299740": "Tốc bắn rẻ cho nửa súng, sau nâng lên Swift Striker.",
+      "865958998": "Đi qua màn che là tàng hình, hồi máu và chạy nhanh, rình móc người cực bén.",
+      "2971868509": "Bom và Cú Đấm trúng là giảm kháng đạn mục tiêu, cả đội bắn theo đều đau hơn.",
+      "3190916303": "Móc về xong đấm một cú để cướp kháng phép và sức mạnh phép.",
+      "4053935515": "Trúng đầu thêm sát thương và hồi máu, cú nhảy vọt cho tay bắn chuẩn.",
+      "4104549924": "Thêm tốc bắn, xả hết băng nhanh hơn khi mục tiêu đang bị hất."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 7,
+     "id": "mid-mob",
+     "name": "Giữa trận: cơ động",
+     "note": "Chạy map, đuổi và thoát.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3399065363,
+      2447176615,
+      3403085434
+     ],
+     "times": {
+      "2447176615": "15",
+      "3399065363": "7",
+      "3403085434": "17"
+     },
+     "itemNotes": {
+      "2447176615": "Giữ tốc chạy khi bị làm chậm, áp sát để móc và dính bom dễ hơn.",
+      "3399065363": "Chạy nhanh để rời lane đi gank và bám mục tiêu cho dễ dính bom.",
+      "3403085434": "Thêm tốc chạy, đổi vị trí lúc đang bắn nhanh hơn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 3,
+     "y": 7,
+     "id": "late",
+     "name": "Cuối trận: đồ chủ lực",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1770441818,
+      3884003354,
+      1113837674
+     ],
+     "times": {
+      "1113837674": "36",
+      "1770441818": "25",
+      "3884003354": "32"
+     },
+     "itemNotes": {
+      "1113837674": "Móc trúng một tướng phép rồi xả đạn là nó bị câm lặng, hết đường phản đòn.",
+      "1770441818": "Bắn trúng đầu là giảm kháng đạn mục tiêu, nền cho Crippling Headshot.",
+      "3884003354": "Trúng đầu là trừ kháng hai loại và cắt hồi, cả đội cùng hưởng."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 6,
+     "y": 7,
+     "id": "late-surv",
+     "name": "Cuối trận: sống sót",
+     "note": "Trận kéo dài thì lên để không bị bắt chết.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2163598980,
+      1282141666
+     ],
+     "times": {
+      "1282141666": "30",
+      "2163598980": "26"
+     },
+     "itemNotes": {
+      "1282141666": "Bắn là hút máu tối đa của địch, gặp Abrams hay Viscous trâu bò thì rất ngon.",
+      "2163598980": "Gặp đội phép dồn thì mua, xuống máu là có thêm kháng phép."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 7,
+     "id": "alt",
+     "name": "Thay thế mạnh",
+     "note": "Thay thế tốt khi cuối trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2481177645,
+      3577481646,
+      343572757
+     ],
+     "times": {
+      "343572757": "34",
+      "2481177645": "23",
+      "3577481646": "31"
+     },
+     "itemNotes": {
+      "343572757": "Giao tranh kéo dài hay địch hồi nhiều thì mua để cắt hồi.",
+      "2481177645": "Kẻ bị móc thường đứng một mình, aura nhân đôi trừ kháng đạn và tốc bắn của nó.",
+      "3577481646": "Gắn vào Bom Dính cho bom nổ thêm sát thương, ăn đậm lên tướng giấy."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 14,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2603935618,
+      2037039379
+     ],
+     "times": {
+      "2037039379": "38",
+      "2603935618": "16"
+     },
+     "itemNotes": {
+      "2037039379": "Cắt hồi và giảm sát thương mục tiêu, gặp Victor hay tướng hồi máu thì hợp.",
+      "2603935618": "Lane gặp tướng hồi máu nhiều thì lên sớm để cắt hồi."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 3,
+     "y": 14,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3028234315,
+      1955841979,
+      951866250
+     ],
+     "times": {
+      "951866250": "36",
+      "1955841979": "36",
+      "3028234315": "34"
+     },
+     "itemNotes": {
+      "951866250": "Địch chỉ có một chiêu khống chế chính thì món này chặn đúng chiêu đó.",
+      "1955841979": "Chặn một phát phép lớn, gặp Paradox hay Lady Geist thì mua.",
+      "3028234315": "Gặp đội nhiều phép như McGinnis hay Victor thì lên, ăn chiêu càng nhiều chiêu mình về càng nhanh."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 6,
+     "y": 14,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1235347618,
+      1250307611
+     ],
+     "times": {
+      "1235347618": "10",
+      "1250307611": "34"
+     },
+     "itemNotes": {
+      "1235347618": "Lane gặp Haze hay Wraith thì lên để có kháng đạn lúc còn máu.",
+      "1250307611": "Gặp làm chậm và carry bắn nhanh như Haze, Wraith, Vyper thì mua."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 14,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      1047818222,
+      3731635960
+     ],
+     "times": {
+      "1047818222": "24",
+      "1644605047": "24",
+      "3731635960": "26"
+     },
+     "itemNotes": {
+      "1047818222": "Gặp nhiều khống chế hay sát thương theo thời gian thì mua.",
+      "1644605047": "Có khiên khi bị choáng hay trói, đổi máu với Wraith, Abrams, Infernus dễ hơn.",
+      "3731635960": "Xoá hiệu ứng bất lợi kể cả hất ngã, gặp Infernus hay Mirage thì mua."
+     }
+    },
+    {
+     "h": 10,
+     "w": 12,
+     "x": 0,
+     "y": 21,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1998374645,
+      3074274290,
+      1437614329,
+      3633614685,
+      3970837787,
+      1813726886,
+      3585132399,
+      2121044373,
+      1292979587,
+      630839635,
+      1193964439,
+      1414025773,
+      2519598785,
+      915014646,
+      2617435668,
+      1055679805
+     ],
+     "times": {
+      "630839635": "24",
+      "915014646": "33",
+      "1055679805": "35",
+      "1193964439": "26",
+      "1292979587": "21",
+      "1414025773": "27",
+      "1437614329": "7",
+      "1813726886": "14",
+      "1998374645": "4",
+      "2121044373": "20",
+      "2519598785": "28",
+      "2617435668": "35",
+      "3074274290": "7",
+      "3585132399": "18",
+      "3633614685": "12",
+      "3970837787": "12"
+     },
+     "itemNotes": {
+      "1055679805": "Hút máu từ súng cho trận kéo dài, đứng bắn lâu không bị bắt chết.",
+      "1414025773": "Gạt chặn choáng hay hất ngã đoán trước, hợp khi gặp Lash hay Wraith.",
+      "1813726886": "Làm chậm và cấm kỹ năng di chuyển, mục tiêu khó né Móc Câu Gắp Địch.",
+      "1998374645": "Cú nổ đầu tiên của Bom Dính đau hơn hẳn ở lane, rẻ mà lời.",
+      "2617435668": "Nguyền một carry đang ăn: ngắt chiêu, câm lặng, tước vũ khí, móc về là chết chắc.",
+      "3633614685": "Bebop hay là người lao vào trước nên thêm máu rẻ rất đáng."
+     }
+    }
+   ],
+   "ability_order": [
+    0,
+    0,
+    1,
+    1,
+    2,
+    1,
+    3,
+    0,
+    2,
+    0,
+    2,
+    2,
+    1,
+    3,
+    3,
+    3
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-12T12:27:00.065899+00:00"
+  }
+ ]
+}
