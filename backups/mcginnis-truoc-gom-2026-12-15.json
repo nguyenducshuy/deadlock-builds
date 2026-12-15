@@ -1,0 +1,2042 @@
+{
+ "taken_at": "2026-12-15T08:18:59.624Z",
+ "count": 6,
+ "builds": [
+  {
+   "id": "90992536-c38c-417a-92a0-407e615a8379",
+   "hero_id": 8,
+   "title": "Xây Tường Rồi Tự Sướng · Gun",
+   "summary": "McGinnis kiểu kỹ sư công trường: dựng tường chia cắt đối thủ, rải trụ bắn tự động, còn bà thì đứng sau xả đạn càng lúc càng rát. Lối súng kèm trụ, thủ nhà và phá nhà đều cực khó chịu.",
+   "notes": "Ý đồ: Lên Dựng Tường Tâm Linh hai điểm đầu, rồi dồn Trụ Súng Tí Hon. Tường làm chậm và chia cắt, trụ lo phần dame phép đều đều, còn súng của bà bắn càng lâu càng nhanh. Đồ trộn súng tăng dần với món trừ kháng phép để trụ và đạn cùng ăn.\n\nĐi lane: Intensifying Magazine mua đầu, hợp với cây súng bắn càng lâu càng mạnh. Extra Charge để luôn có thêm một trụ, dồn trụ ép Guardian đối thủ. Extra Stamina rất quan trọng vì McGinnis ít thể lực, thêm một lượt lướt là thoát được kẻ lao vào. Arcane Surge: lướt rồi đặt trụ hay ult là chiêu mạnh hơn.\n\nMốc sức mạnh: Mystic Expansion phút 11 đặt vào Trụ Súng Tí Hon cho trụ bắn xa. Enchanter's Emblem phút 14 vì bà đứng sau trụ nên dễ giữ máu cao. Cụm Escalating Exposure, Greater Expansion và Rapid Recharge quanh phút 21 đến 27 là lúc sân đầy trụ, đối thủ bước vào là bị cấu máu.\n\nGiao tranh: Đứng hàng sau, rải trụ ở góc khuất, chỉ bắn khi đối thủ bước vào vùng giao tranh. Kẻ lao vào thì dựng tường chắn đường rồi lùi. Loạt Pháo Oanh Tạc làm bà tự chậm, nên bật Unstoppable trước khi ult và đứng chỗ an toàn. Mục tiêu là đứa đang đứng trong vùng trụ bắn tới.\n\nCombo & mẹo: Lướt → Trụ Súng Tí Hon ăn buff Arcane Surge → Dựng Tường Tâm Linh chặn đường lui → Loạt Pháo Oanh Tạc. Compress Cooldown đặt vào Loạt Pháo Oanh Tạc, mua ngay sau khi vừa ult. Rapid Recharge mua sớm để giành Rift. Gặp đội nhiều choáng thì Reactive Barrier, Indomitable; đội hồi máu thì Healbane hoặc Spirit Burn.\n\nNâng kỹ năng: max Dựng Tường Tâm Linh, rồi Loạt Pháo Oanh Tạc, rồi Trụ Súng Tí Hon, rồi Trụ Y Tế.\nBuild gốc: Elendilli - Turret Wall + Heroic Aura Enjoyer (V2) (7.668 trận).\nSố liệu từ bản 26/11: 7,3% số trận của tướng dùng build này, thắng 54,0%.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3776945997,
+      2407033488,
+      4139877411,
+      1150006784
+     ],
+     "times": {
+      "1150006784": "11",
+      "2407033488": "7",
+      "3776945997": "5",
+      "4139877411": "9"
+     },
+     "itemNotes": {
+      "1150006784": "Lướt trước khi đặt trụ hoặc ult để chiêu xa hơn, lâu hơn, mạnh hơn.",
+      "2407033488": "Súng McGinnis bắn càng lâu càng nhanh, món này thêm dame lên cả lính, tướng lẫn Guardian.",
+      "3776945997": "Luôn có thêm một Trụ Súng Tí Hon sẵn, dồn trụ ép Guardian đối thủ.",
+      "4139877411": "McGinnis ít thể lực, thêm một lượt lướt là thoát được kẻ lao vào ở lane."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 4,
+     "y": 0,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương súng",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3970837787,
+      2081037738,
+      1102081447
+     ],
+     "times": {
+      "1102081447": "17",
+      "2081037738": "16",
+      "3970837787": "14"
+     },
+     "itemNotes": {
+      "1102081447": "Trụ và tường làm chậm mọi đứa trúng phải, kẻ lao vào khó tới được bà.",
+      "2081037738": "Đạn trụ là dame phép nên kháng phép đối thủ luôn bị trừ, đồng đội cũng ăn theo.",
+      "3970837787": "Đứng sau trụ nên giữ máu cao dễ, ăn trọn kháng phép, AP và hồi chiêu."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 8,
+     "y": 0,
+     "id": "mid-cdr",
+     "name": "Giữa trận: hồi chiêu & tầm chiêu",
+     "note": "Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn.",
+     "sell": [],
+     "imbue": {
+      "380806748": 3,
+      "754480263": 0
+     },
+     "items": [
+      754480263,
+      380806748
+     ],
+     "times": {
+      "380806748": "16",
+      "754480263": "11"
+     },
+     "itemNotes": {
+      "380806748": "Phù phép vào Loạt Pháo Oanh Tạc để ult thường xuyên, mua lúc vừa ult xong.",
+      "754480263": "Phù phép vào Trụ Súng Tí Hon để trụ bắn từ xa hơn, đặt an toàn hơn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 7,
+     "id": "mid-mob",
+     "name": "Giữa trận: cơ động",
+     "note": "Chạy map, đuổi và thoát.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3399065363,
+      2447176615
+     ],
+     "times": {
+      "2447176615": "17",
+      "3399065363": "10"
+     },
+     "itemNotes": {
+      "2447176615": "Chống làm chậm để không kẹt xa trụ, nhất là lúc ult bà tự bị chậm.",
+      "3399065363": "McGinnis chậm và hay bị đuổi, xoay lane nhanh hơn, sau lên Enduring Speed."
+     }
+    },
+    {
+     "h": 7,
+     "w": 6,
+     "x": 3,
+     "y": 7,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      787198704,
+      3261353684,
+      1193964439,
+      334300056,
+      3005970438,
+      2717651715
+     ],
+     "times": {
+      "334300056": "25",
+      "787198704": "21",
+      "1193964439": "24",
+      "2717651715": "28",
+      "3005970438": "27",
+      "3261353684": "23"
+     },
+     "itemNotes": {
+      "334300056": "Thêm lượt lướt để chạy, leo nhà và kích Arcane Surge nhiều hơn.",
+      "787198704": "Nhiều trụ hơn và hồi nhanh hơn, mua sớm để giành Rift.",
+      "1193964439": "Tường dài, hồi máu rộng, ult phủ rộng, trụ bắn xa, đối thủ khó thoát vùng pháo.",
+      "2717651715": "Trụ đứng lâu nên dễ có nhiều trụ cùng lúc, ult và tường cũng kéo dài.",
+      "3005970438": "Trụ bắn đều nên cộng dồn khuếch đại phép rất nhanh lên mục tiêu.",
+      "3261353684": "Nhiều trụ, nhiều tường, nhiều Trụ Y Tế hơn, đánh boss hay thủ nhà rất sướng."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 7,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2603935618,
+      343572757,
+      3884003354
+     ],
+     "times": {
+      "343572757": "33",
+      "2603935618": "18",
+      "3884003354": "34"
+     },
+     "itemNotes": {
+      "343572757": "Hai trụ cùng bắn là kích nổ trong chớp mắt, đốt và cắt hồi máu cả đám.",
+      "2603935618": "Trụ, ult và tường đều cắt hồi máu liên tục, gặp tướng hút máu thì lên.",
+      "3884003354": "Bắn trúng đầu là trừ kháng cho cả súng lẫn trụ, kèm cắt hồi máu."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 14,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      951866250
+     ],
+     "times": {
+      "951866250": "35"
+     },
+     "itemNotes": {
+      "951866250": "Chặn lần choáng đầu tiên từ chiêu cuối đối thủ, để bà còn kịp dựng tường."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 4,
+     "y": 14,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1250307611
+     ],
+     "times": {
+      "1250307611": "36"
+     },
+     "itemNotes": {
+      "1250307611": "Tướng súng bắn bà sẽ bị giảm tốc bắn, làm chậm cũng bớt dính."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 8,
+     "y": 14,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      1047818222,
+      3357231760
+     ],
+     "times": {
+      "1047818222": "27",
+      "1644605047": "24",
+      "3357231760": "35"
+     },
+     "itemNotes": {
+      "1047818222": "Rút ngắn khống chế để kịp dựng tường khi bị bắt, mảnh cho Unstoppable.",
+      "1644605047": "Có khiên khi bị khống chế, gặp đội nhiều choáng thì mua rồi lên Indomitable.",
+      "3357231760": "Bật trước khi ult để không bị choáng ngắt, gặp đội lao vào thì bật rồi bắn tiếp."
+     }
+    },
+    {
+     "h": 10,
+     "w": 12,
+     "x": 0,
+     "y": 21,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {
+      "2951612397": 3
+     },
+     "items": [
+      1009965641,
+      1439347412,
+      1235347618,
+      2356412290,
+      84321454,
+      1925087134,
+      499683006,
+      2108215830,
+      876563814,
+      2951612397,
+      2163598980,
+      2519598785,
+      915014646,
+      493591231,
+      1427630806,
+      677738769
+     ],
+     "times": {
+      "84321454": "14",
+      "493591231": "34",
+      "499683006": "17",
+      "677738769": "39",
+      "876563814": "21",
+      "915014646": "32",
+      "1009965641": "3",
+      "1235347618": "12",
+      "1427630806": "34",
+      "1439347412": "8",
+      "1925087134": "16",
+      "2108215830": "19",
+      "2163598980": "29",
+      "2356412290": "13",
+      "2519598785": "30",
+      "2951612397": "24"
+     },
+     "itemNotes": {
+      "493591231": "Ai dính Loạt Pháo Oanh Tạc là choáng thêm một lần, khó chạy ra khỏi vùng pháo.",
+      "677738769": "Xả hết trụ, Trụ Y Tế và ult rồi bấm để làm lại một lượt khi phá nhà hoặc thủ nhà.",
+      "915014646": "Giảm hồi chiêu cả kỹ năng và đồ, rải trụ và ult liên tục cuối game.",
+      "1009965641": "Trụ đánh lính yếu, súng cần thêm dame lên lính để dọn lane nhanh.",
+      "2519598785": "Mốc AP lớn cuối game, trụ và pháo đều đau hơn.",
+      "2951612397": "Phù phép vào Loạt Pháo Oanh Tạc để pháo bắn lâu hơn, đi kèm Unstoppable."
+     }
+    }
+   ],
+   "ability_order": [
+    2,
+    2,
+    1,
+    0,
+    0,
+    0,
+    3,
+    2,
+    2,
+    3,
+    3,
+    3,
+    0,
+    1,
+    1,
+    1
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-12T12:27:19.222681+00:00"
+  },
+  {
+   "id": "7b397b76-1769-4b8a-a778-fad9890b0f02",
+   "hero_id": 8,
+   "title": "Làm Ít Ăn Nhiều · AP",
+   "summary": "McGinnis làm ít ăn nhiều: rải trụ súng khắp nơi cho tụi nó làm việc, mình đứng sau trừ kháng rồi gọi mưa tên lửa. Lối phép thảnh thơi, trụ bắn đều là địch mỏng dần.",
+   "notes": "Ý đồ: Lối này để trụ làm phần lớn công việc. Trụ Súng Tí Hon bắn sát thương phép đều đều, nên mọi món trừ kháng và cộng dồn phép kích liên tục. Loạt Pháo Oanh Tạc được max sớm vì đó là đòn quyết định giao tranh. Đồ đổ vào thêm lượt trụ, hồi chiêu, thời gian và tầm.\n\nĐi lane: Trụ Súng Tí Hon hai cấp đầu, Extra Charge để luôn có thêm một trụ sẵn, đặt dồn trụ để ép Guardian. Intensifying Magazine là món súng ngon nhất vì súng của bà vốn bắn càng lâu càng nhanh. McGinnis chỉ có hai thanh thể lực nên Extra Stamina giúp chạy thoát kẻ lao vào.\n\nMốc sức mạnh: Heroic Aura và Mystic Vulnerability quanh phút 16 đến 19 cho đồng đội và trụ thêm kháng đạn, tốc bắn, còn kháng phép đối thủ bị trừ liên tục. Escalating Exposure phút 27 là món mạnh nhất của lối, trụ bắn đều nên cộng dồn khuếch đại rất nhanh, có thể nhảy lên sớm.\n\nGiao tranh: Đứng sau tuyến đầu, đặt trụ ở góc khuất chỉ bắn khi địch bước vào. Dựng Tường Tâm Linh để chặn đường rút hoặc chia cắt đội địch. Trụ Y Tế thả cạnh đồng đội đang đánh. Ult khi địch cụm lại, và nhớ bạn tự bị chậm khi bắn pháo nên đừng đứng chỗ lộ.\n\nCombo & mẹo: Bật Unstoppable, lướt nhảy cho Arcane Surge, rồi Loạt Pháo Oanh Tạc. Compress Cooldown gắn vào ult nên mua ngay sau khi vừa ult. Lightning Scroll cuối trận cho ai trúng pháo choáng thêm, rất hợp khi đối thủ có ult phải vận. Enduring Speed gần như bắt buộc để không kẹt lúc ult. Healbane gần như trận nào cũng cần.\n\nNâng kỹ năng: max Loạt Pháo Oanh Tạc, rồi Dựng Tường Tâm Linh, rồi Trụ Súng Tí Hon, rồi Trụ Y Tế.\nKhông nên mua: Rescue Beam (thắng thấp hơn món cùng giá).\nBuild gốc: Chudginnus (8.579 trận).\nSố liệu từ bản 26/11: 8,1% số trận của tướng dùng build này, thắng 55,3%.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3776945997,
+      2407033488,
+      4139877411
+     ],
+     "times": {
+      "2407033488": "7",
+      "3776945997": "5",
+      "4139877411": "9"
+     },
+     "itemNotes": {
+      "2407033488": "Món súng ngon nhất cho McGinnis, súng vốn bắn càng lâu càng nhanh nên đánh gì cũng đau.",
+      "3776945997": "Luôn có thêm một trụ sẵn để đặt dồn ép Guardian đối thủ.",
+      "4139877411": "McGinnis chỉ có hai thanh thể lực, thêm một lượt lướt là sống sót khác hẳn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 3,
+     "y": 0,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương chiêu",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      968099481,
+      2081037738,
+      2108215830
+     ],
+     "times": {
+      "968099481": "11",
+      "2081037738": "16",
+      "2108215830": "19"
+     },
+     "itemNotes": {
+      "968099481": "Trụ bắn đau hơn và tường nổ to hơn, sau ghép Improved Spirit.",
+      "2081037738": "Trụ bắn phép đều nên kháng phép đối thủ luôn bị trừ, cả đội ăn theo.",
+      "2108215830": "Đồng đội và trụ thêm kháng đạn, tốc bắn, đẩy mục tiêu nhanh hẳn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 6,
+     "y": 0,
+     "id": "mid-cc",
+     "name": "Giữa trận: khống chế",
+     "note": "Làm chậm, hất ngã, câm lặng để giữ mục tiêu cho đồng đội.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1925087134,
+      1102081447
+     ],
+     "times": {
+      "1102081447": "17",
+      "1925087134": "16"
+     },
+     "itemNotes": {
+      "1102081447": "Trụ và tường làm chậm mọi người trúng, kẻ lao vào khó tới được bạn.",
+      "1925087134": "Trụ đánh đều nên carry súng đối thủ bị giảm tốc bắn liên tục."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 0,
+     "id": "mid-cdr",
+     "name": "Giữa trận: hồi chiêu & tầm chiêu",
+     "note": "Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn.",
+     "sell": [],
+     "imbue": {
+      "380806748": 3,
+      "754480263": 3
+     },
+     "items": [
+      754480263,
+      1150006784,
+      380806748
+     ],
+     "times": {
+      "380806748": "16",
+      "754480263": "11",
+      "1150006784": "11"
+     },
+     "itemNotes": {
+      "380806748": "Gắn vào Loạt Pháo Oanh Tạc để ult dày hơn, mua ngay sau khi vừa ult.",
+      "754480263": "Gắn vào Loạt Pháo Oanh Tạc cho pháo với tới cả kẻ đang lùi.",
+      "1150006784": "Lướt nhảy rồi đặt trụ hay ult là chiêu xa hơn, lâu hơn, mạnh hơn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 7,
+     "id": "mid-surv",
+     "name": "Giữa trận: trâu & hồi máu",
+     "note": "Đủ trâu để vào giao tranh.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2603935618,
+      1644605047
+     ],
+     "times": {
+      "1644605047": "24",
+      "2603935618": "18"
+     },
+     "itemNotes": {
+      "1644605047": "Có khiên khi bị khống chế, gặp đội nhiều choáng thì mua rồi lên Indomitable.",
+      "2603935618": "Trụ, ult và tường đều cắt hồi liên tục, gần như trận nào cũng cần."
+     }
+    },
+    {
+     "h": 7,
+     "w": 6,
+     "x": 3,
+     "y": 7,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      7409189,
+      787198704,
+      3261353684,
+      1193964439,
+      3005970438,
+      493591231
+     ],
+     "times": {
+      "7409189": "16",
+      "493591231": "34",
+      "787198704": "21",
+      "1193964439": "24",
+      "3005970438": "27",
+      "3261353684": "23"
+     },
+     "itemNotes": {
+      "7409189": "Sức mạnh phép cho trụ, tường và pháo, sau lên Boundless Spirit.",
+      "493591231": "Ai trúng pháo là choáng thêm, ngắt luôn ult phải vận của đối thủ.",
+      "787198704": "Thêm lượt trụ và hồi nhanh hơn, giấu trụ ở góc rình địch bước vào.",
+      "1193964439": "Tường dài, hồi máu rộng, pháo phủ rộng và trụ bắn xa hơn.",
+      "3005970438": "Món mạnh nhất của lối: trụ bắn đều nên cộng dồn khuếch đại phép rất nhanh.",
+      "3261353684": "Nhiều trụ, nhiều tường, nhiều Trụ Y Tế hơn, thủ nhà hay đánh boss đều ngon."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 7,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      343572757,
+      3884003354
+     ],
+     "times": {
+      "343572757": "33",
+      "3884003354": "34"
+     },
+     "itemNotes": {
+      "343572757": "Có hai trụ trên sân là kích đốt trong chớp mắt, cắt hồi cả đám.",
+      "3884003354": "Trừ kháng cho súng và trụ kèm cắt hồi, mua khi đội chưa ai có."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 14,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      951866250
+     ],
+     "times": {
+      "951866250": "35"
+     },
+     "itemNotes": {
+      "951866250": "Giải lần choáng đầu tiên đang phá ult của bạn, chọn món này hoặc Unstoppable."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 4,
+     "y": 14,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1250307611
+     ],
+     "times": {
+      "1250307611": "36"
+     },
+     "itemNotes": {
+      "1250307611": "Gặp tướng cận chiến hay bắn nhanh thì lên, đỡ bị làm chậm."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 8,
+     "y": 14,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1047818222,
+      3357231760
+     ],
+     "times": {
+      "1047818222": "27",
+      "3357231760": "35"
+     },
+     "itemNotes": {
+      "1047818222": "Mảnh lên Unstoppable, mua sớm để bị khóa vẫn kịp dựng tường.",
+      "3357231760": "Bật trước khi ult để không bị choáng ngắt pháo."
+     }
+    },
+    {
+     "h": 10,
+     "w": 12,
+     "x": 0,
+     "y": 21,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1009965641,
+      1439347412,
+      1235347618,
+      2356412290,
+      3970837787,
+      84321454,
+      2447176615,
+      1672893796,
+      876563814,
+      334300056,
+      2717651715,
+      2163598980,
+      2519598785,
+      915014646,
+      1427630806
+     ],
+     "times": {
+      "84321454": "14",
+      "334300056": "25",
+      "876563814": "21",
+      "915014646": "32",
+      "1009965641": "3",
+      "1235347618": "12",
+      "1427630806": "34",
+      "1439347412": "8",
+      "1672893796": "18",
+      "2163598980": "29",
+      "2356412290": "13",
+      "2447176615": "17",
+      "2519598785": "30",
+      "2717651715": "28",
+      "3970837787": "14"
+     },
+     "itemNotes": {
+      "915014646": "Giảm hồi chiêu cả kỹ năng lẫn trang bị, rải trụ và ult liên tục.",
+      "1672893796": "Khiên bấm tay cứu mạng khi bị lao vào.",
+      "2447176615": "Chống làm chậm, rất quan trọng lúc ult vì bạn tự bị chậm khi bắn pháo.",
+      "2519598785": "Cục sức mạnh phép cuối trận, trụ và pháo đều đau hơn.",
+      "2717651715": "Trụ đứng lâu hơn để có nhiều trụ cùng lúc, ult và tường cũng kéo dài."
+     }
+    }
+   ],
+   "ability_order": [
+    0,
+    0,
+    1,
+    2,
+    0,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2,
+    0,
+    1,
+    1,
+    1
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-12T12:27:14.747241+00:00"
+  },
+  {
+   "id": "e049b926-5fb7-42a6-b75e-9aac82aa6117",
+   "hero_id": 8,
+   "title": "Kỹ Sư Tốt Nghiệp Hogwarts · AP",
+   "summary": "McGinnis bản phép: max Loạt Pháo Oanh Tạc thật sớm, trụ và tường ăn AP, mỗi lần ult là một trận mưa tên lửa phủ kín đầu đội địch.",
+   "notes": "Ý đồ: Khác bản trụ thuần, lối này đặt cược vào chiêu cuối. Thứ tự nâng mở Dựng Tường Tâm Linh, cho Trụ Y Tế hai điểm để trụ lane, rồi dồn liền bốn điểm vào Loạt Pháo Oanh Tạc. Trụ Súng Tí Hon vẫn là nguồn cấu đều, còn ult là cú kết liễu.\n\nĐi lane: Monster Rounds sớm vì trụ đánh lính yếu, súng phải tự dọn. Extra Charge cho thêm một trụ để ép Guardian, Intensifying Magazine cuối lane. Extra Stamina phút 9 rất đáng vì bà chỉ có hai thanh thể lực, thêm một lượt lướt là thoát được kẻ lao vào.\n\nMốc sức mạnh: Arcane Surge và Mystic Expansion quanh phút 11 làm ult xa và rộng hẳn. Mystic Vulnerability tầm phút 16 là cú hích AP đầu tiên. Compress Cooldown với Rapid Recharge phút 16 đến 21 cho ult về nhanh và năm trụ trên sân.\n\nGiao tranh: Đứng sau, rải trụ ở góc khuất, tìm chỗ cao để nhìn thấy cả cụm địch. Mục tiêu của ult là nơi địch đứng chụm, nhất là đang tranh boss hay đẩy trụ. Kẻ lao vào thì dựng tường chặn và lướt đi, đừng đứng một chỗ chờ chết.\n\nCombo & mẹo: Lướt nhảy để kích Arcane Surge, ngay sau đó bấm Loạt Pháo Oanh Tạc cho ult xa và mạnh nhất. Dựng tường chặn đường lui trước khi ult để địch không chạy khỏi vùng nổ. Mystic Expansion và Compress Cooldown đều phù phép vào Loạt Pháo Oanh Tạc. Lightning Scroll biến ult thành choáng. Gặp đội phép thì Enchanter's Emblem, gặp đội súng thì Battle Vest. Gặp Dynamo hay Lash thì bật Unstoppable trước khi ult.\n\nNâng kỹ năng: max Loạt Pháo Oanh Tạc, rồi Trụ Súng Tí Hon, rồi Dựng Tường Tâm Linh, rồi Trụ Y Tế.\nHết ô thì bán theo thứ tự: Monster Rounds.\nKhông nên mua: Battle Vest, Spirit Resilience, Dispel Magic (thắng thấp hơn món cùng giá).\nBuild gốc: McGinnis - Spirit Build [56% WR] [tracklock.gg] (5.195 trận).\nSố liệu từ bản 26/11: 4,9% số trận của tướng dùng build này, thắng 53,8%.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3776945997,
+      2407033488
+     ],
+     "times": {
+      "2407033488": "7",
+      "3776945997": "5"
+     },
+     "itemNotes": {
+      "2407033488": "Súng bắn càng lâu càng đau, cho bà tự đổi máu ở lane khi trụ đang hồi.",
+      "3776945997": "Thêm một trụ trong túi, đặt dồn ép Guardian và dọn lane nhanh."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 4,
+     "y": 0,
+     "id": "farm",
+     "name": "Farm rừng",
+     "note": "Đẩy lane xong thì vào rừng farm.",
+     "sell": [
+      1009965641
+     ],
+     "imbue": {},
+     "items": [
+      1009965641
+     ],
+     "times": {
+      "1009965641": "3"
+     },
+     "itemNotes": {
+      "1009965641": "Trụ đánh lính yếu nên súng phải gánh việc dọn lane, món này làm việc đó nhanh hơn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 8,
+     "y": 0,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương chiêu",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      968099481,
+      2081037738,
+      7409189,
+      2108215830
+     ],
+     "times": {
+      "7409189": "16",
+      "968099481": "11",
+      "2081037738": "16",
+      "2108215830": "19"
+     },
+     "itemNotes": {
+      "7409189": "AP cho trụ, tường và pháo cùng lúc, mua là cả bộ chiêu đau lên.",
+      "968099481": "AP rẻ cho trụ bắn và tường nổ đau hơn, sang giữa game mới thấy rõ.",
+      "2081037738": "Mốc AP đầu tiên: trụ và pháo trừ kháng phép địch liên tục, đồng đội cũng hưởng.",
+      "2108215830": "Đồng đội và trụ quanh bà cứng hơn, bắn nhanh hơn, đẩy mục tiêu cực nhanh."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 0,
+     "y": 7,
+     "id": "mid-cc",
+     "name": "Giữa trận: khống chế",
+     "note": "Làm chậm, hất ngã, câm lặng để giữ mục tiêu cho đồng đội.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1925087134,
+      1102081447
+     ],
+     "times": {
+      "1102081447": "17",
+      "1925087134": "16"
+     },
+     "itemNotes": {
+      "1102081447": "Trụ và tường làm chậm mọi người trúng phải, giữ địch trong vùng ult.",
+      "1925087134": "Trụ bắn đều nên carry súng địch bị chậm tay liên tục."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 3,
+     "y": 7,
+     "id": "mid-cdr",
+     "name": "Giữa trận: hồi chiêu & tầm chiêu",
+     "note": "Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn.",
+     "sell": [],
+     "imbue": {
+      "380806748": 3,
+      "754480263": 3
+     },
+     "items": [
+      754480263,
+      1150006784,
+      380806748,
+      787198704
+     ],
+     "times": {
+      "380806748": "16",
+      "754480263": "11",
+      "787198704": "21",
+      "1150006784": "11"
+     },
+     "itemNotes": {
+      "380806748": "Phù phép vào Loạt Pháo Oanh Tạc cho ult về nhanh, mua ngay sau khi vừa ult.",
+      "754480263": "Phù phép vào Loạt Pháo Oanh Tạc để vùng mưa tên lửa rộng hơn, ít ai thoát.",
+      "787198704": "Năm trụ và nạp nhanh, giấu trụ ở góc để bắn khi địch tới.",
+      "1150006784": "Lướt nhảy rồi bấm ult là pháo xa hơn, lâu hơn và mạnh hơn."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 6,
+     "y": 7,
+     "id": "mid-surv",
+     "name": "Giữa trận: trâu & hồi máu",
+     "note": "Đủ trâu để vào giao tranh.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      4139877411,
+      3970837787,
+      2603935618
+     ],
+     "times": {
+      "2603935618": "18",
+      "3970837787": "14",
+      "4139877411": "9"
+     },
+     "itemNotes": {
+      "2603935618": "Trụ, tường và ult đều cắt hồi máu, gặp Victor hay Geist là lên.",
+      "3970837787": "Đứng sau trụ nên giữ máu cao dễ, đổi lấy kháng phép, AP và giảm hồi chiêu.",
+      "4139877411": "Bà chỉ có hai thanh thể lực, thêm một lượt lướt là thoát được kẻ lao vào."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 9,
+     "y": 7,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3261353684,
+      1193964439,
+      3005970438,
+      2519598785,
+      915014646,
+      343572757
+     ],
+     "times": {
+      "343572757": "33",
+      "915014646": "32",
+      "1193964439": "24",
+      "2519598785": "30",
+      "3005970438": "27",
+      "3261353684": "23"
+     },
+     "itemNotes": {
+      "343572757": "Hai trụ trên sân là kích nổ ngay, đốt và cắt hồi máu cả cụm.",
+      "915014646": "Giảm hồi cả chiêu lẫn đồ, ult và trụ xoay vòng không nghỉ cuối game.",
+      "1193964439": "Tường dài, ult phủ rộng, trụ bắn xa, địch khó nhảy ra khỏi vùng.",
+      "2519598785": "Cục AP lớn cuối game, trụ và pháo cùng đau hơn.",
+      "3005970438": "Trụ bắn đều nên khuếch đại phép cộng dồn nhanh, ult rơi xuống càng đau.",
+      "3261353684": "Nhiều trụ, nhiều tường, ult dày hơn, hợp đánh boss giữa và thủ nhà."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 17,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3884003354
+     ],
+     "times": {
+      "3884003354": "34"
+     },
+     "itemNotes": {
+      "3884003354": "Bắn đầu trừ kháng cho cả súng lẫn trụ, kèm cắt hồi máu khi đội chưa ai có."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 3,
+     "y": 17,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      951866250
+     ],
+     "times": {
+      "951866250": "35"
+     },
+     "itemNotes": {
+      "951866250": "Chịu lần choáng đầu từ ult của Lash hay Paradox, không mất nhịp ult."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 6,
+     "y": 17,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1250307611
+     ],
+     "times": {
+      "1250307611": "36"
+     },
+     "itemNotes": {
+      "1250307611": "Haze hay Wraith bắn bà là chậm tay, làm chậm cũng bớt dính."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 17,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      1047818222,
+      3357231760
+     ],
+     "times": {
+      "1047818222": "27",
+      "1644605047": "24",
+      "3357231760": "35"
+     },
+     "itemNotes": {
+      "1047818222": "Rút ngắn khống chế để kịp dựng tường khi bị lao vào.",
+      "1644605047": "Có lá chắn khi bị khống chế, gặp đội nhiều choáng thì mua sớm.",
+      "3357231760": "Bật trước khi ult để không ai choáng ngắt được, gặp Dynamo là cần."
+     }
+    },
+    {
+     "h": 10,
+     "w": 12,
+     "x": 0,
+     "y": 24,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2829638276,
+      1439347412,
+      4104549924,
+      1235347618,
+      2356412290,
+      84321454,
+      1763073141,
+      2447176615,
+      499683006,
+      876563814,
+      334300056,
+      2717651715,
+      2163598980,
+      493591231,
+      1427630806
+     ],
+     "times": {
+      "84321454": "14",
+      "334300056": "25",
+      "493591231": "34",
+      "499683006": "17",
+      "876563814": "21",
+      "1235347618": "12",
+      "1427630806": "34",
+      "1439347412": "8",
+      "1763073141": "15",
+      "2163598980": "29",
+      "2356412290": "13",
+      "2447176615": "17",
+      "2717651715": "28",
+      "2829638276": "6",
+      "4104549924": "11"
+     },
+     "itemNotes": {
+      "493591231": "Ai trúng Loạt Pháo Oanh Tạc là choáng thêm một nhịp, không chạy kịp khỏi mưa tên lửa.",
+      "1235347618": "Lane gặp tướng súng thì mua, giữ máu cao là cứng đạn hơn.",
+      "2163598980": "Máu thấp thì cứng phép hơn, gặp đội nhiều phép thì lên.",
+      "2447176615": "Chống làm chậm để không bị kẹt xa trụ, nhất là lúc ult bà tự chậm.",
+      "2717651715": "Trụ đứng lâu, ult, tường và Trụ Y Tế đều kéo dài hơn."
+     }
+    }
+   ],
+   "ability_order": [
+    2,
+    1,
+    1,
+    0,
+    0,
+    0,
+    3,
+    3,
+    3,
+    3,
+    2,
+    0,
+    2,
+    2,
+    1,
+    1
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-12T12:27:14.144881+00:00"
+  },
+  {
+   "id": "fd34e4cc-c40d-4819-bc8b-bf1290601a6e",
+   "hero_id": 8,
+   "title": "★ Trụ Trong Trụ Trong Trụ · AP",
+   "summary": "McGinnis trụ trong trụ: rải ụ súng khắp nơi, dựng tường chia đôi chiến trường rồi gọi mưa tên lửa lên đầu địch. Lối full phép, đứng sau trụ mà cấu máu cả team.",
+   "notes": "Ý đồ: Bạn biến mọi chỗ mình đứng thành pháo đài. Trụ Súng Tí Hon bắn đều, Dựng Tường Tâm Linh chặn đường và tách đội hình, Trụ Y Tế hồi máu, Loạt Pháo Oanh Tạc dọn giao tranh. Mở Dựng Tường Tâm Linh, sau đó dồn Loạt Pháo Oanh Tạc lên tối đa trước, Trụ Súng Tí Hon tiếp, rồi Dựng Tường Tâm Linh, Trụ Y Tế nâng cuối.\n\nĐi lane: Monster Rounds đầu tiên vì trụ đánh lính yếu, súng cần lực để dọn lane. Extra Stamina gần như bắt buộc vì McGinnis có ít thanh thể lực. Extra Charge cho thêm một trụ sẵn sàng, Mystic Regeneration cho trụ bắn trúng tướng là bạn hồi máu.\n\nMốc sức mạnh: Mystic Expansion phù phép vào Loạt Pháo Oanh Tạc phút 11 để ult với tới đứa đang lùi ra. Arcane Surge quanh phút 11: lướt trước rồi đặt trụ hay ult là mạnh hơn, xa hơn. Compress Cooldown phù phép vào Trụ Súng Tí Hon phút 16 cho trụ ra nhanh. Rapid Recharge cuối trận là rải trụ khắp nơi, mua sớm để giành Rift.\n\nGiao tranh: Đứng sau trụ của mình, giữ máu cao để Enchanter's Emblem luôn có tác dụng. Địch lao vào thì dựng tường chặn rồi lướt ra. Khi ult bạn tự bị chậm, nên Enduring Speed gần như bắt buộc và Unstoppable bật trước để không bị choáng ngắt.\n\nCombo & mẹo: Lướt kích Arcane Surge, đặt trụ, dựng tường chia đội hình địch, rồi Loạt Pháo Oanh Tạc lên nửa bị nhốt. Duration Extender phù phép vào ult để bắn lâu hơn. Giấu trụ ở góc khuất để chúng chỉ bắn khi đối thủ bước vào. Healbane rất quan trọng vì trụ, tường và ult đều cắt hồi máu liên tục. Gặp ult phải vận thì Lightning Scroll cho thêm một lần choáng.\n\nNâng kỹ năng: max Loạt Pháo Oanh Tạc, rồi Trụ Súng Tí Hon, rồi Dựng Tường Tâm Linh, rồi Trụ Y Tế.\nHết ô thì bán theo thứ tự: Monster Rounds, Mystic Slow, Superior Cooldown.\nKhông nên mua: Quicksilver Reload, Healing Rite, Metal Skin, Spirit Resilience, Dispel Magic (thắng thấp hơn món cùng giá).\nBuild gốc: TURRETCEPTION GINNIS [Lockbuilds.com] (8.405 trận).\nSố liệu từ bản 26/11: 8,0% số trận của tướng dùng build này, thắng 54,2%.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3776945997,
+      1439347412,
+      4139877411
+     ],
+     "times": {
+      "1439347412": "8",
+      "3776945997": "5",
+      "4139877411": "9"
+     },
+     "itemNotes": {
+      "1439347412": "Trụ bắn trúng tướng là bạn hồi máu, trúng nhiều tướng hồi nhiều hơn.",
+      "3776945997": "Luôn có thêm một trụ sẵn sàng, dồn trụ để ép trụ canh đường của đối thủ.",
+      "4139877411": "McGinnis ít thể lực, thêm một lượt lướt là khác hẳn ở lane, chạy thoát kẻ lao vào."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 3,
+     "y": 0,
+     "id": "farm",
+     "name": "Farm rừng",
+     "note": "Đẩy lane xong thì vào rừng farm.",
+     "sell": [
+      1009965641
+     ],
+     "imbue": {},
+     "items": [
+      1009965641
+     ],
+     "times": {
+      "1009965641": "3"
+     },
+     "itemNotes": {
+      "1009965641": "Trụ đánh lính yếu, súng cần thêm lực lên lính để dọn lane nhanh."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 6,
+     "y": 0,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương chiêu",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [
+      1102081447
+     ],
+     "imbue": {},
+     "items": [
+      2081037738,
+      1102081447
+     ],
+     "times": {
+      "1102081447": "17",
+      "2081037738": "16"
+     },
+     "itemNotes": {
+      "1102081447": "Trụ và tường làm chậm mọi người trúng, kẻ lao vào khó tới được bạn.",
+      "2081037738": "Đạn trụ là phép nên kháng phép địch luôn bị trừ, đồng đội ăn theo."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 0,
+     "id": "mid-cdr",
+     "name": "Giữa trận: hồi chiêu & tầm chiêu",
+     "note": "Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn.",
+     "sell": [],
+     "imbue": {
+      "380806748": 0,
+      "754480263": 3
+     },
+     "items": [
+      754480263,
+      1150006784,
+      380806748
+     ],
+     "times": {
+      "380806748": "16",
+      "754480263": "11",
+      "1150006784": "11"
+     },
+     "itemNotes": {
+      "380806748": "Phù phép vào Trụ Súng Tí Hon để trụ ra nhanh hơn đầu trận.",
+      "754480263": "Phù phép vào Loạt Pháo Oanh Tạc để ult với tới đứa đang lùi ra.",
+      "1150006784": "Lướt trước khi đặt trụ, hồi máu hay ult để chiêu mạnh hơn, xa hơn, lâu hơn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 7,
+     "id": "mid-surv",
+     "name": "Giữa trận: trâu & hồi máu",
+     "note": "Đủ trâu để vào giao tranh.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3970837787,
+      2603935618
+     ],
+     "times": {
+      "2603935618": "18",
+      "3970837787": "14"
+     },
+     "itemNotes": {
+      "2603935618": "Trụ, ult và tường đều cắt hồi máu liên tục, gặp tướng hút máu thì mua sớm.",
+      "3970837787": "Đứng sau trụ nên giữ máu cao dễ, có kháng phép, sức mạnh phép và giảm hồi chiêu gần như miễn phí."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 3,
+     "y": 7,
+     "id": "mid-mob",
+     "name": "Giữa trận: cơ động",
+     "note": "Chạy map, đuổi và thoát.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3399065363,
+      2447176615
+     ],
+     "times": {
+      "2447176615": "17",
+      "3399065363": "10"
+     },
+     "itemNotes": {
+      "2447176615": "Chống làm chậm để không kẹt xa trụ, nhất là lúc ult tự bị chậm.",
+      "3399065363": "McGinnis chậm và hay bị đuổi, sau nâng lên Enduring Speed."
+     }
+    },
+    {
+     "h": 7,
+     "w": 6,
+     "x": 6,
+     "y": 7,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [
+      3261353684
+     ],
+     "imbue": {},
+     "items": [
+      787198704,
+      3261353684,
+      1193964439,
+      334300056,
+      3005970438,
+      2717651715
+     ],
+     "times": {
+      "334300056": "25",
+      "787198704": "21",
+      "1193964439": "24",
+      "2717651715": "28",
+      "3005970438": "27",
+      "3261353684": "23"
+     },
+     "itemNotes": {
+      "334300056": "Thêm lượt lướt để chạy, leo nhà và kích Arcane Surge nhiều hơn.",
+      "787198704": "Nhiều trụ hơn và hồi nhanh hơn, mua sớm để giành Rift.",
+      "1193964439": "Tường dài hơn, hồi máu rộng hơn, ult phủ rộng hơn, trụ bắn xa hơn.",
+      "2717651715": "Trụ đứng lâu, ult, tường và Unstoppable đều kéo dài.",
+      "3005970438": "Trụ bắn đều nên cộng dồn khuếch đại phép rất nhanh.",
+      "3261353684": "Nhiều trụ, nhiều tường, nhiều Trụ Y Tế hơn, hợp đánh boss hoặc thủ nhà."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 14,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      343572757,
+      3884003354
+     ],
+     "times": {
+      "343572757": "33",
+      "3884003354": "34"
+     },
+     "itemNotes": {
+      "343572757": "Có vài trụ trên sân là kích nổ trong chớp mắt, đốt và cắt hồi cả đám.",
+      "3884003354": "Trừ kháng và cắt hồi máu, team chưa ai có thì mua."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 3,
+     "y": 14,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      951866250
+     ],
+     "times": {
+      "951866250": "35"
+     },
+     "itemNotes": {
+      "951866250": "Giải lần choáng đầu tiên từ ult hoặc móc kéo của địch."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 6,
+     "y": 14,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1250307611
+     ],
+     "times": {
+      "1250307611": "36"
+     },
+     "itemNotes": {
+      "1250307611": "Tướng súng bắn bạn bị giảm tốc bắn, làm chậm cũng bớt dính."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 14,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      1047818222,
+      3357231760
+     ],
+     "times": {
+      "1047818222": "27",
+      "1644605047": "24",
+      "3357231760": "35"
+     },
+     "itemNotes": {
+      "1047818222": "Mảnh để lên Unstoppable, mua sớm thì bị khống chế vẫn kịp dựng tường.",
+      "1644605047": "Có lá chắn khi bị khống chế, gặp đội nhiều choáng thì mua.",
+      "3357231760": "Luôn bật trước khi ult để không bị choáng ngắt."
+     }
+    },
+    {
+     "h": 10,
+     "w": 12,
+     "x": 0,
+     "y": 21,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {
+      "2951612397": 3
+     },
+     "items": [
+      2829638276,
+      2407033488,
+      4104549924,
+      1235347618,
+      2356412290,
+      84321454,
+      1763073141,
+      1925087134,
+      499683006,
+      2108215830,
+      876563814,
+      2951612397,
+      2163598980,
+      2519598785,
+      915014646,
+      493591231,
+      1427630806
+     ],
+     "times": {
+      "84321454": "14",
+      "493591231": "34",
+      "499683006": "17",
+      "876563814": "21",
+      "915014646": "32",
+      "1235347618": "12",
+      "1427630806": "34",
+      "1763073141": "15",
+      "1925087134": "16",
+      "2108215830": "19",
+      "2163598980": "29",
+      "2356412290": "13",
+      "2407033488": "7",
+      "2519598785": "30",
+      "2829638276": "6",
+      "2951612397": "24",
+      "4104549924": "11"
+     },
+     "itemNotes": {
+      "493591231": "Ai trúng Loạt Pháo Oanh Tạc là choáng thêm một lần, hợp khi địch có ult phải vận.",
+      "876563814": "Trụ bắn đều nên hút máu phép đều.",
+      "915014646": "Giảm hồi chiêu cả chiêu lẫn món, rải trụ và ult liên tục.",
+      "1925087134": "Trụ đánh đều nên đối thủ bị giảm tốc bắn liên tục, hợp khi gặp carry súng.",
+      "2108215830": "Tăng kháng đạn cho đồng đội và trụ, đẩy mục tiêu và lính Rift rất tốt.",
+      "2519598785": "Sức mạnh phép lớn cuối trận, trụ và pháo đều đau hơn.",
+      "2951612397": "Phù phép vào Loạt Pháo Oanh Tạc để bắn lâu hơn, đi cùng Unstoppable để ult không bị ngắt."
+     }
+    }
+   ],
+   "ability_order": [
+    2,
+    1,
+    1,
+    0,
+    0,
+    0,
+    3,
+    3,
+    3,
+    3,
+    2,
+    0,
+    2,
+    2,
+    1,
+    1
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-12T12:27:13.279258+00:00"
+  },
+  {
+   "id": "083b3a40-f8c4-4dd4-a461-a5129faf5e19",
+   "hero_id": 8,
+   "title": "Trụ Bê Tông Cốt Thép · Gun/AP",
+   "summary": "McGinnis kỹ sư công trường: rải Trụ Súng Tí Hon khắp nơi, đứng sau trụ mà bắn, biến mỗi góc giao tranh thành bãi mìn mà địch không dám bước vào.",
+   "notes": "Ý đồ: Lối này lấy trụ làm nòng cốt. Trụ Súng Tí Hon được nâng đầu tiên và max sớm, súng của bà lo phần còn lại. Mỗi món ở đây làm trụ nhiều hơn, xa hơn, bền hơn, hoặc làm cả đội bắn mạnh hơn khi đứng quanh trụ.\n\nĐi lane: Extra Charge để luôn có thêm một trụ sẵn, đặt dồn trụ ép Guardian. Intensifying Magazine hợp súng của bà vì bắn càng lâu càng nhanh. McGinnis chậm và hay bị đuổi, nên Sprint Boots phút 10. Gặp lane đẩy mạnh hoặc tướng triệu hồi thì thêm Monster Rounds.\n\nMốc sức mạnh: Mystic Regeneration phút 8 cho trụ bắn trúng tướng là bà hồi máu. Heroic Aura phút 19 là món tác giả nhắn đừng bao giờ bỏ, trụ và đồng đội cùng bắn dữ hơn. Rapid Recharge phút 21 nâng lên tận năm trụ, đủ để giành Rift và thủ nhà.\n\nGiao tranh: Đặt trụ trước, đánh sau. Chọn góc có vật cản, giấu trụ để chỉ bắn khi địch lại gần. Đứng sau trụ, dùng Dựng Tường Tâm Linh chặn đường kẻ lao vào, Trụ Y Tế cho đồng đội đứng hồi. Mục tiêu là ai bước vào tầm trụ. Đừng đuổi xa khỏi trụ, đó là lúc bà yếu nhất.\n\nCombo & mẹo: Rải hai trụ, dựng tường chia cắt đội địch, kích nổ tường lúc chúng đi qua, rồi Loạt Pháo Oanh Tạc vào chỗ đứng chật. Bật Unstoppable trước khi ult vì bà tự bị chậm, Enduring Speed cũng chống kẹt chân lúc đó. Mystic Expansion, Compress Cooldown và Echo Shard đều phù phép vào Trụ Súng Tí Hon. Lightning Scroll biến mỗi lần ult thành thêm một nhịp choáng. Gặp Haze, Wraith thì Juggernaut, Suppressor, gặp phép dồn thì Witchmail.\n\nNâng kỹ năng: max Trụ Súng Tí Hon, rồi Trụ Y Tế, rồi Loạt Pháo Oanh Tạc, rồi Dựng Tường Tâm Linh.\nKhông nên mua: Rusted Barrel, Recharging Rush, Bullet Resilience, Spellbreaker, Spirit Resilience, Headshot Booster, Headhunter, Tesla Bullets, Capacitor, Melee Charge, Torment Pulse (thắng thấp hơn món cùng giá).\nBuild gốc: Heavy Turret Focus (8.915 trận).\nSố liệu từ bản 26/11: 8,5% số trận của tướng dùng build này, thắng 50,4%.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3776945997,
+      2407033488,
+      3399065363
+     ],
+     "times": {
+      "2407033488": "7",
+      "3399065363": "10",
+      "3776945997": "5"
+     },
+     "itemNotes": {
+      "2407033488": "Súng của bà vốn bắn càng lâu càng nhanh, món này làm mỗi băng đạn cuối càng đau.",
+      "3399065363": "McGinnis chậm và dễ bị đuổi, thêm tốc chạy để kịp về chỗ trụ hoặc xoay lane.",
+      "3776945997": "Luôn có thêm một trụ trong tay, đặt dồn trụ để ép Guardian đối thủ ngay từ lane."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 4,
+     "y": 0,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1439347412,
+      1763073141,
+      2081037738,
+      2108215830
+     ],
+     "times": {
+      "1439347412": "8",
+      "1763073141": "15",
+      "2081037738": "16",
+      "2108215830": "19"
+     },
+     "itemNotes": {
+      "1439347412": "Trụ bắn trúng tướng là bà hồi máu, trúng nhiều tướng thì hồi nhiều hơn.",
+      "1763073141": "Trụ và súng gây đủ sát thương là hồi lại một lượt trụ, rải trụ không ngơi tay.",
+      "2081037738": "Đạn trụ là sát thương phép nên kháng phép địch bị trừ liên tục, đồng đội cũng hưởng.",
+      "2108215830": "Món tác giả dặn không được bỏ: cả đội lẫn trụ quanh bà cứng hơn và bắn dữ hơn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 8,
+     "y": 0,
+     "id": "mid-cc",
+     "name": "Giữa trận: khống chế",
+     "note": "Làm chậm, hất ngã, câm lặng để giữ mục tiêu cho đồng đội.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1925087134,
+      1102081447
+     ],
+     "times": {
+      "1102081447": "17",
+      "1925087134": "16"
+     },
+     "itemNotes": {
+      "1102081447": "Ai dính trụ hay tường đều chậm lại, kẻ lao vào khó chạm tới bà.",
+      "1925087134": "Trụ bắn đều nên carry súng địch bị giảm tốc bắn suốt cả pha."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 7,
+     "id": "mid-cdr",
+     "name": "Giữa trận: hồi chiêu & tầm chiêu",
+     "note": "Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn.",
+     "sell": [],
+     "imbue": {
+      "380806748": 0,
+      "754480263": 0
+     },
+     "items": [
+      754480263,
+      380806748,
+      787198704,
+      1193964439
+     ],
+     "times": {
+      "380806748": "16",
+      "754480263": "11",
+      "787198704": "21",
+      "1193964439": "24"
+     },
+     "itemNotes": {
+      "380806748": "Phù phép vào Trụ Súng Tí Hon cho trụ về nhanh hơn, sân lúc nào cũng có trụ.",
+      "754480263": "Phù phép vào Trụ Súng Tí Hon để trụ bắn từ xa hơn, đặt ở chỗ an toàn vẫn với tới.",
+      "787198704": "Lên tổng cộng năm trụ và nạp nhanh, giành Rift hay thủ nhà đều ngon.",
+      "1193964439": "Tường dài hơn, vùng hồi máu rộng hơn, ult phủ rộng hơn, trụ bắn xa hơn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 4,
+     "y": 7,
+     "id": "mid-surv",
+     "name": "Giữa trận: trâu & hồi máu",
+     "note": "Đủ trâu để vào giao tranh.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3970837787,
+      2447176615,
+      2603935618
+     ],
+     "times": {
+      "2447176615": "17",
+      "2603935618": "18",
+      "3970837787": "14"
+     },
+     "itemNotes": {
+      "2447176615": "Chống làm chậm để không kẹt xa trụ, quan trọng nhất lúc ult vì bà tự bị chậm.",
+      "2603935618": "Trụ, tường và ult đều cắt hồi máu liên tục, gặp Victor hay Geist là cần.",
+      "3970837787": "Đứng sau trụ nên dễ giữ máu cao, đổi lấy kháng phép, AP và giảm hồi chiêu."
+     }
+    },
+    {
+     "h": 7,
+     "w": 5,
+     "x": 7,
+     "y": 7,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3261353684,
+      3005970438,
+      915014646,
+      493591231,
+      1250307611
+     ],
+     "times": {
+      "493591231": "34",
+      "915014646": "32",
+      "1250307611": "36",
+      "3005970438": "27",
+      "3261353684": "23"
+     },
+     "itemNotes": {
+      "493591231": "Ai trúng Loạt Pháo Oanh Tạc là bị choáng thêm một nhịp, khó chạy khỏi mưa tên lửa.",
+      "915014646": "Giảm hồi cả chiêu lẫn đồ, cuối game rải trụ và ult liên tục.",
+      "1250307611": "Haze hay Wraith bắn bà sẽ bị chậm tay, làm chậm cũng bớt dính.",
+      "3005970438": "Trụ bắn đều nên cộng dồn khuếch đại phép rất nhanh lên mục tiêu.",
+      "3261353684": "Nhiều trụ, nhiều tường, nhiều Trụ Y Tế hơn, rất hợp đánh boss giữa hay thủ nhà."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 14,
+     "id": "alt",
+     "name": "Thay thế mạnh",
+     "note": "Thay thế tốt khi cuối trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2717651715
+     ],
+     "times": {
+      "2717651715": "28"
+     },
+     "itemNotes": {
+      "2717651715": "Trụ đứng lâu hơn nên dễ có nhiều trụ cùng lúc, tường và ult cũng kéo dài."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 3,
+     "y": 14,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      343572757,
+      3884003354
+     ],
+     "times": {
+      "343572757": "33",
+      "3884003354": "34"
+     },
+     "itemNotes": {
+      "343572757": "Hai trụ trên sân là kích nổ trong chớp mắt, đốt và cắt hồi máu cả đám.",
+      "3884003354": "Bắn đầu để trừ kháng cho súng lẫn trụ, kèm cắt hồi máu, mua khi đội chưa ai có."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 6,
+     "y": 14,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      951866250,
+      3028234315
+     ],
+     "times": {
+      "951866250": "35",
+      "3028234315": "38"
+     },
+     "itemNotes": {
+      "951866250": "Chịu lần choáng đầu từ ult của Lash, Paradox hay móc của Bebop mà không mất lượt.",
+      "3028234315": "Ăn phép nặng là chiêu hồi nhanh hơn, cứ thế rải trụ và dựng tường tiếp."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 14,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      1047818222,
+      3357231760
+     ],
+     "times": {
+      "1047818222": "27",
+      "1644605047": "24",
+      "3357231760": "35"
+     },
+     "itemNotes": {
+      "1047818222": "Rút ngắn khống chế để kịp dựng tường khi bị lao vào, sau lên Unstoppable.",
+      "1644605047": "Có lá chắn mỗi khi bị khống chế, gặp đội nhiều choáng thì lên trước Indomitable.",
+      "3357231760": "Bật trước khi ult để không bị choáng ngắt, gặp Shiv, Abrams, Lash lao vào là cần."
+     }
+    },
+    {
+     "h": 10,
+     "w": 12,
+     "x": 0,
+     "y": 21,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {
+      "630839635": 0
+     },
+     "items": [
+      1009965641,
+      2829638276,
+      1150006784,
+      4104549924,
+      1235347618,
+      2356412290,
+      84321454,
+      499683006,
+      876563814,
+      2947183272,
+      334300056,
+      2163598980,
+      3140772621,
+      2519598785,
+      630839635,
+      1427630806
+     ],
+     "times": {
+      "84321454": "14",
+      "334300056": "25",
+      "499683006": "17",
+      "630839635": "33",
+      "876563814": "21",
+      "1009965641": "3",
+      "1150006784": "11",
+      "1235347618": "12",
+      "1427630806": "34",
+      "2163598980": "29",
+      "2356412290": "13",
+      "2519598785": "30",
+      "2829638276": "6",
+      "2947183272": "23",
+      "3140772621": "29",
+      "4104549924": "11"
+     },
+     "itemNotes": {
+      "630839635": "Phù phép vào Trụ Súng Tí Hon để có thêm một đợt trụ ngay giữa pha căng.",
+      "1009965641": "Trụ đánh lính yếu, món này cho súng dọn lane nhanh trước lane đẩy mạnh hay tướng triệu hồi.",
+      "1427630806": "Ai đứng trong Trụ Y Tế cũng được tốc bắn và chạy nhanh, hợp khi đã nâng Trụ Y Tế.",
+      "2163598980": "Máu thấp thì cứng phép hơn, sống thêm chút để đặt trụ cứu mình.",
+      "2947183272": "Mỗi lần dùng chiêu là hồi máu và chạy nhanh, rải trụ liên tục nên máu luôn đầy.",
+      "3140772621": "Máu thấp thì cứng đạn hơn, đủ để chạy về phía trụ."
+     }
+    }
+   ],
+   "ability_order": [
+    0,
+    0,
+    1,
+    2,
+    0,
+    3,
+    0,
+    1,
+    2,
+    2,
+    1,
+    1,
+    3,
+    3,
+    3,
+    2
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-12T12:27:05.473138+00:00"
+  },
+  {
+   "id": "df04792d-50d4-4e51-9e9e-99944daa8bb4",
+   "hero_id": 8,
+   "title": "Trụ Đẻ Ra Trụ · AP",
+   "summary": "McGinnis dựng trụ khắp nơi, xây tường chặn đường rồi gọi pháo oanh tạc xuống đầu đối thủ. Lối phép kỹ sư, ngồi sau trận địa trụ mà đối thủ bước vào là ăn đạn tứ phía.",
+   "notes": "Ý đồ: Trụ Súng Tí Hon được dồn điểm sớm, đây là nguồn sát thương phép bắn liên tục. Dựng Tường Tâm Linh lấy điểm đầu để làm chậm và chia cắt địa hình, Trụ Y Tế hồi máu cho đồng minh gần đó, Loạt Pháo Oanh Tạc là chiêu cuối khoá vùng. Đồ dồn vào phép, tầm chiêu và hồi chiêu.\n\nĐi lane: Monster Rounds mua đầu vì trụ đánh lính yếu, súng cần dọn lane. Extra Charge cho luôn có thêm một trụ sẵn sàng, đặt dồn trụ để ép Guardian đối thủ. Mystic Expansion gắn vào Trụ Súng Tí Hon để trụ bắn từ xa hơn. Sprint Boots vì McGinnis chậm và hay bị đuổi.\n\nMốc sức mạnh: Improved Spirit và Compress Cooldown gắn vào Loạt Pháo Oanh Tạc phút 16 là lúc pháo ra thường xuyên. Mystic Vulnerability phút 16 vì đạn trụ là phép nên kháng phép địch luôn bị trừ. Superior Cooldown phút 23 và Greater Expansion phút 24 cho nhiều trụ, tường dài và hồi máu rộng.\n\nGiao tranh: Đứng sau trận địa trụ, đặt trụ ở chỗ địch phải đi qua. Dựng tường để chia cắt đội địch hoặc chặn kẻ đuổi. Kẻ lao vào rất thích bắt McGinnis, giữ thể lực để lướt thoát. Pháo thả vào chỗ địch bị tường chặn hoặc đang tranh mục tiêu.\n\nCombo & mẹo: Dựng tường làm chậm, đặt trụ cạnh tường, gọi Loạt Pháo Oanh Tạc lên vùng đó, Trụ Y Tế giữ đồng đội. Duration Extender gắn vào Pháo cho mưa đạn kéo dài. Mystic Slow cuối game làm mọi kẻ dính trụ và tường đều chậm. Lightning Scroll cho pháo thêm một đợt hiệu ứng sau một nhịp trễ. Gặp đội hồi máu thì Healbane, trụ bắn phép liên tục nên họ không bao giờ hồi trọn. Gặp khống chế thì Debuff Reducer lên Unstoppable.\n\nNâng kỹ năng: max Dựng Tường Tâm Linh, rồi Trụ Y Tế, rồi Trụ Súng Tí Hon, rồi Loạt Pháo Oanh Tạc.\nKhông nên mua: Spirit Shielding (thắng thấp hơn món cùng giá).\nBuild gốc: MCGINNIS TURRET FACTORY [59% WR] [deadlocklabs.gg] (19.820 trận).\nSố liệu từ bản 26/11: 18,8% số trận của tướng dùng build này, thắng 50,7%.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải.",
+     "sell": [],
+     "imbue": {
+      "754480263": 0
+     },
+     "items": [
+      3776945997,
+      3399065363,
+      754480263,
+      968099481
+     ],
+     "times": {
+      "754480263": "11",
+      "968099481": "11",
+      "3399065363": "10",
+      "3776945997": "5"
+     },
+     "itemNotes": {
+      "754480263": "Gắn vào Trụ Súng Tí Hon để trụ bắn từ xa hơn, an toàn hơn.",
+      "968099481": "Trụ bắn đau hơn và tường nổ mạnh hơn, rõ nhất từ giữa game.",
+      "3399065363": "McGinnis chậm và hay bị đuổi, cần thêm tốc chạy.",
+      "3776945997": "Luôn có thêm một trụ sẵn sàng, đặt dồn trụ để ép Guardian đối thủ."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 4,
+     "y": 0,
+     "id": "farm",
+     "name": "Farm rừng",
+     "note": "Đẩy lane xong thì vào rừng farm.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1009965641
+     ],
+     "times": {
+      "1009965641": "3"
+     },
+     "itemNotes": {
+      "1009965641": "Trụ đánh lính yếu, món này giúp dọn lane nhanh đầu game."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 8,
+     "y": 0,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương chiêu",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      7409189,
+      2081037738,
+      2447176615
+     ],
+     "times": {
+      "7409189": "16",
+      "2081037738": "16",
+      "2447176615": "17"
+     },
+     "itemNotes": {
+      "7409189": "Thêm phép cho trụ, tường và pháo, nền cho Boundless Spirit.",
+      "2081037738": "Đạn trụ là sát thương phép nên kháng phép địch luôn bị trừ.",
+      "2447176615": "Chống làm chậm để thoát kẻ lao vào."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 7,
+     "id": "mid-cdr",
+     "name": "Giữa trận: hồi chiêu & tầm chiêu",
+     "note": "Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn.",
+     "sell": [],
+     "imbue": {
+      "380806748": 3
+     },
+     "items": [
+      380806748,
+      3261353684,
+      1193964439
+     ],
+     "times": {
+      "380806748": "16",
+      "1193964439": "24",
+      "3261353684": "23"
+     },
+     "itemNotes": {
+      "380806748": "Gắn vào Loạt Pháo Oanh Tạc, mỗi trận gọi được nhiều loạt pháo hơn.",
+      "1193964439": "Tường dài hơn, hồi máu rộng hơn, trụ bắn xa hơn.",
+      "3261353684": "Nhiều trụ, nhiều tường, nhiều Trụ Y Tế hơn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 6,
+     "x": 3,
+     "y": 7,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1102081447,
+      3005970438,
+      2717651715,
+      2519598785,
+      915014646,
+      343572757
+     ],
+     "times": {
+      "343572757": "33",
+      "915014646": "32",
+      "1102081447": "17",
+      "2519598785": "30",
+      "2717651715": "28",
+      "3005970438": "27"
+     },
+     "itemNotes": {
+      "343572757": "Trụ dồn đủ sát thương là châm vụ nổ, cắt hồi luôn.",
+      "915014646": "Giảm hồi chiêu cả kỹ năng lẫn đồ cho cuối game.",
+      "1102081447": "Trụ và tường gây phép là địch bị chậm, không ai thoát khỏi trận địa.",
+      "2519598785": "Phép lớn cuối game, trụ và pháo đều đau hơn.",
+      "2717651715": "Trụ đứng gần như mãi, dễ dựng được trận địa dày đặc.",
+      "3005970438": "Trụ bắn phép liên tục nên chồng khuếch đại cực nhanh."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 7,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2603935618,
+      3884003354
+     ],
+     "times": {
+      "2603935618": "18",
+      "3884003354": "34"
+     },
+     "itemNotes": {
+      "2603935618": "Trụ bắn phép không ngừng, tướng hồi máu đứng gần là không bao giờ hồi trọn.",
+      "3884003354": "Đội chưa ai có thì mua, trừ kháng hai loại và cắt hồi."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 14,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      951866250
+     ],
+     "times": {
+      "951866250": "35"
+     },
+     "itemNotes": {
+      "951866250": "Giải cú choáng đầu từ ult của Rem, Lash, Mina hay móc của Bebop."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 4,
+     "y": 14,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1250307611
+     ],
+     "times": {
+      "1250307611": "36"
+     },
+     "itemNotes": {
+      "1250307611": "Haze hay Wraith bắn bạn sẽ bị giảm tốc bắn, mua khi dư tiền mà hay chết vì súng."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 8,
+     "y": 14,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      1047818222,
+      3357231760
+     ],
+     "times": {
+      "1047818222": "27",
+      "1644605047": "24",
+      "3357231760": "35"
+     },
+     "itemNotes": {
+      "1047818222": "Rút ngắn hiệu ứng bất lợi, nền cho Unstoppable.",
+      "1644605047": "Có lá chắn khi bị choáng hay câm lặng.",
+      "3357231760": "Miễn khống chế khi bị lao vào, đứng vững trong trận địa trụ."
+     }
+    },
+    {
+     "h": 10,
+     "w": 12,
+     "x": 0,
+     "y": 21,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {
+      "2951612397": 3
+     },
+     "items": [
+      2407033488,
+      1439347412,
+      4139877411,
+      1150006784,
+      1235347618,
+      2356412290,
+      3970837787,
+      84321454,
+      1925087134,
+      2108215830,
+      876563814,
+      787198704,
+      2951612397,
+      334300056,
+      2163598980,
+      1427630806,
+      493591231
+     ],
+     "times": {
+      "84321454": "14",
+      "334300056": "25",
+      "493591231": "34",
+      "787198704": "21",
+      "876563814": "21",
+      "1150006784": "11",
+      "1235347618": "12",
+      "1427630806": "34",
+      "1439347412": "8",
+      "1925087134": "16",
+      "2108215830": "19",
+      "2163598980": "29",
+      "2356412290": "13",
+      "2407033488": "7",
+      "2951612397": "24",
+      "3970837787": "14",
+      "4139877411": "9"
+     },
+     "itemNotes": {
+      "334300056": "Kẻ lao vào rất thích bắt McGinnis, thêm lượt lướt để chạy và leo cao.",
+      "493591231": "Ai dính pháo sẽ bị thêm sát thương và hiệu ứng trễ, chiêu cuối khoá vùng ác hơn.",
+      "876563814": "Hút máu bằng chiêu, trụ bắn đều nên hồi đều.",
+      "1427630806": "Trụ Y Tế hồi máu cho đồng minh là họ được thêm chỉ số.",
+      "2108215830": "Tăng kháng đạn cho đồng minh quanh đó, đội nhiều súng thì rất hợp.",
+      "2951612397": "Gắn vào Loạt Pháo Oanh Tạc cho mưa pháo kéo dài hơn.",
+      "4139877411": "McGinnis ít thể lực nên thêm một lượt lướt khác hẳn ở lane."
+     }
+    }
+   ],
+   "ability_order": [
+    2,
+    1,
+    0,
+    0,
+    0,
+    2,
+    3,
+    2,
+    2,
+    1,
+    1,
+    1,
+    0,
+    3,
+    3,
+    3
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-12T12:27:04.646267+00:00"
+  }
+ ]
+}
