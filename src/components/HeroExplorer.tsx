@@ -21,6 +21,7 @@ import { TIER_COLOR, TierBadge } from "./TierBadge";
 import type { HeroRates, Tier } from "@/lib/meta";
 import { AbilityTooltipCard } from "./tooltips";
 import { loadItems } from "@/lib/itemsClient";
+import { BUILD_DA_DUYET } from "@/data/build-da-duyet";
 
 export type HeroTile = {
   id: number;
@@ -581,6 +582,16 @@ export function HeroExplorer({
                     {loadingId === h.id && (
                       <span className="absolute inset-0 grid place-items-center bg-black/50">
                         <span className="h-5 w-5 animate-spin rounded-full border-2 border-white/30 border-t-white" />
+                      </span>
+                    )}
+                    {BUILD_DA_DUYET.has(h.name) && (
+                      <span
+                        className="absolute left-1 top-1 grid h-4 w-4 place-items-center rounded-full bg-black/65 text-[#5fd17a] shadow-[0_1px_3px_rgba(0,0,0,0.8)] ring-1 ring-[#5fd17a]/70 sm:h-5 sm:w-5"
+                        title="Build đã được xem qua và chỉnh sửa"
+                      >
+                        <svg viewBox="0 0 16 16" className="h-2.5 w-2.5 sm:h-3 sm:w-3" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                          <path d="M3 8.5l3.2 3.2L13 4.5" />
+                        </svg>
                       </span>
                     )}
                     {tileTier && (
