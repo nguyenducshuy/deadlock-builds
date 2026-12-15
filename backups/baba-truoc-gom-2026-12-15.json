@@ -1,0 +1,1303 @@
+{
+ "taken_at": "2026-12-15T08:04:19.327Z",
+ "count": 4,
+ "builds": [
+  {
+   "id": "8357815c-fdee-4276-be94-18d36ed850f4",
+   "hero_id": 88,
+   "title": "Ếm Bùa Chỗ Này · AP",
+   "summary": "Baba bà ngoại ếm bùa: dệt Sợi Chỉ Hút Hồn liên tục để cướp sức địch, bắn xen như súng máy nhờ nạp đạn thần tốc, rồi rải bánh mì gọi cả đàn bồ câu xuống oanh tạc.",
+   "notes": "Ý đồ: Sợi Chỉ Hút Hồn là trái tim của lối, max đầu tiên. Quicksilver Reload phù phép vào Sợi Chỉ Hút Hồn để mỗi lần dệt chỉ là nạp đầy đạn, nên lối này nhồi khá nhiều đồ súng: Rapid Rounds, Swift Striker, hai món băng đạn. Chiêu cuối Cho Chim Ăn được nâng sớm để có cú oanh tạc giao tranh.\n\nĐi lane: Extra Charge phút 3 cho thêm một lượt Sợi Chỉ Hút Hồn, về sau bán khi kẹt ô. Mystic Regeneration hồi máu mỗi khi chỉ trúng tướng. High-Velocity Rounds với Opening Rounds nếu muốn súng có lực sớm.\n\nMốc sức mạnh: Quicksilver Reload phút 12 là mốc mở khóa, chỉ và súng nối nhau liên tục. Swift Striker và Titanic Magazine quanh phút 14 đến 15 cho xả đạn dài. Radiant Regeneration phút 17 hồi máu mỗi lần dùng chiêu. Tác giả nói Rapid Recharge không bắt buộc vì Sợi Chỉ Hút Hồn vốn hồi nhanh.\n\nGiao tranh: Baba người to, là bia tập bắn của tướng súng, nên Bullet Resilience rất quan trọng. Đứng tầm trung, dệt chỉ vào cụm địch để cướp sức, bắn ngay sau đó. Ném Trà Của Baba vào chỗ giao tranh nóng. Bà Ngoại Chân Dài cho nhảy cao, kháng hiệu ứng xấu và kháng cận chiến khi bị áp sát. Cho Chim Ăn dùng khi địch đứng lâu một chỗ.\n\nCombo & mẹo: Sợi Chỉ Hút Hồn, xả đạn đầy băng, Sợi Chỉ tiếp để nạp lại, Trà Của Baba dưới chân địch, rồi Cho Chim Ăn khi chúng bị giữ chân. Tác giả dặn cuối game hoặc khi đi Refresher thì Unstoppable là bắt buộc để ult không bị ngắt. Gặp đội súng thì Weapon Shielding sớm, Plated Armor hay Juggernaut về sau. Hồi máu nhiều thì Healbane, cuối game Spirit Burn.\n\nNâng kỹ năng: max Sợi Chỉ Hút Hồn, rồi Cho Chim Ăn, rồi Trà Của Baba, rồi Bà Ngoại Chân Dài.\nKhông nên mua: High-Velocity Rounds, Quicksilver Reload, Rapid Recharge, Opening Rounds, Swift Striker, Titanic Magazine, Spirit Lifesteal, Radiant Regeneration, Spiritual Overflow, Metal Skin, Refresher, Divine Barrier, Dispel Magic, Counterspell, Fortitude, Slowing Hex, Suppressor, Mystic Slow (thắng thấp hơn món cùng giá).\nBuild gốc: SN|P3R : Hex Marks the Spot ( Latest 30 Nov ) (7.397 trận).\nSố liệu từ bản 26/11: 15,4% số trận của tướng dùng build này, thắng 48,6%.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 5,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3776945997,
+      1439347412
+     ],
+     "times": {
+      "1439347412": "5",
+      "3776945997": "3"
+     },
+     "itemNotes": {
+      "1439347412": "Chỉ trúng tướng là hồi máu, trúng nhiều người hồi nhiều hơn.",
+      "3776945997": "Thêm một lượt Sợi Chỉ Hút Hồn để cấu ở lane, kẹt ô thì bán."
+     }
+    },
+    {
+     "h": 7,
+     "w": 7,
+     "x": 5,
+     "y": 0,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương chiêu",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      668299740,
+      1548066885,
+      4104549924,
+      2356412290,
+      2947183272,
+      7409189,
+      2081037738
+     ],
+     "times": {
+      "7409189": "20",
+      "668299740": "11",
+      "1548066885": "11",
+      "2081037738": "21",
+      "2356412290": "15",
+      "2947183272": "17",
+      "4104549924": "14"
+     },
+     "itemNotes": {
+      "7409189": "AP cho chỉ, trà và bồ câu.",
+      "668299740": "Tốc bắn rẻ, xả đạn nhanh giữa hai lần dệt chỉ.",
+      "1548066885": "Thêm đạn cho mỗi lượt nạp thần tốc từ Sợi Chỉ.",
+      "2081037738": "Chỉ, trà và bồ câu trúng là trừ kháng phép.",
+      "2356412290": "Băng đạn to, mỗi lần dệt chỉ là nạp đầy một băng dài.",
+      "2947183272": "Mỗi lần dùng chiêu trong giao tranh là hồi máu và chạy nhanh, Baba dệt chỉ liên tục nên hồi đều.",
+      "4104549924": "Tốc bắn và tốc chạy, mảnh súng chính của lối."
+     }
+    },
+    {
+     "h": 10,
+     "w": 4,
+     "x": 0,
+     "y": 7,
+     "id": "mid-cdr",
+     "name": "Giữa trận: hồi chiêu & tầm chiêu",
+     "note": "Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn.",
+     "sell": [],
+     "imbue": {
+      "84321454": 0
+     },
+     "items": [
+      754480263,
+      84321454,
+      2951612397,
+      380806748,
+      787198704
+     ],
+     "times": {
+      "84321454": "12",
+      "380806748": "20",
+      "754480263": "12",
+      "787198704": "21",
+      "2951612397": "18"
+     },
+     "itemNotes": {
+      "84321454": "Phù phép vào Sợi Chỉ Hút Hồn để mỗi lần dệt chỉ là nạp đạn, súng không bao giờ cạn.",
+      "380806748": "Phù phép vào chiêu đang thiếu hồi chiêu nhất để dùng thường xuyên hơn.",
+      "754480263": "Phù phép vào chiêu cần phủ rộng hơn, trúng nhiều người hơn trong giao tranh.",
+      "787198704": "Thêm lượt chỉ, nhưng tác giả nói không bắt buộc vì chỉ vốn hồi nhanh.",
+      "2951612397": "Phù phép vào chiêu bạn cần giữ lâu nhất để vùng hiệu ứng kéo dài."
+     }
+    },
+    {
+     "h": 10,
+     "w": 4,
+     "x": 4,
+     "y": 7,
+     "id": "mid-surv",
+     "name": "Giữa trận: trâu & hồi máu",
+     "note": "Đủ trâu để vào giao tranh.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1672893796,
+      2603935618,
+      1644605047,
+      876563814,
+      3140772621
+     ],
+     "times": {
+      "876563814": "18",
+      "1644605047": "16",
+      "1672893796": "11",
+      "2603935618": "16",
+      "3140772621": "23"
+     },
+     "itemNotes": {
+      "876563814": "Hút máu phép, dệt chỉ trúng cụm là hồi đều.",
+      "1644605047": "Có khiên khi bị khống chế.",
+      "1672893796": "Khiên rẻ khi bị cấu dồn.",
+      "2603935618": "Chỉ trúng là cắt hồi máu, gặp đội hồi nhiều thì mua.",
+      "3140772621": "Bắt buộc theo tác giả: Baba người to dễ ăn đạn, máu thấp là cứng đạn hơn."
+     }
+    },
+    {
+     "h": 10,
+     "w": 4,
+     "x": 8,
+     "y": 7,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2717651715,
+      3261353684,
+      1193964439,
+      3005970438,
+      2519598785,
+      951866250
+     ],
+     "times": {
+      "951866250": "32",
+      "1193964439": "25",
+      "2519598785": "32",
+      "2717651715": "23",
+      "3005970438": "30",
+      "3261353684": "25"
+     },
+     "itemNotes": {
+      "951866250": "Chịu lần khống chế đầu để không bị ngắt lúc rải bánh mì.",
+      "1193964439": "Chỉ bay xa hơn, vùng trà và bánh mì rộng hơn.",
+      "2519598785": "AP lớn cuối game, bồ câu và chỉ đau thêm.",
+      "2717651715": "Trà, bồ câu và mọi hiệu ứng kéo dài hơn.",
+      "3005970438": "Chỉ trúng liên tục nên khuếch đại phép cộng dồn nhanh.",
+      "3261353684": "Cả bộ chiêu về nhanh, chỉ và trà dày hơn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 17,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      343572757
+     ],
+     "times": {
+      "343572757": "37"
+     },
+     "itemNotes": {
+      "343572757": "Dồn đủ sát thương là nổ và cắt hồi máu."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 3,
+     "y": 17,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2163598980,
+      3028234315,
+      1955841979
+     ],
+     "times": {
+      "1955841979": "36",
+      "2163598980": "27",
+      "3028234315": "36"
+     },
+     "itemNotes": {
+      "1955841979": "Chặn cú phép lớn kế tiếp.",
+      "2163598980": "Máu thấp thì cứng phép hơn khi gặp phép dồn.",
+      "3028234315": "Ăn phép nặng là chiêu về nhanh hơn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 6,
+     "y": 17,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      805079544,
+      1250307611,
+      3491236900
+     ],
+     "times": {
+      "805079544": "14",
+      "1250307611": "34",
+      "3491236900": "35"
+     },
+     "itemNotes": {
+      "805079544": "Bị dồn đạn là có khiên, gặp đội súng thì mua sớm.",
+      "1250307611": "Gặp làm chậm hay carry súng thì lên, kẻ bắn bạn chậm tay.",
+      "3491236900": "Đội nhiều súng thì lên cuối game, chặn cả hiệu ứng từ đạn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 17,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1047818222,
+      3357231760
+     ],
+     "times": {
+      "1047818222": "26",
+      "3357231760": "32"
+     },
+     "itemNotes": {
+      "1047818222": "Rút ngắn khống chế, mảnh lên Unstoppable.",
+      "3357231760": "Bắt buộc cuối game theo tác giả, bật trước khi Cho Chim Ăn để ult không bị ngắt."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 24,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3077079169,
+      2829638276,
+      1437614329,
+      2064029594,
+      395944548,
+      2566692615,
+      3190916303,
+      915014646,
+      2226497419
+     ],
+     "times": {
+      "395944548": "15",
+      "915014646": "32",
+      "1437614329": "8",
+      "2064029594": "11",
+      "2226497419": "32",
+      "2566692615": "17",
+      "2829638276": "5",
+      "3077079169": "4",
+      "3190916303": "20"
+     },
+     "itemNotes": {
+      "915014646": "Giảm hồi cả chiêu lẫn đồ cho cuối game.",
+      "2064029594": "Súng đau hơn lên mục tiêu còn nhiều máu.",
+      "2226497419": "Bắn trúng là tích tốc bắn, AP và hút máu phép, hợp lối nửa súng.",
+      "3077079169": "Đạn bay nhanh, dễ trúng khi xả xen giữa các lần dệt chỉ."
+     }
+    }
+   ],
+   "ability_order": [
+    0,
+    0,
+    2,
+    1,
+    0,
+    3,
+    3,
+    3,
+    0,
+    2,
+    2,
+    1,
+    1,
+    3,
+    2,
+    1
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-12T12:27:55.675717+00:00"
+  },
+  {
+   "id": "e52104c5-6e32-4c25-af13-85838d78df17",
+   "hero_id": 88,
+   "title": "Bà Ngoại Của Eido · Melee",
+   "summary": "Bà ngoại Baba chân dài đá người: phóng sợi chỉ cướp phép, duỗi chân ghế lao vào dậm đất, pha trà rồi gọi bồ câu oanh tạc. Lối phép đánh gần, hồi máu dai như đỉa nhờ dùng chiêu liên tục.",
+   "notes": "Ý đồ: Baba đánh gần nhưng sát thương là phép. Sợi Chỉ Hút Hồn được max đầu: trúng là cướp của kẻ địch, và khi đang giữ phần cướp được thì mỗi viên đạn của bà gây thêm sát thương. Bà Ngoại Chân Dài cho kháng cận chiến và kháng hiệu ứng, đòn cận chiến mạnh dậm đất. Đồ cận chiến phép như Spirit Strike, Spirit Snatch làm cú dậm cực đau.\n\nĐi lane: Extra Charge cho thêm lượt Sợi Chỉ Hút Hồn. Mystic Regeneration rất hợp vì sau khi chỉ trúng, đạn của bà gây sát thương phép nên hồi máu liên tục. Spirit Strike cho đòn chân dài cắn đau. Extra Regen để trụ lane.\n\nMốc sức mạnh: Torment Pulse quanh phút 15 cho phép đánh gần lâu hơn, nó kích liên tục cùng Radiant Regeneration. Radiant Regeneration phút 17 là mốc hồi máu khủng, cứ dùng chiêu là hồi và chạy nhanh. Spirit Snatch phút 20 làm cú dậm thêm đau và cướp phép.\n\nGiao tranh: Bà có kháng đạn âm, nên Weapon Shielding và Unstoppable là cần, kẻo bị bắn bay màu. Vào bằng Bà Ngoại Chân Dài, dậm đất giữa cụm, ném Trà Của Baba xuống chỗ đông người. Cho Chim Ăn rải bánh mì lên nhiều mục tiêu, càng nhiều bánh bồ câu càng đau và giữ lâu.\n\nCombo & mẹo: Sợi Chỉ Hút Hồn, nhảy vào bằng chân dài, đánh cận chiến mạnh dậm đất, Trà Của Baba, rồi Cho Chim Ăn. Mystic Expansion gắn vào Sợi Chỉ Hút Hồn cho chỉ bay xa. Compress Cooldown gắn vào Bà Ngoại Chân Dài, Superior Duration cho chân dài lâu hơn. Mystic Vulnerability lên Escalating Exposure, cộng dồn nhanh nhờ Torment Pulse và đạn. Gặp đội hồi máu thì Healbane.\n\nNâng kỹ năng: max Sợi Chỉ Hút Hồn, rồi Trà Của Baba, rồi Bà Ngoại Chân Dài, rồi Cho Chim Ăn.\nHết ô thì bán theo thứ tự: Extra Regen.\nKhông nên mua: Extra Regen, Radiant Regeneration, Rapid Recharge, Dispel Magic, Fortitude, Counterspell, Healing Nova, Metal Skin, Ethereal Shift (thắng thấp hơn món cùng giá).\nBuild gốc: Eido's Baba [Lockbuilds.com] (4.395 trận).\nSố liệu từ bản 26/11: 9,1% số trận của tướng dùng build này, thắng 55,8%.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      2829638276
+     ],
+     "imbue": {},
+     "items": [
+      3776945997,
+      1439347412,
+      2829638276,
+      465043967
+     ],
+     "times": {
+      "465043967": "7",
+      "1439347412": "5",
+      "2829638276": "5",
+      "3776945997": "3"
+     },
+     "itemNotes": {
+      "465043967": "Đòn cận chiến của chân dài cắn thêm phép và trừ kháng.",
+      "1439347412": "Chỉ trúng xong thì đạn gây sát thương phép, nên bà hồi máu liên tục.",
+      "2829638276": "Hồi máu rẻ để trụ lane đầu trận.",
+      "3776945997": "Thêm lượt Sợi Chỉ Hút Hồn để cấu máu và cướp phép dày hơn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 4,
+     "y": 0,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương cận chiến",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      395944548,
+      2947183272,
+      3190916303
+     ],
+     "times": {
+      "395944548": "15",
+      "2947183272": "17",
+      "3190916303": "20"
+     },
+     "itemNotes": {
+      "395944548": "Đánh gần lâu hơn, nó kích đều để Radiant Regeneration hồi liên tục.",
+      "2947183272": "Mốc hồi máu khủng: cứ dùng chiêu là hồi máu và chạy nhanh.",
+      "3190916303": "Cú dậm chân dài đau hơn nữa và cướp kháng phép lẫn sức mạnh phép."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 8,
+     "y": 0,
+     "id": "mid-cdr",
+     "name": "Giữa trận: hồi chiêu & tầm chiêu",
+     "note": "Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn.",
+     "sell": [],
+     "imbue": {
+      "380806748": 1,
+      "754480263": 0
+     },
+     "items": [
+      754480263,
+      2951612397,
+      380806748
+     ],
+     "times": {
+      "380806748": "20",
+      "754480263": "12",
+      "2951612397": "18"
+     },
+     "itemNotes": {
+      "380806748": "Gắn vào Bà Ngoại Chân Dài để duỗi chân thường xuyên hơn.",
+      "754480263": "Gắn vào Sợi Chỉ Hút Hồn cho chỉ bay xa, dễ trúng hơn.",
+      "2951612397": "Gắn vào chiêu muốn kéo dài, thường là Bà Ngoại Chân Dài."
+     }
+    },
+    {
+     "h": 7,
+     "w": 6,
+     "x": 0,
+     "y": 7,
+     "id": "mid-surv",
+     "name": "Giữa trận: trâu & hồi máu",
+     "note": "Đủ trâu để vào giao tranh.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1672893796,
+      805079544,
+      1644605047,
+      2603935618
+     ],
+     "times": {
+      "805079544": "14",
+      "1644605047": "16",
+      "1672893796": "11",
+      "2603935618": "16"
+     },
+     "itemNotes": {
+      "805079544": "Baba có kháng đạn âm, bị bắn dồn là có khiên.",
+      "1644605047": "Tự bật khiên khi dính khống chế lúc đang ở thế kẹt.",
+      "1672893796": "Bấm khi rơi vào thế kẹt, khiên rẻ đầu trận.",
+      "2603935618": "Đừng để địch hồi máu ngược từ sát thương phép của bạn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 6,
+     "x": 6,
+     "y": 7,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2081037738,
+      787198704,
+      3140772621,
+      2717651715,
+      3261353684,
+      1193964439
+     ],
+     "times": {
+      "787198704": "21",
+      "1193964439": "25",
+      "2081037738": "21",
+      "2717651715": "23",
+      "3140772621": "23",
+      "3261353684": "25"
+     },
+     "itemNotes": {
+      "787198704": "Thêm lượt Sợi Chỉ Hút Hồn và nạp nhanh hơn.",
+      "1193964439": "Tầm và bán kính cho chỉ, trà và bồ câu.",
+      "2081037738": "Bà toàn phép nên mọi chiêu đều trừ kháng, sau lên Escalating Exposure.",
+      "2717651715": "Chân dài lâu hơn, trà và bồ câu cũng kéo dài.",
+      "3140772621": "Kháng đạn gốc thấp, tụt máu là có thêm kháng đạn.",
+      "3261353684": "Giảm hồi chiêu cả bộ, cả bộ chiêu của bà đều hưởng."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 14,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      343572757
+     ],
+     "times": {
+      "343572757": "37"
+     },
+     "itemNotes": {
+      "343572757": "Đốt và cắt hồi máu địch, mua khi chúng hồi quá dai."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 3,
+     "y": 14,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      951866250,
+      3028234315,
+      1955841979
+     ],
+     "times": {
+      "951866250": "32",
+      "1955841979": "36",
+      "3028234315": "36"
+     },
+     "itemNotes": {
+      "951866250": "Tự chặn một lần khống chế khi lao vào giữa cụm.",
+      "1955841979": "Chặn một cú burst phép lớn.",
+      "3028234315": "Ăn phép là chiêu hồi nhanh, đứng giữa trận càng có lợi."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 6,
+     "y": 14,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1250307611,
+      3491236900
+     ],
+     "times": {
+      "1250307611": "34",
+      "3491236900": "35"
+     },
+     "itemNotes": {
+      "1250307611": "Gặp làm chậm hay súng bắn nhanh thì lên để bám trụ.",
+      "3491236900": "Gặp đội toàn súng thì mua, chặn cả hiệu ứng từ đạn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 14,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1047818222,
+      3357231760
+     ],
+     "times": {
+      "1047818222": "26",
+      "3357231760": "32"
+     },
+     "itemNotes": {
+      "1047818222": "Rút ngắn hiệu ứng bất lợi, mảnh lên Unstoppable.",
+      "3357231760": "Gần như bắt buộc, không có là bị bắn hạ rất dễ."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 21,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1437614329,
+      2064029594,
+      84321454,
+      4104549924,
+      2356412290,
+      2566692615,
+      112198670,
+      2163598980,
+      1932939246,
+      3005970438,
+      915014646,
+      2519598785,
+      2226497419
+     ],
+     "times": {
+      "84321454": "12",
+      "112198670": "19",
+      "915014646": "32",
+      "1437614329": "8",
+      "1932939246": "28",
+      "2064029594": "11",
+      "2163598980": "27",
+      "2226497419": "32",
+      "2356412290": "15",
+      "2519598785": "32",
+      "2566692615": "17",
+      "3005970438": "30",
+      "4104549924": "14"
+     },
+     "itemNotes": {
+      "112198670": "Gặp đội phép thì mua, bị dồn chiêu là có khiên.",
+      "915014646": "Giảm hồi chiêu cả kỹ năng lẫn trang bị cho cuối trận.",
+      "1932939246": "Ném bình lửa tạo vùng gây sát thương và trừ kháng đạn cho đồng đội.",
+      "2163598980": "Đội phép nặng thì lấy, tụt máu là thêm kháng phép.",
+      "2519598785": "Cục sức mạnh phép cuối trận, mọi chiêu to ra.",
+      "3005970438": "Torment Pulse và đạn của bà cộng dồn khuếch đại phép rất nhanh."
+     }
+    }
+   ],
+   "ability_order": [
+    0,
+    0,
+    1,
+    2,
+    0,
+    1,
+    3,
+    1,
+    0,
+    3,
+    2,
+    2,
+    2,
+    1,
+    3,
+    3
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-12T12:27:54.760603+00:00"
+  },
+  {
+   "id": "a995240d-ec45-4ad4-b874-d4638ccf7c6b",
+   "hero_id": 88,
+   "title": "Bà Ngoại Đầu Gấu · AP",
+   "summary": "Bà ngoại đầu gấu nhảy chân dài vào giữa giao tranh, dậm đất, đá văng, vừa ném chỉ vừa hồi máu nhờ mỗi lần tung chiêu. Lối AP lì đòn, càng đánh lâu bà càng khoẻ còn đối thủ càng mệt.",
+   "notes": "Ý đồ: Max Sợi Chỉ Hút Hồn trước để cướp sức mạnh phép và cho đạn cắn thêm, nhưng điểm nhấn của lối là Bà Ngoại Chân Dài: Mystic Expansion và Duration Extender đều đặt vào đó cho cú dậm đất rộng hơn, chân dài đứng lâu hơn. Radiant Regeneration hồi máu mỗi lần tung chiêu, nên bà dám đứng giữa đám đông.\n\nĐi lane: Extra Charge cho lượt chỉ thứ hai, mỗi pha đổi máu ném hai sợi và đạn luôn đầy phép cướp được. Mystic Regeneration hồi máu vì chỉ, trà và cú dậm đều là dame phép. Extra Regen trụ lane. Spirit Strike phút 7: đá hoặc dậm trúng tướng là thêm dame và giảm kháng phép.\n\nMốc sức mạnh: Mystic Expansion phút 12 cho cú dậm đất to hẳn. Radiant Regeneration phút 17 là món gần như Baba nào cũng có. Compress Cooldown phút 20 vào Sợi Chỉ Hút Hồn: nhiều chỉ hơn, cướp nhiều hơn, đạn đau hơn. Superior Cooldown phút 25 cho mọi thứ xoay vòng nhanh.\n\nGiao tranh: Bật Bà Ngoại Chân Dài rồi tích lực nhảy cao vào giữa đội địch, có kháng hiệu ứng và kháng cận chiến làm đệm. Dậm đất, đá đứa định chạy, ném trà xuống chỗ đông. Torment Pulse tự cắn hai đứa gần nhất trong lúc bà nhảy nhót. Bị dồn giữa pha dậm thì bấm Grit. Cho Chim Ăn khi địch tụ lại.\n\nCombo & mẹo: Sợi Chỉ Hút Hồn hai lượt → Bà Ngoại Chân Dài → nhảy vào dậm đất kích Spirit Strike, Spirit Snatch → Trà Của Baba → Cho Chim Ăn. Mỗi chiêu tung ra đều hồi máu nhờ Radiant Regeneration, nên đừng giữ chiêu. Gặp choáng và câm lặng thì Reactive Barrier rồi Indomitable; đội súng thì Weapon Shielding và Plated Armor.\n\nNâng kỹ năng: max Sợi Chỉ Hút Hồn, rồi Bà Ngoại Chân Dài, rồi Trà Của Baba, rồi Cho Chim Ăn.\nHết ô thì bán theo thứ tự: Extra Regen.\nKhông nên mua: Extra Regen, Radiant Regeneration, Healing Booster (thắng thấp hơn món cùng giá).\nBuild gốc: BABA BENCH BRAWLER [66% WR] [deadlocklabs.gg] (7.715 trận).\nSố liệu từ bản 26/11: 16,0% số trận của tướng dùng build này, thắng 52,8%.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      2829638276
+     ],
+     "imbue": {},
+     "items": [
+      3776945997,
+      1439347412,
+      2829638276,
+      465043967
+     ],
+     "times": {
+      "465043967": "7",
+      "1439347412": "5",
+      "2829638276": "5",
+      "3776945997": "3"
+     },
+     "itemNotes": {
+      "465043967": "Đá hoặc dậm trúng tướng là thêm dame phép và giảm kháng phép.",
+      "1439347412": "Chỉ, trà, cú dậm đều là dame phép nên bà hồi máu ngay trong lúc đổi đòn.",
+      "2829638276": "Hồi máu trụ lane khi giai đoạn lane kéo dài.",
+      "3776945997": "Lượt chỉ thứ hai, mỗi pha đổi máu ném hai sợi và đạn luôn đầy phép cướp được."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 4,
+     "y": 0,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương chiêu",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      395944548,
+      968099481,
+      2947183272
+     ],
+     "times": {
+      "395944548": "15",
+      "968099481": "15",
+      "2947183272": "17"
+     },
+     "itemNotes": {
+      "395944548": "Tự cắn hai đứa gần nhất trong lúc bà nhảy nhót trên chân dài.",
+      "968099481": "Chỉ, trà và chim đều ăn theo AP.",
+      "2947183272": "Mỗi lần tung chỉ, trà hay chân dài là hồi máu và chạy nhanh, gần như Baba nào cũng có."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 8,
+     "y": 0,
+     "id": "mid-cdr",
+     "name": "Giữa trận: hồi chiêu & tầm chiêu",
+     "note": "Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn.",
+     "sell": [],
+     "imbue": {
+      "380806748": 0,
+      "754480263": 1,
+      "2951612397": 1
+     },
+     "items": [
+      754480263,
+      2951612397,
+      380806748,
+      3261353684
+     ],
+     "times": {
+      "380806748": "20",
+      "754480263": "12",
+      "2951612397": "18",
+      "3261353684": "25"
+     },
+     "itemNotes": {
+      "380806748": "Phù phép vào Sợi Chỉ Hút Hồn: nhiều chỉ hơn, cướp nhiều phép hơn, đạn đau hơn.",
+      "754480263": "Phù phép vào Bà Ngoại Chân Dài, vùng dậm đất to hơn.",
+      "2951612397": "Phù phép vào Bà Ngoại Chân Dài, chân đứng lâu hơn để đá và dậm thêm.",
+      "3261353684": "Giảm hồi chiêu cả bộ, mỗi lần tung chiêu lại hồi máu nên càng nhiều càng tốt."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 7,
+     "id": "mid-surv",
+     "name": "Giữa trận: trâu & hồi máu",
+     "note": "Đủ trâu để vào giao tranh.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1672893796,
+      1644605047
+     ],
+     "times": {
+      "1644605047": "16",
+      "1672893796": "11"
+     },
+     "itemNotes": {
+      "1644605047": "Có khiên khi bị choáng hay câm lặng, sau lên Indomitable.",
+      "1672893796": "Bấm khi bị cả đội dồn giữa pha dậm đất."
+     }
+    },
+    {
+     "h": 7,
+     "w": 6,
+     "x": 3,
+     "y": 7,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3190916303,
+      2081037738,
+      2717651715,
+      1193964439,
+      3005970438,
+      915014646
+     ],
+     "times": {
+      "915014646": "32",
+      "1193964439": "25",
+      "2081037738": "21",
+      "2717651715": "23",
+      "3005970438": "30",
+      "3190916303": "20"
+     },
+     "itemNotes": {
+      "915014646": "Giảm hồi chiêu cả chiêu lẫn đồ, combo xoay vòng không nghỉ.",
+      "1193964439": "Chỉ dài hơn, vùng trà và cú dậm rộng hơn.",
+      "2081037738": "Mọi chiêu là dame phép, đối thủ mất kháng phép nên đau hơn.",
+      "2717651715": "Chân dài, vùng trà và mọi hiệu ứng kéo dài hơn.",
+      "3005970438": "Chỉ, trà, dậm dính liên tục nên cộng dồn khuếch đại phép nhanh.",
+      "3190916303": "Cú dậm cướp kháng phép và sức mạnh phép đối thủ."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 7,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2603935618,
+      343572757
+     ],
+     "times": {
+      "343572757": "37",
+      "2603935618": "16"
+     },
+     "itemNotes": {
+      "343572757": "Dồn đủ dame phép là nổ và thiêu, kèm chống hồi máu.",
+      "2603935618": "Gặp đội hồi máu nhiều thì lên, chiêu nào trúng cũng cắt hồi."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 14,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      951866250,
+      3028234315,
+      1955841979
+     ],
+     "times": {
+      "951866250": "32",
+      "1955841979": "36",
+      "3028234315": "36"
+     },
+     "itemNotes": {
+      "951866250": "Chặn một lần khống chế để không bị khoá giữa đội địch.",
+      "1955841979": "Chặn một cú phép lớn nhắm vào bà.",
+      "3028234315": "Ăn đòn phép nặng là giảm hồi chiêu, đứng giữa đội phép vẫn spam được."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 4,
+     "y": 14,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      805079544,
+      3140772621,
+      3491236900
+     ],
+     "times": {
+      "805079544": "14",
+      "3140772621": "23",
+      "3491236900": "35"
+     },
+     "itemNotes": {
+      "805079544": "Có khiên khi bị súng dồn, nhảy vào giữa là ăn đạn nhiều.",
+      "3140772621": "Tụt máu là kháng đạn tăng, kịp nhảy ra ngoài.",
+      "3491236900": "Làm lệch đạn bắn vào bà, gặp đội nhiều súng thì lên."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 8,
+     "y": 14,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1047818222,
+      3357231760
+     ],
+     "times": {
+      "1047818222": "26",
+      "3357231760": "32"
+     },
+     "itemNotes": {
+      "1047818222": "Rút ngắn khống chế và hiệu ứng, mảnh để lên Unstoppable.",
+      "3357231760": "Bấm trước khi nhảy vào đội nhiều khống chế."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 21,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1437614329,
+      2064029594,
+      84321454,
+      4104549924,
+      2356412290,
+      2447176615,
+      2566692615,
+      787198704,
+      2163598980,
+      2519598785,
+      2226497419
+     ],
+     "times": {
+      "84321454": "12",
+      "787198704": "21",
+      "1437614329": "8",
+      "2064029594": "11",
+      "2163598980": "27",
+      "2226497419": "32",
+      "2356412290": "15",
+      "2447176615": "17",
+      "2519598785": "32",
+      "2566692615": "17",
+      "4104549924": "14"
+     },
+     "itemNotes": {
+      "2163598980": "Kháng phép khi máu thấp, gặp đội phép thì lên.",
+      "2519598785": "Mốc AP lớn cuối trận, chỉ, trà và chim đều to ra."
+     }
+    }
+   ],
+   "ability_order": [
+    0,
+    0,
+    1,
+    2,
+    0,
+    1,
+    3,
+    1,
+    0,
+    2,
+    2,
+    3,
+    1,
+    2,
+    3,
+    3
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-12T12:27:54.517683+00:00"
+  },
+  {
+   "id": "1872d120-22e2-406b-871b-5dbe0bb908b5",
+   "hero_id": 88,
+   "title": "★ Bà Ngoại Của Lomein · AP",
+   "summary": "Bà ngoại đan len nhưng tay nghề là cấu máu: max Sợi Chỉ Hút Hồn, nổ chiêu liên tục rồi bồi thêm cú dậm chân từ Bà Ngoại Chân Dài. Lối phép thuần, càng về sau chiêu hồi càng nhanh, địch càng mệt.",
+   "notes": "Ý đồ: Đây là lối AP lấy Sợi Chỉ Hút Hồn làm cần câu chính. Chỉ nổ dọc đường bay, cướp chỉ số của địch, rồi trong lúc giữ phần cướp được thì mỗi viên đạn của Baba cũng cắn thêm. Đồ dồn vào hồi chiêu, tầm và thời gian hiệu lực để bà spam chiêu như rải bánh mì cho chim.\n\nĐi lane: Lên hai điểm Sợi Chỉ Hút Hồn ngay đầu. Extra Charge cho thêm một lượt ném, Spirit Strike thì đi kèm cú đá hoặc cú dậm của Bà Ngoại Chân Dài. Ném chỉ trúng xong bắn vài phát, đối thủ tự lùi về trụ.\n\nMốc sức mạnh: Mystic Expansion phù phép vào Sợi Chỉ Hút Hồn cho chỉ dài và to hơn, ném từ xa vẫn trúng. Torment Pulse phút 15 làm bà thành cái lò sưởi biết đi trong giao tranh gần. Cụm Superior Cooldown với Greater Expansion quanh phút 25 là lúc bà thật sự lên đồ là đi săn.\n\nGiao tranh: Mở bằng Sợi Chỉ Hút Hồn từ tầm trung, nhắm đám đông. Khi địch lao vào thì bật Bà Ngoại Chân Dài để có kháng hiệu ứng và kháng cận chiến, đá đứa gần nhất văng ra. Trà Của Baba ném xuống chỗ hai bên đang giằng co. Cho Chim Ăn để dành lúc địch tụ lại hoặc đứa máu giấy đã bị cấu gần cạn.\n\nCombo & mẹo: Sợi Chỉ Hút Hồn → bắn vài viên khi còn giữ chỉ số cướp → Bà Ngoại Chân Dài, dậm đất kích Spirit Strike và Spirit Snatch → Trà Của Baba. Duration Extender và Compress Cooldown đều đặt vào Bà Ngoại Chân Dài để chân dài lâu hơn, quay lại sớm hơn. Gặp đội phép thì kéo xuống khung kháng phép, bị khoá liên tục thì Debuff Reducer hoặc Unstoppable.\n\nNâng kỹ năng: max Sợi Chỉ Hút Hồn, rồi Bà Ngoại Chân Dài, rồi Trà Của Baba, rồi Cho Chim Ăn.\nHết ô thì bán theo thứ tự: Extra Charge.\nKhông nên mua: Metal Skin (thắng thấp hơn món cùng giá).\nBuild gốc: lomein build (4.241 trận).\nSố liệu từ bản 26/11: 8,8% số trận của tướng dùng build này, thắng 60,4%.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      3776945997
+     ],
+     "imbue": {},
+     "items": [
+      3776945997,
+      465043967
+     ],
+     "times": {
+      "465043967": "7",
+      "3776945997": "3"
+     },
+     "itemNotes": {
+      "465043967": "Cú đá hay cú dậm của Bà Ngoại Chân Dài kích món này, vừa thêm dame vừa giảm kháng phép trước khi ném chỉ.",
+      "3776945997": "Thêm một lượt Sợi Chỉ Hút Hồn, ném liền hai sợi để cấu lane gấp đôi."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 4,
+     "y": 0,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương chiêu",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      395944548,
+      3190916303,
+      2081037738
+     ],
+     "times": {
+      "395944548": "15",
+      "2081037738": "21",
+      "3190916303": "20"
+     },
+     "itemNotes": {
+      "395944548": "Mỗi lần đứng gần địch là tự giật hai đứa, hợp với kiểu bà đứng tấn bằng Bà Ngoại Chân Dài.",
+      "2081037738": "Mọi chiêu của bà đều là dame phép, món này làm địch mỏng kháng phép nên Sợi Chỉ Hút Hồn đau hơn.",
+      "3190916303": "Nâng cấp của Spirit Strike, mỗi cú dậm là cướp luôn kháng phép và sức mạnh phép của đối thủ."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 8,
+     "y": 0,
+     "id": "mid-cdr",
+     "name": "Giữa trận: hồi chiêu & tầm chiêu",
+     "note": "Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn.",
+     "sell": [],
+     "imbue": {
+      "380806748": 1,
+      "754480263": 0,
+      "2951612397": 1
+     },
+     "items": [
+      754480263,
+      2951612397,
+      380806748,
+      2717651715
+     ],
+     "times": {
+      "380806748": "20",
+      "754480263": "12",
+      "2717651715": "23",
+      "2951612397": "18"
+     },
+     "itemNotes": {
+      "380806748": "Cũng đặt vào Bà Ngoại Chân Dài, chiêu tự vệ quay lại nhanh nên ít khi bị bắt lúc trống chiêu.",
+      "754480263": "Phù phép vào Sợi Chỉ Hút Hồn, sợi chỉ bay xa và nổ rộng, dễ trúng nhiều đứa một lúc.",
+      "2717651715": "Kéo dài cả Bà Ngoại Chân Dài lẫn vùng Trà Của Baba, giao tranh dài là bà còn đứng được.",
+      "2951612397": "Đặt vào Bà Ngoại Chân Dài để giữ trạng thái chân dài, kháng hiệu ứng và kháng cận chiến lâu hơn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 7,
+     "id": "mid-surv",
+     "name": "Giữa trận: trâu & hồi máu",
+     "note": "Đủ trâu để vào giao tranh.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1672893796,
+      805079544,
+      2603935618,
+      1644605047
+     ],
+     "times": {
+      "805079544": "14",
+      "1644605047": "16",
+      "1672893796": "11",
+      "2603935618": "16"
+     },
+     "itemNotes": {
+      "805079544": "Có khiên khi bị súng dồn, bà ngoại chân yếu cần thứ này để không bay màu vì đạn.",
+      "1644605047": "Bị choáng hay câm lặng là có khiên, đỡ được cú mở giao tranh nhắm vào bà.",
+      "1672893796": "Khiên bấm tay rẻ, bật lên lúc bị lao vào để kịp đá đối thủ ra.",
+      "2603935618": "Chiêu của bà trúng là giảm hồi máu, gặp đội hồi nhiều thì mua sớm."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 4,
+     "y": 7,
+     "id": "late",
+     "name": "Cuối trận: đồ chủ lực",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3261353684,
+      1193964439,
+      3005970438,
+      915014646
+     ],
+     "times": {
+      "915014646": "32",
+      "1193964439": "25",
+      "3005970438": "30",
+      "3261353684": "25"
+     },
+     "itemNotes": {
+      "915014646": "Mốc hồi chiêu cuối, bà gần như không có lúc nào hết chiêu để ném.",
+      "1193964439": "Tầm và bán kính cho mọi chiêu, vùng trà to và chim bay trúng nhiều đứa hơn.",
+      "3005970438": "Càng cấu càng đau: mỗi lần chiêu trúng là cộng dồn khuếch đại phép lên chính mục tiêu đó.",
+      "3261353684": "Giảm hồi chiêu cả bộ, Sợi Chỉ Hút Hồn và Trà Của Baba ném liên tục hơn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 8,
+     "y": 7,
+     "id": "late-surv",
+     "name": "Cuối trận: sống sót",
+     "note": "Trận kéo dài thì lên để không bị bắt chết.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3140772621,
+      951866250
+     ],
+     "times": {
+      "951866250": "32",
+      "3140772621": "23"
+     },
+     "itemNotes": {
+      "951866250": "Chặn một lần khống chế, để Cho Chim Ăn không bị cắt ngang giữa chừng.",
+      "3140772621": "Kháng đạn khi máu thấp, thời gian để bà kịp lùi về sau tuyến."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 14,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      343572757
+     ],
+     "times": {
+      "343572757": "37"
+     },
+     "itemNotes": {
+      "343572757": "Dồn đủ dame phép là nổ thêm và thiêu, kèm chống hồi máu cuối trận."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 3,
+     "y": 14,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2163598980,
+      3028234315,
+      1955841979
+     ],
+     "times": {
+      "1955841979": "36",
+      "2163598980": "27",
+      "3028234315": "36"
+     },
+     "itemNotes": {
+      "1955841979": "Chặn một cú phép lớn, khỏi bị combo chiêu cuối của đối thủ xoá sổ.",
+      "2163598980": "Kháng phép khi máu thấp, món đệm rẻ trước khi lên Witchmail hay Spellbreaker.",
+      "3028234315": "Ăn dame phép nặng là giảm hồi chiêu một chiêu ngẫu nhiên, đấu đội phép càng bị đánh càng spam được."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 6,
+     "y": 14,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1250307611,
+      3491236900
+     ],
+     "times": {
+      "1250307611": "34",
+      "3491236900": "35"
+     },
+     "itemNotes": {
+      "1250307611": "Chống làm chậm và đạn, hợp khi bị tướng súng bám đuổi suốt.",
+      "3491236900": "Làm lệch đạn bắn vào bà, gặp đội súng dồn hàng sau thì lên."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 14,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1047818222,
+      3357231760
+     ],
+     "times": {
+      "1047818222": "26",
+      "3357231760": "32"
+     },
+     "itemNotes": {
+      "1047818222": "Rút ngắn mọi hiệu ứng bất lợi, gặp nhiều khống chế mà chưa đủ tiền Unstoppable thì mua.",
+      "3357231760": "Bấm ngay khi bị khoá để vẫn ném chỉ và rải bánh mì được."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 21,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2829638276,
+      1437614329,
+      2064029594,
+      84321454,
+      4104549924,
+      2356412290,
+      2947183272,
+      2566692615,
+      112198670,
+      787198704,
+      1932939246,
+      2519598785,
+      2226497419
+     ],
+     "times": {
+      "84321454": "12",
+      "112198670": "19",
+      "787198704": "21",
+      "1437614329": "8",
+      "1932939246": "28",
+      "2064029594": "11",
+      "2226497419": "32",
+      "2356412290": "15",
+      "2519598785": "32",
+      "2566692615": "17",
+      "2829638276": "5",
+      "2947183272": "17",
+      "4104549924": "14"
+     },
+     "itemNotes": {
+      "112198670": "Khiên khi bị phép dồn, tác giả hay để sẵn khi đội địch có hai tướng phép trở lên.",
+      "1932939246": "Thêm một bình ném gây dame và giảm kháng đạn, đồng đội súng cảm ơn bà nhiều.",
+      "2519598785": "Mốc AP lớn cuối trận, Sợi Chỉ Hút Hồn và Cho Chim Ăn đều to lên hẳn."
+     }
+    }
+   ],
+   "ability_order": [
+    0,
+    0,
+    1,
+    2,
+    0,
+    1,
+    3,
+    1,
+    0,
+    2,
+    2,
+    3,
+    1,
+    2,
+    3,
+    3
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-12T12:27:12.802217+00:00"
+  }
+ ]
+}
