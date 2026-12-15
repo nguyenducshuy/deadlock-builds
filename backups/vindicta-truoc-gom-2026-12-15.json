@@ -1,0 +1,1023 @@
+{
+ "taken_at": "2026-12-15T03:12:04.509Z",
+ "count": 3,
+ "builds": [
+  {
+   "id": "35d86cef-20d8-448d-92e7-810e416738d9",
+   "hero_id": 3,
+   "title": "Xuyên Giáp Như Xuyên Giấy · Gun",
+   "summary": "Vindicta carry súng bay trên đầu địch, trừ kháng đạn bằng quạ rồi dùng Armor Piercer bắn xuyên mọi lớp giáp. Lối hậu kỳ, càng về cuối càng như bắn giấy.",
+   "notes": "Ý đồ: Lối này nuôi Vindicta thành carry súng cuối trận. Trừ kháng đạn bằng Quạ Tùy Thân và Bullet Resist Shredder, sau đó Spellslinger và Armor Piercer làm phần còn lại. Nâng: Quạ Tùy Thân hai điểm, Cọc Trói, Cất Cánh, thêm Quạ, rồi Ám Sát ba cấp, Cọc Trói, dồn Cất Cánh tới max, cuối cùng Ám Sát, Quạ, Cọc Trói.\n\nĐi lane: Restorative Shot phút 5 để hồi máu mà vẫn bắn. Rapid Rounds cho tốc bắn, Battle Vest khi đối thủ toàn súng, gặp đội phép thì đổi Enchanter's Emblem. Extra Charge thêm lượt chiêu, muốn Ám Sát đau sớm thì thêm Improved Spirit nhưng đừng nâng tiếp, cuối trận bán.\n\nMốc sức mạnh: Bullet Resist Shredder phút 13 cho cả quạ lẫn Ám Sát trừ kháng đạn. Rapid Recharge phút 13, trận nào đánh nhau liên miên thì lên sớm để Ám Sát cực đau. Spellslinger phút 32 được tác giả coi là món mạnh nhất, cú nhảy sức mạnh lớn nhất của lối. Armor Piercer phút 37 chốt build.\n\nGiao tranh: Đứng xa và cao. Bay bằng Cất Cánh để có góc bắn, đạn trên không thêm phép. Mục tiêu là đứa máu thấp, Ám Sát kết liễu. Bị lao vào thì Cọc Trói rồi bay đi, Fleetfoot giúp chạy thoát và tác giả thấy nó hơn Enduring Speed.\n\nCombo & mẹo: Quạ Tùy Thân trừ kháng, Cất Cánh lên xả đạn, dùng chiêu liên tục để cộng dồn Spellslinger, máu thấp thì Ám Sát. Fury Trance khắc Mina, Apollo, Yamato. Counterspell dùng được ngay cả khi đang bay, địch mua Knockdown thì lên gấp. Gặp đội hồi máu thì Crippling Headshot hoặc Toxic Bullets, bị cắt hồi thì Leech.\n\nNâng kỹ năng: max Cất Cánh, rồi Ám Sát, rồi Quạ Tùy Thân, rồi Cọc Trói.\nHết ô thì bán theo thứ tự: Restorative Shot, Swift Striker, Rapid Recharge.\nKhông nên mua: Restorative Shot, Active Reload, Healbane, Rusted Barrel, Slowing Hex, Spirit Sap, Shadow Weave, Escalating Exposure, Guardian Ward, Rescue Beam, Headshot Booster (thắng thấp hơn món cùng giá).\nBuild gốc: APZ Carry Vindicta - Twitch.tv/Aypeasy (12.861 trận).\nSố liệu từ bản 26/11: 6,1% số trận của tướng dùng build này, thắng 49,4%.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 5,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      3862866912
+     ],
+     "imbue": {},
+     "items": [
+      3862866912,
+      3776945997,
+      668299740,
+      1235347618
+     ],
+     "times": {
+      "668299740": "12",
+      "1235347618": "14",
+      "3776945997": "8",
+      "3862866912": "5"
+     },
+     "itemNotes": {
+      "668299740": "Tốc bắn rẻ đầu game, mảnh lên Swift Striker.",
+      "1235347618": "Gặp đội toàn súng thì lấy thay Enchanter's Emblem.",
+      "3776945997": "Thêm lượt chiêu, quạ và Ám Sát dùng dày hơn.",
+      "3862866912": "Hồi máu mà vẫn bắn ở lane, đỡ phải về nhà."
+     }
+    },
+    {
+     "h": 7,
+     "w": 7,
+     "x": 5,
+     "y": 0,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương súng",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [
+      787198704,
+      4104549924
+     ],
+     "imbue": {},
+     "items": [
+      3077079169,
+      2971868509,
+      787198704,
+      3331811235,
+      4104549924,
+      381961617,
+      2152872419
+     ],
+     "times": {
+      "381961617": "15",
+      "787198704": "13",
+      "2152872419": "19",
+      "2971868509": "13",
+      "3077079169": "3",
+      "3331811235": "14",
+      "4104549924": "15"
+     },
+     "itemNotes": {
+      "381961617": "Canh nạp đúng nhịp là có tốc bắn và hút máu.",
+      "787198704": "Thêm lượt và nạp nhanh. Trận đánh nhau liên miên thì lên sớm để Ám Sát cực đau.",
+      "2152872419": "Bắn xa thêm sát thương lớn, có nhiều cộng dồn Spellslinger rồi thì lên.",
+      "2971868509": "Quạ và Ám Sát trừ kháng đạn, cả băng đạn ăn theo.",
+      "3077079169": "Đạn bay nhanh, bắn xa trúng dễ.",
+      "3331811235": "Đứng xa thêm sát thương, đúng chỗ quen của Vindicta.",
+      "4104549924": "Tốc bắn tăng mạnh, mốc súng giữa trận."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 7,
+     "id": "mid-surv",
+     "name": "Giữa trận: trâu & hồi máu",
+     "note": "Đủ trâu để vào giao tranh.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3403085434,
+      499683006
+     ],
+     "times": {
+      "499683006": "22",
+      "3403085434": "18"
+     },
+     "itemNotes": {
+      "499683006": "Bắn là hút máu, trụ lâu ở tầm xa.",
+      "3403085434": "Chạy nhanh và thoát thân tốt, tác giả thấy hơn Enduring Speed."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 3,
+     "y": 7,
+     "id": "late",
+     "name": "Cuối trận: đồ chủ lực",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2739107182,
+      2221211450,
+      673001892
+     ],
+     "times": {
+      "673001892": "37",
+      "2221211450": "32",
+      "2739107182": "23"
+     },
+     "itemNotes": {
+      "673001892": "Đạn xuyên qua và bỏ qua kháng đạn, tank địch cũng thành giấy.",
+      "2221211450": "Món mạnh nhất của lối, dùng chiêu liên tục để cộng tốc bắn và tốc nạp.",
+      "2739107182": "Bắn trúng là tăng tốc bắn và tốc chạy, vừa bắn vừa lùi."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 6,
+     "y": 7,
+     "id": "late-surv",
+     "name": "Cuối trận: sống sót",
+     "note": "Trận kéo dài thì lên để không bị bắt chết.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1414025773,
+      1409190604
+     ],
+     "times": {
+      "1409190604": "26",
+      "1414025773": "22"
+     },
+     "itemNotes": {
+      "1409190604": "Khắc Mina, Apollo, Yamato, đứng bắn lì hơn khi bị áp sát.",
+      "1414025773": "Gạt chặn chiêu ngay cả khi đang bay. Địch mua Knockdown thì lên gấp."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 7,
+     "id": "alt",
+     "name": "Thay thế mạnh",
+     "note": "Thay thế tốt khi cuối trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      989206714,
+      1396247347
+     ],
+     "times": {
+      "989206714": "29",
+      "1396247347": "35"
+     },
+     "itemNotes": {
+      "989206714": "Bật để đổi máu lấy sát thương và tốc chạy khi dư máu.",
+      "1396247347": "Đạn có lúc được cường hóa gây thêm sát thương."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 14,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      343572757,
+      3884003354
+     ],
+     "times": {
+      "343572757": "35",
+      "3884003354": "36"
+     },
+     "itemNotes": {
+      "343572757": "Gặp đội hồi máu nhiều thì lên để cắt hồi.",
+      "3884003354": "Trúng đầu là trừ kháng và cắt hồi máu."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 3,
+     "y": 14,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2163598980,
+      951866250,
+      1955841979
+     ],
+     "times": {
+      "951866250": "34",
+      "1955841979": "36",
+      "2163598980": "31"
+     },
+     "itemNotes": {
+      "951866250": "Chặn một lần khống chế cứng, khỏi bị kéo khỏi trời.",
+      "1955841979": "Giảm mạnh cú dồn phép lớn kế tiếp.",
+      "2163598980": "Thấp máu là thêm kháng phép."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 6,
+     "y": 14,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1250307611
+     ],
+     "times": {
+      "1250307611": "38"
+     },
+     "itemNotes": {
+      "1250307611": "Gặp đội nhiều súng hay làm chậm thì lên."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 14,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      3731635960,
+      1047818222
+     ],
+     "times": {
+      "1047818222": "30",
+      "1644605047": "24",
+      "3731635960": "26"
+     },
+     "itemNotes": {
+      "1047818222": "Rút ngắn mọi hiệu ứng xấu.",
+      "1644605047": "Có lá chắn khi dính choáng hay câm lặng.",
+      "3731635960": "Xóa hiệu ứng bất lợi khi bị câm lặng hay làm chậm."
+     }
+    },
+    {
+     "h": 10,
+     "w": 12,
+     "x": 0,
+     "y": 21,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2064029594,
+      1998374645,
+      3074274290,
+      7409189,
+      3970837787,
+      3585132399,
+      2356412290,
+      3696726732,
+      2519598785,
+      1055679805,
+      3919289022,
+      365620721,
+      865846625,
+      2226497419,
+      1113837674
+     ],
+     "times": {
+      "7409189": "11",
+      "365620721": "31",
+      "865846625": "33",
+      "1055679805": "31",
+      "1113837674": "38",
+      "1998374645": "6",
+      "2064029594": "5",
+      "2226497419": "33",
+      "2356412290": "21",
+      "2519598785": "30",
+      "3074274290": "10",
+      "3585132399": "18",
+      "3696726732": "28",
+      "3919289022": "31",
+      "3970837787": "18"
+     },
+     "itemNotes": {
+      "7409189": "Muốn Ám Sát đau sớm thì lấy. Đừng nâng tiếp, cuối trận bán.",
+      "865846625": "Giảm hiệu ứng cắt hồi địch gây lên bạn, bị cắt hồi liên tục thì lên.",
+      "1113837674": "Đạn tích câm lặng, khóa chiêu tướng phép.",
+      "3696726732": "Đạn gây chảy máu theo máu tối đa và cắt hồi.",
+      "3970837787": "Còn khỏe là có kháng phép và giảm hồi chiêu, gặp đội phép thì lấy."
+     }
+    }
+   ],
+   "ability_order": [
+    2,
+    2,
+    0,
+    1,
+    2,
+    3,
+    3,
+    3,
+    0,
+    0,
+    1,
+    1,
+    1,
+    3,
+    2,
+    0
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-12T12:27:31.702991+00:00"
+  },
+  {
+   "id": "8bf81dbc-a054-4c68-9ae6-c98fcaca4d59",
+   "hero_id": 3,
+   "title": "Phù Thủy Trong Tay Có Súng · Gun",
+   "summary": "Vindicta phù thủy cầm súng: bay lên bằng Cất Cánh, xả đạn từ trên trời xuống, cắm Cọc Trói giữ chân rồi Ám Sát kết liễu từ xa. Đứng càng xa, bay càng cao, đối thủ càng không biết đạn từ đâu tới.",
+   "notes": "Ý đồ: Mở Quạ Tùy Thân và Cất Cánh lấy một điểm, rồi dồn Cọc Trói và Ám Sát lên sớm. Cọc giữ chân, phát Ám Sát kết liễu. Đồ chủ yếu là súng tầm xa, kèm chút phép đầu game để chiêu đủ đau và lượt chiêu nhiều.\n\nĐi lane: High-Velocity Rounds cho đạn bay nhanh, cực cần khi bắn từ trên cao. Extra Spirit, Improved Spirit và Extra Charge cho thêm lượt chiêu và sát thương phép, tác giả nhắc là khoảng 3.8k linh hồn thì có Ám Sát.\n\nMốc sức mạnh: Rapid Recharge phút 13 cho chiêu nạp nhanh. Battle Vest phút 14 được tác giả khen là quá mạnh so với giá. Long Range, Swift Striker rồi Sharpshooter quanh phút 14 đến 19 là lúc Vindicta bắn từ xa rát như phát đạn tỉa. Titanic Magazine phút 21 vì nạp đạn ít thì ăn mạng nhiều.\n\nGiao tranh: Luôn giữ khoảng cách, bay lên khi giao tranh nổ để bắn từ góc cao. Mục tiêu là đứa đang bị đồng đội đánh hoặc đứa máu thấp chạy trốn. Bị lao vào thì Counterspell hoặc Dispel Magic, có khi cần cả hai.\n\nCombo & mẹo: Cọc Trói khóa mục tiêu, Quạ Tùy Thân giảm kháng đạn và gây chảy máu, Cất Cánh bay lên xả súng, ai chạy thoát với chút máu thì Ám Sát. Cuối trận có thể bán Improved Spirit và Rapid Recharge lấy ô. Gặp móc của Bebop hay ult Lash thì Indomitable, gặp Mina thì Spirit Resilience, gặp Shiv, Infernus hay Mirage thì Dispel Magic.\n\nNâng kỹ năng: max Cọc Trói, rồi Cất Cánh, rồi Ám Sát, rồi Quạ Tùy Thân.\nHết ô thì bán theo thứ tự: Improved Spirit.\nKhông nên mua: Restorative Shot, Spirit Shielding, Metal Skin, Healbane, Weapon Shielding (thắng thấp hơn món cùng giá).\nBuild gốc: Cashcoryy Rank #1 Vindicta Build (63.042 trận).\nSố liệu từ bản 26/11: 29,7% số trận của tướng dùng build này, thắng 52,0%.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 6,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      7409189
+     ],
+     "imbue": {},
+     "items": [
+      3077079169,
+      968099481,
+      3776945997,
+      7409189
+     ],
+     "times": {
+      "7409189": "11",
+      "968099481": "6",
+      "3077079169": "3",
+      "3776945997": "8"
+     },
+     "itemNotes": {
+      "7409189": "Phép cho chiêu đầu game, cuối trận có thể bán lấy ô.",
+      "968099481": "Phép rẻ cho quạ và cọc cấu máu ở lane.",
+      "3077079169": "Đạn bay nhanh, bắn từ trên cao xuống vẫn dễ trúng.",
+      "3776945997": "Thêm lượt chiêu, sát thương chiêu đều hơn ở lane."
+     }
+    },
+    {
+     "h": 7,
+     "w": 6,
+     "x": 6,
+     "y": 0,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương súng",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      668299740,
+      787198704,
+      3331811235,
+      4104549924,
+      1548066885,
+      2152872419
+     ],
+     "times": {
+      "668299740": "12",
+      "787198704": "13",
+      "1548066885": "18",
+      "2152872419": "19",
+      "3331811235": "14",
+      "4104549924": "15"
+     },
+     "itemNotes": {
+      "668299740": "Tốc bắn rẻ, mảnh của Swift Striker.",
+      "787198704": "Chiêu nạp nhanh hơn, cuối trận bán khi cần ô.",
+      "1548066885": "Thêm đạn để bay lâu mà không phải nạp.",
+      "2152872419": "Cú tăng sát thương lớn khi đứng xa, mốc súng chính của lối.",
+      "3331811235": "Vindicta luôn bắn xa nên gần như lúc nào cũng ăn thêm sát thương.",
+      "4104549924": "Tốc bắn lớn, xả đạn từ trên trời xuống nhanh hơn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 7,
+     "id": "mid-surv",
+     "name": "Giữa trận: trâu & hồi máu",
+     "note": "Đủ trâu để vào giao tranh.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1235347618,
+      499683006
+     ],
+     "times": {
+      "499683006": "22",
+      "1235347618": "14"
+     },
+     "itemNotes": {
+      "499683006": "Hút máu từ đạn, đứng xa bắn mà máu vẫn về.",
+      "1235347618": "Giá rẻ mà chỉ số quá mạnh, còn khỏe là trâu và đau hơn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 4,
+     "y": 7,
+     "id": "mid-mob",
+     "name": "Giữa trận: cơ động",
+     "note": "Chạy map, đuổi và thoát.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3399065363,
+      2447176615
+     ],
+     "times": {
+      "2447176615": "16",
+      "3399065363": "10"
+     },
+     "itemNotes": {
+      "2447176615": "Đỡ bị làm chậm khi bị lao vào.",
+      "3399065363": "Chạy nhanh xoay map, nền lên Enduring Speed."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 8,
+     "y": 7,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2356412290,
+      1414025773,
+      2739107182,
+      2221211450
+     ],
+     "times": {
+      "1414025773": "22",
+      "2221211450": "32",
+      "2356412290": "21",
+      "2739107182": "23"
+     },
+     "itemNotes": {
+      "1414025773": "Gạt chặn chiêu khóa mục tiêu đang ném vào mình, có khi cần cả Dispel Magic.",
+      "2221211450": "Dùng chiêu hay món là cộng tốc bắn, cuối trận xả liên tục.",
+      "2356412290": "Băng đạn to, ít phải nạp là ăn được nhiều mạng hơn.",
+      "2739107182": "Bắn trúng tướng là tăng tốc bắn và tốc chạy, đổi vị trí nhanh."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 14,
+     "id": "alt",
+     "name": "Thay thế mạnh",
+     "note": "Thay thế tốt khi cuối trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1396247347,
+      3884003354
+     ],
+     "times": {
+      "1396247347": "35",
+      "3884003354": "36"
+     },
+     "itemNotes": {
+      "1396247347": "Đạn có lúc nổ thêm sát thương, cuối trận rát hơn.",
+      "3884003354": "Trúng đầu cắt kháng và cắt hồi, đứng xa bắn đầu là sở trường."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 3,
+     "y": 14,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      343572757
+     ],
+     "times": {
+      "343572757": "35"
+     },
+     "itemNotes": {
+      "343572757": "Gặp đội hồi máu nhiều thì lấy để đốt và cắt hồi."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 6,
+     "y": 14,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2163598980,
+      951866250,
+      1955841979
+     ],
+     "times": {
+      "951866250": "34",
+      "1955841979": "36",
+      "2163598980": "31"
+     },
+     "itemNotes": {
+      "951866250": "Gặp móc Bebop hay ult Lash thì lấy để không bị lôi khỏi chỗ đứng.",
+      "1955841979": "Chặn cú phép lớn như phát tỉa Paradox hay mũi tên Grey Talon.",
+      "2163598980": "Gặp Mina hay đội phép thì lấy cho dai."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 14,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1250307611
+     ],
+     "times": {
+      "1250307611": "38"
+     },
+     "itemNotes": {
+      "1250307611": "Gặp đội súng đông thì lên cho trâu và chống làm chậm."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 0,
+     "y": 21,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      3731635960,
+      1047818222
+     ],
+     "times": {
+      "1047818222": "30",
+      "1644605047": "24",
+      "3731635960": "26"
+     },
+     "itemNotes": {
+      "1047818222": "Mọi hiệu ứng xấu ngắn lại, sớm bay lên trở lại.",
+      "1644605047": "Dính choáng là có khiên, kịp bay lên chạy.",
+      "3731635960": "Gặp Shiv, Infernus hay Mirage thì lấy để xóa hiệu ứng."
+     }
+    },
+    {
+     "h": 10,
+     "w": 9,
+     "x": 3,
+     "y": 21,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2064029594,
+      1998374645,
+      3074274290,
+      3585132399,
+      3403085434,
+      3970837787,
+      989206714,
+      2519598785,
+      1055679805,
+      3919289022,
+      2226497419,
+      673001892
+     ],
+     "times": {
+      "673001892": "37",
+      "989206714": "29",
+      "1055679805": "31",
+      "1998374645": "6",
+      "2064029594": "5",
+      "2226497419": "33",
+      "2519598785": "30",
+      "3074274290": "10",
+      "3403085434": "18",
+      "3585132399": "18",
+      "3919289022": "31",
+      "3970837787": "18"
+     },
+     "itemNotes": {
+      "673001892": "Đạn có lúc xuyên kháng và xuyên người, tác giả dùng rất sướng tay.",
+      "3585132399": "Đứng xa ít bị đánh nên dễ có lúc hồi máu nhanh."
+     }
+    }
+   ],
+   "ability_order": [
+    2,
+    1,
+    0,
+    0,
+    3,
+    3,
+    3,
+    2,
+    2,
+    0,
+    0,
+    1,
+    1,
+    1,
+    3,
+    2
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-12T12:27:14.951454+00:00"
+  },
+  {
+   "id": "16c7fdca-563e-45a8-860a-622971ad5bfa",
+   "hero_id": 3,
+   "title": "★ Bắn Tung Bắn Tóe · Gun",
+   "summary": "Vindicta bay lượn trên đầu team địch, nã súng từ xa không ngừng tay, thỉnh thoảng gửi thêm một viên Ám Sát cực đau để kết liễu. Lối này dành cho ai thích đứng xa, bắn đều và ghét bị áp sát.",
+   "notes": "Ý đồ: Đây là Vindicta xạ thủ đúng nghĩa. Phần lớn sát thương đến từ súng nhờ Long Range, Sharpshooter, Burst Fire, còn Ám Sát được nâng sớm để có đòn kết liễu từ xa. Quạ Tùy Thân lấy điểm đầu để cấu và trừ kháng đạn, Cọc Trói giữ chân mục tiêu.\n\nĐi lane: Mystic Burst mua sớm, cứ Cọc Trói lên mặt đối thủ là ăn thêm một cục sát thương. Thả Quạ để cấu, đứng sau lính bắn đều. Extra Charge cho thêm lượt Cọc, Trophy Collector mua khi bạn tin mình ăn được hỗ trợ. Sprint Boots giữ để xoay lane.\n\nMốc sức mạnh: Rapid Recharge quanh phút 13 làm Ám Sát đau hẳn nhờ cộng dồn sức mạnh phép. Sharpshooter phút 19 và Burst Fire phút 23 là lúc súng thật sự cấu máu. Cuối game Spellslinger với Lucky Shot biến mỗi băng đạn thành cơn mưa.\n\nGiao tranh: Đứng xa, chỗ cao, giữ khoảng cách để Long Range và Sharpshooter luôn có hiệu lực. Ưu tiên tướng mỏng máu đứng sau. Khi bị lao vào, Cất Cánh lên cao rồi bắn tiếp, hoặc Cọc Trói kẻ áp sát rồi lùi. Đừng bao giờ là người đứng đầu đội hình.\n\nCombo & mẹo: Quạ trừ kháng đạn, Cọc Trói giữ chân, rồi nã súng, cuối cùng Ám Sát kẻ còn ít máu. Counterspell gạt phép được cả lúc đang bay. Blood Tribute bật khi đang bắn hoặc cần kháng hiệu ứng, hồi máu từ súng sẽ bù lại phần máu hiến. Lucky Shot vẫn đau hơn Armor Piercer kể cả gặp địch lên giáp. Gặp đội nhiều phép thì đi khung kháng phép, gặp khống chế dày thì Dispel Magic hoặc Reactive Barrier.\n\nNâng kỹ năng: max Cất Cánh, rồi Ám Sát, rồi Quạ Tùy Thân, rồi Cọc Trói.\nHết ô thì bán theo thứ tự: Mystic Burst, Rapid Recharge.\nKhông nên mua: Mercurial Magnum, Boundless Spirit (thắng thấp hơn món cùng giá).\nBuild gốc: turbo absolute gun vindicta 95% WR top 10 EU RU NA (18.757 trận).\nSố liệu từ bản 26/11: 8,8% số trận của tướng dùng build này, thắng 48,4%.",
+   "item_groups": [
+    {
+     "h": 10,
+     "w": 4,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      1998374645
+     ],
+     "imbue": {},
+     "items": [
+      1998374645,
+      968099481,
+      3776945997,
+      3074274290,
+      3399065363
+     ],
+     "times": {
+      "968099481": "6",
+      "1998374645": "6",
+      "3074274290": "10",
+      "3399065363": "10",
+      "3776945997": "8"
+     },
+     "itemNotes": {
+      "968099481": "Sức mạnh phép rẻ đầu game, Quạ cấu đau hơn và Ám Sát có thêm chút uy lực.",
+      "1998374645": "Món mở màn cho Cọc Trói: cứ cắm cọc trúng tướng là nổ thêm một cục sát thương, đổi máu ở lane rất sướng.",
+      "3074274290": "Ăn hạ gục hay hỗ trợ là cộng dồn tầm chiêu và linh hồn. Team đang thua sớm thì bỏ qua.",
+      "3399065363": "Giày chạy để xoay lane, nhặt hòm và kịp rút khi bị gank.",
+      "3776945997": "Thêm lượt Cọc Trói, giữ chân được nhiều lần hơn trong một pha đánh."
+     }
+    },
+    {
+     "h": 10,
+     "w": 5,
+     "x": 4,
+     "y": 0,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương súng",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [
+      787198704
+     ],
+     "imbue": {},
+     "items": [
+      3077079169,
+      7409189,
+      668299740,
+      787198704,
+      3331811235,
+      2152872419,
+      1414025773,
+      2739107182
+     ],
+     "times": {
+      "7409189": "11",
+      "668299740": "12",
+      "787198704": "13",
+      "1414025773": "22",
+      "2152872419": "19",
+      "2739107182": "23",
+      "3077079169": "3",
+      "3331811235": "14"
+     },
+     "itemNotes": {
+      "7409189": "Giữ lượng sức mạnh phép khi sau này bán Mystic Burst để lấy ô.",
+      "668299740": "Tốc bắn rẻ, xả đạn nhanh hơn trong lúc bay.",
+      "787198704": "Cục đầu tư sức mạnh phép lớn, Ám Sát từ đây bắt đầu đau thật sự.",
+      "1414025773": "Gạt phép được cả khi đang Cất Cánh, chặn đúng chiêu nguy hiểm nhất của địch.",
+      "2152872419": "Bản nâng cấp của Long Range, đứng xa là mỗi viên đạn đều cấu máu ra trò.",
+      "2739107182": "Trúng tướng là được tốc bắn và tốc chạy, vừa bắn vừa chạy vị trí cực khó chịu.",
+      "3077079169": "Đạn bay nhanh hơn, bắn từ xa dễ trúng hơn hẳn, cực hợp lối đứng xa.",
+      "3331811235": "Đứng xa là thêm sát thương súng, đúng khoảng cách Vindicta thích nhất."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 9,
+     "y": 0,
+     "id": "mid-mob",
+     "name": "Giữa trận: cơ động",
+     "note": "Chạy map, đuổi và thoát.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2447176615,
+      3403085434
+     ],
+     "times": {
+      "2447176615": "16",
+      "3403085434": "18"
+     },
+     "itemNotes": {
+      "2447176615": "Đỡ bị làm chậm, giữ khoảng cách an toàn khi bị lao vào.",
+      "3403085434": "Thêm cơ động cho súng, chạy vị trí liên tục mà vẫn bắn được."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 10,
+     "id": "late",
+     "name": "Cuối trận: đồ chủ lực",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      989206714,
+      2519598785,
+      2221211450,
+      1396247347
+     ],
+     "times": {
+      "989206714": "29",
+      "1396247347": "35",
+      "2221211450": "32",
+      "2519598785": "30"
+     },
+     "itemNotes": {
+      "989206714": "Bật lên khi đang xả đạn hoặc cần kháng hiệu ứng, hút máu từ súng bù lại máu hiến dễ dàng.",
+      "1396247347": "Đạn có lúc được cường hoá, gây đau hơn Armor Piercer kể cả gặp giáp dày.",
+      "2221211450": "Mỗi lần dùng chiêu hay trang bị là thêm tốc bắn, xen Quạ và Cọc giữa các băng đạn.",
+      "2519598785": "Giữ lượng sức mạnh phép khi bán Rapid Recharge, Ám Sát vẫn giữ độ đau cuối game."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 4,
+     "y": 10,
+     "id": "late-surv",
+     "name": "Cuối trận: sống sót",
+     "note": "Trận kéo dài thì lên để không bị bắt chết.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      499683006,
+      1055679805
+     ],
+     "times": {
+      "499683006": "22",
+      "1055679805": "31"
+     },
+     "itemNotes": {
+      "499683006": "Hút máu từ súng, đứng xa bắn đều là tự trụ được không cần về nhà.",
+      "1055679805": "Bản nâng cấp hút máu, trận kéo dài thì không bị bắt chết dễ dàng."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 8,
+     "y": 10,
+     "id": "alt",
+     "name": "Thay thế mạnh",
+     "note": "Thay thế tốt khi cuối trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3884003354
+     ],
+     "times": {
+      "3884003354": "36"
+     },
+     "itemNotes": {
+      "3884003354": "Trúng đầu là trừ kháng hai loại và cắt hồi máu, tay bắn chuẩn thì món này cực đáng tiền."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 17,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      343572757
+     ],
+     "times": {
+      "343572757": "35"
+     },
+     "itemNotes": {
+      "343572757": "Gặp đội hồi máu nhiều thì lên, nổ thêm sát thương và cắt hồi."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 3,
+     "y": 17,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2163598980,
+      951866250,
+      1955841979
+     ],
+     "times": {
+      "951866250": "34",
+      "1955841979": "36",
+      "2163598980": "31"
+     },
+     "itemNotes": {
+      "951866250": "Chặn một chiêu không đoán trước được. Lưu ý không kích hoạt bởi Phantom Strike.",
+      "1955841979": "Giảm mạnh đòn phép lớn kế tiếp, gặp Yamato, Grey Talon hay Lash thì mua.",
+      "2163598980": "Kháng phép khi máu thấp, giữ mạng trước đội nhiều tướng phép."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 6,
+     "y": 17,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1235347618,
+      1250307611
+     ],
+     "times": {
+      "1235347618": "14",
+      "1250307611": "38"
+     },
+     "itemNotes": {
+      "1235347618": "Kháng đạn rẻ khi máu còn cao, đỡ bị cấu ở lane gặp tướng súng.",
+      "1250307611": "Gặp carry súng đè quá thì lên cho trâu, tránh bị bắn rơi giữa trời."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 17,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      3731635960,
+      1047818222
+     ],
+     "times": {
+      "1047818222": "30",
+      "1644605047": "24",
+      "3731635960": "26"
+     },
+     "itemNotes": {
+      "1047818222": "Rút ngắn mọi hiệu ứng bất lợi, bị khống chế liên tục thì cần.",
+      "1644605047": "Có lá chắn mỗi khi bị choáng hay trói, sống sót qua pha bắt lẻ.",
+      "3731635960": "Giải Shiv, Mirage, Infernus hay tước vũ khí. Hồi chiêu dài nên không hợp chống Knockdown."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 24,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {
+      "3919289022": 2
+     },
+     "items": [
+      2064029594,
+      4104549924,
+      3585132399,
+      3970837787,
+      112198670,
+      2356412290,
+      3919289022,
+      365620721,
+      2226497419,
+      2480592370,
+      673001892
+     ],
+     "times": {
+      "112198670": "21",
+      "365620721": "31",
+      "673001892": "37",
+      "2064029594": "5",
+      "2226497419": "33",
+      "2356412290": "21",
+      "2480592370": "34",
+      "3585132399": "18",
+      "3919289022": "31",
+      "3970837787": "18",
+      "4104549924": "15"
+     },
+     "itemNotes": {
+      "112198670": "Lá chắn khi bị cấu phép dồn dập, rẻ và hữu dụng trước tướng phép.",
+      "673001892": "Đạn có lúc xuyên giáp và xuyên người, gặp đội nhiều tank thì cân nhắc.",
+      "2226497419": "Bắn trúng tướng để tích tốc bắn, sức mạnh phép và hút máu phép cùng lúc.",
+      "2480592370": "Đạn nảy sang kẻ đứng gần, giao tranh đông người là mưa đạn khắp nơi.",
+      "3919289022": "Phù phép vào Quạ Tùy Thân: thả quạ là nạp đầy đạn và đạn được cường hoá.",
+      "4104549924": "Thêm tốc bắn, tác giả thường mua sau Counterspell."
+     }
+    }
+   ],
+   "ability_order": [
+    2,
+    2,
+    0,
+    1,
+    2,
+    3,
+    3,
+    3,
+    0,
+    0,
+    1,
+    1,
+    1,
+    3,
+    2,
+    0
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-12T12:27:07.798285+00:00"
+  }
+ ]
+}
