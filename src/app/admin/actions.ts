@@ -431,6 +431,23 @@ export async function restoreBuilds(
   return { ok: true, restored: clean.length };
 }
 
+/** Xoá hẳn mọi build đang ẩn (is_published = false). Nút gọi hàm này tải bản sao lưu trước khi xoá. */
+export async function deleteHiddenBuilds(): Promise<{ ok: true; deleted: number } | { ok: false; error: string }> {
+  const supabase = await createClient();
+  const {
+    data: { user },
+  } = await supabase.auth.getUser();
+  if (!user) return { ok: false, error: "Phiên đăng nhập đã hết hạn, hãy đăng nhập lại." };
+  const { data, error } = await supabase.from("builds").delete().eq("is_published", false).select("id, hero_id");
+  if (error) return { ok: false, error: `${error.message} (kiểm tra quyền admin trong bảng admins)` };
+  revalidatePath("/");
+  revalidatePath("/heroes/[id]", "page");
+  for (const id of new Set((data ?? []).map((r) => r.hero_id))) revalidatePath(`/api/heroes/${id}`);
+  revalidatePath("/admin");
+  revalidateTag(BUILDS_TAG);
+  return { ok: true, deleted: data?.length ?? 0 };
+}
+
 export async function deleteBuild(id: string): Promise<Result> {
   const supabase = await createClient();
   const { data, error } = await supabase.from("builds").delete().eq("id", id).select("id, hero_id").maybeSingle();

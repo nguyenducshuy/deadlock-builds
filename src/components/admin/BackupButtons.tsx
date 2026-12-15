@@ -2,7 +2,7 @@
 
 import { useRouter } from "next/navigation";
 import { useRef, useState, useTransition } from "react";
-import { exportBuilds, restoreBuilds } from "@/app/admin/actions";
+import { deleteHiddenBuilds, exportBuilds, restoreBuilds } from "@/app/admin/actions";
 import type { BuildInput } from "@/lib/types";
 
 /** Tải toàn bộ build (cả bản nháp) về thành file JSON, và khôi phục lại từ file đó */
@@ -12,21 +12,48 @@ export function BackupButtons() {
   const [msg, setMsg] = useState("");
   const fileRef = useRef<HTMLInputElement>(null);
 
+  /** Tải toàn bộ build về máy; trả về danh sách build đã tải (null nếu lỗi) */
+  const saveBackup = async () => {
+    const res = await exportBuilds();
+    if (!res.ok) {
+      setMsg(`Lỗi: ${res.error}`);
+      return null;
+    }
+    const now = new Date();
+    const stamp = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}-${String(now.getHours()).padStart(2, "0")}${String(now.getMinutes()).padStart(2, "0")}`;
+    const blob = new Blob([JSON.stringify({ taken_at: now.toISOString(), count: res.builds.length, builds: res.builds }, null, 1)], {
+      type: "application/json",
+    });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = `sao-luu-build-${stamp}.json`;
+    a.click();
+    URL.revokeObjectURL(a.href);
+    return res.builds;
+  };
+
   const download = () =>
     startTransition(async () => {
-      const res = await exportBuilds();
-      if (!res.ok) return setMsg(`Lỗi: ${res.error}`);
-      const now = new Date();
-      const stamp = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}-${String(now.getHours()).padStart(2, "0")}${String(now.getMinutes()).padStart(2, "0")}`;
-      const blob = new Blob([JSON.stringify({ taken_at: now.toISOString(), count: res.builds.length, builds: res.builds }, null, 1)], {
-        type: "application/json",
-      });
-      const a = document.createElement("a");
-      a.href = URL.createObjectURL(blob);
-      a.download = `sao-luu-build-${stamp}.json`;
-      a.click();
-      URL.revokeObjectURL(a.href);
-      setMsg(`Đã tải bản sao lưu ${res.builds.length} build.`);
+      const builds = await saveBackup();
+      if (builds) setMsg(`Đã tải bản sao lưu ${builds.length} build.`);
+    });
+
+  /** Dọn build thừa: tải sao lưu trước, rồi xoá hẳn mọi build đang ẩn */
+  const purgeHidden = () =>
+    startTransition(async () => {
+      const builds = await saveBackup();
+      if (!builds) return;
+      const hidden = builds.filter((b) => !b.is_published);
+      if (!hidden.length) return setMsg("Không có build nào đang ẩn.");
+      if (
+        !confirm(
+          `Xoá hẳn ${hidden.length} build đang ẩn?\n\nĐã tải bản sao lưu toàn bộ build về máy. Muốn lấy lại thì dùng "Khôi phục từ file…" với file đó. Build đang công khai không bị đụng.`,
+        )
+      )
+        return setMsg("Đã huỷ, chưa xoá gì.");
+      const res = await deleteHiddenBuilds();
+      setMsg(res.ok ? `Đã xoá ${res.deleted} build ẩn.` : `Lỗi: ${res.error}`);
+      router.refresh();
     });
 
   const restore = async (file: File) => {
@@ -60,6 +87,9 @@ export function BackupButtons() {
       </button>
       <button type="button" className="btn" disabled={pending} onClick={() => fileRef.current?.click()}>
         Khôi phục từ file…
+      </button>
+      <button type="button" className="btn" disabled={pending} onClick={purgeHidden}>
+        Xoá build đang ẩn…
       </button>
       <input
         ref={fileRef}
