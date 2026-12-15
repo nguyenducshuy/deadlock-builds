@@ -1,0 +1,1494 @@
+{
+ "taken_at": "2026-12-15T07:44:41.916Z",
+ "count": 5,
+ "builds": [
+  {
+   "id": "4f680597-1db9-404e-9604-f20dcf72a4d0",
+   "hero_id": 6,
+   "title": "★ Thám Tử Đấm Trước Hỏi Sau · Melee",
+   "summary": "Abrams thám tử đấm trước hỏi sau: húc người vào tường, hút máu rồi đấm cận chiến liên tục. Vừa trâu vừa đau, càng bị đánh càng hăng.",
+   "notes": "Ý đồ: Bạn lao vào, đấm, hồi máu, lao tiếp. Gặp Là Tông để bắt người, Hút Sự Sống để hồi, Cú Đập Chấn Động để mở giao tranh, Kháng Cự Hơn Quỷ để lì. Mở Kháng Cự Hơn Quỷ, dồn Gặp Là Tông lên tối đa trước, Hút Sự Sống tiếp theo, Cú Đập Chấn Động sau đó, Kháng Cự Hơn Quỷ nâng cuối.\n\nĐi lane: Restorative Shot nhắm vào tướng chứ đừng bắn lính, hồi nhiều hơn hẳn. Close Quarters cho súng có lực tầm gần. Spirit Strike và Melee Lifesteal đơn giản thôi: đấm trúng là địch mất kháng phép, bạn hồi máu.\n\nMốc sức mạnh: Stalker và Melee Charge quanh phút 9 đến 10 là lúc mỗi cú đấm mạnh bắt đầu đau thật sự, mua kịp để đi đánh Rift. Lifestrike tới sau là anh lớn của Melee Lifesteal, đấm là hồi một cục máu và làm chậm. Cuối trận Crushing Fists là mốc chủ lực: đấm là hồi đạn và xé kháng đạn của địch.\n\nGiao tranh: Bạn là tuyến đầu. Húc đứa đứng gần tường, ép nó vào tường để ăn thêm sát thương, rồi đấm. Đứng giữa cụm địch cho Hút Sự Sống hồi nhiều nhất. Máu thấp thì chạy, Fortitude hồi rất nhanh khi đã ra khỏi giao tranh, đi roam liên tục được.\n\nCombo & mẹo: Gặp Là Tông húc người vào tường, Hút Sự Sống, đánh cận chiến mạnh có Melee Charge, rồi Cú Đập Chấn Động khi cả cụm đang tụ lại. Colossus bật lên khi lao vào giữa đám đông để vừa trâu vừa làm chậm. Debuff Reducer là món duy nhất trong khung trâu rút ngắn mọi hiệu ứng bất lợi, gặp nhiều khống chế thì đừng bỏ. Enduring Speed là bản rẻ để chạy map khi chưa đủ tiền.\n\nNâng kỹ năng: max Gặp Là Tông, rồi Hút Sự Sống, rồi Cú Đập Chấn Động, rồi Kháng Cự Hơn Quỷ.\nHết ô thì bán theo thứ tự: Restorative Shot.\nKhông nên mua: Crushing Fists, Spirit Shielding, Weapon Shielding, Bullet Resilience (thắng thấp hơn món cùng giá).\nBuild gốc: Investigate Enemies for Sexual misconduct (23.138 trận).\nSố liệu từ bản 26/11: 9,1% số trận của tướng dùng build này, thắng 51,9%.",
+   "item_groups": [
+    {
+     "h": 10,
+     "w": 3,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      3862866912
+     ],
+     "imbue": {},
+     "items": [
+      3862866912,
+      1342610602,
+      1437614329,
+      465043967
+     ],
+     "times": {
+      "465043967": "9",
+      "1342610602": "5",
+      "1437614329": "5",
+      "3862866912": "2"
+     },
+     "itemNotes": {
+      "465043967": "Đấm trúng là địch mất kháng phép, Hút Sự Sống ăn đau hơn.",
+      "1342610602": "Abrams luôn đứng sát mặt địch, súng tầm gần có thêm lực.",
+      "1437614329": "Đấm trúng là hồi máu, đơn giản mà sống dai ở lane.",
+      "3862866912": "Bắn vào tướng chứ đừng phí vào lính, hồi máu nhiều hơn hẳn."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 3,
+     "y": 0,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương cận chiến",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      26002154,
+      98582110,
+      2971868509,
+      2481177645,
+      1252627263,
+      3190916303
+     ],
+     "times": {
+      "26002154": "9",
+      "98582110": "10",
+      "1252627263": "20",
+      "2481177645": "19",
+      "2971868509": "15",
+      "3190916303": "22"
+     },
+     "itemNotes": {
+      "26002154": "Cú đấm mạnh kế tiếp đau hơn, mua quanh phút mười để đi Rift.",
+      "98582110": "Bắn hay đấm đều tạo vết thương dễ, địch chịu thêm sát thương và giảm kháng cận chiến.",
+      "1252627263": "Anh lớn của Melee Lifesteal: đấm là hồi một cục máu và làm chậm.",
+      "2481177645": "Đứng gần là địch giảm kháng đạn và tốc bắn, đấu tay đôi thì nhân đôi.",
+      "2971868509": "Hút Sự Sống và chiêu gây phép là địch giảm kháng đạn, team súng bắn đau hơn.",
+      "3190916303": "Đấm trúng tướng là cướp kháng phép và sức mạnh phép của nó."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 6,
+     "y": 0,
+     "id": "mid-surv",
+     "name": "Giữa trận: trâu & hồi máu",
+     "note": "Đủ trâu để vào giao tranh.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3633614685,
+      2566692615,
+      3585132399,
+      1047818222
+     ],
+     "times": {
+      "1047818222": "26",
+      "2566692615": "17",
+      "3585132399": "19",
+      "3633614685": "14"
+     },
+     "itemNotes": {
+      "1047818222": "Rút ngắn mọi hiệu ứng bất lợi, món duy nhất trong khung này chống khống chế.",
+      "2566692615": "Hút Sự Sống và hút máu cận chiến đều hồi nhiều hơn.",
+      "3585132399": "Ra khỏi giao tranh là hồi máu nhanh, Abrams đi roam liên tục không cần về nhà.",
+      "3633614685": "Thêm máu cứu mạng ở lane, qua lane rồi thì nhường ô."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 9,
+     "y": 0,
+     "id": "mid-mob",
+     "name": "Giữa trận: cơ động",
+     "note": "Chạy map, đuổi và thoát.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3399065363,
+      3270001687,
+      2447176615,
+      1371725689
+     ],
+     "times": {
+      "1371725689": "29",
+      "2447176615": "20",
+      "3270001687": "19",
+      "3399065363": "17"
+     },
+     "itemNotes": {
+      "1371725689": "Dịch chuyển tới mục tiêu và kéo nó xuống đất, bắt được cả đứa đang bay.",
+      "2447176615": "Bớt bị làm chậm, bản rẻ để đuổi người và chạy map.",
+      "3270001687": "Lướt thẳng kèm kháng đạn, bắt người hoặc thoát khi hết cú húc.",
+      "3399065363": "Tốc chạy rẻ để xoay lane và đi roam."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 10,
+     "id": "late",
+     "name": "Cuối trận: đồ chủ lực",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2095565695,
+      800008313
+     ],
+     "times": {
+      "800008313": "27",
+      "2095565695": "24"
+     },
+     "itemNotes": {
+      "800008313": "Đấm là hồi đạn và xé kháng đạn của địch, mốc chủ lực cuối trận.",
+      "2095565695": "Đứng gần là súng đau hơn và đạn làm chậm, địch khó thoát khỏi tay bạn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 4,
+     "y": 10,
+     "id": "late-surv",
+     "name": "Cuối trận: sống sót",
+     "note": "Trận kéo dài thì lên để không bị bắt chết.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2163598980,
+      1250307611,
+      2407781327,
+      1955841979
+     ],
+     "times": {
+      "1250307611": "34",
+      "1955841979": "35",
+      "2163598980": "25",
+      "2407781327": "35"
+     },
+     "itemNotes": {
+      "1250307611": "Gặp đội toàn súng thì lên, làm khiên thịt cho team.",
+      "1955841979": "Chặn bớt cú dồn phép lớn tiếp theo, tuyến đầu lì hơn.",
+      "2163598980": "Kháng phép khi tụt máu, sống qua những pha bị dồn chiêu.",
+      "2407781327": "Hóa khổng lồ, vừa trâu vừa làm chậm cả cụm quanh bạn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 8,
+     "y": 10,
+     "id": "alt",
+     "name": "Thay thế mạnh",
+     "note": "Thay thế tốt khi cuối trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2717651715
+     ],
+     "times": {
+      "2717651715": "26"
+     },
+     "itemNotes": {
+      "2717651715": "Kéo dài Kháng Cự Hơn Quỷ và các món bật, đứng giữa giao tranh lâu hơn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 17,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      112198670,
+      1414025773,
+      951866250
+     ],
+     "times": {
+      "112198670": "18",
+      "951866250": "35",
+      "1414025773": "26"
+     },
+     "itemNotes": {
+      "112198670": "Bị dồn phép là có lá chắn, đỡ đòn cho tuyến đầu.",
+      "951866250": "Lên khi bị khống chế phép giữ chân liên tục.",
+      "1414025773": "Gạt đúng lúc là chặn trọn một chiêu nhắm thẳng vào bạn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 4,
+     "y": 17,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1235347618,
+      3140772621,
+      3491236900
+     ],
+     "times": {
+      "1235347618": "10",
+      "3140772621": "28",
+      "3491236900": "35"
+     },
+     "itemNotes": {
+      "1235347618": "Kháng sớm khi lane gặp súng, rẻ và dễ mua.",
+      "3140772621": "Kháng đạn khi máu thấp, giữ mạng khi bị bắn tập trung.",
+      "3491236900": "Làm lệch đạn và chặn hiệu ứng trên đạn, gặp tướng súng nặng thì lên."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 8,
+     "y": 17,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      3731635960,
+      1414025773,
+      3357231760
+     ],
+     "times": {
+      "1414025773": "26",
+      "1644605047": "22",
+      "3357231760": "36",
+      "3731635960": "25"
+     },
+     "itemNotes": {
+      "1644605047": "Dính choáng là có lá chắn, sống sót qua pha khống chế đầu tiên.",
+      "3357231760": "Bật khi lao vào để không bị ngắt giữa pha húc và đấm.",
+      "3731635960": "Xóa hiệu ứng bất lợi, thoát những pha bị câm lặng hay làm chậm."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 24,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2829638276,
+      1009965641,
+      4204808176,
+      395944548,
+      1414319208,
+      3028234315,
+      2417568017
+     ],
+     "times": {
+      "395944548": "22",
+      "1009965641": "4",
+      "1414319208": "27",
+      "2417568017": "36",
+      "2829638276": "4",
+      "3028234315": "35",
+      "4204808176": "12"
+     },
+     "itemNotes": {
+      "2417568017": "Bật lên mình, hào quang đốt quanh người trong lúc bạn đứng giữa đám đông.",
+      "3028234315": "Ăn phép nặng là một chiêu hồi nhanh hơn, có thêm cú húc."
+     }
+    }
+   ],
+   "ability_order": [
+    2,
+    1,
+    1,
+    0,
+    1,
+    0,
+    3,
+    1,
+    0,
+    0,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-12T12:27:30.268558+00:00"
+  },
+  {
+   "id": "d60b0412-0807-48be-961f-d329335552f3",
+   "hero_id": 6,
+   "title": "Ông Chú Trâu Bò Cầm Súng · Tank",
+   "summary": "Abrams trâu như cột đình, áp sát bằng Gặp Là Tông rồi đấm súng đấm tay vào mặt địch. Lối tank đi súng tầm gần, càng ăn đòn càng đánh đau.",
+   "notes": "Ý đồ: Kháng Cự Hơn Quỷ nâng trước để Abrams lì đòn ngay từ lane, rồi Gặp Là Tông để có cú húc vào. Đồ đi theo hướng súng tầm gần và cận chiến: đứng sát là đau, bị đánh lại càng đau hơn.\n\nĐi lane: Restorative Shot và Melee Lifesteal giữ máu, Close Quarters thưởng cho việc đứng sát. Melee Charge cho đòn cận chiến mạnh thêm cú đau. Cứ húc, đấm, bắn, Abrams lane rất khó bị ép.\n\nMốc sức mạnh: Stalker là mốc đầu tiên theo tác giả, đứng gần là gây vết thương và đuổi dai. Hunter's Aura phút 19 bóp kháng đạn và tốc bắn địch quanh mình, đồng đội đã có thì bỏ. Crushing Fists cuối trận cho đấm hồi đạn và bóc kháng đạn.\n\nGiao tranh: Abrams đứng tuyến đầu. Húc carry địch vào tường, Cú Đập Chấn Động vào chỗ đông, rồi đứng đó mà sấy. Đừng lao một mình vào năm đứa, đợi team theo sau. Warp Stone và Phantom Strike để bám đứa định chạy.\n\nCombo & mẹo: Gặp Là Tông vào, đấm nặng, Hút Sự Sống khi đã sát mặt, rồi Cú Đập Chấn Động chốt. Berserker và Point Blank làm việc đứng sát càng lời. Gặp Paradox, Lady Geist hay đội nhiều hiệu ứng xấu thì Debuff Reducer. Gặp Vyper, Haze thì Plated Armor hoặc Juggernaut, gặp Paradox, Lady Geist thì Spellbreaker.\n\nNâng kỹ năng: max Gặp Là Tông, rồi Cú Đập Chấn Động, rồi Kháng Cự Hơn Quỷ, rồi Hút Sự Sống.\nHết ô thì bán theo thứ tự: Restorative Shot.\nKhông nên mua: Crushing Fists (thắng thấp hơn món cùng giá).\nBuild gốc: Abrams - Tanky Gun Build [59% WR] [tracklock.gg] (27.451 trận).\nSố liệu từ bản 26/11: 10,8% số trận của tướng dùng build này, thắng 51,1%.",
+   "item_groups": [
+    {
+     "h": 10,
+     "w": 3,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      3862866912
+     ],
+     "imbue": {},
+     "items": [
+      3862866912,
+      1342610602,
+      1437614329,
+      26002154
+     ],
+     "times": {
+      "26002154": "9",
+      "1342610602": "5",
+      "1437614329": "5",
+      "3862866912": "2"
+     },
+     "itemNotes": {
+      "26002154": "Đấm nặng kế tiếp thêm dame, sau cú húc là tung ngay.",
+      "1342610602": "Abrams sống sát mặt địch, món này cho dame súng thêm đúng chỗ.",
+      "1437614329": "Cú đấm kế tiếp hồi máu, đấm tướng là lời nhất.",
+      "3862866912": "Bắn trúng là hồi máu, giữ Abrams lì ở lane khi đổi máu liên tục."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 3,
+     "y": 0,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      465043967,
+      98582110,
+      2971868509,
+      2481177645,
+      1252627263,
+      2951612397
+     ],
+     "times": {
+      "98582110": "10",
+      "465043967": "9",
+      "1252627263": "20",
+      "2481177645": "19",
+      "2951612397": "21",
+      "2971868509": "15"
+     },
+     "itemNotes": {
+      "98582110": "Mốc đầu tiên: đứng gần là địch bị thương, chậm đi và lộ diện, chạy đâu cũng thấy.",
+      "465043967": "Đấm trúng tướng là thêm dame và giảm kháng phép, hợp combo húc rồi đấm.",
+      "1252627263": "Đấm làm chậm và hồi máu, đứa bị húc khó mà chạy thoát.",
+      "2481177645": "Đứng gần là địch giảm kháng đạn và tốc bắn, gặp một đứa thì nhân đôi. Đồng đội có rồi thì bỏ.",
+      "2951612397": "Kéo dài thời gian hiệu lực của chiêu, phù phép vào chiêu bạn dùng nhiều nhất.",
+      "2971868509": "Gây dame là bóc kháng đạn, súng tầm gần sấy vào đau hơn."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 6,
+     "y": 0,
+     "id": "mid-surv",
+     "name": "Giữa trận: trâu & hồi máu",
+     "note": "Đủ trâu để vào giao tranh.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1235347618,
+      3270001687
+     ],
+     "times": {
+      "1235347618": "10",
+      "3270001687": "19"
+     },
+     "itemNotes": {
+      "1235347618": "Còn khỏe là có kháng và dame, mua sớm khi lane gặp súng.",
+      "3270001687": "Dịch chuyển tới trước kèm kháng đạn, dùng để áp sát hoặc thoát."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 9,
+     "y": 0,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2095565695,
+      2163598980,
+      2717651715,
+      800008313,
+      1414319208,
+      1371725689
+     ],
+     "times": {
+      "800008313": "27",
+      "1371725689": "29",
+      "1414319208": "27",
+      "2095565695": "24",
+      "2163598980": "25",
+      "2717651715": "26"
+     },
+     "itemNotes": {
+      "800008313": "Đấm hồi đạn và cộng dồn bóc kháng đạn, đấm nặng cho hai cộng dồn.",
+      "1371725689": "Dịch chuyển tới mục tiêu, kéo nó xuống đất và tước vũ khí. Bắt đứa chạy trốn.",
+      "1414319208": "Càng ăn đòn dame súng càng tăng, tank đứng mũi là lời to.",
+      "2095565695": "Đứng gần là thêm dame súng và đạn làm chậm, đúng sở trường của lối.",
+      "2163598980": "Xuống thấp máu là thêm kháng phép, tank thêm một nhịp cho team.",
+      "2717651715": "Tăng thời gian hiệu lực cả chiêu lẫn đồ, Kháng Cự Hơn Quỷ và các hiệu ứng kéo dài hơn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 10,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3028234315,
+      951866250,
+      1955841979
+     ],
+     "times": {
+      "951866250": "35",
+      "1955841979": "35",
+      "3028234315": "35"
+     },
+     "itemNotes": {
+      "951866250": "Chặn một lần khống chế cứng để cú húc không bị cắt giữa chừng.",
+      "1955841979": "Giảm mạnh cú burst phép lớn kế tiếp, gặp Paradox, Lady Geist thì mua.",
+      "3028234315": "Ăn phép nặng là một chiêu hồi nhanh hơn, có thêm húc và đập."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 4,
+     "y": 10,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1250307611,
+      3491236900
+     ],
+     "times": {
+      "1250307611": "34",
+      "3491236900": "35"
+     },
+     "itemNotes": {
+      "1250307611": "Kháng đạn và chống làm chậm, gặp Vyper thì lấy.",
+      "3491236900": "Làm lệch đạn và chặn hiệu ứng trên đạn, gặp đội súng nặng như Vyper, Haze."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 8,
+     "y": 10,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      1047818222,
+      3357231760
+     ],
+     "times": {
+      "1047818222": "26",
+      "1644605047": "22",
+      "3357231760": "36"
+     },
+     "itemNotes": {
+      "1047818222": "Rút ngắn mọi hiệu ứng xấu, gặp Paradox, Lady Geist thì cầm.",
+      "1644605047": "Có lá chắn mỗi lần dính choáng, trói hay câm lặng.",
+      "3357231760": "Miễn khống chế một lúc để lao vào mà không bị khóa giữa đường."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 17,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2829638276,
+      1009965641,
+      4204808176,
+      3633614685,
+      2566692615,
+      3585132399,
+      3190916303,
+      395944548,
+      3731635960,
+      3140772621,
+      2407781327
+     ],
+     "times": {
+      "395944548": "22",
+      "1009965641": "4",
+      "2407781327": "35",
+      "2566692615": "17",
+      "2829638276": "4",
+      "3140772621": "28",
+      "3190916303": "22",
+      "3585132399": "19",
+      "3633614685": "14",
+      "3731635960": "25",
+      "4204808176": "12"
+     },
+     "itemNotes": {
+      "2407781327": "Hóa khổng lồ, trâu hơn và làm chậm đứa quanh mình. Bấm khi lao vào giữa trận đánh.",
+      "2829638276": "Hồi máu rẻ đầu trận cho lane dài.",
+      "3190916303": "Đấm trúng tướng là thêm dame và cướp kháng phép của nó cho mình.",
+      "3633614685": "Máu thêm cho tank, rẻ mà dùng được lâu."
+     }
+    }
+   ],
+   "ability_order": [
+    2,
+    2,
+    1,
+    1,
+    0,
+    1,
+    3,
+    1,
+    3,
+    3,
+    3,
+    2,
+    2,
+    0,
+    0,
+    0
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-12T12:27:17.856619+00:00"
+  },
+  {
+   "id": "5f16198d-e0ff-46c8-b755-6d451b942168",
+   "hero_id": 6,
+   "title": "Boss Thế Giới Đi Lạc · Tank",
+   "summary": "Abrams lạc đường từ phó bản ra, gặp ai tông nấy, ép vào tường rồi nhảy từ trên trời nện xuống. Lối tank đấm tay, càng ăn đòn càng lì và càng đánh đau.",
+   "notes": "Ý đồ: Kháng Cự Hơn Quỷ lấy hai điểm đầu để có thêm phòng thủ và hồi lại máu khi ăn đòn. Gặp Là Tông được max sớm, húc kẻ địch vào tường là thêm sát thương. Cú Đập Chấn Động để mở giao tranh từ trên cao, Hút Sự Sống lên cuối để hút máu đám đứng quanh. Đồ thiên về cận chiến, hút máu và trâu.\n\nĐi lane: Restorative Shot và Melee Lifesteal là hai nguồn hồi máu chính ở lane. Close Quarters cho súng đau ở tầm gần, đúng tầm của Abrams. Melee Charge làm cú đấm mạnh kế tiếp nặng tay hơn, dụ đối thủ gạt hụt rồi mới tung.\n\nMốc sức mạnh: Stalker phút 10 cho tốc chạy, vết thương và lộ vị trí mục tiêu. Fortitude phút 19 giữ máu giữa các pha. Hunter's Aura phút 19 với Lifestrike phút 20 là lúc Abrams thật sự khó chết và khó thoát. Crushing Fists phút 27 cho mỗi cú đấm hồi đạn và trừ kháng đạn.\n\nGiao tranh: Bạn là người lao vào trước. Chờ đồng đội sẵn sàng, Cú Đập Chấn Động nện vào giữa đội địch, rồi Gặp Là Tông húc carry hoặc tướng phép vào tường. Đứng sát địch để Hunter's Aura và Torment Pulse làm việc. Máu thấp thì rút ra cho Fortitude hồi lại rồi quay vào.\n\nCombo & mẹo: Gặp Là Tông ép vào tường, đấm mạnh kích Melee Charge và Spirit Snatch, xả súng tầm gần, Cú Đập Chấn Động khi địch còn choáng váng. Berserker hợp vì Abrams luôn ăn đòn. Phantom Strike để kéo tướng bay xuống. Colossus biến bạn thành khổng lồ giữa giao tranh. Gặp đội súng thì Battle Vest, Juggernaut hoặc Plated Armor, gặp đội phép thì Spirit Resilience hoặc Spellbreaker, gặp khống chế dày thì Unstoppable.\n\nNâng kỹ năng: max Gặp Là Tông, rồi Cú Đập Chấn Động, rồi Kháng Cự Hơn Quỷ, rồi Hút Sự Sống.\nHết ô thì bán theo thứ tự: Restorative Shot, Close Quarters, Bullet Resist Shredder.\nKhông nên mua: Spirit Shielding, Healing Rite, Crushing Fists, Bullet Resilience, Metal Skin (thắng thấp hơn món cùng giá).\nBuild gốc: RAID BOSS ABRAMS [Lockbuilds.com] (30.284 trận).\nSố liệu từ bản 26/11: 11,9% số trận của tướng dùng build này, thắng 50,9%.",
+   "item_groups": [
+    {
+     "h": 10,
+     "w": 3,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      3862866912,
+      1342610602
+     ],
+     "imbue": {},
+     "items": [
+      3862866912,
+      1342610602,
+      1437614329,
+      26002154
+     ],
+     "times": {
+      "26002154": "9",
+      "1342610602": "5",
+      "1437614329": "5",
+      "3862866912": "2"
+     },
+     "itemNotes": {
+      "26002154": "Cú đấm mạnh kế tiếp nặng tay hơn, dụ đối thủ gạt hụt rồi mới tung.",
+      "1342610602": "Súng đau hơn ở tầm gần, đúng khoảng cách Abrams luôn đứng.",
+      "1437614329": "Đấm lính hay tướng để hồi máu ở lane, Abrams vốn thích đánh gần.",
+      "3862866912": "Bắn trúng là hồi máu, nguồn trụ lane chính khi chưa áp sát được."
+     }
+    },
+    {
+     "h": 10,
+     "w": 6,
+     "x": 3,
+     "y": 0,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [
+      2971868509
+     ],
+     "imbue": {},
+     "items": [
+      465043967,
+      98582110,
+      2971868509,
+      1439347412,
+      2481177645,
+      1252627263,
+      395944548
+     ],
+     "times": {
+      "98582110": "10",
+      "395944548": "22",
+      "465043967": "9",
+      "1252627263": "20",
+      "1439347412": "19",
+      "2481177645": "19",
+      "2971868509": "15"
+     },
+     "itemNotes": {
+      "98582110": "Đánh gần là tốc chạy, mở vết thương và lộ vị trí mục tiêu xuyên tường.",
+      "395944548": "Đứng giữa đám đông là tự đánh hai kẻ gần nhất.",
+      "465043967": "Cú đấm thêm sát thương phép và trừ kháng phép, nền cho Spirit Snatch.",
+      "1252627263": "Đấm là làm chậm và hồi máu, đối thủ khó thoát khỏi tay bạn.",
+      "1439347412": "Chiêu dính tướng là hồi máu, đánh nhiều người càng hồi nhiều.",
+      "2481177645": "Đứng sát là trừ kháng đạn và tốc bắn địch, đánh solo thì hiệu ứng nhân đôi.",
+      "2971868509": "Gây phép là trừ kháng đạn, cả đội bắn theo đều đau hơn."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 9,
+     "y": 0,
+     "id": "mid-surv",
+     "name": "Giữa trận: trâu & hồi máu",
+     "note": "Đủ trâu để vào giao tranh.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3633614685,
+      3585132399
+     ],
+     "times": {
+      "3585132399": "19",
+      "3633614685": "14"
+     },
+     "itemNotes": {
+      "3585132399": "Rút ra một chút là hồi máu nhanh rồi quay lại đánh tiếp.",
+      "3633614685": "Máu rẻ cho tank, Kháng Cự Hơn Quỷ có thêm máu để hồi lại."
+     }
+    },
+    {
+     "h": 7,
+     "w": 6,
+     "x": 0,
+     "y": 10,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3190916303,
+      2947183272,
+      2163598980,
+      800008313,
+      1414319208,
+      1371725689
+     ],
+     "times": {
+      "800008313": "27",
+      "1371725689": "29",
+      "1414319208": "27",
+      "2163598980": "25",
+      "2947183272": "25",
+      "3190916303": "22"
+     },
+     "itemNotes": {
+      "800008313": "Đấm là hồi đạn và trừ kháng đạn, đủ cộng dồn là mục tiêu bị choáng.",
+      "1371725689": "Dịch chuyển tới và kéo mục tiêu xuống đất, khắc tướng bay và kẻ hay chạy.",
+      "1414319208": "Abrams luôn ăn đòn, ăn càng nhiều súng càng đau.",
+      "2163598980": "Gặp đội phép thì lên, máu thấp có thêm kháng phép.",
+      "2947183272": "Mỗi lần dùng chiêu là hồi máu và tăng tốc, tông với nện đều được tính.",
+      "3190916303": "Đấm sau cú tông để cướp kháng phép và sức mạnh phép."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 6,
+     "y": 10,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3028234315,
+      951866250,
+      1955841979
+     ],
+     "times": {
+      "951866250": "35",
+      "1955841979": "35",
+      "3028234315": "35"
+     },
+     "itemNotes": {
+      "951866250": "Chặn một chiêu khống chế quan trọng khi đang lao vào.",
+      "1955841979": "Gặp tướng dồn phép thì mua, đòn lớn đầu tiên bị giảm mạnh.",
+      "3028234315": "Gặp đội phép rải liên tục, ăn chiêu là chiêu mình về sớm."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 10,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1235347618,
+      1250307611,
+      3491236900
+     ],
+     "times": {
+      "1235347618": "10",
+      "1250307611": "34",
+      "3491236900": "35"
+     },
+     "itemNotes": {
+      "1235347618": "Lane gặp súng thì có kháng đạn và sát thương khi còn khoẻ.",
+      "1250307611": "Gặp carry súng hay làm chậm nhiều thì lên.",
+      "3491236900": "Gặp đội súng dày thì làm lệch đạn và chặn hiệu ứng trên đạn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 17,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      1047818222,
+      3357231760
+     ],
+     "times": {
+      "1047818222": "26",
+      "1644605047": "22",
+      "3357231760": "36"
+     },
+     "itemNotes": {
+      "1047818222": "Rút ngắn khống chế, bớt thời gian bị giữ ngoài giao tranh.",
+      "1644605047": "Có lá chắn mỗi khi bị choáng hay trói.",
+      "3357231760": "Khống chế dày thì bấm trước khi lao vào để không bị cắt ngang."
+     }
+    },
+    {
+     "h": 7,
+     "w": 9,
+     "x": 3,
+     "y": 17,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2829638276,
+      1009965641,
+      4204808176,
+      2566692615,
+      3270001687,
+      2095565695,
+      3731635960,
+      2717651715,
+      3140772621,
+      2407781327
+     ],
+     "times": {
+      "1009965641": "4",
+      "2095565695": "24",
+      "2407781327": "35",
+      "2566692615": "17",
+      "2717651715": "26",
+      "2829638276": "4",
+      "3140772621": "28",
+      "3270001687": "19",
+      "3731635960": "25",
+      "4204808176": "12"
+     },
+     "itemNotes": {
+      "2407781327": "Hoá khổng lồ giữa giao tranh, trâu hơn và làm địch xung quanh khó chịu.",
+      "2717651715": "Kéo dài hiệu lực chiêu và đồ, Kháng Cự Hơn Quỷ trụ lâu hơn.",
+      "2829638276": "Hồi máu rẻ khi lane bị cấu nhiều.",
+      "3270001687": "Dịch chuyển vào giao tranh hoặc thoát ra, kèm kháng đạn.",
+      "4204808176": "Gạt đòn thành công là hồi máu và trả đòn, gặp lane cận chiến thì rất ngon."
+     }
+    }
+   ],
+   "ability_order": [
+    2,
+    2,
+    1,
+    1,
+    0,
+    1,
+    3,
+    1,
+    3,
+    3,
+    3,
+    2,
+    2,
+    0,
+    0,
+    0
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-12T12:27:11.940139+00:00"
+  },
+  {
+   "id": "d56e8b61-83d7-493e-b9c3-a82d9af596ff",
+   "hero_id": 6,
+   "title": "Ai Đánh Tao Đê · Tank",
+   "summary": "Abrams kiểu \"ai đánh tao đê\": húc vào giữa trận, nện đất, đấm và gạt đòn trả lại sát thương. Tank lì đòn, càng bị đánh càng đấm đau.",
+   "notes": "Ý đồ: Bạn đứng đầu, ăn đòn thay team, rồi trả lại bằng nắm đấm. Gặp Là Tông để mở giao tranh, Cú Đập Chấn Động để giữ cụm, Kháng Cự Hơn Quỷ để lì, Hút Sự Sống để hồi. Mở Kháng Cự Hơn Quỷ hai cấp, dồn Gặp Là Tông lên tối đa trước, Cú Đập Chấn Động tiếp theo, rồi Kháng Cự Hơn Quỷ, Hút Sự Sống nâng cuối.\n\nĐi lane: Restorative Shot, Close Quarters, Melee Lifesteal rồi Melee Charge. Bắn hồi máu vào tướng, đấm là hồi, cú đấm mạnh kế tiếp đau hơn. Lane cứ húc, đấm, lùi, lặp lại.\n\nMốc sức mạnh: Rebuttal giữa trận là nửa của cặp bài trùng: đi với Counterspell, gạt đúng là hồi máu và trả lại sát thương, gần như gánh phần sát thương của bạn. Hunter's Aura quanh phút 19 là mốc quan trọng, nếu đủ tiền chạy thẳng món này thì bỏ qua Stalker. Cuối trận Berserker và Crushing Fists biến Abrams thành máy đấm.\n\nGiao tranh: Húc đứa đứng gần tường để ép nó vào tường, nện đất khi cả cụm đang tụ lại. Đứng giữa địch để ăn đòn, Berserker nhận đòn thành sát thương. Bị bắn nhiều thì Juggernaut hoặc Plated Armor, gặp nhiều tướng phép thì Spirit Resilience. Phantom Strike để bắt đứa máu giấy hoặc tướng bay.\n\nCombo & mẹo: Gặp Là Tông, Cú Đập Chấn Động, đấm mạnh có Melee Charge, rồi canh gạt đòn. Đối thủ lao vào bạn bằng đòn cận chiến hay chiêu là lúc Counterspell và Rebuttal tỏa sáng. Duration Extender và Superior Duration kéo dài Kháng Cự Hơn Quỷ cùng các món bật. Gặp nhiều đòn bắn thường và cận chiến thì Enduring Speed sau đó. Crushing Fists chỉ lên từ Melee Charge khi trận kéo rất dài.\n\nNâng kỹ năng: max Gặp Là Tông, rồi Cú Đập Chấn Động, rồi Kháng Cự Hơn Quỷ, rồi Hút Sự Sống.\nHết ô thì bán theo thứ tự: Restorative Shot, Close Quarters, Rebuttal.\nKhông nên mua: Bullet Resilience, Return Fire, Weapon Shielding, Spirit Shielding (thắng thấp hơn món cùng giá).\nBuild gốc: lystic (24.373 trận).\nSố liệu từ bản 26/11: 9,6% số trận của tướng dùng build này, thắng 52,7%.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      3862866912,
+      1342610602
+     ],
+     "imbue": {},
+     "items": [
+      3862866912,
+      1342610602,
+      1437614329,
+      26002154
+     ],
+     "times": {
+      "26002154": "9",
+      "1342610602": "5",
+      "1437614329": "5",
+      "3862866912": "2"
+     },
+     "itemNotes": {
+      "26002154": "Cú đấm mạnh kế tiếp đau hơn, đi sau cú húc là đối thủ bay màu nửa thanh.",
+      "1342610602": "Abrams luôn đứng sát mặt địch, súng tầm gần có thêm lực.",
+      "1437614329": "Đấm trúng là hồi máu, trụ lane không cần về nhà.",
+      "3862866912": "Bắn vào tướng để hồi máu, mở đầu mỗi pha đổi máu ở lane."
+     }
+    },
+    {
+     "h": 7,
+     "w": 5,
+     "x": 4,
+     "y": 0,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [
+      4204808176
+     ],
+     "imbue": {},
+     "items": [
+      98582110,
+      4204808176,
+      2971868509,
+      2481177645,
+      2951612397
+     ],
+     "times": {
+      "98582110": "10",
+      "2481177645": "19",
+      "2951612397": "21",
+      "2971868509": "15",
+      "4204808176": "12"
+     },
+     "itemNotes": {
+      "98582110": "Đánh gần là tạo vết thương, nhưng đủ tiền chạy thẳng Hunter's Aura thì bỏ qua.",
+      "2481177645": "Địch quanh bạn giảm kháng đạn và tốc bắn, tay đôi nhân đôi. Nên chạy sớm.",
+      "2951612397": "Phù phép vào Kháng Cự Hơn Quỷ để đứng lì lâu hơn.",
+      "2971868509": "Chiêu phép trúng là địch giảm kháng đạn, đấm và súng đều đau hơn.",
+      "4204808176": "Gạt đòn là hồi máu và trả lại sát thương, đi với Counterspell là combo rất khó chịu."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 0,
+     "id": "mid-surv",
+     "name": "Giữa trận: trâu & hồi máu",
+     "note": "Đủ trâu để vào giao tranh.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1235347618,
+      3270001687
+     ],
+     "times": {
+      "1235347618": "10",
+      "3270001687": "19"
+     },
+     "itemNotes": {
+      "1235347618": "Còn khỏe là có kháng đạn và sát thương, rẻ cho giữa trận.",
+      "3270001687": "Lướt thẳng kèm kháng đạn, nối cú húc hoặc thoát thân."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 7,
+     "id": "late",
+     "name": "Cuối trận: đồ chủ lực",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2717651715,
+      1414319208,
+      800008313,
+      1371725689
+     ],
+     "times": {
+      "800008313": "27",
+      "1371725689": "29",
+      "1414319208": "27",
+      "2717651715": "26"
+     },
+     "itemNotes": {
+      "800008313": "Đấm là hồi đạn và xé kháng đạn, lên từ Melee Charge khi trận kéo dài.",
+      "1371725689": "Dịch tới kéo mục tiêu xuống đất, chuyên bắt máu giấy hoặc tướng bay.",
+      "1414319208": "Bị đánh liên tục là sát thương súng tăng, đúng kiểu tank đứng giữa trận.",
+      "2717651715": "Kháng Cự Hơn Quỷ và mọi món bật đều kéo dài."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 4,
+     "y": 7,
+     "id": "late-surv",
+     "name": "Cuối trận: sống sót",
+     "note": "Trận kéo dài thì lên để không bị bắt chết.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2163598980,
+      1047818222
+     ],
+     "times": {
+      "1047818222": "26",
+      "2163598980": "25"
+     },
+     "itemNotes": {
+      "1047818222": "Rút ngắn mọi hiệu ứng bất lợi khi bị khống chế nhiều.",
+      "2163598980": "Đội địch nặng phép thì mua món này."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 8,
+     "y": 7,
+     "id": "alt",
+     "name": "Thay thế mạnh",
+     "note": "Thay thế tốt khi cuối trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3028234315
+     ],
+     "times": {
+      "3028234315": "35"
+     },
+     "itemNotes": {
+      "3028234315": "Ăn phép nặng là chiêu hồi nhanh hơn, có thêm cú húc."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 14,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1414025773,
+      951866250,
+      1955841979
+     ],
+     "times": {
+      "951866250": "35",
+      "1414025773": "26",
+      "1955841979": "35"
+     },
+     "itemNotes": {
+      "951866250": "Lên khi bị khống chế phép giữ chân liên tục.",
+      "1414025773": "Gạt chiêu đúng lúc là chặn trọn, đi cùng Rebuttal thì cực mạnh.",
+      "1955841979": "Chặn bớt cú dồn phép lớn tiếp theo."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 4,
+     "y": 14,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1250307611,
+      3491236900
+     ],
+     "times": {
+      "1250307611": "34",
+      "3491236900": "35"
+     },
+     "itemNotes": {
+      "1250307611": "Gặp tướng bắn thường và cận chiến thì rất mạnh.",
+      "3491236900": "Làm lệch đạn và chặn hiệu ứng trên đạn, khắc chế tướng bắn thường."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 8,
+     "y": 14,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      3731635960,
+      3357231760
+     ],
+     "times": {
+      "1644605047": "22",
+      "3357231760": "36",
+      "3731635960": "25"
+     },
+     "itemNotes": {
+      "1644605047": "Dính choáng là có lá chắn, sống qua pha khống chế đầu tiên.",
+      "3357231760": "Bật khi lao vào để không bị ngắt giữa pha húc và đấm.",
+      "3731635960": "Xóa hiệu ứng bất lợi để lao tiếp hoặc thoát."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 21,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2829638276,
+      1009965641,
+      3399065363,
+      2566692615,
+      3585132399,
+      2447176615,
+      1252627263,
+      3190916303,
+      395944548,
+      2095565695,
+      3140772621,
+      2407781327
+     ],
+     "times": {
+      "395944548": "22",
+      "1009965641": "4",
+      "1252627263": "20",
+      "2095565695": "24",
+      "2407781327": "35",
+      "2447176615": "20",
+      "2566692615": "17",
+      "2829638276": "4",
+      "3140772621": "28",
+      "3190916303": "22",
+      "3399065363": "17",
+      "3585132399": "19"
+     },
+     "itemNotes": {
+      "2407781327": "Hóa khổng lồ, vừa trâu vừa làm chậm cả cụm quanh bạn.",
+      "2447176615": "Gặp nhiều tướng bắn thường và cận chiến thì mua về sau để chống làm chậm.",
+      "3140772621": "Kháng đạn khi máu thấp, sống khi bị bắn tập trung.",
+      "3399065363": "Tốc chạy rẻ để xoay lane và đi roam."
+     }
+    }
+   ],
+   "ability_order": [
+    2,
+    2,
+    1,
+    1,
+    0,
+    1,
+    3,
+    1,
+    3,
+    3,
+    3,
+    2,
+    2,
+    0,
+    0,
+    0
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-12T12:27:11.08171+00:00"
+  },
+  {
+   "id": "1e5678e0-7fe6-4c52-bf85-84aa9a7e6d5b",
+   "hero_id": 6,
+   "title": "Một Chấp Mười Một · Tank",
+   "summary": "Abrams kiểu xe ủi biết đấm: húc đối thủ vào tường, nện đất choáng cả đám, rồi đứng lại đấm cận chiến cho tới khi chúng bay màu. Lối tank đánh tay, càng ăn đòn càng lì, một mình cân cả team là có thật.",
+   "notes": "Ý đồ: Lên Kháng Cự Hơn Quỷ hai điểm đầu cho lì đòn ở lane, sau đó max Gặp Là Tông, rồi tới Cú Đập Chấn Động. Đồ dồn vào đánh gần: súng tầm gần, cận chiến kèm hút máu, giảm kháng đạn của đối thủ. Spirit Snatch và Phantom Strike là hai món cốt lõi.\n\nĐi lane: Close Quarters cho súng đau khi đứng sát, có thể đổi sang hồi máu nếu lane khó. Melee Lifesteal cho cú đấm hồi máu, Melee Charge làm cú đánh mạnh đau thêm. Battle Vest mua mặc định. Cần dọn lính nhanh thì lấy Monster Rounds.\n\nMốc sức mạnh: Spirit Strike phút 9 và Hunter's Aura phút 19 xé kháng đạn cả đám đứng quanh mình. Stalker phút 10 và Bullet Resist Shredder phút 15 làm Abrams đánh gần cực rát. Spirit Snatch phút 22 cướp chỉ số đối thủ mỗi cú đấm, Phantom Strike phút 29 thì không đứa nào chạy thoát.\n\nGiao tranh: Abrams lao vào trước, húc đứa yếu nhất vào tường, nện Cú Đập Chấn Động vào chỗ đông nhất. Đứng giữa đội địch đổi máu, Kháng Cự Hơn Quỷ cho hồi lại từ dame vừa ăn. Hút Sự Sống khi máu tụt. Bị khống chế dồn dập thì rút một nhịp rồi vào lại.\n\nCombo & mẹo: Gặp Là Tông húc vào tường → đấm cận chiến mạnh kích Melee Charge và Spirit Strike → Cú Đập Chấn Động → Hút Sự Sống. Bật Colossus trước khi đấm để một cú là xong. Dispel Magic bấm trước khi hồi máu cho lượng hồi to. Phantom Strike dùng lên carry súng hoặc tướng bay. Đội địch từ ba carry súng trở lên thì Juggernaut biến đội mình thành bất khả chiến bại. Gặp phép thì Spirit Resilience sớm, rồi Witchmail hoặc Spellbreaker.\n\nNâng kỹ năng: max Gặp Là Tông, rồi Cú Đập Chấn Động, rồi Kháng Cự Hơn Quỷ, rồi Hút Sự Sống.\nHết ô thì bán theo thứ tự: Close Quarters, Bullet Resist Shredder, Stalker.\nKhông nên mua: Rusted Barrel, Crushing Fists (thắng thấp hơn món cùng giá).\nBuild gốc: Rumples 1v11 Abrams 11/27 (29.758 trận).\nSố liệu từ bản 26/11: 11,7% số trận của tướng dùng build này, thắng 51,1%.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      1342610602
+     ],
+     "imbue": {},
+     "items": [
+      1342610602,
+      1437614329,
+      26002154,
+      1235347618
+     ],
+     "times": {
+      "26002154": "9",
+      "1235347618": "10",
+      "1342610602": "5",
+      "1437614329": "5"
+     },
+     "itemNotes": {
+      "26002154": "Cú đánh cận chiến mạnh có thêm dame, đi sau cú húc là đối thủ mất nửa máu.",
+      "1235347618": "Món mua mặc định, kháng đạn và thêm sức súng khi còn nhiều máu.",
+      "1342610602": "Abrams luôn đứng sát, súng đau thêm khi ở gần mục tiêu.",
+      "1437614329": "Cú đấm kế tiếp hồi máu, đổi máu bằng tay ở lane rất lời."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 4,
+     "y": 0,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [
+      98582110,
+      2971868509
+     ],
+     "imbue": {},
+     "items": [
+      465043967,
+      98582110,
+      2971868509,
+      2481177645
+     ],
+     "times": {
+      "98582110": "10",
+      "465043967": "9",
+      "2481177645": "19",
+      "2971868509": "15"
+     },
+     "itemNotes": {
+      "98582110": "Đánh gần là gây vết thương và nhận thêm chỉ số, đúng sở trường của Abrams.",
+      "465043967": "Cú đấm thêm dame phép và giảm kháng phép mục tiêu.",
+      "2481177645": "Đứng giữa đám đông là giảm kháng đạn và tốc bắn của mọi đứa xung quanh.",
+      "2971868509": "Mỗi lần gây dame phép là xé kháng đạn đối thủ, giữ tới cuối trận."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 8,
+     "y": 0,
+     "id": "mid-surv",
+     "name": "Giữa trận: trâu & hồi máu",
+     "note": "Đủ trâu để vào giao tranh.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3633614685,
+      3270001687
+     ],
+     "times": {
+      "3270001687": "19",
+      "3633614685": "14"
+     },
+     "itemNotes": {
+      "3270001687": "Dịch chuyển kèm kháng đạn để vào hoặc thoát, bị làm chậm nhiều thì đổi món gỡ hiệu ứng.",
+      "3633614685": "Máu rẻ, Abrams cần thêm máu để đứng trước."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 7,
+     "id": "late",
+     "name": "Cuối trận: đồ chủ lực",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3190916303,
+      800008313,
+      1371725689
+     ],
+     "times": {
+      "800008313": "27",
+      "1371725689": "29",
+      "3190916303": "22"
+     },
+     "itemNotes": {
+      "800008313": "Đấm cận chiến hồi đạn và giảm kháng đạn đối thủ, đánh tay mạnh hơn hẳn.",
+      "1371725689": "Món cốt lõi mỗi trận, lao tới kéo carry súng hoặc tướng bay xuống đất.",
+      "3190916303": "Món cốt lõi: mỗi cú đấm cướp kháng phép và sức mạnh phép của đối thủ."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 3,
+     "y": 7,
+     "id": "late-surv",
+     "name": "Cuối trận: sống sót",
+     "note": "Trận kéo dài thì lên để không bị bắt chết.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2163598980,
+      2407781327
+     ],
+     "times": {
+      "2163598980": "25",
+      "2407781327": "35"
+     },
+     "itemNotes": {
+      "2163598980": "Gặp đội phép nặng thì mua sớm, tụt máu là có thêm kháng phép.",
+      "2407781327": "Bật trước khi đấm để hoá khổng lồ, một cú là đối thủ bay màu."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 6,
+     "y": 7,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3028234315,
+      951866250,
+      1955841979
+     ],
+     "times": {
+      "951866250": "35",
+      "1955841979": "35",
+      "3028234315": "35"
+     },
+     "itemNotes": {
+      "951866250": "Chặn một lần khống chế, không bị khoá trước khi kịp húc.",
+      "1955841979": "Gặp tướng phép dồn mạnh thì lên, chặn cú lớn đầu tiên.",
+      "3028234315": "Gặp đội phép gây dame đều thì rất hợp, ăn phép là chiêu hồi nhanh."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 7,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1250307611,
+      3491236900
+     ],
+     "times": {
+      "1250307611": "34",
+      "3491236900": "35"
+     },
+     "itemNotes": {
+      "1250307611": "Đội địch từ ba carry súng trở lên thì mua, cả đội lì như đá.",
+      "3491236900": "Làm lệch đạn và chặn hiệu ứng trên đạn, gặp carry súng quá mạnh thì lên."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 0,
+     "y": 14,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      1047818222,
+      3357231760
+     ],
+     "times": {
+      "1047818222": "26",
+      "1644605047": "22",
+      "3357231760": "36"
+     },
+     "itemNotes": {
+      "1047818222": "Gặp đội nhiều khống chế và đốt thì cực cần.",
+      "1644605047": "Bị gạt đòn hay câm lặng nhiều thì có khiên đỡ.",
+      "3357231760": "Bị khống chế liên tục hoặc cần tranh boss giữa thì mua."
+     }
+    },
+    {
+     "h": 10,
+     "w": 9,
+     "x": 3,
+     "y": 14,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3862866912,
+      1009965641,
+      2829638276,
+      4204808176,
+      2566692615,
+      3585132399,
+      1252627263,
+      395944548,
+      2095565695,
+      3731635960,
+      2717651715,
+      1414319208,
+      3140772621
+     ],
+     "times": {
+      "395944548": "22",
+      "1009965641": "4",
+      "1252627263": "20",
+      "1414319208": "27",
+      "2095565695": "24",
+      "2566692615": "17",
+      "2717651715": "26",
+      "2829638276": "4",
+      "3140772621": "28",
+      "3585132399": "19",
+      "3731635960": "25",
+      "3862866912": "2",
+      "4204808176": "12"
+     },
+     "itemNotes": {
+      "1009965641": "Lane cần dọn lính nhanh thì đổi món hồi máu lấy món này.",
+      "2095565695": "Đứng gần là súng đau hơn và đạn làm chậm, đối thủ khó thoát khỏi tầm đấm.",
+      "3731635960": "Bấm trước khi hồi máu để gỡ hiệu ứng, lượng hồi sau đó rất to."
+     }
+    }
+   ],
+   "ability_order": [
+    2,
+    2,
+    1,
+    1,
+    0,
+    1,
+    3,
+    1,
+    3,
+    3,
+    3,
+    2,
+    2,
+    0,
+    0,
+    0
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-12T12:27:10.862672+00:00"
+  }
+ ]
+}
