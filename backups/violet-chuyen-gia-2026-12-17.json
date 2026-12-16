@@ -1,0 +1,1516 @@
+{
+ "taken_at": "2026-12-16T17:55:44.297Z",
+ "count": 5,
+ "builds": [
+  {
+   "id": "ca00ac3e-94e7-4e70-814c-6e47ea562b4d",
+   "hero_id": 86,
+   "title": "★ Violet Phép · AP",
+   "summary": "Violet phép: lái đạn Mực Sống trúng tướng để hồi chiêu, vẽ Tranh Tĩnh Vật choáng và hút chỉ số, mở Cảnh Trừu Tượng câm lặng cả cụm địch. Ba khung Đầu, Giữa, Cuối trận, mua từ trái sang phải.",
+   "notes": "Ý đồ: Violet là pháp sư phép. Mỗi viên đạn Mực Sống trúng tướng giảm hồi chiêu mọi kỹ năng, nên build dồn vào lượt dùng (Extra Charge, Rapid Recharge), hồi chiêu và sức mạnh phép. Tranh Tĩnh Vật là chiêu bắt người: vẽ xong thì địch bị choáng, rơi bản phác thảo, nhặt được là có chỉ số vĩnh viễn.\n\nĐi lane: Restorative Shot, Extra Charge, Grit và Extra Spirit gần như ai cũng mua. Rusted Barrel giúp thắng đổi máu, Cold Front làm chậm để Tranh Tĩnh Vật vẽ đủ. Restorative Shot và Rusted Barrel là giỏ đỏ, hết ô thì bán.\n\nGiữa trận: Mystic Shot, Spirit Shielding và Improved Spirit khoảng phút 10–12. Rapid Recharge là món mua nhiều nhất, cố có trước phút 17. Weapon Shielding và Healbane để sống và chống hồi máu. Compress Cooldown phù phép vào Cảnh Trừu Tượng. Heroic Aura và Tankbuster cho cả team và cho sát thương chiêu.\n\nCuối trận: Boundless Spirit trước (nâng từ Improved Spirit), rồi Superior Cooldown, Spirit Burn, Arctic Blast (nâng từ Cold Front), Transcendent Cooldown. Trận kéo dài thì lên Spiritual Overflow (nâng từ Spirit Lifesteal) và Diviner's Kevlar.\n\nGiao tranh: đứng sau, lái Mực Sống trúng tướng để hồi chiêu nhanh. Vẽ Tranh Tĩnh Vật lên đứa đứng lẻ hoặc đứa đang bị team bắt. Mở Cảnh Trừu Tượng giữa cụm địch: đồng minh trong vòng có thêm sức mạnh phép, địch bước ra thì bị câm lặng và làm chậm. Nhập Tâm dùng để mở đường cho team trượt vào hoặc rút lui.\n\nNâng kỹ năng: mở Mực Sống và lên cấp 1, mở Tranh Tĩnh Vật và lên cấp 1, mở Nhập Tâm, Mực Sống cấp 2, mở Cảnh Trừu Tượng, max Mực Sống. Sau đó max Cảnh Trừu Tượng, max Tranh Tĩnh Vật, cuối cùng max Nhập Tâm.\nHết ô thì bán theo thứ tự: Restorative Shot, Rusted Barrel, Heroic Aura, Weapon Shielding.\nKhông nên mua: Disarming Hex (23% số trận, thắng thấp hơn rõ), Warp Stone, Slowing Hex, Knockdown, Decay, Battle Vest (rank cao thắng thấp hơn rõ), Counterspell, Radiant Regeneration.\nSố liệu từ bản 26/11: trận rank Phantom trở lên, gom từ 5 lối Violet cũ.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đầu trận",
+     "note": "Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      3862866912,
+      2922054143
+     ],
+     "imbue": {},
+     "items": [
+      3862866912,
+      3776945997,
+      1672893796,
+      968099481,
+      2922054143,
+      1976391348
+     ],
+     "itemNotes": {
+      "968099481": "Sức mạnh phép cho Mực Sống và Tranh Tĩnh Vật. Sau nâng lên Improved Spirit.",
+      "1672893796": "Bấm lấy lá chắn khi bị dồn ở lane. Sau nâng lên Spirit Shielding.",
+      "1976391348": "Làm chậm cả cụm, giữ địch đứng yên cho Tranh Tĩnh Vật vẽ xong. Sau nâng lên Arctic Blast.",
+      "2922054143": "Giảm tốc độ bắn và kháng đạn của đứa đi lane cùng, thắng đổi máu dễ hơn. Hết ô thì bán.",
+      "3776945997": "Thêm một lượt Mực Sống để cấu máu liên tục. Gần như ai cũng mua, sau nâng lên Rapid Recharge.",
+      "3862866912": "Viên đạn kế tiếp hồi máu, đổi máu ở lane mà không cần về nhà. Hết ô thì bán đầu tiên."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 7,
+     "id": "mid",
+     "name": "Giữa trận",
+     "note": "Mua từ trái sang phải. Rapid Recharge cố có trước phút 17, Compress Cooldown phù phép vào Cảnh Trừu Tượng.",
+     "sell": [],
+     "imbue": {
+      "380806748": 3
+     },
+     "items": [
+      395867183,
+      112198670,
+      7409189,
+      805079544,
+      2603935618,
+      787198704,
+      380806748,
+      876563814,
+      2108215830,
+      2121044373
+     ],
+     "itemNotes": {
+      "7409189": "Nâng từ Extra Spirit: thêm sức mạnh phép, sau nâng lên Boundless Spirit.",
+      "112198670": "Nâng từ Grit: tự có lá chắn và kháng phép khi bị dồn chiêu.",
+      "380806748": "Phù phép vào Cảnh Trừu Tượng để chiêu cuối hồi nhanh hơn. Sau nâng lên Superior Cooldown.",
+      "395867183": "Phát bắn kế tiếp gây thêm sát thương phép, cộng thêm vào loạt đạn Mực Sống. Món ít khi bán.",
+      "787198704": "Nâng từ Extra Charge: Mực Sống có thêm lượt và nạp lượt nhanh hơn. Món mua nhiều nhất của Violet.",
+      "805079544": "Lá chắn và kháng đạn khi bị tướng súng bắn, đỡ cho Violet máu giấy.",
+      "876563814": "Chiêu trúng địch là hồi máu, đứng lâu trong giao tranh. Sau có thể nâng lên Spiritual Overflow.",
+      "2108215830": "Tăng kháng đạn, tốc chạy và tốc độ bắn cho cả team đứng gần, đẩy đường cũng nhanh hơn.",
+      "2121044373": "Chiêu gây nhiều sát thương thì đánh thêm theo máu hiện tại của địch, bỏ qua kháng phép.",
+      "2603935618": "Sát thương phép làm địch giảm hồi máu, hạ được tướng thì hồi lại nhiều máu."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 14,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền là mua ngay, trái sang phải. Khung này đủ cho trận 35–40 phút.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2519598785,
+      3261353684,
+      343572757,
+      3812615317,
+      915014646
+     ],
+     "itemNotes": {
+      "343572757": "Dồn đủ sát thương phép là địch nổ, cháy và bị giảm hồi máu. Món bậc 4 thắng cao nhất của Violet.",
+      "915014646": "Nâng từ Superior Cooldown: chiêu và cả trang bị hồi nhanh hơn nữa.",
+      "2519598785": "Nâng từ Improved Spirit: tăng sức mạnh phép theo phần trăm, mọi chiêu đều đau hơn.",
+      "3261353684": "Nâng từ Compress Cooldown: mọi chiêu hồi nhanh hơn.",
+      "3812615317": "Nâng từ Cold Front: đóng băng rồi làm chậm cả cụm, mở giao tranh cho Tranh Tĩnh Vật."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 21,
+     "id": "alt",
+     "name": "Trận dài",
+     "note": "Trận kéo dài, đã mua hết khung Cuối trận thì lên tiếp các món này. Hết ô thì bán món giỏ đỏ.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2226497419,
+      2820116164
+     ],
+     "itemNotes": {
+      "2226497419": "Nâng từ Spirit Lifesteal: đạn trúng tướng tích sức mạnh phép, tốc bắn và hút máu phép.",
+      "2820116164": "Mở Cảnh Trừu Tượng là có lá chắn 1.000 và thêm sức mạnh phép, thắng cao hơn rõ dù ít người mua."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 28,
+     "id": "spiritres",
+     "name": "Chống phép",
+     "note": "Địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2163598980,
+      2533252781
+     ],
+     "itemNotes": {
+      "2163598980": "Kháng phép lớn, dưới nửa máu được thêm kháng phép.",
+      "2533252781": "Bấm để miễn sát thương một lúc rồi được thêm sức mạnh phép, kháng phép và tốc chạy."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 3,
+     "y": 28,
+     "id": "cleanse",
+     "name": "Chống khống chế",
+     "note": "Bị choáng, trói, làm chậm liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      951866250,
+      3731635960
+     ],
+     "itemNotes": {
+      "951866250": "Nâng từ Reactive Barrier: lần khống chế kế tiếp tự giải, kèm lá chắn và chiêu hồi nhanh hơn.",
+      "1644605047": "Bị choáng, trói, câm lặng là có lá chắn ngay. Sau nâng lên Indomitable.",
+      "3731635960": "Bấm để xoá hiệu ứng xấu (trừ chiêu cuối), được hồi máu và tốc chạy."
+     }
+    }
+   ],
+   "ability_order": [
+    0,
+    0,
+    2,
+    2,
+    1,
+    0,
+    3,
+    0,
+    3,
+    3,
+    3,
+    2,
+    2,
+    1,
+    1,
+    1
+   ],
+   "is_published": true
+  },
+  {
+   "id": "e1ece6e6-1d74-487a-be3e-b6fc268ea528",
+   "hero_id": 86,
+   "title": "Scribblenauts Gameplay!!! · AP",
+   "summary": "Violet cầm cọ vẽ mực khắp chiến trường, nhìn chằm chằm một đứa để phác thảo nó, rồi trùm cả đội địch trong bức tranh trừu tượng. Lối phép xoay chiêu liên tục, vừa cấu vừa tự hồi.",
+   "notes": "Ý đồ: Tranh Tĩnh Vật lấy hai điểm đầu, chọn một tướng làm người mẫu và gây sát thương chừng nào còn nhìn vào nó. Mực Sống được max tiếp theo, trúng nhiều là chiêu về sớm hơn. Nhập Tâm kéo cọ lướt đi và để lại vệt mực cho đồng minh trượt xa, Cảnh Trừu Tượng che tầm nhìn và tăng sức đồng minh bên trong. Đồ dồn vào phép, hồi máu và giảm hồi chiêu.\n\nĐi lane: High-Velocity Rounds cho Mực Sống dễ trúng, ăn linh hồn ngon. Mystic Regeneration hồi máu mỗi khi chiêu dính tướng. Extra Spirit làm mực, cọ, phác thảo và cả lượng hồi đều to lên. Extra Charge thêm một lượt mực để cấu.\n\nMốc sức mạnh: Mystic Shot phút 12 cho viên đạn sau mực thêm sát thương phép. Radiant Regeneration phút 16 làm mỗi lần bấm chiêu là hồi máu và chạy nhanh. Tankbuster với Compress Cooldown quanh phút 21 đến 24 là lúc Violet đánh tank cũng đau.\n\nGiao tranh: Đứng tuyến giữa, chọn carry hoặc kẻ đang lao vào làm người mẫu rồi giữ tầm nhìn vào nó. Mực Sống cấu và chặn đường. Cảnh Trừu Tượng thả khi đội mình chuẩn bị lao vào, địch bên trong mất tầm nhìn còn đồng minh được tăng sức.\n\nCombo & mẹo: Tranh Tĩnh Vật lên mục tiêu, xả Mực Sống, bắn viên Mystic Shot, Nhập Tâm để đổi chỗ, rồi Cảnh Trừu Tượng mở giao tranh. Compress Cooldown gắn vào Cảnh Trừu Tượng cho bức tranh ra thường xuyên. Witchmail cực hợp khi Mực Sống đã max vì chiêu gần như luôn sẵn. Toxic Bullets là món cắt hồi tốt. Gặp Vindicta hay Drifter dí thì Dispel Magic hoặc Counterspell, gặp phép dồn thì Spirit Resilience.\n\nNâng kỹ năng: max Mực Sống, rồi Tranh Tĩnh Vật, rồi Cảnh Trừu Tượng, rồi Nhập Tâm.\nKhông nên mua: Metal Skin, Plated Armor, Unstoppable (thắng thấp hơn món cùng giá).\nBuild gốc: Scribblenauts Gameplay!!! (7.677 trận).\nSố liệu từ bản 26/11: 5,4% số trận của tướng dùng build này, thắng 50,3%.",
+   "item_groups": [
+    {
+     "h": 10,
+     "w": 3,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      968099481,
+      1439347412,
+      3776945997,
+      3077079169,
+      2064029594
+     ],
+     "times": {
+      "968099481": "6",
+      "1439347412": "6",
+      "2064029594": "9",
+      "3077079169": "7",
+      "3776945997": "6"
+     },
+     "itemNotes": {
+      "968099481": "Mực, cọ, phác thảo và lượng hồi từ Tranh Tĩnh Vật đều to lên.",
+      "1439347412": "Chiêu dính tướng là hồi máu, trụ lane bằng chính những cú cấu.",
+      "2064029594": "Thêm sát thương súng lên kẻ còn nhiều máu, mở đầu pha đổi máu.",
+      "3077079169": "Đạn bay nhanh, Mực Sống dễ trúng và ăn linh hồn ở lane ngon hơn.",
+      "3776945997": "Thêm một lượt Mực Sống, trúng nhiều là chiêu về sớm hơn."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 3,
+     "y": 0,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương chiêu",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      7409189,
+      395867183,
+      1998374645,
+      2947183272,
+      2081037738,
+      2121044373
+     ],
+     "times": {
+      "7409189": "11",
+      "395867183": "12",
+      "1998374645": "12",
+      "2081037738": "22",
+      "2121044373": "24",
+      "2947183272": "16"
+     },
+     "itemNotes": {
+      "7409189": "Thêm phép cho mọi chiêu, nền cho Boundless Spirit.",
+      "395867183": "Viên đạn sau mực thêm sát thương phép, cấu rẻ mà đau.",
+      "1998374645": "Chiêu đủ đau là nổ thêm, nền cho Tankbuster.",
+      "2081037738": "Mực chạm đâu là trừ kháng phép, chiêu sau và đồng đội đều đau hơn.",
+      "2121044373": "Gặp tướng nhiều máu thì cần, sát thương xuyên kháng phép.",
+      "2947183272": "Mỗi lần bấm chiêu là hồi máu và chạy nhanh, Violet bấm liên tục nên rất lời."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 6,
+     "y": 0,
+     "id": "mid-cdr",
+     "name": "Giữa trận: hồi chiêu & tầm chiêu",
+     "note": "Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      787198704,
+      380806748
+     ],
+     "times": {
+      "380806748": "21",
+      "787198704": "19"
+     },
+     "itemNotes": {
+      "380806748": "Gắn vào Cảnh Trừu Tượng để bức tranh ra thường xuyên hơn.",
+      "787198704": "Thêm lượt Mực Sống để vừa cấu vừa chặn đường, tác giả giờ ít mua hơn."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 9,
+     "y": 0,
+     "id": "mid-surv",
+     "name": "Giữa trận: trâu & hồi máu",
+     "note": "Đủ trâu để vào giao tranh.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2566692615,
+      2603935618,
+      3970837787,
+      876563814
+     ],
+     "times": {
+      "876563814": "18",
+      "2566692615": "15",
+      "2603935618": "15",
+      "3970837787": "16"
+     },
+     "itemNotes": {
+      "876563814": "Phác thảo, vệt cọ và mực đều hút máu chút ít.",
+      "2566692615": "Tăng lượng hồi máu, đi cùng Mystic Regeneration và các món hút máu.",
+      "2603935618": "Gặp đội hồi máu thì lên, mực trúng là cắt hồi.",
+      "3970837787": "Lane phép mà đối thủ ít dồn súng thì mua, còn khoẻ là có phép và giảm hồi chiêu."
+     }
+    },
+    {
+     "h": 7,
+     "w": 6,
+     "x": 0,
+     "y": 10,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3261353684,
+      2163598980,
+      2519598785,
+      2226497419,
+      3005970438,
+      343572757
+     ],
+     "times": {
+      "343572757": "34",
+      "2163598980": "28",
+      "2226497419": "31",
+      "2519598785": "29",
+      "3005970438": "33",
+      "3261353684": "26"
+     },
+     "itemNotes": {
+      "343572757": "Nổ thêm và cắt hồi, có thể lùi lại để mua đồ sống sót trước.",
+      "2163598980": "Gặp đội phép nhiều thì mua, máu thấp có thêm kháng phép.",
+      "2226497419": "Bắn trúng tướng để tích tốc bắn, phép và hút máu phép.",
+      "2519598785": "Mốc phép cuối trận, cả sát thương lẫn hồi máu đều to theo.",
+      "3005970438": "Tranh Tĩnh Vật gây sát thương liên tục nên chồng khuếch đại rất nhanh.",
+      "3261353684": "Cả bộ chiêu cần giảm hồi chiêu, mực lại càng nhiều lượt."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 6,
+     "y": 10,
+     "id": "alt",
+     "name": "Thay thế mạnh",
+     "note": "Thay thế tốt khi cuối trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      395944548,
+      2717651715
+     ],
+     "times": {
+      "395944548": "23",
+      "2717651715": "28"
+     },
+     "itemNotes": {
+      "395944548": "Đều đặn đốt hai kẻ địch gần nhất, thêm sát thương nền.",
+      "2717651715": "Cảnh Trừu Tượng và các chiêu khác kéo dài hơn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 10,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3696726732
+     ],
+     "times": {
+      "3696726732": "26"
+     },
+     "itemNotes": {
+      "3696726732": "Món cắt hồi rất tốt, đạn còn gây chảy máu."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 17,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      112198670,
+      951866250,
+      3028234315
+     ],
+     "times": {
+      "112198670": "13",
+      "951866250": "36",
+      "3028234315": "39"
+     },
+     "itemNotes": {
+      "112198670": "Lá chắn khi bị dồn phép, lane gặp tướng phép thì lấy.",
+      "951866250": "Chặn khống chế tầm xa, đa số trận đều nên có.",
+      "3028234315": "Mực Sống đã max thì chiêu gần như luôn sẵn, món này càng làm chiêu về sớm."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 4,
+     "y": 17,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      805079544
+     ],
+     "times": {
+      "805079544": "15"
+     },
+     "itemNotes": {
+      "805079544": "Lane gặp súng thì có lá chắn khi bị bắn dồn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 8,
+     "y": 17,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      1047818222,
+      1662311306
+     ],
+     "times": {
+      "1047818222": "30",
+      "1644605047": "19",
+      "1662311306": "34"
+     },
+     "itemNotes": {
+      "1047818222": "Đội địch nhiều khống chế và hiệu ứng thì mua.",
+      "1644605047": "Hay bị khống chế thì có lá chắn mỗi lần dính, nền cho Indomitable.",
+      "1662311306": "Xoá hiệu ứng bất lợi và cho lá chắn, cứu mình hoặc đồng đội."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 24,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3862866912,
+      2829638276,
+      3270001687,
+      3812615317,
+      2061878743,
+      334300056,
+      1414025773,
+      3731635960,
+      1193964439,
+      915014646,
+      2820116164
+     ],
+     "times": {
+      "334300056": "24",
+      "915014646": "32",
+      "1193964439": "28",
+      "1414025773": "25",
+      "2061878743": "24",
+      "2820116164": "34",
+      "2829638276": "5",
+      "3270001687": "23",
+      "3731635960": "27",
+      "3812615317": "24",
+      "3862866912": "2"
+     },
+     "itemNotes": {
+      "915014646": "Khi có từ hai ba món bấm trở lên thì rất đáng.",
+      "1414025773": "Gạt chiêu nguy hiểm đoán trước được, chọn món này hoặc Dispel Magic.",
+      "2820116164": "Dùng chiêu cuối là có lá chắn và phép tạm thời, đứng giữa bức tranh lì hơn.",
+      "3731635960": "Bị Vindicta, Drifter hay tướng hiệu ứng dí liên tục thì cần."
+     }
+    }
+   ],
+   "ability_order": [
+    2,
+    2,
+    0,
+    0,
+    1,
+    0,
+    3,
+    0,
+    2,
+    2,
+    1,
+    3,
+    3,
+    3,
+    1,
+    1
+   ],
+   "is_published": false
+  },
+  {
+   "id": "20f0a2e7-d04b-43c5-9a85-888911c57a54",
+   "hero_id": 86,
+   "title": "Build Hứa Hẹn 3000 Năm · AP",
+   "summary": "Violet vẩy Mực Sống liên tục, trúng phát nào là chiêu với đồ hồi nhanh phát đó, rồi vẽ chân dung đối thủ cho tới khi họ choáng váng. Lối phép họa sĩ, cọ không lúc nào ngơi tay.",
+   "notes": "Ý đồ: Lối này xây quanh Mực Sống: bắn trúng là giảm hồi chiêu cả kỹ năng lẫn trang bị. Vì vậy Violet mua nhiều đồ kích hoạt như khiên, Guardian Ward, Divine Barrier để cứ thế bấm liên tục. Nâng: Mực Sống hai điểm, Tranh Tĩnh Vật hai điểm, Nhập Tâm, rồi max Mực Sống, tiếp theo Cảnh Trừu Tượng, Tranh Tĩnh Vật, cuối cùng Nhập Tâm.\n\nĐi lane: Restorative Shot cho chút hồi máu, Mực Sống cũng kích được. Grit là món rẻ ghép lên hai món xanh chính. Extra Charge thêm lượt mực, Extra Spirit cho mọi chiêu và cả lượng hồi từ Tranh Tĩnh Vật. Bị ép mới cần Extra Regen.\n\nMốc sức mạnh: Mystic Shot phút 12 kích gần như liên tục nhờ Mực Sống giảm hồi, món vàng đáng tiền nhất. Spirit Shielding phút 13 hợp Violet bậc nhất. Rapid Recharge phút 19 cho đủ lượt mực vừa cấu vừa vẽ chặn đường. Tankbuster phút 24 thêm sát thương xuyên kháng.\n\nGiao tranh: Đứng hàng giữa, bắn mực mở giao tranh rồi chọn người mẫu cho Tranh Tĩnh Vật, cứ nhìn là họ chịu sát thương. Mục tiêu là carry địch. Cảnh Trừu Tượng che tầm nhìn và buff đồng minh, kẻ địch rời vòng sẽ bị phạt. Bị bắt lúc đang vẽ thì Warp Stone thoát.\n\nCombo & mẹo: Bắn Mực Sống mở đầu, Tranh Tĩnh Vật lên mục tiêu để vẽ xong là choáng, thả Cảnh Trừu Tượng, rồi bắn mực tiếp để các món hồi lại. Tác giả mách: ném Guardian Ward liên tục mỗi khi hồi xong, mực trúng là nó lại sẵn. Compress Cooldown nên dành cho Cảnh Trừu Tượng. Gặp carry súng như Paige thì Rusted Barrel lên Disarming Hex, gặp Rem, Abrams thì Healbane.\n\nNâng kỹ năng: max Mực Sống, rồi Cảnh Trừu Tượng, rồi Tranh Tĩnh Vật, rồi Nhập Tâm.\nHết ô thì bán theo thứ tự: Extra Regen, Restorative Shot.\nKhông nên mua: Disarming Hex, Metal Skin, Bullet Resilience, Arctic Blast, Unstoppable, Plated Armor (thắng thấp hơn món cùng giá).\nBuild gốc: The Violet build that was promised 3000 years ago. (8.445 trận).\nSố liệu từ bản 26/11: 5,9% số trận của tướng dùng build này, thắng 48,6%.",
+   "item_groups": [
+    {
+     "h": 10,
+     "w": 3,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      3862866912,
+      2829638276
+     ],
+     "imbue": {},
+     "items": [
+      3862866912,
+      2829638276,
+      968099481,
+      1672893796,
+      3776945997
+     ],
+     "times": {
+      "968099481": "6",
+      "1672893796": "6",
+      "2829638276": "5",
+      "3776945997": "6",
+      "3862866912": "2"
+     },
+     "itemNotes": {
+      "968099481": "Mực, cọ, phác thảo và cả hồi máu đều ăn theo AP.",
+      "1672893796": "Khiên rẻ, ghép lên hai món xanh chính, mực trúng là nó hồi nhanh.",
+      "2829638276": "Hồi máu rẻ, chỉ mua khi bị ép.",
+      "3776945997": "Thêm lượt Mực Sống, trúng nhiều là giảm hồi chiêu nhiều.",
+      "3862866912": "Chút hồi máu cho lane, Mực Sống cũng kích được."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 3,
+     "y": 0,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương chiêu",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2922054143,
+      2064029594,
+      7409189,
+      395867183,
+      1998374645,
+      2061878743
+     ],
+     "times": {
+      "7409189": "11",
+      "395867183": "12",
+      "1998374645": "12",
+      "2061878743": "24",
+      "2064029594": "9",
+      "2922054143": "7"
+     },
+     "itemNotes": {
+      "7409189": "Thêm AP cho mọi chiêu.",
+      "395867183": "Mực Sống giảm hồi nên kích liên tục. Món vàng đáng tiền nhất.",
+      "1998374645": "Chiêu đủ nặng là nổ thêm, mảnh lên Tankbuster.",
+      "2061878743": "Tước súng carry đối thủ và giảm kháng đạn, gặp đội súng mạnh thì giữ.",
+      "2064029594": "Thêm sát thương súng và AP, muốn lên nhanh đồ phép thì bỏ.",
+      "2922054143": "Chĩa vào carry súng như Paige để nó bắn chậm và ăn đạn đau hơn."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 6,
+     "y": 0,
+     "id": "mid-cdr",
+     "name": "Giữa trận: hồi chiêu & tầm chiêu",
+     "note": "Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      787198704,
+      380806748
+     ],
+     "times": {
+      "380806748": "21",
+      "787198704": "19"
+     },
+     "itemNotes": {
+      "380806748": "Dành cho Cảnh Trừu Tượng để có ult dày hơn.",
+      "787198704": "Đủ lượt mực để vừa cấu vừa vẽ chặn đường."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 9,
+     "y": 0,
+     "id": "mid-surv",
+     "name": "Giữa trận: trâu & hồi máu",
+     "note": "Đủ trâu để vào giao tranh.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      112198670,
+      805079544,
+      857669956,
+      1644605047
+     ],
+     "times": {
+      "112198670": "13",
+      "805079544": "15",
+      "857669956": "17",
+      "1644605047": "19"
+     },
+     "itemNotes": {
+      "112198670": "Bị dồn phép là có khiên, một trong những món xanh hợp Violet nhất.",
+      "805079544": "Có khiên khi bị bắn dồn, Haze hay Wraith xả lúc bạn đang vẽ thì mua.",
+      "857669956": "Khiên và tốc chạy cho đồng đội, mực trúng là bấm tiếp được ngay.",
+      "1644605047": "Ghép từ Grit và lên được Indomitable, món xanh hay mua nhất."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 10,
+     "id": "late",
+     "name": "Cuối trận: đồ chủ lực",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2121044373,
+      3261353684,
+      2519598785,
+      915014646
+     ],
+     "times": {
+      "915014646": "32",
+      "2121044373": "24",
+      "2519598785": "29",
+      "3261353684": "26"
+     },
+     "itemNotes": {
+      "915014646": "Giảm hồi cả chiêu lẫn đồ, cộng Mực Sống là gần như lúc nào cũng có chiêu.",
+      "2121044373": "Thêm sát thương xuyên kháng phép cho cả bộ chiêu.",
+      "2519598785": "AP lớn cuối trận, cả sát thương lẫn hồi máu to theo.",
+      "3261353684": "Cả bộ chiêu cần giảm hồi, chưa sẵn ult trước giao tranh thì mua ngay."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 4,
+     "y": 10,
+     "id": "late-surv",
+     "name": "Cuối trận: sống sót",
+     "note": "Trận kéo dài thì lên để không bị bắt chết.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3270001687,
+      1662311306
+     ],
+     "times": {
+      "1662311306": "34",
+      "3270001687": "23"
+     },
+     "itemNotes": {
+      "1662311306": "Giải và che khiên cho carry bị bắt, mực bắn liên tục để nó hồi nhanh.",
+      "3270001687": "Dịch chuyển ngắn kèm kháng đạn, đường thoát khi bị bắt lúc đang vẽ."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 8,
+     "y": 10,
+     "id": "alt",
+     "name": "Thay thế mạnh",
+     "note": "Thay thế tốt khi cuối trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      395944548,
+      2717651715
+     ],
+     "times": {
+      "395944548": "23",
+      "2717651715": "28"
+     },
+     "itemNotes": {
+      "395944548": "Đốt đều hai đứa gần nhất, hợp đứng giữa vòng Cảnh Trừu Tượng.",
+      "2717651715": "Vòng mực và buff cho đồng đội kéo dài hơn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 17,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2603935618,
+      3696726732,
+      343572757
+     ],
+     "times": {
+      "343572757": "34",
+      "2603935618": "15",
+      "3696726732": "26"
+     },
+     "itemNotes": {
+      "343572757": "Cả bộ chiêu đều kích được, có luôn cắt hồi máu.",
+      "2603935618": "Gặp Rem, Abrams hay đội hồi máu thì mua.",
+      "3696726732": "Cắt hồi bằng đạn, hợp khi bắn súng nhiều."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 4,
+     "y": 17,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      951866250,
+      1955841979,
+      3028234315
+     ],
+     "times": {
+      "951866250": "36",
+      "1955841979": "38",
+      "3028234315": "39"
+     },
+     "itemNotes": {
+      "951866250": "Chặn khống chế tầm xa, mà Mực Sống lại giảm hồi của nó.",
+      "1955841979": "Chặn một cú burst phép lớn, gặp Grey Talon, Lash thì lấy.",
+      "3028234315": "Ăn đòn phép là giảm hồi chiêu, cộng Mực Sống thì chiêu gần như luôn sẵn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 8,
+     "y": 17,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3731635960,
+      1047818222
+     ],
+     "times": {
+      "1047818222": "30",
+      "3731635960": "27"
+     },
+     "itemNotes": {
+      "1047818222": "Đội địch nhiều khống chế và định lên Unstoppable thì mua trước.",
+      "3731635960": "Bị Vindicta, Drifter dí hiệu ứng liên tục thì cần, giải xong vẽ tiếp."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 24,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3077079169,
+      2566692615,
+      2947183272,
+      3970837787,
+      2081037738,
+      3812615317,
+      334300056,
+      2163598980,
+      1193964439,
+      2226497419,
+      3005970438,
+      2820116164
+     ],
+     "times": {
+      "334300056": "24",
+      "1193964439": "28",
+      "2081037738": "22",
+      "2163598980": "28",
+      "2226497419": "31",
+      "2566692615": "15",
+      "2820116164": "34",
+      "2947183272": "16",
+      "3005970438": "33",
+      "3077079169": "7",
+      "3812615317": "24",
+      "3970837787": "16"
+     },
+     "itemNotes": {
+      "2081037738": "Mực chạm đâu là trừ kháng phép ở đó, cả đội ăn theo.",
+      "2163598980": "Gặp đội phép nhiều thì lấy.",
+      "2226497419": "Tốc bắn, AP và hút máu phép, hợp khi muốn đánh kèm súng.",
+      "3005970438": "Tranh Tĩnh Vật gây sát thương liên tục nên cộng dồn rất nhanh.",
+      "3077079169": "Đạn bay nhanh, dễ trúng Mực Sống và last hit ở lane."
+     }
+    }
+   ],
+   "ability_order": [
+    0,
+    0,
+    2,
+    2,
+    1,
+    0,
+    3,
+    0,
+    3,
+    3,
+    3,
+    2,
+    2,
+    1,
+    1,
+    1
+   ],
+   "is_published": false
+  },
+  {
+   "id": "d9dc9cc6-8426-4649-a5e7-776b9e353d93",
+   "hero_id": 86,
+   "title": "Đẳng Cấp Họa Nô",
+   "summary": "Violet lối Mực Sống: bắn mực như súng máy để chiêu và đồ hồi liên tục, đóng băng cả nhóm rồi vẽ choáng từng đứa. Lối phép khống chế, Warp Stone gần như không bao giờ hết hồi.",
+   "notes": "Ý đồ: Mực Sống nâng trước, trúng là cắt hồi chiêu cả chiêu lẫn đồ bấm. Vì vậy lối này nhồi nhiều đồ bấm: khiên, Mystic Shot, Cold Front, Warp Stone, Disarming Hex. Mực càng trúng nhiều, các nút bấm càng về nhanh.\n\nĐi lane: Restorative Shot giữ máu, mực cũng kích được. Gặp tướng súng mạnh thì Rusted Barrel chĩa vào carry của họ. Grit là khiên rẻ, Extra Charge cho thêm lượt mực, Extra Spirit cho mọi thứ đau hơn.\n\nMốc sức mạnh: Cold Front phút 10 làm chậm diện rộng nối vào Tranh Tĩnh Vật. Mystic Shot phút 13 là món đáng tiền nhất vì mực cắt hồi nên kích liên tục. Arctic Blast phút 24 là cú tăng dame lớn nhất, địch bị giữ chân nên mực dễ trúng.\n\nGiao tranh: Đứng tầm trung, mở bằng mực, đóng băng cụm địch, rồi vẽ đứa không thoát được. Cảnh Trừu Tượng thả cùng Arctic Blast là gần như không ai chạy được. Bị bắt lúc đang vẽ thì Warp Stone thoát, mực làm nó hồi rất nhanh.\n\nCombo & mẹo: Bắn mực trước khi giao tranh bắt đầu để có lượt bắn tiếp ngay sau khi vẽ choáng. Arctic Blast, Tranh Tĩnh Vật, Mystic Shot, mực, rồi Cảnh Trừu Tượng. Compress Cooldown phù phép vào Cảnh Trừu Tượng. Gặp đội súng mạnh thì giữ Disarming Hex, gặp tướng phép thì Silence Wave. Ethereal Shift né burst hay ult, mực giúp nó về kịp lần hai.\n\nNâng kỹ năng: max Mực Sống, rồi Cảnh Trừu Tượng, rồi Tranh Tĩnh Vật, rồi Nhập Tâm.\nHết ô thì bán theo thứ tự: Restorative Shot.\nKhông nên mua: Arctic Blast, Slowing Hex, Disarming Hex, Decay (thắng thấp hơn món cùng giá).\nBuild gốc: E (95.279 trận).\nSố liệu 30 ngày: 13,2% số trận của tướng dùng build này, thắng 46,6%.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 5,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane (0–8′)",
+     "note": "Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      3862866912
+     ],
+     "imbue": {},
+     "items": [
+      3862866912,
+      2922054143,
+      1672893796,
+      3776945997,
+      968099481
+     ],
+     "times": {
+      "968099481": "7",
+      "1672893796": "5",
+      "2922054143": "4",
+      "3776945997": "6",
+      "3862866912": "2"
+     },
+     "itemNotes": {
+      "968099481": "Mực, cọ và phác thảo đều ăn theo AP.",
+      "1672893796": "Khiên rẻ, mực trúng là khiên về nhanh. Violet hợp mọi đồ khiên.",
+      "2922054143": "Lane gặp tướng súng mạnh thì chĩa vào carry: bắn chậm và ăn đạn đau hơn.",
+      "3776945997": "Thêm một lượt mực, trúng nhiều hơn là các nút bấm về nhanh hơn.",
+      "3862866912": "Chút hồi máu cho lane, mực cũng kích được."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 5,
+     "y": 0,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương chiêu",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1976391348,
+      7409189,
+      395867183
+     ],
+     "times": {
+      "7409189": "10",
+      "395867183": "13",
+      "1976391348": "10"
+     },
+     "itemNotes": {
+      "7409189": "AP cho mọi chiêu, bậc giữa trước Boundless Spirit.",
+      "395867183": "Mực cắt hồi nên bấm được liên tục, món vàng đáng tiền nhất của lối.",
+      "1976391348": "Làm chậm diện rộng, nối vào Tranh Tĩnh Vật cho mục tiêu khó chạy."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 8,
+     "y": 0,
+     "id": "mid-cdr",
+     "name": "Giữa trận: hồi chiêu & tầm chiêu",
+     "note": "Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      787198704,
+      380806748
+     ],
+     "times": {
+      "380806748": "24",
+      "787198704": "19"
+     },
+     "itemNotes": {
+      "380806748": "Phù phép vào Cảnh Trừu Tượng để có ult dày hơn.",
+      "787198704": "Thêm lượt mực, bắn trước giao tranh để còn lượt ngay sau khi vẽ choáng."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 7,
+     "id": "mid-surv",
+     "name": "Giữa trận: trâu & hồi máu",
+     "note": "Đủ trâu để vào giao tranh.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      112198670,
+      805079544,
+      2603935618
+     ],
+     "times": {
+      "112198670": "11",
+      "805079544": "15",
+      "2603935618": "16"
+     },
+     "itemNotes": {
+      "112198670": "Bị dồn phép là có khiên và kháng phép, đổi máu có lợi.",
+      "805079544": "Có khiên khi bị bắn dồn, Haze hay Wraith xả đạn lúc đang vẽ thì mua.",
+      "2603935618": "Chống hồi máu rất quan trọng, không thật cần thì bỏ để có Warp Stone sớm."
+     }
+    },
+    {
+     "h": 7,
+     "w": 6,
+     "x": 3,
+     "y": 7,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3270001687,
+      3812615317,
+      2061878743,
+      3261353684,
+      915014646,
+      2519598785
+     ],
+     "times": {
+      "915014646": "29",
+      "2061878743": "24",
+      "2519598785": "33",
+      "3261353684": "26",
+      "3270001687": "22",
+      "3812615317": "24"
+     },
+     "itemNotes": {
+      "915014646": "Giảm hồi chiêu mọi chiêu lẫn đồ, cùng mực là lúc nào cũng có nút để bấm.",
+      "2061878743": "Tước súng carry địch và giảm kháng đạn, gặp đội súng mạnh thì giữ.",
+      "2519598785": "Mốc AP cuối trận, dame lẫn hồi máu đều to.",
+      "3261353684": "Cả bộ chiêu về sớm, mực lại cắt thêm.",
+      "3270001687": "Dịch chuyển ngắn kèm kháng đạn, mực làm nó hồi cực nhanh. Đường thoát chính.",
+      "3812615317": "Cú tăng dame lớn nhất: đóng băng cả nhóm, giữ chân nên mực dễ trúng."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 7,
+     "id": "alt",
+     "name": "Thay thế mạnh",
+     "note": "Thay thế tốt khi cuối trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      395944548,
+      343572757,
+      2820116164
+     ],
+     "times": {
+      "343572757": "38",
+      "395944548": "24",
+      "2820116164": "38"
+     },
+     "itemNotes": {
+      "343572757": "Cả bộ chiêu đều kích được, kèm giảm hồi máu.",
+      "395944548": "Đốt đều hai đứa gần nhất, hợp khi đứng giữa vòng Cảnh Trừu Tượng.",
+      "2820116164": "Bật ult là có khiên to và AP, đứng giữa trận an toàn hơn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 14,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3696726732
+     ],
+     "times": {
+      "3696726732": "28"
+     },
+     "itemNotes": {
+      "3696726732": "Chống hồi máu bằng đạn, vài phát là có tác dụng."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 4,
+     "y": 14,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3028234315,
+      951866250,
+      1955841979
+     ],
+     "times": {
+      "951866250": "38",
+      "1955841979": "39",
+      "3028234315": "41"
+     },
+     "itemNotes": {
+      "951866250": "Chặn khống chế tầm xa, mực còn giảm hồi chiêu của nó.",
+      "1955841979": "Chặn một cú burst phép lớn, gặp Grey Talon, Lash thì mua.",
+      "3028234315": "Ăn phép là giảm hồi chiêu, cộng với mực thì chiêu gần như sẵn liên tục."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 8,
+     "y": 14,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      1047818222,
+      1662311306
+     ],
+     "times": {
+      "1047818222": "34",
+      "1644605047": "26",
+      "1662311306": "34"
+     },
+     "itemNotes": {
+      "1047818222": "Đội địch nhiều khống chế và định lên Unstoppable thì mua trước.",
+      "1644605047": "Ghép từ Grit và lên Indomitable, đa số trận đều đi đường này.",
+      "1662311306": "Giải và che khiên cho carry bị bắt, mực giúp nó về nhanh."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 21,
+     "id": "opt",
+     "name": "Tuỳ chọn của tác giả",
+     "note": "Món tác giả để sẵn, đổi theo trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1813726886,
+      619484391,
+      2121044373,
+      2163598980,
+      2533252781
+     ],
+     "times": {
+      "619484391": "27",
+      "1813726886": "21",
+      "2121044373": "31",
+      "2163598980": "32",
+      "2533252781": "35"
+     },
+     "itemNotes": {
+      "619484391": "Sóng câm lặng cả nhóm, gặp đội dựa vào chiêu thì cắt ngang combo của chúng.",
+      "1813726886": "Làm chậm và khóa kỹ năng di chuyển, mực trúng dễ hơn hẳn.",
+      "2121044373": "Dame xuyên kháng phép, tank cũng phải đau.",
+      "2163598980": "Gặp đội dame phép nhiều thì mua.",
+      "2533252781": "Hóa hư ảo né burst hay ult, mực cắt hồi nên một trận dùng được hai lần."
+     }
+    }
+   ],
+   "ability_order": [
+    0,
+    0,
+    2,
+    2,
+    1,
+    0,
+    3,
+    0,
+    3,
+    3,
+    3,
+    2,
+    2,
+    1,
+    1,
+    1
+   ],
+   "is_published": false
+  },
+  {
+   "id": "1b518452-9629-4407-8941-ee05d72a94cf",
+   "hero_id": 86,
+   "title": "Họa Sĩ Số 1 Bắc Mỹ · AP",
+   "summary": "Violet họa sĩ: bắn Mực Sống liên tục để cắt hồi chiêu, vẽ Tranh Tĩnh Vật lên mặt địch rồi phủ cả trận đánh bằng Cảnh Trừu Tượng. Lối phép sống dai nhờ hồi máu theo mỗi nét cọ.",
+   "notes": "Ý đồ: Mực Sống nâng trước vì trúng là giảm hồi chiêu cả chiêu lẫn đồ, càng bắn nhiều càng có nhiều thứ để bấm. Tranh Tĩnh Vật nâng thứ hai, gây dame liên tục khi bạn còn nhìn vào người mẫu. Lối này nghiêng về hồi máu bằng chiêu để đứng vẽ lâu.\n\nĐi lane: Extra Charge cho thêm lượt mực để cấu, Extra Spirit và Improved Spirit cho mọi nét vẽ đau hơn. High-Velocity Rounds giúp mực dễ trúng. Grit là khiên rẻ, mà mực trúng còn làm khiên về nhanh.\n\nMốc sức mạnh: Mystic Regeneration phút 6 cho Tranh Tĩnh Vật hồi máu liên tục. Radiant Regeneration phút 16 hồi máu và tăng tốc mỗi lần bấm chiêu, Violet bấm suốt nên hồi đều. Rapid Recharge phút 19 cho mực gần như vô hạn.\n\nGiao tranh: Đứng tầm trung, vẽ người mẫu là đứa không né được. Cảnh Trừu Tượng thả giữa giao tranh để che tầm nhìn địch và buff đồng đội. Nhập Tâm kéo vệt mực cho team trượt vào hoặc rút ra. Bị dồn khi đang vẽ thì Spirit Shielding, Weapon Shielding đỡ.\n\nCombo & mẹo: Bắn trước một phát mực mở giao tranh, vẽ Tranh Tĩnh Vật đến khi choáng, lượt mực đã hồi thì bắn tiếp ngay. Compress Cooldown phù phép vào Cảnh Trừu Tượng. Tác giả gợi ý: khó kích Radiant Regeneration thì mua Torment Pulse. Gặp Rem, Abrams thì Healbane, gặp Grey Talon, Lash thì Spellbreaker.\n\nNâng kỹ năng: max Mực Sống, rồi Cảnh Trừu Tượng, rồi Tranh Tĩnh Vật, rồi Nhập Tâm.\nBuild gốc: NA #1 ARTIST - SHMUCK (12.851 trận).\nSố liệu từ bản 26/11: 9,0% số trận của tướng dùng build này, thắng 52,0%.",
+   "item_groups": [
+    {
+     "h": 10,
+     "w": 3,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      968099481,
+      3776945997,
+      3077079169,
+      2064029594,
+      7409189
+     ],
+     "times": {
+      "7409189": "11",
+      "968099481": "6",
+      "2064029594": "9",
+      "3077079169": "7",
+      "3776945997": "6"
+     },
+     "itemNotes": {
+      "7409189": "AP cho mọi chiêu, bậc giữa trước Boundless Spirit.",
+      "968099481": "Mực, cọ và phác thảo đều ăn theo AP, cả lượng hồi máu.",
+      "2064029594": "Thêm dame súng lên đứa còn nhiều máu, hợp khi đi kèm súng.",
+      "3077079169": "Đạn bay nhanh, mực dễ trúng và ăn linh hồn ở lane.",
+      "3776945997": "Thêm một lượt mực, trúng nhiều hơn là giảm hồi chiêu nhiều hơn."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 3,
+     "y": 0,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương chiêu",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1439347412,
+      1998374645,
+      2947183272,
+      2081037738
+     ],
+     "times": {
+      "1439347412": "6",
+      "1998374645": "12",
+      "2081037738": "22",
+      "2947183272": "16"
+     },
+     "itemNotes": {
+      "1439347412": "Tranh Tĩnh Vật gây dame liên tục nên hồi máu chạy đều, mực trúng cũng cộng thêm.",
+      "1998374645": "Chiêu đủ nặng là nổ thêm dame, mảnh lên Tankbuster.",
+      "2081037738": "Mực chạm đâu là giảm kháng phép ở đó, cả team đánh phép đau hơn.",
+      "2947183272": "Mỗi lần bấm chiêu trong giao tranh là hồi máu và chạy nhanh. Violet bấm suốt nên hồi đều."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 6,
+     "y": 0,
+     "id": "mid-cdr",
+     "name": "Giữa trận: hồi chiêu & tầm chiêu",
+     "note": "Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      787198704,
+      380806748
+     ],
+     "times": {
+      "380806748": "21",
+      "787198704": "19"
+     },
+     "itemNotes": {
+      "380806748": "Phù phép vào Cảnh Trừu Tượng để có chiêu cuối dày hơn.",
+      "787198704": "Thêm lượt mực để vừa cấu vừa mở giao tranh, gần như vô hạn đạn mực."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 9,
+     "y": 0,
+     "id": "mid-surv",
+     "name": "Giữa trận: trâu & hồi máu",
+     "note": "Đủ trâu để vào giao tranh.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1672893796,
+      112198670,
+      2603935618,
+      3970837787,
+      876563814
+     ],
+     "times": {
+      "112198670": "13",
+      "876563814": "18",
+      "1672893796": "6",
+      "2603935618": "15",
+      "3970837787": "16"
+     },
+     "itemNotes": {
+      "112198670": "Bị dồn phép là có khiên và kháng phép. Một trong những đồ xanh hợp Violet nhất.",
+      "876563814": "Phác thảo, vệt cọ và mực đều hút máu chút ít.",
+      "1672893796": "Khiên rẻ cho lane, mực trúng còn làm món này hồi nhanh.",
+      "2603935618": "Gặp Rem, Abrams hay đội hồi nhiều thì mua, không cần thì bỏ.",
+      "3970837787": "Lane phép ít burst súng thì mua, có kháng để đứng vẽ lâu."
+     }
+    },
+    {
+     "h": 7,
+     "w": 6,
+     "x": 0,
+     "y": 10,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      395944548,
+      2121044373,
+      3261353684,
+      2519598785,
+      2226497419,
+      3005970438
+     ],
+     "times": {
+      "395944548": "23",
+      "2121044373": "24",
+      "2226497419": "31",
+      "2519598785": "29",
+      "3005970438": "33",
+      "3261353684": "26"
+     },
+     "itemNotes": {
+      "395944548": "Đốt đều hai đứa gần nhất, khó kích Radiant Regeneration thì đây là nguồn dame phụ.",
+      "2121044373": "Thêm dame xuyên kháng phép cho chiêu nặng.",
+      "2226497419": "Tốc bắn, AP và hút máu phép, Violet dùng được hết khi bắn kèm súng.",
+      "2519598785": "Mốc AP cuối trận, dame lẫn hồi máu đều to theo.",
+      "3005970438": "Tranh Tĩnh Vật gây dame liên tục nên cộng dồn khuếch đại rất nhanh.",
+      "3261353684": "Cả bộ chiêu về sớm, mực lại cắt thêm. Ult chưa sẵn trước giao tranh lớn thì mua."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 6,
+     "y": 10,
+     "id": "alt",
+     "name": "Thay thế mạnh",
+     "note": "Thay thế tốt khi cuối trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2717651715,
+      2820116164
+     ],
+     "times": {
+      "2717651715": "28",
+      "2820116164": "34"
+     },
+     "itemNotes": {
+      "2717651715": "Vòng mực của Cảnh Trừu Tượng và buff cho đồng đội kéo dài hơn.",
+      "2820116164": "Đứng giữa trận để tung ult, món này cho khiên to và AP ngay lúc bật."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 10,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3696726732,
+      343572757
+     ],
+     "times": {
+      "343572757": "34",
+      "3696726732": "26"
+     },
+     "itemNotes": {
+      "343572757": "Cả bộ chiêu đều kích được, kèm giảm hồi máu cuối trận.",
+      "3696726732": "Chống hồi máu bằng đạn, vài phát là có tác dụng khi bắn súng nhiều."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 17,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      951866250,
+      1955841979,
+      3028234315
+     ],
+     "times": {
+      "951866250": "36",
+      "1955841979": "38",
+      "3028234315": "39"
+     },
+     "itemNotes": {
+      "951866250": "Chặn khống chế tầm xa, mà mực còn giảm hồi chiêu của nó.",
+      "1955841979": "Chặn một cú burst phép lớn, gặp Grey Talon, Lash thì mua.",
+      "3028234315": "Ăn phép là giảm hồi chiêu, cộng với mực thì chiêu gần như sẵn liên tục."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 4,
+     "y": 17,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      805079544
+     ],
+     "times": {
+      "805079544": "15"
+     },
+     "itemNotes": {
+      "805079544": "Có khiên khi bị bắn dồn, Haze hay Wraith xả đạn lúc bạn đang vẽ thì mua."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 8,
+     "y": 17,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      1047818222,
+      1662311306
+     ],
+     "times": {
+      "1047818222": "30",
+      "1644605047": "19",
+      "1662311306": "34"
+     },
+     "itemNotes": {
+      "1047818222": "Đội địch nhiều khống chế và bạn định lên Unstoppable thì mua trước.",
+      "1644605047": "Ghép từ Grit và lên được Indomitable, đa số trận đều đi đường này.",
+      "1662311306": "Giải và che khiên cho carry bị bắt, bắn mực liên tục để nó về nhanh."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 24,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3862866912,
+      2829638276,
+      395867183,
+      2566692615,
+      3270001687,
+      3812615317,
+      2061878743,
+      334300056,
+      2163598980,
+      1193964439,
+      3140772621,
+      915014646
+     ],
+     "times": {
+      "334300056": "24",
+      "395867183": "12",
+      "915014646": "32",
+      "1193964439": "28",
+      "2061878743": "24",
+      "2163598980": "28",
+      "2566692615": "15",
+      "2829638276": "5",
+      "3140772621": "29",
+      "3270001687": "23",
+      "3812615317": "24",
+      "3862866912": "2"
+     },
+     "itemNotes": {
+      "915014646": "Giảm hồi chiêu mọi chiêu lẫn đồ, cùng mực là lúc nào cũng có chiêu.",
+      "1193964439": "Vòng Cảnh Trừu Tượng và vệt cọ Nhập Tâm rộng hơn.",
+      "2163598980": "Gặp đội dame phép nhiều thì mua, xuống máu là có thêm kháng phép.",
+      "2829638276": "Hồi máu rẻ cho lane, bị ép mới mua.",
+      "3140772621": "Thêm kháng đạn khi máu thấp, đội địch nhiều súng thì mua."
+     }
+    }
+   ],
+   "ability_order": [
+    0,
+    0,
+    2,
+    2,
+    1,
+    0,
+    3,
+    0,
+    3,
+    3,
+    3,
+    2,
+    2,
+    1,
+    1,
+    1
+   ],
+   "is_published": false
+  }
+ ]
+}

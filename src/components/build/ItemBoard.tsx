@@ -278,16 +278,20 @@ function ItemTile({
   );
 }
 
+/** Khung tuỳ chọn / khắc chế (Trận dài, các khung Chống, Tuỳ chọn): không tính vào tiền của lối build */
+const OPTIONAL_BOX = new Set(["alt", "antiheal", "spiritres", "bulletres", "cleanse", "opt"]);
+
 /**
  * Tiền từng khung theo thứ tự mua (trên → dưới, trái → phải). Món nâng từ mảnh đã mua trước đó
  * chỉ trả phần chênh, mảnh đó bị dùng hết. phase = tiền mua đủ khung, total = cộng dồn tới hết khung.
+ * Chỉ khung chính (Đầu / Giữa / Cuối trận) được cộng dồn; khung phụ chỉ có tiền riêng của khung
+ * (trừ mảnh đã mua ở khung chính) và total = null.
  */
 function phaseCosts(groups: ItemGroup[], itemMap: Map<number, Item>) {
   const byName = new Map([...itemMap.values()].map((i) => [i.name, i]));
   const owned = new Set<number>();
-  const out = new Map<string, { phase: number; total: number }>();
-  let total = 0;
-  for (const g of [...groups].sort((a, b) => a.y - b.y || a.x - b.x)) {
+  const out = new Map<string, { phase: number; total: number | null }>();
+  const buy = (g: ItemGroup, have: Set<number>) => {
     let phase = 0;
     for (const id of g.items) {
       const it = itemMap.get(id);
@@ -295,19 +299,24 @@ function phaseCosts(groups: ItemGroup[], itemMap: Map<number, Item>) {
       let c = it.cost ?? 0;
       for (const comp of it.tooltip?.components ?? []) {
         const part = byName.get(comp.name);
-        if (part && owned.delete(part.id)) c -= part.cost ?? 0;
+        if (part && have.delete(part.id)) c -= part.cost ?? 0;
       }
-      owned.add(id);
+      have.add(id);
       phase += Math.max(0, c);
     }
+    return phase;
+  };
+  const sorted = [...groups].sort((a, b) => a.y - b.y || a.x - b.x);
+  let total = 0;
+  for (const g of sorted) {
+    if (OPTIONAL_BOX.has(g.id)) continue;
+    const phase = buy(g, owned);
     total += phase;
     out.set(g.id, { phase, total });
   }
+  for (const g of sorted) if (OPTIONAL_BOX.has(g.id)) out.set(g.id, { phase: buy(g, new Set(owned)), total: null });
   return out;
 }
-
-/** Khung tuỳ chọn / khắc chế: không tính vào tiền của lối build */
-const OPTIONAL_BOX = new Set(["alt", "antiheal", "spiritres", "bulletres", "cleanse", "opt"]);
 const SPLIT_MAX = 30000;
 const SPLIT: { slot: Slot; label: string; color: string }[] = [
   { slot: "weapon", label: "Súng", color: "var(--color-weapon-text)" },
@@ -929,7 +938,7 @@ export function ItemBoard({
                       {g.name}
                     </h4>
                   )}
-                  {cost && cost.total > 0 && (
+                  {cost && cost.phase > 0 && (
                     <span className="flex shrink-0 items-center gap-2 whitespace-nowrap text-xs font-bold">
                       <span className="flex items-center gap-1 text-souls" title="Tiền mua đủ khung này (đã trừ mảnh mua từ trước)">
                         <SoulIcon className="h-3 w-3" />
@@ -937,9 +946,11 @@ export function ItemBoard({
                         {/* Khung hẹp: tiền rút gọn "6,4k" để tên khung đủ chỗ */}
                         <span className="@[14rem]:hidden">{(cost.phase / 1000).toLocaleString("vi-VN", { maximumFractionDigits: 1 })}k</span>
                       </span>
-                      <span className="hidden text-text/50 @[19rem]:inline" title="Tổng tiền tính đến hết khung này">
-                        Σ {cost.total.toLocaleString("vi-VN")}
-                      </span>
+                      {cost.total != null && (
+                        <span className="hidden text-text/50 @[19rem]:inline" title="Tổng tiền 3 khung Đầu, Giữa, Cuối trận tính đến hết khung này">
+                          Σ {cost.total.toLocaleString("vi-VN")}
+                        </span>
+                      )}
                     </span>
                   )}
                   {edit && (
