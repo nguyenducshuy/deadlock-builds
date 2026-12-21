@@ -1,0 +1,1138 @@
+{
+ "taken_at": "2026-12-16T18:46:28.897Z",
+ "count": 4,
+ "builds": [
+  {
+   "id": "a70e4222-53ef-4aef-9a12-e51bfe12466a",
+   "hero_id": 67,
+   "title": "Paige Phép · AP",
+   "summary": "Paige phép: thả Sách Gọi Rồng đốt cả cụm, Giữ Chân Người Đọc trói địch cho rồng quét qua, vẫn che khiên cho đồng đội. Lối phụ, ít người chơi hơn lối hỗ trợ. Ba khung Đầu, Giữa, Cuối trận, mua từ trái sang phải.",
+   "notes": "Ý đồ: Paige phép vẫn che khiên cho đồng đội, nhưng dồn sức mạnh phép để Sách Gọi Rồng và Binh Đoàn Trang Sách gây sát thương thật. Giữ Chân Người Đọc trói cả cụm, rồng quét qua đúng chỗ đó. Lối này thắng 53,8% so với 52,3% của Paige nói chung, nhưng Improved Spirit mua khoảng phút 20 nên số thắng đẹp sẵn một phần.\n\nĐi lane: High-Velocity Rounds rồi nâng lên Opening Rounds để ăn lính, cấu máu. Grit và Sprint Boots để sống và đi hỗ trợ, trước phút 9 nâng lên Guardian Ward và Trophy Collector. Extra Charge và Mystic Expansion (phù phép vào Giữ Chân Người Đọc) quanh phút 11.\n\nGiữa trận: Slowing Hex giữ chân mục tiêu (sau nâng lên Vortex Web), Arcane Surge, Extra Spirit lên Improved Spirit. Compress Cooldown phù phép vào Sách Gọi Rồng, Duration Extender vào Hào Quang Nhân Vật Chính. Superior Cooldown và Greater Expansion khoảng phút 23–24.\n\nCuối trận: Vortex Web và Divine Barrier (nâng từ Guardian Ward) trước để khống chế và cứu team, rồi Superior Duration, Boundless Spirit, Transcendent Cooldown, Spirit Burn. Trận kéo dài thì lên Escalating Exposure và Refresher.\n\nGiao tranh: đứng sau team. Ném Hào Quang Nhân Vật Chính cho đứa lao lên trước. Thả Giữ Chân Người Đọc vào chỗ địch đứng dồn, rồi thả rồng đúng vùng đó khi bẫy nổ. Binh Đoàn Trang Sách để mở giao tranh lớn hoặc cứu cả team lúc đang thua máu.\n\nNâng kỹ năng: mở Hào Quang Nhân Vật Chính và lên cấp 1, mở Giữ Chân Người Đọc, mở Sách Gọi Rồng và lên cấp 1, 2, mở Binh Đoàn Trang Sách, max Sách Gọi Rồng. Sau đó Giữ Chân Người Đọc cấp 1, 2, Binh Đoàn cấp 1, Hào Quang cấp 2, 3, max Giữ Chân Người Đọc, cuối cùng max Binh Đoàn Trang Sách.\nHết ô thì bán theo thứ tự: Extra Charge, Opening Rounds, Arcane Surge.\nKhông nên mua: Counterspell, Disarming Hex (rank cao thắng thấp hơn rõ). Rapid Recharge, Rusted Barrel, Express Shot cũng thắng thấp hơn món mua cùng giờ.\nSố liệu từ bản 26/11: trận rank Phantom trở lên, chỉ tính trận đi lối phép (có Improved Spirit).",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đầu trận",
+     "note": "Mua từ trái sang phải. Mystic Expansion phù phép vào Giữ Chân Người Đọc. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      3776945997
+     ],
+     "imbue": {
+      "754480263": 2
+     },
+     "items": [
+      3077079169,
+      2064029594,
+      1672893796,
+      3399065363,
+      3074274290,
+      857669956,
+      3776945997,
+      754480263
+     ],
+     "itemNotes": {
+      "754480263": "Phù phép vào Giữ Chân Người Đọc: vùng trói rộng và xa hơn, dễ bắt cả cụm. Sau nâng lên Greater Expansion.",
+      "857669956": "Nâng từ Grit: che khiên kèm tốc chạy cho đồng đội, ném cho người khác thì hồi chiêu giảm một nửa. Sau nâng lên Divine Barrier.",
+      "1672893796": "Bấm lấy lá chắn khi bị nhảy vào ở lane. Sau nâng lên Guardian Ward.",
+      "2064029594": "Nâng từ High-Velocity Rounds: bắn đau hơn lên địch còn trên nửa máu, đổi máu tốt ở đầu trận.",
+      "3074274290": "Nâng từ Sprint Boots: mỗi lần hỗ trợ hoặc hạ gục là tích thêm tốc chạy, tầm chiêu và soul, không mất khi chết.",
+      "3077079169": "Đạn bay nhanh, cấu máu và ăn lính dễ hơn ở lane. Sau nâng lên Opening Rounds.",
+      "3399065363": "Chạy nhanh hơn để đi hỗ trợ đường khác và né chiêu. Sau nâng lên Trophy Collector.",
+      "3776945997": "Thêm một lượt dùng chiêu. Hết ô thì bán."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 7,
+     "id": "mid",
+     "name": "Giữa trận",
+     "note": "Mua từ trái sang phải. Compress Cooldown phù phép vào Sách Gọi Rồng, Duration Extender vào Hào Quang Nhân Vật Chính.",
+     "sell": [],
+     "imbue": {
+      "380806748": 0,
+      "2951612397": 1
+     },
+     "items": [
+      1813726886,
+      1150006784,
+      968099481,
+      380806748,
+      7409189,
+      2951612397,
+      3261353684,
+      1193964439
+     ],
+     "itemNotes": {
+      "7409189": "Nâng từ Extra Spirit: món đánh dấu lối phép, sau nâng lên Boundless Spirit.",
+      "380806748": "Phù phép vào Sách Gọi Rồng để thả rồng thường xuyên hơn. Sau nâng lên Superior Cooldown.",
+      "968099481": "Sức mạnh phép cho rồng và bẫy phép. Sau nâng lên Improved Spirit.",
+      "1150006784": "Lướt nhảy xong thì chiêu kế tiếp xa hơn, lâu hơn và mạnh hơn: lướt rồi thả rồng.",
+      "1193964439": "Nâng từ Mystic Expansion: mọi chiêu rộng và xa hơn. Món mua nhiều nhất giữa trận của lối phép.",
+      "1813726886": "Bấm làm chậm một tướng và khoá trang bị, kỹ năng di chuyển của nó, giữ nó lại trong vùng Giữ Chân Người Đọc. Sau nâng lên Vortex Web.",
+      "2951612397": "Phù phép vào Hào Quang Nhân Vật Chính: khiên giữ lâu hơn. Sau nâng lên Superior Duration.",
+      "3261353684": "Nâng từ Compress Cooldown: mọi chiêu hồi nhanh hơn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 14,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền là mua ngay, trái sang phải. Khung này đủ cho trận 35–40 phút.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1152158042,
+      1662311306,
+      2717651715,
+      2519598785,
+      915014646,
+      343572757
+     ],
+     "itemNotes": {
+      "343572757": "Dồn đủ sát thương phép là địch nổ, cháy và bị giảm hồi máu.",
+      "915014646": "Nâng từ Superior Cooldown: chiêu và trang bị hồi nhanh hơn nữa.",
+      "1152158042": "Nâng từ Slowing Hex: ném lựu đạn hút cả cụm địch vào một chỗ, bất động rồi làm chậm. Ghép với Giữ Chân Người Đọc và rồng là trúng cả team.",
+      "1662311306": "Nâng từ Guardian Ward: xoá hiệu ứng xấu (trừ choáng), che khiên lớn và tăng tốc chạy cho đồng đội. Thắng cao hơn rõ khi mua.",
+      "2519598785": "Nâng từ Improved Spirit: tăng sức mạnh phép theo phần trăm, rồng và ult đều đau hơn.",
+      "2717651715": "Nâng từ Duration Extender: mọi chiêu kéo dài hơn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 21,
+     "id": "alt",
+     "name": "Trận dài",
+     "note": "Trận kéo dài, đã mua hết khung Cuối trận thì lên tiếp các món này. Hết ô thì bán món giỏ đỏ.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3005970438,
+      677738769
+     ],
+     "itemNotes": {
+      "677738769": "Hồi lại ngay mọi chiêu, thả Binh Đoàn Trang Sách hai lần trong một giao tranh lớn.",
+      "3005970438": "Sát thương phép cộng dồn khuếch đại phép lên mục tiêu, rồng và ult càng đánh càng đau."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 28,
+     "id": "bulletres",
+     "name": "Chống súng",
+     "note": "Địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1235347618
+     ],
+     "itemNotes": {
+      "1235347618": "Kháng đạn rẻ, còn nhiều máu thì bắn mạnh hơn. Ít người mua nhưng thắng cao hơn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 3,
+     "y": 28,
+     "id": "spiritres",
+     "name": "Chống phép",
+     "note": "Địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      112198670
+     ],
+     "itemNotes": {
+      "112198670": "Có lá chắn và kháng phép khi bị dồn chiêu."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 6,
+     "y": 28,
+     "id": "cleanse",
+     "name": "Chống khống chế",
+     "note": "Bị choáng, trói, làm chậm liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      951866250
+     ],
+     "itemNotes": {
+      "951866250": "Nâng từ Reactive Barrier: lần khống chế kế tiếp tự giải. Món thủ thắng cao nhất của lối phép.",
+      "1644605047": "Bị choáng, trói, câm lặng là có lá chắn ngay. Sau nâng lên Indomitable."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 28,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2603935618
+     ],
+     "itemNotes": {
+      "2603935618": "Sát thương phép làm địch giảm hồi máu, hạ được tướng thì hồi lại nhiều máu."
+     }
+    }
+   ],
+   "ability_order": [
+    1,
+    1,
+    2,
+    0,
+    0,
+    0,
+    3,
+    0,
+    2,
+    2,
+    3,
+    1,
+    1,
+    2,
+    3,
+    3
+   ],
+   "is_published": true
+  },
+  {
+   "id": "fa59e2fb-ce32-47fc-8973-e33a5a3bdfc5",
+   "hero_id": 67,
+   "title": "Piggy`s Support Paige · Hỗ trợ",
+   "summary": "Paige làm bảo mẫu chính hiệu: bọc khiên cho đồng đội bằng Hào Quang Nhân Vật Chính, gài bẫy Giữ Chân Người Đọc rồi thả cả Binh Đoàn Trang Sách. Lối hỗ trợ, team sống thì bạn thắng.",
+   "notes": "Ý đồ: Hào Quang Nhân Vật Chính nâng trước, đây là cái khiên nuôi carry của team. Giữ Chân Người Đọc nâng tiếp vì đó là chiêu khống chế và dame chính. Đồ thiên về khiên, khống chế và tầm chiêu, không phải đồ dame thuần.\n\nĐi lane: High-Velocity Rounds và Opening Rounds cho súng cấu nhẹ. Grit tự cứu mình, Guardian Ward phút 6 đến 9 cho đồng đội thêm khiên và tốc chạy. Healing Rite giữ máu cho bạn lane.\n\nMốc sức mạnh: Mystic Expansion phù phép vào Giữ Chân Người Đọc phút 11 cho vùng to hơn. Slowing Hex phút 16 giúp bắt đứa cơ động, có thể thay bằng Knockdown. Divine Barrier phút 29 là món cứu team, gỡ hiệu ứng xấu kèm khiên.\n\nGiao tranh: Đứng sau carry của mình. Khiên cho đứa đang bị nhắm, không phải đứa đang đứng chơi. Gieo Giữ Chân Người Đọc vào lối địch lao vào. Binh Đoàn Trang Sách xung phong qua cả bản đồ, dùng khi giao tranh nổ ra ở bất cứ đâu.\n\nCombo & mẹo: Knockdown hoặc Slowing Hex giữ một đứa, rồi Giữ Chân Người Đọc lên đầu nó, rất hợp với đứa đang vận chiêu cuối hoặc đang bay. Duration Extender cũng phù phép vào Giữ Chân Người Đọc. Gặp đội hay bắt lẻ thì Rescue Beam để kéo đồng đội về. Gặp kẻ phiền nhất bên kia thì Cursed Relic tắt nó đi.\n\nNâng kỹ năng: max Giữ Chân Người Đọc, rồi Hào Quang Nhân Vật Chính, rồi Binh Đoàn Trang Sách, rồi Sách Gọi Rồng.\nKhông nên mua: Rusted Barrel, Monster Rounds, Rebuttal, Decay, Disarming Hex, Silence Wave, Vortex Web, Cursed Relic, Weapon Shielding, Counterspell (thắng thấp hơn món cùng giá).\nBuild gốc: Piggy`s Support Paige (twitch.tv/piggyxdd) (14.683 trận).\nSố liệu từ bản 26/11: 7,2% số trận của tướng dùng build này, thắng 54,8%.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 5,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3077079169,
+      1672893796,
+      2064029594,
+      1710079648,
+      857669956
+     ],
+     "times": {
+      "857669956": "9",
+      "1672893796": "6",
+      "1710079648": "7",
+      "2064029594": "6",
+      "3077079169": "2"
+     },
+     "itemNotes": {
+      "857669956": "Khiên và tốc chạy cho đồng đội, cứu người đang bị đuổi. Sau lên Divine Barrier.",
+      "1672893796": "Khiên bấm tay khi bị lao vào, tự cứu mình trước.",
+      "1710079648": "Hồi máu và tốc chạy cho bạn lane, giữ cả cặp trụ lâu.",
+      "2064029594": "Thêm dame súng lên đứa còn nhiều máu, đổi máu đầu lane ngon hơn.",
+      "3077079169": "Đạn bay nhanh, cấu lane dễ trúng hơn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 5,
+     "y": 0,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sức mạnh chiêu",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      968099481,
+      7409189,
+      1932939246
+     ],
+     "times": {
+      "7409189": "16",
+      "968099481": "10",
+      "1932939246": "21"
+     },
+     "itemNotes": {
+      "7409189": "AP giữa trận cho khiên và bẫy, bậc lên Boundless Spirit.",
+      "968099481": "AP rẻ, khiên dày hơn và chiêu đau hơn.",
+      "1932939246": "Ném bình lửa tạo vùng đốt và giảm kháng đạn, carry súng bên mình ăn theo."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 8,
+     "y": 0,
+     "id": "mid-cc",
+     "name": "Giữa trận: khống chế",
+     "note": "Làm chậm, hất ngã, câm lặng để giữ mục tiêu cho đồng đội.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1813726886,
+      1254091416
+     ],
+     "times": {
+      "1254091416": "21",
+      "1813726886": "16"
+     },
+     "itemNotes": {
+      "1254091416": "Choáng sau một nhịp, mồi hoàn hảo cho Giữ Chân Người Đọc, rất hợp với đứa đang bay hay vận chiêu.",
+      "1813726886": "Làm chậm và khóa kỹ năng di chuyển, bắt đứa cơ động cho team."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 7,
+     "id": "mid-cdr",
+     "name": "Giữa trận: hồi chiêu & tầm chiêu",
+     "note": "Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn.",
+     "sell": [],
+     "imbue": {
+      "754480263": 2
+     },
+     "items": [
+      754480263,
+      1150006784,
+      380806748
+     ],
+     "times": {
+      "380806748": "18",
+      "754480263": "11",
+      "1150006784": "16"
+     },
+     "itemNotes": {
+      "380806748": "Phù phép vào chiêu bạn dựa vào nhiều nhất để dùng dày hơn.",
+      "754480263": "Phù phép vào Giữ Chân Người Đọc cho tầm và vùng to hơn.",
+      "1150006784": "Lướt nhảy xong là chiêu kế tiếp xa hơn, lâu hơn, mạnh hơn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 3,
+     "y": 7,
+     "id": "mid-surv",
+     "name": "Giữa trận: trâu & hồi máu",
+     "note": "Đủ trâu để vào giao tranh.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      4139877411,
+      112198670,
+      2603935618
+     ],
+     "times": {
+      "112198670": "16",
+      "2603935618": "18",
+      "4139877411": "13"
+     },
+     "itemNotes": {
+      "112198670": "Ăn phép dồn là có khiên, gặp đội phép thì lên.",
+      "2603935618": "Cắt hồi máu địch khi gặp đội hồi nhiều.",
+      "4139877411": "Thêm lướt để thoát khi bị bắt lẻ."
+     }
+    },
+    {
+     "h": 7,
+     "w": 6,
+     "x": 6,
+     "y": 7,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3261353684,
+      1193964439,
+      2717651715,
+      1662311306,
+      915014646,
+      2519598785
+     ],
+     "times": {
+      "915014646": "30",
+      "1193964439": "24",
+      "1662311306": "29",
+      "2519598785": "31",
+      "2717651715": "26",
+      "3261353684": "22"
+     },
+     "itemNotes": {
+      "915014646": "Giảm hồi chiêu cả chiêu lẫn đồ, Divine Barrier và Guardian Ward về liên tục.",
+      "1193964439": "Tăng tầm và vùng mọi chiêu lẫn đồ, khiên và bẫy với xa hơn.",
+      "1662311306": "Xóa hiệu ứng xấu, cho khiên và tốc chạy lên đồng đội. Món cứu team cuối game.",
+      "2519598785": "AP lớn cuối game, khiên dày và chiêu đau.",
+      "2717651715": "Khiên đứng lâu hơn, bẫy giữ lâu hơn, đồ hỗ trợ cũng kéo dài.",
+      "3261353684": "Khiên, bẫy và rồng về sớm hơn, nuôi team đều tay."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 14,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      343572757
+     ],
+     "times": {
+      "343572757": "33"
+     },
+     "itemNotes": {
+      "343572757": "Gây đủ phép là nổ đốt và cắt hồi máu, chống hồi máu cuối game."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 3,
+     "y": 14,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      951866250,
+      1955841979
+     ],
+     "times": {
+      "951866250": "36",
+      "1955841979": "38"
+     },
+     "itemNotes": {
+      "951866250": "Chặn một lần khống chế cứng để còn kịp khiên cho đồng đội.",
+      "1955841979": "Giảm mạnh cú burst phép lớn kế tiếp, gặp đội dồn phép thì lấy."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 6,
+     "y": 14,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1250307611
+     ],
+     "times": {
+      "1250307611": "37"
+     },
+     "itemNotes": {
+      "1250307611": "Kháng đạn và chống làm chậm, bị carry súng nhắm thì mua."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 14,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      1047818222
+     ],
+     "times": {
+      "1047818222": "30",
+      "1644605047": "22"
+     },
+     "itemNotes": {
+      "1047818222": "Rút ngắn hiệu ứng xấu, đội địch nhiều khóa thì cầm.",
+      "1644605047": "Có lá chắn khi dính choáng, trói hay câm lặng."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 21,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {
+      "2951612397": 2
+     },
+     "items": [
+      3074274290,
+      690458959,
+      3970837787,
+      2951612397,
+      1804594021,
+      787198704,
+      2081037738,
+      2121044373,
+      334300056,
+      1152158042,
+      2617435668,
+      3005970438,
+      677738769
+     ],
+     "times": {
+      "334300056": "26",
+      "677738769": "35",
+      "690458959": "12",
+      "787198704": "22",
+      "1152158042": "27",
+      "1804594021": "21",
+      "2081037738": "23",
+      "2121044373": "25",
+      "2617435668": "32",
+      "2951612397": "20",
+      "3005970438": "34",
+      "3074274290": "10",
+      "3970837787": "15"
+     },
+     "itemNotes": {
+      "677738769": "Làm mới mọi chiêu, khiên và bẫy thêm một lượt trong cùng pha đánh.",
+      "787198704": "Thêm lượt và nạp nhanh cho chiêu có nhiều lượt dùng.",
+      "1152158042": "Thả lưới giữ cả cụm địch lại một chỗ, mồi cho bẫy và binh đoàn.",
+      "1804594021": "Hồi máu cho đồng đội và kéo họ về phía mình. Gặp đội hay bắt lẻ thì lấy.",
+      "2081037738": "Chiêu làm địch giảm kháng phép, cả team đánh đau hơn.",
+      "2617435668": "Nguyền đứa nguy hiểm nhất: ngắt chiêu, câm lặng, tước vũ khí, chặn đồ.",
+      "2951612397": "Phù phép vào Giữ Chân Người Đọc để khống chế kéo dài hơn."
+     }
+    }
+   ],
+   "ability_order": [
+    1,
+    1,
+    2,
+    0,
+    1,
+    2,
+    3,
+    2,
+    2,
+    3,
+    1,
+    3,
+    3,
+    0,
+    0,
+    0
+   ],
+   "is_published": false
+  },
+  {
+   "id": "3301c6ea-bf61-4a08-a562-8bb78cf951f9",
+   "hero_id": 67,
+   "title": "Paige Của Stephano · AP",
+   "summary": "Paige mọt sách thả rồng, gieo bẫy phép và gọi cả đoàn kỵ sĩ chạy xuyên bản đồ. Lối full phép, chiêu hồi siêu nhanh, đứng xa mà vẫn cấu máu cả team địch.",
+   "notes": "Ý đồ: Bạn là pháo đài phép thuật ở hàng sau. Sách Gọi Rồng là nguồn sát thương chính, Hào Quang Nhân Vật Chính che chắn đồng đội, Giữ Chân Người Đọc khống chế khu vực. Mở Hào Quang Nhân Vật Chính hai cấp đầu, sau đó dồn Sách Gọi Rồng lên tối đa trước, Giữ Chân Người Đọc theo sau, Binh Đoàn Trang Sách nâng dần tới cuối.\n\nĐi lane: Build này đi lane rất nhẹ đồ, chỉ Sprint Boots rồi Trophy Collector. Lane cứ thả rồng vào đám lính và đối thủ, che khiên cho đồng đội lane khi họ bị dí. Có mạng hay hỗ trợ là Trophy Collector cộng thêm tầm chiêu và linh hồn, nên đi theo đồng đội ăn hỗ trợ nhiều vào.\n\nMốc sức mạnh: Mystic Expansion với Extra Charge quanh phút 8 đến 11 là Paige bắt đầu thả rồng liên tục. Rapid Recharge và Compress Cooldown tầm phút 18 đến 22 biến bạn thành súng máy phép. Cuối trận Vortex Web và Superior Cooldown là đủ bộ.\n\nGiao tranh: Đứng sau tuyến đầu, giữ khoảng cách. Thả rồng vào cụm địch, gieo Giữ Chân Người Đọc lên chỗ địch buộc phải đi qua, và dành Hào Quang Nhân Vật Chính cho đứa đồng đội đang bị dồn. Bị bắt lẻ thì chạy ngay, Paige máu giấy lắm.\n\nCombo & mẹo: Slowing Hex làm chậm mục tiêu, gieo Giữ Chân Người Đọc ngay dưới chân nó, rồi thả rồng bay qua. Vortex Web gom cụm xong là lúc rồng và bẫy phép trúng cả đám. Binh Đoàn Trang Sách chạy càng xa càng mạnh, nên tung từ xa để đồng minh dọc đường được buff và địch phía trước chịu trọn. Cuối trận đủ tiền thì Refresher để xả bộ chiêu hai lần liên tiếp.\n\nNâng kỹ năng: max Sách Gọi Rồng, rồi Hào Quang Nhân Vật Chính, rồi Giữ Chân Người Đọc, rồi Binh Đoàn Trang Sách.\nKhông nên mua: Long Range, Monster Rounds, Cultist Sacrifice (thắng thấp hơn món cùng giá).\nBuild gốc: Stephano Sinclair (17.230 trận).\nSố liệu từ bản 26/11: 8,5% số trận của tướng dùng build này, thắng 56,4%.",
+   "item_groups": [
+    {
+     "h": 10,
+     "w": 3,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3399065363,
+      3074274290
+     ],
+     "times": {
+      "3074274290": "10",
+      "3399065363": "8"
+     },
+     "itemNotes": {
+      "3074274290": "Mỗi lần hỗ trợ là thêm tầm chiêu và linh hồn, Paige theo đồng đội ăn hỗ trợ thì nuôi món này rất nhanh.",
+      "3399065363": "Tốc chạy rẻ để xoay lane và đến giao tranh sớm hơn, nhặt hỗ trợ."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 3,
+     "y": 0,
+     "id": "mid-cdr",
+     "name": "Giữa trận: hồi chiêu & tầm chiêu",
+     "note": "Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3776945997,
+      754480263,
+      1813726886,
+      380806748,
+      787198704
+     ],
+     "times": {
+      "380806748": "18",
+      "754480263": "11",
+      "787198704": "22",
+      "1813726886": "16",
+      "3776945997": "8"
+     },
+     "itemNotes": {
+      "380806748": "Phù phép vào chiêu bạn dùng nhiều nhất, thường là Sách Gọi Rồng, để hồi chiêu nhanh hơn.",
+      "754480263": "Phù phép vào Sách Gọi Rồng hoặc Giữ Chân Người Đọc để vùng sát thương rộng hơn, dễ trúng cả cụm.",
+      "787198704": "Nạp lượt chiêu nhanh hơn, rồng ra gần như không ngừng.",
+      "1813726886": "Làm chậm và khóa đồ di chuyển, giữ mục tiêu đứng trong bẫy phép cho nổ.",
+      "3776945997": "Thêm lượt chiêu, thả rồng nhiều lần hơn mỗi pha giao tranh."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 6,
+     "y": 0,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2951612397,
+      3261353684,
+      1193964439,
+      2717651715,
+      1152158042,
+      915014646
+     ],
+     "times": {
+      "915014646": "30",
+      "1152158042": "27",
+      "1193964439": "24",
+      "2717651715": "26",
+      "2951612397": "20",
+      "3261353684": "22"
+     },
+     "itemNotes": {
+      "915014646": "Giảm hồi chiêu cả chiêu lẫn món, cuối trận gần như chiêu nào cũng sẵn.",
+      "1152158042": "Gom địch lại một chỗ, rồng và Giữ Chân Người Đọc trúng cả đám.",
+      "1193964439": "Tầm và bán kính cho mọi chiêu, đứng xa hơn mà vẫn phủ trọn giao tranh.",
+      "2717651715": "Kéo dài khiên, vệt lửa và bẫy phép, cả bộ chiêu bám địch lâu hơn.",
+      "2951612397": "Phù phép vào Hào Quang Nhân Vật Chính hoặc vệt lửa để hiệu ứng kéo dài hơn.",
+      "3261353684": "Giảm hồi chiêu toàn bộ, khiên cho đồng đội và rồng quay vòng nhanh."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 9,
+     "y": 0,
+     "id": "alt",
+     "name": "Thay thế mạnh",
+     "note": "Thay thế tốt khi cuối trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      677738769
+     ],
+     "times": {
+      "677738769": "35"
+     },
+     "itemNotes": {
+      "677738769": "Làm mới toàn bộ chiêu, xả xong bộ chiêu là xả thêm lần nữa."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 10,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2603935618,
+      343572757
+     ],
+     "times": {
+      "343572757": "33",
+      "2603935618": "18"
+     },
+     "itemNotes": {
+      "343572757": "Dồn phép đủ là kích nổ, đốt thêm và cắt hồi cả cụm.",
+      "2603935618": "Chiêu phép cắt hồi máu địch, mua khi đội địch hồi máu nhiều."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 3,
+     "y": 10,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      112198670,
+      951866250,
+      1955841979
+     ],
+     "times": {
+      "112198670": "16",
+      "951866250": "36",
+      "1955841979": "38"
+     },
+     "itemNotes": {
+      "112198670": "Bị dồn phép là có lá chắn, rẻ và mua sớm được.",
+      "951866250": "Lên khi bị tướng phép đuổi đánh, Paige máu giấy cần thêm lớp chống chịu.",
+      "1955841979": "Chặn bớt cú dồn phép lớn tiếp theo, sống sót khi bị nhảy vào hàng sau."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 6,
+     "y": 10,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1250307611
+     ],
+     "times": {
+      "1250307611": "37"
+     },
+     "itemNotes": {
+      "1250307611": "Gặp đội toàn súng bắn hàng sau thì lên để không bị bắn chết ngay."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 10,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      1662311306,
+      1047818222
+     ],
+     "times": {
+      "1047818222": "30",
+      "1644605047": "22",
+      "1662311306": "29"
+     },
+     "itemNotes": {
+      "1047818222": "Rút ngắn hiệu ứng bất lợi lên bạn, mảnh rẻ khi gặp nhiều khống chế.",
+      "1644605047": "Dính choáng là có lá chắn, sống qua pha nhảy vào đầu tiên.",
+      "1662311306": "Xóa hiệu ứng bất lợi và cho lá chắn, dùng cho đồng đội đang bị khống chế."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 17,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2064029594,
+      968099481,
+      690458959,
+      3970837787,
+      7409189,
+      1150006784,
+      1254091416,
+      1804594021,
+      2121044373,
+      334300056,
+      2519598785,
+      2617435668,
+      3005970438,
+      2820116164
+     ],
+     "times": {
+      "7409189": "16",
+      "334300056": "26",
+      "690458959": "12",
+      "968099481": "10",
+      "1150006784": "16",
+      "1254091416": "21",
+      "1804594021": "21",
+      "2064029594": "6",
+      "2121044373": "25",
+      "2519598785": "31",
+      "2617435668": "32",
+      "2820116164": "40",
+      "3005970438": "34",
+      "3970837787": "15"
+     },
+     "itemNotes": {
+      "7409189": "Sức mạnh phép và chỉ số phụ, rồng và bẫy phép đánh đau hơn.",
+      "968099481": "Chút sức mạnh phép rẻ nếu cần thêm lực cho rồng sớm.",
+      "2519598785": "Sức mạnh phép cuối trận, mỗi con rồng đánh đau hơn hẳn.",
+      "2617435668": "Nguyền đứa nguy hiểm nhất: ngắt chiêu, câm lặng, tước vũ khí, cả team dễ xử nó.",
+      "2820116164": "Bung Binh Đoàn Trang Sách là có lá chắn và thêm sức mạnh phép tạm thời."
+     }
+    }
+   ],
+   "ability_order": [
+    1,
+    1,
+    2,
+    0,
+    0,
+    0,
+    3,
+    0,
+    2,
+    2,
+    3,
+    1,
+    1,
+    2,
+    3,
+    3
+   ],
+   "is_published": false
+  },
+  {
+   "id": "dde725c7-07ce-4853-af5b-481edb8a8ff4",
+   "hero_id": 67,
+   "title": "Paige Hỗ Trợ Bằng Rồng · Hỗ trợ",
+   "summary": "Paige mở sách gọi rồng thiêu đường, tặng đồng đội Hào Quang Nhân Vật Chính để họ sống dai như vai chính phim, rồi thả cả binh đoàn kỵ sĩ quét qua thành phố. Lối hỗ trợ bằng rồng, vừa bảo kê vừa đốt.",
+   "notes": "Ý đồ: Lối này để Paige hỗ trợ nhưng không hiền: Sách Gọi Rồng là nguồn sát thương chính, Hào Quang Nhân Vật Chính che khiên cho đồng đội. Đồ thiên về AP và giảm hồi chiêu để rồng và khiên ra liên tục. Nâng: Hào Quang Nhân Vật Chính hai điểm, Giữ Chân Người Đọc, rồi dồn Sách Gọi Rồng tới max xen một điểm ult, sau đó Giữ Chân Người Đọc, Hào Quang, cuối cùng Binh Đoàn Trang Sách.\n\nĐi lane: High-Velocity Rounds cho last hit và chặn lính từ xa, lên Opening Rounds sau. Grit làm khiên rẻ khi đổi máu, nâng lên Guardian Ward phút 6 đến 9: khiên và tốc chạy cho đồng đội sắp bị nhảy vào, dùng lên người khác còn giảm nửa hồi chiêu. Extra Charge cho hai con rồng ở lane, Extra Spirit cho rồng, vệt lửa và khiên mạnh hơn.\n\nMốc sức mạnh: Mystic Expansion phù phép vào Giữ Chân Người Đọc phút 11, vòng to hơn khó thoát trước khi bị trói. Compress Cooldown phù phép vào Hào Quang Nhân Vật Chính phút 18 để khiên dày hơn. Superior Cooldown và Greater Expansion quanh phút 22 đến 24 là lúc rồng gần như không nghỉ.\n\nGiao tranh: Đứng sau đội, thả rồng dọc theo hàng địch để vệt lửa đốt lâu. Hào Quang Nhân Vật Chính dành cho đồng đội đang lao lên hoặc sắp bị bắt. Đồng đội bị khóa thì Divine Barrier, sắp chết thì Rescue Beam kéo về.\n\nCombo & mẹo: Giữ Chân Người Đọc đặt dưới chân địch, chúng bị trói thì thả Sách Gọi Rồng chạy dọc qua, rồi khiên cho carry lao vào. Duration Extender cũng vào Giữ Chân Người Đọc. Binh Đoàn Trang Sách tầm toàn thành phố, dùng để cứu lane khác hoặc chốt mạng từ xa. Gặp đội hồi máu thì Healbane, cuối trận Refresher cho cả bộ chiêu lần nữa.\n\nNâng kỹ năng: max Sách Gọi Rồng, rồi Hào Quang Nhân Vật Chính, rồi Giữ Chân Người Đọc, rồi Binh Đoàn Trang Sách.\nBuild gốc: PAIGE DRAGON SUPPORT [60% WR] [deadlocklabs.gg] (30.384 trận).\nSố liệu từ bản 26/11: 15,0% số trận của tướng dùng build này, thắng 58,0%.",
+   "item_groups": [
+    {
+     "h": 10,
+     "w": 3,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3077079169,
+      2064029594,
+      1672893796,
+      3776945997,
+      857669956,
+      968099481
+     ],
+     "times": {
+      "857669956": "9",
+      "968099481": "10",
+      "1672893796": "6",
+      "2064029594": "6",
+      "3077079169": "2",
+      "3776945997": "8"
+     },
+     "itemNotes": {
+      "857669956": "Khiên và tốc chạy cho đồng đội sắp bị nhảy vào, dùng cho người khác giảm nửa hồi chiêu.",
+      "968099481": "Rồng, vệt lửa và khiên Hào Quang đều mạnh hơn.",
+      "1672893796": "Khiên rẻ khi đổi máu ở lane, nâng lên Guardian Ward.",
+      "2064029594": "Thêm sát thương súng và chút AP, đánh đau lên đứa trên nửa máu.",
+      "3077079169": "Đạn nhanh hơn, last hit và chặn lính từ xa dễ hơn.",
+      "3776945997": "Hai con rồng ở lane, cấu nhiều và farm quái nhanh."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 3,
+     "y": 0,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sức mạnh chiêu",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1710079648,
+      7409189
+     ],
+     "times": {
+      "7409189": "16",
+      "1710079648": "7"
+     },
+     "itemNotes": {
+      "7409189": "Thêm AP cho rồng và khiên.",
+      "1710079648": "Lane khó thì dùng lên bạn cùng lane hoặc chính mình giữa các pha."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 6,
+     "y": 0,
+     "id": "mid-cdr",
+     "name": "Giữa trận: hồi chiêu & tầm chiêu",
+     "note": "Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn.",
+     "sell": [],
+     "imbue": {
+      "380806748": 1,
+      "754480263": 2,
+      "2951612397": 2
+     },
+     "items": [
+      754480263,
+      380806748,
+      2951612397,
+      3261353684,
+      1193964439,
+      2717651715
+     ],
+     "times": {
+      "380806748": "18",
+      "754480263": "11",
+      "1193964439": "24",
+      "2717651715": "26",
+      "2951612397": "20",
+      "3261353684": "22"
+     },
+     "itemNotes": {
+      "380806748": "Phù phép vào Hào Quang Nhân Vật Chính để khiên đồng đội dày hơn.",
+      "754480263": "Phù phép vào Giữ Chân Người Đọc, vòng to hơn và khó thoát trước khi bị trói.",
+      "1193964439": "Rồng, vòng phép và khiên đều to hơn.",
+      "2717651715": "Khiên, vòng phép và vệt lửa kéo dài hơn.",
+      "2951612397": "Phù phép vào Giữ Chân Người Đọc để hiệu ứng kéo dài.",
+      "3261353684": "Giảm hồi mọi chiêu, rồng và khiên ra liên tục."
+     }
+    },
+    {
+     "h": 10,
+     "w": 3,
+     "x": 9,
+     "y": 0,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      787198704,
+      2081037738,
+      915014646,
+      2519598785,
+      343572757,
+      677738769
+     ],
+     "times": {
+      "343572757": "33",
+      "677738769": "35",
+      "787198704": "22",
+      "915014646": "30",
+      "2081037738": "23",
+      "2519598785": "31"
+     },
+     "itemNotes": {
+      "343572757": "Rồng và vệt lửa dồn đủ là đốt thêm và cắt hồi.",
+      "677738769": "Làm mới cả bộ chiêu, thả thêm một đợt Binh Đoàn Trang Sách.",
+      "787198704": "Thêm lượt và nạp nhanh cho Sách Gọi Rồng.",
+      "915014646": "Giảm hồi cả chiêu lẫn đồ, khiên và đồ hỗ trợ luôn sẵn.",
+      "2081037738": "Rồng trúng là trừ kháng phép, cả đội ăn theo.",
+      "2519598785": "AP lớn cuối trận cho rồng và khiên."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 10,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2603935618
+     ],
+     "times": {
+      "2603935618": "18"
+     },
+     "itemNotes": {
+      "2603935618": "Gặp đội hồi máu nhiều thì lấy."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 3,
+     "y": 10,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      112198670,
+      951866250,
+      1955841979
+     ],
+     "times": {
+      "112198670": "16",
+      "951866250": "36",
+      "1955841979": "38"
+     },
+     "itemNotes": {
+      "112198670": "Bị dồn phép là có lá chắn.",
+      "951866250": "Chặn một lần khống chế cứng.",
+      "1955841979": "Giảm mạnh cú dồn phép lớn kế tiếp."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 6,
+     "y": 10,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1250307611
+     ],
+     "times": {
+      "1250307611": "37"
+     },
+     "itemNotes": {
+      "1250307611": "Gặp đội nhiều súng thì lên."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 10,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      1662311306,
+      1047818222
+     ],
+     "times": {
+      "1047818222": "30",
+      "1644605047": "22",
+      "1662311306": "29"
+     },
+     "itemNotes": {
+      "1047818222": "Rút ngắn mọi hiệu ứng xấu.",
+      "1644605047": "Có lá chắn khi dính choáng hay câm lặng.",
+      "1662311306": "Xóa hiệu ứng xấu trừ choáng và cho khiên đồng đội bị khóa."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 17,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3074274290,
+      690458959,
+      1998374645,
+      3970837787,
+      1813726886,
+      1150006784,
+      1804594021,
+      1254091416,
+      2121044373,
+      334300056,
+      1152158042,
+      2617435668,
+      3005970438
+     ],
+     "times": {
+      "334300056": "26",
+      "690458959": "12",
+      "1150006784": "16",
+      "1152158042": "27",
+      "1254091416": "21",
+      "1804594021": "21",
+      "1813726886": "16",
+      "1998374645": "14",
+      "2121044373": "25",
+      "2617435668": "32",
+      "3005970438": "34",
+      "3074274290": "10",
+      "3970837787": "15"
+     },
+     "itemNotes": {
+      "1804594021": "Hồi máu và kéo đồng đội ra khỏi chỗ nguy hiểm.",
+      "1813726886": "Làm chậm và khóa lướt, giữ địch trong vòng Giữ Chân Người Đọc.",
+      "1998374645": "Cứ một lúc là rồng hoặc vòng phép kế tiếp nổ thêm.",
+      "3005970438": "Vệt lửa đốt liên tục nên cộng dồn khuếch đại rất nhanh.",
+      "3074274290": "Lane có mạng thì lấy, mỗi hạ gục hay hỗ trợ là cộng tầm và linh hồn."
+     }
+    }
+   ],
+   "ability_order": [
+    1,
+    1,
+    2,
+    0,
+    0,
+    0,
+    3,
+    0,
+    2,
+    2,
+    3,
+    1,
+    1,
+    2,
+    3,
+    3
+   ],
+   "is_published": false
+  }
+ ]
+}

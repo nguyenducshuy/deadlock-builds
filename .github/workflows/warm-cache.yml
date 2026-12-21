@@ -3,15 +3,19 @@ name: Tải trước số liệu deadlock-api
 # Gọi /api/warm để các bảng nặng (đi đường, trang bị mọi tướng, counter, đội hình, tab Counter từng tướng…) luôn có sẵn
 # trong cache: người xem không phải là người kích hoạt lần tải chậm khi cache trống.
 # - Ngay sau mỗi lần Vercel deploy xong (lúc cache trống nhất)
-# - Định kỳ mỗi 2 giờ (GitHub chạy lịch không đúng giờ, có lúc trễ / bỏ lượt: lượt sau đi tiếp)
+# - Định kỳ: bảng chung mỗi 20 phút, cả tab Counter / Duo từng tướng mỗi giờ.
+#   GitHub chạy lịch trễ / bỏ nhiều lượt (lịch "mỗi 2 giờ" trước đây thực tế 5–8 giờ mới chạy một lần), mà cache số liệu
+#   để quá ~6 giờ là trống → người xem đầu tiên phải chờ 6–12 giây. Đặt dày để dù bị bỏ lượt vẫn còn đủ lượt chạy.
 on:
   status:
   schedule:
-    - cron: "17 */2 * * *"
+    - cron: "*/20 * * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
 
+# Lượt 20 phút và lượt đầy đủ xếp hàng riêng: chung một hàng thì lượt 20 phút đang chờ sẽ thay chỗ lượt đầy đủ (bỏ mất phần từng tướng)
 concurrency:
-  group: warm-cache
+  group: warm-cache-${{ github.event.schedule == '*/20 * * * *' && 'light' || 'full' }}
   cancel-in-progress: false
 
 jobs:
@@ -35,6 +39,8 @@ jobs:
           done
 
       - name: Tab Counter / Duo từng tướng
+        # Lượt 20 phút chỉ làm bảng chung (nhanh); phần từng tướng nặng hơn chạy ở lượt mỗi giờ, sau deploy và khi bấm tay
+        if: github.event.schedule != '*/20 * * * *'
         run: |
           base=https://buildlock.vercel.app/api/warm
           # Mỗi lần gọi làm vài tướng tới gần hết giờ rồi trả "next"; gọi tiếp tới hết danh sách

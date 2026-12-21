@@ -1,0 +1,317 @@
+{
+ "taken_at": "2026-12-13T17:55:25.485Z",
+ "count": 1,
+ "builds": [
+  {
+   "id": "d0d1911e-952e-4822-9c26-718d458112f7",
+   "hero_id": 67,
+   "title": "★ Bảo Mẫu Quốc Dân · Hỗ trợ",
+   "summary": "Paige bảo mẫu quốc dân: che khiên cho đồng đội, kéo người khỏi cửa tử bằng Rescue Beam và khống chế bằng các trang bị kích hoạt. Lối hỗ trợ đúng nghĩa, team sống thì bạn thắng.",
+   "notes": "Ý đồ: Bạn không đi giết người, bạn giữ cho cả team không chết. Hào Quang Nhân Vật Chính che khiên, đồ hồi máu và lá chắn để cứu đồng đội, rồng và bẫy phép để quấy rối. Mở Hào Quang Nhân Vật Chính hai cấp, dồn Sách Gọi Rồng lên tối đa trước, Giữ Chân Người Đọc tiếp, Binh Đoàn Trang Sách nâng dần tới cuối.\n\nĐầu trận: Mua từ trái sang phải. High-Velocity Rounds và Opening Rounds để ăn lính, cấu máu ở lane. Healing Rite hồi cho mình hoặc đồng đội lane. Guardian Ward che khiên kèm tốc chạy, ném cho đồng đội thì hồi chiêu chỉ còn một nửa. Grit để tự cứu khi bị nhảy vào. Enchanter's Emblem và Extra Charge để khiên, rồng ra nhiều hơn.\n\nĐồ thủ: Lên ít nhất một món theo đội địch. Spirit Shielding hoặc Indomitable khi bị tướng phép bắt, Weapon Shielding khi bị súng dồn, Reactive Barrier khi dính nhiều khống chế.\n\nĐồ kích hoạt: Chọn theo trận. Slowing Hex làm chậm đứa đang đuổi đồng đội, Knockdown cho tướng bay hoặc ult phải vận, Vortex Web gom cụm, Divine Barrier xóa hiệu ứng bất lợi cho đồng đội, Cursed Relic nguyền đứa nguy hiểm nhất, Disarming Hex tước súng, Refresher làm mới toàn bộ chiêu. Rescue Beam và Healing Nova để hồi máu, Healbane khi địch hồi máu nhiều.\n\nCuối trận: Rapid Recharge, Greater Expansion, Superior Duration, Transcendent Cooldown là lõi, đủ tiền thì mua theo thứ tự.\n\nBuild full AP: Muốn gây sát thương thay vì chỉ hỗ trợ thì lên dần nhóm này: Mystic Vulnerability, Tankbuster, Boundless Spirit, Escalating Exposure, Spirit Burn, Mystic Reverb và Echo Shard phù phép vào Sách Gọi Rồng (rồng hút máu, làm chậm, gọi rồng thêm lần nữa), Lightning Scroll cho chiêu cuối.\n\nGiao tranh: Đứng sau đồng đội mạnh nhất của team. Khiên đứa đang bị dồn trước, không phải đứa vừa bắt đầu ăn đòn. Thả bẫy phép chặn đường địch lao vào, rồng thì dọn cụm. Trophy Collector chỉ nên mua khi đang không bị thua, thua thì bỏ qua.\n\nCombo & mẹo: Thấy đồng đội bị dồn: Guardian Ward, Hào Quang Nhân Vật Chính, rồi Rescue Beam nếu vẫn chưa đủ.\n\nNâng kỹ năng: max Sách Gọi Rồng, rồi Hào Quang Nhân Vật Chính, rồi Giữ Chân Người Đọc, rồi Binh Đoàn Trang Sách.",
+   "item_groups": [
+    {
+     "h": 6,
+     "w": 8,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đầu Trận",
+     "note": "Mua từ trái sang phải.",
+     "sell": [
+      2064029594,
+      1710079648
+     ],
+     "imbue": {},
+     "items": [
+      3077079169,
+      2064029594,
+      1710079648,
+      1672893796,
+      3776945997,
+      3074274290,
+      3970837787,
+      857669956
+     ],
+     "itemNotes": {
+      "857669956": "Khiên và tốc chạy cho đồng đội, ném cho đồng đội thì hồi chiêu chỉ còn một nửa.",
+      "1672893796": "Lá chắn bấm tay để tự cứu khi bị nhảy vào.",
+      "1710079648": "Hồi phục cho mình hoặc đồng đội lane, sau lên Rescue Beam.",
+      "2064029594": "Bắn thêm sát thương lên địch còn nhiều máu, cấu mở đầu giao tranh.",
+      "3074274290": "Mỗi hỗ trợ là thêm tầm chiêu và linh hồn, đang thua thì bỏ qua.",
+      "3077079169": "Đạn bay nhanh để ăn lính và linh hồn ở lane dễ hơn.",
+      "3776945997": "Thêm lượt chiêu, có thêm khiên hoặc thêm rồng khi cần.",
+      "3970837787": "Trên 65% máu thì thêm sức mạnh phép và giảm hồi chiêu, đứng sau an toàn là có lợi."
+     },
+     "color": "green"
+    },
+    {
+     "h": 6,
+     "w": 4,
+     "x": 8,
+     "y": 0,
+     "id": "def",
+     "name": "Đồ thủ",
+     "note": "Lên ít nhất 1 món.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      112198670,
+      1644605047,
+      805079544,
+      951866250
+     ],
+     "itemNotes": {
+      "112198670": "Bị dồn phép là có lá chắn, rẻ và sớm.",
+      "805079544": "Bị bắn dồn là có lá chắn, lên khi đội địch nhiều tướng súng.",
+      "951866250": "Lên khi bị tướng phép bắt liên tục ở hàng sau.",
+      "1644605047": "Dính choáng là có lá chắn, kịp sống để cứu đồng đội."
+     },
+     "color": "violet"
+    },
+    {
+     "h": 7,
+     "w": 2,
+     "x": 0,
+     "y": 6,
+     "id": "slow",
+     "name": "Slow",
+     "note": "CORE",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1813726886
+     ],
+     "itemNotes": {
+      "1813726886": "Làm chậm và khóa đồ di chuyển của đứa đang đuổi đồng đội bạn."
+     },
+     "color": "purple"
+    },
+    {
+     "h": 7,
+     "w": 2,
+     "x": 2,
+     "y": 6,
+     "id": "stun",
+     "name": "Choáng",
+     "note": "CORE",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1254091416
+     ],
+     "itemNotes": {
+      "1254091416": "Choáng sau một nhịp, mua khi gặp tướng bay hoặc ult phải vận."
+     },
+     "color": "purple"
+    },
+    {
+     "h": 7,
+     "w": 2,
+     "x": 6,
+     "y": 13,
+     "id": "ccaoe",
+     "name": "CC AOE",
+     "note": "Up lên từ Slowing Hex",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1152158042
+     ],
+     "itemNotes": {
+      "1152158042": "Hút cụm địch vào một chỗ và làm chậm, mở giao tranh cho đồng đội."
+     },
+     "color": "purple"
+    },
+    {
+     "h": 7,
+     "w": 2,
+     "x": 4,
+     "y": 7,
+     "id": "cleanse",
+     "name": "Thanh tẩy",
+     "note": "CORE",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1662311306
+     ],
+     "itemNotes": {
+      "1662311306": "Xóa hiệu ứng bất lợi cho đồng đội và cho lá chắn, cứu người đang bị khống chế."
+     },
+     "color": "blue"
+    },
+    {
+     "h": 7,
+     "w": 2,
+     "x": 6,
+     "y": 6,
+     "id": "curse",
+     "name": "Nguyền rủa",
+     "note": "Khắc chế chủ lực",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2617435668
+     ],
+     "itemNotes": {
+      "2617435668": "Nguyền đứa nguy hiểm nhất: ngắt chiêu, câm lặng, tước vũ khí."
+     },
+     "color": "red"
+    },
+    {
+     "h": 7,
+     "w": 2,
+     "x": 8,
+     "y": 13,
+     "id": "reset",
+     "name": "Reset chiêu",
+     "note": "",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      677738769
+     ],
+     "itemNotes": {
+      "677738769": "Làm mới toàn bộ chiêu, khiên và Binh Đoàn Trang Sách thêm một lần."
+     },
+     "color": "gold"
+    },
+    {
+     "h": 6,
+     "w": 2,
+     "x": 10,
+     "y": 13,
+     "id": "disarm",
+     "name": "Tước vũ khí",
+     "note": "Phiên bản yếu hơn của Cursed Relix",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2061878743
+     ],
+     "itemNotes": {
+      "2061878743": "Tước vũ khí và giảm kháng đạn của tướng súng đang dồn đồng đội."
+     },
+     "color": "red"
+    },
+    {
+     "h": 7,
+     "w": 2,
+     "x": 8,
+     "y": 6,
+     "id": "heal",
+     "name": "Heal",
+     "note": "Có thể mua 1, up lên từ Healing Rite hoặc k cần",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1804594021,
+      2956256701
+     ],
+     "itemNotes": {
+      "1804594021": "Hồi máu cho đồng minh và kéo họ ra khỏi chỗ nguy, món cứu người chủ lực.",
+      "2956256701": "Hồi máu cho mình và đồng minh xung quanh khi giao tranh tổng."
+     },
+     "color": "teal"
+    },
+    {
+     "h": 7,
+     "w": 2,
+     "x": 10,
+     "y": 6,
+     "id": "antiheal",
+     "name": "Giảm heal",
+     "note": "",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2603935618
+     ],
+     "itemNotes": {
+      "2603935618": "Gặp lane hồi máu nhiều thì mua, cuối trận bán đổi Spirit Burn."
+     },
+     "color": "red"
+    },
+    {
+     "h": 7,
+     "w": 6,
+     "x": 0,
+     "y": 14,
+     "id": "late",
+     "name": "Cuối Trận",
+     "note": "Core: đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      787198704,
+      3261353684,
+      1193964439,
+      2717651715,
+      915014646
+     ],
+     "itemNotes": {
+      "787198704": "Nạp lượt chiêu nhanh, khiên và rồng ra liên tục.",
+      "915014646": "Giảm hồi chiêu cả chiêu lẫn món, Rescue Beam và khiên về nhanh.",
+      "1193964439": "Tầm và bán kính cho mọi chiêu và món, đứng xa vẫn che được đồng đội.",
+      "2717651715": "Khiên, bẫy và món hỗ trợ đều kéo dài hơn."
+     },
+     "color": "orange"
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 21,
+     "id": "ap",
+     "name": "BUILD FULL AP",
+     "note": "Lên nếu như chơi full AP",
+     "sell": [],
+     "imbue": {
+      "630839635": 0,
+      "3577481646": 0
+     },
+     "items": [
+      2081037738,
+      2121044373,
+      2519598785,
+      3005970438,
+      343572757,
+      493591231,
+      3577481646,
+      630839635
+     ],
+     "itemNotes": {
+      "343572757": "Dồn phép đủ là kích nổ, đốt và cắt hồi, cuối trận thay Healbane.",
+      "493591231": "Sát thương từ chiêu cuối gây choáng và thêm sát thương phép sau một nhịp.",
+      "630839635": "Phù phép vào Sách Gọi Rồng: làm mới hồi chiêu để gọi rồng thêm một lần.",
+      "2081037738": "Gây sát thương phép là giảm kháng phép của địch, rồng và bẫy đau hơn.",
+      "2121044373": "Chiêu gây trên 165 sát thương được cộng thêm sát thương bỏ qua kháng phép, khắc tướng trâu.",
+      "2519598785": "Sức mạnh phép lớn cuối trận, khiên và rồng mạnh hẳn.",
+      "3005970438": "Chiêu phép trúng là cộng dồn khuếch đại, rồng đau dần lên.",
+      "3577481646": "Phù phép vào Sách Gọi Rồng: rồng hút máu, làm chậm và dội thêm sát thương lên địch quanh mục tiêu."
+     },
+     "color": "pink"
+    }
+   ],
+   "ability_order": [
+    1,
+    1,
+    2,
+    0,
+    0,
+    0,
+    3,
+    0,
+    2,
+    2,
+    3,
+    1,
+    1,
+    2,
+    3,
+    3
+   ],
+   "is_published": true
+  }
+ ]
+}

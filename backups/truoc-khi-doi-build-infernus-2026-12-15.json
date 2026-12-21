@@ -1,0 +1,642 @@
+{
+  "taken_at": "2026-12-14T20:45:28.374Z",
+  "count": 2,
+  "builds": [
+    {
+      "id": "67e18ed5-5f54-49ed-a3e2-de093425e449",
+      "hero_id": 1,
+      "title": "Chạy Vù Vù, Cháy Ù Ù · Gun/AP",
+      "summary": "Infernus lai súng và phép: đạn tích cháy bằng Thiêu Đốt, Lướt Lửa ra vào liên tục, rồi bom Đại Hỏa Hoạn giữa đám đông. Càng bắn lâu địch càng cháy, đứng gần là bay màu.",
+      "notes": "Ý đồ: Max Thiêu Đốt trước vì mỗi viên đạn trúng đều tích cháy, súng chính là ngòi châm lửa. Lướt Lửa nâng tiếp để có nhiều lượt lướt, vừa đuổi vừa để lại vệt lửa. Đồ lai giữa tốc bắn, băng đạn và sức mạnh phép để cả đạn lẫn lửa cùng đau.\n\nĐi lane: Rapid Rounds, Improved Spirit, Extended Magazine rồi Extra Health cho đủ máu. Swift Striker phút 10 là lúc bắn đổi máu bắt đầu thắng. Lane khó thì Extra Regen trong khung tùy chọn.\n\nMốc sức mạnh: Toxic Bullets quanh phút 19 làm địch chảy máu theo phần trăm, tướng trâu cũng mòn. Rapid Recharge và Extra Charge cho Lướt Lửa thêm lượt, Duration Extender gắn vào Thiêu Đốt để lửa cháy lâu. Cuối trận Boundless Spirit là cú bật lớn tác giả nhấn mạnh, Spiritual Overflow và Ricochet cho sát thương đơn mục tiêu lẫn lan.\n\nGiao tranh: Đứng tầm trung, bắn đều lên tuyến trước cho cháy dồn, khi cụm địch lại gần thì Lướt Lửa vào và bật Đại Hỏa Hoạn. Fortitude và Spirit Lifesteal giữ máu sau pha đổi. Warp Stone dùng để vào ult hoặc chạy.\n\nCombo & mẹo: Xăng Cháy phun để tẩm cháy, bắn vài loạt, Lướt Lửa xuyên qua, rồi Đại Hỏa Hoạn khi địch đang kẹt. Có Ricochet hay Spiritual Overflow rồi thì bán Swift Striker lấy ô. Gặp đội hồi máu thì Healbane, Crippling Headshot hoặc Inhibitor. Ult đoán trước được như của Wraith hay Lash thì nghĩ tới Counterspell, gặp đội đánh thường nặng thì Juggernaut hay Battle Vest.\n\nNâng kỹ năng: max Lướt Lửa, rồi Thiêu Đốt, rồi Xăng Cháy, rồi Đại Hỏa Hoạn.\nKhông nên mua: Metal Skin, Plated Armor, Bullet Resilience (thắng thấp hơn món cùng giá).\nBuild gốc: Renon's Eternus Infernus (Twitch.tv/renon) (20.029 trận).\nSố liệu từ bản 26/11: 8,0% số trận của tướng dùng build này, thắng 48,1%.",
+      "item_groups": [
+        {
+          "h": 7,
+          "w": 5,
+          "x": 0,
+          "y": 0,
+          "id": "lane",
+          "name": "Đi lane",
+          "note": "Mua từ trái sang phải.",
+          "sell": [],
+          "imbue": {},
+          "items": [
+            668299740,
+            1548066885,
+            7409189,
+            3633614685,
+            4104549924
+          ],
+          "times": {
+            "7409189": "7",
+            "668299740": "5",
+            "1548066885": "6",
+            "3633614685": "10",
+            "4104549924": "10"
+          },
+          "itemNotes": {
+            "7409189": "Sức mạnh phép sớm cho cả lửa lẫn Xăng Cháy cấu máu đau hơn.",
+            "668299740": "Tốc bắn rẻ, đạn ra nhanh là Thiêu Đốt tích cháy nhanh.",
+            "1548066885": "Thêm đạn trong băng để bắn lâu hơn, giữ cháy trên người địch không đứt.",
+            "3633614685": "Thêm máu nền để đứng lane đổi máu không sợ bị dồn.",
+            "4104549924": "Tốc bắn lớn ở lane, có Ricochet hay Spiritual Overflow thì bán lấy ô."
+          }
+        },
+        {
+          "h": 7,
+          "w": 3,
+          "x": 5,
+          "y": 0,
+          "id": "mid-dmg",
+          "name": "Giữa trận: sát thương",
+          "note": "Nguồn sát thương chính của lối.",
+          "sell": [],
+          "imbue": {},
+          "items": [
+            2356412290,
+            3696726732
+          ],
+          "times": {
+            "2356412290": "12",
+            "3696726732": "19"
+          },
+          "itemNotes": {
+            "2356412290": "Băng đạn to để xả liên tục, không phải nạp giữa lúc địch đang cháy.",
+            "3696726732": "Đạn gây chảy máu theo phần trăm máu tối đa, tướng dày máu cũng mòn dần."
+          }
+        },
+        {
+          "h": 7,
+          "w": 4,
+          "x": 8,
+          "y": 0,
+          "id": "mid-cdr",
+          "name": "Giữa trận: hồi chiêu & tầm chiêu",
+          "note": "Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn.",
+          "sell": [],
+          "imbue": {
+            "2951612397": 2
+          },
+          "items": [
+            3776945997,
+            2951612397,
+            787198704
+          ],
+          "times": {
+            "787198704": "20",
+            "2951612397": "13",
+            "3776945997": "13"
+          },
+          "itemNotes": {
+            "787198704": "Lượt lướt nạp nhanh, Infernus ra vào giao tranh liên tục.",
+            "2951612397": "Gắn vào Thiêu Đốt để hiệu ứng cháy kéo dài hơn.",
+            "3776945997": "Thêm lượt Lướt Lửa để vừa đuổi vừa rải lửa."
+          }
+        },
+        {
+          "h": 7,
+          "w": 3,
+          "x": 0,
+          "y": 7,
+          "id": "mid-surv",
+          "name": "Giữa trận: trâu & hồi máu",
+          "note": "Đủ trâu để vào giao tranh.",
+          "sell": [],
+          "imbue": {},
+          "items": [
+            876563814,
+            3585132399
+          ],
+          "times": {
+            "876563814": "14",
+            "3585132399": "20"
+          },
+          "itemNotes": {
+            "876563814": "Hút máu từ sát thương phép, lửa cháy đều là máu về đều.",
+            "3585132399": "Lùi ra không bị đánh một lúc là hồi máu nhanh, chuẩn bị lao vào lần nữa."
+          }
+        },
+        {
+          "h": 7,
+          "w": 6,
+          "x": 3,
+          "y": 7,
+          "id": "late",
+          "name": "Cuối trận",
+          "note": "Đủ tiền thì mua theo thứ tự.",
+          "sell": [],
+          "imbue": {},
+          "items": [
+            2081037738,
+            2717651715,
+            3005970438,
+            2480592370,
+            2226497419,
+            2519598785
+          ],
+          "times": {
+            "2081037738": "16",
+            "2226497419": "29",
+            "2480592370": "29",
+            "2519598785": "31",
+            "2717651715": "21",
+            "3005970438": "27"
+          },
+          "itemNotes": {
+            "2081037738": "Lửa trúng là địch giảm kháng phép, cả đội đánh phép ăn theo.",
+            "2226497419": "Bắn trúng tướng tích tốc bắn, phép và hút máu, sát thương đơn mục tiêu kèm hồi máu.",
+            "2480592370": "Đạn nảy sang kẻ gần đó kèm hiệu ứng đạn, cháy lan ra cả cụm.",
+            "2519598785": "Cục sức mạnh phép to, mốc bật mạnh lớn nhất cuối trận của lối này.",
+            "2717651715": "Lửa cháy lâu hơn, các hiệu ứng theo thời gian của món cũng kéo dài.",
+            "3005970438": "Gây phép càng lâu lên một đứa càng khuếch đại, hợp lửa cháy liên tục."
+          }
+        },
+        {
+          "h": 7,
+          "w": 3,
+          "x": 9,
+          "y": 7,
+          "id": "alt",
+          "name": "Thay thế mạnh",
+          "note": "Thay thế tốt khi cuối trận.",
+          "sell": [],
+          "imbue": {},
+          "items": [
+            343572757
+          ],
+          "times": {
+            "343572757": "35"
+          },
+          "itemNotes": {
+            "343572757": "Lửa và đạn dồn đủ sát thương phép là kích nổ đốt thêm và cắt hồi."
+          }
+        },
+        {
+          "h": 7,
+          "w": 3,
+          "x": 0,
+          "y": 14,
+          "id": "antiheal",
+          "name": "Chống hồi máu",
+          "note": "Khi địch hồi máu nhiều.",
+          "sell": [],
+          "imbue": {},
+          "items": [
+            2603935618,
+            2037039379,
+            3884003354
+          ],
+          "times": {
+            "2037039379": "39",
+            "2603935618": "13",
+            "3884003354": "39"
+          },
+          "itemNotes": {
+            "2037039379": "Đạn làm địch gây ít sát thương hơn kèm giảm hồi máu, hợp đấu carry súng.",
+            "2603935618": "Cắt hồi sớm và rẻ khi gặp đội nhiều hồi máu.",
+            "3884003354": "Trúng đầu là cắt kháng và cắt hồi, vừa chống tank vừa chống hồi máu."
+          }
+        },
+        {
+          "h": 7,
+          "w": 3,
+          "x": 3,
+          "y": 14,
+          "id": "spiritres",
+          "name": "Kháng phép",
+          "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+          "sell": [],
+          "imbue": {},
+          "items": [
+            2163598980,
+            951866250,
+            1955841979
+          ],
+          "times": {
+            "951866250": "36",
+            "1955841979": "37",
+            "2163598980": "29"
+          },
+          "itemNotes": {
+            "951866250": "Gặp đội khóa người nặng thì lên để không bị giữ tại chỗ.",
+            "1955841979": "Đỡ cú dồn phép lớn kế tiếp, gặp Lash hay Yamato là lấy.",
+            "2163598980": "Kháng phép rẻ mà to khi máu thấp, chống đội phép ổn áp."
+          }
+        },
+        {
+          "h": 7,
+          "w": 3,
+          "x": 6,
+          "y": 14,
+          "id": "bulletres",
+          "name": "Kháng đạn",
+          "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+          "sell": [],
+          "imbue": {},
+          "items": [
+            1235347618,
+            1250307611
+          ],
+          "times": {
+            "1235347618": "12",
+            "1250307611": "36"
+          },
+          "itemNotes": {
+            "1235347618": "Gặp lane súng thì mua để đổi máu chắc hơn lúc còn khỏe.",
+            "1250307611": "Bị làm chậm và bắn nhiều thì lên cho trâu."
+          }
+        },
+        {
+          "h": 7,
+          "w": 3,
+          "x": 9,
+          "y": 14,
+          "id": "cleanse",
+          "name": "Giải khống chế",
+          "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+          "sell": [],
+          "imbue": {},
+          "items": [
+            3731635960,
+            1644605047,
+            1047818222
+          ],
+          "times": {
+            "1047818222": "29",
+            "1644605047": "24",
+            "3731635960": "22"
+          },
+          "itemNotes": {
+            "1047818222": "Mọi hiệu ứng bất lợi ngắn lại, sớm được lướt đi.",
+            "1644605047": "Lane đối thủ nhiều choáng thì có khiên mỗi lần dính.",
+            "3731635960": "Xóa câm lặng và hiệu ứng xấu để còn Lướt Lửa thoát thân."
+          }
+        },
+        {
+          "h": 7,
+          "w": 12,
+          "x": 0,
+          "y": 21,
+          "id": "opt",
+          "name": "Tuỳ chọn",
+          "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+          "sell": [],
+          "imbue": {},
+          "items": [
+            2829638276,
+            84321454,
+            2447176615,
+            1144549437,
+            2739107182,
+            3270001687,
+            4075861416,
+            865846625
+          ],
+          "times": {
+            "84321454": "15",
+            "865846625": "32",
+            "1144549437": "20",
+            "2447176615": "19",
+            "2739107182": "22",
+            "2829638276": "6",
+            "3270001687": "26",
+            "4075861416": "26"
+          },
+          "itemNotes": {
+            "1144549437": "Đạn cắt kháng phép của mục tiêu, lửa đốt đau hơn hẳn.",
+            "2447176615": "Đỡ làm chậm, đuổi theo địch đang cháy dễ hơn.",
+            "2829638276": "Hồi máu rẻ đầu game nếu lane bị ép.",
+            "3270001687": "Dịch chuyển kèm kháng đạn, dùng để vào chỗ bật ult hoặc chạy thoát.",
+            "4075861416": "Món súng cấp ba cho lối lai, tác giả để sẵn khi cần thêm sát thương từ đạn."
+          }
+        }
+      ],
+      "ability_order": [
+        2,
+        2,
+        1,
+        1,
+        0,
+        1,
+        3,
+        1,
+        0,
+        0,
+        2,
+        2,
+        0,
+        3,
+        3,
+        3
+      ],
+      "is_published": true
+    },
+    {
+      "id": "b3ff40eb-e872-45cd-9da8-707afb631fb3",
+      "hero_id": 1,
+      "title": "★ Lửa Phừng Phừng, Cháy Tưng Bừng · Gun/AP",
+      "summary": "Infernus nửa súng nửa phép: bắn cho Thiêu Đốt cháy lan, phun Xăng Cháy, lướt lửa xuyên đám đông rồi nổ tung bằng Đại Hỏa Hoạn. Càng đánh lâu địch càng chín.",
+      "notes": "Ý đồ: Đạn của bạn tích lửa, chiêu thì làm mới và kéo dài lửa. Không cần nổ một phát chết người, chỉ cần bám dai cho địch cháy liên tục. Mở Thiêu Đốt hai cấp rồi Lướt Lửa hai cấp, đưa Thiêu Đốt lên tối đa trước, kế đó tới Xăng Cháy, Lướt Lửa và Đại Hỏa Hoạn nâng cuối.\n\nĐi lane: Rapid Rounds, Extended Magazine rồi Swift Striker cho nhiều đạn và tốc bắn để Thiêu Đốt cộng nhanh. Improved Spirit để chiêu có lực. Infernus đi lane khá khỏe, cứ đứng bắn ép đối thủ.\n\nMốc sức mạnh: Titanic Magazine đầu giữa trận là lúc bắn mãi không hết đạn. Toxic Bullets quanh phút 19 biến mỗi viên đạn thành vết thương rỉ máu, đánh tank cũng không ngại. Superior Duration kéo dài cả Lướt Lửa lẫn lửa cháy, ghép với Escalating Exposure cuối trận thì cực độc.\n\nGiao tranh: Infernus chạy chậm, nên đừng đứng chỗ trống cho địch bắn. Bám rìa giao tranh, bắn đứa gần nhất cho cháy, chờ địch dồn cụm rồi Lướt Lửa vào bung Đại Hỏa Hoạn. Healbane gần như trận nào cũng mua để cắt hồi, Enduring Speed để không bị thả diều.\n\nCombo & mẹo: Bắn vài viên cho cháy, Xăng Cháy để làm mới, Lướt Lửa xuyên qua cụm, rồi Đại Hỏa Hoạn. Duration Extender phù phép vào Thiêu Đốt để lửa cháy lâu hơn. Quicksilver Reload phù phép vào Xăng Cháy để phun xong là đạn đầy lại, bắn tiếp không nghỉ. Không thích Titanic Magazine thì có thể đổi đồ kháng đạn, nhưng bạn sẽ ít đạn hơn nhiều.\n\nNâng kỹ năng: max Thiêu Đốt, rồi Xăng Cháy, rồi Lướt Lửa, rồi Đại Hỏa Hoạn.\nBuild gốc: SN|P3R : Molten Fury (50.871 trận).\nSố liệu từ bản 26/11: 20,4% số trận của tướng dùng build này, thắng 50,6%.",
+      "item_groups": [
+        {
+          "h": 7,
+          "w": 4,
+          "x": 0,
+          "y": 0,
+          "id": "lane",
+          "name": "Đi lane",
+          "note": "Mua từ trái sang phải.",
+          "sell": [],
+          "imbue": {},
+          "items": [
+            668299740,
+            1548066885,
+            7409189,
+            4104549924
+          ],
+          "times": {
+            "7409189": "7",
+            "668299740": "5",
+            "1548066885": "6",
+            "4104549924": "10"
+          },
+          "itemNotes": {
+            "7409189": "Thêm sức mạnh phép cho Xăng Cháy và lửa đốt, đổi máu ở lane đau hơn.",
+            "668299740": "Tốc bắn rẻ đầu tiên, Thiêu Đốt cộng dồn nhanh hơn ngay từ lane.",
+            "1548066885": "Thêm đạn trong băng, bắn lâu hơn để giữ lửa trên người địch.",
+            "4104549924": "Tốc bắn và đạn, món nên mua sớm để Infernus đi lane hung hăng."
+          }
+        },
+        {
+          "h": 7,
+          "w": 4,
+          "x": 4,
+          "y": 0,
+          "id": "mid-dmg",
+          "name": "Giữa trận: sát thương",
+          "note": "Nguồn sát thương chính của lối.",
+          "sell": [],
+          "imbue": {},
+          "items": [
+            2356412290,
+            2081037738,
+            3696726732
+          ],
+          "times": {
+            "2081037738": "16",
+            "2356412290": "12",
+            "3696726732": "19"
+          },
+          "itemNotes": {
+            "2081037738": "Địch dính lửa là bị giảm kháng phép, mọi đòn lửa của bạn đau hơn.",
+            "2356412290": "Băng đạn khổng lồ, đứng bắn mãi không cần nạp, lửa không bao giờ tắt.",
+            "3696726732": "Đạn gây chảy máu theo máu tối đa, ghép với lửa thì tank cũng chảy như sáp."
+          }
+        },
+        {
+          "h": 7,
+          "w": 4,
+          "x": 8,
+          "y": 0,
+          "id": "mid-cdr",
+          "name": "Giữa trận: hồi chiêu & tầm chiêu",
+          "note": "Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn.",
+          "sell": [],
+          "imbue": {
+            "2951612397": 2
+          },
+          "items": [
+            2951612397,
+            2717651715
+          ],
+          "times": {
+            "2717651715": "21",
+            "2951612397": "13"
+          },
+          "itemNotes": {
+            "2717651715": "Kéo dài Lướt Lửa và thời gian cháy, cuối trận đi cùng Escalating Exposure rất độc.",
+            "2951612397": "Phù phép vào Thiêu Đốt để vệt cháy bám lâu hơn trên người địch."
+          }
+        },
+        {
+          "h": 7,
+          "w": 3,
+          "x": 0,
+          "y": 7,
+          "id": "mid-surv",
+          "name": "Giữa trận: trâu & hồi máu",
+          "note": "Đủ trâu để vào giao tranh.",
+          "sell": [],
+          "imbue": {},
+          "items": [
+            2603935618,
+            876563814,
+            3731635960
+          ],
+          "times": {
+            "876563814": "14",
+            "2603935618": "13",
+            "3731635960": "22"
+          },
+          "itemNotes": {
+            "876563814": "Lửa đốt là hồi máu, Infernus đứng đánh lâu không cần lùi.",
+            "2603935618": "Lửa liên tục cắt hồi máu của địch, gần như trận nào cũng nên có.",
+            "3731635960": "Xóa hiệu ứng bất lợi khi bị bắt, giữ mạng cho tướng chạy chậm như Infernus."
+          }
+        },
+        {
+          "h": 7,
+          "w": 6,
+          "x": 3,
+          "y": 7,
+          "id": "late",
+          "name": "Cuối trận",
+          "note": "Đủ tiền thì mua theo thứ tự.",
+          "sell": [],
+          "imbue": {},
+          "items": [
+            1144549437,
+            4075861416,
+            3005970438,
+            2480592370,
+            2226497419,
+            2519598785
+          ],
+          "times": {
+            "1144549437": "20",
+            "2226497419": "29",
+            "2480592370": "29",
+            "2519598785": "31",
+            "3005970438": "27",
+            "4075861416": "26"
+          },
+          "itemNotes": {
+            "1144549437": "Đạn giảm kháng phép của mục tiêu, lửa và chiêu ăn đau hơn.",
+            "2226497419": "Bắn trúng tích tốc bắn, sức mạnh phép và hút máu phép cùng lúc, đúng món cho lối lai.",
+            "2480592370": "Đạn nảy sang đứa bên cạnh, mỗi viên nảy cũng châm lửa cho cả cụm.",
+            "2519598785": "Sức mạnh phép và chỉ số cộng thêm cuối trận, chiêu lửa mạnh hẳn lên.",
+            "3005970438": "Lửa đánh liên tục nên cộng dồn khuếch đại phép cực nhanh, quả bom cuối trận.",
+            "4075861416": "Đạn kèm sát thương phép mạnh hơn, hợp lối vừa bắn vừa đốt."
+          }
+        },
+        {
+          "h": 7,
+          "w": 3,
+          "x": 9,
+          "y": 7,
+          "id": "antiheal",
+          "name": "Chống hồi máu",
+          "note": "Khi địch hồi máu nhiều.",
+          "sell": [],
+          "imbue": {},
+          "items": [
+            343572757,
+            2037039379,
+            3884003354
+          ],
+          "times": {
+            "343572757": "35",
+            "2037039379": "39",
+            "3884003354": "39"
+          },
+          "itemNotes": {
+            "343572757": "Lửa dồn đủ là kích nổ, đốt thêm và cắt hồi máu cả cụm.",
+            "2037039379": "Đạn làm địch đánh yếu đi và hồi ít đi, ngon trước tướng súng.",
+            "3884003354": "Trúng đầu là xé kháng và cắt hồi, mua khi địch hồi máu nhiều."
+          }
+        },
+        {
+          "h": 7,
+          "w": 4,
+          "x": 0,
+          "y": 14,
+          "id": "spiritres",
+          "name": "Kháng phép",
+          "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+          "sell": [],
+          "imbue": {},
+          "items": [
+            2163598980,
+            951866250,
+            1955841979
+          ],
+          "times": {
+            "951866250": "36",
+            "1955841979": "37",
+            "2163598980": "29"
+          },
+          "itemNotes": {
+            "951866250": "Lên khi tướng phép địch bắt bạn liên tục.",
+            "1955841979": "Chặn bớt cú dồn phép lớn tiếp theo, chống bị nổ chết trong một nhịp.",
+            "2163598980": "Kháng phép khi máu thấp, đỡ những pha dồn chiêu vào Infernus."
+          }
+        },
+        {
+          "h": 7,
+          "w": 4,
+          "x": 4,
+          "y": 14,
+          "id": "bulletres",
+          "name": "Kháng đạn",
+          "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+          "sell": [],
+          "imbue": {},
+          "items": [
+            1235347618,
+            1250307611
+          ],
+          "times": {
+            "1235347618": "12",
+            "1250307611": "36"
+          },
+          "itemNotes": {
+            "1235347618": "Kháng sớm khi bị súng ép từ giữa trận, rẻ và dễ mua.",
+            "1250307611": "Đội địch nhiều súng thì lên để không bị bắn chết khi đang đứng đốt."
+          }
+        },
+        {
+          "h": 7,
+          "w": 4,
+          "x": 8,
+          "y": 14,
+          "id": "cleanse",
+          "name": "Giải khống chế",
+          "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+          "sell": [],
+          "imbue": {},
+          "items": [
+            1644605047,
+            1047818222,
+            3357231760
+          ],
+          "times": {
+            "1047818222": "29",
+            "1644605047": "24",
+            "3357231760": "36"
+          },
+          "itemNotes": {
+            "1047818222": "Rút ngắn hiệu ứng bất lợi, mảnh rẻ khi gặp nhiều khống chế.",
+            "1644605047": "Dính choáng là có lá chắn, sống sót để kịp bung Đại Hỏa Hoạn.",
+            "3357231760": "Miễn khống chế tạm thời, bật trước khi lao vào để không bị cắt combo."
+          }
+        },
+        {
+          "h": 7,
+          "w": 12,
+          "x": 0,
+          "y": 21,
+          "id": "opt",
+          "name": "Tuỳ chọn",
+          "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+          "sell": [],
+          "imbue": {
+            "84321454": 0
+          },
+          "items": [
+            2829638276,
+            84321454,
+            2447176615,
+            787198704,
+            3585132399,
+            2739107182,
+            865846625
+          ],
+          "times": {
+            "84321454": "15",
+            "787198704": "20",
+            "865846625": "32",
+            "2447176615": "19",
+            "2739107182": "22",
+            "2829638276": "6",
+            "3585132399": "20"
+          },
+          "itemNotes": {
+            "84321454": "Phù phép vào Xăng Cháy: phun xong là nạp lại đạn, bắn tiếp không nghỉ.",
+            "787198704": "Nạp lượt chiêu nhanh hơn, Lướt Lửa và Xăng Cháy ra liên tục.",
+            "865846625": "Hút máu và chống cắt hồi máu, cuối trận đứng đốt lâu không sợ.",
+            "2447176615": "Infernus chạy chậm có tiếng, món này để không bị thả diều cuối trận.",
+            "2739107182": "Đạn trúng là tăng tốc bắn và tốc chạy, bù cái chậm chạp của Infernus."
+          }
+        }
+      ],
+      "ability_order": [
+        2,
+        2,
+        1,
+        1,
+        0,
+        2,
+        3,
+        2,
+        0,
+        1,
+        0,
+        0,
+        1,
+        3,
+        3,
+        3
+      ],
+      "is_published": true
+    }
+  ]
+}

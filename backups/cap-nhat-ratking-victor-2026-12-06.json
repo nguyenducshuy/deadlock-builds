@@ -1,0 +1,3483 @@
+{
+ "taken_at": "2026-12-05T17:54:11.060Z",
+ "count": 11,
+ "builds": [
+  {
+   "id": "6443f51f-8d77-4027-93c2-febda2acdccd",
+   "hero_id": 84,
+   "title": "ANGADXO RANK 50 ETERNUS RAT GOAT · AP",
+   "summary": "Vua Chuột mặc giáp ve chai đứng trước hứng đạn rồi dội ngược lại, tay ném lựu đạn phế liệu, chân thả bầy chuột cắn đối thủ không kịp gãi. Lối đứng tuyến đầu lai súng, cắm cờ Chuột Quốc là cả đội hừng hực.",
+   "notes": "Ý đồ: Lên Giáp Chuột Hoàng Gia hai điểm đầu. Giáp là lá chắn tính theo máu tối đa, còn giáp thì đạn bắn vào có cơ hội dội ngược. Vì vậy lối này chất máu, đứng trước cho địch bắn vào giáp, rồi bắn trả. Sau đó dồn Bầy Chuột, Lựu Đạn Phế Liệu được phù phép Mystic Expansion và Ballistic Enchantment.\n\nĐi lane: Monster Rounds mua đầu để dọn lính và chịu ít đòn từ lính. Rapid Rounds rồi Swift Striker vì Rat King bắn khá chậm. High-Velocity Rounds cho đạn chậm bay nhanh hơn. Cultist Sacrifice phút 13 hiến tế NPC lấy thêm hồn, có thể bỏ để lên đồ súng sớm hơn.\n\nMốc sức mạnh: Extra Health và Fortitude phút 7 đến 15 làm giáp dày hẳn lên. Mystic Expansion phút 13 cho lựu đạn nổ rộng. Ballistic Enchantment phút 21 và Fleetfoot phút 17: lựu đạn trúng là súng đau hơn, vừa chạy vừa bắn không bị chậm. Siphon Bullets phút 31 là món mạnh nhất của Rat King trong giao tranh dài.\n\nGiao tranh: Đứng tuyến đầu, bật giáp rồi lao vào cho địch tốn đạn. Ném lựu đạn vào cụm, thả chuột lên đứa yếu, chuột càng bám nhiều càng cắn nhanh. Cắm cờ Chuột Quốc Muôn Năm! giữa đội mình để cả đội miễn làm chậm và giảm sát thương, nhớ đứng gần cờ.\n\nCombo & mẹo: Giáp Chuột Hoàng Gia → lao vào → Lựu Đạn Phế Liệu → Bầy Chuột → xả súng ăn Berserker khi đang bị bắn. Đánh cận chiến có thể đánh văng lựu đạn đi chỗ khác. Giáp chỉ dội đạn, không chặn phép, nên gặp đội phép thì Spirit Resilience sớm. Juggernaut tốt hơn đồ chống đạn khác vì mình muốn địch bắn vỡ giáp. Bị làm chậm văng khỏi cờ thì Dispel Magic. Compress Cooldown đặt vào Giáp Chuột Hoàng Gia.\n\nNâng kỹ năng: max Bầy Chuột, rồi Giáp Chuột Hoàng Gia, rồi Chuột Quốc Muôn Năm!, rồi Lựu Đạn Phế Liệu.\nHết ô thì bán theo thứ tự: Opening Rounds, Monster Rounds.\nKhông nên mua: Cultist Sacrifice, Enchanter's Emblem, Counterspell, Metal Skin, Unstoppable (thắng thấp hơn món cùng giá).\nBuild gốc: ANGADXO RANK 50 ETERNUS RAT GOAT [Annotated] (14.296 trận).\nSố liệu từ bản 26/11: 5,2% số trận của tướng dùng build này, thắng 55,4%.",
+   "item_groups": [
+    {
+     "h": 5,
+     "w": 4,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3077079169,
+      668299740,
+      4104549924
+     ],
+     "times": {
+      "668299740": "9",
+      "3077079169": "4",
+      "4104549924": "12"
+     },
+     "itemNotes": {
+      "668299740": "Rat King bắn khá chậm, thêm chút tốc bắn là cảm giác khác hẳn.",
+      "3077079169": "Đạn Rat King bay chậm, món này cho cấu lane trúng hơn.",
+      "4104549924": "Thêm tốc bắn, đang ăn mạng và đi hướng súng thì giữ lâu."
+     }
+    },
+    {
+     "h": 5,
+     "w": 8,
+     "x": 4,
+     "y": 0,
+     "id": "farm",
+     "name": "Farm rừng",
+     "note": "Đẩy lane xong thì vào rừng farm.",
+     "sell": [
+      1009965641
+     ],
+     "imbue": {},
+     "items": [
+      1009965641,
+      709540378
+     ],
+     "times": {
+      "709540378": "13",
+      "1009965641": "4"
+     },
+     "itemNotes": {
+      "709540378": "Hiến tế NPC địch lấy thêm hồn, có thể bỏ để lên đồ súng sớm hơn.",
+      "1009965641": "Dọn lính nhanh và chịu ít đòn từ lính, mua đầu tiên."
+     }
+    },
+    {
+     "h": 5,
+     "w": 5,
+     "x": 0,
+     "y": 5,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương chiêu",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [
+      2064029594
+     ],
+     "imbue": {
+      "754480263": 0,
+      "3294954488": 0
+     },
+     "items": [
+      2064029594,
+      1548066885,
+      754480263,
+      2356412290,
+      3294954488
+     ],
+     "times": {
+      "754480263": "13",
+      "1548066885": "9",
+      "2064029594": "8",
+      "2356412290": "13",
+      "3294954488": "21"
+     },
+     "itemNotes": {
+      "754480263": "Phù phép vào Lựu Đạn Phế Liệu cho lựu đạn bay xa và nổ rộng.",
+      "1548066885": "Thêm băng đạn để xả lâu, mảnh để lên Titanic Magazine.",
+      "2064029594": "Bắn đau hơn lên đứa còn nhiều máu, mở giao tranh bằng súng.",
+      "2356412290": "Băng đạn gấp đôi, đứng tuyến đầu xả lâu hơn mới phải nạp.",
+      "3294954488": "Phù phép vào Lựu Đạn Phế Liệu, lựu đạn trúng là súng đau hơn hẳn."
+     }
+    },
+    {
+     "h": 5,
+     "w": 3,
+     "x": 5,
+     "y": 5,
+     "id": "mid-surv",
+     "name": "Giữa trận: trâu & hồi máu",
+     "note": "Đủ trâu để vào giao tranh.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3633614685,
+      3585132399
+     ],
+     "times": {
+      "3585132399": "15",
+      "3633614685": "7"
+     },
+     "itemNotes": {
+      "3585132399": "Thêm máu là giáp dày, hồi máu giữa các pha, ở trên map lâu hơn.",
+      "3633614685": "Giáp tính theo máu tối đa, thêm máu là giáp dày hơn, rẻ mà luôn đáng."
+     }
+    },
+    {
+     "h": 5,
+     "w": 4,
+     "x": 8,
+     "y": 5,
+     "id": "mid-mob",
+     "name": "Giữa trận: cơ động",
+     "note": "Chạy map, đuổi và thoát.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3399065363,
+      2447176615,
+      3403085434
+     ],
+     "times": {
+      "2447176615": "15",
+      "3399065363": "10",
+      "3403085434": "17"
+     },
+     "itemNotes": {
+      "2447176615": "Đối thủ hay chạy khỏi lựu đạn bằng cách làm chậm mình, món này chống lại.",
+      "3399065363": "Rat King đi chậm, cần tốc chạy để quay lại lane.",
+      "3403085434": "Bắn không bị chậm, món súng hợp nhất sau mốc đồ xanh."
+     }
+    },
+    {
+     "h": 5,
+     "w": 12,
+     "x": 0,
+     "y": 10,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1414319208,
+      2163598980,
+      1282141666,
+      1250307611,
+      3028234315
+     ],
+     "times": {
+      "1250307611": "31",
+      "1282141666": "31",
+      "1414319208": "23",
+      "2163598980": "26",
+      "3028234315": "35"
+     },
+     "itemNotes": {
+      "1250307611": "Chống súng tốt nhất vì mình muốn địch bắn vào giáp để dội đạn.",
+      "1282141666": "Món mạnh nhất của Rat King, bắn vào tank là hút máu tối đa của nó.",
+      "1414319208": "Đứng trước hứng đòn liên tục là súng đau dần lên.",
+      "2163598980": "Giáp không chặn phép, mà đồ xé tank toàn là phép, gần như nên có.",
+      "3028234315": "Ăn phép nhiều là giảm hồi chiêu, spam giáp và cờ liên tục."
+     }
+    },
+    {
+     "h": 6,
+     "w": 3,
+     "x": 0,
+     "y": 15,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3884003354,
+      2037039379
+     ],
+     "times": {
+      "2037039379": "37",
+      "3884003354": "36"
+     },
+     "itemNotes": {
+      "2037039379": "Đứa bị bắn giảm dame và giảm hồi máu, đứng trước hứng đòn càng dễ.",
+      "3884003354": "Cuối trận địch nhiều kháng thì bắn trúng đầu để xé kháng và cắt hồi máu."
+     }
+    },
+    {
+     "h": 6,
+     "w": 3,
+     "x": 3,
+     "y": 15,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1955841979,
+      951866250
+     ],
+     "times": {
+      "951866250": "36",
+      "1955841979": "35"
+     },
+     "itemNotes": {
+      "951866250": "Chặn khống chế nhắm vào mình, gặp đứa chuyên khoá thì lấy.",
+      "1955841979": "Giáp không đỡ phép, món này cắt mạnh cú phép lớn kế tiếp."
+     }
+    },
+    {
+     "h": 6,
+     "w": 3,
+     "x": 6,
+     "y": 15,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1235347618
+     ],
+     "times": {
+      "1235347618": "13"
+     },
+     "itemNotes": {
+      "1235347618": "Còn khoẻ là có kháng đạn và thêm sức súng, gặp lane súng thì lấy."
+     }
+    },
+    {
+     "h": 6,
+     "w": 3,
+     "x": 9,
+     "y": 15,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      1047818222,
+      3731635960
+     ],
+     "times": {
+      "1047818222": "24",
+      "1644605047": "23",
+      "3731635960": "27"
+     },
+     "itemNotes": {
+      "1047818222": "Rút ngắn khống chế và đốt, gặp đội nhiều hiệu ứng thì lấy.",
+      "1644605047": "Dính choáng là có lá chắn, lane gặp nhiều choáng thì mua.",
+      "3731635960": "Bị làm chậm văng khỏi cờ thì xoá hiệu ứng rồi chạy về dưới cờ."
+     }
+    },
+    {
+     "h": 5,
+     "w": 12,
+     "x": 0,
+     "y": 21,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {
+      "380806748": 2
+     },
+     "items": [
+      2829638276,
+      1342610602,
+      2407033488,
+      380806748,
+      2463960640,
+      1193964439,
+      3261353684,
+      2717651715,
+      915014646,
+      1055679805,
+      2221211450,
+      3491236900,
+      2407781327,
+      339443430
+     ],
+     "times": {
+      "339443430": "37",
+      "380806748": "19",
+      "915014646": "33",
+      "1055679805": "33",
+      "1193964439": "23",
+      "1342610602": "6",
+      "2221211450": "34",
+      "2407033488": "17",
+      "2407781327": "35",
+      "2463960640": "22",
+      "2717651715": "25",
+      "2829638276": "5",
+      "3261353684": "25",
+      "3491236900": "34"
+     },
+     "itemNotes": {
+      "339443430": "Dưới nửa máu là bùng chỉ số, hợp kiểu đứng trước gồng đòn.",
+      "380806748": "Phù phép vào Giáp Chuột Hoàng Gia để bật giáp thường xuyên.",
+      "1342610602": "Đánh lane tầm gần rất ổn, Rat King hay đứng sát đối thủ.",
+      "2221211450": "Mỗi lần dùng chiêu là cộng tốc bắn, xoay vòng lựu đạn, chuột, giáp liên tục.",
+      "2407033488": "Bắn liên tục là súng đau dần, nâng sức súng trước giao tranh lớn.",
+      "3261353684": "Lựu đạn, chuột và giáp lên lại sớm, giáp bật nhiều thì dội đạn nhiều."
+     }
+    }
+   ],
+   "ability_order": [
+    0,
+    0,
+    2,
+    1,
+    0,
+    2,
+    3,
+    2,
+    2,
+    0,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3
+   ],
+   "is_published": true
+  },
+  {
+   "id": "539034ff-32c6-4ddd-bfed-eda8fd5ac1f3",
+   "hero_id": 84,
+   "title": "Vua Chuột Kiểu Oses · Gun",
+   "summary": "Rat King đứng mũi chịu sào: khoác Giáp Chuột Hoàng Gia dội đạn ngược, sấy súng vào mặt rồi cắm cờ Chuột Quốc cho cả team. Lối súng trâu, càng bị bắn càng vui.",
+   "notes": "Ý đồ: Giáp Chuột Hoàng Gia nâng trước. Giáp dày theo máu tối đa và dội đạn ngược khi còn, nên đồ máu và đồ súng đi cùng nhau. Bầy Chuột nâng sau để cắn và bóc dần địch.\n\nĐi lane: Monster Rounds để dọn lính và đỡ dame lính. Opening Rounds cấu lane đau, Extra Health cho giáp dày. Sprint Boots vì Rat King đi chậm. Lane đánh gần thì Close Quarters cũng ổn.\n\nMốc sức mạnh: Rapid Rounds phút 9 và Swift Striker phút 12 làm Rat King bắn khác hẳn vì súng gốc khá chậm. Fortitude phút 15 cho giáp dày và hồi giữa các pha. Berserker phút 23 biến mọi đòn ăn vào thành dame súng.\n\nGiao tranh: Bạn đứng trước, bật giáp, để địch bắn vào giáp mà dội ngược. Cắm cờ Chuột Quốc Muôn Năm ở chỗ team sắp giao tranh, đồng đội đứng quanh cờ được buff. Bị làm chậm văng khỏi cờ thì Dispel Magic rồi quay về. Giáp chỉ đỡ đạn, không đỡ phép, nên đội phép thì cần kháng phép.\n\nCombo & mẹo: Giáp, Lựu Đạn Phế Liệu, đánh cận chiến để đẩy lựu đạn, Bầy Chuột, rồi sấy. Compress Cooldown phù phép vào Giáp Chuột Hoàng Gia để bật giáp thường hơn. Siphon Bullets mạnh nhất cho giao tranh tuyến đầu kéo dài. Juggernaut tốt hơn Plated Armor vì bạn muốn bị bắn vào giáp.\n\nNâng kỹ năng: max Bầy Chuột, rồi Giáp Chuột Hoàng Gia, rồi Chuột Quốc Muôn Năm!, rồi Lựu Đạn Phế Liệu.\nKhông nên mua: Plated Armor, Counterspell (thắng thấp hơn món cùng giá).\nBuild gốc: twitch.tv/oses (24.703 trận).\nSố liệu từ bản 26/11: 9,1% số trận của tướng dùng build này, thắng 55,5%.",
+   "item_groups": [
+    {
+     "h": 5,
+     "w": 4,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3633614685,
+      2064029594,
+      3399065363
+     ],
+     "times": {
+      "2064029594": "8",
+      "3399065363": "10",
+      "3633614685": "7"
+     },
+     "itemNotes": {
+      "2064029594": "Bắn đau hơn lên đứa còn nhiều máu, cấu lane rất tốt.",
+      "3399065363": "Rat King đi chậm, cần tốc chạy để về lane và đi đường hầm.",
+      "3633614685": "Giáp dày theo máu tối đa, máu càng nhiều giáp càng dày. Rẻ và luôn đáng."
+     }
+    },
+    {
+     "h": 5,
+     "w": 8,
+     "x": 4,
+     "y": 0,
+     "id": "farm",
+     "name": "Farm rừng",
+     "note": "Đẩy lane xong thì vào rừng farm.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1009965641
+     ],
+     "times": {
+      "1009965641": "4"
+     },
+     "itemNotes": {
+      "1009965641": "Dọn lính nhanh và ăn ít dame từ lính."
+     }
+    },
+    {
+     "h": 8,
+     "w": 5,
+     "x": 0,
+     "y": 5,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương súng",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1548066885,
+      668299740,
+      4104549924,
+      3585132399,
+      380806748,
+      2463960640
+     ],
+     "times": {
+      "380806748": "19",
+      "668299740": "9",
+      "1548066885": "9",
+      "2463960640": "22",
+      "3585132399": "15",
+      "4104549924": "12"
+     },
+     "itemNotes": {
+      "380806748": "Phù phép vào Giáp Chuột Hoàng Gia để bật giáp thường hơn, dội đạn nhiều hơn.",
+      "668299740": "Súng gốc bắn chậm, thêm chút tốc bắn là cảm giác khác hẳn.",
+      "1548066885": "Tướng súng thì cần băng đạn dài, sấy lâu hơn khi đang trong giáp.",
+      "2463960640": "Mỗi phát trúng tướng cộng kháng đạn, gặp đội nhiều súng thì lên.",
+      "3585132399": "Thêm máu là giáp dày hơn, lại hồi máu giữa các pha. Đi roam liên tục rất sướng.",
+      "4104549924": "Tốc bắn thêm ở lane, đang feed theo hướng súng thì giữ."
+     }
+    },
+    {
+     "h": 8,
+     "w": 7,
+     "x": 5,
+     "y": 5,
+     "id": "mid-mob",
+     "name": "Giữa trận: cơ động",
+     "note": "Chạy map, đuổi và thoát.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2447176615,
+      3403085434
+     ],
+     "times": {
+      "2447176615": "15",
+      "3403085434": "17"
+     },
+     "itemNotes": {
+      "2447176615": "Địch thoát lựu đạn bằng cách làm chậm bạn, món này chống làm chậm kèm tốc chạy.",
+      "3403085434": "Bắn không bị chậm, trượt xa hơn, bấm lên để đuổi mục tiêu."
+     }
+    },
+    {
+     "h": 5,
+     "w": 4,
+     "x": 0,
+     "y": 13,
+     "id": "late",
+     "name": "Cuối trận: đồ chủ lực",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1414319208,
+      3261353684,
+      915014646
+     ],
+     "times": {
+      "915014646": "33",
+      "1414319208": "23",
+      "3261353684": "25"
+     },
+     "itemNotes": {
+      "915014646": "Giảm hồi chiêu cả chiêu lẫn đồ, giáp và cờ quay vòng nhanh cuối trận.",
+      "1414319208": "Bạn đứng trước hứng đòn, mỗi đòn ăn vào thành dame súng.",
+      "3261353684": "Lựu đạn, chuột và giáp lên lại sớm, giáp bật nhiều là dội đạn nhiều."
+     }
+    },
+    {
+     "h": 5,
+     "w": 4,
+     "x": 4,
+     "y": 13,
+     "id": "late-surv",
+     "name": "Cuối trận: sống sót",
+     "note": "Trận kéo dài thì lên để không bị bắt chết.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2163598980,
+      1282141666,
+      1250307611
+     ],
+     "times": {
+      "1250307611": "31",
+      "1282141666": "31",
+      "2163598980": "26"
+     },
+     "itemNotes": {
+      "1250307611": "Chống súng tốt nhất vì bạn muốn địch bắn vào giáp, không cần làm lệch đạn.",
+      "1282141666": "Món mạnh nhất cho giao tranh tuyến đầu kéo dài, bắn tank là hút máu tối đa của nó.",
+      "2163598980": "Giáp không chặn phép, gặp hai tướng phép trở lên hoặc đồ đốt máu thì lấy."
+     }
+    },
+    {
+     "h": 5,
+     "w": 4,
+     "x": 8,
+     "y": 13,
+     "id": "alt",
+     "name": "Thay thế mạnh",
+     "note": "Thay thế tốt khi cuối trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1193964439,
+      2221211450
+     ],
+     "times": {
+      "1193964439": "23",
+      "2221211450": "34"
+     },
+     "itemNotes": {
+      "1193964439": "Lựu đạn to hơn, vùng cờ rộng hơn, chuột chạy xa hơn.",
+      "2221211450": "Chiêu hồi ngắn nên bấm xen giữa các loạt bắn để giữ cộng dồn tốc bắn."
+     }
+    },
+    {
+     "h": 6,
+     "w": 3,
+     "x": 0,
+     "y": 18,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2037039379
+     ],
+     "times": {
+      "2037039379": "37"
+     },
+     "itemNotes": {
+      "2037039379": "Đứa đang bị bạn bắn đánh yếu đi và hồi ít hơn, gặp carry feed hay Victor thì lấy."
+     }
+    },
+    {
+     "h": 6,
+     "w": 3,
+     "x": 3,
+     "y": 18,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3028234315,
+      1955841979,
+      951866250
+     ],
+     "times": {
+      "951866250": "36",
+      "1955841979": "35",
+      "3028234315": "35"
+     },
+     "itemNotes": {
+      "951866250": "Chặn khống chế nhắm thẳng vào mình, gặp Lash thì lấy.",
+      "1955841979": "Giáp không đỡ phép, món này cắt mạnh cú phép lớn kế tiếp.",
+      "3028234315": "Giáp không ăn kháng nên máu phía sau cần kháng phép, ăn phép là chiêu về nhanh."
+     }
+    },
+    {
+     "h": 6,
+     "w": 3,
+     "x": 6,
+     "y": 18,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1235347618
+     ],
+     "times": {
+      "1235347618": "13"
+     },
+     "itemNotes": {
+      "1235347618": "Còn khỏe là có kháng đạn và dame, gặp lane súng thì lấy."
+     }
+    },
+    {
+     "h": 6,
+     "w": 3,
+     "x": 9,
+     "y": 18,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      1047818222,
+      3731635960
+     ],
+     "times": {
+      "1047818222": "24",
+      "1644605047": "23",
+      "3731635960": "27"
+     },
+     "itemNotes": {
+      "1047818222": "Rút ngắn khống chế và đốt máu, sau lên Unstoppable.",
+      "1644605047": "Dính choáng là có lá chắn, lane nhiều choáng thì lấy.",
+      "3731635960": "Bị làm chậm văng khỏi cờ thì xóa hiệu ứng rồi chạy về dưới cờ."
+     }
+    },
+    {
+     "h": 5,
+     "w": 12,
+     "x": 0,
+     "y": 24,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2829638276,
+      1342610602,
+      2356412290,
+      709540378,
+      3294954488,
+      989206714,
+      2717651715,
+      1055679805,
+      3491236900,
+      2407781327,
+      339443430
+     ],
+     "times": {
+      "339443430": "37",
+      "709540378": "13",
+      "989206714": "22",
+      "1055679805": "33",
+      "1342610602": "6",
+      "2356412290": "13",
+      "2407781327": "35",
+      "2717651715": "25",
+      "2829638276": "5",
+      "3294954488": "21",
+      "3491236900": "34"
+     },
+     "itemNotes": {
+      "339443430": "Dưới nửa máu là bùng chỉ số và hiệu ứng xấu hết nhanh, hợp kiểu đứng trước gồng.",
+      "989206714": "Bật để hiến máu đổi chỉ số, kháng hiệu ứng và tốc chạy. Tắt khi máu xuống thấp.",
+      "1342610602": "Lane đánh gần rất ổn, Rat King hay đứng sát.",
+      "3491236900": "Làm lệch đạn và chặn hiệu ứng trên đạn, gặp đội toàn súng thì thay Witchmail."
+     }
+    }
+   ],
+   "ability_order": [
+    0,
+    0,
+    2,
+    1,
+    0,
+    2,
+    3,
+    2,
+    2,
+    0,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3
+   ],
+   "is_published": true
+  },
+  {
+   "id": "6ebae689-b5b3-46a0-8e38-d3610720ed5d",
+   "hero_id": 84,
+   "title": "Vua Chuột Số 1 Bắc Mỹ · Gun",
+   "summary": "Rat King cầm súng đứng mũi chịu sào: khoác giáp chuột dội đạn ngược lại, ném lựu đạn phế liệu, thả bầy chuột cắn và cắm cờ cho cả team xông lên. Càng bị bắn càng trả đòn đau.",
+   "notes": "Ý đồ: Đây là Rat King súng nhưng đứng trước. Giáp Chuột Hoàng Gia cho lá chắn theo máu tối đa và dội đạn ngược về kẻ bắn, nên bạn muốn địch bắn vào mình. Lựu Đạn Phế Liệu và Bầy Chuột cấu máu, Chuột Quốc Muôn Năm! cho team miễn làm chậm và giảm sát thương. Mở Lựu Đạn Phế Liệu hai cấp, dồn Giáp Chuột Hoàng Gia lên tối đa trước, Lựu Đạn Phế Liệu và Bầy Chuột tiếp theo, chiêu cuối nâng cuối.\n\nĐi lane: Monster Rounds dọn lính nhanh. High-Velocity Rounds vì đạn Rat King bay chậm. Opening Rounds bắn đau lên đứa còn nhiều máu. Extra Health rẻ mà luôn đáng: máu càng nhiều, giáp càng dày.\n\nMốc sức mạnh: Fortitude quanh phút 15 cho giáp dày hơn và hồi máu giữa các pha. Ballistic Enchantment phù phép vào Lựu Đạn Phế Liệu phút 21: mỗi tướng dính nổ là cộng thêm sát thương súng một lúc. Cuối trận Berserker, rồi Siphon Bullets, món mạnh nhất cho giao tranh tuyến đầu kéo dài.\n\nGiao tranh: Bật giáp, đứng trước, cho địch bắn vào để đạn dội ngược. Ném lựu đạn vào cụm, thả chuột lên đứa đang chạy. Giáp không đỡ phép, nên gặp đội phép thì khung kháng phép là bắt buộc. Juggernaut tốt hơn Plated Armor vì bạn muốn đạn trúng giáp chứ không muốn làm lệch đi, trừ khi đội địch toàn súng và giáp đã max.\n\nCombo & mẹo: Bật giáp, Lựu Đạn Phế Liệu, đánh cận chiến để đẩy lựu đạn văng về phía địch, Bầy Chuột, xả đạn. Compress Cooldown phù phép vào Giáp Chuột Hoàng Gia để bật giáp thường hơn. Bị làm chậm văng khỏi tầm cờ thì Dispel Magic rồi chạy về đứng dưới cờ. Không chắc mua món giải gì thì cứ Dispel Magic.\n\nNâng kỹ năng: max Giáp Chuột Hoàng Gia, rồi Lựu Đạn Phế Liệu, rồi Bầy Chuột, rồi Chuột Quốc Muôn Năm!.\nKhông nên mua: Cultist Sacrifice, Plated Armor, Metal Skin, Counterspell, Unstoppable (thắng thấp hơn món cùng giá).\nBuild gốc: NA #1 RAT KING - Shmuck (18.689 trận).\nSố liệu từ bản 26/11: 6,9% số trận của tướng dùng build này, thắng 57,4%.",
+   "item_groups": [
+    {
+     "h": 5,
+     "w": 4,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3077079169,
+      3633614685,
+      2064029594
+     ],
+     "times": {
+      "2064029594": "8",
+      "3077079169": "4",
+      "3633614685": "7"
+     },
+     "itemNotes": {
+      "2064029594": "Bắn đau hơn lên đứa còn nhiều máu, cấu lane rất tốt.",
+      "3077079169": "Đạn Rat King bay chậm, món này bắn trúng dễ hơn hẳn và cấu lane tốt hơn.",
+      "3633614685": "Giáp cho lá chắn theo máu tối đa, máu càng nhiều giáp càng dày."
+     }
+    },
+    {
+     "h": 5,
+     "w": 8,
+     "x": 4,
+     "y": 0,
+     "id": "farm",
+     "name": "Farm rừng",
+     "note": "Đẩy lane xong thì vào rừng farm.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1009965641,
+      709540378
+     ],
+     "times": {
+      "709540378": "13",
+      "1009965641": "4"
+     },
+     "itemNotes": {
+      "709540378": "Hiến tế lính địch lấy thêm linh hồn và buff mạnh, thường không cần lắm.",
+      "1009965641": "Dọn lính nhanh và chịu ít sát thương từ lính hơn."
+     }
+    },
+    {
+     "h": 5,
+     "w": 3,
+     "x": 0,
+     "y": 5,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương súng",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [],
+     "imbue": {
+      "3294954488": 0
+     },
+     "items": [
+      3585132399,
+      3294954488
+     ],
+     "times": {
+      "3294954488": "21",
+      "3585132399": "15"
+     },
+     "itemNotes": {
+      "3294954488": "Phù phép vào Lựu Đạn Phế Liệu: mỗi tướng dính nổ là thêm sát thương súng một lúc.",
+      "3585132399": "Thêm máu là giáp dày hơn, lại hồi máu giữa các pha giao tranh."
+     }
+    },
+    {
+     "h": 5,
+     "w": 3,
+     "x": 3,
+     "y": 5,
+     "id": "mid-cdr",
+     "name": "Giữa trận: hồi chiêu & tầm chiêu",
+     "note": "Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      754480263,
+      380806748
+     ],
+     "times": {
+      "380806748": "19",
+      "754480263": "13"
+     },
+     "itemNotes": {
+      "380806748": "Phù phép vào Giáp Chuột Hoàng Gia để bật giáp thường hơn, dội đạn nhiều hơn.",
+      "754480263": "Phù phép vào Lựu Đạn Phế Liệu cho vùng nổ rộng ra, địch khó né và farm dễ hơn."
+     }
+    },
+    {
+     "h": 5,
+     "w": 6,
+     "x": 6,
+     "y": 5,
+     "id": "mid-mob",
+     "name": "Giữa trận: cơ động",
+     "note": "Chạy map, đuổi và thoát.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3399065363,
+      2447176615,
+      3403085434
+     ],
+     "times": {
+      "2447176615": "15",
+      "3399065363": "10",
+      "3403085434": "17"
+     },
+     "itemNotes": {
+      "2447176615": "Địch thoát lựu đạn bằng cách làm chậm bạn, món này chống lại.",
+      "3399065363": "Rat King đi chậm, cần tốc chạy để quay lại lane và đi đường hầm.",
+      "3403085434": "Bắn không bị chậm, trượt xa hơn, đuổi theo mục tiêu dễ hơn."
+     }
+    },
+    {
+     "h": 5,
+     "w": 3,
+     "x": 0,
+     "y": 10,
+     "id": "late",
+     "name": "Cuối trận: đồ chủ lực",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1414319208,
+      3261353684
+     ],
+     "times": {
+      "1414319208": "23",
+      "3261353684": "25"
+     },
+     "itemNotes": {
+      "1414319208": "Bạn đứng trước hứng đòn, mỗi đòn nhận vào thành sát thương súng.",
+      "3261353684": "Lựu đạn, chuột và giáp lên lại sớm hơn, giáp bật nhiều thì dội đạn nhiều."
+     }
+    },
+    {
+     "h": 5,
+     "w": 4,
+     "x": 3,
+     "y": 10,
+     "id": "late-surv",
+     "name": "Cuối trận: sống sót",
+     "note": "Trận kéo dài thì lên để không bị bắt chết.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2163598980,
+      1282141666,
+      3491236900,
+      2407781327
+     ],
+     "times": {
+      "1282141666": "31",
+      "2163598980": "26",
+      "2407781327": "35",
+      "3491236900": "34"
+     },
+     "itemNotes": {
+      "1282141666": "Món mạnh nhất cho giao tranh tuyến đầu kéo dài, bắn vào tank là hút máu tối đa của nó.",
+      "2163598980": "Giáp không chặn phép, gặp vài tướng phép hoặc đồ đốt máu thì lấy.",
+      "2407781327": "Bật lúc lao vào để gồng và làm chậm cả đám, máu tăng thì giáp cũng dày theo.",
+      "3491236900": "Làm lệch đạn và chặn hiệu ứng trên đạn, lấy khi giáp đã max và đội địch toàn súng."
+     }
+    },
+    {
+     "h": 5,
+     "w": 5,
+     "x": 7,
+     "y": 10,
+     "id": "alt",
+     "name": "Thay thế mạnh",
+     "note": "Thay thế tốt khi cuối trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2221211450
+     ],
+     "times": {
+      "2221211450": "34"
+     },
+     "itemNotes": {
+      "2221211450": "Chiêu hồi ngắn nên bấm xen giữa các loạt bắn để giữ cộng dồn tốc bắn."
+     }
+    },
+    {
+     "h": 6,
+     "w": 3,
+     "x": 0,
+     "y": 15,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2037039379
+     ],
+     "times": {
+      "2037039379": "37"
+     },
+     "itemNotes": {
+      "2037039379": "Đứa đang bị bạn bắn đánh yếu đi và hồi ít hơn."
+     }
+    },
+    {
+     "h": 6,
+     "w": 3,
+     "x": 3,
+     "y": 15,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3028234315,
+      1955841979,
+      951866250
+     ],
+     "times": {
+      "951866250": "36",
+      "1955841979": "35",
+      "3028234315": "35"
+     },
+     "itemNotes": {
+      "951866250": "Chặn khống chế nhắm thẳng vào bạn, gặp đứa chuyên khóa bạn thì lấy.",
+      "1955841979": "Giáp không đỡ phép, món này cắt mạnh cú phép lớn kế tiếp.",
+      "3028234315": "Lá chắn giáp không đỡ phép, bị dồn phép là chiêu hồi nhanh để bật giáp tiếp."
+     }
+    },
+    {
+     "h": 6,
+     "w": 3,
+     "x": 6,
+     "y": 15,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1235347618,
+      1250307611
+     ],
+     "times": {
+      "1235347618": "13",
+      "1250307611": "31"
+     },
+     "itemNotes": {
+      "1235347618": "Còn khỏe là có kháng đạn và thêm sát thương, gặp lane súng thì lấy.",
+      "1250307611": "Món chống súng tốt nhất vì bạn muốn đạn trúng giáp để dội ngược."
+     }
+    },
+    {
+     "h": 6,
+     "w": 3,
+     "x": 9,
+     "y": 15,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      1047818222,
+      3731635960
+     ],
+     "times": {
+      "1047818222": "24",
+      "1644605047": "23",
+      "3731635960": "27"
+     },
+     "itemNotes": {
+      "1047818222": "Rút ngắn khống chế và đốt máu, sau lên Unstoppable.",
+      "1644605047": "Dính choáng là có lá chắn, lane gặp nhiều choáng thì lấy.",
+      "3731635960": "Bị làm chậm văng khỏi tầm cờ thì xóa hiệu ứng rồi chạy về dưới cờ."
+     }
+    },
+    {
+     "h": 5,
+     "w": 12,
+     "x": 0,
+     "y": 21,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2829638276,
+      3862866912,
+      1342610602,
+      4104549924,
+      2356412290,
+      2463960640,
+      1193964439,
+      2717651715,
+      915014646,
+      1055679805,
+      339443430
+     ],
+     "times": {
+      "339443430": "37",
+      "915014646": "33",
+      "1055679805": "33",
+      "1193964439": "23",
+      "1342610602": "6",
+      "2356412290": "13",
+      "2463960640": "22",
+      "2717651715": "25",
+      "2829638276": "5",
+      "3862866912": "5",
+      "4104549924": "12"
+     },
+     "itemNotes": {
+      "339443430": "Dưới nửa máu thì bùng chỉ số và hiệu ứng bất lợi hết nhanh hơn.",
+      "915014646": "Giảm hồi chiêu cả chiêu lẫn món, giáp và cờ quay vòng nhanh.",
+      "1193964439": "Lựu đạn to hơn, vùng cờ rộng hơn, chuột chạy xa hơn.",
+      "2717651715": "Giáp, Bầy Chuột và cờ đều kéo dài trong giao tranh.",
+      "2829638276": "Giáp chỉ hứng đạn, không đỡ mấy cú cấu lặt vặt, lane bị ép thì mua.",
+      "3862866912": "Bắn hồi máu ở lane, trụ lâu hơn trước khi giáp đủ dày."
+     }
+    }
+   ],
+   "ability_order": [
+    0,
+    0,
+    2,
+    1,
+    0,
+    2,
+    3,
+    2,
+    2,
+    0,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3
+   ],
+   "is_published": true
+  },
+  {
+   "id": "9bb2d0cb-8da9-4e77-b6f1-3e4a45953df0",
+   "hero_id": 84,
+   "title": "RATATATATA · Gun",
+   "summary": "Vua Chuột khoác giáp phế liệu đứng tuyến đầu, dội đạn ngược lại kẻ bắn mình, rồi cắm cờ Chuột Quốc cho cả đội cùng xả. Lối súng trâu bò, càng bị bắn càng vui.",
+   "notes": "Ý đồ: Giáp Chuột Hoàng Gia được max trước, giáp cho lá chắn theo máu và có thể dội đạn khi còn giáp. Lựu Đạn Phế Liệu lấy điểm đầu để cấu và mang phù phép, Bầy Chuột cắn mục tiêu và trừ chỉ số, Chuột Quốc Muôn Năm cắm cờ tăng sức cho đồng minh quanh đó. Đồ dồn vào súng, máu và chống đạn.\n\nĐi lane: Monster Rounds để dọn lính và chịu ít sát thương từ lính. High-Velocity Rounds rất cần vì đạn bay chậm. Extra Health làm giáp dày hơn, Extra Regen bù cho những cú cấu lặt vặt mà giáp không đỡ. Opening Rounds và Rapid Rounds làm súng có cảm giác hẳn.\n\nMốc sức mạnh: Titanic Magazine phút 13 cho băng đạn gấp đôi. Ballistic Enchantment gắn vào Lựu Đạn Phế Liệu phút 21, ném lựu đạn trúng tướng là thêm sát thương súng. Berserker phút 23 là cú nhảy lớn vì bạn đứng trước ăn đòn suốt.\n\nGiao tranh: Đứng tuyến đầu, bật giáp và để địch bắn vào giáp. Bắn tank hoặc mục tiêu gần nhất. Cắm cờ khi cả đội đã vào trận, đứng dưới cờ mà đánh. Giáp không đỡ phép nên gặp đội phép thì cẩn thận.\n\nCombo & mẹo: Lựu Đạn Phế Liệu, Bầy Chuột bám mục tiêu, bật Giáp rồi xả đạn, cắm cờ khi giao tranh nổ ra. Ballistic cộng Berserker trong giao tranh, Rift hay Mid Boss là chồng sát thương súng rất nhanh. Siphon Bullets là món mạnh nhất cho giao tranh tuyến đầu kéo dài. Gặp đội súng thì Juggernaut rồi Plated Armor, gần như bất tử trước đạn. Gặp đội phép thì Spirit Resilience, Witchmail hoặc Spellbreaker sớm hơn.\n\nNâng kỹ năng: max Giáp Chuột Hoàng Gia, rồi Lựu Đạn Phế Liệu, rồi Bầy Chuột, rồi Chuột Quốc Muôn Năm!.\nHết ô thì bán theo thứ tự: Monster Rounds, Extra Regen, Opening Rounds, Swift Striker, High-Velocity Rounds.\nKhông nên mua: Cultist Sacrifice, Plated Armor (thắng thấp hơn món cùng giá).\nBuild gốc: SN|P3R : Rat-a-Tat ( Rat King Gun ) (38.212 trận).\nSố liệu từ bản 26/11: 14,0% số trận của tướng dùng build này, thắng 58,2%.",
+   "item_groups": [
+    {
+     "h": 5,
+     "w": 5,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      3077079169,
+      2829638276,
+      2064029594
+     ],
+     "imbue": {},
+     "items": [
+      3077079169,
+      2829638276,
+      3633614685,
+      2064029594,
+      668299740
+     ],
+     "times": {
+      "668299740": "9",
+      "2064029594": "8",
+      "2829638276": "5",
+      "3077079169": "4",
+      "3633614685": "7"
+     },
+     "itemNotes": {
+      "668299740": "Rat King bắn chậm, thêm chút tốc bắn là cảm giác khác hẳn.",
+      "2064029594": "Bắn đau hơn lên kẻ còn nhiều máu, mở đầu pha đổi máu ngon.",
+      "2829638276": "Giáp chỉ hứng đạn, món này bù cho mấy cú cấu lặt vặt ở lane.",
+      "3077079169": "Đạn Rat King bay chậm, món này giúp bắn trúng và cấu lane dễ hơn hẳn.",
+      "3633614685": "Giáp cho lá chắn theo máu tối đa, máu càng nhiều giáp càng dày."
+     }
+    },
+    {
+     "h": 5,
+     "w": 7,
+     "x": 5,
+     "y": 0,
+     "id": "farm",
+     "name": "Farm rừng",
+     "note": "Đẩy lane xong thì vào rừng farm.",
+     "sell": [
+      1009965641
+     ],
+     "imbue": {},
+     "items": [
+      1009965641
+     ],
+     "times": {
+      "1009965641": "4"
+     },
+     "itemNotes": {
+      "1009965641": "Dọn lính nhanh và chịu ít sát thương từ lính, hết ô thì nhường chỗ."
+     }
+    },
+    {
+     "h": 5,
+     "w": 5,
+     "x": 0,
+     "y": 5,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương súng",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [
+      4104549924
+     ],
+     "imbue": {
+      "3294954488": 0
+     },
+     "items": [
+      1548066885,
+      4104549924,
+      754480263,
+      2356412290,
+      3294954488
+     ],
+     "times": {
+      "754480263": "13",
+      "1548066885": "9",
+      "2356412290": "13",
+      "3294954488": "21",
+      "4104549924": "12"
+     },
+     "itemNotes": {
+      "754480263": "Gắn vào Lựu Đạn Phế Liệu cho vùng nổ rộng hơn.",
+      "1548066885": "Tướng súng cần băng đạn dài, nền cho Titanic Magazine.",
+      "2356412290": "Băng đạn gấp đôi, xả lâu hơn mới phải nạp.",
+      "3294954488": "Gắn vào Lựu Đạn Phế Liệu: tầm xa hơn, trúng tướng là thêm sát thương súng.",
+      "4104549924": "Thêm tốc bắn ở lane, đang ăn thì giữ lâu."
+     }
+    },
+    {
+     "h": 5,
+     "w": 3,
+     "x": 5,
+     "y": 5,
+     "id": "mid-surv",
+     "name": "Giữa trận: trâu & hồi máu",
+     "note": "Đủ trâu để vào giao tranh.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1235347618,
+      3585132399
+     ],
+     "times": {
+      "1235347618": "13",
+      "3585132399": "15"
+     },
+     "itemNotes": {
+      "1235347618": "Còn khoẻ là có kháng đạn và sát thương, gặp lane súng thì lấy.",
+      "3585132399": "Hồi máu nhanh khi không bị đánh, máu nhiều thì giáp mỗi lần bật dày hơn."
+     }
+    },
+    {
+     "h": 5,
+     "w": 4,
+     "x": 8,
+     "y": 5,
+     "id": "mid-mob",
+     "name": "Giữa trận: cơ động",
+     "note": "Chạy map, đuổi và thoát.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3399065363,
+      2447176615,
+      3403085434
+     ],
+     "times": {
+      "2447176615": "15",
+      "3399065363": "10",
+      "3403085434": "17"
+     },
+     "itemNotes": {
+      "2447176615": "Địch hay làm chậm để thoát thì món này giữ bạn bám theo.",
+      "3399065363": "Rat King đi chậm, cần tốc chạy để quay lại lane và đi đường hầm.",
+      "3403085434": "Bắn không bị chậm, trượt xa hơn, món súng hợp nhất để đuổi mục tiêu."
+     }
+    },
+    {
+     "h": 5,
+     "w": 3,
+     "x": 0,
+     "y": 10,
+     "id": "late",
+     "name": "Cuối trận: đồ chủ lực",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1414319208,
+      2221211450
+     ],
+     "times": {
+      "1414319208": "23",
+      "2221211450": "34"
+     },
+     "itemNotes": {
+      "1414319208": "Bạn đứng trước ăn đòn suốt, ăn càng nhiều súng càng đau.",
+      "2221211450": "Mỗi lần dùng chiêu hay đồ là thêm tốc bắn, xen lựu đạn và chuột giữa các băng."
+     }
+    },
+    {
+     "h": 5,
+     "w": 9,
+     "x": 3,
+     "y": 10,
+     "id": "late-surv",
+     "name": "Cuối trận: sống sót",
+     "note": "Trận kéo dài thì lên để không bị bắt chết.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2163598980,
+      1282141666,
+      1250307611
+     ],
+     "times": {
+      "1250307611": "31",
+      "1282141666": "31",
+      "2163598980": "26"
+     },
+     "itemNotes": {
+      "1250307611": "Món chống súng tốt nhất, giữ cho địch cứ bắn vào giáp để dội đạn.",
+      "1282141666": "Món mạnh nhất cho giao tranh tuyến đầu dài, bắn tank là hút máu tối đa của nó.",
+      "2163598980": "Giáp không chặn phép, gặp đội nhiều phép thì lên."
+     }
+    },
+    {
+     "h": 11,
+     "w": 3,
+     "x": 0,
+     "y": 15,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2037039379
+     ],
+     "times": {
+      "2037039379": "37"
+     },
+     "itemNotes": {
+      "2037039379": "Gặp đội hồi máu hay carry thì lên, giảm sát thương và cắt hồi."
+     }
+    },
+    {
+     "h": 11,
+     "w": 3,
+     "x": 3,
+     "y": 15,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3028234315,
+      1955841979,
+      951866250
+     ],
+     "times": {
+      "951866250": "36",
+      "1955841979": "35",
+      "3028234315": "35"
+     },
+     "itemNotes": {
+      "951866250": "Chặn khống chế nhắm thẳng vào mình, gặp Lash hay kẻ chuyên khoá bạn thì lấy.",
+      "1955841979": "Giáp không đỡ phép, món này cắt mạnh đòn phép lớn kế tiếp.",
+      "3028234315": "Gặp đội phép thì lên sớm hơn, ăn chiêu là chiêu mình về sớm."
+     }
+    },
+    {
+     "h": 11,
+     "w": 3,
+     "x": 6,
+     "y": 15,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      1047818222,
+      3731635960
+     ],
+     "times": {
+      "1047818222": "24",
+      "1644605047": "23",
+      "3731635960": "27"
+     },
+     "itemNotes": {
+      "1047818222": "Rút ngắn khống chế và đốt máu.",
+      "1644605047": "Dính choáng hay trói là có lá chắn.",
+      "3731635960": "Bị làm chậm văng khỏi tầm cờ thì xoá hiệu ứng rồi chạy về dưới cờ."
+     }
+    },
+    {
+     "h": 11,
+     "w": 3,
+     "x": 9,
+     "y": 15,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1342610602,
+      709540378,
+      2463960640,
+      1193964439,
+      3261353684,
+      2717651715,
+      915014646,
+      1055679805,
+      3491236900,
+      2407781327,
+      339443430
+     ],
+     "times": {
+      "339443430": "37",
+      "709540378": "13",
+      "915014646": "33",
+      "1055679805": "33",
+      "1193964439": "23",
+      "1342610602": "6",
+      "2407781327": "35",
+      "2463960640": "22",
+      "2717651715": "25",
+      "3261353684": "25",
+      "3491236900": "34"
+     },
+     "itemNotes": {
+      "339443430": "Dưới nửa máu thì bùng chỉ số, hợp kiểu đứng trước chịu đòn.",
+      "709540378": "Hiến tế một NPC địch để lấy thêm linh hồn, tăng tốc lên đồ.",
+      "915014646": "Giảm hồi chiêu cả kỹ năng lẫn trang bị cho cuối game.",
+      "1055679805": "Bấm lên để bắn nhanh và hút máu mạnh khi đứng xả tuyến đầu.",
+      "2463960640": "Đạn trúng tướng là thêm kháng đạn, có thể thay Titanic Magazine khi cần trâu.",
+      "3261353684": "Lựu đạn, chuột và giáp đều về sớm, cờ cũng cắm thường xuyên hơn.",
+      "3491236900": "Cộng giáp, Siphon và Juggernaut là gần như bất tử trước đạn."
+     }
+    }
+   ],
+   "ability_order": [
+    0,
+    0,
+    2,
+    1,
+    0,
+    2,
+    3,
+    2,
+    2,
+    0,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3
+   ],
+   "is_published": true
+  },
+  {
+   "id": "f658ec23-2392-42ee-9809-1f53e1c6ca3f",
+   "hero_id": 84,
+   "title": "Build Vua Chuột Chuẩn Không Cần Chỉnh · Tank",
+   "summary": "Vua Chuột khoác giáp chắp vá đứng hàng đầu, ai bắn vào là ăn đạn dội ngược, trong khi lựu đạn phế liệu nổ liên hồi dưới chân địch. Lối tank lì, đứng dưới cờ Chuột Quốc là cả đội cùng trâu.",
+   "notes": "Ý đồ: Lối này cho Rat King làm tuyến đầu: Giáp Chuột Hoàng Gia cho lá chắn theo máu tối đa và dội đạn ngược về kẻ bắn. Vì vậy đồ ưu tiên máu, kháng và các món kiếm sát thương từ việc bị đánh. Nâng: Lựu Đạn Phế Liệu hai điểm, Giáp Chuột Hoàng Gia hai điểm, Bầy Chuột, rồi max Lựu Đạn Phế Liệu trước, sau đó Giáp Chuột Hoàng Gia, Chuột Quốc Muôn Năm! và Bầy Chuột.\n\nĐi lane: Đạn Rat King bay chậm nên High-Velocity Rounds lên trước. Extra Health là món luôn đáng vì máu càng nhiều giáp càng dày. Opening Rounds cấu đứa còn khỏe. Sprint Boots vì Rat King đi chậm. Monster Rounds giúp dọn lính, tác giả muốn lên sớm Cultist Sacrifice để ăn trại quái lớn ngay khi hồi.\n\nMốc sức mạnh: Fortitude và Bullet Lifesteal phút 15 đến 17 cho bạn đi roam và đánh liên tục. Ballistic Enchantment phù phép vào Lựu Đạn Phế Liệu phút 21, lựu đạn nổ trúng tướng nào là súng mạnh thêm. Berserker phút 23 biến mỗi đòn nhận vào thành sát thương súng. Siphon Bullets cuối trận là món mạnh nhất cho giao tranh kéo dài.\n\nGiao tranh: Đứng trước đội, chiếm chỗ cho đồng đội bắn. Cắm cờ Chuột Quốc Muôn Năm! ở chỗ đội mình đánh nhau, đồng minh gần cờ được tăng sức, miễn làm chậm và giảm sát thương phải chịu. Giáp chỉ dội đạn, không đỡ phép, nên gặp đội phép thì lấy Spirit Resilience hoặc Spellbreaker.\n\nCombo & mẹo: Bật Giáp Chuột Hoàng Gia, ném Lựu Đạn Phế Liệu vào cụm địch, thả Bầy Chuột bám đứa định chạy, xả súng. Spellslinger cuối trận: bấm chiêu xen giữa các loạt bắn để giữ cộng dồn. Juggernaut là món chống súng hợp nhất vì bạn muốn địch bắn vào giáp.\n\nNâng kỹ năng: max Lựu Đạn Phế Liệu, rồi Giáp Chuột Hoàng Gia, rồi Chuột Quốc Muôn Năm!, rồi Bầy Chuột.\nHết ô thì bán theo thứ tự: Extra Regen.\nKhông nên mua: Cultist Sacrifice, Healbane, Spirit Shielding, Counterspell, Bullet Resilience, Metal Skin, Return Fire, Plated Armor, Unstoppable (thắng thấp hơn món cùng giá).\nBuild gốc: RAT KING DEFINITIVE BUILD - deadlocked.gg (27.269 trận).\nSố liệu từ bản 26/11: 10,0% số trận của tướng dùng build này, thắng 56,2%.",
+   "item_groups": [
+    {
+     "h": 8,
+     "w": 5,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      2829638276
+     ],
+     "imbue": {},
+     "items": [
+      3077079169,
+      2829638276,
+      3633614685,
+      2064029594,
+      1548066885,
+      3399065363
+     ],
+     "times": {
+      "1548066885": "9",
+      "2064029594": "8",
+      "2829638276": "5",
+      "3077079169": "4",
+      "3399065363": "10",
+      "3633614685": "7"
+     },
+     "itemNotes": {
+      "1548066885": "Rat King vẫn là tướng súng, cần băng đạn dài.",
+      "2064029594": "Cấu đau lên đứa còn nhiều máu, hết ô thì bán.",
+      "2829638276": "Giáp không đỡ được cấu lặt vặt, lane bị ép thì mua.",
+      "3077079169": "Đạn Rat King bay chậm, món này giúp bắn trúng và cấu lane tốt hơn.",
+      "3399065363": "Rat King đi chậm, cần tốc chạy để quay lại lane và đi đường hầm.",
+      "3633614685": "Máu càng nhiều giáp càng dày, rẻ và luôn đáng."
+     }
+    },
+    {
+     "h": 8,
+     "w": 7,
+     "x": 5,
+     "y": 0,
+     "id": "farm",
+     "name": "Farm rừng",
+     "note": "Đẩy lane xong thì vào rừng farm.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1009965641,
+      709540378
+     ],
+     "times": {
+      "709540378": "13",
+      "1009965641": "4"
+     },
+     "itemNotes": {
+      "709540378": "Lên sớm để ăn trại quái lớn ngay khi hồi, cuối trận bán nếu cần ô.",
+      "1009965641": "Dọn lính nhanh và chịu ít sát thương từ lính hơn."
+     }
+    },
+    {
+     "h": 5,
+     "w": 3,
+     "x": 0,
+     "y": 8,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [],
+     "imbue": {
+      "3294954488": 0
+     },
+     "items": [
+      754480263,
+      3294954488
+     ],
+     "times": {
+      "754480263": "13",
+      "3294954488": "21"
+     },
+     "itemNotes": {
+      "754480263": "Phù phép vào Lựu Đạn Phế Liệu cho vùng nổ rộng, địch khó né.",
+      "3294954488": "Phù phép vào Lựu Đạn Phế Liệu, nổ trúng tướng nào là súng mạnh thêm."
+     }
+    },
+    {
+     "h": 5,
+     "w": 9,
+     "x": 3,
+     "y": 8,
+     "id": "mid-surv",
+     "name": "Giữa trận: trâu & hồi máu",
+     "note": "Đủ trâu để vào giao tranh.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2447176615,
+      3585132399,
+      499683006
+     ],
+     "times": {
+      "499683006": "17",
+      "2447176615": "15",
+      "3585132399": "15"
+     },
+     "itemNotes": {
+      "499683006": "Đứng tuyến đầu bắn liên tục nên hút máu đều.",
+      "2447176615": "Địch thoát lựu đạn bằng cách làm chậm bạn, món này chặn trò đó.",
+      "3585132399": "Máu dày thêm cho giáp và hồi máu giữa các pha, roam rất sướng."
+     }
+    },
+    {
+     "h": 5,
+     "w": 3,
+     "x": 0,
+     "y": 13,
+     "id": "late",
+     "name": "Cuối trận: đồ chủ lực",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1414319208,
+      2221211450
+     ],
+     "times": {
+      "1414319208": "23",
+      "2221211450": "34"
+     },
+     "itemNotes": {
+      "1414319208": "Đứng trước hứng đòn, mỗi đòn nhận vào thành sát thương súng.",
+      "2221211450": "Bấm chiêu xen giữa các loạt bắn để giữ cộng dồn tốc bắn và nạp đạn."
+     }
+    },
+    {
+     "h": 5,
+     "w": 4,
+     "x": 3,
+     "y": 13,
+     "id": "late-surv",
+     "name": "Cuối trận: sống sót",
+     "note": "Trận kéo dài thì lên để không bị bắt chết.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2163598980,
+      1250307611,
+      1282141666,
+      1055679805
+     ],
+     "times": {
+      "1055679805": "33",
+      "1250307611": "31",
+      "1282141666": "31",
+      "2163598980": "26"
+     },
+     "itemNotes": {
+      "1055679805": "Bật để bắn nhanh và hút máu mạnh khi đứng xả tuyến đầu.",
+      "1250307611": "Món chống súng hợp nhất vì bạn muốn địch bắn vào giáp để dội đạn.",
+      "1282141666": "Món mạnh nhất cho giao tranh kéo dài, bắn tank là cướp máu tối đa của nó.",
+      "2163598980": "Giáp không chặn phép, gặp hai tướng phép trở lên thì lấy."
+     }
+    },
+    {
+     "h": 5,
+     "w": 5,
+     "x": 7,
+     "y": 13,
+     "id": "alt",
+     "name": "Thay thế mạnh",
+     "note": "Thay thế tốt khi cuối trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1193964439
+     ],
+     "times": {
+      "1193964439": "23"
+     },
+     "itemNotes": {
+      "1193964439": "Lựu đạn to hơn, vùng cờ rộng hơn, chuột chạy xa hơn."
+     }
+    },
+    {
+     "h": 6,
+     "w": 3,
+     "x": 0,
+     "y": 18,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2037039379
+     ],
+     "times": {
+      "2037039379": "37"
+     },
+     "itemNotes": {
+      "2037039379": "Đứa bị bạn bắn đánh yếu đi và hồi ít hơn, gặp Victor thì lên."
+     }
+    },
+    {
+     "h": 6,
+     "w": 3,
+     "x": 3,
+     "y": 18,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3028234315,
+      1955841979,
+      951866250
+     ],
+     "times": {
+      "951866250": "36",
+      "1955841979": "35",
+      "3028234315": "35"
+     },
+     "itemNotes": {
+      "951866250": "Gặp Lash hay đứa chuyên khóa bạn thì lấy.",
+      "1955841979": "Giáp không đỡ phép, món này cắt mạnh cú phép lớn kế tiếp.",
+      "3028234315": "Máu sau lớp giáp cần kháng phép, bị dồn phép là chiêu hồi nhanh."
+     }
+    },
+    {
+     "h": 6,
+     "w": 3,
+     "x": 6,
+     "y": 18,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1235347618
+     ],
+     "times": {
+      "1235347618": "13"
+     },
+     "itemNotes": {
+      "1235347618": "Còn khỏe là có kháng đạn và sát thương, gặp lane súng thì lấy."
+     }
+    },
+    {
+     "h": 6,
+     "w": 3,
+     "x": 9,
+     "y": 18,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      1047818222,
+      3731635960
+     ],
+     "times": {
+      "1047818222": "24",
+      "1644605047": "23",
+      "3731635960": "27"
+     },
+     "itemNotes": {
+      "1047818222": "Rút ngắn khống chế và đốt máu, sau lên Unstoppable.",
+      "1644605047": "Dính choáng là có lá chắn, lane nhiều choáng thì lấy.",
+      "3731635960": "Bị làm chậm văng khỏi cờ thì xóa hiệu ứng rồi chạy về đứng dưới cờ."
+     }
+    },
+    {
+     "h": 8,
+     "w": 12,
+     "x": 0,
+     "y": 24,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1342610602,
+      4104549924,
+      2356412290,
+      1672893796,
+      3403085434,
+      112198670,
+      2603935618,
+      2463960640,
+      3261353684,
+      2717651715,
+      3140772621,
+      915014646,
+      3491236900,
+      2407781327,
+      339443430
+     ],
+     "times": {
+      "112198670": "18",
+      "339443430": "37",
+      "915014646": "33",
+      "1342610602": "6",
+      "1672893796": "14",
+      "2356412290": "13",
+      "2407781327": "35",
+      "2463960640": "22",
+      "2603935618": "21",
+      "2717651715": "25",
+      "3140772621": "28",
+      "3261353684": "25",
+      "3403085434": "17",
+      "3491236900": "34",
+      "4104549924": "12"
+     },
+     "itemNotes": {
+      "112198670": "Giáp không đỡ phép nên lane gặp tướng phép thì lấy.",
+      "915014646": "Giáp và cờ quay vòng nhanh, cuối trận lì như tường.",
+      "1672893796": "Khiên ngắn khi đổi máu đầu trận.",
+      "2603935618": "Gặp healer sớm thì lấy tạm trước khi có Inhibitor.",
+      "3140772621": "Tụt máu là kháng đạn tăng, gặp đội súng thì đi cùng Juggernaut.",
+      "3261353684": "Lựu đạn, chuột và giáp lên lại sớm, giáp bật nhiều thì dội đạn nhiều."
+     }
+    }
+   ],
+   "ability_order": [
+    0,
+    0,
+    2,
+    1,
+    0,
+    2,
+    3,
+    2,
+    2,
+    0,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3
+   ],
+   "is_published": true
+  },
+  {
+   "id": "d2ca9e86-acf7-4f5d-a345-0afcc5bd25e0",
+   "hero_id": 84,
+   "title": "RAT KING BANNER TANK · Tank",
+   "summary": "Rat King cắm cờ làm tank: ném Lựu Đạn Phế Liệu, thả Bầy Chuột cắn dai, rồi dựng cờ Chuột Quốc cho cả team đứng quanh mà quẩy. Lối tank hỗ trợ, cờ đứng đâu team thắng đó.",
+   "notes": "Ý đồ: Lựu Đạn Phế Liệu nâng trước để cấu lane và dọn lính, rồi tới ult Chuột Quốc Muôn Năm từ giữa trận. Đồ thiên về máu, hồi chiêu và thời gian hiệu lực để cờ đứng lâu, giáp bật dày. Súng chỉ là phụ.\n\nĐi lane: Monster Rounds để dọn lính và chịu ít dame lính. High-Velocity Rounds vì đạn Rat King bay chậm. Opening Rounds cấu lane, Extra Health cho giáp dày hơn, Sprint Boots vì Rat King đi chậm.\n\nMốc sức mạnh: Fortitude phút 15 cho giáp dày và hồi giữa các pha. Compress Cooldown phù phép vào Chuột Quốc Muôn Năm phút 19 cho cờ dựng thường xuyên. Superior Duration phút 25 cho giáp, chuột và cờ đều kéo dài.\n\nGiao tranh: Bạn đứng trước, cắm cờ ngay chỗ team sắp đánh, kéo đồng đội vào đứng dưới cờ. Để địch bắn vào giáp mà dội ngược. Bị làm chậm văng khỏi cờ thì Dispel Magic rồi quay lại. Giáp không đỡ phép nên gặp đội phép thì cần Spirit Shielding, Spirit Resilience.\n\nCombo & mẹo: Lựu đạn, đánh cận chiến đẩy lựu đạn đi, Bầy Chuột, bật giáp, rồi cắm cờ khi team lao vào. Duration Extender gắn vào Bầy Chuột để chuột bám lâu. Ballistic Enchantment phù phép vào Lựu Đạn Phế Liệu cho dame súng tăng mỗi tướng trúng nổ. Colossus bật lúc lao vào để gồng và làm chậm cả đám.\n\nNâng kỹ năng: max Bầy Chuột, rồi Chuột Quốc Muôn Năm!, rồi Giáp Chuột Hoàng Gia, rồi Lựu Đạn Phế Liệu.\nKhông nên mua: Spirit Shielding (thắng thấp hơn món cùng giá).\nBuild gốc: RAT KING BANNER TANK [60% WR] [deadlocklabs.gg] (26.577 trận).\nSố liệu từ bản 26/11: 9,8% số trận của tướng dùng build này, thắng 54,5%.",
+   "item_groups": [
+    {
+     "h": 5,
+     "w": 4,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3077079169,
+      3633614685,
+      2064029594,
+      3399065363
+     ],
+     "times": {
+      "2064029594": "8",
+      "3077079169": "4",
+      "3399065363": "10",
+      "3633614685": "7"
+     },
+     "itemNotes": {
+      "2064029594": "Bắn đau hơn lên đứa còn nhiều máu, cấu lane tốt.",
+      "3077079169": "Đạn Rat King bay chậm, món này giúp cấu lane trúng hơn hẳn.",
+      "3399065363": "Về lane nhanh hơn, Rat King đi chậm nên rất cần.",
+      "3633614685": "Giáp dày theo máu tối đa, máu càng nhiều giáp càng dày. Nền cho Fortitude."
+     }
+    },
+    {
+     "h": 5,
+     "w": 8,
+     "x": 4,
+     "y": 0,
+     "id": "farm",
+     "name": "Farm rừng",
+     "note": "Đẩy lane xong thì vào rừng farm.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1009965641
+     ],
+     "times": {
+      "1009965641": "4"
+     },
+     "itemNotes": {
+      "1009965641": "Dọn lính nhanh và lính đánh bạn nhẹ hơn."
+     }
+    },
+    {
+     "h": 5,
+     "w": 4,
+     "x": 0,
+     "y": 5,
+     "id": "mid-cdr",
+     "name": "Giữa trận: hồi chiêu & tầm chiêu",
+     "note": "Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn.",
+     "sell": [],
+     "imbue": {
+      "380806748": 3
+     },
+     "items": [
+      2951612397,
+      380806748,
+      1414319208,
+      3261353684
+     ],
+     "times": {
+      "380806748": "19",
+      "1414319208": "23",
+      "2951612397": "19",
+      "3261353684": "25"
+     },
+     "itemNotes": {
+      "380806748": "Phù phép vào Chuột Quốc Muôn Năm để cờ dựng thường xuyên hơn.",
+      "1414319208": "Đứng trước hứng đòn, mỗi đòn ăn vào thành dame súng.",
+      "2951612397": "Gắn vào Bầy Chuột để chuột bám lâu, cắn nhiều lần hơn.",
+      "3261353684": "Lựu đạn, chuột và giáp lên lại sớm, ult cũng quay vòng nhanh."
+     }
+    },
+    {
+     "h": 5,
+     "w": 8,
+     "x": 4,
+     "y": 5,
+     "id": "mid-surv",
+     "name": "Giữa trận: trâu & hồi máu",
+     "note": "Đủ trâu để vào giao tranh.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2447176615,
+      3585132399
+     ],
+     "times": {
+      "2447176615": "15",
+      "3585132399": "15"
+     },
+     "itemNotes": {
+      "2447176615": "Địch thoát lựu đạn bằng cách làm chậm bạn, món này chống làm chậm kèm tốc chạy.",
+      "3585132399": "Thêm máu là giáp dày hơn, hồi máu giữa các pha để cắm cờ liên tục."
+     }
+    },
+    {
+     "h": 5,
+     "w": 4,
+     "x": 0,
+     "y": 10,
+     "id": "late",
+     "name": "Cuối trận: đồ chủ lực",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2717651715,
+      915014646,
+      2221211450
+     ],
+     "times": {
+      "915014646": "33",
+      "2221211450": "34",
+      "2717651715": "25"
+     },
+     "itemNotes": {
+      "915014646": "Giảm hồi chiêu cả chiêu lẫn đồ, giáp và cờ quay vòng nhanh.",
+      "2221211450": "Chiêu hồi ngắn nên bấm xen giữa loạt bắn để giữ cộng dồn tốc bắn.",
+      "2717651715": "Giáp, chuột và cờ đều kéo dài, cờ đứng lâu trong giao tranh."
+     }
+    },
+    {
+     "h": 5,
+     "w": 8,
+     "x": 4,
+     "y": 10,
+     "id": "late-surv",
+     "name": "Cuối trận: sống sót",
+     "note": "Trận kéo dài thì lên để không bị bắt chết.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2163598980,
+      2820116164,
+      2407781327
+     ],
+     "times": {
+      "2163598980": "26",
+      "2407781327": "35",
+      "2820116164": "31"
+     },
+     "itemNotes": {
+      "2163598980": "Giáp không chặn phép, gặp hai tướng phép trở lên thì lấy.",
+      "2407781327": "Bật lúc lao vào để gồng và làm chậm cả đám, máu tăng thì giáp cũng dày theo.",
+      "2820116164": "Mỗi lần cắm cờ là có khiên và AP tạm thời."
+     }
+    },
+    {
+     "h": 6,
+     "w": 3,
+     "x": 0,
+     "y": 15,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2037039379
+     ],
+     "times": {
+      "2037039379": "37"
+     },
+     "itemNotes": {
+      "2037039379": "Đứa bị bạn bắn đánh yếu đi và hồi ít hơn, gặp Victor thì lấy."
+     }
+    },
+    {
+     "h": 6,
+     "w": 3,
+     "x": 3,
+     "y": 15,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3028234315,
+      1955841979,
+      951866250
+     ],
+     "times": {
+      "951866250": "36",
+      "1955841979": "35",
+      "3028234315": "35"
+     },
+     "itemNotes": {
+      "951866250": "Chặn khống chế nhắm thẳng vào mình, gặp Lash thì lấy.",
+      "1955841979": "Giáp không đỡ phép, món này cắt mạnh cú phép lớn kế tiếp.",
+      "3028234315": "Máu sau giáp cần kháng phép, ăn phép là chiêu về nhanh."
+     }
+    },
+    {
+     "h": 6,
+     "w": 3,
+     "x": 6,
+     "y": 15,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1235347618,
+      1250307611
+     ],
+     "times": {
+      "1235347618": "13",
+      "1250307611": "31"
+     },
+     "itemNotes": {
+      "1235347618": "Còn khỏe là có kháng đạn và dame, gặp lane súng thì lấy.",
+      "1250307611": "Chống súng tốt nhất vì bạn muốn địch bắn vào giáp."
+     }
+    },
+    {
+     "h": 6,
+     "w": 3,
+     "x": 9,
+     "y": 15,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      1047818222,
+      3731635960
+     ],
+     "times": {
+      "1047818222": "24",
+      "1644605047": "23",
+      "3731635960": "27"
+     },
+     "itemNotes": {
+      "1047818222": "Rút ngắn khống chế và đốt máu, sau lên Unstoppable.",
+      "1644605047": "Dính choáng là có lá chắn, lane nhiều choáng thì lấy.",
+      "3731635960": "Bị làm chậm văng khỏi cờ thì xóa hiệu ứng rồi chạy về dưới cờ."
+     }
+    },
+    {
+     "h": 5,
+     "w": 12,
+     "x": 0,
+     "y": 21,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {
+      "3294954488": 0
+     },
+     "items": [
+      2829638276,
+      1342610602,
+      4104549924,
+      2356412290,
+      709540378,
+      3403085434,
+      112198670,
+      3294954488,
+      2463960640,
+      1193964439,
+      1282141666,
+      1055679805,
+      3491236900,
+      339443430
+     ],
+     "times": {
+      "112198670": "18",
+      "339443430": "37",
+      "709540378": "13",
+      "1055679805": "33",
+      "1193964439": "23",
+      "1282141666": "31",
+      "1342610602": "6",
+      "2356412290": "13",
+      "2463960640": "22",
+      "2829638276": "5",
+      "3294954488": "21",
+      "3403085434": "17",
+      "3491236900": "34",
+      "4104549924": "12"
+     },
+     "itemNotes": {
+      "112198670": "Giáp không đỡ phép, lane gặp tướng phép thì lấy món này.",
+      "339443430": "Dưới nửa máu là bùng chỉ số, hợp kiểu đứng trước gồng đòn.",
+      "1282141666": "Món mạnh nhất cho giao tranh tuyến đầu kéo dài, bắn tank là hút máu tối đa.",
+      "2463960640": "Mỗi phát trúng tướng cộng kháng đạn, gặp đội nhiều súng thì lấy.",
+      "2829638276": "Giáp chỉ hứng đạn, không đỡ cú cấu lặt vặt. Lane bị ép thì mua.",
+      "3294954488": "Phù phép vào Lựu Đạn Phế Liệu: mỗi tướng trúng nổ là cộng dame súng một lúc.",
+      "3403085434": "Bắn không bị chậm, trượt xa hơn, bấm lên để đuổi mục tiêu."
+     }
+    }
+   ],
+   "ability_order": [
+    0,
+    0,
+    2,
+    1,
+    0,
+    2,
+    3,
+    2,
+    2,
+    0,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3
+   ],
+   "is_published": true
+  },
+  {
+   "id": "8a06c057-ef1e-41a6-81fa-44fceecdae68",
+   "hero_id": 66,
+   "title": "As You Can See, I Am Not Dead · Melee",
+   "summary": "Victor cứ lao vào giữa đám đông, tự đau để địch đau hơn, chết rồi còn đứng dậy đánh tiếp. Lối cận chiến phép cho ai thích làm cái gai lì lợm, đối thủ giết hai lần mới yên.",
+   "notes": "Ý đồ: Victor sống bằng việc ăn đòn. Điện Kích Phản Đòn lấy điểm đầu vì chịu đòn là sạc pin, Xác Sống Trỗi Dậy được dồn điểm sớm để chết đi sống lại khoẻ hơn. Hào Quang Đau Khổ là nguồn sát thương liên tục quanh người, Kích Điện để tự cường hoá. Đồ dồn vào phép, hút máu phép và tầm chiêu.\n\nĐi lane: Extra Spirit, Improved Spirit lên rất sớm. Melee Lifesteal và Extra Charge đi cùng nhau, nếu lane phải đứng sau trụ cả buổi thì bỏ cả hai. Đánh cận chiến khi hồi chiêu sẵn để hồi máu.\n\nMốc sức mạnh: Torment Pulse phút 13 là món gây sát thương top đầu mỗi trận, farm cũng nhanh. Mystic Expansion gắn vào Hào Quang Đau Khổ phút 15 cho vùng đau rộng hơn. Infuser phút 23 đúng nghĩa món của Victor, hút máu và phép cùng lúc. Escalating Exposure với Greater Expansion quanh phút 26 cho sát thương leo thang trong cả solo lẫn giao tranh. Refresher phút 33 là đồ IV thứ tư, ngay sau Transcendent Cooldown.\n\nGiao tranh: Đứng ngay tuyến đầu, đi vào giữa đội địch để hào quang và Torment Pulse dính nhiều người. Không cần chọn mục tiêu, cứ đứng chỗ đông nhất. Bị hạ cũng không sao, Xác Sống Trỗi Dậy sẽ cho bạn thêm một hiệp, có Refresher thì bấm ngay sau khi hồi sinh để thêm hiệp nữa.\n\nCombo & mẹo: Kích Điện, bật Hào Quang Đau Khổ rồi lao vào, chịu đòn đủ thì bắn Điện Kích Phản Đòn. Cần sống sót thì mua Ethereal Shift trước Greater Expansion. Warp Stone đáng ưu tiên nếu súng đang mạnh. Gặp đội hồi máu thì một Healbane trước Infuser. Gặp carry súng thì Juggernaut, đồng đội có rồi thì Plated Armor. Đội toàn phép thì Witchmail.\n\nNâng kỹ năng: max Xác Sống Trỗi Dậy, rồi Điện Kích Phản Đòn, rồi Kích Điện, rồi Hào Quang Đau Khổ.\nHết ô thì bán theo thứ tự: Melee Lifesteal.\nKhông nên mua: Infuser, Escalating Exposure, Dispel Magic, Metal Skin, Return Fire (thắng thấp hơn món cùng giá).\nBuild gốc: frankenstein never dies (11/29/26) (14.608 trận).\nSố liệu từ bản 26/11: 6,8% số trận của tướng dùng build này, thắng 53,1%.",
+   "item_groups": [
+    {
+     "h": 5,
+     "w": 12,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      1437614329
+     ],
+     "imbue": {},
+     "items": [
+      968099481,
+      1437614329,
+      7409189,
+      3776945997
+     ],
+     "times": {
+      "7409189": "7",
+      "968099481": "3",
+      "1437614329": "7",
+      "3776945997": "10"
+     },
+     "itemNotes": {
+      "7409189": "Lên sớm từ phút 7, nền cho mọi chiêu phép của Victor.",
+      "968099481": "Phép rẻ đầu game, hào quang và điện kích đau hơn ngay từ lane.",
+      "1437614329": "Đánh cận chiến để hồi máu ở lane. Lane phải đứng sau trụ cả buổi thì bỏ qua.",
+      "3776945997": "Chỉ mua khi đi kèm Melee Lifesteal, thêm lượt chiêu cho những pha đổi máu."
+     }
+    },
+    {
+     "h": 5,
+     "w": 3,
+     "x": 0,
+     "y": 5,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương cận chiến",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      395944548,
+      2081037738
+     ],
+     "times": {
+      "395944548": "13",
+      "2081037738": "16"
+     },
+     "itemNotes": {
+      "395944548": "Món gây sát thương top đầu mỗi trận, đứng giữa đám đông là tự đánh, farm cũng nhanh.",
+      "2081037738": "Trừ kháng phép của địch, hào quang và các món phép đau hơn."
+     }
+    },
+    {
+     "h": 5,
+     "w": 3,
+     "x": 3,
+     "y": 5,
+     "id": "mid-cdr",
+     "name": "Giữa trận: hồi chiêu & tầm chiêu",
+     "note": "Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn.",
+     "sell": [],
+     "imbue": {
+      "754480263": 2
+     },
+     "items": [
+      754480263,
+      380806748
+     ],
+     "times": {
+      "380806748": "22",
+      "754480263": "15"
+     },
+     "itemNotes": {
+      "380806748": "Phù phép vào một chiêu chủ lực để giảm hồi chiêu, dùng liên tục hơn.",
+      "754480263": "Gắn vào Hào Quang Đau Khổ cho vùng đau rộng, dính nhiều người cùng lúc."
+     }
+    },
+    {
+     "h": 5,
+     "w": 3,
+     "x": 6,
+     "y": 5,
+     "id": "mid-surv",
+     "name": "Giữa trận: trâu & hồi máu",
+     "note": "Đủ trâu để vào giao tranh.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      876563814,
+      2566692615
+     ],
+     "times": {
+      "876563814": "12",
+      "2566692615": "12"
+     },
+     "itemNotes": {
+      "876563814": "Hút máu từ phép, hào quang chạy đến đâu hồi đến đó.",
+      "2566692615": "Tăng lượng hồi máu nhận vào, cộng với hút máu là Victor lì như trâu."
+     }
+    },
+    {
+     "h": 5,
+     "w": 3,
+     "x": 9,
+     "y": 5,
+     "id": "mid-mob",
+     "name": "Giữa trận: cơ động",
+     "note": "Chạy map, đuổi và thoát.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3399065363,
+      2447176615
+     ],
+     "times": {
+      "2447176615": "14",
+      "3399065363": "11"
+     },
+     "itemNotes": {
+      "2447176615": "Đỡ bị làm chậm, đi vào giữa đội địch không bị thả diều.",
+      "3399065363": "Giày để xoay lane và đi farm nhanh hơn."
+     }
+    },
+    {
+     "h": 5,
+     "w": 6,
+     "x": 0,
+     "y": 10,
+     "id": "late",
+     "name": "Cuối trận: đồ chủ lực",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3005970438,
+      1193964439,
+      3261353684,
+      915014646,
+      677738769
+     ],
+     "times": {
+      "677738769": "33",
+      "915014646": "32",
+      "1193964439": "26",
+      "3005970438": "25",
+      "3261353684": "26"
+     },
+     "itemNotes": {
+      "677738769": "Đồ IV thứ tư, sau Transcendent Cooldown: hồi sinh xong bấm là có thêm một hiệp nữa.",
+      "915014646": "Giảm hồi chiêu cả kỹ năng lẫn đồ, món chốt cuối game.",
+      "1193964439": "Vùng chiêu rộng hơn, giao tranh và solo đều đều tay, ult cũng mạnh hẳn.",
+      "3005970438": "Gây phép là chồng khuếch đại, đứng đánh càng lâu càng đau, solo hay giao tranh đều ngon.",
+      "3261353684": "Mọi chiêu về sớm hơn, vòng xoay đều hơn."
+     }
+    },
+    {
+     "h": 5,
+     "w": 6,
+     "x": 6,
+     "y": 10,
+     "id": "late-surv",
+     "name": "Cuối trận: sống sót",
+     "note": "Trận kéo dài thì lên để không bị bắt chết.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1797283378,
+      3270001687
+     ],
+     "times": {
+      "1797283378": "23",
+      "3270001687": "25"
+     },
+     "itemNotes": {
+      "1797283378": "Món chuẩn của Victor: thêm phép và hút máu phép, vừa đau vừa trâu.",
+      "3270001687": "Dịch chuyển kèm kháng đạn, khi súng địch mạnh thì ưu tiên trước Escalating Exposure."
+     }
+    },
+    {
+     "h": 6,
+     "w": 3,
+     "x": 0,
+     "y": 15,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2603935618,
+      343572757
+     ],
+     "times": {
+      "343572757": "38",
+      "2603935618": "21"
+     },
+     "itemNotes": {
+      "343572757": "Gặp đội hồi máu nhiều thì lên, nổ thêm sát thương và cắt hồi.",
+      "2603935618": "Địch hồi máu khó chịu thì mua một món này trước Infuser."
+     }
+    },
+    {
+     "h": 6,
+     "w": 3,
+     "x": 3,
+     "y": 15,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1955841979,
+      3028234315,
+      951866250
+     ],
+     "times": {
+      "951866250": "39",
+      "1955841979": "37",
+      "3028234315": "38"
+     },
+     "itemNotes": {
+      "951866250": "Món độn cho trận cần thêm chặn khống chế, không phải ưu tiên.",
+      "1955841979": "Đòn phép lớn kế tiếp bị giảm mạnh, gặp tướng dồn phép thì mua.",
+      "3028234315": "Gặp đội toàn phép, ăn chiêu là chiêu mình về sớm hơn."
+     }
+    },
+    {
+     "h": 6,
+     "w": 3,
+     "x": 6,
+     "y": 15,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1250307611,
+      3491236900
+     ],
+     "times": {
+      "1250307611": "36",
+      "3491236900": "36"
+     },
+     "itemNotes": {
+      "1250307611": "Carry súng bên kia đè quá thì lên. Đồng đội có rồi thì đổi Plated Armor.",
+      "3491236900": "Chống đạn khi đồng đội đã có Juggernaut."
+     }
+    },
+    {
+     "h": 6,
+     "w": 3,
+     "x": 9,
+     "y": 15,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      1047818222
+     ],
+     "times": {
+      "1047818222": "28",
+      "1644605047": "25"
+     },
+     "itemNotes": {
+      "1047818222": "Rút ngắn hiệu ứng bất lợi, bị khống chế nhiều thì lấy.",
+      "1644605047": "Có lá chắn mỗi lần bị choáng hay câm lặng, giữ chân đứng giữa đám đông."
+     }
+    },
+    {
+     "h": 5,
+     "w": 12,
+     "x": 0,
+     "y": 21,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2829638276,
+      1009965641,
+      2064029594,
+      3403085434,
+      2947183272,
+      787198704,
+      2163598980,
+      2519598785,
+      2533252781,
+      1427630806
+     ],
+     "times": {
+      "787198704": "25",
+      "1009965641": "5",
+      "1427630806": "36",
+      "2064029594": "7",
+      "2163598980": "28",
+      "2519598785": "33",
+      "2533252781": "34",
+      "2829638276": "4",
+      "2947183272": "19",
+      "3403085434": "17"
+     },
+     "itemNotes": {
+      "787198704": "Thêm phép và hồi chiêu nhanh, chiêu xoay vòng liên tục.",
+      "2163598980": "Hiếm khi cần, chỉ mua khi đội địch phép dồn quá tay.",
+      "2519598785": "Sát thương lớn và hồi máu từ phép nhiều hơn, farm cũng nhanh.",
+      "2533252781": "Miễn nhiễm sát thương trong chốc lát. Cần sống sót thì mua trước Greater Expansion."
+     }
+    }
+   ],
+   "ability_order": [
+    0,
+    0,
+    1,
+    2,
+    0,
+    3,
+    3,
+    0,
+    2,
+    3,
+    3,
+    1,
+    1,
+    1,
+    2,
+    2
+   ],
+   "is_published": true
+  },
+  {
+   "id": "b983b8e8-0338-4cea-a2cb-9835887b13ce",
+   "hero_id": 66,
+   "title": "Eido's Victor · AP",
+   "summary": "Victor phép kiểu tự hành xác: bật Hào Quang Đau Khổ đốt cả mình lẫn địch, hút máu ngược lại bằng phép, chịu đòn để sạc Điện Kích Phản Đòn. Chết rồi vẫn đứng dậy bằng Xác Sống Trỗi Dậy, càng đánh lâu càng lì.",
+   "notes": "Ý đồ: Max Điện Kích Phản Đòn trước, ăn đòn nào cũng sạc pin, đầy là bắn trả. Hào Quang Đau Khổ là nguồn sát thương lan liên tục, nên đồ xoay quanh sức mạnh phép, hút máu phép và hồi chiêu. Victor không né đòn, Victor sống bằng hút máu.\n\nĐi lane: Extra Spirit cho chiêu đầu đau hơn, Extra Regen khi Kích Điện chưa đủ nuôi máu ở lane. Lane dài, nhất là đối mặt tank, thì Golden Goose Egg, nhưng tác giả dặn đừng giữ quá lâu. Mystic Regeneration vẫn ổn đầu game.\n\nMốc sức mạnh: Healing Booster và Spirit Lifesteal phút 12 là sống còn, vì cả chiêu 1 lẫn chiêu 3 đều hồi máu. Torment Pulse phút 13 là món phải có sớm, vừa farm vừa cấu thêm khi đẩy lane bằng Hào Quang Đau Khổ. Infuser phút 23 là món chìa khóa của lối. Refresher phút 33 là đồ IV thứ ba, sau Infuser và Escalating Exposure.\n\nGiao tranh: Đi đầu, bật Hào Quang Đau Khổ rồi đi xuyên qua cụm địch. Enduring Speed và Fleetfoot để bám địch trong vùng hào quang. Chịu đòn càng nhiều pin Điện Kích Phản Đòn càng nhanh đầy. Bị dồn chết thì Xác Sống Trỗi Dậy phát sóng, đứng giữa đám đông mà chết là lời.\n\nCombo & mẹo: Kích Điện để có buff, bật Hào Quang Đau Khổ và đuổi theo, đầy pin thì bắn Điện Kích Phản Đòn, bật Infuser lúc giao tranh nóng nhất. Mystic Expansion gắn vào Hào Quang Đau Khổ cho vùng đốt rộng hơn. Hồi sinh xong bấm Refresher để Xác Sống Trỗi Dậy và cả bộ chiêu sẵn sàng lại. Gặp Shiv hay Infernus thì Debuff Reducer, gặp đội súng thì Juggernaut hoặc Plated Armor.\n\nNâng kỹ năng: max Điện Kích Phản Đòn, rồi Hào Quang Đau Khổ, rồi Kích Điện, rồi Xác Sống Trỗi Dậy.\nHết ô thì bán theo thứ tự: Extra Regen.\nKhông nên mua: Infuser, Escalating Exposure, Heroic Aura, Kinetic Dash, Rusted Barrel (thắng thấp hơn món cùng giá).\nBuild gốc: Eido's Victor [Lockbuilds.com] (21.119 trận).\nSố liệu từ bản 26/11: 9,8% số trận của tướng dùng build này, thắng 54,7%.",
+   "item_groups": [
+    {
+     "h": 5,
+     "w": 12,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      2829638276
+     ],
+     "imbue": {},
+     "items": [
+      968099481,
+      2829638276
+     ],
+     "times": {
+      "968099481": "3",
+      "2829638276": "4"
+     },
+     "itemNotes": {
+      "968099481": "Chiêu đầu đau hơn một chút ở lane.",
+      "2829638276": "Kích Điện chưa đủ nuôi máu thì thêm cái này để trụ lane."
+     }
+    },
+    {
+     "h": 5,
+     "w": 4,
+     "x": 0,
+     "y": 5,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương chiêu",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      7409189,
+      395944548,
+      2081037738
+     ],
+     "times": {
+      "7409189": "7",
+      "395944548": "13",
+      "2081037738": "16"
+     },
+     "itemNotes": {
+      "7409189": "Phép cho hào quang và pin phản đòn đau hơn.",
+      "395944548": "Món phải có sớm, tự đánh hai kẻ gần nhất, farm nhanh và cấu thêm khi đẩy lane.",
+      "2081037738": "Hào quang đốt liên tục là địch giảm kháng phép, cả đội ăn theo."
+     }
+    },
+    {
+     "h": 5,
+     "w": 4,
+     "x": 4,
+     "y": 5,
+     "id": "mid-cdr",
+     "name": "Giữa trận: hồi chiêu & tầm chiêu",
+     "note": "Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn.",
+     "sell": [],
+     "imbue": {
+      "754480263": 2
+     },
+     "items": [
+      3776945997,
+      754480263,
+      380806748
+     ],
+     "times": {
+      "380806748": "22",
+      "754480263": "15",
+      "3776945997": "10"
+     },
+     "itemNotes": {
+      "380806748": "Gắn vào chiêu hay dùng nhất để nó lên lại nhanh hơn.",
+      "754480263": "Gắn vào Hào Quang Đau Khổ cho vùng đốt rộng, bắt nhiều người hơn.",
+      "3776945997": "Thêm lượt chiêu cho Victor xoay vòng sát thương nhiều hơn."
+     }
+    },
+    {
+     "h": 5,
+     "w": 4,
+     "x": 8,
+     "y": 5,
+     "id": "mid-surv",
+     "name": "Giữa trận: trâu & hồi máu",
+     "note": "Đủ trâu để vào giao tranh.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2566692615,
+      876563814
+     ],
+     "times": {
+      "876563814": "12",
+      "2566692615": "12"
+     },
+     "itemNotes": {
+      "876563814": "Cả chiêu 1 lẫn chiêu 3 đều hút máu, sống còn với lối này.",
+      "2566692615": "Victor hồi máu từ nhiều nguồn, món này nhân thêm lượng hồi."
+     }
+    },
+    {
+     "h": 5,
+     "w": 12,
+     "x": 0,
+     "y": 10,
+     "id": "mid-mob",
+     "name": "Giữa trận: cơ động",
+     "note": "Chạy map, đuổi và thoát.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3399065363,
+      2447176615,
+      3403085434
+     ],
+     "times": {
+      "2447176615": "14",
+      "3399065363": "11",
+      "3403085434": "17"
+     },
+     "itemNotes": {
+      "2447176615": "Cần tốc chạy để giữ địch trong Hào Quang Đau Khổ, đỡ bị làm chậm.",
+      "3399065363": "Chạy nhanh để đuổi địch trong vùng hào quang, nền lên Enduring Speed.",
+      "3403085434": "Thêm chân để bám đuổi, giữ hào quang luôn chạm địch."
+     }
+    },
+    {
+     "h": 5,
+     "w": 12,
+     "x": 0,
+     "y": 15,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1797283378,
+      787198704,
+      3005970438,
+      1193964439,
+      3261353684,
+      677738769
+     ],
+     "times": {
+      "677738769": "33",
+      "787198704": "25",
+      "1193964439": "26",
+      "1797283378": "23",
+      "3005970438": "25",
+      "3261353684": "26"
+     },
+     "itemNotes": {
+      "677738769": "Đồ IV thứ ba, sau Infuser và Escalating Exposure: làm mới cả bộ chiêu, đánh tiếp hiệp hai ngay.",
+      "787198704": "Thêm lượt và nạp nhanh cho chiêu có nhiều lượt.",
+      "1193964439": "Mọi chiêu to và xa hơn, hào quang phủ rộng hơn.",
+      "1797283378": "Món chìa khóa, bật lên có hút máu phép và phép giữa giao tranh.",
+      "3005970438": "Đốt một đứa càng lâu càng khuếch đại phép lên nó, hợp hào quang.",
+      "3261353684": "Cả bộ chiêu hồi nhanh hơn, giao tranh liên tục."
+     }
+    },
+    {
+     "h": 6,
+     "w": 3,
+     "x": 0,
+     "y": 20,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2603935618,
+      343572757
+     ],
+     "times": {
+      "343572757": "38",
+      "2603935618": "21"
+     },
+     "itemNotes": {
+      "343572757": "Hào quang đủ sát thương là kích nổ đốt và cắt hồi.",
+      "2603935618": "Cắt hồi máu rẻ khi đối thủ có healer."
+     }
+    },
+    {
+     "h": 6,
+     "w": 3,
+     "x": 3,
+     "y": 20,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1955841979,
+      3028234315,
+      951866250
+     ],
+     "times": {
+      "951866250": "39",
+      "1955841979": "37",
+      "3028234315": "38"
+     },
+     "itemNotes": {
+      "951866250": "Đội địch khóa người nặng thì lên để không bị giữ ngoài vùng đánh.",
+      "1955841979": "Chặn cú phép dồn lớn kế tiếp.",
+      "3028234315": "Victor ăn đòn phép nhiều nên chiêu hồi nhanh theo."
+     }
+    },
+    {
+     "h": 6,
+     "w": 3,
+     "x": 6,
+     "y": 20,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1250307611,
+      3491236900
+     ],
+     "times": {
+      "1250307611": "36",
+      "3491236900": "36"
+     },
+     "itemNotes": {
+      "1250307611": "Gặp đội nhiều súng và làm chậm thì lên cho trâu.",
+      "3491236900": "Gặp carry súng và hiệu ứng đạn thì lấy."
+     }
+    },
+    {
+     "h": 6,
+     "w": 3,
+     "x": 9,
+     "y": 20,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      1047818222
+     ],
+     "times": {
+      "1047818222": "28",
+      "1644605047": "25"
+     },
+     "itemNotes": {
+      "1047818222": "Chủ yếu để gặp Shiv và Infernus.",
+      "1644605047": "Dính khống chế là có khiên, đứng vững trong giao tranh."
+     }
+    },
+    {
+     "h": 5,
+     "w": 12,
+     "x": 0,
+     "y": 26,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2462046703,
+      1009965641,
+      2064029594,
+      1439347412,
+      2947183272,
+      3270001687,
+      2163598980,
+      915014646,
+      2519598785,
+      2533252781,
+      1427630806
+     ],
+     "times": {
+      "915014646": "32",
+      "1009965641": "5",
+      "1427630806": "36",
+      "1439347412": "9",
+      "2064029594": "7",
+      "2163598980": "28",
+      "2462046703": "4",
+      "2519598785": "33",
+      "2533252781": "34",
+      "2947183272": "19",
+      "3270001687": "25"
+     },
+     "itemNotes": {
+      "915014646": "Chiêu và món đều hồi nhanh, Infuser bật thường hơn.",
+      "1439347412": "Gây phép lên tướng địch là có thêm hồi máu, vẫn ngon đầu game.",
+      "2163598980": "Đội phép đông thì thêm kháng phép khi máu thấp.",
+      "2462046703": "Lane dài gặp tank thì lấy để tích linh hồn, đừng giữ quá lâu.",
+      "2519598785": "Phép lớn cuối trận, hào quang đốt đau hơn hẳn.",
+      "2533252781": "Bấm hóa hư ảo né cú dồn chí mạng, chờ chiêu hồi lại."
+     }
+    }
+   ],
+   "ability_order": [
+    0,
+    0,
+    1,
+    2,
+    0,
+    3,
+    3,
+    0,
+    2,
+    3,
+    3,
+    1,
+    1,
+    1,
+    2,
+    2
+   ],
+   "is_published": true
+  },
+  {
+   "id": "e679eef3-ee69-4681-9606-6910e7d28b0b",
+   "hero_id": 66,
+   "title": "Hào Quang Đau Đớn · AP",
+   "summary": "Victor phép đứng giữa đám đông bật Hào Quang Đau Khổ, ăn đòn để sạc pin Điện Kích Phản Đòn, chết thì Xác Sống Trỗi Dậy đứng dậy đánh tiếp. Đau mình một, đau địch mười.",
+   "notes": "Ý đồ: Max Điện Kích Phản Đòn trước, mọi sát thương nhận vào đều sạc pin, kể cả sát thương tự gây. Khác bản thường, lối này nâng Xác Sống Trỗi Dậy sớm và gắn Compress Cooldown vào nó để hồi sinh thường xuyên hơn. Đồ là phép, hút máu và hồi chiêu.\n\nĐi lane: Extra Spirit vì pin và hào quang đều ăn phép. Extra Regen bù máu vì hào quang và Kích Điện đều đốt cả mình, sau lên Healing Booster để hồi từ Kích Điện và hút máu nhiều hơn.\n\nMốc sức mạnh: Extra Charge phút 10 cho thêm lượt Kích Điện, sát thương tự gây còn sạc pin. Spirit Lifesteal phút 12 là món sống còn, hào quang đốt cả trận nên máu cũng về cả trận. Mystic Expansion gắn vào Hào Quang Đau Khổ phút 15 cho vùng đốt rộng. Escalating Exposure và Greater Expansion phút 26 là mốc đi săn. Refresher phút 33 là đồ IV thứ tư, sau Transcendent Cooldown và Boundless Spirit.\n\nGiao tranh: Đi đầu, bật hào quang rồi đứng đè lên địch, hào quang chỉ ăn khi mình đứng trên chúng. Enduring Speed giúp bám người. Pin đầy thì bắn Điện Kích Phản Đòn vào đứa máu giấy. Bị dồn chết giữa đám đông là lời, vì Xác Sống Trỗi Dậy phát sóng rồi sống lại.\n\nCombo & mẹo: Kích Điện, bật Hào Quang Đau Khổ, lao vào cụm, đầy pin là bắn. Mystic Vulnerability giữ kháng phép địch thấp cho phát pin, sau lên Escalating Exposure. Gặp lane hút máu thì Healbane, hào quang đốt liên tục là cắt hồi liên tục. Hồi sinh xong bấm Refresher để Xác Sống Trỗi Dậy sẵn sàng lại, giao tranh đó có thêm một mạng. Gặp đội súng thì Juggernaut hoặc Plated Armor.\n\nNâng kỹ năng: max Điện Kích Phản Đòn, rồi Xác Sống Trỗi Dậy, rồi Kích Điện, rồi Hào Quang Đau Khổ.\nHết ô thì bán theo thứ tự: Extra Spirit.\nKhông nên mua: Escalating Exposure (thắng thấp hơn món cùng giá).\nBuild gốc: VICTOR PAIN AURA TANK [61% WR] [deadlocklabs.gg] (30.241 trận).\nSố liệu từ bản 26/11: 14,0% số trận của tướng dùng build này, thắng 51,0%.",
+   "item_groups": [
+    {
+     "h": 5,
+     "w": 12,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      968099481
+     ],
+     "imbue": {},
+     "items": [
+      968099481,
+      2829638276,
+      2566692615
+     ],
+     "times": {
+      "968099481": "3",
+      "2566692615": "12",
+      "2829638276": "4"
+     },
+     "itemNotes": {
+      "968099481": "Pin và hào quang đều ăn phép, món đầu tiên.",
+      "2566692615": "Hồi nhiều hơn từ Kích Điện và mọi món hút máu mua sau.",
+      "2829638276": "Hào quang và Kích Điện đốt cả mình, món này bù máu ở lane."
+     }
+    },
+    {
+     "h": 5,
+     "w": 4,
+     "x": 0,
+     "y": 5,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương chiêu",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      7409189,
+      876563814,
+      2081037738
+     ],
+     "times": {
+      "7409189": "7",
+      "876563814": "12",
+      "2081037738": "16"
+     },
+     "itemNotes": {
+      "7409189": "Phép cho hào quang và pin đau hơn.",
+      "876563814": "Hào quang đốt cả trận nên máu cũng về cả trận.",
+      "2081037738": "Hào quang giữ kháng phép địch thấp cho phát pin, sau lên Escalating Exposure."
+     }
+    },
+    {
+     "h": 5,
+     "w": 4,
+     "x": 4,
+     "y": 5,
+     "id": "mid-cdr",
+     "name": "Giữa trận: hồi chiêu & tầm chiêu",
+     "note": "Chiêu hồi nhanh hơn, xa hơn, kéo dài hơn.",
+     "sell": [],
+     "imbue": {
+      "380806748": 3,
+      "754480263": 2
+     },
+     "items": [
+      3776945997,
+      754480263,
+      380806748,
+      1193964439
+     ],
+     "times": {
+      "380806748": "22",
+      "754480263": "15",
+      "1193964439": "26",
+      "3776945997": "10"
+     },
+     "itemNotes": {
+      "380806748": "Gắn vào Xác Sống Trỗi Dậy để hồi sinh thường xuyên hơn.",
+      "754480263": "Gắn vào Hào Quang Đau Khổ cho vùng đốt rộng hơn.",
+      "1193964439": "Hào quang và sóng hồi sinh phủ rộng hơn.",
+      "3776945997": "Thêm lượt Kích Điện, sát thương tự gây còn sạc pin."
+     }
+    },
+    {
+     "h": 5,
+     "w": 4,
+     "x": 8,
+     "y": 5,
+     "id": "mid-mob",
+     "name": "Giữa trận: cơ động",
+     "note": "Chạy map, đuổi và thoát.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3399065363,
+      2447176615
+     ],
+     "times": {
+      "2447176615": "14",
+      "3399065363": "11"
+     },
+     "itemNotes": {
+      "2447176615": "Tốc chạy và chống làm chậm, hào quang chỉ ăn khi đứng trên địch.",
+      "3399065363": "Xoay lane sớm, nền lên Enduring Speed."
+     }
+    },
+    {
+     "h": 5,
+     "w": 12,
+     "x": 0,
+     "y": 10,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3005970438,
+      3261353684,
+      915014646,
+      2519598785,
+      677738769,
+      1427630806
+     ],
+     "times": {
+      "677738769": "33",
+      "915014646": "32",
+      "1427630806": "36",
+      "2519598785": "33",
+      "3005970438": "25",
+      "3261353684": "26"
+     },
+     "itemNotes": {
+      "677738769": "Đồ IV thứ tư, sau Boundless Spirit: làm mới cả bộ chiêu, kể cả hồi sinh.",
+      "915014646": "Chiêu lẫn món hồi nhanh, hồi sinh và Kích Điện ra liên tục.",
+      "1427630806": "Mỗi lần hồi máu là thêm buff, Victor hồi liên tục nên rất hợp.",
+      "2519598785": "Phép lớn cuối trận, hào quang đốt đau hẳn.",
+      "3005970438": "Đốt một đứa càng lâu càng khuếch đại phép lên nó.",
+      "3261353684": "Cả bộ chiêu hồi nhanh hơn."
+     }
+    },
+    {
+     "h": 6,
+     "w": 3,
+     "x": 0,
+     "y": 15,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2603935618,
+      343572757
+     ],
+     "times": {
+      "343572757": "38",
+      "2603935618": "21"
+     },
+     "itemNotes": {
+      "343572757": "Hào quang dồn đủ phép là kích nổ đốt và cắt hồi.",
+      "2603935618": "Gặp lane hút máu thì hào quang đốt liên tục là cắt hồi liên tục."
+     }
+    },
+    {
+     "h": 6,
+     "w": 3,
+     "x": 3,
+     "y": 15,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1955841979,
+      3028234315,
+      951866250
+     ],
+     "times": {
+      "951866250": "39",
+      "1955841979": "37",
+      "3028234315": "38"
+     },
+     "itemNotes": {
+      "951866250": "Đội khóa người nặng thì lấy để không bị kéo ra khỏi vùng đốt.",
+      "1955841979": "Chặn cú phép dồn lớn kế tiếp.",
+      "3028234315": "Ăn phép nặng là chiêu hồi nhanh, Victor ăn đòn suốt."
+     }
+    },
+    {
+     "h": 6,
+     "w": 3,
+     "x": 6,
+     "y": 15,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1250307611,
+      3491236900
+     ],
+     "times": {
+      "1250307611": "36",
+      "3491236900": "36"
+     },
+     "itemNotes": {
+      "1250307611": "Gặp đội súng và làm chậm thì lên cho trâu.",
+      "3491236900": "Gặp carry súng và hiệu ứng đạn thì lấy."
+     }
+    },
+    {
+     "h": 6,
+     "w": 3,
+     "x": 9,
+     "y": 15,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      1047818222
+     ],
+     "times": {
+      "1047818222": "28",
+      "1644605047": "25"
+     },
+     "itemNotes": {
+      "1047818222": "Gặp đội nhiều khống chế hay sát thương theo thời gian thì lấy.",
+      "1644605047": "Dính khống chế là có khiên, đứng vững giữa đám đông."
+     }
+    },
+    {
+     "h": 5,
+     "w": 12,
+     "x": 0,
+     "y": 21,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1009965641,
+      2064029594,
+      395944548,
+      3403085434,
+      2947183272,
+      1797283378,
+      787198704,
+      3270001687,
+      2163598980,
+      2533252781,
+      339443430
+     ],
+     "times": {
+      "339443430": "38",
+      "395944548": "13",
+      "787198704": "25",
+      "1009965641": "5",
+      "1797283378": "23",
+      "2064029594": "7",
+      "2163598980": "28",
+      "2533252781": "34",
+      "2947183272": "19",
+      "3270001687": "25",
+      "3403085434": "17"
+     },
+     "itemNotes": {
+      "339443430": "Victor hay ở mức máu thấp nên chỉ số của món này kích thường xuyên.",
+      "395944548": "Tự đánh hai kẻ gần nhất, thêm sát thương khi đứng giữa cụm.",
+      "787198704": "Thêm lượt và nạp nhanh cho Kích Điện.",
+      "2163598980": "Đội phép đông thì thêm kháng phép khi máu thấp.",
+      "2947183272": "Dùng chiêu trong giao tranh là hồi máu, thêm một nguồn sống dai."
+     }
+    }
+   ],
+   "ability_order": [
+    0,
+    0,
+    1,
+    2,
+    0,
+    3,
+    3,
+    0,
+    2,
+    3,
+    3,
+    1,
+    1,
+    1,
+    2,
+    2
+   ],
+   "is_published": true
+  },
+  {
+   "id": "35bb98e6-103c-4433-ba40-cc4b269135f8",
+   "hero_id": 66,
+   "title": "★ Đánh Tao Một Cái, Mày Giật Mười Cái · AP",
+   "summary": "Victor càng bị đánh càng nguy hiểm: ăn đòn để sạc pin Điện Kích Phản Đòn, bật Hào Quang Đau Khổ dí sát mặt, chết rồi còn đứng dậy cắn thêm phát nữa.",
+   "notes": "Ý đồ: Lối AP chơi ở tầm gần. Điện Kích Phản Đòn được max trước, vì mọi sát thương Victor chịu đều nạp pin, kể cả tự gây bởi Hào Quang Đau Khổ hay Kích Điện. Đồ thì AP, hút máu phép và giảm hồi chiêu để cái vòng tự hành này quay mãi.\n\nĐi lane: Tác giả chốt Extra Spirit là món mua đầu ngon nhất, rồi Improved Spirit ngay sau. Nâng Điện Kích Phản Đòn hai điểm đầu để đổi máu, mở Kích Điện và Hào Quang Đau Khổ. Đừng đứng xa, Victor chỉ đau khi ở gần.\n\nMốc sức mạnh: Sprint Boots với Enduring Speed tầm phút 11 đến 14, vì tác giả nói phải nhanh mới giết được. Torment Pulse và Spirit Lifesteal phút 12 là mốc sức mạnh chính, cứ đi sát địch là chúng tự mất máu. Mystic Expansion phút 15 cho vùng đau rộng ra. Refresher tầm phút 33 là đồ IV thứ tư, sau Infuser, Escalating Exposure và Transcendent Cooldown: mỗi giao tranh Victor có thêm một lần hồi sinh.\n\nGiao tranh: Lao vào giữa, bật Hào Quang Đau Khổ, đứng càng lâu càng đau. Mục tiêu là tướng đang đứng gần nhất, nhất là kẻ máu giấy chạy chậm. Hết máu không sao, Xác Sống Trỗi Dậy sẽ cho bạn đứng dậy nổ thêm lần nữa. Đừng đuổi theo người đã chạy xa ngoài tầm hào quang.\n\nCombo & mẹo: Kích Điện tự cấu để nạp pin và tăng chỉ số, bật Hào Quang Đau Khổ, chờ pin đầy thì xả Điện Kích Phản Đòn. Healing Booster làm pin và Kích Điện hồi máu nhiều hơn theo lời tác giả. Mystic Expansion phù phép vào Hào Quang Đau Khổ, Compress Cooldown vào Xác Sống Trỗi Dậy. Mẹo vàng: bật Ethereal Shift thì hào quang vẫn chạy. Xác Sống Trỗi Dậy vừa dùng xong thì bấm Refresher để có lại ult và cả bộ chiêu, địch phải giết bạn thêm lần nữa. Đạn dồn quá thì Plated Armor, phép dồn quá thì Spirit Resilience.\n\nNâng kỹ năng: max Điện Kích Phản Đòn, rồi Hào Quang Đau Khổ, rồi Kích Điện, rồi Xác Sống Trỗi Dậy.\nKhông nên mua: Infuser, Escalating Exposure, Bullet Resilience, Magic Carpet (thắng thấp hơn món cùng giá).\nBuild gốc: RawDawger (TTV RawDawgerDL) (46.054 trận).\nSố liệu từ bản 26/11: 21,4% số trận của tướng dùng build này, thắng 55,2%.",
+   "item_groups": [
+    {
+     "h": 5,
+     "w": 12,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      968099481,
+      2829638276,
+      7409189
+     ],
+     "times": {
+      "7409189": "7",
+      "968099481": "3",
+      "2829638276": "4"
+     },
+     "itemNotes": {
+      "7409189": "AP thêm một bậc, Điện Kích Phản Đòn và Hào Quang Đau Khổ cùng hưởng.",
+      "968099481": "Món mua đầu ngon nhất theo tác giả, cả pin lẫn hào quang đều đau hơn từ lane."
+     }
+    },
+    {
+     "h": 5,
+     "w": 4,
+     "x": 0,
+     "y": 5,
+     "id": "mid-dmg",
+     "name": "Giữa trận: sát thương chiêu",
+     "note": "Nguồn sát thương chính của lối.",
+     "sell": [],
+     "imbue": {
+      "754480263": 2
+     },
+     "items": [
+      395944548,
+      754480263,
+      2081037738
+     ],
+     "times": {
+      "395944548": "13",
+      "754480263": "15",
+      "2081037738": "16"
+     },
+     "itemNotes": {
+      "395944548": "Mốc sức mạnh đầu: cứ đứng gần là hai kẻ địch gần nhất tự mất máu.",
+      "754480263": "Phù phép vào Hào Quang Đau Khổ để vùng đau rộng ra, khó ai né.",
+      "2081037738": "Hào quang dính liên tục nên kháng phép địch bị trừ suốt pha."
+     }
+    },
+    {
+     "h": 5,
+     "w": 4,
+     "x": 4,
+     "y": 5,
+     "id": "mid-surv",
+     "name": "Giữa trận: trâu & hồi máu",
+     "note": "Đủ trâu để vào giao tranh.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      876563814,
+      2566692615
+     ],
+     "times": {
+      "876563814": "12",
+      "2566692615": "12"
+     },
+     "itemNotes": {
+      "876563814": "Thêm AP và hút máu phép, hào quang đánh đều là hồi đều.",
+      "2566692615": "Pin và Kích Điện hồi máu nhiều hơn, đứng giữa trận lâu hơn."
+     }
+    },
+    {
+     "h": 5,
+     "w": 4,
+     "x": 8,
+     "y": 5,
+     "id": "mid-mob",
+     "name": "Giữa trận: cơ động",
+     "note": "Chạy map, đuổi và thoát.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3399065363,
+      2447176615
+     ],
+     "times": {
+      "2447176615": "14",
+      "3399065363": "11"
+     },
+     "itemNotes": {
+      "2447176615": "Chống làm chậm để không bị thả diều, Victor cần dính sát mới giết được.",
+      "3399065363": "Phải chạy nhanh mới bám được người để hào quang ăn máu."
+     }
+    },
+    {
+     "h": 5,
+     "w": 12,
+     "x": 0,
+     "y": 10,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền thì mua theo thứ tự.",
+     "sell": [],
+     "imbue": {
+      "380806748": 3
+     },
+     "items": [
+      380806748,
+      1797283378,
+      3005970438,
+      3261353684,
+      1193964439,
+      915014646,
+      677738769
+     ],
+     "times": {
+      "380806748": "22",
+      "677738769": "33",
+      "915014646": "32",
+      "1193964439": "26",
+      "1797283378": "23",
+      "3005970438": "25",
+      "3261353684": "26"
+     },
+     "itemNotes": {
+      "380806748": "Phù phép vào Xác Sống Trỗi Dậy để mạng thứ hai về sớm hơn.",
+      "677738769": "Đồ IV thứ tư, sau Transcendent Cooldown: hồi sinh xong bấm là có lại ult và cả bộ chiêu.",
+      "915014646": "Giảm hồi cả chiêu lẫn đồ, cuối game vòng combo gần như không nghỉ.",
+      "1193964439": "Mọi thứ to hơn, vùng hào quang và Torment Pulse với xa hơn.",
+      "1797283378": "Bật lên trong giao tranh để có thêm AP và hút máu phép cùng lúc.",
+      "3005970438": "Hào quang chạm liên tục nên khuếch đại phép cộng dồn nhanh lên mục tiêu.",
+      "3261353684": "Pin, Kích Điện, hào quang và ult đều về sớm hơn."
+     }
+    },
+    {
+     "h": 6,
+     "w": 3,
+     "x": 0,
+     "y": 15,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2603935618,
+      343572757
+     ],
+     "times": {
+      "343572757": "38",
+      "2603935618": "21"
+     },
+     "itemNotes": {
+      "343572757": "Hào quang dồn đủ sát thương là nổ và cắt hồi máu, gặp đội hồi nhiều thì lên.",
+      "2603935618": "Khi đội cần chút cắt hồi máu, hào quang dính đều nên kích dễ."
+     }
+    },
+    {
+     "h": 6,
+     "w": 3,
+     "x": 3,
+     "y": 15,
+     "id": "spiritres",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1955841979,
+      3028234315,
+      951866250
+     ],
+     "times": {
+      "951866250": "39",
+      "1955841979": "37",
+      "3028234315": "38"
+     },
+     "itemNotes": {
+      "951866250": "Chịu lần khống chế đầu để không bị khóa giữa đám đông.",
+      "1955841979": "Chặn cú phép dồn lớn kế tiếp khi bạn đang đứng giữa trận.",
+      "3028234315": "Ăn phép nặng là chiêu hồi nhanh hơn, càng bị đánh càng có chiêu."
+     }
+    },
+    {
+     "h": 6,
+     "w": 3,
+     "x": 6,
+     "y": 15,
+     "id": "bulletres",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1250307611,
+      3491236900
+     ],
+     "times": {
+      "1250307611": "36",
+      "3491236900": "36"
+     },
+     "itemNotes": {
+      "1250307611": "Món khắc tướng súng và làm chậm, kẻ bắn bạn bị chậm tay.",
+      "3491236900": "Phương án cuối khi đạn và hiệu ứng từ đạn đang nghiền nát bạn."
+     }
+    },
+    {
+     "h": 6,
+     "w": 3,
+     "x": 9,
+     "y": 15,
+     "id": "cleanse",
+     "name": "Giải khống chế",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1644605047,
+      1047818222
+     ],
+     "times": {
+      "1047818222": "28",
+      "1644605047": "25"
+     },
+     "itemNotes": {
+      "1047818222": "Lối có nhiều ô, xong đồ chính mà bị khống chế nhiều thì lên.",
+      "1644605047": "Có lá chắn khi bị khống chế, sống tới lúc pin đầy."
+     }
+    },
+    {
+     "h": 5,
+     "w": 12,
+     "x": 0,
+     "y": 21,
+     "id": "opt",
+     "name": "Tuỳ chọn",
+     "note": "Món tác giả để sẵn và các món tướng này hay mua khác (từ 10% số trận trở lên), đổi theo trận.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1009965641,
+      2064029594,
+      3776945997,
+      3403085434,
+      2947183272,
+      3270001687,
+      787198704,
+      2163598980,
+      2519598785,
+      2533252781,
+      1427630806
+     ],
+     "times": {
+      "787198704": "25",
+      "1009965641": "5",
+      "1427630806": "36",
+      "2064029594": "7",
+      "2163598980": "28",
+      "2519598785": "33",
+      "2533252781": "34",
+      "2947183272": "19",
+      "3270001687": "25",
+      "3403085434": "17",
+      "3776945997": "10"
+     },
+     "itemNotes": {
+      "2163598980": "Mua khi chết vì phép, máu thấp là cứng phép hơn.",
+      "2519598785": "Cục AP lớn cuối game, mọi chiêu đau thêm một bậc.",
+      "2533252781": "Miễn nhiễm sát thương một nhịp mà hào quang vẫn đang chạy, địch vẫn mất máu.",
+      "3270001687": "Dịch chuyển thẳng vào giữa đám để bật hào quang, kèm kháng đạn khi đáp xuống.",
+      "3776945997": "Thêm một lượt dùng cho chiêu có nhiều lượt, đánh dai hơn trong pha dài."
+     }
+    }
+   ],
+   "ability_order": [
+    0,
+    0,
+    1,
+    2,
+    0,
+    3,
+    3,
+    0,
+    2,
+    3,
+    3,
+    1,
+    1,
+    1,
+    2,
+    2
+   ],
+   "is_published": true
+  },
+  {
+   "id": "eedd2508-6cc9-423e-aaae-6db8db5825fa",
+   "hero_id": 84,
+   "title": "★ Build Của SatohYuuki · Tank/Gun",
+   "summary": "Lối lên đồ Rat King của SatohYuuki.",
+   "notes": "",
+   "ability_order": [
+    0,
+    0,
+    2,
+    1,
+    0,
+    2,
+    3,
+    2,
+    2,
+    0,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3
+   ],
+   "is_published": true,
+   "item_groups": [
+    {
+     "id": "g0",
+     "name": "Đầu Trận",
+     "note": "",
+     "items": [
+      3077079169,
+      3633614685,
+      2064029594,
+      3399065363,
+      1548066885,
+      2356412290,
+      2447176615,
+      3585132399,
+      754480263
+     ],
+     "imbue": {},
+     "times": {},
+     "sell": [],
+     "itemNotes": {},
+     "x": 0,
+     "y": 0,
+     "w": 9,
+     "h": 5
+    },
+    {
+     "id": "g1",
+     "name": "Giữa Trận",
+     "note": "",
+     "items": [
+      3294954488,
+      1414319208,
+      499683006,
+      2163598980,
+      3261353684
+     ],
+     "imbue": {},
+     "times": {},
+     "sell": [],
+     "itemNotes": {},
+     "x": 0,
+     "y": 5,
+     "w": 5,
+     "h": 5
+    },
+    {
+     "id": "g2",
+     "name": "Cuối Trận",
+     "note": "",
+     "items": [
+      1282141666,
+      2221211450,
+      3491236900,
+      2407781327,
+      1250307611
+     ],
+     "imbue": {},
+     "times": {},
+     "sell": [],
+     "itemNotes": {},
+     "x": 0,
+     "y": 10,
+     "w": 5,
+     "h": 5
+    },
+    {
+     "id": "g3",
+     "name": "Tùy Chọn",
+     "note": "",
+     "items": [
+      3028234315,
+      1055679805,
+      339443430,
+      1955841979,
+      2037039379
+     ],
+     "imbue": {},
+     "times": {},
+     "sell": [],
+     "itemNotes": {},
+     "x": 5,
+     "y": 10,
+     "w": 5,
+     "h": 5
+    }
+   ]
+  }
+ ]
+}
