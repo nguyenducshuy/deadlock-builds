@@ -86,14 +86,13 @@ function Team({
   );
 }
 
-/** Ô tỉ lệ thắng lớn */
+/** Ô tỉ lệ thắng lớn; wl = null: chưa lấy được số liệu */
 function Big({ title, wl, color }: { title: string; wl: WL | null; color?: string }) {
-  if (!wl) return null;
-  const w = rate(wl);
+  const w = wl ? rate(wl) : 0;
   return (
     <div className="flex-1 rounded-xl bg-black/25 px-4 py-3 ring-1 ring-white/[0.07]" style={color ? { borderTop: `3px solid ${color}` } : undefined}>
       <p className="text-[11px] font-bold uppercase tracking-wider text-text/55">{title}</p>
-      {wl.matches ? (
+      {wl?.matches ? (
         <>
           <p className="font-display text-3xl tabular-nums" style={{ color: winColor(w) }}>
             {pct(w)}
@@ -103,7 +102,7 @@ function Big({ title, wl, color }: { title: string; wl: WL | null; color?: strin
           </p>
         </>
       ) : (
-        <p className="mt-1 text-sm text-text/50">Chưa có trận nào</p>
+        <p className="mt-1 text-sm text-text/50">{wl ? "Chưa có trận nào" : "Chưa có số liệu"}</p>
       )}
     </div>
   );
@@ -144,8 +143,8 @@ function HudCell({ label, value, tier, fill, sub, title }: { label: string; valu
   );
 }
 
-/** HUD một đội (như bảng Winrate / Laning / Pick / Ban của trang tướng) */
-function TeamHud({ title, ids, wl, by, color }: { title: string; ids: number[]; wl: WL | null; by: Map<number, MetaHero>; color: string }) {
+/** HUD một đội (như bảng Winrate / Laning / Pick / Ban của trang tướng); partial: câu trả lời có ô chưa lấy được số liệu */
+function TeamHud({ title, ids, wl, partial, by, color }: { title: string; ids: number[]; wl: WL | null; partial?: boolean; by: Map<number, MetaHero>; color: string }) {
   if (!ids.length) return null;
   const a = teamAvg(ids, by);
   const w = wl && wl.matches ? rate(wl) : null;
@@ -160,7 +159,7 @@ function TeamHud({ title, ids, wl, by, color }: { title: string; ids: number[]; 
           value={w}
           tier={w == null ? null : compTierOf(w)}
           fill={w == null ? 0 : (w - 0.4) / 0.3}
-          sub={wl ? (wl.matches ? `${num(wl.wins)} / ${num(wl.matches)} trận` : "chưa có trận") : undefined}
+          sub={wl ? (wl.matches ? `${num(wl.wins)} / ${num(wl.matches)} trận` : "chưa có trận") : partial ? "chưa có số liệu" : undefined}
           title="Tỉ lệ thắng của đúng các tướng này cùng một đội"
         />
         <HudCell label="Winrate TB" value={a.win} tier={a.win == null ? null : teamTierOf(a.win)} fill={a.win == null ? 0 : (a.win - 0.4) / 0.15} sub="trung bình từng tướng" title="Trung bình tỉ lệ thắng của từng tướng (mọi trận)" />
@@ -969,7 +968,8 @@ export function MetaComp({ heroes }: { heroes: MetaHero[] }) {
       fetch(`/api/comp?${query}`, { signal: ctl.signal })
         .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
         .then((j: Comp) => {
-          cacheRef.current.set(query, j);
+          // Thiếu ô nào đó thì chọn lại sẽ hỏi lại
+          if (!j.partial) cacheRef.current.set(query, j);
           setData(j);
           setState("idle");
         })
@@ -1093,10 +1093,10 @@ export function MetaComp({ heroes }: { heroes: MetaHero[] }) {
       ) : (
         <div className={`space-y-3 transition-opacity ${state === "loading" ? "opacity-50" : ""}`} aria-busy={state === "loading"}>
           <div className="grid gap-3 xl:grid-cols-2">
-            <TeamHud title={`Đội bạn (${ally.length} tướng)`} ids={ally} wl={d.ally} by={by} color={SIDE.ta.color} />
-            <TeamHud title={`Đội địch (${enemy.length} tướng)`} ids={enemy} wl={d.enemy} by={by} color={SIDE.dich.color} />
+            <TeamHud title={`Đội bạn (${ally.length} tướng)`} ids={ally} wl={d.ally} partial={d.partial} by={by} color={SIDE.ta.color} />
+            <TeamHud title={`Đội địch (${enemy.length} tướng)`} ids={enemy} wl={d.enemy} partial={d.partial} by={by} color={SIDE.dich.color} />
           </div>
-          {d.versus && <Big title="Đội bạn gặp đội địch (đúng hai đội hình)" wl={d.versus} />}
+          {(d.versus || (d.partial && ally.length > 0 && enemy.length > 0)) && <Big title="Đội bạn gặp đội địch (đúng hai đội hình)" wl={d.versus} />}
           {(d.allyLanes || d.enemyLanes) && (
             <div className={`grid gap-3 ${d.allyLanes?.some((p) => p.head) ? "xl:grid-cols-[3fr_2fr]" : "lg:grid-cols-2"}`}>
               <LanePlan

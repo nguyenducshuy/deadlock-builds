@@ -14,6 +14,8 @@ export async function GET(req: Request) {
   if (ally.some((id) => enemy.includes(id))) return Response.json({ error: "Một tướng không thể ở cả hai bên" }, { status: 400 });
   const comp = await getComp(ally, enemy, parseStatsMode(sp.get("mode")));
   if (!comp) return Response.json({ error: "Không tải được số liệu từ deadlock-api" }, { status: 502 });
+  // Thiếu số liệu ở ô nào đó (nguồn lỗi tạm): không giữ, lần sau hỏi lại
+  if (comp.partial) return Response.json(comp, { headers: { "Cache-Control": "no-store" } });
   // Số liệu đổi chậm: cache ở CDN 1 giờ (deadlock-api cũng cache 1 giờ)
   return Response.json(comp, { headers: { "Cache-Control": "public, s-maxage=3600, stale-while-revalidate=21600" } });
 }
