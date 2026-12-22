@@ -2,6 +2,7 @@ import type { StatsMode } from "./statsMode";
 import { getAnalytics } from "./deadlock";
 import { LANES } from "./lanes";
 import { getHeroRates, LANE_DRAW_SOULS, normCdf } from "./meta";
+import { LANE_BY_LANE } from "./tables";
 
 /** Một cặp ở một đường, gặp mọi cặp địch: thắng cả trận, đi đường ở phút 15 (chênh với cặp địch) */
 export type DuoLane = {
@@ -84,18 +85,17 @@ const LANE_IDS: number[] = LANES.map((l) => l.id);
 
 type Cell = DuoLane & { sd: number };
 
-/** Mọi cặp lấy từ `team` ở từng đường, gặp mọi đối thủ (một lần gọi) */
+/** Mọi cặp lấy từ `team` ở từng đường, gặp mọi đối thủ (đọc bảng tính sẵn của mọi cặp) */
 async function duoLanes(team: number[], mode: StatsMode) {
-  const q = new URLSearchParams({ hero_ids: team.join(","), group_by: "hero_ids,assigned_lane", stats: "net_worth", min_matches: "1" });
-  const data = await getAnalytics(`/lane-matchup-stats?${q.toString().replace(/%2C/g, ",")}`, mode);
-  if (!Array.isArray(data)) throw new Error("lane-matchup-stats lỗi");
+  const data = await getAnalytics(LANE_BY_LANE, mode);
+  if (!Array.isArray(data)) throw new Error("bảng lanes-by-lane lỗi");
   const cell = new Map<string, Cell>();
   for (const r of rows(data)) {
-    const ids = Array.isArray(r.hero_ids) ? (r.hero_ids as number[]) : [];
-    if (ids.length !== 2) continue;
+    const ids = r.hero_ids as number[];
+    if (!ids.every((id) => team.includes(id))) continue;
     const lane = n(r.assigned_lane);
     const nw = stat(r, "net_worth");
-    const souls = n(nw.diff ?? r.net_worth_diff);
+    const souls = n(nw.diff);
     const sd = n(nw.diff_std);
     const sample = n(r.sample_matches);
     const lr = laneResult(souls, sd);

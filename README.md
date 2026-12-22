@@ -35,6 +35,7 @@ deadlock-api trả một bảng số liệu mất 10–45 giây, nên không tra
 1. Mỗi bảng số liệu là một file tĩnh ở `/api/tables`. Trang chỉ đọc các file này.
 2. Trang có số liệu nằm ở `src/app/m/[mode]`, dựng tĩnh sẵn cho cả 3 chế độ trận. Người xem vẫn mở `/meta`, `/heroes/haze`…; `next.config.ts` chọn bản theo cookie `stats_mode`.
 3. File tĩnh quá hạn thì người xem vẫn nhận ngay bản cũ, web làm mới ở nền. Nguồn lỗi thì giữ bản cũ (`requireData`). GitHub Actions (`refresh-stats.yml`) mở đều đặn để số liệu không bị cũ.
+4. Riêng trang Tool hỏi theo các tướng người xem chọn, không tính sẵn hết được. Phần chỉ cần biết một bên thì đọc bảng `lanes-by-lane`, còn hai bên gặp nhau mới hỏi thẳng deadlock-api (đi hàng riêng trong `analytics.ts`, câu mới nhất trước).
 
 Muốn giữ được như vậy thì khi sửa code:
 

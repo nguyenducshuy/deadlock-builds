@@ -216,6 +216,8 @@ export function DuoVsDuo({ heroes }: { heroes: MetaHero[] }) {
     if (url !== window.location.pathname + window.location.search + window.location.hash) window.history.replaceState(null, "", url);
   }, [query]);
 
+  // Hỏi ngay khi mới chọn một bên (số liệu đã tính sẵn) hoặc đủ 4 tướng (hết chỗ chọn thêm); còn lại chờ chút xem có bấm tiếp không
+  const wait = !sel.ta.length || !sel.dich.length || sel.ta.length + sel.dich.length === 4 ? 0 : 350;
   useEffect(() => {
     if (!query) {
       setData(null);
@@ -231,7 +233,6 @@ export function DuoVsDuo({ heroes }: { heroes: MetaHero[] }) {
     }
     setState("loading");
     const ctl = new AbortController();
-    // Chờ chút để chọn liền 2–4 tướng chỉ gọi một lần
     const t = setTimeout(() => {
       fetch(`/api/lane-vs?${key}`, { signal: ctl.signal })
         .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
@@ -243,12 +244,12 @@ export function DuoVsDuo({ heroes }: { heroes: MetaHero[] }) {
         .catch((e) => {
           if (e.name !== "AbortError") setState("error");
         });
-    }, 350);
+    }, wait);
     return () => {
       clearTimeout(t);
       ctl.abort();
     };
-  }, [query, statsMode]);
+  }, [query, statsMode, wait]);
 
   const pick = (id: number) => {
     const other: Side = active === "ta" ? "dich" : "ta";

@@ -1,9 +1,9 @@
 import type { StatsMode } from "./statsMode";
-import { pool } from "./analytics";
+import { mergeLaneRows, pool, type LaneRow } from "./analytics";
 import { getAnalytics } from "./deadlock";
 import { LANES } from "./lanes";
 import { LANE_DRAW_SOULS, normCdf } from "./meta";
-
+import { LANE_BY_LANE } from "./tables";
 
 /** Chỉ số đọc ở phút 15: giá trị của cả cặp và chênh lệch với cặp địch */
 export type VsStat = { value: number; diff: number };
@@ -67,19 +67,40 @@ function finish(a: Acc): LaneVs {
   };
 }
 
+/** Một bên (1–2 tướng) gặp mọi cặp, từng đường: cộng từ bảng tính sẵn của mọi cặp nên có ngay, không phải hỏi nguồn */
+async function oneSide(team: number[], mode: StatsMode): Promise<LaneRow[] | null> {
+  const data = await getAnalytics(LANE_BY_LANE, mode);
+  if (!Array.isArray(data)) return null;
+  const rows = (data as LaneRow[]).filter((r) => team.every((id) => (r.hero_ids as number[]).includes(id)));
+  return mergeLaneRows(rows.map((r) => ({ ...r, hero_ids: team })));
+}
+
+/** Cùng những trận đó nhìn từ phía các cặp gặp họ: họ hơn bao nhiêu thì bên này kém bấy nhiêu */
+const otherSide = (r: LaneRow): LaneRow => ({
+  ...r,
+  wins: n(r.matches_played) - n(r.wins),
+  stats: Object.fromEntries(Object.entries(r.stats ?? {}).map(([k, s]) => [k, { ...s, value: n(s.value) - n(s.diff), diff: -n(s.diff) }])),
+});
+
+/** Hai bên gặp nhau, từng đường: cả trăm nghìn tổ hợp nên không tính sẵn được, hỏi thẳng deadlock-api */
+async function bothSides(ally: number[], enemy: number[], mode: StatsMode): Promise<LaneRow[] | null> {
+  const q = `hero_ids=${ally.join(",")}&enemy_hero_ids=${enemy.join(",")}&group_by=assigned_lane&stats=${STATS.join(",")}&min_matches=1`;
+  const data = await getAnalytics(`/lane-matchup-stats?${q}`, mode);
+  return Array.isArray(data) ? (data as LaneRow[]) : null;
+}
+
 /**
  * Cặp ta đấu cặp địch ở từng đường (trận rank và đánh thường từ mốc số liệu). Mỗi bên 1–2 tướng: 2 tướng = đúng cặp đó,
  * 1 tướng = mọi cặp có tướng đó, bỏ trống = mọi cặp. Trả về 3 đường (Green, Blue, Yellow) và dòng gộp (lane 0).
  * null khi API lỗi.
  */
 export async function getLaneVs(ally: number[], enemy: number[], mode: StatsMode = "all"): Promise<LaneVs[] | null> {
-  const q = new URLSearchParams({ group_by: "assigned_lane", stats: STATS.join(","), min_matches: "1" });
-  if (ally.length) q.set("hero_ids", ally.join(","));
-  if (enemy.length) q.set("enemy_hero_ids", enemy.join(","));
-  const data = await getAnalytics(`/lane-matchup-stats?${q}`, mode);
-  if (!Array.isArray(data)) return null;
+  const both = ally.length > 0 && enemy.length > 0;
+  let data = both ? await bothSides(ally, enemy, mode) : await oneSide(ally.length ? ally : enemy, mode);
+  if (!data) return null;
+  if (!ally.length) data = data.map(otherSide);
   const by = new Map<number, Acc>();
-  for (const r of data as Raw[]) {
+  for (const r of data) {
     const lane = n(r.assigned_lane);
     if (!LANES.some((l) => l.id === lane)) continue;
     by.set(lane, {

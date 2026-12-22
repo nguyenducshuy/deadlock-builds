@@ -1,6 +1,6 @@
 import { unstable_cache } from "next/cache";
 import { after } from "next/server";
-import { LANE_WINDOW, STATS_BASE, fetchAnalytics, laneRows, mergeLaneRows } from "./analytics";
+import { fetchAnalytics } from "./analytics";
 import { memo } from "./memo";
 import { building } from "./staticBuild";
 import type { StatsMode } from "./statsMode";
@@ -306,11 +306,7 @@ function refreshAnalytics(key: string, path: string, mode: StatsMode): Promise<u
   job = (async () => {
     try {
       const table = tableOf(path);
-      const data = table
-        ? await tableRows(table, mode)
-        : splitLane(path)
-          ? await laneBySpans(path, mode)
-          : await (await fetchAnalytics(path, mode, { next: { revalidate: 6 * 3600 } })).json();
+      const data = table ? await tableRows(table, mode) : await (await fetchAnalytics(path, mode, { next: { revalidate: 6 * 3600 } })).json();
       memory.set(key, { at: Date.now(), data });
       failedAt.delete(key);
       return data;
@@ -336,29 +332,6 @@ const MEMO_MS = 10 * 60_000;
 const inflight = new Map<string, Promise<unknown>>();
 const failedAt = new Map<string, number>();
 const memory = new Map<string, { at: number; data: unknown }>();
-
-/**
- * Trang Tool lọc theo một tướng (gặp mọi cặp địch): cả giai đoạn thì nặng nên chia khoảng 3 ngày rồi cộng lại.
- * Truy vấn hẹp hơn (lọc 2+ tướng, hoặc lọc cả phe địch) nhẹ sẵn: chia ra chỉ nhân số lệnh gọi.
- */
-const splitLane = (path: string) =>
-  path.startsWith("/lane-matchup-stats") && !/[?&]enemy_hero_ids=/.test(path) && !/[?&]hero_ids=\d+,\d+/.test(path);
-/** Khoảng đã kết thúc quá chừng này (trận về muộn đã đủ) thì không đổi nữa → cache lâu */
-const SETTLED = 2 * 24 * 3600;
-
-async function laneBySpans(path: string, mode: StatsMode) {
-  const now = Math.floor(Date.now() / 1000);
-  const spans: number[] = [];
-  for (let from = STATS_BASE; from <= now; from += LANE_WINDOW) spans.push(from);
-  const parts = await Promise.all(
-    spans.map((from) => {
-      // Mốc mỗi khoảng cố định nên URL không đổi, cache riêng từng khoảng
-      const to = from + LANE_WINDOW - 1;
-      return laneRows(path, mode, from, to, { next: { revalidate: to < now - SETTLED ? 7 * 24 * 3600 : 6 * 3600 } });
-    }),
-  );
-  return mergeLaneRows(parts.flat());
-}
 
 /** Một dòng trang bị đã rút gọn: [item_id, trận có mua, thắng, lần bán, giờ mua TB, giờ bán TB] */
 export type ItemRow = [number, number, number, number | null, number | null, number | null];

@@ -33,6 +33,8 @@ export type TableDef = { path: string; cols: string[]; canBeEmpty?: boolean; dai
 
 /** Mọi cặp đi đường, đủ mọi chỉ số: dùng cho số liệu đi đường của tướng, biểu đồ cặp và tab Counter / Duo */
 export const LANE_ALL = "/lane-matchup-stats?group_by=hero_ids&stats=net_worth,player_damage,kills,deaths,creep_kills,denies";
+/** Như trên nhưng tách từng đường (Green / Blue / Yellow): trang Tool, phần chỉ cần biết một bên */
+export const LANE_BY_LANE = "/lane-matchup-stats?group_by=hero_ids,assigned_lane&stats=net_worth,player_damage,kills,deaths,creep_kills,denies";
 /** Cặp đấu cặp của mọi tướng; file chỉ giữ bản đã gộp thành từng tướng gặp từng tướng địch (hero_ids, enemy_hero_ids có một tướng) */
 export const LANE_ENEMIES = "/lane-matchup-stats?group_by=hero_ids,enemy_hero_ids&stats=net_worth,player_damage";
 
@@ -78,6 +80,19 @@ export const TABLES: Record<string, TableDef> = {
       "wins",
       "net_worth_diff",
       ...each("stats.", "net_worth.value net_worth.diff net_worth.diff_std player_damage.value player_damage.diff kills.value deaths.value creep_kills.value denies.value"),
+    ],
+    daily: { late: 2, window: 3, fresh: true },
+  },
+  "lanes-by-lane": {
+    path: LANE_BY_LANE,
+    cols: [
+      "hero_ids",
+      "assigned_lane",
+      "sample_matches",
+      "matches_played",
+      "wins",
+      "stats.net_worth.diff_std",
+      ...["net_worth", "player_damage", "kills", "deaths", "creep_kills", "denies"].flatMap((k) => each(`stats.${k}.`, "value diff")),
     ],
     daily: { late: 2, window: 3, fresh: true },
   },

@@ -22,13 +22,14 @@ const MIN_MATCHES = ["/item-stats", "/hero-counter-stats", "/hero-synergy-stats"
  * Không thử lại 504: mỗi lần 504 là database đã chạy ~25 giây rồi bỏ, gọi lại ngay chỉ làm quá tải thêm.
  */
 const TRANSIENT = new Set([502, 503]);
-/** Chỉ thử lại khi lần gọi đầu chưa quá chừng này, để cả trang không vượt giới hạn 60 giây của Vercel */
-const RETRY_BUDGET_MS = 25_000;
+/** Chỉ thử lại trong chừng này, để cả trang không vượt giới hạn 60 giây của Vercel. Lúc build không ai ngồi chờ, thiếu số liệu mới là dở nên chờ được lâu */
+const RETRY_BUDGET_MS = process.env.NEXT_PHASE === "phase-production-build" ? 10 * 60_000 : 25_000;
 
 /**
  * Gọi analytics và trả nguyên Response, ném lỗi nếu hỏng. Tự thêm mốc số liệu, chế độ chính (bỏ Street Brawl, phòng riêng, đấu bot,
  * hướng dẫn, Hero Labs…) và chế độ trận, trừ khi path tự ghi (vd thứ tự nâng kỹ năng có tab đánh thường / đánh rank riêng).
- * deadlock-api: tối đa 16 yêu cầu cùng lúc, quá thì trả 429 + Retry-After → tự xếp hàng và thử lại.
+ * deadlock-api: tối đa 16 yêu cầu cùng lúc, quá thì trả 429 + Retry-After → tự xếp hàng và thử lại. Mỗi IP còn chỉ được đọc 65 GB / giờ:
+ * hết lượt thì cũng là 429 nhưng phải chờ nhiều phút → báo lỗi ngay, đừng bắt người xem ngồi chờ vô ích.
  */
 export async function fetchAnalytics(
   path: string,
@@ -45,11 +46,13 @@ export async function fetchAnalytics(
   const started = Date.now();
   let busy = 0;
   for (let attempt = 0; ; attempt++) {
-    const res = await (HEAVY.test(path) ? heavyQueue : lightQueue)(() => fetch(url, init));
+    const res = await (ASKED.test(path) ? askedQueue : HEAVY.test(path) ? heavyQueue : lightQueue)(() => fetch(url, init));
     if (res.status === 429 && attempt < 5) {
-      const wait = Number(res.headers.get("retry-after")) || 1;
-      await new Promise((r) => setTimeout(r, wait * 1000 * (attempt + 1)));
-      continue;
+      const wait = (Number(res.headers.get("retry-after")) || 1) * 1000 * (attempt + 1);
+      if (Date.now() - started + wait < RETRY_BUDGET_MS) {
+        await new Promise((r) => setTimeout(r, wait));
+        continue;
+      }
     }
     // deadlock-api bận thì hay lỗi chập chờn: lần sau thường qua → thử lại tối đa 2 lần nếu còn thời gian
     if (retryTransient && TRANSIENT.has(res.status) && busy < 2 && Date.now() - started < RETRY_BUDGET_MS) {
@@ -62,8 +65,8 @@ export async function fetchAnalytics(
   }
 }
 
-/** Hàng đợi: tối đa `limit` yêu cầu chạy cùng lúc (vd khi build tạo sẵn hàng trăm trang) */
-function makeQueue(limit: number) {
+/** Hàng đợi: tối đa `limit` yêu cầu chạy cùng lúc (vd khi build tạo sẵn hàng trăm trang). newestFirst: có chỗ trống thì câu mới nhất đi trước */
+function makeQueue(limit: number, newestFirst = false) {
   let running = 0;
   const queue: (() => void)[] = [];
   return async function limited<T>(fn: () => Promise<T>): Promise<T> {
@@ -73,7 +76,7 @@ function makeQueue(limit: number) {
       return await fn();
     } finally {
       running--;
-      queue.shift()?.();
+      (newestFirst ? queue.pop() : queue.shift())?.();
     }
   };
 }
@@ -85,6 +88,12 @@ function makeQueue(limit: number) {
 const HEAVY = /^\/(lane-matchup-stats|ability-order-stats|hero-counter-stats|hero-synergy-stats|hero-comb-stats)|bucket=hero/;
 const heavyQueue = makeQueue(4);
 const lightQueue = makeQueue(8);
+/**
+ * Truy vấn theo các tướng người xem đang chọn (trang Tool): có người ngồi chờ nên đi hàng riêng, không xếp sau bảng nặng.
+ * Câu mới nhất trước: chọn thêm tướng là câu cũ bị bỏ dở, đừng bắt câu đang cần phải chờ nó.
+ */
+const ASKED = /[?&](include_)?hero_ids=/;
+const askedQueue = makeQueue(4, true);
 
 /** Đọc theo luồng một mảng JSON rất lớn (cả trăm MB), gọi `each` cho từng dòng thay vì giữ hết trong bộ nhớ */
 export async function eachRow(res: Response, each: (row: Row) => void) {
@@ -156,8 +165,6 @@ export function mergeLaneRows(rows: LaneRow[]): LaneRow[] {
   });
 }
 
-/** lane-matchup-stats gọi cả giai đoạn thì deadlock-api hay trả 504 (vd Infernus, tuần đầu sau bản 26-11) → chia khoảng 3 ngày */
-export const LANE_WINDOW = 3 * 24 * 3600;
 /** Khoảng ngắn nhất còn chia đôi khi 504 */
 const LANE_MIN_SPLIT = 12 * 3600;
 
