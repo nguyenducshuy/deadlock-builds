@@ -139,16 +139,9 @@ export async function getLanePlans(ally: number[], enemy: number[], mode: StatsM
   const okE = enemy.length === 4 || enemy.length === 6;
   if (!okA && !okE) return { ally: null, enemy: null };
   const both = okA && okE;
-  const [ga, ge, direct, counter, rates] = await Promise.all([
+  const [ga, ge, counter, rates] = await Promise.all([
     okA ? duoLanes(ally, mode) : null,
     okE ? duoLanes(enemy, mode) : null,
-    // Cặp bạn gặp cặp địch (cặp lấy từ các tướng đã chọn), gộp 3 đường
-    both
-      ? getAnalytics(
-          `/lane-matchup-stats?hero_ids=${ally.join(",")}&enemy_hero_ids=${enemy.join(",")}&group_by=hero_ids,enemy_hero_ids&stats=net_worth,kills,deaths,player_damage&min_matches=1`,
-          mode,
-        )
-      : null,
     // 1 đấu 1 cùng đường (mặc định same_lane_filter=true)
     both ? getAnalytics("/hero-counter-stats", mode) : null,
     getHeroRates(mode),
@@ -174,21 +167,31 @@ export async function getLanePlans(ally: number[], enemy: number[], mode: StatsM
   const enemyPlan = ge ? plain(ge, enemy) : null;
 
   // ----- Cặp đấu cặp -----
+  // Đã gặp nhau thật, gộp 3 đường: chỉ hỏi các cặp địch đã chia ở trên, mỗi cặp một câu (hỏi 6 × 6 tướng một lần thì nguồn mất 14 giây).
+  // Hỏi từ phía cặp địch vì nguồn trả lời nhanh hơn, rồi đổi dấu về phía đội bạn
   const directBy = new Map<string, Direct>();
-  for (const r of rows(direct)) {
-    const h = Array.isArray(r.hero_ids) ? (r.hero_ids as number[]) : [];
-    const e = Array.isArray(r.enemy_hero_ids) ? (r.enemy_hero_ids as number[]) : [];
-    if (h.length !== 2 || e.length !== 2) continue;
-    directBy.set(`${key(h[0], h[1])}|${key(e[0], e[1])}`, {
-      matches: n(r.matches_played),
-      wins: n(r.wins),
-      sample: n(r.sample_matches),
-      souls: n(stat(r, "net_worth").diff ?? r.net_worth_diff),
-      kills: n(stat(r, "kills").diff),
-      deaths: n(stat(r, "deaths").diff),
-      damage: n(stat(r, "player_damage").diff),
-    });
-  }
+  await Promise.all(
+    (both ? (enemyPlan ?? []) : []).map(async (e) => {
+      const pair = [e.a, e.b].sort((x, y) => x - y).join(",");
+      const data = await getAnalytics(
+        `/lane-matchup-stats?hero_ids=${pair}&enemy_hero_ids=${ally.join(",")}&group_by=enemy_hero_ids&stats=net_worth,kills,deaths,player_damage&min_matches=1`,
+        mode,
+      );
+      for (const r of rows(data)) {
+        const h = Array.isArray(r.enemy_hero_ids) ? (r.enemy_hero_ids as number[]) : [];
+        if (h.length !== 2) continue;
+        directBy.set(`${key(h[0], h[1])}|${key(e.a, e.b)}`, {
+          matches: n(r.matches_played),
+          wins: n(r.matches_played) - n(r.wins),
+          sample: n(r.sample_matches),
+          souls: -n(stat(r, "net_worth").diff ?? r.net_worth_diff),
+          kills: -n(stat(r, "kills").diff),
+          deaths: -n(stat(r, "deaths").diff),
+          damage: -n(stat(r, "player_damage").diff),
+        });
+      }
+    }),
+  );
   const oneVsOne = new Map<string, { m: number; w: number }>();
   for (const r of rows(counter)) oneVsOne.set(`${n(r.hero_id)}>${n(r.enemy_hero_id)}`, { m: n(r.matches_played), w: n(r.wins) });
 
