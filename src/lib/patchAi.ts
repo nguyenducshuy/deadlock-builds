@@ -1,10 +1,14 @@
 import { createHash } from "node:crypto";
 import { unstable_cache } from "next/cache";
 import { after } from "next/server";
+import oldKeys from "@/data/patch-ai-old-keys.json";
+import { building, expireIn } from "./staticBuild";
+import { readSite } from "./tables";
 
 /**
  * Dịch ghi chú cập nhật bằng Gemini (gói miễn phí). Mỗi bản chỉ dịch một lần: kết quả lưu trong Data Cache của Next
  * (giữ qua các lần deploy), khoá theo tên bản + nội dung. Lỗi / hết hạn mức → trả null, trang dùng bản dịch từ điển.
+ * Lúc build không với tới cache đó: chép từ web đang chạy (/api/patch-ai), không gọi Gemini.
  * Cần biến môi trường GEMINI_API_KEY (chỉ dùng phía server).
  */
 
@@ -145,42 +149,64 @@ const hashOf = (v: unknown) =>
     .slice(0, 16);
 
 /**
+ * Kết quả một phần, giữ mãi trong Data Cache. Next lấy cả nội dung hàm (sau khi rút gọn lúc build) làm khoá, nên sửa code quanh đây
+ * là mọi bản đã dịch thành không tìm thấy, phải nhờ Gemini dịch lại từ đầu → cho hàm một nội dung cố định.
+ * Đổi luật dịch và muốn dịch lại hết thì tăng số ở "patch-vi-ai-v4".
+ */
+const stored = (slug: string, c: AiLine[], make: () => Promise<string[]>, fnText = "dich") =>
+  unstable_cache(Object.assign(() => make(), { toString: () => fnText }), ["patch-vi-ai-v4", slug, hashOf(c)], { revalidate: false })();
+
+/** Phần đã dịch sẵn, không gọi Gemini; null nếu chưa có. Còn nằm dưới khoá của các bản web trước 23/12/2026 thì chép sang khoá mới */
+async function findStored(slug: string, c: AiLine[]): Promise<string[] | null> {
+  const get = (fnText?: string) => stored(slug, c, () => Promise.reject(new Error("chưa dịch")), fnText).catch(() => null);
+  const now = await get();
+  if (now) return now;
+  for (const text of oldKeys) {
+    const old = await get(text);
+    if (old) return stored(slug, c, async () => old);
+  }
+  return null;
+}
+
+/**
  * Bản dịch AI theo câu gốc; null nếu chưa có phần nào (thiếu key, lỗi mạng, hết hạn mức).
  * Mỗi phần (CHUNK dòng) lưu cache riêng: phần nào xong là giữ luôn, lần sau chỉ dịch tiếp phần còn thiếu
  * → bản lớn dịch dần qua vài lần làm mới thay vì mất trắng khi một lần bị ngắt giữa chừng.
- * waitMs = 0: chỉ lấy phần đã dịch sẵn trong cache, không gọi Gemini (dựng hàng trăm trang một lúc thì hết hạn mức miễn phí ngay).
+ * waitMs = 0: chỉ lấy phần đã dịch sẵn, không gọi Gemini.
  */
 export async function aiTranslate(slug: string, lines: AiLine[], ctx: AiContext, waitMs = WAIT_MS): Promise<Map<string, string> | null> {
-  const key = process.env.GEMINI_API_KEY?.trim();
-  if (!lines.length || !key) return null;
-  const chunks: AiLine[][] = [];
-  for (let i = 0; i < lines.length; i += CHUNK) chunks.push(lines.slice(i, i + CHUNK));
+  if (!lines.length) return null;
   const out = new Map<string, string>();
-  const cachedOnly = waitMs === 0;
-  // Lỗi thì ném ra → không lưu cache, lần sau thử lại
-  const translate = (c: AiLine[]) => (cachedOnly ? Promise.reject(new Error("chưa dịch")) : callGemini(key, promptFor(c, ctx), c.length));
-  const run = (c: AiLine[]) =>
-    unstable_cache(() => translate(c), ["patch-vi-ai-v4", slug, hashOf(c)], { revalidate: false })().then((res) =>
-      c.forEach((l, i) => out.set(l.text, res[i])),
-    );
-  // Chạy tối đa PARALLEL phần cùng lúc (gói miễn phí giới hạn số lượt mỗi phút)
-  let next = 0;
-  const job = Promise.all(
-    Array.from({ length: Math.min(PARALLEL, chunks.length) }, async () => {
-      while (next < chunks.length) {
-        const c = chunks[next++];
-        await run(c).catch((err) => cachedOnly || console.error(`[gemini] dịch ${slug} lỗi:`, err instanceof Error ? err.message : err));
-      }
-    }),
-  );
-  if (cachedOnly) {
-    await job;
+  if (building) {
+    const live = (await readSite(`/api/patch-ai/${slug}`))?.data as Record<string, string> | undefined;
+    for (const l of lines) if (live?.[l.text]) out.set(l.text, live[l.text]);
+    // Còn thiếu câu nào thì trang chỉ sống 1 phút, dựng lại trên web mới đủ
+    if (out.size < lines.length) await expireIn(60);
     return out.size ? out : null;
   }
-  // Quá WAIT_MS → trả phần đã dịch (còn lại dùng bản từ điển), việc dịch chạy tiếp ở nền và lưu cache cho lần sau
-  const done = await Promise.race([job.then(() => true), sleep(waitMs).then(() => false)]);
-  // Lúc build (dựng sẵn trang) không chờ dịch nền: after() sẽ giữ trang tới khi xong → quá 60 giây là build hỏng.
-  // Phần còn thiếu được dịch ở lần làm mới trang (ISR) hoặc cron keepalive.
-  if (!done && process.env.NEXT_PHASE !== "phase-production-build") after(() => job);
+  const chunks: AiLine[][] = [];
+  for (let i = 0; i < lines.length; i += CHUNK) chunks.push(lines.slice(i, i + CHUNK));
+  const put = (c: AiLine[], res: string[]) => c.forEach((l, i) => out.set(l.text, res[i]));
+  const found = await Promise.all(chunks.map((c) => findStored(slug, c)));
+  found.forEach((res, i) => res && put(chunks[i], res));
+  const todo = chunks.filter((_, i) => !found[i]);
+  const key = process.env.GEMINI_API_KEY?.trim();
+  if (todo.length && key && waitMs > 0) {
+    // Chạy tối đa PARALLEL phần cùng lúc (gói miễn phí giới hạn số lượt mỗi phút). Lỗi thì không lưu cache, lần sau thử lại
+    let next = 0;
+    const job = Promise.all(
+      Array.from({ length: Math.min(PARALLEL, todo.length) }, async () => {
+        while (next < todo.length) {
+          const c = todo[next++];
+          await stored(slug, c, () => callGemini(key, promptFor(c, ctx), c.length))
+            .then((res) => put(c, res))
+            .catch((err) => console.error(`[gemini] dịch ${slug} lỗi:`, err instanceof Error ? err.message : err));
+        }
+      }),
+    );
+    // Quá waitMs → trả phần đã dịch (còn lại dùng bản từ điển), việc dịch chạy tiếp ở nền và lưu cache cho lần sau
+    const done = await Promise.race([job.then(() => true), sleep(waitMs).then(() => false)]);
+    if (!done) after(() => job);
+  }
   return out.size ? new Map(out) : null;
 }

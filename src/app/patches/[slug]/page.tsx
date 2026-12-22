@@ -4,6 +4,8 @@ import { PatchView } from "@/components/patches/PatchView";
 import { getPatch, getPatchList } from "@/lib/patches";
 import { og } from "@/lib/seo";
 
+// Lúc build có đọc web đang chạy (câu AI đã dịch) nên phải ép tĩnh
+export const dynamic = "force-static";
 export const revalidate = 300;
 // Đủ thời gian cho việc dịch AI chạy tiếp ở nền sau khi trả trang
 export const maxDuration = 60;
@@ -11,7 +13,7 @@ export const maxDuration = 60;
 type Props = { params: Promise<{ slug: string }> };
 
 export async function generateStaticParams() {
-  return (await getPatchList()).filter((p) => p.hasPage).slice(0, 10).map((p) => ({ slug: p.slug }));
+  return (await getPatchList()).filter((p) => p.hasPage).map((p) => ({ slug: p.slug }));
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {

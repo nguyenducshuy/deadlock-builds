@@ -8,7 +8,7 @@ import { aiTranslate, type AiLine } from "./patchAi";
 import { englishRatio, makeTranslator, type Translator } from "./patchVi";
 import type { Item } from "./types";
 import { heroPath } from "./slug";
-import { building, requireData } from "./staticBuild";
+import { requireData } from "./staticBuild";
 
 /**
  * Ghi chú cập nhật của game (Steam / forum qua deadlock-api /v2/patches).
@@ -595,7 +595,7 @@ export async function getPatchList(): Promise<PatchSummary[]> {
 
 /**
  * Câu mà từ điển còn để lẫn nhiều tiếng Anh → nhờ Gemini dịch lại (miễn phí, mỗi bản một lần, có cache).
- * Không có key / lỗi → giữ bản dịch từ điển.
+ * Không có key / lỗi → giữ bản dịch từ điển. Trả về các câu AI đã dịch.
  */
 async function translateWithAi(patch: Patch, abilityVi: Map<string, string>, waitMs?: number) {
   const changes = [...patch.entities.flatMap((e) => e.groups.flatMap((g) => g.changes)), ...patch.generalTopics.flatMap((t) => t.changes)];
@@ -604,24 +604,25 @@ async function translateWithAi(patch: Patch, abilityVi: Map<string, string>, wai
     if (englishRatio(c.vi) > 0) lines.set(c.en, { text: c.en, dropNumbers: Boolean(c.to) });
     c.notesEn.forEach((n, i) => englishRatio(c.notes[i] ?? n) > 0 && lines.set(n, { text: n, dropNumbers: false }));
   }
-  if (!lines.size) return;
+  if (!lines.size) return null;
   const look = await getLookup();
   const ai = await aiTranslate(patch.slug, [...lines.values()], {
     glossary: { ...vi.labelsEn, ...viExtra.labels },
     abilities: Object.fromEntries(abilityVi),
     keep: [...[...look.heroes.values()].map((h) => h.name), ...[...look.items.values()].map((i) => i.name)],
   }, waitMs);
-  if (!ai) return;
+  if (!ai) return null;
   for (const c of changes) {
     const v = ai.get(c.en);
     // Số trước / sau đã có trong ô "A → B": bỏ cụm "từ A lên B" nếu AI vẫn viết
     if (v) c.vi = c.from && c.to ? v.replace(` từ ${c.from} lên ${c.to}`, "").replace(` từ ${c.from} xuống ${c.to}`, "").replace(` từ ${c.from} đến ${c.to}`, "") : v;
     c.notes = c.notesEn.map((n, i) => ai.get(n) ?? c.notes[i]);
   }
+  return ai;
 }
 
 /** Một bản cập nhật kèm bản trước / sau (để chuyển trang). Giữ 1 phút trong bộ nhớ: lịch sử của mỗi tướng / trang bị cần tới cả chục bản */
-export const getPatch = memo(async (slug: string, opts: { aiWaitMs?: number } = {}): Promise<{ patch: Patch; newer: PatchSummary | null; older: PatchSummary | null } | null> => {
+export const getPatch = memo(async (slug: string, opts: { aiWaitMs?: number } = {}): Promise<{ patch: Patch; newer: PatchSummary | null; older: PatchSummary | null; ai: Record<string, string> } | null> => {
   const all = await allPatches();
   const i = all.findIndex((p) => p.slug === slug && p.hasPage);
   if (i < 0) return null;
@@ -661,7 +662,7 @@ export const getPatch = memo(async (slug: string, opts: { aiWaitMs?: number } = 
     for (const e of patch.entities) for (const g of e.groups) g.changes.forEach(swap);
     for (const t of patch.generalTopics) t.changes.forEach(swap);
   }
-  await translateWithAi(patch, abilityVi, opts.aiWaitMs);
+  const ai = await translateWithAi(patch, abilityVi, opts.aiWaitMs);
   const items = await getShopItems();
   for (const e of patch.entities) if (e.type === "item") e.item = items.find((x) => `i${x.id}` === e.key);
   const list = await getPatchList();
@@ -670,6 +671,7 @@ export const getPatch = memo(async (slug: string, opts: { aiWaitMs?: number } = 
     patch,
     newer: pick(all.slice(0, i).reverse().find((x) => x.hasPage)),
     older: pick(all.slice(i + 1).find((x) => x.hasPage)),
+    ai: Object.fromEntries(ai ?? []),
   };
 }, 60_000);
 
@@ -685,8 +687,8 @@ async function getEntityPatches(key: string, limit: number): Promise<HeroPatch[]
   const list = (await getPatchList()).filter((p) => p.hasPage && (p.heroKeys.includes(key) || p.itemKeys.includes(key))).slice(0, limit);
   const out = await Promise.all(
     list.map(async (s) => {
-      // Nhiều bản cùng lúc: chỉ chờ dịch AI ngắn (bản đã dịch lấy từ cache), phần chưa dịch chạy tiếp ở nền. Lúc build thì không gọi AI
-      const r = await getPatch(s.slug, { aiWaitMs: building ? 0 : 2500 }).catch(() => null);
+      // Nhiều bản cùng lúc: chỉ chờ dịch AI ngắn (bản đã dịch lấy từ cache), phần chưa dịch chạy tiếp ở nền
+      const r = await getPatch(s.slug, { aiWaitMs: 2500 }).catch(() => null);
       const entity = r?.patch.entities.find((e) => e.key === key);
       return entity ? { slug: s.slug, title: s.title, date: s.date, kind: s.kind, entity } : null;
     }),
