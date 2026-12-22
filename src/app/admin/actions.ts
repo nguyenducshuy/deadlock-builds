@@ -4,7 +4,7 @@ import { revalidateTag } from "next/cache";
 import { redirect } from "next/navigation";
 import { fitBoard, layoutBoard } from "@/lib/boardFit";
 import { cleanPalette } from "@/lib/palette";
-import { BUILDS_TAG, PUBLISHED_TAG, heroBuildsTag } from "@/lib/builds";
+import { PUBLISHED_TAG, heroBuildsTag } from "@/lib/builds";
 import { PALETTE_TAG } from "@/lib/paletteServer";
 import { createClient } from "@/lib/supabase/server";
 import { BOARD_COLS, normalizeOrder, type BuildInput, type ItemGroup } from "@/lib/types";
@@ -257,9 +257,9 @@ export async function publishSuggestedDrafts(): Promise<{ ok: true; published: n
     .update({ is_published: true })
     .eq("is_published", false)
     .or("notes.ilike.%Số liệu 30 ngày%,notes.ilike.%Số liệu từ bản%")
-    .select("id");
+    .select("hero_id");
   if (error) return { ok: false, error: error.message };
-  revalidateTag(BUILDS_TAG);
+  for (const id of new Set((data ?? []).map((b) => b.hero_id as number))) refreshHero(id, true);
   return { ok: true, published: data?.length ?? 0 };
 }
 
@@ -304,17 +304,19 @@ const titleCase = (t: string) => {
 
 export async function titleCaseBuilds(): Promise<{ ok: true; changed: number } | { ok: false; error: string }> {
   const supabase = await createClient();
-  const { data, error } = await supabase.from("builds").select("id, title");
+  const { data, error } = await supabase.from("builds").select("id, hero_id, title");
   if (error) return { ok: false, error: error.message };
   let changed = 0;
+  const heroIds = new Set<number>();
   for (const b of data ?? []) {
     const want = titleCase(b.title);
     if (want === b.title) continue;
     const { error: e } = await supabase.from("builds").update({ title: want }).eq("id", b.id);
     if (e) return { ok: false, error: e.message };
     changed++;
+    heroIds.add(b.hero_id as number);
   }
-  revalidateTag(BUILDS_TAG);
+  for (const id of heroIds) refreshHero(id, false);
   return { ok: true, changed };
 }
 
@@ -402,9 +404,13 @@ export async function restoreBuilds(
   } catch (e) {
     return { ok: false, error: (e as Error).message };
   }
+  // Build đã chuyển sang tướng khác sau lần sao lưu: trang của tướng đó cũng phải dựng lại
+  const { data: before } = await supabase.from("builds").select("id, hero_id");
   const { error } = await supabase.from("builds").upsert(clean, { onConflict: "id" });
   if (error) return { ok: false, error: `${error.message} (kiểm tra quyền admin trong bảng admins)` };
-  revalidateTag(BUILDS_TAG);
+  const ids = new Set(clean.map((r) => r.id));
+  const moved = (before ?? []).filter((b) => ids.has(b.id as string));
+  for (const id of new Set([...clean, ...moved].map((b) => b.hero_id as number))) refreshHero(id, true);
   return { ok: true, restored: clean.length };
 }
 

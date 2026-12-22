@@ -41,6 +41,7 @@ Muốn giữ được như vậy thì khi sửa code:
 
 - Không đọc `cookies()` / `headers()` trong `src/app/layout.tsx` và `src/app/m`: chỉ một chỗ đọc là mọi trang thành trang động. Chạy `npm run build`, các trang trong `/m/[mode]` phải mang dấu ● (không phải ƒ).
 - Admin lưu xong chỉ gọi `revalidateTag` với thẻ của đúng phần vừa đổi, không gọi `revalidatePath` (lý do ghi ở `src/app/admin/actions.ts`).
+- Thứ admin hay đổi mà trang tướng nào cũng hiện (dấu V đã duyệt) thì để file riêng rồi tải sau (`/api/reviewed`), đừng đưa vào trang: bấm một nút là mọi trang tướng phải dựng lại.
 - Thêm cột cho bảng số liệu thì tăng `TABLE_VERSION`; lần build đó phải lấy lại từ nguồn nên lâu hơn khoảng 5 phút.
 - Gói miễn phí của Vercel có hạn mức mỗi tháng (ghi ISR 200.000 đơn vị 8 KB, 4 giờ CPU, 10 GB truyền từ máy chủ), vượt là web bị tạm khoá. Vì vậy trang chỉ làm mới mỗi 3 giờ, link trong bảng dài dùng `HoverLink` (rê chuột mới tải trước) thay cho `<Link>`.
 

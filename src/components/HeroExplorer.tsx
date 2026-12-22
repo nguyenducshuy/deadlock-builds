@@ -36,9 +36,10 @@ export type HeroTile = {
   laneTier: Tier | null;
   /** Tỉ lệ thắng / chọn / cấm */
   rates: HeroRates | null;
-  /** Có build đã được chủ trang duyệt (dấu V góc trái trên) */
-  reviewed: boolean;
 };
+
+/** Mã các tướng có build đã được chủ trang duyệt (dấu V góc trái trên ảnh), nhớ lại để sang trang tướng khác là có ngay */
+let reviewedHeroes = new Set<number>();
 
 const pct = (v: number) =>
   `${(v * 100).toLocaleString("vi-VN", { minimumFractionDigits: 1, maximumFractionDigits: 1 })}%`;
@@ -291,6 +292,14 @@ export function HeroExplorer({
   const [query, setQuery] = useState("");
   // Ô tier trên ảnh tướng: theo tỉ lệ thắng trận hay theo thắng đường
   const [tierBy, setTierBy] = useState<"win" | "lane">("win");
+  // Dấu V tải riêng, không nằm trong trang (lý do ghi ở src/app/api/reviewed/route.ts)
+  const [reviewed, setReviewed] = useState(reviewedHeroes);
+  useEffect(() => {
+    fetch("/api/reviewed")
+      .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
+      .then((ids: number[]) => setReviewed((reviewedHeroes = new Set(ids))))
+      .catch(() => {});
+  }, []);
   // Bộ nhớ đệm các tướng đã tải / đang tải (chung cho rê chuột và bấm)
   const cacheRef = useRef(
     new Map<number, Promise<HeroPayload>>([
@@ -586,7 +595,7 @@ export function HeroExplorer({
                         <span className="h-5 w-5 animate-spin rounded-full border-2 border-white/30 border-t-white" />
                       </span>
                     )}
-                    {h.reviewed && (
+                    {reviewed.has(h.id) && (
                       <span
                         className="absolute left-1 top-1 text-[#5fd17a] drop-shadow-[0_1px_2px_rgba(0,0,0,0.9)]"
                         title="Build đã được xem qua và chỉnh sửa"
