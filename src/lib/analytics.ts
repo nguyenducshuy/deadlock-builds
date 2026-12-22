@@ -5,8 +5,14 @@ import type { Row } from "./tables";
 
 const ANALYTICS = "https://api.deadlock-api.com/v1/analytics";
 
-/** Mốc bắt đầu tính số liệu: lúc ra bản Minor Update 26-11-2026 (00:21 ngày 27-11 giờ Việt Nam, giờ đăng trên Steam). Cố định, không tự dời theo bản mới */
-export const STATS_BASE = Math.floor(Date.parse("2026-11-26T17:21:48Z") / 1000);
+/**
+ * Mốc bắt đầu tính số liệu: 0 giờ ngày 27-11 giờ Việt Nam, giờ ra bản Minor Update 26-11-2026 (đăng trên Steam lúc 00:21). Cố định, không tự dời theo bản mới.
+ * Phải đúng đầu giờ: deadlock-api làm tròn mốc bắt đầu xuống và mốc kết thúc lên tròn giờ, nên chia giai đoạn thành nhiều khoảng ở phút lẻ
+ * thì mọi trận trong giờ giáp ranh bị đếm hai lần.
+ */
+export const STATS_BASE = Date.parse("2026-11-26T17:00:00Z") / 1000;
+/** Chỗ chia đôi khoảng [from, to] (giây cuối của nửa đầu), cũng đúng tròn giờ */
+export const halfway = (from: number, to: number) => from + Math.round((to - from) / 7200) * 3600 - 1;
 
 /** Các bảng có ngưỡng số trận tối thiểu (mặc định 10–20 trận) → hạ về 1 để không bỏ sót */
 const MIN_MATCHES = ["/item-stats", "/hero-counter-stats", "/hero-synergy-stats", "/lane-matchup-stats"];
@@ -172,7 +178,7 @@ export async function laneRows(
     return Array.isArray(rows) ? rows : [];
   } catch (e) {
     if ((e as { status?: number }).status !== 504 || to - from < LANE_MIN_SPLIT) throw e;
-    const mid = from + Math.floor((to - from) / 2);
+    const mid = halfway(from, to);
     return [...(await laneRows(path, mode, from, mid, init, read)), ...(await laneRows(path, mode, mid + 1, to, init, read))];
   }
 }

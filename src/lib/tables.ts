@@ -136,7 +136,9 @@ export async function readSite(path: string, waitMs = 8_000): Promise<{ headers:
 /** Đọc file bảng; null khi chưa có, chưa có số liệu, hoặc là file của bản web khác (cột / mốc số liệu khác) */
 export async function readTable(path: string, waitMs?: number): Promise<Table | null> {
   const t = (await readSite(path, waitMs))?.data as Table | undefined;
-  return t?.v === TABLE_VERSION && t.since === STATS_BASE && t.at ? t : null;
+  // Nguồn làm tròn mốc xuống đầu giờ nên hai mốc trong cùng một giờ là cùng số liệu. Bảng cộng dồn theo ngày thì mốc còn là chỗ chia ngày: phải y hệt
+  const start = (s: number) => (TABLES[path.split("/")[3]]?.daily ? s : Math.floor(s / 3600));
+  return t?.v === TABLE_VERSION && start(t.since) === start(STATS_BASE) && t.at ? t : null;
 }
 
 export const tableUrl = (name: string, mode: StatsMode) => `/api/tables/${name}/${mode}`;

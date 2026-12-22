@@ -1,5 +1,5 @@
 import { unstable_cache } from "next/cache";
-import { fetchAnalytics, STATS_BASE } from "./analytics";
+import { fetchAnalytics, halfway, STATS_BASE } from "./analytics";
 import { getHero, getHeroAbilities } from "./deadlock";
 
 import { TOP_ORDERS, type AbilityMaxBoard, type AbilityMaxMode, type AbilityMaxRow } from "./abilityMaxTypes";
@@ -85,7 +85,7 @@ async function loadWindowSafe(heroId: number, mode: AbilityMaxMode, basic: numbe
         continue;
       }
       if (to - from + 1 <= MIN_WINDOW) throw e;
-      const mid = from + Math.floor((to - from) / 2);
+      const mid = halfway(from, to);
       return [...(await loadWindowSafe(heroId, mode, basic, from, mid)), ...(await loadWindowSafe(heroId, mode, basic, mid + 1, to))];
     }
   }
