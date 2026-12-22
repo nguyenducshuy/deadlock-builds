@@ -5,7 +5,7 @@ import { getHeroes } from "@/lib/deadlock";
 import { getPatch, getPatchList } from "@/lib/patches";
 import { og } from "@/lib/seo";
 
-export const revalidate = 300;
+export const revalidate = 3600;
 // Đủ thời gian cho việc dịch AI chạy tiếp ở nền sau khi trả trang
 export const maxDuration = 60;
 

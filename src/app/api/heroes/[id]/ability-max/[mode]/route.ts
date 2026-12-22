@@ -2,9 +2,9 @@ import { ABILITY_MAX_MODES, getAbilityMax, type AbilityMaxMode } from "@/lib/abi
 import { getHeroes } from "@/lib/deadlock";
 import { onLiveSite, slowJson } from "@/lib/staticBuild";
 
-// Mỗi lần làm mới phải đọc 15–50MB từ deadlock-api (1–2 giây CPU) → giữ 2 ngày, lần build nào cũng chép từ bản web trước (slowJson)
+// Mỗi lần làm mới phải đọc 15–50MB từ deadlock-api (1–2 giây CPU) → giữ 7 ngày, lần build nào cũng chép từ bản web trước (slowJson)
 export const dynamic = "force-static";
-export const revalidate = 172800;
+export const revalidate = 604800;
 // Tải + gộp phản hồi lớn có thể mất chục giây ở lần đầu
 export const maxDuration = 60;
 

@@ -18,7 +18,7 @@ Website chia sẻ build đồ và thứ tự nâng skill cho các tướng **Dea
 | `/patches` | Ghi chú cập nhật đã dịch |
 | `/login`, `/admin` | Đăng nhập và danh sách mọi build (bản nháp / công khai) |
 | `/api/heroes/[id]/data/[mode]`, `/api/items`… | Dữ liệu JSON cho màn chọn tướng và các tab (file tĩnh) |
-| `/api/tables/[name]/[mode]` | Bảng số liệu trận chung của cả web (file tĩnh, làm mới mỗi 3 giờ) |
+| `/api/tables/[name]/[mode]` | Bảng số liệu trận chung của cả web (file tĩnh, làm mới mỗi 12 giờ) |
 
 - `supabase/schema.sql`: tạo bảng `builds`, `admins` và các policy bảo mật
 - `src/lib/deadlock.ts`: đọc dữ liệu từ deadlock-api · `tooltip.ts`: dựng tooltip · `heroDetail.ts`: bảng chỉ số tướng
@@ -43,7 +43,7 @@ Muốn giữ được như vậy thì khi sửa code:
 - Admin lưu xong chỉ gọi `revalidateTag` với thẻ của đúng phần vừa đổi, không gọi `revalidatePath` (lý do ghi ở `src/app/admin/actions.ts`).
 - Thứ admin hay đổi thì đừng đưa vào mọi trang tướng: bấm một nút là mọi trang phải dựng lại. Cần thì để file riêng rồi tải sau.
 - Thêm cột cho bảng số liệu thì tăng `TABLE_VERSION`; lần build đó phải lấy lại từ nguồn nên lâu hơn khoảng 5 phút.
-- Gói miễn phí của Vercel có hạn mức mỗi tháng (ghi ISR 200.000 đơn vị 8 KB, 4 giờ CPU, 10 GB truyền từ máy chủ), vượt là web bị tạm khoá. Vì vậy trang chỉ làm mới mỗi 3 giờ, link trong bảng dài dùng `HoverLink` (rê chuột mới tải trước) thay cho `<Link>`.
+- Gói miễn phí của Vercel có hạn mức mỗi tháng (ghi ISR 200.000 đơn vị 8 KB, 4 giờ CPU, 10 GB truyền từ máy chủ), vượt là web bị tạm khoá. Vì vậy trang chỉ làm mới mỗi 12 giờ, link trong bảng dài dùng `HoverLink` (rê chuột mới tải trước) thay cho `<Link>`.
 
 ## 1. Cài đặt Supabase
 
@@ -96,7 +96,7 @@ gh repo create nguyenducshuy/deadlock-builds --public --source . --push
 
 ## Ghi chú
 
-- Trang công khai là file tĩnh, quá 3 giờ thì tự làm mới (trang Cập nhật: 5 phút). Khi admin lưu build, các trang có build đó được làm mới ngay.
+- Trang công khai là file tĩnh, quá 12 giờ thì tự làm mới (trang Cập nhật: 1 giờ). Khi admin lưu build, các trang có build đó được làm mới ngay.
 - Thứ tự skill lưu dưới dạng mảng số ô skill (0–3). Mỗi ô tối đa 4 lần, theo thứ tự Mở → T1 → T2 → T3.
 - Khung trang bị lưu trong cột `item_groups`: `{id, name, note, items, x, y, w, h}`, vị trí theo lưới 12 cột, mỗi hàng cao 40px. Build cũ chưa có vị trí sẽ tự xếp 3 khung một hàng.
 - Nếu deadlock-api đổi tên miền, đặt biến `DEADLOCK_ASSETS_URL`.

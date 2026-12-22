@@ -3,9 +3,9 @@ import { STATS_MODES, parseStatsMode } from "@/lib/statsMode";
 import { LANE_MODES, makeTable } from "@/lib/tableData";
 import { TABLES, toTable } from "@/lib/tables";
 
-// File tĩnh của từng bảng số liệu (xem src/lib/tables.ts), làm mới mỗi 3 giờ ở nền. Lấy số mới bị lỗi thì ném ra: Vercel giữ bản cũ
+// File tĩnh của từng bảng số liệu (xem src/lib/tables.ts), làm mới mỗi 12 giờ ở nền. Lấy số mới bị lỗi thì ném ra: Vercel giữ bản cũ
 export const dynamic = "force-static";
-export const revalidate = 10800;
+export const revalidate = 43200;
 export const maxDuration = 60;
 export const dynamicParams = false;
 

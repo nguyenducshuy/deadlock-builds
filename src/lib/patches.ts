@@ -538,7 +538,7 @@ async function parse(r: Raw, look: Lookup): Promise<Parsed> {
 /** Tải và phân tích mọi bản (vài trăm KB chữ), giữ 1 phút trong bộ nhớ cho các trang dựng liền nhau. Rỗng khi lỗi */
 const loadAll = memo(async (): Promise<Parsed[]> => {
   try {
-    const res = await fetch("https://api.deadlock-api.com/v2/patches", { next: { revalidate: 300 } });
+    const res = await fetch("https://api.deadlock-api.com/v2/patches", { next: { revalidate: 3600 } });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const data = (await res.json()) as unknown;
     if (!Array.isArray(data)) return [];

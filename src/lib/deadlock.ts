@@ -28,7 +28,7 @@ const VI_HEROES = vi.heroes as Record<string, { tags?: string[]; playstyle?: str
  */
 const BASE = (process.env.DEADLOCK_ASSETS_URL || "https://api.deadlock-api.com/v1/assets").replace(/\/$/, "");
 /** Bằng nhịp làm mới của trang: đặt ngắn hơn thì mọi trang có dùng cũng phải dựng lại dày theo */
-const REVALIDATE_SECONDS = 10800;
+const REVALIDATE_SECONDS = 43200;
 
 type Raw = Record<string, unknown>;
 

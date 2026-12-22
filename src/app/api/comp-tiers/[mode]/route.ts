@@ -4,7 +4,7 @@ import { STATS_MODES, isStatsMode } from "@/lib/statsMode";
 
 // Mọi đội hình 6 tướng đủ trận (trang Meta, tab Đội hình): file tĩnh, lỗi thì giữ bản cũ (requireData)
 export const dynamic = "force-static";
-export const revalidate = 10800;
+export const revalidate = 43200;
 export const maxDuration = 60;
 
 export const generateStaticParams = () => STATS_MODES.map(({ id }) => ({ mode: id }));

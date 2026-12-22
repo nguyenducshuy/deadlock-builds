@@ -6,7 +6,7 @@ import { og } from "@/lib/seo";
 
 // Lúc build có đọc web đang chạy (câu AI đã dịch) nên phải ép tĩnh
 export const dynamic = "force-static";
-export const revalidate = 300;
+export const revalidate = 3600;
 // Đủ thời gian cho việc dịch AI chạy tiếp ở nền sau khi trả trang
 export const maxDuration = 60;
 

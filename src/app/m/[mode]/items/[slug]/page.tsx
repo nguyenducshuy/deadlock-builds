@@ -12,9 +12,9 @@ import { requireData } from "@/lib/staticBuild";
 import { parseStatsMode } from "@/lib/statsMode";
 import { upgradeLine } from "@/lib/upgradeTree";
 
-// Trang tĩnh, dựng khi có người mở lần đầu; quá 3 giờ thì lượt mở kế tiếp làm mới ở nền
+// Trang tĩnh, dựng khi có người mở lần đầu; quá 12 giờ thì lượt mở kế tiếp làm mới ở nền
 export const dynamic = "force-static";
-export const revalidate = 10800;
+export const revalidate = 43200;
 export const maxDuration = 60;
 
 type Props = { params: Promise<{ mode: string; slug: string }> };

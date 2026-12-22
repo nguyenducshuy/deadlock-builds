@@ -161,5 +161,5 @@ export const getAbilityMax = unstable_cache(
     return load(heroId, mode, basic);
   },
   ["ability-max-v4"],
-  { revalidate: 2 * 24 * 3600 },
+  { revalidate: 7 * 24 * 3600 },
 );

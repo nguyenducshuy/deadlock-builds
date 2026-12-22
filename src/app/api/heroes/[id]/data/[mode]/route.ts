@@ -4,7 +4,7 @@ import { STATS_MODES, isStatsMode } from "@/lib/statsMode";
 
 // Dữ liệu một tướng theo chế độ trận cho màn chọn tướng: file tĩnh như trang tướng, thiếu số liệu thì giữ bản cũ (requireData)
 export const dynamic = "force-static";
-export const revalidate = 10800;
+export const revalidate = 43200;
 export const maxDuration = 60;
 
 export async function generateStaticParams() {

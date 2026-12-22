@@ -2,16 +2,16 @@ name: Làm mới số liệu
 
 # Trang và bảng số liệu đều là file tĩnh: người xem luôn nhận ngay bản gần nhất, bản nào quá hạn thì lượt mở kế tiếp mới làm mới ở nền.
 # Workflow này chỉ là một "người mở" đều đặn để số liệu không bị cũ khi lâu không ai vào web. GitHub chạy trễ hay bỏ lượt thì web vẫn nhanh.
-# - Mỗi giờ: các bảng số liệu (quá 3 giờ mới thật sự lấy mới), rồi các trang chung.
+# - Mỗi 6 giờ: các bảng số liệu (quá 12 giờ mới thật sự lấy mới), rồi các trang chung.
 # - Sau mỗi lần Vercel deploy xong và khi bấm tay: xem thử vài tab Kỹ năng của tướng. Tab này tính lâu (3–18 giây một tab) nên lúc build
 #   chỉ chép lại từ bản web trước (src/lib/staticBuild.ts); thấy thiếu (vd lần deploy đầu tiên) thì đi hết để tính sẵn.
 on:
   status:
   schedule:
-    - cron: "17 * * * *"
+    - cron: "17 */6 * * *"
   workflow_dispatch:
 
-# Lượt mỗi giờ và lượt sau deploy xếp hàng riêng, để không thay chỗ nhau
+# Lượt theo lịch và lượt sau deploy xếp hàng riêng, để không thay chỗ nhau
 concurrency:
   group: refresh-stats-${{ github.event_name == 'schedule' && 'hourly' || 'deploy' }}
   cancel-in-progress: false
