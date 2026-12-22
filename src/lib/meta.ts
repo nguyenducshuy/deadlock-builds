@@ -267,7 +267,9 @@ async function computeMeta(mode: StatsMode = "all"): Promise<MetaHero[] | null> 
   ]);
   const list = rows(stats);
   if (!heroes.length || !list.length) return null;
-  const gameBy = new Map(rows(game).map((r) => [n(r.bucket), r]));
+  const gameBy: Map<number, Raw> = new Map(
+    rows(game).map((r) => [(r.hero_ids as number[])[0], Object.fromEntries(Object.entries(r.stats as Record<string, Raw>).map(([k, s]) => [`avg_${k}`, s.value]))]),
+  );
   const byId = new Map(list.map((r) => [n(r.hero_id), r]));
   const banBy = new Map(rows(bans).filter((r) => n(r.matches) > 0).map((r) => [n(r.hero_id), n(r.bans) / n(r.matches)]));
   // Mỗi trận 12 người → tổng lượt chọn / 12 = số trận

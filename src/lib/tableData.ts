@@ -1,7 +1,7 @@
 import { STATS_BASE, eachRow, fetchAnalytics, laneRows, mergeLaneRows, type LaneRow } from "./analytics";
 import { building } from "./staticBuild";
 import type { StatsMode } from "./statsMode";
-import { TABLES, readTable, rowsOf, tableUrl, toTable, type Row, type Table } from "./tables";
+import { GAME_STATS, TABLES, readTable, rowsOf, tableUrl, toTable, type Row, type Table } from "./tables";
 
 /** Dựng nội dung các file bảng (/api/tables, /api/lane-days) và đọc bảng khi dựng trang */
 
@@ -78,13 +78,24 @@ async function enemyRows(res: Response): Promise<LaneRow[]> {
   });
 }
 
+/** game-stats → dạng dòng đi đường để cộng dồn chung một cách. Trọng số là total_matches (số lượt chơi); total_players là số người khác nhau, không cộng được */
+async function gameRows(res: Response): Promise<LaneRow[]> {
+  return ((await res.json()) as Row[]).map((r) => ({
+    hero_ids: [r.bucket],
+    sample_matches: r.total_matches,
+    stats: Object.fromEntries(GAME_STATS.map((k) => [k, { value: Number(r[`avg_${k}`]) || 0 }])),
+  }));
+}
+
+const READERS: Record<string, (res: Response) => Promise<LaneRow[]>> = { "lane-enemies": enemyRows, games: gameRows };
+
 /** Lấy từ nguồn các ngày [from, to), to = null: tới lúc này. Khoảng rỗng coi là lỗi (nguồn trục trặc), khỏi lưu lại một ngày trống */
 async function laneFromSource(name: string, mode: StatsMode, from: number, to: number | null): Promise<LaneRow[]> {
   const { path, daily } = TABLES[name];
   const end = to == null ? now() : STATS_BASE + to * DAY - 1;
   const starts: number[] = [];
   for (let t = STATS_BASE + from * DAY; t < end; t += daily!.window * DAY) starts.push(t);
-  const read = name === "lane-enemies" ? enemyRows : undefined;
+  const read = READERS[name];
   const parts = await Promise.all(
     starts.map(async (t) => {
       const until = Math.min(t + daily!.window * DAY - 1, end);

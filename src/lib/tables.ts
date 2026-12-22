@@ -45,6 +45,8 @@ export const COMP_ALL = `/hero-comb-stats?comb_size=6&min_matches=${COMP_MIN_MAT
 const COUNTER_COLS = ["hero_id", "enemy_hero_id", "matches_played", "wins"];
 const DUO_COLS = ["hero_id1", "hero_id2", "matches_played", "wins"];
 const ITEM_COLS = ["item_id", "matches", "wins", "sold", "avg_buy_time_s", "avg_sell_time_s"];
+/** Các cột avg_… của game-stats mà web dùng */
+export const GAME_STATS = "duration_s accuracy player_damage player_damage_taken player_healing boss_damage net_worth crit_rate ending_level".split(" ");
 const each = (prefix: string, names: string) => names.split(" ").map((k) => prefix + k);
 
 /** Cần thêm trường nào thì thêm vào cols và tăng TABLE_VERSION */
@@ -61,7 +63,9 @@ export const TABLES: Record<string, TableDef> = {
   bans: { path: "/hero-ban-stats", cols: ["hero_id", "matches", "bans"] },
   games: {
     path: "/game-stats?bucket=hero",
-    cols: ["bucket", ...each("avg_", "duration_s accuracy player_damage player_damage_taken player_healing boss_damage net_worth crit_rate ending_level")],
+    // Trung bình mỗi lượt chơi của từng tướng, xếp như dòng đi đường (gameRows ở tableData.ts). Hỏi cả giai đoạn một lần thì nguồn hay bỏ dở (504)
+    cols: ["hero_ids", "sample_matches", ...GAME_STATS.map((k) => `stats.${k}.value`)],
+    daily: { late: 2, window: 1, fresh: true },
   },
   items: { path: "/item-stats", cols: ITEM_COLS },
   "items-by-hero": { path: "/item-stats?bucket=hero", cols: ["bucket", ...ITEM_COLS] },

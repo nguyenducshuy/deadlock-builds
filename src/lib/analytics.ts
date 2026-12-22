@@ -87,13 +87,13 @@ function makeQueue(limit: number, newestFirst = false) {
  */
 const HEAVY = /^\/(lane-matchup-stats|ability-order-stats|hero-counter-stats|hero-synergy-stats|hero-comb-stats)|bucket=hero/;
 const heavyQueue = makeQueue(4);
-const lightQueue = makeQueue(8);
+const lightQueue = makeQueue(6);
 /**
  * Truy vấn theo các tướng người xem đang chọn (trang Tool): có người ngồi chờ nên đi hàng riêng, không xếp sau bảng nặng.
  * Câu mới nhất trước: chọn thêm tướng là câu cũ bị bỏ dở, đừng bắt câu đang cần phải chờ nó.
  */
 const ASKED = /[?&](include_)?hero_ids=/;
-const askedQueue = makeQueue(4, true);
+const askedQueue = makeQueue(6, true);
 
 /** Đọc theo luồng một mảng JSON rất lớn (cả trăm MB), gọi `each` cho từng dòng thay vì giữ hết trong bộ nhớ */
 export async function eachRow(res: Response, each: (row: Row) => void) {

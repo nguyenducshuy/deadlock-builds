@@ -34,10 +34,10 @@ jobs:
             # STALE: web vừa trả bản cũ và đang lấy bản mới ở nền → giãn ra, đừng dồn nhiều truy vấn nặng lên deadlock-api cùng lúc
             case "$out" in *STALE*) sleep 5 ;; esac
           }
-          for table in heroes bans games items items-by-hero counters counters-lane duos duos-lane comps; do
+          for table in heroes bans items items-by-hero counters counters-lane duos duos-lane comps; do
             for mode in all unranked ranked; do visit "/api/tables/$table/$mode"; done
           done
-          for table in lanes lanes-by-lane lane-enemies; do
+          for table in games lanes lanes-by-lane lane-enemies; do
             for mode in unranked ranked; do visit "/api/tables/$table/$mode"; done
           done
           # Chờ bảng cuối lấy xong rồi mới mở trang, để trang dựng lại bằng số liệu mới
