@@ -1,8 +1,11 @@
 import { unstable_cache } from "next/cache";
 import { after } from "next/server";
-import { AsyncLocalStorage } from "node:async_hooks";
+import { LANE_WINDOW, STATS_BASE, fetchAnalytics, laneRows, mergeLaneRows } from "./analytics";
 import { memo } from "./memo";
-import { matchModeOf, type StatsMode } from "./statsMode";
+import { building } from "./staticBuild";
+import type { StatsMode } from "./statsMode";
+import { tableRows } from "./tableData";
+import { tableOf } from "./tables";
 import { cache } from "react";
 import vi from "@/data/vi.json";
 import viExtra from "@/data/vi-extra.json";
@@ -24,7 +27,8 @@ const VI_HEROES = vi.heroes as Record<string, { tags?: string[]; playstyle?: str
  * trang bị lấy qua /items/by-type/upgrade, kỹ năng lấy theo từng tướng.
  */
 const BASE = (process.env.DEADLOCK_ASSETS_URL || "https://api.deadlock-api.com/v1/assets").replace(/\/$/, "");
-const REVALIDATE_SECONDS = 3600;
+/** Bằng nhịp làm mới của trang: đặt ngắn hơn thì mọi trang có dùng cũng phải dựng lại dày theo */
+const REVALIDATE_SECONDS = 10800;
 
 type Raw = Record<string, unknown>;
 
@@ -264,86 +268,56 @@ function buildShopItems(raw: unknown): Item[] {
     );
 }
 
-
-
-// ---------- Thống kê mua trang bị (deadlock-api analytics) ----------
-
-const ANALYTICS = "https://api.deadlock-api.com/v1/analytics";
-/** Mốc cố định: lúc ra bản Minor Update 26-11-2026 (00:21 ngày 27-11 giờ Việt Nam, giờ đăng trên Steam) */
-export const STATS_BASE = Math.floor(Date.parse("2026-11-26T17:21:48Z") / 1000);
-
-/** Mốc bắt đầu tính số liệu trận: cố định từ bản 26-11-2026 tới nay, không giới hạn số ngày, không tự dời theo bản mới */
-export const getStatsSince = cache(async (): Promise<number> => STATS_BASE);
-
-/** Các bảng có ngưỡng số trận tối thiểu (mặc định 10–20 trận) → hạ về 1 để không bỏ sót */
-const MIN_MATCHES = ["/item-stats", "/hero-counter-stats", "/hero-synergy-stats", "/lane-matchup-stats"];
+// ---------- Số liệu trận (deadlock-api analytics) ----------
 
 /**
- * Số liệu trận theo chế độ người xem chọn (mặc định cả trận rank lẫn đánh thường), chỉ chế độ chính (bỏ Street Brawl, phòng riêng, đấu bot,
- * hướng dẫn, Hero Labs…), trừ khi path tự ghi match_mode (vd thứ tự nâng kỹ năng có tab đánh thường / đánh rank riêng).
- * Không giới hạn số trận mỗi dòng (thứ tự nâng kỹ năng tự ghi min_matches và đọc phản hồi theo luồng: xem abilityMax.ts).
+ * Số liệu trận theo chế độ người xem chọn (mặc định cả trận rank lẫn đánh thường). Bảng dùng chung thì đọc file tĩnh của web
+ * (src/lib/tables.ts), truy vấn theo lựa chọn của người xem (trang Tool) thì gọi thẳng deadlock-api. null khi lỗi.
  */
 export async function getAnalytics(path: string, mode: StatsMode = "all"): Promise<unknown> {
   const key = `${mode}|${path}`;
-  const warming = waitScope.getStore() !== undefined;
-  const cooling = (failedAt.get(key) ?? 0) > Date.now() - FAIL_COOLDOWN_MS;
-  // Đã có trong bộ nhớ: trả ngay, không đọc lại cache fetch (mỗi lần đọc là tải + parse lại hàng trăm KB → hàng MB mỗi trang).
-  // Cũ hơn MEMO_MS thì vẫn trả bản đang có và làm mới ở nền (kiểu stale-while-revalidate); /api/warm thì chờ làm mới xong
-  const good = lastGood.get(key);
-  if (good !== undefined) {
-    const stale = Date.now() - (goodAt.get(key) ?? 0) > MEMO_MS;
-    if (!stale || cooling) return good;
-    if (!warming) {
-      const bg = refreshAnalytics(key, path, mode);
-      try {
-        after(bg);
-      } catch {
-        // ngoài phạm vi request: vẫn chạy trong bộ nhớ máy chủ
-      }
-      return good;
-    }
-  }
+  const hit = memory.get(key);
+  if (hit && Date.now() - hit.at < MEMO_MS) return hit.data;
   // Vừa lỗi thì chưa gọi lại ngay: deadlock-api đang quá tải, gọi dồn chỉ làm nặng thêm (mỗi lần 504 giữ database ~25 giây)
-  if (cooling) return null;
+  if ((failedAt.get(key) ?? 0) > Date.now() - FAIL_COOLDOWN_MS) return hit?.data ?? null;
   const job = refreshAnalytics(key, path, mode);
+  // Lúc build không ai phải ngồi chờ, còn thiếu số liệu thì cả bản deploy thiếu theo
+  if (building) return job;
 
-  // Cache trống (lần đầu sau khi hết hạn / deploy) mà deadlock-api chậm: không bắt người xem chờ quá WAIT_MS.
-  // Trả số liệu cũ (hoặc null) ngay, lệnh gọi vẫn chạy tiếp sau khi trả trang để điền cache cho lượt sau.
-  const waitMs = waitScope.getStore() ?? WAIT_MS;
   let timer: ReturnType<typeof setTimeout> | undefined;
-  const late = new Promise<typeof TIMEOUT>((r) => (timer = setTimeout(() => r(TIMEOUT), waitMs)));
+  const late = new Promise<typeof TIMEOUT>((r) => (timer = setTimeout(() => r(TIMEOUT), WAIT_MS)));
   const first = await Promise.race([job, late]);
   clearTimeout(timer);
   if (first !== TIMEOUT) return first;
+  // Quá lâu: trả số liệu cũ (hoặc null), lệnh gọi vẫn chạy tiếp ở nền để lượt sau có sẵn
   try {
     after(job);
   } catch {
     // ngoài phạm vi request (vd trong unstable_cache): lệnh gọi vẫn chạy trong bộ nhớ máy chủ
   }
-  console.warn(`[deadlock-api] analytics ${path} chậm quá ${waitMs / 1000}s, trả số liệu cũ, tải tiếp ở nền`);
-  return lastGood.get(key) ?? null;
+  console.warn(`[deadlock-api] analytics ${path} chậm quá ${WAIT_MS / 1000}s`);
+  return hit?.data ?? null;
 }
 
-/** Tải (hoặc dùng chung lệnh đang chạy) một truy vấn analytics, cập nhật bản trong bộ nhớ */
+/** Tải (hoặc dùng chung lệnh đang chạy) một truy vấn, cập nhật bản trong bộ nhớ; lỗi thì trả bản cũ hoặc null */
 function refreshAnalytics(key: string, path: string, mode: StatsMode): Promise<unknown> {
-  // Nhiều lượt xem cùng lúc cần cùng số liệu → chỉ một lệnh gọi
   let job = inflight.get(key);
   if (job) return job;
   job = (async () => {
     try {
-      const data = splitLane(path)
-        ? await getLaneMatchupSplit(path, mode)
-        : await (await fetchAnalytics(path, mode, { next: { revalidate: 6 * 3600 } })).json();
-      lastGood.set(key, data);
-      goodAt.set(key, Date.now());
+      const table = tableOf(path);
+      const data = table
+        ? await tableRows(table, mode)
+        : splitLane(path)
+          ? await laneBySpans(path, mode)
+          : await (await fetchAnalytics(path, mode, { next: { revalidate: 6 * 3600 } })).json();
+      memory.set(key, { at: Date.now(), data });
       failedAt.delete(key);
       return data;
     } catch (err) {
       failedAt.set(key, Date.now());
-      // Bảng đi đường thiếu vài khoảng thời gian vẫn hơn không có gì
-      const old = lastGood.get(key) ?? (err as { partial?: unknown }).partial;
-      console.error(`[deadlock-api] analytics ${path} lỗi${old !== undefined ? " (dùng số liệu lần trước)" : ""}:`, err);
-      return old ?? null;
+      console.error(`[deadlock-api] analytics ${path} lỗi:`, err);
+      return memory.get(key)?.data ?? null;
     } finally {
       inflight.delete(key);
     }
@@ -353,245 +327,66 @@ function refreshAnalytics(key: string, path: string, mode: StatsMode): Promise<u
 }
 
 const TIMEOUT = Symbol("timeout");
-
-/** Thời gian chờ riêng cho một đoạn code (vd /api/warm chờ lâu hơn để tải xong bảng nặng, không ai phải ngồi đợi) */
-const waitScope = new AsyncLocalStorage<number>();
-export const withAnalyticsWait = <T>(ms: number, fn: () => Promise<T>) => waitScope.run(ms, fn);
-/** Chờ tối đa chừng này mỗi truy vấn khi dựng trang (giới hạn của Vercel là 60 giây cho cả trang) */
-const WAIT_MS = 12_000;
+/** Chờ tối đa chừng này mỗi truy vấn (nguồn chưa có sẵn thì hay mất 10–20 giây; giới hạn của Vercel là 60 giây cho cả yêu cầu) */
+const WAIT_MS = 30_000;
 /** Lỗi rồi thì 5 phút sau mới thử lại */
 const FAIL_COOLDOWN_MS = 5 * 60_000;
+/** Số liệu trong bộ nhớ máy chủ coi là mới trong chừng này */
+const MEMO_MS = 10 * 60_000;
 const inflight = new Map<string, Promise<unknown>>();
 const failedAt = new Map<string, number>();
+const memory = new Map<string, { at: number; data: unknown }>();
 
 /**
- * Bản lấy được gần nhất của mỗi truy vấn (trong bộ nhớ máy chủ): cache fetch của Next chỉ giữ phản hồi 200 dưới 2MB,
- * nên khi cache trống hoặc phản hồi quá lớn mà deadlock-api lỗi thì vẫn còn số liệu cũ để hiện.
- */
-const lastGood = new Map<string, unknown>();
-const goodAt = new Map<string, number>();
-/** Số liệu trong bộ nhớ coi là mới trong chừng này; cũ hơn thì vẫn dùng, làm mới ở nền */
-const MEMO_MS = 10 * 60_000;
-
-/** Gộp trung bình / độ lệch chuẩn của nhiều phần (trọng số w) thành một */
-export function pool(parts: { w: number; mean: number; std: number }[]) {
-  const W = parts.reduce((s, p) => s + p.w, 0);
-  if (!W) return { mean: 0, std: 0 };
-  const mean = parts.reduce((s, p) => s + p.w * p.mean, 0) / W;
-  const ex2 = parts.reduce((s, p) => s + p.w * (p.std * p.std + p.mean * p.mean), 0) / W;
-  return { mean, std: Math.sqrt(Math.max(0, ex2 - mean * mean)) };
-}
-
-/**
- * Chỉ chia truy vấn đi đường rộng (mọi cặp, hoặc một tướng đấu mọi cặp địch).
- * Truy vấn hẹp của Tool (lọc 2+ tướng, hoặc lọc cả phe địch) nhẹ sẵn: chia ra chỉ nhân số lệnh gọi.
+ * Trang Tool lọc theo một tướng (gặp mọi cặp địch): cả giai đoạn thì nặng nên chia khoảng 3 ngày rồi cộng lại.
+ * Truy vấn hẹp hơn (lọc 2+ tướng, hoặc lọc cả phe địch) nhẹ sẵn: chia ra chỉ nhân số lệnh gọi.
  */
 const splitLane = (path: string) =>
   path.startsWith("/lane-matchup-stats") && !/[?&]enemy_hero_ids=/.test(path) && !/[?&]hero_ids=\d+,\d+/.test(path);
-
-/** lane-matchup-stats gọi cả giai đoạn thì deadlock-api hay trả 504 (vd Infernus, tuần đầu sau bản 26-11) → chia khoảng 3 ngày */
-const LANE_WINDOW = 3 * 24 * 3600;
-const LANE_PARALLEL = 2;
-/** Khoảng ngắn nhất còn chia đôi khi 504 */
-const LANE_MIN_SPLIT = 12 * 3600;
 /** Khoảng đã kết thúc quá chừng này (trận về muộn đã đủ) thì không đổi nữa → cache lâu */
 const SETTLED = 2 * 24 * 3600;
 
-type LaneStat = { value: number; value_std: number; diff: number; diff_std: number };
-type LaneRow = Record<string, unknown> & { stats?: Record<string, LaneStat> };
-
-/**
- * lane-matchup-stats theo từng khoảng 3 ngày (mốc cố định từ STATS_BASE nên URL mỗi khoảng không đổi, cache riêng),
- * rồi gộp: cộng số trận / thắng, trung bình và độ lệch chuẩn gộp theo sample_matches.
- * Khoảng đã xong cache 7 ngày, chỉ khoảng đang chạy làm mới mỗi 6 giờ → deadlock-api đỡ tải hẳn.
- */
-async function getLaneMatchupSplit(path: string, mode: StatsMode): Promise<LaneRow[]> {
+async function laneBySpans(path: string, mode: StatsMode) {
   const now = Math.floor(Date.now() / 1000);
-  const sep = path.includes("?") ? "&" : "?";
-  const windows: [number, number][] = [];
-  for (let from = STATS_BASE; from <= now; from += LANE_WINDOW) windows.push([from, from + LANE_WINDOW - 1]);
-  // Khoảng lỗi 504 (quá giờ) thì chia đôi; khoảng nào xong là vào cache fetch ngay, lần sau chỉ tải lại khoảng còn lỗi
-  const loadRange = async (from: number, to: number): Promise<LaneRow[]> => {
-    try {
-      const res = await fetchAnalytics(`${path}${sep}min_unix_timestamp=${from}&max_unix_timestamp=${to}`, mode, {
-        next: { revalidate: to < now - SETTLED ? 7 * 24 * 3600 : 6 * 3600 },
-      });
-      const rows = await res.json();
-      return Array.isArray(rows) ? (rows as LaneRow[]) : [];
-    } catch (e) {
-      if ((e as { status?: number }).status !== 504 || to - from < LANE_MIN_SPLIT) throw e;
-      const mid = from + Math.floor((to - from) / 2);
-      return [...(await loadRange(from, mid)), ...(await loadRange(mid + 1, to))];
-    }
-  };
-  // Tối đa LANE_PARALLEL khoảng cùng lúc: gọi dồn cả 7 khoảng bảng lớn là deadlock-api trả 504 / 503
-  const parts: LaneRow[][] = [];
-  let failed: unknown = null;
-  let next = 0;
-  await Promise.all(
-    Array.from({ length: Math.min(LANE_PARALLEL, windows.length) }, async () => {
-      while (next < windows.length) {
-        const [from, to] = windows[next++];
-        try {
-          parts.push(await loadRange(from, to));
-        } catch (e) {
-          failed = e;
-        }
-      }
+  const spans: number[] = [];
+  for (let from = STATS_BASE; from <= now; from += LANE_WINDOW) spans.push(from);
+  const parts = await Promise.all(
+    spans.map((from) => {
+      // Mốc mỗi khoảng cố định nên URL không đổi, cache riêng từng khoảng
+      const to = from + LANE_WINDOW - 1;
+      return laneRows(path, mode, from, to, { next: { revalidate: to < now - SETTLED ? 7 * 24 * 3600 : 6 * 3600 } });
     }),
   );
-  if (failed && !parts.length) throw failed;
-
-  const n = (v: unknown) => (typeof v === "number" ? v : 0);
-  const groups = new Map<string, LaneRow[]>();
-  for (const r of parts.flat()) {
-    const key = JSON.stringify([r.assigned_lane, r.hero_ids, r.enemy_hero_ids, r.hero_id, r.enemy_hero_id]);
-    const g = groups.get(key);
-    if (g) g.push(r);
-    else groups.set(key, [r]);
-  }
-  const merged = [...groups.values()].map((g) => {
-    if (g.length === 1) return g[0];
-    const w = (r: LaneRow) => n(r.sample_matches);
-    const sampleSum = g.reduce((s, r) => s + w(r), 0);
-    const avg = (f: (r: LaneRow) => number) => (sampleSum ? g.reduce((s, r) => s + w(r) * f(r), 0) / sampleSum : 0);
-    const out: LaneRow = { ...g[0] };
-    for (const k of ["wins", "matches_played", "sample_matches"]) out[k] = g.reduce((s, r) => s + n(r[k]), 0);
-    out.net_worth_diff = avg((r) => n(r.net_worth_diff));
-    const statKeys = new Set(g.flatMap((r) => Object.keys(r.stats ?? {})));
-    out.stats = Object.fromEntries(
-      [...statKeys].map((k) => {
-        const has = g.filter((r) => r.stats?.[k]);
-        const v = pool(has.map((r) => ({ w: w(r), mean: r.stats![k].value, std: r.stats![k].value_std })));
-        const d = pool(has.map((r) => ({ w: w(r), mean: r.stats![k].diff, std: r.stats![k].diff_std })));
-        return [k, { value: v.mean, value_std: v.std, diff: d.mean, diff_std: d.std }];
-      }),
-    );
-    return out;
-  });
-  // Thiếu vài khoảng (deadlock-api lỗi): vẫn dùng được (trung bình trên ít trận hơn), nhưng báo lỗi để 5 phút sau tải lại khoảng thiếu
-  if (failed) throw Object.assign(new Error("lane-matchup-stats thiếu khoảng"), { cause: failed, partial: merged });
-  return merged;
+  return mergeLaneRows(parts.flat());
 }
-
-/**
- * Lỗi tạm đáng thử lại: database bận (503, trả về nhanh) / cổng lỗi (502).
- * Không thử lại 504: mỗi lần 504 là database đã chạy ~25 giây rồi bỏ, gọi lại ngay chỉ làm quá tải thêm.
- */
-const TRANSIENT = new Set([502, 503]);
-/** Chỉ thử lại khi lần gọi đầu chưa quá chừng này, để cả trang không vượt giới hạn 60 giây của Vercel */
-const RETRY_BUDGET_MS = 25_000;
-
-/**
- * Gọi analytics (mốc số liệu, chế độ chính, chế độ trận) và trả nguyên Response, ném lỗi nếu hỏng.
- * deadlock-api: tối đa 16 yêu cầu cùng lúc, quá thì trả 429 + Retry-After → tự xếp hàng và thử lại.
- */
-export async function fetchAnalytics(
-  path: string,
-  mode: StatsMode = "all",
-  init?: RequestInit,
-  /** Tự thử lại khi gặp 502/503/504 (abilityMax tự xử lý nên tắt) */
-  retryTransient = true,
-): Promise<Response> {
-  const since = await getStatsSince();
-  const q = new URLSearchParams({ game_mode: "normal" });
-  // Path tự ghi mốc thời gian (vd thứ tự nâng kỹ năng chia nhiều khoảng) thì giữ nguyên
-  if (!path.includes("min_unix_timestamp=")) q.set("min_unix_timestamp", String(since));
-  if (!path.includes("match_mode=")) q.set("match_mode", matchModeOf(mode));
-  if (!path.includes("min_matches=") && MIN_MATCHES.some((e) => path.startsWith(e))) q.set("min_matches", "1");
-  const url = `${ANALYTICS}${path}${path.includes("?") ? "&" : "?"}${q.toString().replace(/%2C/g, ",")}`;
-  const started = Date.now();
-  let busy = 0;
-  for (let attempt = 0; ; attempt++) {
-    const res = await (HEAVY.test(path) ? heavyQueue : lightQueue)(() => fetch(url, init));
-    if (res.status === 429 && attempt < 5) {
-      const wait = Number(res.headers.get("retry-after")) || 1;
-      await new Promise((r) => setTimeout(r, wait * 1000 * (attempt + 1)));
-      continue;
-    }
-    // deadlock-api bận thì hay lỗi chập chờn: lần sau thường qua → thử lại tối đa 2 lần nếu còn thời gian
-    if (retryTransient && TRANSIENT.has(res.status) && busy < 2 && Date.now() - started < RETRY_BUDGET_MS) {
-      busy++;
-      await new Promise((r) => setTimeout(r, 2000 * busy));
-      continue;
-    }
-    if (!res.ok) throw Object.assign(new Error(`HTTP ${res.status}`), { status: res.status });
-    return res;
-  }
-}
-
-/** Hàng đợi: tối đa `limit` yêu cầu chạy cùng lúc (vd khi build tạo sẵn hàng trăm trang) */
-function makeQueue(limit: number) {
-  let running = 0;
-  const queue: (() => void)[] = [];
-  return async function limited<T>(fn: () => Promise<T>): Promise<T> {
-    if (running >= limit) await new Promise<void>((r) => queue.push(r));
-    running++;
-    try {
-      return await fn();
-    } finally {
-      running--;
-      queue.shift()?.();
-    }
-  };
-}
-
-/**
- * Bảng nặng (mỗi lệnh 10–40 giây ở deadlock-api): đi đường, thứ tự nâng kỹ năng, counter / synergy / đội hình mọi tướng, trang bị theo mọi tướng.
- * Đi hàng riêng: trước dùng chung một hàng 8 chỗ, bảng nặng chiếm hết chỗ nên truy vấn nhẹ (trang bị của một tướng, ~0,4 giây)
- * phải xếp hàng quá thời gian chờ → tab Trang bị trống.
- */
-const HEAVY = /^\/(lane-matchup-stats|ability-order-stats|hero-counter-stats|hero-synergy-stats|hero-comb-stats)|bucket=hero/;
-const heavyQueue = makeQueue(4);
-const lightQueue = makeQueue(8);
 
 /** Một dòng trang bị đã rút gọn: [item_id, trận có mua, thắng, lần bán, giờ mua TB, giờ bán TB] */
 export type ItemRow = [number, number, number, number | null, number | null, number | null];
 
-/**
- * Số liệu trang bị của MỌI tướng trong một lệnh gọi (item-stats?bucket=hero), rút gọn theo tướng rồi cache 6 giờ.
- * Thay cho 43 tướng × 3 chế độ = 129 lệnh item-stats?hero_id riêng (mỗi lệnh lúc deadlock-api bận cũng mất >12 giây).
- * Phản hồi gốc ~1,7MB (sát giới hạn cache 2MB) nên chỉ cache bản rút gọn (~270KB). Lỗi thì ném ra để không cache bản rỗng.
- */
-export const getItemStatsByHero = unstable_cache(
+/** Số liệu trang bị của MỌI tướng (một bảng dùng chung thay cho 43 lệnh gọi riêng), xếp theo tướng. Rỗng khi chưa có số liệu */
+export const getItemStatsByHero = memo(
   async (mode: StatsMode): Promise<Record<number, ItemRow[]>> => {
-    const raw = await getAnalytics("/item-stats?bucket=hero", mode);
-    if (!Array.isArray(raw)) throw new Error("item-stats?bucket=hero lỗi");
     const out: Record<number, ItemRow[]> = {};
-    for (const r of raw) {
-      const o = obj(r);
+    for (const o of ((await getAnalytics("/item-stats?bucket=hero", mode)) ?? []) as Raw[]) {
       const hero = num(o.bucket);
       const id = num(o.item_id);
       const m = num(o.matches) ?? 0;
       if (!hero || !id || !m) continue;
       (out[hero] ??= []).push([id, m, num(o.wins) ?? 0, num(o.sold), num(o.avg_buy_time_s), num(o.avg_sell_time_s)]);
     }
-    if (!Object.keys(out).length) throw new Error("item-stats?bucket=hero rỗng");
     return out;
   },
-  ["item-stats-by-hero-v1"],
-  { revalidate: 6 * 3600 },
+  60_000,
+  (r) => Object.keys(r).length > 0,
 );
 
-/** Dòng trang bị của một tướng: lấy từ bảng mọi tướng, chưa có (deadlock-api lỗi) thì gọi riêng tướng đó */
-async function heroItemRows(heroId: number, mode: StatsMode): Promise<unknown[] | null> {
-  const all = await getItemStatsByHero(mode).catch(() => null);
-  const rows = all?.[heroId];
-  if (rows?.length)
-    return rows.map(([item_id, matches, wins, sold, avg_buy_time_s, avg_sell_time_s]) => ({
-      item_id,
-      matches,
-      wins,
-      sold,
-      avg_buy_time_s,
-      avg_sell_time_s,
-    }));
-  const one = await getAnalytics(`/item-stats?hero_id=${heroId}`, mode);
-  return Array.isArray(one) ? one : null;
+/** Dòng trang bị của một tướng, cùng dạng với bảng /item-stats */
+async function heroItemRows(heroId: number, mode: StatsMode): Promise<Raw[]> {
+  const rows = (await getItemStatsByHero(mode))[heroId] ?? [];
+  return rows.map(([item_id, matches, wins, sold, avg_buy_time_s, avg_sell_time_s]) => ({ item_id, matches, wins, sold, avg_buy_time_s, avg_sell_time_s }));
 }
 
-/** Tỉ lệ mua / thắng của từng trang bị, toàn bộ hoặc theo tướng */
-/** Giữ 1 phút trong bộ nhớ (memo.ts), chỉ khi có số liệu */
+/** Tỉ lệ mua / thắng của từng trang bị, toàn bộ hoặc theo tướng. Giữ 1 phút trong bộ nhớ (memo.ts), chỉ khi có số liệu */
 export const getItemUsage = cache(memo(async (heroId?: number, mode: StatsMode = "all"): Promise<Map<number, UsageStat>> => {
   const [items, heroStats, shop] = await Promise.all([
     heroId ? heroItemRows(heroId, mode) : getAnalytics("/item-stats", mode),

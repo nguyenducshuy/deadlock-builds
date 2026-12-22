@@ -3,10 +3,12 @@ import { getHeroAbilities, getHeroes, getShopItems } from "./deadlock";
 import vi from "@/data/vi.json";
 import viExtra from "@/data/vi-extra.json";
 import { img } from "./img";
+import { memo } from "./memo";
 import { aiTranslate, type AiLine } from "./patchAi";
 import { englishRatio, makeTranslator, type Translator } from "./patchVi";
 import type { Item } from "./types";
 import { heroPath } from "./slug";
+import { building, requireData } from "./staticBuild";
 
 /**
  * Ghi chú cập nhật của game (Steam / forum qua deadlock-api /v2/patches).
@@ -533,7 +535,8 @@ async function parse(r: Raw, look: Lookup): Promise<Parsed> {
   };
 }
 
-const loadAll = cache(async (): Promise<Parsed[]> => {
+/** Tải và phân tích mọi bản (vài trăm KB chữ), giữ 1 phút trong bộ nhớ cho các trang dựng liền nhau. Rỗng khi lỗi */
+const loadAll = memo(async (): Promise<Parsed[]> => {
   try {
     const res = await fetch("https://api.deadlock-api.com/v2/patches", { next: { revalidate: 300 } });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
@@ -559,11 +562,18 @@ const loadAll = cache(async (): Promise<Parsed[]> => {
     console.error("[deadlock-api] patches lỗi:", err);
     return [];
   }
-});
+}, 60_000, (r) => r.length > 0);
+
+/** Như loadAll, nhưng không tải được thì trang tĩnh giữ bản cũ (requireData) */
+async function allPatches() {
+  const all = await loadAll();
+  await requireData({ "ghi chú cập nhật": all.length });
+  return all;
+}
 
 /** Danh sách mọi bản cập nhật (mới nhất trước) */
 export async function getPatchList(): Promise<PatchSummary[]> {
-  return (await loadAll()).map((p) => ({
+  return (await allPatches()).map((p) => ({
     slug: p.slug,
     title: p.title,
     date: p.date,
@@ -610,12 +620,13 @@ async function translateWithAi(patch: Patch, abilityVi: Map<string, string>, wai
   }
 }
 
-/** Một bản cập nhật kèm bản trước / sau (để chuyển trang) */
-export async function getPatch(slug: string, opts: { aiWaitMs?: number } = {}): Promise<{ patch: Patch; newer: PatchSummary | null; older: PatchSummary | null } | null> {
-  const all = await loadAll();
+/** Một bản cập nhật kèm bản trước / sau (để chuyển trang). Giữ 1 phút trong bộ nhớ: lịch sử của mỗi tướng / trang bị cần tới cả chục bản */
+export const getPatch = memo(async (slug: string, opts: { aiWaitMs?: number } = {}): Promise<{ patch: Patch; newer: PatchSummary | null; older: PatchSummary | null } | null> => {
+  const all = await allPatches();
   const i = all.findIndex((p) => p.slug === slug && p.hasPage);
   if (i < 0) return null;
-  const { _lines, ...patch } = all[i];
+  // Chép riêng ra vì phần dưới sửa trực tiếp vào từng thay đổi
+  const { _lines, ...patch } = structuredClone(all[i]);
   void _lines;
   // Gắn icon kỹ năng (tên tiếng Việt) cho nhóm thay đổi của tướng
   const heroes = await getHeroes();
@@ -660,7 +671,7 @@ export async function getPatch(slug: string, opts: { aiWaitMs?: number } = {}): 
     newer: pick(all.slice(0, i).reverse().find((x) => x.hasPage)),
     older: pick(all.slice(i + 1).find((x) => x.hasPage)),
   };
-}
+}, 60_000);
 
 /** Một bản cập nhật có đổi tướng này: thông tin bản + các thay đổi của tướng */
 export type HeroPatch = Pick<PatchSummary, "slug" | "title" | "date" | "kind"> & { entity: Entity };
@@ -674,8 +685,8 @@ async function getEntityPatches(key: string, limit: number): Promise<HeroPatch[]
   const list = (await getPatchList()).filter((p) => p.hasPage && (p.heroKeys.includes(key) || p.itemKeys.includes(key))).slice(0, limit);
   const out = await Promise.all(
     list.map(async (s) => {
-      // Nhiều bản cùng lúc: chỉ chờ dịch AI ngắn (bản đã dịch lấy từ cache), phần chưa dịch chạy tiếp ở nền
-      const r = await getPatch(s.slug, { aiWaitMs: 2500 }).catch(() => null);
+      // Nhiều bản cùng lúc: chỉ chờ dịch AI ngắn (bản đã dịch lấy từ cache), phần chưa dịch chạy tiếp ở nền. Lúc build thì không gọi AI
+      const r = await getPatch(s.slug, { aiWaitMs: building ? 0 : 2500 }).catch(() => null);
       const entity = r?.patch.entities.find((e) => e.key === key);
       return entity ? { slug: s.slug, title: s.title, date: s.date, kind: s.kind, entity } : null;
     }),

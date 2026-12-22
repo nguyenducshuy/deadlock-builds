@@ -3,6 +3,7 @@ import { getAnalytics, getHeroes } from "./deadlock";
 import type { StatsMode } from "./statsMode";
 import { heroPath } from "./slug";
 import { memo } from "./memo";
+import { LANE_ALL } from "./tables";
 
 import { duoLaneTierOf, duoTierOf, laneTierOf, tierOf, type Tier } from "./tiers";
 export { laneTierOf, tierOf, type Tier } from "./tiers";
@@ -104,7 +105,7 @@ export type HeroRates = {
 };
 
 /** Tỉ lệ thắng / chọn / cấm từng tướng (màn chọn tướng) */
-// Giữ 1 phút trong bộ nhớ (memo.ts): trang chủ / trang tướng không tính lại mỗi lượt xem
+// Giữ 1 phút trong bộ nhớ (memo.ts): dựng nhiều trang tướng liền nhau không phải tính lại
 export const getHeroRates = cache(memo(async (mode: StatsMode = "all"): Promise<Map<number, HeroRates>> => {
   const [heroes, stats, bans, tiers, lane] = await Promise.all([
     getHeroes(),
@@ -204,13 +205,6 @@ function duoRows(data: unknown, stat: string): DuoRow[] {
     })
     .filter((r) => r.a && r.b && r.w > 0 && r.a !== r.b);
 }
-
-/**
- * Một truy vấn đi đường cho mọi cặp tướng, đủ mọi chỉ số (trước gọi 3 lần riêng souls / sát thương / hạ gục…, mỗi lần quét lại cùng các trận).
- * Dùng chung cho số liệu đi đường của tướng, biểu đồ cặp và bảng cặp đi đường ở tab Counter / Duo.
- * deadlock-api chia theo khoảng thời gian rồi gộp (xem getLaneMatchupSplit).
- */
-export const LANE_ALL = "/lane-matchup-stats?group_by=hero_ids&stats=net_worth,player_damage,kills,deaths,creep_kills,denies";
 
 /** Số liệu đi đường (phút 15) theo tướng; cache trong một lượt render (trang Meta và màn chọn tướng dùng chung) */
 const getLaneStats = cache(async (mode: StatsMode): Promise<Map<number, LaneStats>> => {
@@ -444,5 +438,12 @@ async function computeDuos(mode: StatsMode = "all"): Promise<Duo[]> {
 
 /** Toàn bộ số liệu trang Meta, giữ 1 phút trong bộ nhớ */
 export const getMeta = memo(computeMeta, 60_000, (r) => !!r?.length);
+/** Các phần của getMeta mà trang tĩnh cần có đủ (requireData ở staticBuild.ts) */
+export const metaParts = (heroes: MetaHero[] | null) => ({
+  "số liệu tướng": heroes?.length,
+  "tỉ lệ cấm": heroes?.some((h) => h.ban != null),
+  "số liệu đi đường": heroes?.some((h) => h.lane),
+  "chỉ số mỗi phút": heroes?.some((h) => h.duration),
+});
 /** Các cặp đi đường, giữ 1 phút trong bộ nhớ */
 export const getDuos = memo(computeDuos, 60_000, (r) => r.length > 0);

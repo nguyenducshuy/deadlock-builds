@@ -1,12 +1,15 @@
 "use client";
 
-import Link from "next/link";
 import { useMemo, useRef, useState } from "react";
 import { img } from "@/lib/img";
 import { compact } from "@/lib/usage";
 import { DUO_EXTRA, DUO_MIN_MATCHES, DUO_SOULS } from "@/lib/duoConst";
 import type { Duo, DuoKind, MetaHero } from "@/lib/meta";
 import { duoLaneTierOf, duoTierOf } from "@/lib/tiers";
+import { DotLayer, type Dot } from "./DotLayer";
+import { HoverLink } from "./HoverLink";
+import { useKeptState } from "./keptState";
+import { LongBody } from "./LongBody";
 import { TIER_COLOR, TierBadge } from "./TierBadge";
 
 const KIND: Record<DuoKind, { label: string; desc: string; color: string; zone?: string }> = {
@@ -286,9 +289,9 @@ function DiffBar({ v, max }: { v: number; max: number }) {
 
 function DuoTable({ duos: all, by, heroes, onPick }: { duos: Duo[]; by: Map<number, MetaHero>; heroes: MetaHero[]; onPick: (d: Duo) => void }) {
   // Bộ lọc tướng riêng của bảng (không dính bộ lọc biểu đồ phía trên)
-  const [sel, setSel] = useState<number[]>([]);
+  const [sel, setSel] = useKeptState<number[]>("cap-loc-bang", []);
   const duos = useMemo(() => all.filter((d) => matchSel(d, sel)), [all, sel]);
-  const [sort, setSort] = useState<{ key: string; dir: 1 | -1 }>({ key: "win", dir: -1 });
+  const [sort, setSort] = useKeptState<{ key: string; dir: 1 | -1 }>("cap-xep", { key: "win", dir: -1 });
   const col = COLS.find((c) => c.key === sort.key)!;
   const list = useMemo(
     () => [...duos].sort((a, b) => (col.get(a) - col.get(b)) * sort.dir),
@@ -311,7 +314,8 @@ function DuoTable({ duos: all, by, heroes, onPick }: { duos: Duo[]; by: Map<numb
         <table className="w-full min-w-[700px] text-sm">
           <thead>
             <tr className="border-b border-white/10 text-left text-[11px] font-bold uppercase tracking-wider text-text/55">
-              <th className="px-4 py-3">Cặp</th>
+              {/* Bề rộng cố định: bảng chỉ dựng các dòng đang thấy, không để cột co giãn theo tên trong các dòng đó */}
+              <th className="w-[31%] px-4 py-3 sm:w-[35%]">Cặp</th>
               {COLS.map((c) => (
                 <th key={c.key} className="px-3 py-3" aria-sort={sort.key === c.key ? (sort.dir === 1 ? "ascending" : "descending") : undefined}>
                   <button
@@ -327,8 +331,12 @@ function DuoTable({ duos: all, by, heroes, onPick }: { duos: Duo[]; by: Map<numb
               ))}
             </tr>
           </thead>
-          <tbody>
-            {list.map((d, i) => {
+          {/* Một dòng: ảnh 32 + đệm 16 + viền 1 */}
+          <LongBody
+            rows={list}
+            cols={COLS.length + 1}
+            rowH={49}
+            row={(d, i) => {
               const A = by.get(d.a);
               const B = by.get(d.b);
               return (
@@ -341,13 +349,13 @@ function DuoTable({ duos: all, by, heroes, onPick }: { duos: Duo[]; by: Map<numb
                     <span className="flex items-center gap-3">
                       <Pair d={d} by={by} size="h-8 w-8" />
                       <span className="text-[13px] leading-tight">
-                        <Link href={A?.href ?? "#"} onClick={(e) => e.stopPropagation()} className="font-bold text-white hover:text-gold">
+                        <HoverLink href={A?.href ?? "#"} onClick={(e) => e.stopPropagation()} className="font-bold text-white hover:text-gold">
                           {A?.name}
-                        </Link>
+                        </HoverLink>
                         <span className="text-text/40"> + </span>
-                        <Link href={B?.href ?? "#"} onClick={(e) => e.stopPropagation()} className="font-bold text-white hover:text-gold">
+                        <HoverLink href={B?.href ?? "#"} onClick={(e) => e.stopPropagation()} className="font-bold text-white hover:text-gold">
                           {B?.name}
-                        </Link>
+                        </HoverLink>
                       </span>
                     </span>
                   </td>
@@ -374,8 +382,8 @@ function DuoTable({ duos: all, by, heroes, onPick }: { duos: Duo[]; by: Map<numb
                   </td>
                 </tr>
               );
-            })}
-          </tbody>
+            }}
+          />
         </table>
         {!list.length && <p className="px-4 py-6 text-sm text-text/50">Không có cặp nào.</p>}
       </div>
@@ -519,44 +527,49 @@ function DuoScatter({
   quads: [Quad, Quad, Quad, Quad];
 }) {
   const [focus, setFocus] = useState<Duo | null>(null);
-  const xs = duos.map(x);
-  const ys = duos.map(y);
-  const ax = niceAxis(Math.min(...xs), Math.max(...xs), midX);
-  const ay = niceAxis(Math.min(...ys), Math.max(...ys), midY);
-  const [x0, x1] = [ax.a, ax.b];
-  const [y0, y1] = [ay.a, ay.b];
-  const X = (v: number) => ((v - x0) / (x1 - x0)) * 100;
-  const Y = (v: number) => 100 - ((v - y0) / (y1 - y0)) * 100;
-  const quadOf = (d: Duo) => (y(d) >= midY ? 0 : 2) + (x(d) >= midX ? 1 : 0);
-  const hit = (d: Duo) => matchSel(d, sel);
-  // Ảnh: lọc theo tướng → 10 cặp nhiều trận nhất; không lọc → mỗi góc 2 cặp xa tâm nhất (từ 3.000 trận)
-  const marked = useMemo(() => {
-    const sx = x1 - x0 || 1;
-    const sy = y1 - y0 || 1;
-    const far = (d: Duo) => Math.hypot((x(d) - midX) / sx, (y(d) - midY) / sy);
-    if (sel.length)
-      return new Set(
-        duos
-          .filter(hit)
-          .sort((a, b) => b.matches - a.matches)
-          .slice(0, 10)
-          .map(key),
-      );
-    return new Set(
-      [0, 1, 2, 3].flatMap((q) =>
-        duos
-          .filter((d) => quadOf(d) === q && d.matches >= 3 * DUO_MIN_MATCHES)
-          .sort((a, b) => far(b) - far(a))
-          .slice(0, 2)
-          .map(key),
-      ),
+  // Tính một lần cho mỗi bộ số liệu / bộ lọc, rê chuột không tính lại
+  const { ax, ay, X, Y, dots } = useMemo(() => {
+    const xs = duos.map(x);
+    const ys = duos.map(y);
+    const ax = niceAxis(Math.min(...xs), Math.max(...xs), midX);
+    const ay = niceAxis(Math.min(...ys), Math.max(...ys), midY);
+    const X = (v: number) => ((v - ax.a) / (ax.b - ax.a)) * 100;
+    const Y = (v: number) => 100 - ((v - ay.a) / (ay.b - ay.a)) * 100;
+    const quadOf = (d: Duo) => (y(d) >= midY ? 0 : 2) + (x(d) >= midX ? 1 : 0);
+    const hit = (d: Duo) => matchSel(d, sel);
+    // Cặp nổi bật: lọc theo tướng → 10 cặp nhiều trận nhất; không lọc → mỗi góc 2 cặp xa tâm nhất (từ 3.000 trận)
+    const far = (d: Duo) => Math.hypot((x(d) - midX) / (ax.b - ax.a || 1), (y(d) - midY) / (ay.b - ay.a || 1));
+    const marked = new Set(
+      sel.length
+        ? duos
+            .filter(hit)
+            .sort((a, b) => b.matches - a.matches)
+            .slice(0, 10)
+        : [0, 1, 2, 3].flatMap((q) =>
+            duos
+              .filter((d) => quadOf(d) === q && d.matches >= 3 * DUO_MIN_MATCHES)
+              .sort((a, b) => far(b) - far(a))
+              .slice(0, 2),
+          ),
     );
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [duos, sel, midX, midY, x0, x1, y0, y1]);
-  const maxM = Math.max(...duos.map((d) => d.matches));
-  // Diện tích chấm tỉ lệ thuận với số trận (đường kính ∝ √trận), chấm nhỏ nhất vẫn đủ thấy
-  const size = (m: number) => Math.max(3, Math.sqrt(m / maxM) * 18);
-  const list = [...duos].sort((a, b) => Number(hit(a)) - Number(hit(b)) || Number(marked.has(key(a))) - Number(marked.has(key(b))));
+    const maxM = Math.max(...duos.map((d) => d.matches));
+    // Vẽ cặp nổi bật sau cùng để nằm trên
+    const dots = [...duos]
+      .sort((a, b) => Number(hit(a)) - Number(hit(b)) || Number(marked.has(a)) - Number(marked.has(b)))
+      .map(
+        (d): Dot<Duo> => ({
+          item: d,
+          x: X(x(d)),
+          y: Y(y(d)),
+          // Diện tích chấm tỉ lệ thuận với số trận (đường kính ∝ √trận), chấm nhỏ nhất vẫn đủ thấy
+          d: Math.max(3, Math.sqrt(d.matches / maxM) * 18),
+          color: quads[quadOf(d)].color,
+          opacity: hit(d) ? 0.75 : 0.075,
+        }),
+      );
+    return { ax, ay, X, Y, dots };
+  }, [duos, sel, x, y, midX, midY, quads]);
+  const cur = focus && dots.find((p) => p.item === focus);
 
   return (
     <div className="flex gap-2">
@@ -598,47 +611,36 @@ function DuoScatter({
           ))}
           <span className="absolute inset-y-0 border-l border-dashed border-white/25" style={{ left: `${X(midX)}%` }} />
           <span className="absolute inset-x-0 border-t border-dashed border-white/25" style={{ top: `${Y(midY)}%` }} />
-          {list.map((d) => {
-            const on = hit(d);
-            const f = focus && key(focus) === key(d);
-            const c = quads[quadOf(d)].color;
-            const s = size(d.matches);
-            return (
-              <button
-                key={key(d)}
-                type="button"
-                onPointerEnter={() => setFocus(d)}
-                // Rời chấm là tắt thẻ ngay (chuột); màn cảm ứng giữ tới khi chạm chấm khác
-                onPointerLeave={(e) => e.pointerType === "mouse" && setFocus(null)}
-                onFocus={() => setFocus(d)}
-                onClick={() => setFocus(d)}
-                aria-label={`${by.get(d.a)?.name} + ${by.get(d.b)?.name}`}
-                className={`absolute -translate-x-1/2 -translate-y-1/2 rounded-full transition ${f ? "z-30 scale-125" : on ? "z-10" : "z-0"}`}
-                style={{ left: `${X(x(d))}%`, top: `${Y(y(d))}%`, opacity: on ? 1 : 0.1 }}
-              >
-                <span
-                    className="block rounded-full"
-                    style={{
-                      width: `calc(${s}px * var(--k))`,
-                      height: `calc(${s}px * var(--k))`,
-                      background: c,
-                      opacity: 0.75,
-                      boxShadow: f ? "0 0 0 2px #fff" : "0 0 0 1px rgba(0,0,0,0.5)",
-                    }}
-                  />
-              </button>
-            );
-          })}
-          {focus && (
+          <DotLayer
+            dots={dots}
+            label={`${yLabel} theo ${xLabel.replace(" →", "").toLowerCase()} của ${dots.length} cặp`}
+            onHover={setFocus}
+            onPick={setFocus}
+          />
+          {cur && (
+            <span
+              className="pointer-events-none absolute z-30 -translate-x-1/2 -translate-y-1/2 scale-125 rounded-full"
+              style={{
+                left: `${cur.x}%`,
+                top: `${cur.y}%`,
+                width: `calc(${cur.d}px * var(--k))`,
+                height: `calc(${cur.d}px * var(--k))`,
+                background: cur.color,
+                opacity: cur.opacity,
+                boxShadow: "0 0 0 2px #fff",
+              }}
+            />
+          )}
+          {cur && (
             <div
               className="pointer-events-none absolute z-40 hidden sm:block"
               style={{
-                left: X(x(focus)) > 55 ? undefined : `calc(${X(x(focus))}% + 20px)`,
-                right: X(x(focus)) > 55 ? `calc(${100 - X(x(focus))}% + 20px)` : undefined,
-                top: `clamp(8px, calc(${Y(y(focus))}% - 90px), calc(100% - 260px))`,
+                left: cur.x > 55 ? undefined : `calc(${cur.x}% + 20px)`,
+                right: cur.x > 55 ? `calc(${100 - cur.x}% + 20px)` : undefined,
+                top: `clamp(8px, calc(${cur.y}% - 90px), calc(100% - 260px))`,
               }}
             >
-              <ScatterCard d={focus} by={by} />
+              <ScatterCard d={cur.item} by={by} />
             </div>
           )}
         </div>
@@ -650,9 +652,9 @@ function DuoScatter({
           ))}
           <span className="absolute bottom-0 left-1/2 -translate-x-1/2 whitespace-nowrap text-[11px] font-bold uppercase tracking-wider text-text/50">{xLabel}</span>
         </div>
-        {focus && (
+        {cur && (
           <div className="mt-2 sm:hidden">
-            <ScatterCard d={focus} by={by} />
+            <ScatterCard d={cur.item} by={by} />
           </div>
         )}
       </div>
@@ -662,7 +664,7 @@ function DuoScatter({
 
 export function MetaDuos({ duos, heroes }: { duos: Duo[]; heroes: MetaHero[] }) {
   const by = useMemo(() => new Map(heroes.map((h) => [h.id, h])), [heroes]);
-  const [sel, setSel] = useState<number[]>([]);
+  const [sel, setSel] = useKeptState<number[]>("cap-loc-bieu-do", []);
   const chartRef = useRef<HTMLDivElement>(null);
   const sorted = useMemo(() => [...heroes].sort((a, b) => a.name.localeCompare(b.name)), [heroes]);
 

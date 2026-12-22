@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import type { Item, Slot } from "@/lib/types";
+import { useKeptState } from "./keptState";
 import { ItemCard, ItemIndex } from "./ItemCard";
 import { AndOrSwitch, ShopFilter, selectedGroups } from "./ShopFilter";
 import { SoulIcon } from "./tooltips";
@@ -58,12 +59,12 @@ export function ItemShop({ items: lite }: { items: Item[] }) {
         : lite,
     [lite, full],
   );
-  const [query, setQuery] = useState("");
-  const [sel, setSel] = useState<Set<string>>(() => new Set());
+  const [query, setQuery] = useKeptState("shop-tim", "");
+  const [sel, setSel] = useKeptState<Set<string>>("shop-loc", new Set());
   // Như công tắc VÀ / HOẶC trong shop của game; mặc định HOẶC
-  const [andMode, setAndMode] = useState(false);
+  const [andMode, setAndMode] = useKeptState("shop-va", false);
   const groups = useMemo(() => selectedGroups(sel), [sel]);
-  const [mobileSlot, setMobileSlot] = useState<Slot>("weapon");
+  const [mobileSlot, setMobileSlot] = useKeptState<Slot>("shop-cot", "weapon");
 
   const costs = useMemo(() => Array.from(new Set(items.map((i) => i.cost ?? 0))).sort((a, b) => a - b), [items]);
   const q = fold(query.trim());

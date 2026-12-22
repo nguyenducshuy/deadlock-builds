@@ -1,0 +1,67 @@
+name: Làm mới số liệu
+
+# Trang và bảng số liệu đều là file tĩnh: người xem luôn nhận ngay bản gần nhất, bản nào quá hạn thì lượt mở kế tiếp mới làm mới ở nền.
+# Workflow này chỉ là một "người mở" đều đặn để số liệu không bị cũ khi lâu không ai vào web. GitHub chạy trễ hay bỏ lượt thì web vẫn nhanh.
+# - Mỗi giờ: các bảng số liệu (quá 3 giờ mới thật sự lấy mới), rồi các trang chung.
+# - Sau mỗi lần Vercel deploy xong và khi bấm tay: xem thử vài tab Kỹ năng của tướng. Tab này tính lâu (3–18 giây một tab) nên lúc build
+#   chỉ chép lại từ bản web trước (src/lib/staticBuild.ts); thấy thiếu (vd lần deploy đầu tiên) thì đi hết để tính sẵn.
+on:
+  status:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+# Lượt mỗi giờ và lượt sau deploy xếp hàng riêng, để không thay chỗ nhau
+concurrency:
+  group: refresh-stats-${{ github.event_name == 'schedule' && 'hourly' || 'deploy' }}
+  cancel-in-progress: false
+
+env:
+  SITE: https://buildlock.vercel.app
+
+jobs:
+  stats:
+    # Sự kiện status: chỉ khi Vercel báo deploy thành công
+    if: github.event_name != 'status' || (github.event.context == 'Vercel' && github.event.state == 'success')
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Bảng số liệu, rồi các trang chung
+        run: |
+          visit() {
+            out=$(curl -s -o /dev/null --max-time 90 -w '%{http_code} %header{x-vercel-cache} %{time_total}s' "$SITE$1" || true)
+            echo "$out $1"
+            # STALE: web vừa trả bản cũ và đang lấy bản mới ở nền → giãn ra, đừng dồn nhiều truy vấn nặng lên deadlock-api cùng lúc
+            case "$out" in *STALE*) sleep 5 ;; esac
+          }
+          for table in heroes bans games items items-by-hero counters counters-lane duos duos-lane comps; do
+            for mode in all unranked ranked; do visit "/api/tables/$table/$mode"; done
+          done
+          for table in lanes lane-enemies; do
+            for mode in unranked ranked; do visit "/api/tables/$table/$mode"; done
+          done
+          # Chờ bảng cuối lấy xong rồi mới mở trang, để trang dựng lại bằng số liệu mới
+          sleep 60
+          for mode in all unranked ranked; do
+            for page in "" /items /meta /tool; do visit "/m/$mode$page"; done
+            visit "/api/comp-tiers/$mode"
+          done
+
+  tabs:
+    if: github.event_name == 'workflow_dispatch' || (github.event.context == 'Vercel' && github.event.state == 'success')
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Tab Kỹ năng của từng tướng
+        run: |
+          visit() { curl -s -o /dev/null --max-time 90 -w "%{http_code} %header{x-vercel-cache} %{time_total}s $1\n" "$SITE$1" || true; }
+          heroes=$(curl -s --retry 3 "$SITE/api/search" | jq -r '.[].heroId // empty' | sort -un)
+          for mode in unranked ranked; do
+            for id in $heroes; do echo "/api/heroes/$id/ability-max/$mode"; done
+          done > tabs.txt
+          echo "Tổng số tab: $(wc -l < tabs.txt)"
+          # MISS = chưa có file, web vừa phải tính. Thử 6 tab đều có sẵn thì thôi: đi hết mỗi lần deploy là tốn hạn mức của Vercel
+          probe=$(shuf -n 6 tabs.txt | while read -r path; do visit "$path"; done)
+          echo "$probe"
+          case "$probe" in *MISS*) ;; *) echo "Đủ cả, không phải tính gì thêm"; exit 0 ;; esac
+          while read -r path; do visit "$path"; done < tabs.txt

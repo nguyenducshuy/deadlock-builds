@@ -1,10 +1,10 @@
 "use client";
 
-import Link from "next/link";
 import { useMemo } from "react";
 import { buildUpgradeTree } from "@/lib/upgradeTree";
 import { itemPath } from "@/lib/slug";
 import type { Item } from "@/lib/types";
+import { HoverLink } from "./HoverLink";
 import { ItemTile } from "./ItemCard";
 import { ItemHover } from "./ItemTooltip";
 
@@ -57,16 +57,16 @@ export function UpgradeTree({ item, index }: { item: Item; index: Map<string, It
             <div key={n.item.id} className="absolute" style={style}>
               {/* Điện thoại: chạm = mở trang của món (không chồng thêm khung tooltip) */}
               <ItemHover item={n.item} className="@container block h-full" tapToOpen={false}>
-                <Link href={itemPath(n.item.name)} className="block h-full transition hover:-translate-y-0.5" aria-label={n.item.name}>
+                <HoverLink href={itemPath(n.item.name)} className="block h-full transition hover:-translate-y-0.5" aria-label={n.item.name}>
                   {tile}
-                </Link>
+                </HoverLink>
               </ItemHover>
             </div>
           ) : (
             // Ô gốc (món đang xem): cũng bấm được để vào trang của nó; không mở thêm tooltip của chính nó
-            <Link key={n.item.id} href={itemPath(n.item.name)} className="@container absolute block transition hover:-translate-y-0.5" style={style} aria-label={n.item.name}>
+            <HoverLink key={n.item.id} href={itemPath(n.item.name)} className="@container absolute block transition hover:-translate-y-0.5" style={style} aria-label={n.item.name}>
               {tile}
-            </Link>
+            </HoverLink>
           );
         })}
       </div>

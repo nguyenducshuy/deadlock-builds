@@ -1,8 +1,8 @@
 "use client";
 
-import Link from "next/link";
 import { useEffect, useState } from "react";
 import type { HeroPatch } from "@/lib/patches";
+import { HoverLink } from "./HoverLink";
 import { EntityGroups } from "./patches/PatchView";
 import { KIND, ago, viDate } from "./patches/style";
 
@@ -84,9 +84,9 @@ export function HeroPatches({ heroId, heroName, url: src }: { heroId: number; he
                       {viDate(p.date)} · <span suppressHydrationWarning>{ago(p.date)}</span>
                       {p.kind === "big" && <span className="ml-2 rounded bg-gold px-1.5 py-0.5 text-[10px] font-bold text-on-gold">Bản lớn</span>}
                     </p>
-                    <Link href={`/patches/${p.slug}`} className="mt-0.5 block font-display text-lg leading-tight text-white hover:text-gold">
+                    <HoverLink href={`/patches/${p.slug}`} className="mt-0.5 block font-display text-lg leading-tight text-white hover:text-gold">
                       {p.title}
-                    </Link>
+                    </HoverLink>
                   </div>
                   <div className="flex shrink-0 items-center gap-2 text-xs">
                     <span
@@ -100,9 +100,9 @@ export function HeroPatches({ heroId, heroName, url: src }: { heroId: number; he
                   </div>
                 </header>
                 <EntityGroups e={p.entity} en={en} />
-                <Link href={`/patches/${p.slug}`} className="mt-3 inline-block text-xs font-semibold text-gold hover:underline">
+                <HoverLink href={`/patches/${p.slug}`} className="mt-3 inline-block text-xs font-semibold text-gold hover:underline">
                   Xem toàn bộ bản cập nhật →
-                </Link>
+                </HoverLink>
               </article>
             </li>
           );

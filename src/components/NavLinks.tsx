@@ -1,7 +1,10 @@
 "use client";
 
 import Link from "next/link";
-import { usePathname } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
+import { useEffect, useRef } from "react";
+import { publicPath } from "@/lib/statsMode";
+import { useModePending } from "./StatsMode";
 
 const LINKS = [
   { href: "/", label: "Tướng", match: (p: string) => p === "/" || p.startsWith("/heroes") },
@@ -12,7 +15,15 @@ const LINKS = [
 ];
 
 export function NavLinks() {
-  const pathname = usePathname();
+  const pathname = publicPath(usePathname());
+  const router = useRouter();
+  const pending = useModePending();
+  const switching = useRef(false);
+  // Đổi chế độ trận xong: các trang đã tải trước là của chế độ cũ nên bị bỏ → tải trước lại, bấm mục nào là có ngay
+  useEffect(() => {
+    if (switching.current && !pending) for (const l of LINKS) router.prefetch(l.href);
+    switching.current = pending;
+  }, [pending, router]);
   return (
     <nav className="flex items-center gap-0.5 rounded-xl sm:gap-1 bg-white/[0.03] p-1 ring-1 ring-inset ring-white/5">
       {LINKS.map((l) => {

@@ -4,6 +4,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { LANES } from "@/lib/lanes";
 import { statsModeDesc } from "@/lib/statsMode";
 import { compact } from "@/lib/usage";
+import { useKeptState } from "./keptState";
 import { useStatsMode } from "./StatsMode";
 import type { LaneVs, VsStat } from "@/lib/laneVs";
 import type { MetaHero } from "@/lib/meta";
@@ -178,8 +179,8 @@ function LaneCard({ l, title, sub, color }: { l: LaneVs; title: string; sub?: st
 export function DuoVsDuo({ heroes }: { heroes: MetaHero[] }) {
   const by = useMemo(() => new Map(heroes.map((h) => [h.id, h])), [heroes]);
   const sorted = useMemo(() => [...heroes].sort((a, b) => a.name.localeCompare(b.name)), [heroes]);
-  const [sel, setSel] = useState<Record<Side, number[]>>({ ta: [], dich: [] });
-  const [active, setActive] = useState<Side>("ta");
+  const [sel, setSel] = useKeptState<Record<Side, number[]>>("tool-cap", { ta: [], dich: [] });
+  const [active, setActive] = useKeptState<Side>("tool-cap-ben", "ta");
   const [data, setData] = useState<LaneVs[] | null>(null);
   const [state, setState] = useState<"idle" | "loading" | "error">("idle");
   const cacheRef = useRef(new Map<string, LaneVs[]>());
@@ -192,7 +193,7 @@ export function DuoVsDuo({ heroes }: { heroes: MetaHero[] }) {
     const ta = readIds(sp.get("ta")).filter((id) => by.has(id));
     const dich = readIds(sp.get("dich")).filter((id) => by.has(id) && !ta.includes(id));
     if (ta.length || dich.length) setSel({ ta, dich });
-  }, [by]);
+  }, [by, setSel]);
 
   const query = useMemo(() => {
     if (!sel.ta.length && !sel.dich.length) return "";

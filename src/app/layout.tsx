@@ -3,11 +3,10 @@ import localFont from "next/font/local";
 import Link from "next/link";
 import { GlobalSearch } from "@/components/GlobalSearch";
 import { NavLinks } from "@/components/NavLinks";
-import { StatsModeProvider, StatsModeSwitch } from "@/components/StatsMode";
+import { MODE_SCRIPT, StatsModeProvider, StatsModeSwitch } from "@/components/StatsMode";
 import { paletteCss } from "@/lib/palette";
 import { getPaletteOverrides } from "@/lib/paletteServer";
 import { og } from "@/lib/seo";
-import { getStatsMode } from "@/lib/statsModeServer";
 import "./globals.css";
 
 // Radiance: phông chữ thân + tiêu đề của Deadlock khi chạy tiếng Việt (xem src/fonts/VALVE-FONTS.txt).
@@ -30,15 +29,18 @@ export const metadata: Metadata = {
   openGraph: og("/", "Deadlock Builds", "Build đồ, thứ tự nâng kỹ năng và thông số trang bị cho các tướng Deadlock."),
 };
 
+// Không đọc cookie ở đây: chỉ cần một chỗ đọc là mọi trang thành trang động, máy chủ phải dựng lại từ đầu mỗi lần mở
 export default async function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="vi" className={radiance.variable}>
+    // suppressHydrationWarning: MODE_SCRIPT đổi data-mode trước khi React chạy
+    <html lang="vi" className={radiance.variable} data-mode="all" suppressHydrationWarning>
       <head>
+        <script dangerouslySetInnerHTML={{ __html: MODE_SCRIPT }} />
         {/* Bảng màu (mặc định + màu chọn ở /admin/mau), đè lên @theme của globals.css */}
         <style id="palette" dangerouslySetInnerHTML={{ __html: paletteCss(await getPaletteOverrides()) }} />
       </head>
       <body className="antialiased">
-        <StatsModeProvider initial={await getStatsMode()}>
+        <StatsModeProvider>
           <a href="#main" className="skip-link">
             Bỏ qua đến nội dung
           </a>
@@ -79,7 +81,7 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
                 · Việt hoá theo gói Deadlock VN
               </span>
               {/* Quản trị để riêng dưới chân trang, tách khỏi menu chính cho người xem khỏi nhầm */}
-              <Link href="/admin" className="basis-full text-text/40 underline-offset-2 hover:text-text hover:underline sm:basis-auto">
+              <Link href="/admin" prefetch={false} className="basis-full text-text/40 underline-offset-2 hover:text-text hover:underline sm:basis-auto">
                 Quản trị
               </Link>
             </div>

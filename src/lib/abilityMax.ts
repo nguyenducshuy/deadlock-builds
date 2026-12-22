@@ -1,5 +1,6 @@
 import { unstable_cache } from "next/cache";
-import { fetchAnalytics, getHero, getHeroAbilities, STATS_BASE } from "./deadlock";
+import { fetchAnalytics, STATS_BASE } from "./analytics";
+import { getHero, getHeroAbilities } from "./deadlock";
 
 import { TOP_ORDERS, type AbilityMaxBoard, type AbilityMaxMode, type AbilityMaxRow } from "./abilityMaxTypes";
 
@@ -150,7 +151,7 @@ async function load(heroId: number, mode: AbilityMaxMode, basic: number[]): Prom
 
 /**
  * Thứ tự nâng tối đa kỹ năng của một chế độ (đánh thường / đánh rank), tách riêng để chỉ tải bảng đang xem.
- * Cache 12 giờ: mỗi lần làm mới phải tải lại cả chục MB từ deadlock-api.
+ * Cùng hạn với file tĩnh /api/heroes/[id]/ability-max/[mode] (cache này nằm ngoài các lần deploy, phòng khi file chưa kịp chép sang).
  */
 export const getAbilityMax = unstable_cache(
   async (heroId: number, mode: AbilityMaxMode): Promise<AbilityMaxBoard> => {
@@ -160,5 +161,5 @@ export const getAbilityMax = unstable_cache(
     return load(heroId, mode, basic);
   },
   ["ability-max-v4"],
-  { revalidate: 12 * 3600 },
+  { revalidate: 2 * 24 * 3600 },
 );

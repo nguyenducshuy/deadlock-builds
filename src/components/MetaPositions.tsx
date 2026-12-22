@@ -1,10 +1,11 @@
 "use client";
 
-import Link from "next/link";
-import { useMemo, useState } from "react";
+import { useMemo } from "react";
 import { HERO_POSITIONS, POSITIONS, ROLE_GROUPS, type Pos } from "@/data/vi-tri-tuong";
 import { img } from "@/lib/img";
 import type { MetaHero } from "@/lib/meta";
+import { HoverLink } from "./HoverLink";
+import { useKeptState } from "./keptState";
 
 const key = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, "");
 const COLOR = Object.fromEntries(POSITIONS.map((p) => [p.pos, p.color])) as Record<Pos, string>;
@@ -23,7 +24,7 @@ function Num({ pos, solid, dim }: { pos: Pos; solid?: boolean; dim?: boolean }) 
 }
 
 function FarmPriority({ heroes }: { heroes: MetaHero[] }) {
-  const [pick, setPick] = useState<Pos | null>(null);
+  const [pick, setPick] = useKeptState<Pos | null>("vitri-loc", null);
   const byName = useMemo(() => new Map(heroes.map((h) => [key(h.name), h])), [heroes]);
 
   const list = useMemo(() => {
@@ -100,9 +101,9 @@ function FarmPriority({ heroes }: { heroes: MetaHero[] }) {
           return (
             <li key={r.name}>
               {r.hero ? (
-                <Link href={r.hero.href} className={`${cls} transition hover:bg-white/[0.08]`} style={{ borderLeftColor: COLOR[r.core] }}>
+                <HoverLink href={r.hero.href} className={`${cls} transition hover:bg-white/[0.08]`} style={{ borderLeftColor: COLOR[r.core] }}>
                   {body}
-                </Link>
+                </HoverLink>
               ) : (
                 <div className={cls} style={{ borderLeftColor: COLOR[r.core] }}>
                   {body}
@@ -130,10 +131,10 @@ function RoleGroups({ heroes }: { heroes: MetaHero[] }) {
     );
     const label = <span className="mt-1 block w-14 text-center text-[11px] leading-tight text-text/70 group-hover:text-white sm:w-16">{h?.name ?? name}</span>;
     return h ? (
-      <Link href={h.href} title={h.name} className="group block">
+      <HoverLink href={h.href} title={h.name} className="group block">
         {face}
         {label}
-      </Link>
+      </HoverLink>
     ) : (
       <span className="group block">
         {face}
@@ -188,7 +189,7 @@ const VIEWS = [
 ] as const;
 
 export function MetaPositions({ heroes }: { heroes: MetaHero[] }) {
-  const [view, setView] = useState<(typeof VIEWS)[number]["id"]>("farm");
+  const [view, setView] = useKeptState<(typeof VIEWS)[number]["id"]>("vitri-xem", "farm");
   return (
     <div className="space-y-4">
       <div role="radiogroup" aria-label="Chế độ xem" className="inline-flex rounded-xl bg-white/[0.04] p-1 ring-1 ring-white/[0.08]">

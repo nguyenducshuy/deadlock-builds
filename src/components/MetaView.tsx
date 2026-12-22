@@ -8,6 +8,8 @@ import { statsModeDesc, type StatsMode } from "@/lib/statsMode";
 import { compact } from "@/lib/usage";
 import type { Duo, MetaHero } from "@/lib/meta";
 import { laneTierOf } from "@/lib/tiers";
+import { HoverLink, useHoverPrefetch } from "./HoverLink";
+import { useKeptState } from "./keptState";
 import { MetaCompTable } from "./MetaComp";
 import { MetaDuos } from "./MetaDuos";
 import { MetaPositions } from "./MetaPositions";
@@ -250,7 +252,7 @@ function HeroScatter({
           <span className="absolute inset-y-0 border-l border-dashed border-white/25" style={{ left: `${X(mx)}%` }} />
           <span className="absolute inset-x-0 border-t border-dashed border-white/25" style={{ top: `${Y(my)}%` }} />
           {heroes.map((h) => (
-            <Link
+            <HoverLink
               key={h.id}
               href={h.href}
               onPointerDown={(e) => (touch.current = e.pointerType !== "mouse")}
@@ -272,7 +274,7 @@ function HeroScatter({
               >
                 {face(h) && <img src={face(h)!} alt="" className="h-full w-full object-cover object-top" />}
               </span>
-            </Link>
+            </HoverLink>
           ))}
           {cur && (
             <div
@@ -573,10 +575,8 @@ const GROUPS: { g: Group; n: number }[] = COLS.reduce<{ g: Group; n: number }[]>
 
 function HeroTable({ heroes }: { heroes: MetaHero[] }) {
   const router = useRouter();
-  const [sort, setSort] = useState<{ key: string; dir: 1 | -1 }>({
-    key: "win",
-    dir: -1,
-  });
+  const prefetch = useHoverPrefetch();
+  const [sort, setSort] = useKeptState<{ key: string; dir: 1 | -1 }>("meta-xep", { key: "win", dir: -1 });
   const col = COLS.find((c) => c.key === sort.key) ?? COLS[0];
   const list = useMemo(() => [...heroes].sort((a, b) => (col.get(a) - col.get(b)) * sort.dir), [heroes, col, sort.dir]);
   const [hover, setHover] = useState<{ id: number; y: number } | null>(null);
@@ -626,21 +626,20 @@ function HeroTable({ heroes }: { heroes: MetaHero[] }) {
             <tr
               key={h.id}
               onClick={() => router.push(h.href)}
-              onPointerEnter={(e) =>
-                setHover({
-                  id: h.id,
-                  y: (e.currentTarget as HTMLElement).offsetTop,
-                })
-              }
+              onPointerEnter={(e) => {
+                setHover({ id: h.id, y: e.currentTarget.offsetTop });
+                prefetch.enter(h.href);
+              }}
+              onPointerLeave={prefetch.leave}
               className={`cursor-pointer border-b border-white/5 transition hover:bg-white/[0.05] ${i % 2 ? "bg-white/[0.015]" : ""}`}
             >
               <td className="px-3 py-2">
-                <Link href={h.href} className="flex items-center gap-3" onClick={(e) => e.stopPropagation()}>
+                <HoverLink href={h.href} className="flex items-center gap-3" onClick={(e) => e.stopPropagation()}>
                   <span className="h-9 w-9 shrink-0 overflow-hidden rounded-md bg-white/5 ring-1 ring-white/10">
                     {face(h) && <img src={face(h)!} alt="" loading="lazy" className="h-full w-full object-cover object-top" />}
                   </span>
                   <span className="whitespace-nowrap font-bold text-white">{h.name}</span>
-                </Link>
+                </HoverLink>
               </td>
               {COLS.map((c, i) => (
                 <td key={c.key} className={`px-2 py-2 tabular-nums text-text/85 ${i && COLS[i - 1].group !== c.group ? "border-l border-white/10" : ""}`}>
@@ -669,7 +668,7 @@ const TABS = [
 type TabId = (typeof TABS)[number]["id"];
 
 export function MetaView({ heroes, duos, since, mode = "all" }: { heroes: MetaHero[]; duos: Duo[]; since: string; mode?: StatsMode }) {
-  const [tab, setTab] = useState<TabId>("tuong");
+  const [tab, setTab] = useKeptState<TabId>("meta-tab", "tuong");
   // Mở đúng tab theo #cap / #vitri khi vào trang / chia sẻ link
   useEffect(() => {
     const sync = () => {
@@ -679,7 +678,7 @@ export function MetaView({ heroes, duos, since, mode = "all" }: { heroes: MetaHe
     sync();
     window.addEventListener("hashchange", sync);
     return () => window.removeEventListener("hashchange", sync);
-  }, []);
+  }, [setTab]);
   const open = (id: TabId) => {
     setTab(id);
     window.history.replaceState(null, "", `${window.location.pathname}${id === "cap" ? window.location.search : ""}${id === "tuong" ? "" : `#${id}`}`);

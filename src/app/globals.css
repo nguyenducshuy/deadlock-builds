@@ -140,6 +140,17 @@ html {
   top: 12px;
 }
 
+/* Nút chọn chế độ trận (StatsMode.tsx) in sẵn cả 3 nhãn vì trang dựng tĩnh chưa biết người xem chọn gì;
+   <html data-mode> ghi theo cookie ngay lúc mở trang, chỉ nhãn đó hiện ra */
+[data-mode-label] {
+  display: none;
+}
+html[data-mode="all"] [data-mode-label="all"],
+html[data-mode="unranked"] [data-mode-label="unranked"],
+html[data-mode="ranked"] [data-mode-label="ranked"] {
+  display: inline;
+}
+
 /* Bảng lắp trang bị đang mở (màn rộng): chỉ bảng khung trang bị chừa chỗ bên phải, đúng phần bị bảng 380px che
    (trang rộng tối đa 80rem căn giữa, lề 16px, tính cả thanh cuộn ~15px) → phần khác của trang không bị đẩy */
 @media (min-width: 1024px) {

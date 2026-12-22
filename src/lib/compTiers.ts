@@ -1,6 +1,8 @@
 import type { StatsMode } from "./statsMode";
 import { getAnalytics, getHeroes } from "./deadlock";
 import { getDuos, getHeroRates } from "./meta";
+import { requireData } from "./staticBuild";
+import { COMP_ALL, COMP_MIN_MATCHES } from "./tables";
 
 /** Một đội hình 6 tướng */
 export type CompRow = {
@@ -17,25 +19,21 @@ export type CompRow = {
   lanePairs: number;
 };
 
-/** Chỉ lấy đội hình từ 100 trận (ít hơn thì tỉ lệ thắng quá dao động) */
-const MIN_MATCHES = 100;
-
 /**
- * Mọi đội hình đủ 6 tướng từ MIN_MATCHES trận (hero-comb-stats, comb_size=6), kèm độ hợp cặp trung bình.
- * Có thể lọc đội hình phải có các tướng `include`. Bảng ở trình duyệt tự lọc / sắp xếp. null khi API lỗi.
+ * Mọi đội hình đủ 6 tướng từ COMP_MIN_MATCHES trận, kèm độ hợp cặp trung bình.
+ * Bảng ở trình duyệt tự lọc / sắp xếp. null khi API lỗi.
  */
-export async function getCompTiers(include: number[], mode: StatsMode = "all"): Promise<{ rows: CompRow[]; min: number } | null> {
-  const q = new URLSearchParams({ comb_size: "6", min_matches: String(MIN_MATCHES) });
-  if (include.length) q.set("include_hero_ids", include.join(","));
+export async function getCompTiers(mode: StatsMode = "all"): Promise<{ rows: CompRow[]; min: number } | null> {
   const [heroes, data, synergy, rates, duos] = await Promise.all([
     getHeroes(),
-    getAnalytics(`/hero-comb-stats?${q.toString().replace(/%2C/g, ",")}`, mode),
+    getAnalytics(COMP_ALL, mode),
     // Chung đội, không cần chung đường (cùng truy vấn với tab Đội hình)
     getAnalytics("/hero-synergy-stats?same_lane_filter=false", mode),
     getHeroRates(mode),
     // Cặp đi chung đường (từ 1.000 trận), có tỉ lệ thắng đường phút 15
     getDuos(mode).catch(() => []),
   ]);
+  await requireData({ "đội hình 6 tướng": data, "cặp chung đội": synergy, "cặp đi đường": duos.length, "tỉ lệ thắng các tướng": rates.size });
   const laneOf = new Map(duos.map((d) => [`${Math.min(d.a, d.b)}-${Math.max(d.a, d.b)}`, d.laneWin]));
   const laneAvg = (ids: number[]) => {
     const v: number[] = [];
@@ -84,5 +82,5 @@ export async function getCompTiers(include: number[], mode: StatsMode = "all"): 
     })
     .filter((r) => r.ids.length === 6 && r.ids.every((id) => active.has(id)) && r.matches > 0)
     .sort((a, b) => b.matches - a.matches);
-  return { rows, min: MIN_MATCHES };
+  return { rows, min: COMP_MIN_MATCHES };
 }

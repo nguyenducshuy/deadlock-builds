@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import type { HTMLAttributes } from "react";
 import { img } from "@/lib/img";
 import type { Item, Slot } from "@/lib/types";
+import { useHoverPrefetch } from "./HoverLink";
 import { ItemHover } from "./ItemTooltip";
 
 // Danh sách trang bị cho cây nâng cấp: nay ở ItemTooltip (giữ export cũ)
@@ -153,6 +154,7 @@ export function ItemCard({
   showTier?: boolean;
 }) {
   const router = useRouter();
+  const hover = useHoverPrefetch();
   const u = item.usage;
   const active = item.tooltip?.activation && item.tooltip.activation !== "Nội Tại";
   return (
@@ -173,6 +175,9 @@ export function ItemCard({
         showUsage={showUsage}
         showTier={showTier}
         dim={dim}
+        // Rê chuột tới là tải trước trang riêng, bấm là có ngay
+        onPointerEnter={href ? (e) => e.pointerType === "mouse" && hover.enter(href) : undefined}
+        onPointerLeave={hover.leave}
         onClick={
           href
             ? (e) => {

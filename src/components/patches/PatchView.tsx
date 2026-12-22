@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import { Hover } from "@/components/Hover";
+import { HoverLink } from "@/components/HoverLink";
 import { ItemIcon } from "@/components/ItemIcon";
 import { img } from "@/lib/img";
 import type { Change, ChangeKind, Entity, GeneralTopic, Patch, PatchSummary } from "@/lib/patches";
@@ -126,9 +127,9 @@ function EntityCard({ e, en }: { e: Entity; en: boolean }) {
           </div>
         </div>
         {e.type === "hero" && (
-          <Link href={e.href} className="shrink-0 rounded-md px-2 py-1 text-xs font-semibold text-gold hover:bg-gold/10">
+          <HoverLink href={e.href} className="shrink-0 rounded-md px-2 py-1 text-xs font-semibold text-gold hover:bg-gold/10">
             Build →
-          </Link>
+          </HoverLink>
         )}
       </header>
       <EntityGroups e={e} en={en} className="mt-3" />

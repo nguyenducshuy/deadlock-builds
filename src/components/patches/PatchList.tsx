@@ -1,9 +1,9 @@
 "use client";
 
-import Link from "next/link";
 import { useMemo, useState } from "react";
 import { img } from "@/lib/img";
 import type { PatchSummary } from "@/lib/patches";
+import { HoverLink } from "../HoverLink";
 import { KIND, ago } from "./style";
 
 const MONTHS = ["Tháng 1", "Tháng 2", "Tháng 3", "Tháng 4", "Tháng 5", "Tháng 6", "Tháng 7", "Tháng 8", "Tháng 9", "Tháng 10", "Tháng 11", "Tháng 12"];
@@ -86,9 +86,9 @@ function Card({ p, maxCount }: { p: PatchSummary; maxCount: number }) {
   const cls =
     "group flex items-center gap-3 rounded-xl border border-white/[0.07] border-l-[3px] bg-panel/80 px-3 py-3 transition hover:border-white/15 hover:bg-panel-2 sm:gap-4 sm:px-4";
   return p.hasPage ? (
-    <Link href={`/patches/${p.slug}`} className={cls} style={{ borderLeftColor: accent(p) }}>
+    <HoverLink href={`/patches/${p.slug}`} className={cls} style={{ borderLeftColor: accent(p) }}>
       {inner}
-    </Link>
+    </HoverLink>
   ) : (
     <a href={p.link} target="_blank" rel="noreferrer" className={cls} style={{ borderLeftColor: accent(p) }}>
       {inner}

@@ -1,7 +1,8 @@
 import { memo } from "./memo";
 import type { StatsMode } from "./statsMode";
 import { getAnalytics, getHeroes } from "./deadlock";
-import { getDuos, LANE_ALL, LANE_DRAW_SOULS, normCdf, type Duo } from "./meta";
+import { getDuos, LANE_DRAW_SOULS, normCdf, type Duo } from "./meta";
+import { LANE_ALL, LANE_ENEMIES } from "./tables";
 
 /** Một dòng trong bảng counter / duo: tướng kia + tỉ lệ thắng hoặc chênh souls phút 15 */
 export type MatchupRow = {
@@ -52,18 +53,17 @@ const stat = (r: Num, k: string) => (r.stats as Num | undefined)?.[k] as Num | u
  * Trong Deadlock mỗi đường có 2 người mỗi bên, nên số liệu đi đường là của cả cặp.
  */
 async function computeMatchups(heroId: number, mode: StatsMode = "all"): Promise<Matchups | null> {
-  // Biểu đồ cặp (bảng đi đường của mọi cặp, gọi lâu nhất) chạy song song với các bảng dưới thay vì đợi chúng xong
-  const duosP = getDuos(mode).catch((): Duo[] => []);
-  const [heroes, counter, synergy, laneVsEnemy, laneDuo] = await Promise.all([
+  // Đều là bảng dùng chung cho mọi tướng (file tĩnh, xem tables.ts), chỉ lọc ra phần của tướng này
+  const [heroes, duos, counter, synergy, laneVsEnemy, laneDuo] = await Promise.all([
     getHeroes(),
+    getDuos(mode).catch((): Duo[] => []),
     // Cả trận, không cần chung đường: giống "Best / Worst Picks" của u.gg
     getAnalytics("/hero-counter-stats?same_lane_filter=false", mode),
     // Đồng đội cùng đường (mặc định same_lane_filter=true)
     getAnalytics("/hero-synergy-stats", mode),
-    // Cặp có tướng này đấu từng cặp địch, chênh souls phút 15 theo phía cặp có tướng này
-    getAnalytics(`/lane-matchup-stats?hero_ids=${heroId}&group_by=enemy_hero_ids&stats=net_worth,player_damage`, mode),
-    // Từng cặp có tướng này, gộp mọi đối thủ: lọc từ bảng đi đường mọi cặp (đã có cache, dùng chung với trang chủ / Meta)
-    // thay vì gọi riêng cho từng tướng — số liệu y hệt
+    // Từng tướng gặp từng tướng địch ở cùng đường, chênh souls phút 15 theo phía cặp có tướng này
+    getAnalytics(LANE_ENEMIES, mode),
+    // Từng cặp đi đường, gộp mọi đối thủ
     getAnalytics(LANE_ALL, mode),
   ]);
   if (!Array.isArray(counter) && !Array.isArray(synergy)) return null;
@@ -78,42 +78,26 @@ async function computeMatchups(heroId: number, mode: StatsMode = "all"): Promise
   // Hiện toàn bộ (bảng có thanh cuộn), mạnh nhất trước
   const counters = [...vs].sort(byWin);
 
-  // ----- Khắc chế đi đường: chia mỗi cặp địch cho cả hai tướng, trung bình theo số trận -----
-  const lane = new Map<number, { w: number; souls: number; dmg: number; dw: number; wins: number; games: number; lw: number; ll: number }>();
-  for (const r of rows(laneVsEnemy)) {
-    const sample = n(r.sample_matches);
-    const games = n(r.matches_played);
-    // Kết quả đường của phía địch: chênh souls ~ phân phối chuẩn (giống trang Meta), hoà khi lệch dưới LANE_DRAW_SOULS
-    const nw = stat(r, "net_worth");
-    const pd = stat(r, "player_damage");
-    const diff = nw ? n(nw.diff) : n(r.net_worth_diff);
-    const sd = Math.max(1, nw ? n(nw.diff_std) : 0);
-    const eWin = nw ? normCdf((-LANE_DRAW_SOULS - diff) / sd) : 0;
-    const eLoss = nw ? 1 - normCdf((LANE_DRAW_SOULS - diff) / sd) : 0;
-    for (const e of ids(r.enemy_hero_ids)) {
-      const a = lane.get(e) ?? { w: 0, souls: 0, dmg: 0, dw: 0, wins: 0, games: 0, lw: 0, ll: 0 };
-      if (pd) {
-        a.dmg += -n(pd.diff) * sample; // đổi sang phía địch
-        a.dw += sample;
-      }
-      a.lw += eWin * sample;
-      a.ll += eLoss * sample;
-      a.w += sample;
-      a.souls += -n(r.net_worth_diff) * sample; // đổi sang phía địch
-      a.wins += games - n(r.wins);
-      a.games += games;
-      lane.set(e, a);
-    }
-  }
-  const laneAll = [...lane]
-    .map(([id, a]) => ({
-      id,
-      games: a.games,
-      win: a.wins / Math.max(1, a.games),
-      souls: a.w ? a.souls / a.w : 0,
-      lane: a.lw + a.ll > 0 ? a.lw / (a.lw + a.ll) : undefined,
-      dmg: a.dw ? a.dmg / a.dw : undefined,
-    }))
+  // ----- Khắc chế đi đường (số liệu theo phía địch nên đổi dấu các mức chênh) -----
+  const laneAll = rows(laneVsEnemy)
+    .filter((r) => ids(r.hero_ids)[0] === heroId)
+    .map((r) => {
+      const games = n(r.matches_played);
+      const souls = -n(stat(r, "net_worth")?.diff);
+      // Kết quả đường: chênh souls ~ phân phối chuẩn (giống trang Meta), hoà khi lệch dưới LANE_DRAW_SOULS
+      const sd = Math.max(1, n(stat(r, "net_worth")?.diff_std));
+      const w = 1 - normCdf((LANE_DRAW_SOULS - souls) / sd);
+      const l = normCdf((-LANE_DRAW_SOULS - souls) / sd);
+      const sampled = n(r.sample_matches) > 0;
+      return {
+        id: ids(r.enemy_hero_ids)[0] ?? 0,
+        games,
+        win: 1 - n(r.wins) / Math.max(1, games),
+        souls,
+        lane: sampled && w + l > 0 ? w / (w + l) : undefined,
+        dmg: sampled ? -n(stat(r, "player_damage")?.diff) : undefined,
+      };
+    })
     .filter(ok);
   const laneWins = laneAll.filter((r) => r.lane != null).sort(byLane);
   const laneDamage = laneAll.filter((r) => r.dmg != null).sort(byDmg);
@@ -152,7 +136,7 @@ async function computeMatchups(heroId: number, mode: StatsMode = "all"): Promise
   const laneWinDuos = laneDuoAll.filter((r) => r.lane != null).sort(byLane);
   const damageDuos = laneDuoAll.filter((r) => r.dmg != null).sort(byDmg);
 
-  const chart = (await duosP).filter((d) => d.a === heroId || d.b === heroId);
+  const chart = duos.filter((d) => d.a === heroId || d.b === heroId);
   return { counters, laneWins, laneDamage, bestDuos, laneWinDuos, damageDuos, chart };
 }
 

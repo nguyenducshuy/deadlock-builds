@@ -1,62 +1,103 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { createContext, useContext, useEffect, useRef, useState, useTransition } from "react";
+import { createContext, useCallback, useContext, useEffect, useRef, useState, useTransition } from "react";
 import { STATS_MODE_COOKIE, STATS_MODES, parseStatsMode, type StatsMode } from "@/lib/statsMode";
+import { keepStateWhile } from "./keptState";
 
-const Ctx = createContext<{ mode: StatsMode; pending: boolean; setMode: (m: StatsMode) => void; resync: () => void }>({
+const Ctx = createContext<{ mode: StatsMode; pending: boolean; setMode: (m: StatsMode) => void; showing: (m: StatsMode | null) => void }>({
   mode: "all",
   pending: false,
   setMode: () => {},
-  resync: () => {},
+  showing: () => {},
 });
+const PageCtx = createContext<StatsMode | null>(null);
 
-/** Chế độ trận đang chọn (Tất cả / Thường / Rank) cho các phần tải số liệu từ trình duyệt */
-export const useStatsMode = () => useContext(Ctx).mode;
+/** Chế độ trận của số liệu đang hiện: trang có số liệu thì theo bản trang (PageMode), còn lại theo lựa chọn của người xem */
+export function useStatsMode() {
+  const page = useContext(PageCtx);
+  const { mode } = useContext(Ctx);
+  return page ?? mode;
+}
+
+const readCookie = () => parseStatsMode(document.cookie.match(new RegExp(`(?:^|; )${STATS_MODE_COOKIE}=([^;]*)`))?.[1]);
 
 /**
- * Giữ chế độ trận cho cả trang. Đổi chế độ: ghi cookie (trang do server dựng đọc cookie này) rồi làm mới
- * trang để lấy số liệu mới; các phần tải từ trình duyệt đổi theo ngay.
+ * Chạy ngay ở đầu trang, trước khi hiện: trang dựng tĩnh chưa biết người xem chọn chế độ nào nên ghi lựa chọn (cookie) vào
+ * <html data-mode>, globals.css theo đó hiện đúng nhãn trên nút chọn, không nháy.
  */
-export function StatsModeProvider({ initial, children }: { initial: StatsMode; children: React.ReactNode }) {
+export const MODE_SCRIPT = `document.documentElement.dataset.mode=(document.cookie.match(/(?:^|; )${STATS_MODE_COOKIE}=(ranked|unranked)/)||[])[1]||"all"`;
+
+/**
+ * Giữ chế độ trận cho cả web. Mỗi trang có số liệu được dựng tĩnh sẵn 3 bản (src/app/m/[mode]), cookie quyết định nhận bản nào
+ * (next.config.ts) → đổi chế độ chỉ cần ghi cookie rồi tải bản kia, máy chủ không phải tính gì.
+ */
+export function StatsModeProvider({ children }: { children: React.ReactNode }) {
   const router = useRouter();
-  const [mode, setModeState] = useState(initial);
+  const [mode, setModeState] = useState<StatsMode>("all");
   const [pending, start] = useTransition();
-  // Trang dựng tĩnh sẵn (vd ghi chú cập nhật) không đọc được cookie lúc dựng → đọc lại trên trình duyệt
-  useEffect(() => {
-    const v = document.cookie.match(new RegExp(`(?:^|; )${STATS_MODE_COOKIE}=([^;]*)`))?.[1];
-    const m = parseStatsMode(v);
-    setModeState((cur) => (cur === m ? cur : m));
+  /** Bản trang đang hiện là của chế độ nào (null: trang không có số liệu) */
+  const page = useRef<StatsMode | null>(null);
+  const tries = useRef(0);
+
+  const show = useCallback((m: StatsMode) => {
+    document.documentElement.dataset.mode = m;
+    setModeState(m);
   }, []);
+  const reload = useCallback(() => {
+    keepStateWhile(true);
+    start(() => router.refresh());
+  }, [router]);
+
+  // Cookie là chuẩn. Trang đang hiện là bản của chế độ khác (đổi ở tab khác, bấm lùi, lần tải trước bị ngắt giữa chừng) thì tải lại,
+  // tối đa 2 lần để không lặp mãi
+  const check = useCallback(() => {
+    const want = readCookie();
+    show(want);
+    if (!page.current || page.current === want) tries.current = 0;
+    else if (tries.current++ < 2) reload();
+  }, [show, reload]);
+  const showing = useCallback(
+    (m: StatsMode | null) => {
+      page.current = m;
+      if (m) check();
+    },
+    [check],
+  );
+
+  useEffect(() => {
+    if (pending) return;
+    keepStateWhile(false);
+    check();
+  }, [pending, check]);
+  // Bấm lùi / tiến mà trình duyệt lấy nguyên trang cũ trong bộ nhớ ra
+  useEffect(() => {
+    const onShow = (e: PageTransitionEvent) => e.persisted && check();
+    window.addEventListener("pageshow", onShow);
+    return () => window.removeEventListener("pageshow", onShow);
+  }, [check]);
+
   const setMode = (m: StatsMode) => {
     if (m === mode) return;
     document.cookie = `${STATS_MODE_COOKIE}=${m}; path=/; max-age=31536000; samesite=lax`;
-    setModeState(m);
-    start(() => router.refresh());
+    show(m);
+    reload();
   };
-  const resync = () => start(() => router.refresh());
-  return <Ctx.Provider value={{ mode, pending, setMode, resync }}>{children}</Ctx.Provider>;
+  return <Ctx.Provider value={{ mode, pending, setMode, showing }}>{children}</Ctx.Provider>;
 }
 
-/**
- * Đặt trong trang có số liệu do server dựng: số liệu đang hiện (mode) khác chế độ đang chọn — vd lần làm mới bị
- * ngắt giữa chừng, hay bấm lùi về trang cũ — thì làm mới lại để lấy đúng số liệu (tối đa 2 lần, tránh lặp).
- */
-export function StatsModeSync({ mode }: { mode: StatsMode }) {
-  const ctx = useContext(Ctx);
-  const tries = useRef(0);
+/** Bọc trang có số liệu (src/app/m/[mode]/layout.tsx): báo bản trang này là của chế độ nào */
+export function PageMode({ mode, children }: { mode: StatsMode; children: React.ReactNode }) {
+  const { showing } = useContext(Ctx);
   useEffect(() => {
-    if (ctx.pending) return;
-    if (mode === ctx.mode) {
-      tries.current = 0;
-      return;
-    }
-    if (tries.current >= 2) return;
-    tries.current++;
-    ctx.resync();
-  }, [mode, ctx]);
-  return null;
+    showing(mode);
+    return () => showing(null);
+  }, [mode, showing]);
+  return <PageCtx.Provider value={mode}>{children}</PageCtx.Provider>;
 }
+
+/** Đang đổi chế độ trận (chờ tải bản trang mới) */
+export const useModePending = () => useContext(Ctx).pending;
 
 /**
  * Nút chọn chế độ trận: một nút ghi chế độ đang chọn kèm tam giác ▾, bấm mở danh sách 3 lựa chọn.
@@ -101,7 +142,12 @@ export function StatsModeSwitch({ className = "" }: { className?: string }) {
             <path d="M8 2a6 6 0 0 1 6 6" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
           </svg>
         )}
-        {cur.label}
+        {/* Cả 3 nhãn, globals.css chỉ hiện nhãn đúng với <html data-mode> (xem MODE_SCRIPT) */}
+        {STATS_MODES.map((m) => (
+          <span key={m.id} data-mode-label={m.id}>
+            {m.label}
+          </span>
+        ))}
         {/* Tam giác: nút mở danh sách (xoay ngược khi đang mở) */}
         <svg viewBox="0 0 10 6" className={`h-1.5 w-2.5 text-muted transition-transform ${open ? "rotate-180" : ""}`} aria-hidden>
           <path d="M0 0h10L5 6z" fill="currentColor" />

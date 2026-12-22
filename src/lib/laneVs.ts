@@ -1,5 +1,6 @@
 import type { StatsMode } from "./statsMode";
-import { getAnalytics, pool } from "./deadlock";
+import { pool } from "./analytics";
+import { getAnalytics } from "./deadlock";
 import { LANES } from "./lanes";
 import { LANE_DRAW_SOULS, normCdf } from "./meta";
 

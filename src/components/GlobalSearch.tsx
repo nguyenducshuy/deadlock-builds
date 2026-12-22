@@ -35,7 +35,7 @@ function loadPreview(e: SearchEntry): Promise<Item | null> {
   if (e.kind === "ability" && e.heroId != null && e.id != null) {
     let p = heroP.get(e.heroId);
     if (!p) {
-      p = fetch(`/api/heroes/${e.heroId}`)
+      p = fetch(`/api/heroes/${e.heroId}/data/all`)
         .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
         .then((d: { detail: { abilities: Item[] } }) => d.detail.abilities);
       p.catch(() => heroP.delete(e.heroId!));

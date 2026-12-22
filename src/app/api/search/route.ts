@@ -2,10 +2,11 @@ import { getHeroAbilities, getHeroes, getShopItems } from "@/lib/deadlock";
 import { getPatchList } from "@/lib/patches";
 import { itemSearchText } from "@/lib/searchText";
 import { heroPath, itemPath } from "@/lib/slug";
+import { requireData } from "@/lib/staticBuild";
 import type { Slot } from "@/lib/types";
 
 // Chỉ mục cho ô tìm kiếm chung trên thanh menu — tải khi mở ô tìm kiếm lần đầu
-export const revalidate = 3600;
+export const revalidate = 10800;
 
 export type SearchEntry = {
   kind: "hero" | "item" | "ability" | "patch";
@@ -27,8 +28,9 @@ export type SearchEntry = {
 };
 
 export async function GET() {
-  const [heroes, items, patches] = await Promise.all([getHeroes(), getShopItems(), getPatchList().catch(() => [])]);
-  const abilities = await Promise.all(heroes.map((h) => getHeroAbilities(h).then((list) => list.map((a) => ({ a, h }))).catch(() => [])));
+  const [heroes, items, patches] = await Promise.all([getHeroes(), getShopItems(), getPatchList()]);
+  const abilities = await Promise.all(heroes.map((h) => getHeroAbilities(h).then((list) => list.map((a) => ({ a, h })))));
+  await requireData({ "danh sách tướng": heroes.length, "danh sách trang bị": items.length, "kỹ năng": abilities.every((a) => a.length) });
   const out: SearchEntry[] = [
     ...heroes.map((h) => ({ kind: "hero" as const, name: h.name, sub: h.role, image: h.icon ?? h.card, href: heroPath(h.name) })),
     ...items.map((i) => ({ kind: "item" as const, name: i.name, sub: i.nameAlt, image: i.image, href: itemPath(i.name), text: itemSearchText(i), id: i.id, slot: i.slot, cost: i.cost, tier: i.tier })),

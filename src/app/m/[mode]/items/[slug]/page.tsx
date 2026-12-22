@@ -2,18 +2,22 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { HeroPatches } from "@/components/HeroPatches";
+import { HoverLink } from "@/components/HoverLink";
 import { ItemTooltip } from "@/components/ItemTooltip";
-import { StatsModeSync } from "@/components/StatsMode";
 import { getItemUsage, getShopItems, withUsage } from "@/lib/deadlock";
 import { img } from "@/lib/img";
 import { games } from "@/lib/usage";
 import { findItem, getItemHeroes } from "@/lib/itemPage";
-import { getStatsMode } from "@/lib/statsModeServer";
+import { requireData } from "@/lib/staticBuild";
+import { parseStatsMode } from "@/lib/statsMode";
 import { upgradeLine } from "@/lib/upgradeTree";
 
-// Số liệu theo chế độ trận người xem chọn (cookie) → dựng mỗi lần mở; số liệu deadlock-api vẫn cache 6 giờ
+// Trang tĩnh, dựng khi có người mở lần đầu; quá 3 giờ thì lượt mở kế tiếp làm mới ở nền
+export const dynamic = "force-static";
+export const revalidate = 10800;
+export const maxDuration = 60;
 
-type Props = { params: Promise<{ slug: string }> };
+type Props = { params: Promise<{ mode: string; slug: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const item = await findItem((await params).slug);
@@ -42,8 +46,9 @@ function Stat({ label, value, color, sub }: { label: string; value: string; colo
 export default async function ItemPage({ params }: Props) {
   const base = await findItem((await params).slug);
   if (!base) notFound();
-  const mode = await getStatsMode();
+  const mode = parseStatsMode((await params).mode);
   const [all, usage, heroes] = await Promise.all([getShopItems(), getItemUsage(undefined, mode), getItemHeroes(base.id, mode)]);
+  await requireData({ "số liệu trang bị": usage.size });
   const [item] = withUsage([base], usage, "");
   const byName = new Map(all.map((i) => [i.name, i]));
   // Dòng thẳng của món (mọi đời cần có + mọi đời nâng cấp thành) cho cây nâng cấp trong tooltip
@@ -53,7 +58,6 @@ export default async function ItemPage({ params }: Props) {
 
   return (
     <div className="space-y-6">
-      <StatsModeSync mode={mode} />
       <div>
         <Link href="/items" className="text-sm font-semibold text-gold hover:underline">
           ← Trang bị
@@ -95,7 +99,7 @@ export default async function ItemPage({ params }: Props) {
               <ol className="scroll-thin space-y-1 lg:max-h-[480px] lg:overflow-y-auto lg:pr-1">
                 {heroes.map((h, i) => (
                   <li key={h.id}>
-                    <Link href={h.href} className="grid grid-cols-[20px_32px_minmax(0,1fr)_88px_56px] items-center gap-2 rounded-lg px-1.5 py-1 hover:bg-white/[0.05]">
+                    <HoverLink href={h.href} className="grid grid-cols-[20px_32px_minmax(0,1fr)_88px_56px] items-center gap-2 rounded-lg px-1.5 py-1 hover:bg-white/[0.05]">
                       <span className="text-right text-xs font-bold text-text/40">{i + 1}</span>
                       {h.image ? <img src={img(h.image, 64)} alt="" className="h-8 w-8 rounded-md object-cover" loading="lazy" /> : <span />}
                       <span className="truncate text-sm font-semibold text-white">{h.name}</span>
@@ -111,7 +115,7 @@ export default async function ItemPage({ params }: Props) {
                       <span className="text-right text-sm font-bold" style={{ color: winColor(h.win) }}>
                         {pct(h.win)}
                       </span>
-                    </Link>
+                    </HoverLink>
                   </li>
                 ))}
               </ol>

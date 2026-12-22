@@ -1,10 +1,10 @@
 "use server";
 
-import { revalidatePath, revalidateTag } from "next/cache";
+import { revalidateTag } from "next/cache";
 import { redirect } from "next/navigation";
 import { fitBoard, layoutBoard } from "@/lib/boardFit";
 import { cleanPalette } from "@/lib/palette";
-import { BUILDS_TAG } from "@/lib/builds";
+import { BUILDS_TAG, PUBLISHED_TAG, heroBuildsTag } from "@/lib/builds";
 import { PALETTE_TAG } from "@/lib/paletteServer";
 import { createClient } from "@/lib/supabase/server";
 import { BOARD_COLS, normalizeOrder, type BuildInput, type ItemGroup } from "@/lib/types";
@@ -72,13 +72,16 @@ function sanitize(input: BuildInput) {
   };
 }
 
-function revalidateBuild(id: string, heroId: number) {
-  revalidatePath("/");
-  // Trang tướng dùng đường dẫn chữ (/heroes/lady-geist): làm mới cả nhóm trang tướng
-  revalidatePath("/heroes/[id]", "page");
-  revalidatePath(`/api/heroes/${heroId}`);
-  revalidatePath("/admin");
-  revalidateTag(BUILDS_TAG);
+/*
+ * Làm mới trang sau khi sửa: chỉ dùng revalidateTag với thẻ của đúng phần vừa đổi (xem src/lib/builds.ts).
+ * Đừng dùng revalidatePath("/"), revalidatePath("/heroes/[id]", "page") hay revalidatePath("/", "layout"): ngoài trang, Next bỏ luôn mọi số liệu
+ * deadlock-api mà các trang đó từng đọc ("layout" thì bỏ cả các file bảng ở /api/tables), người mở kế tiếp phải chờ tải lại hàng chục giây.
+ */
+
+/** Vừa sửa build của một tướng. listChanged: có build được thêm, xoá, công khai hoặc ẩn (dấu V trên ảnh tướng có thể đổi) */
+function refreshHero(heroId: number, listChanged: boolean) {
+  revalidateTag(heroBuildsTag(heroId));
+  if (listChanged) revalidateTag(PUBLISHED_TAG);
 }
 
 export async function saveBuild(input: BuildInput): Promise<Result> {
@@ -95,12 +98,10 @@ export async function saveBuild(input: BuildInput): Promise<Result> {
   } = await supabase.auth.getUser();
   if (!user) return { ok: false, error: "Phiên đăng nhập đã hết hạn, hãy đăng nhập lại." };
 
-  // Nếu đổi tướng, trang tướng cũ cũng cần làm mới
-  let previousHeroId: number | null = null;
-  if (input.id) {
-    const { data: prev } = await supabase.from("builds").select("hero_id").eq("id", input.id).maybeSingle();
-    previousHeroId = (prev?.hero_id as number | undefined) ?? null;
-  }
+  // Bản trước khi sửa: nếu đổi tướng, trang tướng cũ cũng cần làm mới
+  const { data: prev } = input.id
+    ? await supabase.from("builds").select("hero_id, is_published").eq("id", input.id).maybeSingle()
+    : { data: null };
 
   const { data, error } = input.id
     ? await supabase.from("builds").update(row).eq("id", input.id).select("id").single()
@@ -109,8 +110,9 @@ export async function saveBuild(input: BuildInput): Promise<Result> {
     return { ok: false, error: error?.message ?? "Không lưu được (kiểm tra quyền admin trong bảng admins)." };
   }
 
-  revalidateBuild(data.id, row.hero_id);
-  if (previousHeroId && previousHeroId !== row.hero_id) revalidatePath(`/api/heroes/${previousHeroId}`);
+  // Bản nháp không hiện ở trang nào của người xem: chỉ dựng lại khi trước hoặc sau khi sửa có công khai
+  const listChanged = Boolean(prev?.is_published) !== row.is_published || prev?.hero_id !== row.hero_id;
+  for (const b of [prev, row]) if (b?.is_published) refreshHero(b.hero_id, listChanged);
   return { ok: true, id: data.id };
 }
 
@@ -181,10 +183,6 @@ export async function importSuggestedBuilds(): Promise<
     const { error } = await supabase.from("builds").insert(rows);
     if (error) return { ok: false, error: `${error.message} (kiểm tra quyền admin trong bảng admins)` };
   }
-  revalidatePath("/");
-  revalidatePath("/heroes/[id]", "page");
-  revalidatePath("/admin");
-  revalidateTag(BUILDS_TAG);
   return { ok: true, created: rows.length, replaced: stale.length, heroes: Object.keys(data).length - skipped.length, skipped };
 }
 
@@ -247,13 +245,7 @@ export async function syncSuggestedBuilds(
     updated.push(String(r.title));
     heroIds.add(Number(r.hero_id));
   }
-  if (updated.length) {
-    revalidatePath("/");
-    revalidatePath("/heroes/[id]", "page");
-    for (const id of heroIds) revalidatePath(`/api/heroes/${id}`);
-    revalidatePath("/admin");
-    revalidateTag(BUILDS_TAG);
-  }
+  for (const id of heroIds) refreshHero(id, false);
   return { ok: true, updated, unchanged, unmatched };
 }
 
@@ -267,9 +259,6 @@ export async function publishSuggestedDrafts(): Promise<{ ok: true; published: n
     .or("notes.ilike.%Số liệu 30 ngày%,notes.ilike.%Số liệu từ bản%")
     .select("id");
   if (error) return { ok: false, error: error.message };
-  revalidatePath("/");
-  revalidatePath("/heroes/[id]", "page");
-  revalidatePath("/admin");
   revalidateTag(BUILDS_TAG);
   return { ok: true, published: data?.length ?? 0 };
 }
@@ -285,9 +274,7 @@ export async function setPublished(id: string, published: boolean): Promise<Resu
     .maybeSingle();
   if (error) return { ok: false, error: error.message };
   if (!data) return { ok: false, error: "Không tìm thấy build hoặc không có quyền sửa." };
-  revalidateBuild(id, data.hero_id);
-  revalidatePath("/admin");
-  revalidateTag(BUILDS_TAG);
+  refreshHero(data.hero_id, true);
   return { ok: true, id };
 }
 
@@ -303,9 +290,7 @@ export async function setRecommended(heroId: number, id: string, on: boolean): P
     const { error: e } = await supabase.from("builds").update({ title: want }).eq("id", b.id);
     if (e) return { ok: false, error: e.message };
   }
-  revalidateBuild(id, heroId);
-  revalidatePath("/admin");
-  revalidateTag(BUILDS_TAG);
+  refreshHero(heroId, false);
   return { ok: true, id };
 }
 
@@ -329,9 +314,6 @@ export async function titleCaseBuilds(): Promise<{ ok: true; changed: number } |
     if (e) return { ok: false, error: e.message };
     changed++;
   }
-  revalidatePath("/");
-  revalidatePath("/heroes/[id]", "page");
-  revalidatePath("/admin");
   revalidateTag(BUILDS_TAG);
   return { ok: true, changed };
 }
@@ -381,11 +363,7 @@ export async function fitBuildLayouts(how: "fit" | "pretty" = "fit"): Promise<{ 
     changed++;
     heroes.add(b.hero_id as number);
   }
-  revalidatePath("/");
-  revalidatePath("/heroes/[id]", "page");
-  for (const id of heroes) revalidatePath(`/api/heroes/${id}`);
-  revalidatePath("/admin");
-  revalidateTag(BUILDS_TAG);
+  for (const id of heroes) refreshHero(id, false);
   return { ok: true, changed, skipped };
 }
 
@@ -426,10 +404,6 @@ export async function restoreBuilds(
   }
   const { error } = await supabase.from("builds").upsert(clean, { onConflict: "id" });
   if (error) return { ok: false, error: `${error.message} (kiểm tra quyền admin trong bảng admins)` };
-  revalidatePath("/");
-  revalidatePath("/heroes/[id]", "page");
-  for (const id of new Set(clean.map((r) => r.hero_id))) revalidatePath(`/api/heroes/${id}`);
-  revalidatePath("/admin");
   revalidateTag(BUILDS_TAG);
   return { ok: true, restored: clean.length };
 }
@@ -441,22 +415,18 @@ export async function deleteHiddenBuilds(): Promise<{ ok: true; deleted: number 
     data: { user },
   } = await supabase.auth.getUser();
   if (!user) return { ok: false, error: "Phiên đăng nhập đã hết hạn, hãy đăng nhập lại." };
-  const { data, error } = await supabase.from("builds").delete().eq("is_published", false).select("id, hero_id");
+  const { data, error } = await supabase.from("builds").delete().eq("is_published", false).select("id");
   if (error) return { ok: false, error: `${error.message} (kiểm tra quyền admin trong bảng admins)` };
-  revalidatePath("/");
-  revalidatePath("/heroes/[id]", "page");
-  for (const id of new Set((data ?? []).map((r) => r.hero_id))) revalidatePath(`/api/heroes/${id}`);
-  revalidatePath("/admin");
-  revalidateTag(BUILDS_TAG);
+  // Build ẩn không hiện ở trang nào của người xem: không có gì phải dựng lại
   return { ok: true, deleted: data?.length ?? 0 };
 }
 
 export async function deleteBuild(id: string): Promise<Result> {
   const supabase = await createClient();
-  const { data, error } = await supabase.from("builds").delete().eq("id", id).select("id, hero_id").maybeSingle();
+  const { data, error } = await supabase.from("builds").delete().eq("id", id).select("id, hero_id, is_published").maybeSingle();
   if (error) return { ok: false, error: error.message };
   if (!data) return { ok: false, error: "Không tìm thấy build hoặc không có quyền xoá." };
-  revalidateBuild(id, data.hero_id);
+  if (data.is_published) refreshHero(data.hero_id, true);
   return { ok: true, id };
 }
 
@@ -487,7 +457,6 @@ export async function savePalette(
     };
   }
   revalidateTag(PALETTE_TAG);
-  revalidatePath("/", "layout");
   return { ok: true, changed: Object.keys(value).length };
 }
 
@@ -513,7 +482,5 @@ export async function setReviewed(id: string, on: boolean): Promise<{ ok: true; 
   const { error: e } = await supabase.from("site_settings").upsert({ key: REVIEWED_KEY, value }, { onConflict: "key" });
   if (e) return { ok: false, error: `${e.message} (kiểm tra quyền admin trong bảng admins)` };
   revalidateTag(REVIEWED_TAG);
-  revalidatePath("/");
-  revalidatePath("/heroes/[id]", "page");
   return { ok: true, ids: value.ids };
 }

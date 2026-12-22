@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { TooltipHero } from "./ItemTooltip";
 import { img } from "@/lib/img";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
@@ -109,7 +110,7 @@ function RateBoard({
 }) {
   const mode = useStatsMode();
   return (
-    <a
+    <Link
       href="/meta"
       title={`Theo ${statsModeDesc(mode)} từ bản 26-11 · bấm để xem bảng Meta`}
       className={`grid w-full grid-cols-4 gap-2 rounded-2xl bg-black/55 px-2.5 py-3 ring-1 ring-white/10 backdrop-blur-md transition hover:bg-black/70 hover:ring-white/25 sm:w-[500px] sm:gap-4 sm:px-4 lg:w-[520px] ${className}`}
@@ -155,7 +156,7 @@ function RateBoard({
         fill={(r.ban ?? 0) / 0.25}
         color={r.ban == null ? "rgba(255,255,255,0.5)" : banColor(r.ban)}
       />
-    </a>
+    </Link>
   );
 }
 

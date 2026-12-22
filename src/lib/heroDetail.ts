@@ -1,3 +1,4 @@
+import { unstable_cache } from "next/cache";
 import vi from "@/data/vi.json";
 import viExtra from "@/data/vi-extra.json";
 import { getHero, getHeroAbilities, getHeroRaw, getItemRaw, VI_NAMES } from "./deadlock";
@@ -95,14 +96,18 @@ const cells = (list: unknown[], starting: Raw, weapon: Raw, scaling: Raw = {}): 
     };
   });
 
+/** Có ảnh này không. Nhớ cả câu trả lời "không có" (cache fetch chỉ nhớ khi có), nếu không lần dựng trang nào cũng phải hỏi lại */
+const imageExists = unstable_cache(async (url: string) => (await fetch(url, { method: "HEAD", cache: "no-store" })).ok, ["image-exists-v1"], {
+  revalidate: 86400,
+});
+
 /** Ảnh tướng tách nền cỡ lớn: images/heroes/<tên>.webp (31/42 tướng có), không thì ảnh "gloat" */
 async function bigArt(images: Raw): Promise<string | null> {
   const card = str(images.icon_hero_card_webp) || str(images.icon_hero_card);
   const big = card.replace(/_card\.(webp|png)$/, ".$1");
   if (big && big !== card) {
     try {
-      const res = await fetch(big, { method: "HEAD", next: { revalidate: 86400 } });
-      if (res.ok) return big;
+      if (await imageExists(big)) return big;
     } catch {
       // dùng ảnh dự phòng
     }

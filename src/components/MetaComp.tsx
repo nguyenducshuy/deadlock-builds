@@ -4,6 +4,9 @@ import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { statsModeDesc } from "@/lib/statsMode";
 import { compact } from "@/lib/usage";
+import { DotLayer, type Dot } from "./DotLayer";
+import { useKeptState } from "./keptState";
+import { LongBody } from "./LongBody";
 import { useStatsMode } from "./StatsMode";
 import type { Comp, LanePair, PairWL, WL } from "@/lib/comp";
 import { LANES } from "@/lib/lanes";
@@ -491,7 +494,7 @@ function TeamStats({ ally, enemy, by }: { ally: number[]; enemy: number[]; by: M
 type CompData = { rows: CompRow[]; min: number };
 const MIN_OPTIONS = [100, 200, 300, 500];
 
-type CompPoint = CompRow & { win: number; pm: number; low: number; lane: number | null; avg: number | null; extra: number | null };
+type CompPoint = CompRow & { win: number };
 
 const COMP_QUADS = [
   { title: "Mạnh cuối game", sub: "Thua đường · vẫn thắng trận", color: "var(--color-q-late)" },
@@ -583,7 +586,7 @@ const COMP_TABLE_COLS: { key: CompCol; label: string; title: string; get: (r: Co
 
 /** Bảng 5 chỉ số như thẻ của sơ đồ (dưới sơ đồ đội hình): sắp xếp theo cột, bấm dòng để mở trang Tool */
 function CompTable({ list, by, onPick }: { list: CompPoint[]; by: Map<number, MetaHero>; onPick: (ids: number[]) => void }) {
-  const [sort, setSort] = useState<{ key: CompCol; dir: 1 | -1 }>({ key: "win", dir: -1 });
+  const [sort, setSort] = useKeptState<{ key: CompCol; dir: 1 | -1 }>("doihinh-xep", { key: "win", dir: -1 });
   const col = COMP_TABLE_COLS.find((c) => c.key === sort.key)!;
   const rows = useMemo(() => [...list].sort((a, b) => (col.get(a) - col.get(b)) * sort.dir), [list, col, sort.dir]);
   const p1 = (v: number) => v.toLocaleString("vi-VN", { maximumFractionDigits: 1 });
@@ -619,8 +622,12 @@ function CompTable({ list, by, onPick }: { list: CompPoint[]; by: Map<number, Me
             ))}
           </tr>
         </thead>
-        <tbody>
-          {rows.map((r, i) => {
+        {/* Một dòng: ảnh 32 + đệm 16 + viền 1 */}
+        <LongBody
+          rows={rows}
+          cols={COMP_TABLE_COLS.length + 1}
+          rowH={49}
+          row={(r, i) => {
             const diff = r.pairWin == null ? null : (r.win - r.pairWin) * 100;
             return (
               <tr
@@ -654,8 +661,8 @@ function CompTable({ list, by, onPick }: { list: CompPoint[]; by: Map<number, Me
                 </td>
               </tr>
             );
-          })}
-        </tbody>
+          }}
+        />
       </table>
     </div>
   );
@@ -667,18 +674,30 @@ function CompTable({ list, by, onPick }: { list: CompPoint[]; by: Map<number, Me
  */
 function CompScatter({ list, by, onPick }: { list: CompPoint[]; by: Map<number, MetaHero>; onPick: (ids: number[]) => void }) {
   const [focus, setFocus] = useState<CompPoint | null>(null);
-  const pts = list.filter((r) => r.lane != null);
-  const ax = niceAxis(Math.min(...pts.map((r) => r.lane!)), Math.max(...pts.map((r) => r.lane!)), 0.5);
-  const ay = niceAxis(Math.min(...pts.map((r) => r.win)), Math.max(...pts.map((r) => r.win)), 0.5);
-  const X = (v: number) => ((v - ax.a) / (ax.b - ax.a)) * 100;
-  const Y = (v: number) => 100 - ((v - ay.a) / (ay.b - ay.a)) * 100;
-  const maxM = Math.max(...pts.map((r) => r.matches), 1);
-  // Diện tích chấm tỉ lệ đúng với số trận (đường kính ∝ √trận): gấp 4 lần số trận = to gấp đôi đường kính
-  const MAX_D = 22;
-  const size = (m: number) => Math.sqrt(m / maxM) * MAX_D;
-  const quad = (r: CompPoint) => (r.win >= 0.5 ? 0 : 2) + (r.lane! >= 0.5 ? 1 : 0);
+  // Tính một lần cho mỗi bộ số liệu / bộ lọc, rê chuột không tính lại
+  const { ax, ay, X, Y, dots } = useMemo(() => {
+    const pts = list.filter((r) => r.lane != null);
+    const ax = niceAxis(Math.min(...pts.map((r) => r.lane!)), Math.max(...pts.map((r) => r.lane!)), 0.5);
+    const ay = niceAxis(Math.min(...pts.map((r) => r.win)), Math.max(...pts.map((r) => r.win)), 0.5);
+    const X = (v: number) => ((v - ax.a) / (ax.b - ax.a)) * 100;
+    const Y = (v: number) => 100 - ((v - ay.a) / (ay.b - ay.a)) * 100;
+    const maxM = Math.max(...pts.map((r) => r.matches), 1);
+    // Diện tích chấm tỉ lệ đúng với số trận (đường kính ∝ √trận): gấp 4 lần số trận = to gấp đôi đường kính
+    const MAX_D = 22;
+    const dots = pts.map(
+      (r): Dot<CompPoint> => ({
+        item: r,
+        x: X(r.lane!),
+        y: Y(r.win),
+        d: Math.sqrt(r.matches / maxM) * MAX_D,
+        color: COMP_QUADS[(r.win >= 0.5 ? 0 : 2) + (r.lane! >= 0.5 ? 1 : 0)].color,
+        opacity: 0.7,
+      }),
+    );
+    return { ax, ay, X, Y, dots };
+  }, [list]);
+  const cur = focus && dots.find((p) => p.item === focus);
   const fx = (v: number) => `${Math.round(v * 100)}%`;
-  const key = (r: CompPoint) => r.ids.join("-");
   return (
     <div className="flex gap-2">
       <div className="hidden w-12 shrink-0 pb-9 sm:block">
@@ -719,45 +738,37 @@ function CompScatter({ list, by, onPick }: { list: CompPoint[]; by: Map<number, 
           ))}
           <span className="absolute inset-y-0 border-l border-dashed border-white/25" style={{ left: `${X(0.5)}%` }} />
           <span className="absolute inset-x-0 border-t border-dashed border-white/25" style={{ top: `${Y(0.5)}%` }} />
-          {pts.map((r) => {
-            const f = focus != null && key(focus) === key(r);
-            const s = size(r.matches);
-            return (
-              <button
-                key={key(r)}
-                type="button"
-                onPointerEnter={() => setFocus(r)}
-                onPointerLeave={(e) => e.pointerType === "mouse" && setFocus(null)}
-                onFocus={() => setFocus(r)}
-                onClick={() => (f || focus == null ? onPick(r.ids) : setFocus(r))}
-                aria-label={r.ids.map((id) => by.get(id)?.name).join(", ")}
-                className={`absolute -translate-x-1/2 -translate-y-1/2 rounded-full ${f ? "z-30" : "z-10"}`}
-                style={{ left: `${X(r.lane!)}%`, top: `${Y(r.win)}%` }}
-              >
-                <span
-                  className="block rounded-full"
-                  style={{
-                    width: `calc(${s}px * var(--k))`,
-                    height: `calc(${s}px * var(--k))`,
-                    background: COMP_QUADS[quad(r)].color,
-                    opacity: f ? 1 : 0.7,
-                    // Chấm đang rê: chỉ viền trắng, không phóng to (giữ đúng tỉ lệ số trận)
-                    boxShadow: f ? "0 0 0 2px #fff, 0 0 10px rgba(255,255,255,0.6)" : "0 0 0 1px rgba(0,0,0,0.5)",
-                  }}
-                />
-              </button>
-            );
-          })}
-          {focus && focus.lane != null && (
+          <DotLayer
+            dots={dots}
+            label={`Tỉ lệ thắng theo thắng đường phút 15 của ${num(dots.length)} đội hình`}
+            onHover={setFocus}
+            // Chuột: thẻ đã hiện khi rê nên bấm là mở; màn cảm ứng: chạm lần đầu hiện thẻ, chạm lại chấm đó mới mở
+            onPick={(r, touch) => (touch && r !== focus ? setFocus(r) : onPick(r.ids))}
+          />
+          {/* Chấm đang rê: chỉ viền trắng, không phóng to (giữ đúng tỉ lệ số trận) */}
+          {cur && (
+            <span
+              className="pointer-events-none absolute z-30 -translate-x-1/2 -translate-y-1/2 rounded-full"
+              style={{
+                left: `${cur.x}%`,
+                top: `${cur.y}%`,
+                width: `calc(${cur.d}px * var(--k))`,
+                height: `calc(${cur.d}px * var(--k))`,
+                background: cur.color,
+                boxShadow: "0 0 0 2px #fff, 0 0 10px rgba(255,255,255,0.6)",
+              }}
+            />
+          )}
+          {cur && (
             <div
               className="pointer-events-none absolute z-40 hidden sm:block"
               style={{
-                left: X(focus.lane) > 55 ? undefined : `calc(${X(focus.lane)}% + 20px)`,
-                right: X(focus.lane) > 55 ? `calc(${100 - X(focus.lane)}% + 20px)` : undefined,
-                top: `clamp(8px, calc(${Y(focus.win)}% - 140px), calc(100% - 560px))`,
+                left: cur.x > 55 ? undefined : `calc(${cur.x}% + 20px)`,
+                right: cur.x > 55 ? `calc(${100 - cur.x}% + 20px)` : undefined,
+                top: `clamp(8px, calc(${cur.y}% - 140px), calc(100% - 560px))`,
               }}
             >
-              <CompCard r={focus} by={by} />
+              <CompCard r={cur.item} by={by} />
             </div>
           )}
         </div>
@@ -771,10 +782,10 @@ function CompScatter({ list, by, onPick }: { list: CompPoint[]; by: Map<number, 
             Thắng đường của các cặp trong đội (phút 15) →
           </span>
         </div>
-        {focus && (
+        {cur && (
           <div className="mt-2 space-y-2 sm:hidden">
-            <CompCard r={focus} by={by} />
-            <button type="button" className="btn btn-primary w-[300px]" onClick={() => onPick(focus.ids)}>
+            <CompCard r={cur.item} by={by} />
+            <button type="button" className="btn btn-primary w-[300px]" onClick={() => onPick(cur.item.ids)}>
               So với đội địch ở trang Tool →
             </button>
           </div>
@@ -792,16 +803,16 @@ function CompTiers({ heroes, by, onPick }: { heroes: MetaHero[]; by: Map<number,
   const statsMode = useStatsMode();
   const [data, setData] = useState<{ mode: string; v: CompData } | null>(null);
   const [error, setError] = useState(false);
-  const [inc, setInc] = useState<number[]>([]);
-  const [exc, setExc] = useState<number[]>([]);
-  const [minM, setMinM] = useState(100);
+  const [inc, setInc] = useKeptState<number[]>("doihinh-co", []);
+  const [exc, setExc] = useKeptState<number[]>("doihinh-khong", []);
+  const [minM, setMinM] = useKeptState("doihinh-tran", 100);
   const cache = useRef(new Map<string, CompData>());
   useEffect(() => {
     const hit = cache.current.get(statsMode);
     if (hit) return setData({ mode: statsMode, v: hit });
     setError(false);
     const ctl = new AbortController();
-    fetch(`/api/comp-tiers?mode=${statsMode}&v=4`, { signal: ctl.signal })
+    fetch(`/api/comp-tiers/${statsMode}`, { signal: ctl.signal })
       .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
       .then((v: CompData) => {
         cache.current.set(statsMode, v);
@@ -812,18 +823,7 @@ function CompTiers({ heroes, by, onPick }: { heroes: MetaHero[]; by: Map<number,
   }, [statsMode]);
   const d = data?.mode === statsMode ? data.v : null;
 
-  // Số liệu dẫn xuất của mọi đội hình (tính một lần mỗi lần có dữ liệu)
-  const all = useMemo(
-    () =>
-      (d?.rows ?? []).map((r) => {
-        const t = teamAvg(r.ids, by);
-        const win = r.wins / r.matches;
-        const pm = pm95(win, r.matches);
-        // Đi đường: trung bình thắng đường của các cặp trong đội khi đi chung đường (server), không phải 6 tướng lẻ
-        return { ...r, win, pm, low: win - pm, avg: t.win, extra: t.win == null ? null : (win - t.win) * 100 };
-      }),
-    [d, by],
-  );
+  const all = useMemo(() => (d?.rows ?? []).map((r): CompPoint => ({ ...r, win: r.wins / r.matches })), [d]);
   const list = useMemo(
     () => all.filter((r) => r.matches >= minM && inc.every((id) => r.ids.includes(id)) && !exc.some((id) => r.ids.includes(id))),
     [all, minM, inc, exc],
@@ -917,8 +917,6 @@ function CompTiers({ heroes, by, onPick }: { heroes: MetaHero[]; by: Map<number,
   );
 }
 
-const pm95 = (p: number, m: number) => (m > 0 ? 1.96 * Math.sqrt((p * (1 - p)) / m) : 0.5);
-
 /** Chọn tối đa 6 tướng mỗi đội: tỉ lệ thắng của đúng đội hình, các cặp đi chung, đối đầu từng tướng, chỉ số cả đội */
 /**
  * Bảng đội hình 6 tướng (tab Đội hình của Meta). Bấm một đội hình → mở trang Tool với đội hình đó ở đội bạn.
@@ -934,8 +932,8 @@ export function MetaCompTable({ heroes }: { heroes: MetaHero[] }) {
 export function MetaComp({ heroes }: { heroes: MetaHero[] }) {
   const by = useMemo(() => new Map(heroes.map((h) => [h.id, h])), [heroes]);
   const sorted = useMemo(() => [...heroes].sort((a, b) => a.name.localeCompare(b.name)), [heroes]);
-  const [sel, setSel] = useState<Record<Side, number[]>>({ ta: [], dich: [] });
-  const [active, setActive] = useState<Side>("ta");
+  const [sel, setSel] = useKeptState<Record<Side, number[]>>("tool-doi", { ta: [], dich: [] });
+  const [active, setActive] = useKeptState<Side>("tool-doi-ben", "ta");
   const [data, setData] = useState<Comp | null>(null);
   const [state, setState] = useState<"idle" | "loading" | "error">("idle");
   const cacheRef = useRef(new Map<string, Comp>());
@@ -1013,6 +1011,8 @@ export function MetaComp({ heroes }: { heroes: MetaHero[] }) {
 
   // Mở từ bảng đội hình (Meta) hoặc link: /tool?doi=1,2,3 → đội bạn có sẵn các tướng đó, chuyển sang chọn đội địch
   useEffect(() => {
+    // Vừa đổi chế độ trận: giữ đội hình đang chọn dở
+    if (selRef.current.ta.length || selRef.current.dich.length) return;
     const ids = [...new Set((new URLSearchParams(window.location.search).get("doi") ?? "").split(",").map(Number))]
       .filter((id) => by.has(id))
       .slice(0, SIZE);
@@ -1022,7 +1022,7 @@ export function MetaComp({ heroes }: { heroes: MetaHero[] }) {
     setSel(next);
     activeRef.current = "dich";
     setActive("dich");
-  }, [by]);
+  }, [by, setSel, setActive]);
 
   return (
     <div className="space-y-6">
