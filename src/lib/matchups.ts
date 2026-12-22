@@ -40,8 +40,8 @@ const n = (v: unknown) => (typeof v === "number" && Number.isFinite(v) ? v : 0);
 const ids = (v: unknown) => (Array.isArray(v) ? v.filter((x): x is number => typeof x === "number") : []);
 const rows = (v: unknown) => (Array.isArray(v) ? (v as Num[]) : []);
 
-/** Bỏ cặp ít trận (tỉ lệ dễ lệch) */
-const MIN_GAMES = 500;
+/** Bỏ cặp ít trận (tỉ lệ dễ lệch); Phantom+ ít trận hơn hẳn nên ngưỡng thấp hơn */
+const minGames = (mode: StatsMode) => (mode === "phantom" ? 100 : 500);
 
 const byWin = (a: MatchupRow, b: MatchupRow) => b.win - a.win;
 const byLane = (a: MatchupRow, b: MatchupRow) => (b.lane ?? 0) - (a.lane ?? 0) || (b.souls ?? 0) - (a.souls ?? 0);
@@ -68,7 +68,7 @@ async function computeMatchups(heroId: number, mode: StatsMode = "all"): Promise
   ]);
   if (!Array.isArray(counter) && !Array.isArray(synergy)) return null;
   const active = new Set(heroes.map((h) => h.id));
-  const ok = (r: MatchupRow) => active.has(r.id) && r.id !== heroId && r.games >= MIN_GAMES;
+  const ok = (r: MatchupRow) => active.has(r.id) && r.id !== heroId && r.games >= minGames(mode);
 
   // ----- Counter: tỉ lệ thắng của tướng địch = 1 − tỉ lệ thắng của tướng này -----
   const vs = rows(counter)

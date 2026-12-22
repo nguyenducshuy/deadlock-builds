@@ -1,4 +1,4 @@
-import { matchModeOf, type StatsMode } from "./statsMode";
+import { PHANTOM_BADGE, matchModeOf, type StatsMode } from "./statsMode";
 import type { Row } from "./tables";
 
 /** Gọi phần số liệu trận của deadlock-api: xếp hàng, thử lại, chia khoảng thời gian, cộng kết quả các khoảng */
@@ -41,6 +41,7 @@ export async function fetchAnalytics(
   const q = new URLSearchParams({ game_mode: "normal" });
   if (!path.includes("min_unix_timestamp=")) q.set("min_unix_timestamp", String(STATS_BASE));
   if (!path.includes("match_mode=")) q.set("match_mode", matchModeOf(mode));
+  if (mode === "phantom") q.set("min_average_badge", String(PHANTOM_BADGE));
   if (!path.includes("min_matches=") && MIN_MATCHES.some((e) => path.startsWith(e))) q.set("min_matches", "1");
   const url = `${ANALYTICS}${path}${path.includes("?") ? "&" : "?"}${q.toString().replace(/%2C/g, ",")}`;
   const started = Date.now();

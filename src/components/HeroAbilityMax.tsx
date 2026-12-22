@@ -124,7 +124,7 @@ export function HeroAbilityMax({ heroId, abilities }: { heroId: number; abilitie
       ) : (
         <div className={`grid gap-3 ${boards.length > 1 ? "md:grid-cols-2" : ""}`}>
           {boards.map((b, i) => (
-            <Board key={b} title={b === "ranked" ? "Đánh rank" : "Đánh thường"} data={d[i]} abilities={abilities} />
+            <Board key={b} title={b === "ranked" ? "Đánh rank" : b === "phantom" ? "Đánh rank, Phantom+" : "Đánh thường"} data={d[i]} abilities={abilities} />
           ))}
         </div>
       )}

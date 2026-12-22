@@ -354,8 +354,8 @@ export type Duo = {
   damageDiff: number;
 };
 
-import { DUO_EXTRA, DUO_MIN_MATCHES, DUO_SOULS } from "./duoConst";
-export { DUO_EXTRA, DUO_MIN_MATCHES, DUO_SOULS } from "./duoConst";
+import { DUO_EXTRA, duoMinMatches, DUO_SOULS } from "./duoConst";
+export { DUO_EXTRA, DUO_SOULS } from "./duoConst";
 
 export function duoKind(souls: number, extra: number): DuoKind {
   if (extra >= DUO_EXTRA) return souls >= DUO_SOULS ? "snowball" : "scales";
@@ -411,7 +411,7 @@ async function computeDuos(mode: StatsMode = "all"): Promise<Duo[]> {
   const slope = den ? (W * Sxy - Sx * Sy) / den : 0;
   const base = (Sy - slope * Sx) / W;
   return list
-    .filter((r) => r.m >= DUO_MIN_MATCHES)
+    .filter((r) => r.m >= duoMinMatches(mode))
     .map((r) => {
       const win = r.w / r.m;
       const extra = (win - (base + slope * r.d)) * 100;

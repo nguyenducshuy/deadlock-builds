@@ -35,14 +35,14 @@ jobs:
             case "$out" in *STALE*) sleep 5 ;; esac
           }
           for table in heroes bans items items-by-hero counters counters-lane duos duos-lane comps; do
-            for mode in all unranked ranked; do visit "/api/tables/$table/$mode"; done
+            for mode in all unranked ranked phantom; do visit "/api/tables/$table/$mode"; done
           done
           for table in games lanes lanes-by-lane lane-enemies; do
-            for mode in unranked ranked; do visit "/api/tables/$table/$mode"; done
+            for mode in unranked ranked phantom; do visit "/api/tables/$table/$mode"; done
           done
           # Chờ bảng cuối lấy xong rồi mới mở trang, để trang dựng lại bằng số liệu mới
           sleep 60
-          for mode in all unranked ranked; do
+          for mode in all unranked ranked phantom; do
             for page in "" /items /meta /tool; do visit "/m/$mode$page"; done
             visit "/api/comp-tiers/$mode"
           done
@@ -56,7 +56,7 @@ jobs:
         run: |
           visit() { curl -s -o /dev/null --max-time 90 -w "%{http_code} %header{x-vercel-cache} %{time_total}s $1\n" "$SITE$1" || true; }
           heroes=$(curl -s --retry 3 "$SITE/api/search" | jq -r '.[].heroId // empty' | sort -un)
-          for mode in unranked ranked; do
+          for mode in unranked ranked phantom; do
             for id in $heroes; do echo "/api/heroes/$id/ability-max/$mode"; done
           done > tabs.txt
           echo "Tổng số tab: $(wc -l < tabs.txt)"

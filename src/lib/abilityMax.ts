@@ -50,8 +50,8 @@ function addRow(groups: Groups, basic: number[], row: string) {
  * không đưa vào cache fetch (giới hạn 2MB).
  */
 async function loadWindow(heroId: number, mode: AbilityMaxMode, basic: number[], from: number, to: number): Promise<Groups> {
-  const path = `/ability-order-stats?hero_id=${heroId}&match_mode=${mode}&min_matches=1&min_unix_timestamp=${from}&max_unix_timestamp=${to}`;
-  const res = await fetchAnalytics(path, "all", { cache: "no-store" }, false);
+  const path = `/ability-order-stats?hero_id=${heroId}&min_matches=1&min_unix_timestamp=${from}&max_unix_timestamp=${to}`;
+  const res = await fetchAnalytics(path, mode, { cache: "no-store" }, false);
   const groups: Groups = new Map();
   // Mỗi dòng là một object phẳng (chỉ chứa mảng, không lồng object) → cắt theo cặp { }
   const reader = res.body!.pipeThrough(new TextDecoderStream()).getReader();

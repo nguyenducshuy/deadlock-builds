@@ -905,7 +905,7 @@ function CompTiers({ heroes, by, onPick }: { heroes: MetaHero[]; by: Map<number,
       ) : !d ? (
         <div className="h-40 animate-pulse rounded-xl bg-white/[0.03]" aria-busy />
       ) : !list.length ? (
-        <p className="text-sm text-text/50">Không có đội hình nào khớp bộ lọc.</p>
+        <p className="text-sm text-text/50">{all.length ? "Không có đội hình nào khớp bộ lọc." : `Chưa có đội hình 6 tướng nào đủ ${d?.min ?? 100} trận ở chế độ này.`}</p>
       ) : (
         <>
           <CompScatter list={list} by={by} onPick={onPick} />

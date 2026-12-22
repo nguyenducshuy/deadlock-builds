@@ -11,8 +11,10 @@ export const maxDuration = 60;
 const pathOf = (p: { id: string | number; mode: string }) => `/api/heroes/${p.id}/ability-max/${p.mode}`;
 
 export async function generateStaticParams() {
-  const all = (await getHeroes()).flatMap((h) => ABILITY_MAX_MODES.map((mode) => ({ id: String(h.id), mode: mode as string })));
-  return onLiveSite(all, pathOf);
+  const heroes = await getHeroes();
+  // Chép riêng từng chế độ: chế độ mới thêm chưa có trên web thì không làm các chế độ kia bị bỏ theo
+  const found = await Promise.all(ABILITY_MAX_MODES.map((mode) => onLiveSite(heroes.map((h) => ({ id: String(h.id), mode: mode as string })), pathOf)));
+  return found.flat();
 }
 
 export async function GET(_req: Request, { params }: { params: Promise<{ id: string; mode: string }> }) {

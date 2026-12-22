@@ -8,8 +8,9 @@ import { GAME_STATS, TABLES, readTable, rowsOf, tableUrl, toTable, type Row, typ
 const DAY = 86400;
 const now = () => Math.floor(Date.now() / 1000);
 
-/** Bảng đi đường cộng dồn chỉ có file cho hai chế độ này; "Tất cả" = cộng hai file lại */
-export const LANE_MODES = ["unranked", "ranked"] as const satisfies readonly StatsMode[];
+/** Bảng cộng dồn có file cho các chế độ này; "Tất cả" = cộng Thường và Rank lại (Phantom+ đã nằm trong Rank) */
+export const LANE_MODES = ["unranked", "ranked", "phantom"] as const satisfies readonly StatsMode[];
+const ALL_PARTS = ["unranked", "ranked"] as const satisfies readonly StatsMode[];
 export const LANE_TABLES = Object.keys(TABLES).filter((name) => TABLES[name].daily);
 
 // ---------- Đi đường: cộng dồn theo ngày ----------
@@ -172,6 +173,6 @@ export const makeTable = (name: string, mode: StatsMode): Promise<Table> =>
 
 /** Các dòng của một bảng để dựng trang */
 export async function tableRows(name: string, mode: StatsMode): Promise<Row[]> {
-  if (TABLES[name].daily && mode === "all") return mergeLaneRows((await Promise.all(LANE_MODES.map((m) => tableRows(name, m)))).flat());
+  if (TABLES[name].daily && mode === "all") return mergeLaneRows((await Promise.all(ALL_PARTS.map((m) => tableRows(name, m)))).flat());
   return rowsOf(building ? await makeTable(name, mode) : ((await readTable(tableUrl(name, mode))) ?? (await loadTable(name, mode))));
 }

@@ -147,7 +147,8 @@ html {
 }
 html[data-mode="all"] [data-mode-label="all"],
 html[data-mode="unranked"] [data-mode-label="unranked"],
-html[data-mode="ranked"] [data-mode-label="ranked"] {
+html[data-mode="ranked"] [data-mode-label="ranked"],
+html[data-mode="phantom"] [data-mode-label="phantom"] {
   display: inline;
 }
 

@@ -24,7 +24,7 @@ const nextConfig: NextConfig = {
     beforeFiles: MODE_PAGES.flatMap((source) => {
       const page = (mode: string) => `/m/${mode}${source === "/" ? "" : source}`;
       return [
-        ...["ranked", "unranked"].map((mode) => ({
+        ...["ranked", "unranked", "phantom"].map((mode) => ({
           source,
           has: [{ type: "cookie" as const, key: STATS_MODE_COOKIE, value: mode }],
           destination: page(mode),

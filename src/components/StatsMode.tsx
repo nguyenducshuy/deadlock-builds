@@ -26,10 +26,10 @@ const readCookie = () => parseStatsMode(document.cookie.match(new RegExp(`(?:^|;
  * Chạy ngay ở đầu trang, trước khi hiện: trang dựng tĩnh chưa biết người xem chọn chế độ nào nên ghi lựa chọn (cookie) vào
  * <html data-mode>, globals.css theo đó hiện đúng nhãn trên nút chọn, không nháy.
  */
-export const MODE_SCRIPT = `document.documentElement.dataset.mode=(document.cookie.match(/(?:^|; )${STATS_MODE_COOKIE}=(ranked|unranked)/)||[])[1]||"all"`;
+export const MODE_SCRIPT = `document.documentElement.dataset.mode=(document.cookie.match(/(?:^|; )${STATS_MODE_COOKIE}=(ranked|unranked|phantom)/)||[])[1]||"all"`;
 
 /**
- * Giữ chế độ trận cho cả web. Mỗi trang có số liệu được dựng tĩnh sẵn 3 bản (src/app/m/[mode]), cookie quyết định nhận bản nào
+ * Giữ chế độ trận cho cả web. Mỗi trang có số liệu được dựng tĩnh sẵn mỗi chế độ một bản (src/app/m/[mode]), cookie quyết định nhận bản nào
  * (next.config.ts) → đổi chế độ chỉ cần ghi cookie rồi tải bản kia, máy chủ không phải tính gì.
  */
 export function StatsModeProvider({ children }: { children: React.ReactNode }) {
@@ -142,7 +142,7 @@ export function StatsModeSwitch({ className = "" }: { className?: string }) {
             <path d="M8 2a6 6 0 0 1 6 6" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
           </svg>
         )}
-        {/* Cả 3 nhãn, globals.css chỉ hiện nhãn đúng với <html data-mode> (xem MODE_SCRIPT) */}
+        {/* Mọi nhãn, globals.css chỉ hiện nhãn đúng với <html data-mode> (xem MODE_SCRIPT) */}
         {STATS_MODES.map((m) => (
           <span key={m.id} data-mode-label={m.id}>
             {m.label}

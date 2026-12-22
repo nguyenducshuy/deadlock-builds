@@ -3,13 +3,14 @@
 import { useMemo, useRef, useState } from "react";
 import { img } from "@/lib/img";
 import { compact } from "@/lib/usage";
-import { DUO_EXTRA, DUO_MIN_MATCHES, DUO_SOULS } from "@/lib/duoConst";
+import { DUO_EXTRA, duoMinMatches, DUO_SOULS } from "@/lib/duoConst";
 import type { Duo, DuoKind, MetaHero } from "@/lib/meta";
 import { duoLaneTierOf, duoTierOf } from "@/lib/tiers";
 import { DotLayer, type Dot } from "./DotLayer";
 import { HoverLink } from "./HoverLink";
 import { useKeptState } from "./keptState";
 import { LongBody } from "./LongBody";
+import { useStatsMode } from "./StatsMode";
 import { TIER_COLOR, TierBadge } from "./TierBadge";
 
 const KIND: Record<DuoKind, { label: string; desc: string; color: string; zone?: string }> = {
@@ -526,6 +527,7 @@ function DuoScatter({
   midY: number;
   quads: [Quad, Quad, Quad, Quad];
 }) {
+  const statsMode = useStatsMode();
   const [focus, setFocus] = useState<Duo | null>(null);
   // Tính một lần cho mỗi bộ số liệu / bộ lọc, rê chuột không tính lại
   const { ax, ay, X, Y, dots } = useMemo(() => {
@@ -547,7 +549,7 @@ function DuoScatter({
             .slice(0, 10)
         : [0, 1, 2, 3].flatMap((q) =>
             duos
-              .filter((d) => quadOf(d) === q && d.matches >= 3 * DUO_MIN_MATCHES)
+              .filter((d) => quadOf(d) === q && d.matches >= 3 * duoMinMatches(statsMode))
               .sort((a, b) => far(b) - far(a))
               .slice(0, 2),
           ),
@@ -568,7 +570,7 @@ function DuoScatter({
         }),
       );
     return { ax, ay, X, Y, dots };
-  }, [duos, sel, x, y, midX, midY, quads]);
+  }, [duos, sel, x, y, midX, midY, quads, statsMode]);
   const cur = focus && dots.find((p) => p.item === focus);
 
   return (
