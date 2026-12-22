@@ -4,14 +4,13 @@ import { revalidateTag } from "next/cache";
 import { redirect } from "next/navigation";
 import { fitBoard, layoutBoard } from "@/lib/boardFit";
 import { cleanPalette } from "@/lib/palette";
-import { PUBLISHED_TAG, heroBuildsTag } from "@/lib/builds";
+import { heroBuildsTag } from "@/lib/builds";
 import { PALETTE_TAG } from "@/lib/paletteServer";
 import { createClient } from "@/lib/supabase/server";
 import { BOARD_COLS, normalizeOrder, type BuildInput, type ItemGroup } from "@/lib/types";
 import { isBoxColor } from "@/lib/boxColors";
 import { BUILD_DA_DUYET, REVIEWED_KEY, cleanReviewed } from "@/data/build-da-duyet";
 import { getHeroes } from "@/lib/deadlock";
-import { REVIEWED_TAG } from "@/lib/reviewed";
 
 type Result = { ok: true; id: string } | { ok: false; error: string };
 
@@ -78,10 +77,9 @@ function sanitize(input: BuildInput) {
  * deadlock-api mà các trang đó từng đọc ("layout" thì bỏ cả các file bảng ở /api/tables), người mở kế tiếp phải chờ tải lại hàng chục giây.
  */
 
-/** Vừa sửa build của một tướng. listChanged: có build được thêm, xoá, công khai hoặc ẩn (dấu V trên ảnh tướng có thể đổi) */
-function refreshHero(heroId: number, listChanged: boolean) {
+/** Vừa sửa build của một tướng */
+function refreshHero(heroId: number) {
   revalidateTag(heroBuildsTag(heroId));
-  if (listChanged) revalidateTag(PUBLISHED_TAG);
 }
 
 export async function saveBuild(input: BuildInput): Promise<Result> {
@@ -111,8 +109,7 @@ export async function saveBuild(input: BuildInput): Promise<Result> {
   }
 
   // Bản nháp không hiện ở trang nào của người xem: chỉ dựng lại khi trước hoặc sau khi sửa có công khai
-  const listChanged = Boolean(prev?.is_published) !== row.is_published || prev?.hero_id !== row.hero_id;
-  for (const b of [prev, row]) if (b?.is_published) refreshHero(b.hero_id, listChanged);
+  for (const b of [prev, row]) if (b?.is_published) refreshHero(b.hero_id);
   return { ok: true, id: data.id };
 }
 
@@ -245,7 +242,7 @@ export async function syncSuggestedBuilds(
     updated.push(String(r.title));
     heroIds.add(Number(r.hero_id));
   }
-  for (const id of heroIds) refreshHero(id, false);
+  for (const id of heroIds) refreshHero(id);
   return { ok: true, updated, unchanged, unmatched };
 }
 
@@ -259,7 +256,7 @@ export async function publishSuggestedDrafts(): Promise<{ ok: true; published: n
     .or("notes.ilike.%Số liệu 30 ngày%,notes.ilike.%Số liệu từ bản%")
     .select("hero_id");
   if (error) return { ok: false, error: error.message };
-  for (const id of new Set((data ?? []).map((b) => b.hero_id as number))) refreshHero(id, true);
+  for (const id of new Set((data ?? []).map((b) => b.hero_id as number))) refreshHero(id);
   return { ok: true, published: data?.length ?? 0 };
 }
 
@@ -274,7 +271,7 @@ export async function setPublished(id: string, published: boolean): Promise<Resu
     .maybeSingle();
   if (error) return { ok: false, error: error.message };
   if (!data) return { ok: false, error: "Không tìm thấy build hoặc không có quyền sửa." };
-  refreshHero(data.hero_id, true);
+  refreshHero(data.hero_id);
   return { ok: true, id };
 }
 
@@ -290,7 +287,7 @@ export async function setRecommended(heroId: number, id: string, on: boolean): P
     const { error: e } = await supabase.from("builds").update({ title: want }).eq("id", b.id);
     if (e) return { ok: false, error: e.message };
   }
-  refreshHero(heroId, false);
+  refreshHero(heroId);
   return { ok: true, id };
 }
 
@@ -316,7 +313,7 @@ export async function titleCaseBuilds(): Promise<{ ok: true; changed: number } |
     changed++;
     heroIds.add(b.hero_id as number);
   }
-  for (const id of heroIds) refreshHero(id, false);
+  for (const id of heroIds) refreshHero(id);
   return { ok: true, changed };
 }
 
@@ -365,7 +362,7 @@ export async function fitBuildLayouts(how: "fit" | "pretty" = "fit"): Promise<{ 
     changed++;
     heroes.add(b.hero_id as number);
   }
-  for (const id of heroes) refreshHero(id, false);
+  for (const id of heroes) refreshHero(id);
   return { ok: true, changed, skipped };
 }
 
@@ -410,7 +407,7 @@ export async function restoreBuilds(
   if (error) return { ok: false, error: `${error.message} (kiểm tra quyền admin trong bảng admins)` };
   const ids = new Set(clean.map((r) => r.id));
   const moved = (before ?? []).filter((b) => ids.has(b.id as string));
-  for (const id of new Set([...clean, ...moved].map((b) => b.hero_id as number))) refreshHero(id, true);
+  for (const id of new Set([...clean, ...moved].map((b) => b.hero_id as number))) refreshHero(id);
   return { ok: true, restored: clean.length };
 }
 
@@ -432,7 +429,7 @@ export async function deleteBuild(id: string): Promise<Result> {
   const { data, error } = await supabase.from("builds").delete().eq("id", id).select("id, hero_id, is_published").maybeSingle();
   if (error) return { ok: false, error: error.message };
   if (!data) return { ok: false, error: "Không tìm thấy build hoặc không có quyền xoá." };
-  if (data.is_published) refreshHero(data.hero_id, true);
+  if (data.is_published) refreshHero(data.hero_id);
   return { ok: true, id };
 }
 
@@ -467,8 +464,8 @@ export async function savePalette(
 }
 
 /**
- * Đánh dấu / bỏ đánh dấu một build "Đã duyệt" (nút trên thẻ lối build). Tướng có build công khai đã duyệt
- * thì hiện dấu V ở màn chọn tướng. Lần bấm đầu tiên: chép mọi build của các tướng trong danh sách khởi đầu.
+ * Đánh dấu / bỏ đánh dấu một build "Đã duyệt" (nút trên thẻ lối build).
+ * Lần bấm đầu tiên: chép mọi build của các tướng trong danh sách khởi đầu.
  */
 export async function setReviewed(id: string, on: boolean): Promise<{ ok: true; ids: string[] } | { ok: false; error: string }> {
   const supabase = await createClient();
@@ -487,6 +484,5 @@ export async function setReviewed(id: string, on: boolean): Promise<{ ok: true; 
   const value = { ids: [...next] };
   const { error: e } = await supabase.from("site_settings").upsert({ key: REVIEWED_KEY, value }, { onConflict: "key" });
   if (e) return { ok: false, error: `${e.message} (kiểm tra quyền admin trong bảng admins)` };
-  revalidateTag(REVIEWED_TAG);
   return { ok: true, ids: value.ids };
 }

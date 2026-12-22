@@ -28,9 +28,7 @@ export async function fetchPublishedBuilds(opts: { heroId?: number; limit?: numb
 /**
  * Thẻ cache build. Trang tĩnh nào có dùng build thì mang thẻ này; admin sửa xong gọi revalidateTag là các trang đó được dựng lại:
  * - heroBuildsTag: build của một tướng (sửa một build thì chỉ trang tướng đó phải dựng lại)
- * - PUBLISHED_TAG: có build nào được thêm / xoá / công khai / ẩn (dấu V trên ảnh tướng, file /api/reviewed)
  */
-export const PUBLISHED_TAG = "builds-published";
 export const heroBuildsTag = (heroId: number) => `builds-hero-${heroId}`;
 
 /** Build đã đăng của một tướng, giữ tới khi admin sửa. Lỗi Supabase thì ném ra */
@@ -39,16 +37,3 @@ export const getHeroBuilds = (heroId: number): Promise<Build[]> =>
     tags: [heroBuildsTag(heroId)],
     revalidate: 86400,
   })();
-
-/** Mọi build đang công khai, chỉ mã build và mã tướng */
-export const getPublishedIds = unstable_cache(
-  async (): Promise<{ id: string; hero_id: number }[]> => {
-    const db = publicClient();
-    if (!db) return [];
-    const { data, error } = await db.from("builds").select("id, hero_id").eq("is_published", true);
-    if (error) throw new Error(error.message);
-    return data ?? [];
-  },
-  ["published-ids-v1"],
-  { tags: [PUBLISHED_TAG], revalidate: 86400 },
-);
