@@ -386,8 +386,13 @@ export function HeroExplorer({
   const isMatch = (h: (typeof heroes)[number]) =>
     !q || fold([h.name, h.role, ...h.tags].join(" ")).includes(q);
   const firstMatch = q ? heroes.find(isMatch) : undefined;
+  // Build và số liệu của tướng là cho chế độ cơ bản: bỏ món riêng của Street Brawl và món Giáng Sinh của The Broker
+  // (bảng chọn món khi sửa build và tab Trang bị đều lấy từ đây)
   const heroItems = useMemo(
-    () => (items ? withUsage(items, payload.usage, `với ${hero.name}`) : null),
+    () =>
+      items
+        ? withUsage(items.filter((i) => (i.group ?? "base") === "base"), payload.usage, `với ${hero.name}`)
+        : null,
     [items, payload.usage, hero.name],
   );
   const builds = payload.builds;
