@@ -63,7 +63,7 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
               </div>
             </div>
           </header>
-          {/* Điện thoại: thanh đầu trang hết chỗ → nút chọn chế độ trận ở dòng riêng, căn phải dưới ô tìm kiếm */}
+          {/* Điện thoại: thanh đầu trang hết chỗ → nút chọn chế độ trận nổi ở góc trên phải nội dung */}
           <StatsModeRow />
           <main id="main" className="mx-auto max-w-7xl px-3 py-5 sm:px-4 sm:py-8">
             {children}

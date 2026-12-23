@@ -637,7 +637,7 @@ export function HeroExplorer({
           )}
 
           {/* --- Ảnh lớn + tên + kỹ năng + bảng chỉ số --- */}
-          <div className="relative order-1 h-[calc(100svh-330px)] min-h-[440px] sm:h-auto sm:min-h-[560px] lg:order-2 lg:min-h-0">
+          <div className="relative order-1 h-[calc(100svh-280px)] min-h-[440px] sm:h-auto sm:min-h-[560px] lg:order-2 lg:min-h-0">
             {d.art && (
               <img
                 key={d.art}
