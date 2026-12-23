@@ -398,7 +398,7 @@ function DuoTable({ duos: all, by, heroes, onPick }: { duos: Duo[]; by: Map<numb
 function HeroFilter({ heroes, value, onChange }: { heroes: MetaHero[]; value: number[]; onChange: (v: number[]) => void }) {
   const full = value.length >= 2;
   return (
-    <div className="-mx-1 flex gap-1.5 overflow-x-auto px-1 pb-1 sm:flex-wrap sm:overflow-visible">
+    <div className="flex flex-wrap gap-1.5 pb-1">
       <button
         type="button"
         onClick={() => onChange([])}
@@ -425,7 +425,7 @@ function HeroFilter({ heroes, value, onChange }: { heroes: MetaHero[]; value: nu
           </button>
         );
       })}
-      <span className="self-center whitespace-nowrap pl-1 text-[11px] text-text/45">
+      <span className="self-center pl-1 sm:whitespace-nowrap text-[11px] text-text/45">
         {value.length === 0 ? "Chọn 1 tướng để xem mọi cặp, 2 tướng để xem đúng cặp đó" : value.length === 1 ? "Chọn thêm 1 tướng để xem đúng cặp" : "Bỏ chọn một tướng để đổi"}
       </span>
     </div>

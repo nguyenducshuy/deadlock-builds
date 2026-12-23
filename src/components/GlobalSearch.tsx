@@ -169,6 +169,8 @@ export function GlobalSearch() {
   };
   const go = (e: SearchEntry) => {
     close();
+    // Đang sửa build chưa lưu (HeroBuilds) thì được quyền giữ lại trang
+    if (!window.dispatchEvent(new Event("app:leave", { cancelable: true }))) return;
     router.push(e.href);
   };
 

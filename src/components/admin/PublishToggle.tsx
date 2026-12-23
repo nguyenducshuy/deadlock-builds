@@ -21,7 +21,7 @@ export function PublishToggle({ id, published }: { id: string; published: boolea
           router.refresh();
         })
       }
-      className={`rounded px-2 py-0.5 text-xs transition hover:opacity-80 disabled:opacity-50 ${
+      className={`rounded px-2.5 py-1 text-xs font-semibold transition hover:opacity-80 disabled:opacity-50 ${
         published ? "bg-vitality/15 text-vitality" : "bg-panel-2 text-muted"
       }`}
     >

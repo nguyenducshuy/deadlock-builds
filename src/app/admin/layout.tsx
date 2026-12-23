@@ -1,7 +1,7 @@
-import Link from "next/link";
 import { redirect } from "next/navigation";
 import { hasSupabase } from "@/lib/supabase/env";
 import { createClient } from "@/lib/supabase/server";
+import { AdminNav } from "@/components/admin/AdminNav";
 import { signOut } from "./actions";
 
 export const dynamic = "force-dynamic";
@@ -26,17 +26,9 @@ export default async function AdminLayout({ children }: { children: React.ReactN
 
   const bar = (
     <div className="mb-6 flex flex-wrap items-center justify-between gap-3 rounded-lg border border-line bg-panel px-4 py-2 text-sm">
-      <div className="flex items-center gap-4">
-        <Link href="/admin" className="font-semibold text-gold">
-          Quản lý build
-        </Link>
-        <Link href="/admin/mau" className="font-semibold text-gold">
-          Bảng màu
-        </Link>
-        <span className="hidden text-muted sm:inline">Tạo và sửa build ngay trên màn tướng</span>
-      </div>
-      <div className="flex items-center gap-3 text-muted">
-        <span>{user.email}</span>
+      <AdminNav />
+      <div className="flex min-w-0 items-center gap-3 text-muted">
+        <span className="min-w-0 truncate">{user.email}</span>
         <form action={signOut}>
           <button className="btn">Đăng xuất</button>
         </form>

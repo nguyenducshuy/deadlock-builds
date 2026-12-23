@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState, useTransition } from "react";
+import { createPortal } from "react-dom";
 import { useRouter } from "next/navigation";
 import { deleteBuild, saveBuild, setRecommended, setReviewed } from "@/app/admin/actions";
 import { BUILD_DA_DUYET, REVIEWED_KEY, cleanReviewed } from "@/data/build-da-duyet";
@@ -85,6 +86,15 @@ export function HeroBuilds({
   const [pending, startTransition] = useTransition();
   const [error, setError] = useState("");
   const router = useRouter();
+  /** Bản mới nhất, để biết build có bị sửa tiếp trong lúc đang lưu không */
+  const buildsRef = useRef(builds);
+  buildsRef.current = builds;
+
+  // Link "Sửa" ở trang admin: ?build=<id> mở đúng build đó (bản nháp thì hiện khi danh sách admin tải xong)
+  useEffect(() => {
+    const id = new URLSearchParams(window.location.search).get("build");
+    if (id) setActiveId(id);
+  }, []);
   /** Admin: id các build đã duyệt (null = chưa tải) */
   const [reviewed, setReviewedIds] = useState<Set<string> | null>(null);
 
@@ -131,6 +141,13 @@ export function HeroBuilds({
     setDirty((d) => new Set(d).add(active.id));
   };
 
+  const clean = (id: string) =>
+    setDirty((d) => {
+      const n = new Set(d);
+      n.delete(id);
+      return n;
+    });
+
   const run = (fn: () => Promise<void>) =>
     startTransition(async () => {
       setError("");
@@ -141,25 +158,26 @@ export function HeroBuilds({
       }
     });
 
-  const save = (b: Build) =>
+  const save = (list: Build[]) =>
     run(async () => {
-      const res = await saveBuild({
-        id: b.id,
-        hero_id: heroId,
-        title: b.title,
-        summary: b.summary ?? "",
-        notes: b.notes ?? "",
-        item_groups: b.item_groups,
-        ability_order: b.ability_order,
-        is_published: b.is_published,
-      });
-      if (!res.ok) throw new Error(res.error);
-      setDirty((d) => {
-        const n = new Set(d);
-        n.delete(b.id);
-        return n;
-      });
+      for (const b of list) await saveOne(b);
     });
+
+  const saveOne = async (b: Build) => {
+    const res = await saveBuild({
+      id: b.id,
+      hero_id: heroId,
+      title: b.title,
+      summary: b.summary ?? "",
+      notes: b.notes ?? "",
+      item_groups: b.item_groups,
+      ability_order: b.ability_order,
+      is_published: b.is_published,
+    });
+    if (!res.ok) throw new Error(`${b.title}: ${res.error}`);
+    // Sửa tiếp trong lúc đang lưu thì vẫn là chưa lưu
+    if (buildsRef.current.find((x) => x.id === b.id) === b) clean(b.id);
+  };
 
   const add = () =>
     run(async () => {
@@ -204,14 +222,15 @@ export function HeroBuilds({
       const res = await deleteBuild(b.id);
       if (!res.ok) throw new Error(res.error);
       setBuilds((list) => list.filter((x) => x.id !== b.id));
+      clean(b.id);
       setActiveId(null);
     });
   };
 
-  // Admin: Ctrl+S lưu build đang mở; rời trang khi còn build chưa lưu thì trình duyệt hỏi lại
+  // Admin: Ctrl+S lưu mọi build đã sửa; rời trang khi còn build chưa lưu thì trình duyệt hỏi lại
   const saveRef = useRef<() => void>(() => {});
   saveRef.current = () => {
-    if (active && dirty.has(active.id) && !pending) save(active);
+    if (dirty.size && !pending) save(builds.filter((b) => dirty.has(b.id)));
   };
   useEffect(() => {
     if (!isAdmin) return;
@@ -227,14 +246,46 @@ export function HeroBuilds({
   useEffect(() => {
     if (!dirty.size) return;
     const warn = (e: BeforeUnloadEvent) => e.preventDefault();
+    // Bấm link trong trang hoặc chọn tướng khác không tải lại trang nên trình duyệt không hỏi → tự hỏi
+    const ask = () => confirm(`Còn ${dirty.size} build chưa lưu. Rời đi và bỏ các thay đổi?`);
+    // Ô tìm kiếm chung chuyển trang bằng mã, không qua link
+    const onLeave = (e: Event) => {
+      if (!ask()) e.preventDefault();
+    };
+    const onClick = (e: MouseEvent) => {
+      if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+      const t = (e.target as Element | null)?.closest?.('a[href]:not([href^="#"]):not([target="_blank"]), [data-hero][aria-pressed="false"]');
+      if (!t || ask()) return;
+      e.preventDefault();
+      e.stopPropagation();
+    };
     window.addEventListener("beforeunload", warn);
-    return () => window.removeEventListener("beforeunload", warn);
+    window.addEventListener("click", onClick, true);
+    window.addEventListener("app:leave", onLeave);
+    return () => {
+      window.removeEventListener("beforeunload", warn);
+      window.removeEventListener("click", onClick, true);
+      window.removeEventListener("app:leave", onLeave);
+    };
   }, [dirty.size]);
 
   if (!builds.length && !isAdmin) return <p className="text-sm text-muted">Chưa có build nào cho {heroName}.</p>;
 
   return (
     <div className="space-y-4">
+      {error && <p role="alert" className="rounded-lg border border-danger/40 bg-danger/10 px-3 py-2 text-sm text-danger">Lỗi: {error}</p>}
+      {/* Còn thay đổi chưa lưu: nút Lưu luôn ở đáy màn hình, khỏi cuộn lên (portal: khung bên ngoài có thể đang ẩn) */}
+      {isAdmin &&
+        dirty.size > 0 &&
+        createPortal(
+          <div className="fixed bottom-4 left-1/2 z-40 flex w-max max-w-[calc(100vw-24px)] -translate-x-1/2 items-center gap-3 rounded-xl border border-gold/40 bg-[#171b1a] py-2 pl-4 pr-2 text-sm shadow-2xl">
+            <span className={error ? "text-danger" : "text-text/80"}>{error ? "Lưu chưa được" : `${dirty.size} build chưa lưu`}</span>
+            <button type="button" className="btn btn-primary" disabled={pending} onClick={() => saveRef.current()}>
+              {pending ? "Đang lưu…" : "Lưu (Ctrl+S)"}
+            </button>
+          </div>,
+          document.body,
+        )}
       {/* Chọn lối build: thẻ to, có số thứ tự — nhiều build thì thấy ngay */}
       {(builds.length > 1 || isAdmin) && (
         <div>
@@ -243,9 +294,10 @@ export function HeroBuilds({
               <span className="rounded-full bg-gold px-2 py-0.5 text-[11px] tracking-normal text-on-gold">{builds.length}</span>
               <span>
                 lối build · <span className="sm:hidden">vuốt ngang</span>
-                <span className="hidden sm:inline">cuộn ngang</span> · bấm để chuyển
+                <span className={builds.length > 3 ? "hidden sm:inline" : "hidden"}>cuộn ngang · </span>
+                <span className="sm:hidden"> · </span>bấm để chuyển
               </span>
-              <span className="ml-auto hidden gap-1 sm:flex">
+              <span className={`ml-auto hidden gap-1 ${builds.length > 3 ? "sm:flex" : ""}`}>
                 <button type="button" onClick={() => slide(-1)} aria-label="Lối trước" className="grid h-7 w-7 place-items-center rounded-full border border-white/15 text-base text-text/80 hover:border-gold/60 hover:text-white">
                   ‹
                 </button>
@@ -360,10 +412,10 @@ export function HeroBuilds({
               >
                 {isRec(active) ? "★ Đang Khuyên dùng" : "☆ Đặt Khuyên dùng"}
               </button>
-              <button type="button" className="btn btn-primary" disabled={pending || !dirty.has(active.id)} onClick={() => save(active)}>
+              <button type="button" className="btn btn-primary" disabled={pending || !dirty.has(active.id)} onClick={() => save([active])}>
                 {pending ? "Đang lưu…" : dirty.has(active.id) ? "Lưu (Ctrl+S)" : "Đã lưu"}
               </button>
-              <button type="button" className="btn btn-danger" disabled={pending} onClick={() => remove(active)}>
+              <button type="button" className="btn btn-danger ml-auto" disabled={pending} onClick={() => remove(active)}>
                 Xoá build
               </button>
               <textarea
@@ -373,7 +425,6 @@ export function HeroBuilds({
                 value={active.summary ?? ""}
                 onChange={(e) => patch({ summary: e.target.value })}
               />
-              {error && <p className="basis-full text-sm text-danger">{error}</p>}
             </div>
           ) : (
             (active.summary || active.notes) && (
@@ -426,7 +477,7 @@ export function HeroBuilds({
             </div>
           )}
           {!isAdmin && active.notes && (
-            <div id="huong-dan">
+            <div id="huong-dan" className="scroll-mt-28 sm:scroll-mt-32">
               <h3 className="mb-2 font-display text-xl text-white">Hướng dẫn</h3>
               <div className="space-y-3 rounded-lg border border-white/10 bg-white/[0.03] p-4 leading-relaxed text-text/80 [overflow-wrap:anywhere]">
                 {active.notes.split(/\n{2,}/).map((para, i) => {

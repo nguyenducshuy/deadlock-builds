@@ -106,6 +106,11 @@ const BIG_PATCH_CHARS = 15000;
 
 // ---------------- HTML → các dòng ----------------
 
+/** Cắt ở ranh giới từ, thêm "…" */
+function clip(s: string, max: number) {
+  return s.length <= max ? s : `${s.slice(0, max).replace(/\s+\S*$/, "")}…`;
+}
+
 function decode(s: string) {
   return s
     .replace(/&nbsp;/g, " ")
@@ -524,7 +529,7 @@ async function parse(r: Raw, look: Lookup): Promise<Parsed> {
     buff: count("buff"),
     general: generalCount,
     top: topE ? { name: topE.name, image: topE.image, type: topE.type } : null,
-    snippet: firstText?.text.slice(0, 220) ?? "",
+    snippet: clip(firstText?.text ?? "", 220),
     cover: cover ? (img(cover, 640) ?? cover) : null,
     heroKeys: list.filter((e) => e.type === "hero").map((e) => e.key),
     itemKeys: list.filter((e) => e.type === "item").map((e) => e.key),

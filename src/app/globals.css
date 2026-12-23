@@ -234,6 +234,12 @@ body {
   color: var(--color-text);
   outline: none;
 }
+/* iPhone tự phóng to trang khi chạm vào ô nhập có chữ dưới 16px */
+@media (pointer: coarse) {
+  .input {
+    font-size: 16px;
+  }
+}
 .input:focus {
   border-color: var(--color-gold-dim);
 }

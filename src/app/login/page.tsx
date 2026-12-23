@@ -46,7 +46,7 @@ export default function LoginPage() {
       <h1 className="font-display text-2xl font-bold uppercase">Đăng nhập admin</h1>
       <label className="block space-y-1 text-sm">
         <span className="text-muted">Email</span>
-        <input className="input" type="email" required autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} />
+        <input className="input" type="email" required autoFocus autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} />
       </label>
       <label className="block space-y-1 text-sm">
         <span className="text-muted">Mật khẩu</span>
@@ -59,7 +59,7 @@ export default function LoginPage() {
           onChange={(e) => setPassword(e.target.value)}
         />
       </label>
-      {error && <p className="text-sm text-danger">{error}</p>}
+      {error && <p role="alert" className="text-sm text-danger">{error}</p>}
       <button className="btn btn-primary w-full" disabled={loading}>
         {loading ? "Đang đăng nhập…" : "Đăng nhập"}
       </button>

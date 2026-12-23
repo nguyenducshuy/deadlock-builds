@@ -116,7 +116,7 @@ export function ItemShop({ items: lite }: { items: Item[] }) {
     <ItemIndex.Provider value={index}>
     <div className="space-y-4">
       <div>
-        <div role="tablist" aria-label="Nhóm trang bị" className="paper flex w-fit max-w-full flex-wrap gap-1 rounded-xl p-1">
+        <div role="tablist" aria-label="Nhóm trang bị" className="paper flex w-full gap-1 rounded-xl p-1 sm:w-fit">
           {TABS.map((t) => (
             <button
               key={t.key}
@@ -124,7 +124,7 @@ export function ItemShop({ items: lite }: { items: Item[] }) {
               role="tab"
               aria-selected={tab === t.key}
               onClick={() => setTab(t.key)}
-              className={`rounded-lg px-4 py-2 text-sm font-bold transition ${tab === t.key ? "bg-gold text-on-gold" : "text-text/70 hover:bg-white/5"}`}
+              className={`flex flex-1 flex-col items-center whitespace-nowrap rounded-lg px-2 py-1.5 text-sm font-bold leading-tight transition sm:block sm:flex-none sm:px-4 sm:py-2 ${tab === t.key ? "bg-gold text-on-gold" : "text-text/70 hover:bg-white/5"}`}
             >
               {t.label}{" "}
               {/* Đang tìm / lọc: số món khớp ở từng tab, để biết món cần tìm nằm ở tab nào */}

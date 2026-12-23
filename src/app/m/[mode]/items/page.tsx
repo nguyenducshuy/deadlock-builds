@@ -23,8 +23,8 @@ export default async function ItemsPage({ params }: { params: Promise<{ mode: st
     <div className="space-y-6">
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
-          <p className="text-xs font-bold uppercase tracking-[0.2em] text-gold">Cửa hàng</p>
-          <h1 className="font-display text-4xl text-white">Trang bị</h1>
+          <h1 className="font-display text-3xl text-white sm:text-4xl">Trang bị</h1>
+          <p className="mt-1 text-sm text-text/60">Rê chuột hoặc chạm vào một món để xem chỉ số và cây nâng cấp.</p>
         </div>
       </div>
       {items.length ? <ItemShop items={withUsage(items, usage, "").map(liteItem)} /> : <LoadFailed what="danh sách trang bị" />}

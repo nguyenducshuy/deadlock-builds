@@ -879,7 +879,7 @@ function CompTiers({ heroes, by, onPick }: { heroes: MetaHero[]; by: Map<number,
             </button>
           )}
         </div>
-        <div className="-mx-1 flex gap-1.5 overflow-x-auto px-1 pb-1 sm:flex-wrap sm:overflow-visible">
+        <div className="flex flex-wrap gap-1.5 pb-1">
           {heroes.map((h) => {
             const on = inc.includes(h.id);
             const off = exc.includes(h.id);
@@ -1061,7 +1061,7 @@ export function MetaComp({ heroes }: { heroes: MetaHero[] }) {
       </div>
 
       {/* Bảng tướng: chọn vào bên đang chọn */}
-      <div className="-mx-1 flex gap-1.5 overflow-x-auto px-1 pb-1 sm:flex-wrap sm:overflow-visible">
+      <div className="flex flex-wrap gap-1.5 pb-1">
         {sorted.map((h) => {
           const mine = sel[active].includes(h.id);
           const theirs = sel[active === "ta" ? "dich" : "ta"].includes(h.id);

@@ -158,6 +158,13 @@ export function PaletteEditor({ saved }: { saved: Record<string, string> }) {
   useEffect(() => () => PALETTE_ITEMS.forEach((i) => root().removeProperty(`--color-${i.key}`)), []);
 
   const dirty = PALETTE_ITEMS.some((i) => values[i.key] !== start[i.key]);
+  // Đóng / tải lại trang khi chưa lưu: trình duyệt hỏi lại
+  useEffect(() => {
+    if (!dirty) return;
+    const warn = (e: BeforeUnloadEvent) => e.preventDefault();
+    window.addEventListener("beforeunload", warn);
+    return () => window.removeEventListener("beforeunload", warn);
+  }, [dirty]);
   const custom = PALETTE_ITEMS.filter((i) => values[i.key] !== i.def).length;
   const set = (key: string, v: string) => setValues((s) => ({ ...s, [key]: v.toLowerCase() }));
 

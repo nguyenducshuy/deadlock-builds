@@ -59,7 +59,7 @@ function RateRow({
 }) {
   return (
     <div className="min-w-0">
-      <div className="flex items-center justify-between gap-2">
+      <div className="flex min-h-4 items-center justify-between gap-2 sm:min-h-5">
         <span className="truncate text-[10px] font-bold uppercase tracking-[0.06em] text-white/55 sm:text-[11px] sm:tracking-[0.14em]">
           {/* Bảng xếp ngang: nhãn ngắn cho đủ chỗ; tên đầy đủ ở tooltip */}
           <span title={label}>{short}</span>
@@ -333,6 +333,8 @@ export function HeroExplorer({
   const select = useCallback(
     async (id: number) => {
       setPanel(null);
+      // Điện thoại / tablet: ảnh và tên tướng nằm trên lưới → cuộn lên để thấy tướng vừa chọn
+      if (!isWide()) window.scrollTo({ top: 0 });
       // Đổi đường dẫn để chia sẻ / tải lại vẫn đúng tướng
       const tile = heroes.find((h) => h.id === id);
       const path = tile ? heroPath(tile.name) : `/heroes/${id}`;
@@ -355,6 +357,7 @@ export function HeroExplorer({
   // Danh sách trang bị (nặng) chỉ tải khi cuộn gần tới khu tab (Build / Trang bị đều cần)
   const [items, setItems] = useState<Item[] | null>(null);
   const tabsRef = useRef<HTMLDivElement>(null);
+  const gridRef = useRef<HTMLDivElement>(null);
   useEffect(() => {
     const el = tabsRef.current;
     if (!el || items) return;
@@ -380,6 +383,9 @@ export function HeroExplorer({
   }, []);
 
   const q = fold(query.trim());
+  const isMatch = (h: (typeof heroes)[number]) =>
+    !q || fold([h.name, h.role, ...h.tags].join(" ")).includes(q);
+  const firstMatch = q ? heroes.find(isMatch) : undefined;
   const heroItems = useMemo(
     () => (items ? withUsage(items, payload.usage, `với ${hero.name}`) : null),
     [items, payload.usage, hero.name],
@@ -444,8 +450,9 @@ export function HeroExplorer({
     const id = window.location.hash.slice(1) as InfoTab;
     if (!INFO_TABS.includes(id)) return;
     setTab(id);
+    // instant: cuộn mượt bị ngắt giữa chừng khi trang còn đang dựng, dừng lại ở ảnh tướng
     requestAnimationFrame(() =>
-      tabsRef.current?.scrollIntoView({ block: "start" }),
+      tabsRef.current?.scrollIntoView({ behavior: "instant", block: "start" }),
     );
   }, []);
 
@@ -544,21 +551,35 @@ export function HeroExplorer({
                 aria-label="Tìm tướng"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
+                // Enter: mở luôn tướng khớp đầu tiên
+                onKeyDown={(e) => {
+                  if (e.key !== "Enter" || !firstMatch) return;
+                  e.currentTarget.blur();
+                  gridRef.current?.querySelector<HTMLElement>(`[data-hero="${firstMatch.id}"]`)?.click();
+                }}
               />
             </div>
+            {q && !firstMatch && (
+              <p className="mb-3 flex flex-wrap items-center gap-2 text-sm text-text/70" role="status">
+                Không có tướng nào khớp “{query.trim()}”.
+                <button type="button" className="font-semibold text-gold hover:underline" onClick={() => setQuery("")}>
+                  Xoá tìm kiếm
+                </button>
+              </p>
+            )}
             <div
-             
+              ref={gridRef}
               className="grid grid-cols-6 gap-1.5 sm:grid-cols-9 sm:gap-2"
             >
               {heroes.map((h) => {
-                const match =
-                  !q || fold([h.name, h.role, ...h.tags].join(" ")).includes(q);
+                const match = isMatch(h);
                 const active = h.id === hero.id;
                 const tileTier = tierBy === "lane" ? h.laneTier : h.tier;
                 return (
                   <button
                     key={h.id}
                     type="button"
+                    data-hero={h.id}
                     onClick={() => select(h.id)}
                     onPointerEnter={() => load(h.id)}
                     onFocus={() => load(h.id)}
@@ -616,7 +637,7 @@ export function HeroExplorer({
           )}
 
           {/* --- Ảnh lớn + tên + kỹ năng + bảng chỉ số --- */}
-          <div className="relative order-1 h-[calc(100svh-182px)] min-h-[440px] sm:h-auto sm:min-h-[560px] lg:order-2 lg:min-h-0">
+          <div className="relative order-1 h-[calc(100svh-330px)] min-h-[440px] sm:h-auto sm:min-h-[560px] lg:order-2 lg:min-h-0">
             {d.art && (
               <img
                 key={d.art}

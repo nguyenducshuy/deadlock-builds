@@ -1,8 +1,8 @@
 "use client";
 
-import { useRouter } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
 import { createContext, useCallback, useContext, useEffect, useRef, useState, useTransition } from "react";
-import { STATS_MODE_COOKIE, STATS_MODES, parseStatsMode, type StatsMode } from "@/lib/statsMode";
+import { STATS_MODE_COOKIE, STATS_MODES, parseStatsMode, publicPath, type StatsMode } from "@/lib/statsMode";
 import { keepStateWhile } from "./keptState";
 
 const Ctx = createContext<{ mode: StatsMode; pending: boolean; setMode: (m: StatsMode) => void; showing: (m: StatsMode | null) => void }>({
@@ -98,6 +98,17 @@ export function PageMode({ mode, children }: { mode: StatsMode; children: React.
 
 /** Đang đổi chế độ trận (chờ tải bản trang mới) */
 export const useModePending = () => useContext(Ctx).pending;
+
+/** Điện thoại: dòng riêng cho nút chọn chế độ. Trang không có số liệu theo chế độ thì bỏ cả dòng cho đỡ tốn chỗ */
+export function StatsModeRow() {
+  const path = publicPath(usePathname());
+  if (/^\/(patches|admin|login)(\/|$)/.test(path)) return null;
+  return (
+    <div className="mx-auto flex max-w-7xl justify-end px-3 pt-2 sm:hidden">
+      <StatsModeSwitch />
+    </div>
+  );
+}
 
 /**
  * Nút chọn chế độ trận: một nút ghi chế độ đang chọn kèm tam giác ▾, bấm mở danh sách 3 lựa chọn.

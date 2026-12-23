@@ -88,7 +88,7 @@ export function BackupButtons() {
       <button type="button" className="btn" disabled={pending} onClick={() => fileRef.current?.click()}>
         Khôi phục từ file…
       </button>
-      <button type="button" className="btn" disabled={pending} onClick={purgeHidden}>
+      <button type="button" className="btn btn-danger" disabled={pending} onClick={purgeHidden}>
         Xoá build đang ẩn…
       </button>
       <input
