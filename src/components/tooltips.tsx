@@ -174,7 +174,8 @@ function StatBox({ s, box, label = "text-white/90" }: { s: Stat; box: string; la
 function StatLine({ s, label = "text-white/80" }: { s: Stat; label?: string }) {
   return (
     <div className="flex items-baseline gap-1.5 text-[15px] leading-tight">
-      <PropIcon src={s.icon} className="h-3.5 w-3.5 self-center opacity-80" />
+      {/* Icon canh theo dòng đầu: nhãn dài xuống dòng (kể cả ở ô bên cạnh) thì icon không tụt xuống giữa */}
+      <PropIcon src={s.icon} className="mt-[2.4px] h-3.5 w-3.5 self-start opacity-80" />
       <span className="font-bold text-white">
         <Value v={s.value} />
       </span>
