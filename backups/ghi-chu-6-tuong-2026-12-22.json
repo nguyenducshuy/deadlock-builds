@@ -1,0 +1,1442 @@
+{
+ "taken_at": "2026-12-21T19:50:09.460Z",
+ "count": 8,
+ "builds": [
+  {
+   "id": "4f680597-1db9-404e-9604-f20dcf72a4d0",
+   "hero_id": 6,
+   "title": "Abrams Đấu Sĩ · Melee Trâu",
+   "summary": "Abrams đấu sĩ: Gặp Là Tông húc địch vào tường cho choáng, đấm và bắn shotgun ở tầm gần, Hút Sự Sống và Kháng Cự Hơn Quỷ hồi máu để trụ giữa đám đông. Ba khung Đầu, Giữa, Cuối trận, mua từ trái sang phải.",
+   "notes": "Ý đồ: Abrams đấu sĩ đứng giữa địch mà đánh. Gặp Là Tông lao vào kéo theo kẻ địch, đẩy được vào tường là choáng. Sau đó đấm và bắn shotgun ở tầm gần, Hút Sự Sống hút máu cả đám xung quanh, Kháng Cự Hơn Quỷ hồi lại một phần sát thương vừa chịu. Đồ chia ba phần: cận chiến (Melee Charge lên Crushing Fists, Lifestrike), súng tầm gần (Close Quarters lên Point Blank, Berserker) và trâu (Colossus).\n\nĐi lane: Restorative Shot và Melee Lifesteal giữ máu, bắn hay đấm lính cũng hồi. Close Quarters và Battle Vest cho shotgun đau hơn khi đổi máu. Melee Charge để húc xong là đấm mạnh luôn. Stalker giảm kháng đạn, lộ vị trí và cho chạy nhanh để đuổi.\n\nGiữa trận: Lifestrike và Point Blank là trục, một cái hồi máu theo cú đấm, một cái cho shotgun đau và làm chậm. Hunter's Aura làm địch đứng gần yếu giáp và bắn chậm. Bullet Resist Shredder ăn theo Hút Sự Sống (sát thương phép liên tục) nên địch quanh bạn luôn bị giảm kháng đạn. Warp Stone cho thêm một lần lao vào hoặc thoát ra. Spirit Resilience khi bị dồn chiêu.\n\nCuối trận: Crushing Fists cho cú đấm mạnh đủ cộng dồn là choáng. Colossus bật lúc lao vào giữa cụm. Berserker càng ăn đòn càng đau, đúng vai đứng giữa địch. Superior Duration kéo dài Hút Sự Sống và thời gian không thể cản phá của Cú Đập Chấn Động. Phantom Strike để bắt carry đứng sau khi Gặp Là Tông đang hồi.\n\nGiao tranh: Gặp Là Tông đứa đứng gần tường, bật Hút Sự Sống, đấm mạnh rồi bắn shotgun. Địch dồn cụm thì nhảy Cú Đập Chấn Động vào giữa. Carry đứng xa thì Warp Stone hoặc Phantom Strike để với tới.\n\nNâng kỹ năng: mở Kháng Cự Hơn Quỷ và lên bậc 1, mở Gặp Là Tông và lên bậc 1, mở Hút Sự Sống, Gặp Là Tông bậc 2, mở Cú Đập Chấn Động, max Gặp Là Tông. Sau đó max Cú Đập Chấn Động, max Kháng Cự Hơn Quỷ, cuối cùng max Hút Sự Sống.\nHết ô thì bán theo thứ tự: Restorative Shot, Stalker, Bullet Resist Shredder.\nKhông nên mua: món phép dồn sát thương (Boundless Spirit, Mystic Reverb), vì Abrams gây sát thương bằng đấm và súng. Món súng tầm xa (Long Range, Sharpshooter), vì shotgun chỉ đau ở tầm gần.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đầu trận",
+     "note": "Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      3862866912,
+      98582110
+     ],
+     "imbue": {},
+     "items": [
+      3862866912,
+      1342610602,
+      1437614329,
+      26002154,
+      1235347618,
+      98582110
+     ],
+     "itemNotes": {
+      "26002154": "Cú đấm mạnh kế tiếp xa hơn và đau hơn: húc Gặp Là Tông xong đấm mạnh ngay. Sau nâng lên Crushing Fists.",
+      "98582110": "Bắn ở tầm gần là tạo vết thương: địch mất máu dần, giảm kháng đạn, lộ diện xuyên tường, bạn chạy nhanh hơn để đuổi. Bán khi hết ô.",
+      "1235347618": "Kháng đạn, còn trên 65% máu thì bắn đau và nhanh hơn. Đổi máu ở lane có lợi.",
+      "1342610602": "Thêm 20% sát thương vũ khí khi đứng gần, shotgun của Abrams luôn bắn ở tầm này. Sau nâng lên Point Blank.",
+      "1437614329": "Cú cận chiến kế tiếp hồi 100 máu, đấm lính cũng hồi. Sau nâng lên Lifestrike.",
+      "3862866912": "Viên đạn kế tiếp hồi máu, trúng tướng hồi 50. Bắn lính cũng hồi, giữ máu ở lane. Bán khi hết ô."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 7,
+     "id": "mid",
+     "name": "Giữa trận",
+     "note": "Mua từ trái sang phải. Lifestrike và Point Blank là trục của lối đấu sĩ. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      2971868509
+     ],
+     "imbue": {},
+     "items": [
+      2971868509,
+      2481177645,
+      3270001687,
+      1252627263,
+      2095565695,
+      2163598980
+     ],
+     "itemNotes": {
+      "1252627263": "Nâng từ Melee Lifesteal: mỗi cú đấm làm chậm và hồi máu theo sát thương gây ra. Trục trụ lâu của lối này.",
+      "2095565695": "Nâng từ Close Quarters: thêm 50% sát thương vũ khí ở tầm gần và đạn làm chậm, địch khó chạy khỏi shotgun.",
+      "2163598980": "Kháng phép, xuống dưới nửa máu thì thêm. Đỡ cho Abrams khi bị dồn chiêu giữa đám đông.",
+      "2481177645": "Địch đứng gần bị giảm kháng đạn và tốc độ bắn, chỉ có một đứa thì gấp đôi. Vừa đánh đau hơn vừa đỡ đạn.",
+      "2971868509": "Hút Sự Sống gây sát thương phép liên tục nên địch quanh bạn bị giảm 10% kháng đạn suốt giao tranh. Bán khi hết ô.",
+      "3270001687": "Bấm để dịch chuyển thẳng 11m kèm 30% kháng đạn: thêm một lần lao vào sau Gặp Là Tông, hoặc thoát khi bị dồn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 14,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền là mua ngay, trái sang phải.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1371725689,
+      2717651715,
+      800008313,
+      1414319208,
+      2407781327
+     ],
+     "itemNotes": {
+      "800008313": "Nâng từ Melee Charge: cú đấm mạnh đau hơn, mọi cú cận chiến hồi đạn và cộng dồn giảm kháng đạn, đủ cộng dồn thì làm choáng.",
+      "1371725689": "Bấm để dịch chuyển tới một đứa, kéo nó xuống đất, làm chậm và tước vũ khí. Bắt carry đứng sau khi Gặp Là Tông đang hồi.",
+      "1414319208": "Sát thương vũ khí tăng dần khi liên tục chịu đòn. Abrams luôn đứng giữa địch nên cộng dồn đầy rất nhanh.",
+      "2407781327": "Bấm để hóa khổng lồ: thêm 35% kháng đạn và kháng phép, 30% sát thương cận chiến, làm chậm địch xung quanh. Bật khi lao vào giữa cụm.",
+      "2717651715": "Kỹ năng kéo dài hơn 28%: Hút Sự Sống hút máu lâu hơn, thời gian không thể cản phá sau Cú Đập Chấn Động cũng dài hơn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 21,
+     "id": "bulletres",
+     "name": "Chống súng",
+     "note": "Địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3491236900,
+      1250307611
+     ],
+     "itemNotes": {
+      "1250307611": "Nâng từ Enduring Speed: đứa nào bắn bạn cũng bị giảm 40% tốc độ bắn, kèm chống làm chậm.",
+      "3491236900": "Có tỉ lệ làm lệch hẳn viên đạn hoặc chặn hiệu ứng khi trúng của đạn. Đội địch toàn súng thì lên."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 3,
+     "y": 21,
+     "id": "spiritres",
+     "name": "Chống phép",
+     "note": "Địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3028234315,
+      1955841979,
+      951866250
+     ],
+     "itemNotes": {
+      "951866250": "Lần tới bị choáng, xích, trói hay câm lặng thì tự giải, kèm lá chắn và giảm 20% hồi chiêu. Không cần bấm.",
+      "1955841979": "Nâng từ Debuff Reducer: lần ăn sát thương phép lớn kế tiếp giảm 65%, đỡ được một cú dồn chiêu.",
+      "3028234315": "Bị chiêu nặng trúng là một kỹ năng ngẫu nhiên của bạn hồi nhanh thêm 4 giây."
+     }
+    },
+    {
+     "h": 7,
+     "w": 5,
+     "x": 7,
+     "y": 21,
+     "id": "cleanse",
+     "name": "Chống khống chế",
+     "note": "Bị choáng, trói, làm chậm liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3731635960,
+      1414025773,
+      1047818222,
+      3357231760
+     ],
+     "itemNotes": {
+      "1047818222": "Mọi hiệu ứng xấu ngắn lại. Rẻ, mua sớm khi bị khống chế nhiều, sau nâng lên Unstoppable hoặc Spellbreaker.",
+      "1414025773": "Lần gạt đòn kế tiếp chặn được cả chiêu lẫn trang bị của địch. Địch có chiêu lớn đoán trước được thì gạt đúng lúc.",
+      "3357231760": "Nâng từ Debuff Reducer: bấm để miễn choáng, câm lặng, trói, tước vũ khí trong 5,5 giây. Bấm trước khi lao vào, đã bị choáng thì không bấm được.",
+      "3731635960": "Bấm để xoá mọi hiệu ứng xấu trừ chiêu cuối, kèm hồi máu và tăng tốc chạy. Không bấm được khi đang bị choáng."
+     }
+    }
+   ],
+   "ability_order": [
+    2,
+    2,
+    1,
+    1,
+    0,
+    1,
+    3,
+    1,
+    3,
+    3,
+    3,
+    2,
+    2,
+    0,
+    0,
+    0
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-21T19:05:01.004575+00:00"
+  },
+  {
+   "id": "70900275-1d01-46c6-a2f4-18fe5af5ccd7",
+   "hero_id": 77,
+   "title": "★ Sát Thủ Địa Ngục Trâu Bò· AP",
+   "summary": "Apollo kiếm sĩ phép: canh nhịp Tiến Công Hoàn Hảo lao xuyên đội hình, nhát đâm hoàn hảo vừa đau vừa hồi máu, rồi chém Thời Không Phán Quyết kết liễu. Ba khung Đầu, Giữa, Cuối trận, mua từ trái sang phải.",
+   "notes": "Ý đồ: lối này xoay quanh Tiến Công Hoàn Hảo. Mỗi lượt lao tới đều đâm xuyên phía trước, thả phím đúng nhịp là nhát đâm hoàn hảo: sát thương tối đa và hồi máu theo sức mạnh phép khi trúng tướng. Cả ba món phù phép đều gắn vào chiêu này: Mystic Expansion cho lao xa hơn, Compress Cooldown cho dùng lại sớm hơn, Mystic Reverb cho hút máu và nổ lan. Phản Đòn gạt một cú đánh lớn rồi lướt tới khoá chân, Thời Không Phán Quyết kết liễu.\n\nĐi lane: Extra Spirit lên Improved Spirit và Mystic Burst để mỗi nhát đâm có thêm sát thương. Mystic Expansion gắn vào Tiến Công Hoàn Hảo ngay từ sớm. Cold Front dọn lính và làm chậm cho nhát đâm trúng. Spirit Lifesteal hồi máu theo sát thương chiêu. Enchanter's Emblem và Healbane dùng lúc đi lane rồi bán.\n\nGiữa trận: Compress Cooldown gắn vào Tiến Công Hoàn Hảo, sau nâng lên Superior Cooldown cho mọi chiêu. Tankbuster nổ thêm sát thương theo máu hiện tại. Mystic Vulnerability giảm kháng phép. Torment Pulse đốt hai đứa gần nhất khi đang lao giữa đội hình địch.\n\nCuối trận: Mystic Reverb gắn vào Tiến Công Hoàn Hảo. Boundless Spirit, Escalating Exposure và Spirit Burn dồn sát thương. Arctic Blast đóng băng cả cụm cho nhát đâm và ult. Greater Expansion và Transcendent Cooldown cho mọi chiêu xa hơn, hồi nhanh hơn.\n\nGiao tranh: Cold Front hoặc Arctic Blast giữ cụm địch, Tiến Công Hoàn Hảo lao xuyên qua, canh nhịp hoàn hảo để vừa đau vừa hồi máu. Gặp cú đánh lớn thì Phản Đòn rồi lướt tới khoá chân đứa đó. Thời Không Phán Quyết lên đứa còn dưới nửa máu. Bị dồn thì Ấn Thoát Thân nhảy lùi ra.\n\nNâng kỹ năng: mở Tiến Công Hoàn Hảo và lên bậc 1, mở Ấn Thoát Thân, mở Phản Đòn, Tiến Công Hoàn Hảo bậc 2, mở Thời Không Phán Quyết, max Tiến Công Hoàn Hảo. Sau đó Phản Đòn bậc 1, bậc 2, max Ấn Thoát Thân, max Thời Không Phán Quyết, cuối cùng Phản Đòn bậc 3.\nHết ô thì bán theo thứ tự: Enchanter's Emblem, Healbane.\nKhông nên mua: món súng (Headshot Booster, Swift Striker), vì sát thương của lối này gần hết đến từ chiêu. Món cận chiến (Melee Charge, Lifestrike), vì Apollo đánh bằng nhát đâm của chiêu chứ không bằng cú đấm.",
+   "item_groups": [
+    {
+     "h": 6,
+     "w": 10,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đầu trận",
+     "note": "Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. Mystic Expansion gắn vào Tiến Công Hoàn Hảo.",
+     "sell": [
+      3970837787,
+      2603935618
+     ],
+     "imbue": {
+      "754480263": 2
+     },
+     "items": [
+      968099481,
+      1998374645,
+      754480263,
+      7409189,
+      1976391348,
+      876563814,
+      3970837787,
+      2603935618
+     ],
+     "itemNotes": {
+      "7409189": "Nâng từ Extra Spirit: thêm sức mạnh phép cho cả sát thương lẫn lượng hồi máu của nhát đâm. Sau nâng lên Boundless Spirit.",
+      "754480263": "Gắn vào Tiến Công Hoàn Hảo: tầm và bán kính thêm 20%, lao xa hơn, đâm trúng nhiều đứa hơn. Sau nâng lên Greater Expansion.",
+      "876563814": "Hút 15% máu từ sát thương chiêu, lao vào giữa địch vẫn trụ được.",
+      "968099481": "Sức mạnh phép rẻ đầu trận. Sau nâng lên Improved Spirit.",
+      "1976391348": "Bấm để tung luồng băng làm chậm 48%: dọn lính ở lane và giữ địch đứng yên cho nhát đâm. Sau nâng lên Arctic Blast.",
+      "1998374645": "Chiêu gây trên 80 sát thương được nổ thêm 40 sát thương, nhát đâm hoàn hảo kích dễ. Sau nâng lên Tankbuster.",
+      "2603935618": "Sát thương phép giảm 35% hồi máu của địch; hạ được đứa đang dính thì bạn hồi nhiều máu. Bán khi hết ô.",
+      "3970837787": "Còn trên 65% máu thì thêm sức mạnh phép và giảm hồi chiêu, hợp lúc đi lane còn nhiều máu. Bán khi hết ô."
+     }
+    },
+    {
+     "h": 7,
+     "w": 8,
+     "x": 0,
+     "y": 6,
+     "id": "mid",
+     "name": "Giữa trận",
+     "note": "Mua từ trái sang phải. Compress Cooldown gắn vào Tiến Công Hoàn Hảo.",
+     "sell": [],
+     "imbue": {
+      "380806748": 2
+     },
+     "items": [
+      380806748,
+      395944548,
+      2121044373,
+      3261353684,
+      2081037738
+     ],
+     "itemNotes": {
+      "380806748": "Gắn vào Tiến Công Hoàn Hảo: giảm 18% hồi chiêu, lao vào được nhiều lần hơn. Sau nâng lên Superior Cooldown.",
+      "395944548": "Định kỳ đốt hai kẻ địch gần nhất. Apollo lao vào giữa đội hình nên lúc nào cũng có mục tiêu.",
+      "2081037738": "Sát thương phép giảm 8% kháng phép của địch. Sau nâng lên Escalating Exposure.",
+      "2121044373": "Nâng từ Mystic Burst: chiêu gây trên 165 sát thương nổ thêm sát thương theo máu hiện tại, bỏ qua kháng phép. Đánh tướng trâu rất đau.",
+      "3261353684": "Nâng từ Compress Cooldown: mọi kỹ năng hồi nhanh hơn 20%, không chỉ riêng Tiến Công Hoàn Hảo."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 13,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền là mua ngay, trái sang phải. Mystic Reverb gắn vào Tiến Công Hoàn Hảo.",
+     "sell": [],
+     "imbue": {
+      "3577481646": 2
+     },
+     "items": [
+      2519598785,
+      343572757,
+      3812615317,
+      3577481646,
+      1193964439,
+      915014646,
+      3005970438
+     ],
+     "itemNotes": {
+      "343572757": "Dồn đủ sát thương phép lên một đứa trong 5 giây là nổ và thiêu đốt, kèm giảm hồi máu. Một lượt Tiến Công Hoàn Hảo là đủ kích.",
+      "915014646": "Nâng từ Superior Cooldown: giảm hồi chiêu cả kỹ năng lẫn trang bị.",
+      "1193964439": "Nâng từ Mystic Expansion: mọi kỹ năng và trang bị xa hơn 30%, cả Arctic Blast lẫn ult.",
+      "2519598785": "Nâng từ Improved Spirit: thêm 15% sức mạnh phép, nhát đâm và ult đều đau hơn, hồi máu cũng nhiều hơn.",
+      "3005970438": "Nâng từ Mystic Vulnerability: mỗi lần gây sát thương phép là đứa đó ăn chiêu sau đau hơn, lượt đâm liên tiếp cộng dồn rất nhanh.",
+      "3577481646": "Gắn vào Tiến Công Hoàn Hảo: thêm 22% hút máu, làm chậm mục tiêu và nổ lan 50% sát thương lên địch xung quanh.",
+      "3812615317": "Nâng từ Cold Front: đóng băng cả vùng 1 giây rồi làm chậm, địch đứng yên cho nhát đâm hoàn hảo và Thời Không Phán Quyết."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 20,
+     "id": "bulletres",
+     "name": "Chống súng",
+     "note": "Địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1250307611,
+      2533252781
+     ],
+     "itemNotes": {
+      "1250307611": "Nâng từ Enduring Speed: đứa nào bắn bạn cũng bị giảm 40% tốc độ bắn, kèm chống làm chậm.",
+      "2533252781": "Bấm để miễn nhiễm sát thương trong chốc lát, sau đó thêm kháng phép, tốc chạy và sức mạnh phép. Dùng để né cú dồn sát thương."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 4,
+     "y": 20,
+     "id": "spiritres",
+     "name": "Chống phép",
+     "note": "Địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3028234315,
+      1955841979
+     ],
+     "itemNotes": {
+      "1955841979": "Nâng từ Debuff Reducer: lần ăn sát thương phép lớn kế tiếp giảm 65%, đỡ được một cú dồn chiêu.",
+      "3028234315": "Bị chiêu nặng trúng là một kỹ năng ngẫu nhiên của bạn hồi nhanh thêm 4 giây."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 8,
+     "y": 20,
+     "id": "cleanse",
+     "name": "Chống khống chế",
+     "note": "Bị choáng, trói, làm chậm liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3731635960,
+      1047818222,
+      951866250,
+      3357231760
+     ],
+     "itemNotes": {
+      "951866250": "Lần tới bị choáng, xích, trói hay câm lặng thì tự giải, kèm lá chắn và giảm 20% hồi chiêu. Không cần bấm.",
+      "1047818222": "Mọi hiệu ứng xấu ngắn lại. Rẻ, mua sớm khi bị khống chế nhiều, sau nâng lên Unstoppable hoặc Spellbreaker.",
+      "3357231760": "Nâng từ Debuff Reducer: bấm để miễn choáng, câm lặng, trói, tước vũ khí trong 5,5 giây. Bấm trước khi lao vào, đã bị choáng thì không bấm được.",
+      "3731635960": "Bấm để xoá mọi hiệu ứng xấu trừ chiêu cuối, kèm hồi máu và tăng tốc chạy. Không bấm được khi đang bị choáng."
+     }
+    }
+   ],
+   "ability_order": [
+    2,
+    2,
+    0,
+    1,
+    2,
+    3,
+    2,
+    1,
+    1,
+    0,
+    0,
+    0,
+    3,
+    3,
+    3,
+    1
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-21T19:11:54.734485+00:00"
+  },
+  {
+   "id": "1872d120-22e2-406b-871b-5dbe0bb908b5",
+   "hero_id": 88,
+   "title": "Baba Phép · AP",
+   "summary": "Baba phép chân dài: bật Bà Ngoại Chân Dài lao vào dậm đất hất tung, Sợi Chỉ Hút Hồn cướp phép cho đạn, ném Trà đốt và câm lặng, rải bánh mì cho bầy bồ câu dọn giao tranh. Ba khung Đầu, Giữa, Cuối trận, mua từ trái sang phải.",
+   "notes": "Ý đồ: Baba đánh ở tầm gần và tầm trung bằng Bà Ngoại Chân Dài. Bật chân dài là chạy nhanh, nhảy cao, thêm kháng hiệu ứng xấu và kháng cận chiến; đánh nhẹ là đá văng, đánh mạnh là dậm đất hất tung. Cả ba món phù phép đều gắn vào chiêu này để đứng chân dài lâu hơn, bật lại sớm hơn, dậm trúng rộng hơn. Sợi Chỉ Hút Hồn cướp sức mạnh phép của địch, giữ được thì mỗi viên đạn gây thêm sát thương phép. Trà và bồ câu lo giao tranh đông người.\n\nĐi lane: Extra Charge cho Sợi Chỉ Hút Hồn thêm lượt. Spirit Strike cho cú đá và cú dậm thêm sát thương phép. Grit lên Weapon Shielding đỡ đạn lúc đổi máu. Reactive Barrier khi lane bị khống chế. Mystic Expansion gắn vào Bà Ngoại Chân Dài. Torment Pulse đốt khi đứng gần. Healbane cắt hồi máu của địch.\n\nGiữa trận: Duration Extender và Compress Cooldown gắn vào Bà Ngoại Chân Dài, sau nâng lên Superior Duration và Superior Cooldown cho mọi chiêu. Spirit Snatch cướp phép bằng cú đá. Mystic Vulnerability giảm kháng phép, Trà đốt liên tục nên giữ hiệu ứng suốt. Greater Expansion cho vùng Trà và bãi bánh mì rộng hơn. Bullet Resilience khi bị bắn dồn.\n\nCuối trận: Escalating Exposure, Boundless Spirit và Spirit Burn dồn sát thương phép. Rapid Recharge cho Sợi Chỉ Hút Hồn ném liên tục. Transcendent Cooldown giảm hồi chiêu cả trang bị. Diviner's Kevlar cho lá chắn lớn lúc niệm Cho Chim Ăn. Indomitable tự giải khống chế.\n\nGiao tranh: bật chân dài, ném Sợi Chỉ Hút Hồn cướp phép, ném Trà vào cụm. Nhảy vào dậm đất hất tung, đá văng đứa đang áp sát đồng đội. Địch đã bị làm chậm và dồn cụm thì Cho Chim Ăn.\n\nNâng kỹ năng: mở Sợi Chỉ Hút Hồn và lên bậc 1, mở Bà Ngoại Chân Dài, mở Trà Của Baba, Sợi Chỉ Hút Hồn bậc 2, Bà Ngoại Chân Dài bậc 1, mở Cho Chim Ăn, Bà Ngoại Chân Dài bậc 2, max Sợi Chỉ Hút Hồn. Sau đó Trà bậc 1, bậc 2, Cho Chim Ăn bậc 1, max Bà Ngoại Chân Dài, max Trà, cuối cùng max Cho Chim Ăn.\nHết ô thì bán theo thứ tự: Weapon Shielding.\nKhông nên mua: món súng thuần (Headshot Booster, Swift Striker), vì đạn của Baba mạnh lên nhờ sức mạnh phép cướp từ Sợi Chỉ Hút Hồn chứ không nhờ đồ súng.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đầu trận",
+     "note": "Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô. Mystic Expansion gắn vào Bà Ngoại Chân Dài.",
+     "sell": [
+      805079544
+     ],
+     "imbue": {
+      "754480263": 1
+     },
+     "items": [
+      3776945997,
+      465043967,
+      1672893796,
+      754480263,
+      805079544,
+      395944548,
+      1644605047,
+      2603935618
+     ],
+     "itemNotes": {
+      "395944548": "Định kỳ đốt hai kẻ địch gần nhất. Đứng chân dài giữa địch là lúc nào cũng có mục tiêu.",
+      "465043967": "Cú đá và cú dậm đất trúng tướng gây thêm sát thương phép và giảm kháng phép. Sau nâng lên Spirit Snatch.",
+      "754480263": "Gắn vào Bà Ngoại Chân Dài: tầm và bán kính thêm 20%, cú dậm đất hất tung trúng nhiều đứa hơn. Sau nâng lên Greater Expansion.",
+      "805079544": "Nâng từ Grit: bị bắn dồn là tự có lá chắn 300, kèm kháng đạn. Bán khi hết ô.",
+      "1644605047": "Bị choáng, xích, trói, ngủ hay câm lặng là có lá chắn 325. Sau nâng lên Indomitable.",
+      "1672893796": "Bấm để có lá chắn 200 trong chốc lát, đỡ một pha đổi máu ở lane. Sau nâng lên Weapon Shielding.",
+      "2603935618": "Sát thương phép của Trà, Sợi Chỉ và bồ câu giảm 35% hồi máu của địch; hạ được đứa đang dính thì bạn hồi nhiều máu.",
+      "3776945997": "Thêm 1 lượt dùng cho kỹ năng có lượt (Sợi Chỉ Hút Hồn), cướp phép được nhiều lần hơn. Sau nâng lên Rapid Recharge."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 7,
+     "id": "mid",
+     "name": "Giữa trận",
+     "note": "Mua từ trái sang phải. Duration Extender và Compress Cooldown gắn vào Bà Ngoại Chân Dài.",
+     "sell": [],
+     "imbue": {
+      "380806748": 1,
+      "2951612397": 1
+     },
+     "items": [
+      2951612397,
+      3190916303,
+      380806748,
+      2081037738,
+      2717651715,
+      3261353684,
+      1193964439,
+      3140772621
+     ],
+     "itemNotes": {
+      "380806748": "Gắn vào Bà Ngoại Chân Dài: giảm 18% hồi chiêu, bật lại chân dài sớm hơn. Sau nâng lên Superior Cooldown.",
+      "1193964439": "Nâng từ Mystic Expansion: mọi kỹ năng và trang bị xa hơn 30%, vùng Trà và bãi bánh mì rộng hơn.",
+      "2081037738": "Sát thương phép giảm 8% kháng phép của địch, Trà đốt liên tục nên giữ hiệu ứng suốt. Sau nâng lên Escalating Exposure.",
+      "2717651715": "Nâng từ Duration Extender: mọi kỹ năng và trang bị kéo dài hơn 28%, cả vùng Trà lẫn chân dài.",
+      "2951612397": "Gắn vào Bà Ngoại Chân Dài: đứng chân dài lâu hơn 22%, giữ tốc chạy và kháng lâu hơn. Sau nâng lên Superior Duration.",
+      "3140772621": "Kháng đạn, xuống dưới nửa máu thì thêm kháng đạn. Đứng chân dài giữa địch hay bị bắn dồn.",
+      "3190916303": "Nâng từ Spirit Strike: mỗi cú đá, cú dậm cướp kháng phép và sức mạnh phép của địch.",
+      "3261353684": "Nâng từ Compress Cooldown: mọi kỹ năng hồi nhanh hơn 20%."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 14,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền là mua ngay, trái sang phải.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3005970438,
+      787198704,
+      951866250,
+      915014646,
+      2519598785,
+      343572757,
+      2820116164
+     ],
+     "itemNotes": {
+      "343572757": "Dồn đủ sát thương phép lên một đứa trong 5 giây là nổ và thiêu đốt, kèm giảm hồi máu.",
+      "787198704": "Nâng từ Extra Charge: thêm 2 lượt và lượt hồi nhanh hơn 30%, Sợi Chỉ Hút Hồn ném liên tục.",
+      "915014646": "Nâng từ Superior Cooldown: giảm hồi chiêu cả kỹ năng lẫn trang bị.",
+      "951866250": "Nâng từ Reactive Barrier: lần tới bị choáng, xích, trói hay câm lặng thì tự giải, kèm lá chắn và giảm 20% hồi chiêu.",
+      "2519598785": "Thêm 15% sức mạnh phép: Trà, bồ câu và viên đạn mang phép cướp được đều đau hơn.",
+      "2820116164": "Bật Cho Chim Ăn là có lá chắn 1.000 và thêm 40 sức mạnh phép, đứng niệm phép giữa giao tranh an toàn hơn.",
+      "3005970438": "Nâng từ Mystic Vulnerability: mỗi lần gây sát thương phép là chiêu sau lên đứa đó đau hơn, Trà đốt cộng dồn rất nhanh."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 21,
+     "id": "bulletres",
+     "name": "Chống súng",
+     "note": "Địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1250307611,
+      3491236900
+     ],
+     "itemNotes": {
+      "1250307611": "Nâng từ Enduring Speed: đứa nào bắn bạn cũng bị giảm 40% tốc độ bắn, kèm chống làm chậm.",
+      "3491236900": "Có tỉ lệ làm lệch hẳn viên đạn hoặc chặn hiệu ứng khi trúng của đạn. Đội địch toàn súng thì lên."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 4,
+     "y": 21,
+     "id": "spiritres",
+     "name": "Chống phép",
+     "note": "Địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1955841979,
+      3028234315
+     ],
+     "itemNotes": {
+      "1955841979": "Nâng từ Debuff Reducer: lần ăn sát thương phép lớn kế tiếp giảm 65%, đỡ được một cú dồn chiêu.",
+      "3028234315": "Bị chiêu nặng trúng là một kỹ năng ngẫu nhiên của bạn hồi nhanh thêm 4 giây."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 8,
+     "y": 21,
+     "id": "cleanse",
+     "name": "Chống khống chế",
+     "note": "Bị choáng, trói, làm chậm liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1047818222,
+      3357231760
+     ],
+     "itemNotes": {
+      "1047818222": "Mọi hiệu ứng xấu ngắn lại. Rẻ, mua sớm khi bị khống chế nhiều, sau nâng lên Unstoppable hoặc Spellbreaker.",
+      "3357231760": "Nâng từ Debuff Reducer: bấm để miễn choáng, câm lặng, trói, tước vũ khí trong 5,5 giây. Bấm trước khi lao vào, đã bị choáng thì không bấm được."
+     }
+    }
+   ],
+   "ability_order": [
+    0,
+    0,
+    1,
+    2,
+    0,
+    1,
+    3,
+    1,
+    0,
+    2,
+    2,
+    3,
+    1,
+    2,
+    3,
+    3
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-21T19:23:59.424958+00:00"
+  },
+  {
+   "id": "770d4b5f-429a-4dea-bcd8-801eda49ec94",
+   "hero_id": 15,
+   "title": "★ Bebop Bom Phép · AP Burst",
+   "summary": "Bebop bom: móc địch về, dán Bom Dính rồi đấm hất lên cho bom nổ. Bom trúng tướng càng nhiều thì càng đau vĩnh viễn. Ba khung Đầu, Giữa, Cuối trận, mua từ trái sang phải.",
+   "notes": "Ý đồ: Bebop bom lấy Bom Dính làm nguồn sát thương chính. Móc Câu Gắp Địch kéo một đứa về, dán Bom Dính, Cú Đấm Bộc Phá hất nó lên rồi bom nổ. Mỗi lần bom trúng hoặc hạ gục tướng, Bom Dính được cộng sát thương vĩnh viễn, nên càng dán trúng nhiều càng mạnh. Ba món phù phép đều gắn vào Bom Dính để dán liên tục và nổ lan.\n\nĐi lane: Mystic Burst để mỗi trái bom nổ thêm. Spirit Strike cho cú đấm thường sau khi móc về. Sprint Boots lên Trophy Collector: hạ gục và hỗ trợ cho thêm tốc chạy, tầm chiêu (Móc Câu xa hơn) và linh hồn. Extra Spirit lên Improved Spirit. Enchanter's Emblem lúc còn nhiều máu.\n\nGiữa trận: Compress Cooldown gắn vào Bom Dính, sau nâng lên Superior Cooldown. Echo Shard cũng gắn vào Bom Dính: bấm là làm mới hồi chiêu bom, dán liền hai trái. Tankbuster nổ thêm theo máu hiện tại. Spirit Snatch cướp phép bằng cú đấm. Enduring Speed để vào tầm Móc Câu.\n\nCuối trận: Mystic Reverb gắn vào Bom Dính cho bom nổ lan, làm chậm và hút máu. Boundless Spirit, Spirit Burn và Escalating Exposure dồn sát thương. Transcendent Cooldown cho cả Echo Shard quay lại nhanh.\n\nGiao tranh: đứng sau tường chờ Móc Câu. Móc trúng đứa đứng lẻ hoặc carry thì dán Bom Dính, bấm Echo Shard dán thêm trái nữa, Cú Đấm Bộc Phá hất lên. Địch dồn cụm và bị làm chậm thì Tia Năng Lượng Tối Thượng quét cả đám.\n\nNâng kỹ năng: mở Bom Dính và lên bậc 1, mở Móc Câu Gắp Địch, mở Cú Đấm Bộc Phá, Bom Dính bậc 2, Cú Đấm Bộc Phá bậc 1, mở Tia Năng Lượng Tối Thượng. Sau đó max Móc Câu Gắp Địch, max Tia Năng Lượng Tối Thượng, Bom Dính bậc 3, cuối cùng max Cú Đấm Bộc Phá.\nHết ô thì bán theo thứ tự: Enchanter's Emblem.\nKhông nên mua: món súng (Headshot Booster, Headhunter), vì lối bom gây sát thương bằng chiêu. Đồ súng để cho lối Súng Móc.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đầu trận",
+     "note": "Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      3399065363,
+      3970837787
+     ],
+     "imbue": {},
+     "items": [
+      1998374645,
+      465043967,
+      3399065363,
+      3074274290,
+      968099481,
+      7409189,
+      3970837787
+     ],
+     "itemNotes": {
+      "7409189": "Nâng từ Extra Spirit: thêm sức mạnh phép cho Bom Dính và Tia Năng Lượng Tối Thượng. Sau nâng lên Boundless Spirit.",
+      "465043967": "Móc về xong đấm thường: thêm sát thương phép và giảm kháng phép cho bom nổ đau hơn. Sau nâng lên Spirit Snatch.",
+      "968099481": "Sức mạnh phép rẻ đầu trận. Sau nâng lên Improved Spirit.",
+      "1998374645": "Chiêu gây trên 80 sát thương nổ thêm 40 sát thương, trái Bom Dính nào cũng kích. Sau nâng lên Tankbuster.",
+      "3074274290": "Nâng từ Sprint Boots: mỗi lần hạ gục hay hỗ trợ là thêm tốc chạy, tầm kỹ năng và linh hồn, giữ cả khi chết. Móc Câu cũng xa thêm.",
+      "3399065363": "Chạy nước rút nhanh hơn để đi gank sớm. Sau nâng lên Trophy Collector.",
+      "3970837787": "Còn trên 65% máu thì thêm sức mạnh phép và giảm hồi chiêu. Bebop bom đứng sau ném bom nên dễ giữ máu cao. Bán khi hết ô."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 7,
+     "id": "mid",
+     "name": "Giữa trận",
+     "note": "Mua từ trái sang phải. Compress Cooldown và Echo Shard gắn vào Bom Dính.",
+     "sell": [],
+     "imbue": {
+      "380806748": 1,
+      "630839635": 1
+     },
+     "items": [
+      2447176615,
+      380806748,
+      3190916303,
+      2121044373,
+      630839635,
+      3261353684
+     ],
+     "itemNotes": {
+      "380806748": "Gắn vào Bom Dính: giảm 18% hồi chiêu, dán bom thường xuyên hơn để cộng sát thương vĩnh viễn. Sau nâng lên Superior Cooldown.",
+      "630839635": "Gắn vào Bom Dính: bấm để làm mới hồi chiêu bom, dán liền hai trái lên cùng một đứa.",
+      "2121044373": "Nâng từ Mystic Burst: bom gây trên 165 sát thương nổ thêm sát thương theo máu hiện tại, bỏ qua kháng phép.",
+      "2447176615": "Chạy nhanh hơn và bớt bị làm chậm, dễ áp vào tầm Móc Câu. Sau nâng lên Juggernaut.",
+      "3190916303": "Nâng từ Spirit Strike: cú đấm sau khi móc về cướp kháng phép và sức mạnh phép.",
+      "3261353684": "Nâng từ Compress Cooldown: mọi kỹ năng hồi nhanh hơn 20%, Móc Câu và Cú Đấm cũng quay lại sớm."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 14,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền là mua ngay, trái sang phải. Mystic Reverb gắn vào Bom Dính.",
+     "sell": [],
+     "imbue": {
+      "3577481646": 1
+     },
+     "items": [
+      2519598785,
+      3577481646,
+      915014646,
+      343572757,
+      3005970438
+     ],
+     "itemNotes": {
+      "343572757": "Bom cộng Tia Năng Lượng dư sức kích: nổ thêm và thiêu đốt, kèm giảm hồi máu.",
+      "915014646": "Nâng từ Superior Cooldown: giảm hồi chiêu cả kỹ năng lẫn trang bị, Echo Shard cũng quay lại nhanh.",
+      "2519598785": "Nâng từ Improved Spirit: thêm 15% sức mạnh phép, bom và Tia Năng Lượng đều to ra.",
+      "3005970438": "Mỗi lần gây sát thương phép là đứa đó ăn chiêu sau đau hơn: bom, cú nổ lan và tia quét cộng dồn rất nhanh.",
+      "3577481646": "Gắn vào Bom Dính: bom nổ lan 50% sát thương lên địch xung quanh, làm chậm và hút máu."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 21,
+     "id": "bulletres",
+     "name": "Chống súng",
+     "note": "Địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1250307611,
+      3491236900
+     ],
+     "itemNotes": {
+      "1250307611": "Nâng từ Enduring Speed: đứa nào bắn bạn cũng bị giảm 40% tốc độ bắn, kèm chống làm chậm.",
+      "3491236900": "Có tỉ lệ làm lệch hẳn viên đạn hoặc chặn hiệu ứng khi trúng của đạn. Đội địch toàn súng thì lên."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 4,
+     "y": 21,
+     "id": "spiritres",
+     "name": "Chống phép",
+     "note": "Địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2163598980,
+      3028234315,
+      1955841979
+     ],
+     "itemNotes": {
+      "1955841979": "Nâng từ Debuff Reducer: lần ăn sát thương phép lớn kế tiếp giảm 65%, đỡ được một cú dồn chiêu.",
+      "2163598980": "Kháng phép, xuống dưới nửa máu thì thêm. Đỡ khi bị dồn chiêu lúc vừa móc người về.",
+      "3028234315": "Bị chiêu nặng trúng là một kỹ năng ngẫu nhiên của bạn hồi nhanh thêm 4 giây."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 8,
+     "y": 21,
+     "id": "cleanse",
+     "name": "Chống khống chế",
+     "note": "Bị choáng, trói, làm chậm liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1047818222,
+      3731635960
+     ],
+     "itemNotes": {
+      "1047818222": "Mọi hiệu ứng xấu ngắn lại. Rẻ, mua sớm khi bị khống chế nhiều, sau nâng lên Unstoppable hoặc Spellbreaker.",
+      "3731635960": "Bấm để xoá mọi hiệu ứng xấu trừ chiêu cuối, kèm hồi máu và tăng tốc chạy. Không bấm được khi đang bị choáng."
+     }
+    }
+   ],
+   "ability_order": [
+    1,
+    1,
+    2,
+    0,
+    1,
+    0,
+    3,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    1,
+    0,
+    0
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-21T15:38:44.613573+00:00"
+  },
+  {
+   "id": "3957047b-917b-41ae-94ef-b054b0c06ce0",
+   "hero_id": 15,
+   "title": "Bebop Súng Móc · Gun",
+   "summary": "Bebop súng: móc địch về, đấm hất lên rồi bắn tia vào đầu khi nó đang lơ lửng, đứng trước hút đạn cho đội. Ba khung Đầu, Giữa, Cuối trận, mua từ trái sang phải.",
+   "notes": "Ý đồ: Bebop súng bắt người rồi bắn. Móc Câu Gắp Địch kéo một đứa về, bậc 1 cho đứa bị móc ăn thêm sát thương vũ khí. Cú Đấm Bộc Phá hất nó lên, bậc 2 trúng tướng là súng quay nòng nhanh, tầm gấp đôi và đau thêm 30%. Sau đó bắn tia vào đầu khi nó đang lơ lửng. Đồ súng nhắm vào trúng đầu, kèm đồ trâu để đứng trước.\n\nĐi lane: Headshot Booster cho phát trúng đầu. Extra Regen giữ máu. Spirit Strike cho cú đấm thường sau khi móc về. Battle Vest đổi máu có lợi. Stalker giảm kháng đạn và lộ vị trí, đứa bị móc về luôn ở tầm gần.\n\nGiữa trận: Headhunter và Hunter's Aura là trục: trúng đầu là hồi máu, đứa bị móc đứng một mình nên Hunter's Aura nhân đôi. Bullet Resist Shredder ăn theo sát thương phép của Bom Dính, Tia Năng Lượng và Spirit Snatch để giảm kháng đạn cho súng. Enduring Speed để áp vào tầm Móc Câu. Spirit Resilience khi bị dồn chiêu.\n\nCuối trận: Crippling Headshot giảm kháng và cắt hồi máu bằng phát trúng đầu. Siphon Bullets cướp máu tối đa. Silencer câm lặng để đứa bị móc không thoát được. Juggernaut và Plated Armor để đứng trước hút đạn.\n\nGiao tranh: Móc Câu vào carry hoặc đứa đứng lẻ, Cú Đấm Bộc Phá hất lên, bắn đầu. Cú Đấm bậc 3 trúng tướng làm mới Móc Câu, móc tiếp đứa thứ hai. Địch dồn cụm thì Tia Năng Lượng Tối Thượng.\n\nNâng kỹ năng: mở Cú Đấm Bộc Phá và lên bậc 1, mở Móc Câu Gắp Địch, mở Bom Dính, Bom Dính bậc 1, bậc 2, mở Tia Năng Lượng Tối Thượng, Cú Đấm Bộc Phá bậc 2, Móc Câu bậc 1, max Cú Đấm Bộc Phá, max Móc Câu, Bom Dính bậc 3, cuối cùng max Tia Năng Lượng Tối Thượng.\nHết ô thì bán theo thứ tự: Extra Regen, Battle Vest, Stalker.\nKhông nên mua: món phép dồn sát thương (Boundless Spirit, Mystic Reverb, Echo Shard), vì đó là đồ của lối Bom Phép. Lối súng cần ô cho đồ súng và đồ trâu.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đầu trận",
+     "note": "Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      2829638276,
+      1235347618,
+      98582110
+     ],
+     "imbue": {},
+     "items": [
+      2010028405,
+      2829638276,
+      465043967,
+      1235347618,
+      98582110
+     ],
+     "itemNotes": {
+      "98582110": "Bắn ở tầm gần là tạo vết thương: địch mất máu dần, giảm kháng đạn, lộ diện, bạn chạy nhanh hơn. Đứa bị móc về luôn ở tầm gần. Bán khi hết ô.",
+      "465043967": "Móc về xong đấm thường: thêm sát thương phép và giảm kháng phép. Sau nâng lên Spirit Snatch.",
+      "1235347618": "Kháng đạn, còn trên 65% máu thì bắn đau và nhanh hơn. Bán khi hết ô.",
+      "2010028405": "Phát trúng đầu kế tiếp lên tướng thêm 45 sát thương. Bắn đầu đứa vừa bị hất lên là dễ nhất. Sau nâng lên Headhunter.",
+      "2829638276": "Hồi máu rẻ để trụ lane. Bán khi hết ô."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 7,
+     "id": "mid",
+     "name": "Giữa trận",
+     "note": "Mua từ trái sang phải. Headhunter và Hunter's Aura là trục của lối súng.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      4053935515,
+      2971868509,
+      2447176615,
+      3190916303,
+      2481177645,
+      2163598980
+     ],
+     "itemNotes": {
+      "2163598980": "Kháng phép, xuống dưới nửa máu thì thêm. Bebop đứng trước nên hay ăn chiêu.",
+      "2447176615": "Chạy nhanh hơn và bớt bị làm chậm, dễ áp vào tầm Móc Câu. Sau nâng lên Juggernaut.",
+      "2481177645": "Địch đứng gần bị giảm kháng đạn và tốc độ bắn, chỉ có một đứa (đứa vừa bị móc) thì gấp đôi.",
+      "2971868509": "Bom Dính, Tia Năng Lượng và Spirit Snatch đều gây sát thương phép, kích được giảm 10% kháng đạn cho súng.",
+      "3190916303": "Nâng từ Spirit Strike: cú đấm sau khi móc về cướp kháng phép và sức mạnh phép.",
+      "4053935515": "Nâng từ Headshot Booster: phát trúng đầu thêm sát thương, hồi máu và tăng tốc chạy."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 14,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền là mua ngay, trái sang phải.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1282141666,
+      1250307611,
+      3884003354,
+      1113837674,
+      3491236900
+     ],
+     "itemNotes": {
+      "1113837674": "Đạn tích dần câm lặng và giảm 25% sát thương phép của mục tiêu. Bắn đứa bị móc về là nó không dùng được chiêu thoát.",
+      "1250307611": "Nâng từ Enduring Speed: đứa nào bắn bạn cũng bị giảm 40% tốc độ bắn, kèm chống làm chậm. Hợp vai đứng trước.",
+      "1282141666": "Đạn cướp máu tối đa của địch: bạn trâu lên, nó yếu đi suốt giao tranh.",
+      "3491236900": "Có tỉ lệ làm lệch hẳn viên đạn hoặc chặn hiệu ứng khi trúng. Bebop đứng trước hút đạn nên rất hợp.",
+      "3884003354": "Bắn trúng đầu là giảm kháng đạn, kháng phép và 40% hồi máu của mục tiêu, cả đội đánh nó đau hơn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 21,
+     "id": "spiritres",
+     "name": "Chống phép",
+     "note": "Địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3028234315,
+      1955841979
+     ],
+     "itemNotes": {
+      "1955841979": "Nâng từ Debuff Reducer: lần ăn sát thương phép lớn kế tiếp giảm 65%, đỡ được một cú dồn chiêu.",
+      "3028234315": "Bị chiêu nặng trúng là một kỹ năng ngẫu nhiên của bạn hồi nhanh thêm 4 giây."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 4,
+     "y": 21,
+     "id": "cleanse",
+     "name": "Chống khống chế",
+     "note": "Bị choáng, trói, làm chậm liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1047818222,
+      3731635960,
+      951866250
+     ],
+     "itemNotes": {
+      "951866250": "Lần tới bị choáng, xích, trói hay câm lặng thì tự giải, kèm lá chắn và giảm 20% hồi chiêu. Không cần bấm.",
+      "1047818222": "Mọi hiệu ứng xấu ngắn lại. Rẻ, mua sớm khi bị khống chế nhiều, sau nâng lên Unstoppable hoặc Spellbreaker.",
+      "3731635960": "Bấm để xoá mọi hiệu ứng xấu trừ chiêu cuối, kèm hồi máu và tăng tốc chạy. Không bấm được khi đang bị choáng."
+     }
+    }
+   ],
+   "ability_order": [
+    0,
+    0,
+    2,
+    1,
+    1,
+    1,
+    3,
+    0,
+    2,
+    0,
+    2,
+    2,
+    1,
+    3,
+    3,
+    3
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-21T15:29:50.398363+00:00"
+  },
+  {
+   "id": "aacebfc6-0b7a-4810-9103-8fd01fac8ec9",
+   "hero_id": 72,
+   "title": "★ Billy Đấu Sĩ · Melee Trâu",
+   "summary": "Billy đấu sĩ: Húc Bay vào một đứa, Nện Gậy kéo cả đám xuống, đấm cho tơi tả để hồi đạn rồi bắn liên tục khi Quẩy Tung đang bật. Ba khung Đầu, Giữa, Cuối trận, mua từ trái sang phải.",
+   "notes": "Ý đồ: Billy vừa đấm vừa bắn ở tầm gần. Nội tại Quẩy Tung: mỗi cú cận chiến hồi đạn và khiến địch tơi tả trong 7 giây. Bật Quẩy Tung thì đạn bắn vào đứa tơi tả được khuếch đại, đấm còn tăng máu tối đa. Vòng đánh: Húc Bay vào, Nện Gậy kéo xuống và hất tung, đấm cho tơi tả và hồi đạn, rồi bắn. Đồ chia ba phần: cận chiến (Lifestrike, Spirit Snatch, Crushing Fists), súng tầm gần (Point Blank) và trâu (Colossus).\n\nĐi lane: Melee Lifesteal giữ máu. Monster Rounds lên Cultist Sacrifice để dọn lính, đánh quái và farm nhanh. Close Quarters, Stalker và Battle Vest cho súng tầm gần. Spirit Strike và Melee Charge cho cú đấm. Extra Charge cho Nện Gậy thêm lượt.\n\nGiữa trận: Lifestrike và Spirit Snatch là trục, mỗi cú đấm vừa hồi máu vừa cướp phép. Point Blank để bắn đứa tơi tả ngay sau khi đấm. Mystic Expansion gắn vào Nện Gậy cho kéo được nhiều đứa hơn. Rapid Recharge cho Nện Gậy dùng liên tục. Spirit Resilience khi bị dồn chiêu.\n\nCuối trận: Crushing Fists cho cú đấm mạnh đủ cộng dồn là choáng. Colossus bật khi lao vào giữa cụm. Greater Expansion cho Nện Gậy và Xích Cả Đám rộng hơn. Indomitable tự giải khống chế khi lao vào sâu.\n\nGiao tranh: bật Quẩy Tung, Húc Bay vào carry (trúng thì hồi chiêu giảm một nửa), Nện Gậy kéo cả đám xuống, đấm cho tơi tả rồi bắn. Địch dồn cụm thì Xích Cả Đám: bị xích là không dùng được kỹ năng di chuyển, sau đó bị giật về phía bạn.\n\nNâng kỹ năng: mở Quẩy Tung và lên bậc 1, mở Nện Gậy, mở Húc Bay, Quẩy Tung bậc 2, Húc Bay bậc 1, mở Xích Cả Đám, Húc Bay bậc 2. Sau đó max Nện Gậy, max Quẩy Tung, max Húc Bay, cuối cùng max Xích Cả Đám.\nHết ô thì bán theo thứ tự: Stalker, Battle Vest, Cultist Sacrifice.\nKhông nên mua: món súng tầm xa (Long Range, Sharpshooter), vì súng của Billy chỉ đánh tầm gần. Món phép dồn sát thương (Boundless Spirit, Mystic Reverb), vì Billy gây sát thương bằng đấm và đạn.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đầu trận",
+     "note": "Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      98582110,
+      709540378,
+      1235347618
+     ],
+     "imbue": {},
+     "items": [
+      1437614329,
+      1009965641,
+      1342610602,
+      98582110,
+      709540378,
+      1235347618,
+      465043967,
+      26002154,
+      3776945997
+     ],
+     "itemNotes": {
+      "26002154": "Cú đấm mạnh kế tiếp xa hơn 50% và đau hơn, đấm ngay sau Húc Bay. Sau nâng lên Crushing Fists.",
+      "98582110": "Bắn ở tầm gần là tạo vết thương: địch mất máu dần, giảm kháng đạn, lộ diện, bạn chạy nhanh hơn. Bán khi hết ô.",
+      "465043967": "Cú đấm trúng tướng thêm sát thương phép và giảm kháng phép. Sau nâng lên Spirit Snatch.",
+      "709540378": "Nâng từ Monster Rounds: bấm hiến tế một lính hoặc quái để nhận 170% linh hồn và một hiệu ứng mạnh kéo dài. Bán khi hết ô.",
+      "1009965641": "Thêm 25% sát thương và kháng đạn khi đánh lính, quái: dọn lane và farm rừng nhanh. Sau nâng lên Cultist Sacrifice.",
+      "1235347618": "Kháng đạn, còn trên 65% máu thì bắn đau và nhanh hơn. Bán khi hết ô.",
+      "1342610602": "Thêm 20% sát thương vũ khí ở tầm gần, Billy luôn bắn sát mặt. Sau nâng lên Point Blank.",
+      "1437614329": "Cú cận chiến kế tiếp hồi 100 máu, đấm lính cũng hồi. Sau nâng lên Lifestrike.",
+      "3776945997": "Nện Gậy thêm 1 lượt, kéo địch xuống nhiều lần hơn trong một pha. Sau nâng lên Rapid Recharge."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 7,
+     "id": "mid",
+     "name": "Giữa trận",
+     "note": "Mua từ trái sang phải. Lifestrike và Spirit Snatch là trục của lối đấu sĩ. Mystic Expansion gắn vào Nện Gậy.",
+     "sell": [],
+     "imbue": {
+      "754480263": 0
+     },
+     "items": [
+      1252627263,
+      3190916303,
+      2095565695,
+      754480263,
+      787198704,
+      2163598980
+     ],
+     "itemNotes": {
+      "754480263": "Gắn vào Nện Gậy: tầm và bán kính thêm 20%, kéo được nhiều đứa hơn. Sau nâng lên Greater Expansion.",
+      "787198704": "Nâng từ Extra Charge: thêm 2 lượt và lượt hồi nhanh hơn 30%, Nện Gậy dùng liên tục.",
+      "1252627263": "Nâng từ Melee Lifesteal: mỗi cú đấm làm chậm và hồi máu theo sát thương gây ra. Trục trụ lâu của lối này.",
+      "2095565695": "Nâng từ Close Quarters: thêm 50% sát thương vũ khí ở tầm gần và đạn làm chậm. Bắn đứa tơi tả ngay sau khi đấm.",
+      "2163598980": "Kháng phép, xuống dưới nửa máu thì thêm. Billy đứng giữa địch nên hay ăn chiêu.",
+      "3190916303": "Nâng từ Spirit Strike: mỗi cú đấm cướp kháng phép và sức mạnh phép của địch."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 14,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền là mua ngay, trái sang phải.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      800008313,
+      1193964439,
+      2407781327,
+      951866250
+     ],
+     "itemNotes": {
+      "800008313": "Nâng từ Melee Charge: cú đấm mạnh đau hơn, cận chiến cộng dồn giảm kháng đạn, đủ cộng dồn thì làm choáng.",
+      "951866250": "Lần tới bị choáng, xích, trói hay câm lặng thì tự giải, kèm lá chắn và giảm 20% hồi chiêu. Billy lao vào sâu nên hay bị khống chế.",
+      "1193964439": "Nâng từ Mystic Expansion: mọi kỹ năng và trang bị xa hơn 30%, Nện Gậy và Xích Cả Đám dính nhiều đứa hơn.",
+      "2407781327": "Bấm để hóa khổng lồ: thêm 35% kháng đạn và kháng phép, 30% sát thương cận chiến, làm chậm địch xung quanh."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 21,
+     "id": "bulletres",
+     "name": "Chống súng",
+     "note": "Địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1250307611,
+      3491236900
+     ],
+     "itemNotes": {
+      "1250307611": "Nâng từ Enduring Speed: đứa nào bắn bạn cũng bị giảm 40% tốc độ bắn, kèm chống làm chậm.",
+      "3491236900": "Có tỉ lệ làm lệch hẳn viên đạn hoặc chặn hiệu ứng khi trúng của đạn. Đội địch toàn súng thì lên."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 3,
+     "y": 21,
+     "id": "spiritres",
+     "name": "Chống phép",
+     "note": "Địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3028234315,
+      1955841979
+     ],
+     "itemNotes": {
+      "1955841979": "Nâng từ Debuff Reducer: lần ăn sát thương phép lớn kế tiếp giảm 65%, đỡ được một cú dồn chiêu.",
+      "3028234315": "Bị chiêu nặng trúng là một kỹ năng ngẫu nhiên của bạn hồi nhanh thêm 4 giây."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 6,
+     "y": 21,
+     "id": "cleanse",
+     "name": "Chống khống chế",
+     "note": "Bị choáng, trói, làm chậm liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3731635960,
+      1047818222,
+      3357231760
+     ],
+     "itemNotes": {
+      "1047818222": "Mọi hiệu ứng xấu ngắn lại. Rẻ, mua sớm khi bị khống chế nhiều, sau nâng lên Unstoppable hoặc Spellbreaker.",
+      "3357231760": "Nâng từ Debuff Reducer: bấm để miễn choáng, câm lặng, trói, tước vũ khí trong 5,5 giây. Bấm trước khi lao vào, đã bị choáng thì không bấm được.",
+      "3731635960": "Bấm để xoá mọi hiệu ứng xấu trừ chiêu cuối, kèm hồi máu và tăng tốc chạy. Không bấm được khi đang bị choáng."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 21,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3884003354
+     ],
+     "itemNotes": {
+      "3884003354": "Bắn trúng đầu là giảm kháng đạn, kháng phép và 40% hồi máu của mục tiêu. Mua khi địch hồi máu nhiều."
+     }
+    }
+   ],
+   "ability_order": [
+    2,
+    2,
+    0,
+    1,
+    2,
+    1,
+    3,
+    1,
+    0,
+    0,
+    0,
+    2,
+    1,
+    3,
+    3,
+    3
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-21T19:28:44.285126+00:00"
+  },
+  {
+   "id": "aaca2796-ea95-4637-bc4c-619d32a780a1",
+   "hero_id": 16,
+   "title": "★ Calico Đấu Sĩ · Melee Trâu",
+   "summary": "Calico đấu sĩ: đi Ava áp sát, ném Bom U Ám rồi Nhảy Chém vào giữa địch, đấm và bắn shotgun liên tục, Lifestrike hồi máu theo từng cú đánh gần. Ba khung Đầu, Giữa, Cuối trận, mua từ trái sang phải.",
+   "notes": "Ý đồ: Calico đấu sĩ đứng giữa địch mà đánh. Đi Ava tới gần mà không hiện trên bản đồ nhỏ, ném Bom U Ám (bậc 2: mỗi trái giảm kháng cận chiến của địch), Nhảy Chém vào giữa rồi đấm và bắn shotgun ở tầm gần. Nhảy Chém bậc 3 trúng tướng hoàn 60% hồi chiêu nên chém được liên tục. Về Với Bóng Tối để né cú dồn sát thương, bậc 3 kết thúc là hồi 450 máu và làm mới mọi chiêu.\n\nĐi lane: Melee Lifesteal giữ máu. Spirit Strike cho cú đấm. Stalker và Close Quarters cho shotgun tầm gần. Sprint Boots để đi gank. Cold Front dọn lính và giữ địch cho Nhảy Chém.\n\nGiữa trận: Lifestrike và Spirit Snatch là trục, mỗi cú đấm vừa hồi máu vừa cướp phép. Melee Charge cho cú đấm mạnh ngay sau Nhảy Chém. Point Blank cho shotgun đau và làm chậm. Hunter's Aura làm địch đứng gần yếu giáp. Torment Pulse đốt hai đứa gần nhất. Enduring Speed để bám mục tiêu.\n\nCuối trận: Crushing Fists cho cú đấm mạnh đủ cộng dồn là choáng. Colossus bật khi lao vào giữa cụm. Arctic Blast đóng băng cả cụm. Superior Cooldown lên Transcendent Cooldown cho bom, Ava và ult quay lại nhanh. Boundless Spirit cho bom, ult và Spirit Snatch đau hơn. Cheat Death, Ethereal Shift và Indomitable để sống sót khi đứng giữa địch.\n\nGiao tranh: đi Ava tới gần, ném Bom U Ám, bấm Arctic Blast đóng băng, Nhảy Chém vào rồi đấm và bắn. Bị dồn thì Về Với Bóng Tối để không bị chọn, xong quay lại đánh tiếp.\n\nNâng kỹ năng: mở Nhảy Chém và lên bậc 1, mở Bom U Ám, mở Ava, Nhảy Chém bậc 2, mở Về Với Bóng Tối, max Nhảy Chém. Sau đó Ava bậc 1, bậc 2, max Bom U Ám, max Về Với Bóng Tối, cuối cùng Ava bậc 3.\nHết ô thì bán theo thứ tự: Stalker.\nKhông nên mua: món phép dồn một nhát (Mystic Reverb, Spirit Burn), vì đó là đồ của lối Sát Thủ, đấu sĩ cần ô cho đồ đấm và đồ trâu. Món súng tầm xa, vì shotgun của Calico chỉ đau ở tầm gần.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đầu trận",
+     "note": "Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      98582110
+     ],
+     "imbue": {},
+     "items": [
+      1437614329,
+      465043967,
+      98582110,
+      1342610602,
+      3399065363,
+      1976391348
+     ],
+     "itemNotes": {
+      "98582110": "Bắn ở tầm gần là tạo vết thương: địch mất máu dần, giảm kháng đạn, lộ diện, bạn chạy nhanh hơn để bám. Bán khi hết ô.",
+      "465043967": "Cú đấm trúng tướng thêm sát thương phép và giảm kháng phép. Sau nâng lên Spirit Snatch.",
+      "1342610602": "Thêm 20% sát thương vũ khí ở tầm gần, shotgun của Calico luôn bắn sát mặt. Sau nâng lên Point Blank.",
+      "1437614329": "Cú cận chiến kế tiếp hồi 100 máu, đấm lính cũng hồi. Sau nâng lên Lifestrike.",
+      "1976391348": "Bấm để tung luồng băng làm chậm 48%, dọn lính và giữ địch cho Nhảy Chém. Sau nâng lên Arctic Blast.",
+      "3399065363": "Chạy nước rút nhanh hơn để đi gank. Sau nâng lên Enduring Speed."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 7,
+     "id": "mid",
+     "name": "Giữa trận",
+     "note": "Mua từ trái sang phải. Lifestrike và Spirit Snatch là trục của lối đấu sĩ.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2447176615,
+      3190916303,
+      26002154,
+      2481177645,
+      1252627263,
+      395944548,
+      2095565695
+     ],
+     "itemNotes": {
+      "26002154": "Cú đấm mạnh kế tiếp xa hơn 50% và đau hơn, đấm ngay sau Nhảy Chém. Sau nâng lên Crushing Fists.",
+      "395944548": "Định kỳ đốt hai kẻ địch gần nhất. Đấu sĩ đứng giữa địch nên lúc nào cũng có mục tiêu.",
+      "1252627263": "Nâng từ Melee Lifesteal: mỗi cú đấm làm chậm và hồi máu theo sát thương gây ra. Trục trụ lâu của lối này.",
+      "2095565695": "Nâng từ Close Quarters: thêm 50% sát thương vũ khí ở tầm gần và đạn làm chậm.",
+      "2447176615": "Nâng từ Sprint Boots: chạy nhanh hơn và bớt bị làm chậm, bám mục tiêu sau Nhảy Chém. Sau nâng lên Juggernaut.",
+      "2481177645": "Địch đứng gần bị giảm kháng đạn và tốc độ bắn, chỉ có một đứa thì gấp đôi.",
+      "3190916303": "Nâng từ Spirit Strike: mỗi cú đấm cướp kháng phép và sức mạnh phép của địch."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 14,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền là mua ngay, trái sang phải.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3812615317,
+      3261353684,
+      800008313,
+      2407781327,
+      2519598785,
+      915014646
+     ],
+     "itemNotes": {
+      "800008313": "Nâng từ Melee Charge: cú đấm mạnh đau hơn, cận chiến hồi đạn và cộng dồn giảm kháng đạn, đủ cộng dồn thì làm choáng.",
+      "915014646": "Nâng từ Superior Cooldown: giảm hồi chiêu cả kỹ năng lẫn trang bị.",
+      "2407781327": "Bấm để hóa khổng lồ: thêm 35% kháng đạn và kháng phép, 30% sát thương cận chiến, làm chậm địch xung quanh.",
+      "2519598785": "Thêm 15% sức mạnh phép: Bom U Ám, ult và Spirit Snatch đau hơn.",
+      "3261353684": "Mọi kỹ năng hồi nhanh hơn 20%: Bom U Ám, Ava và ult quay lại sớm. Sau nâng lên Transcendent Cooldown.",
+      "3812615317": "Nâng từ Cold Front: đóng băng cả vùng 1 giây rồi làm chậm, địch đứng yên cho Bom U Ám và Nhảy Chém."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 21,
+     "id": "bulletres",
+     "name": "Chống súng",
+     "note": "Địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1250307611,
+      3361811174
+     ],
+     "itemNotes": {
+      "1250307611": "Nâng từ Enduring Speed: đứa nào bắn bạn cũng bị giảm 40% tốc độ bắn, kèm chống làm chậm.",
+      "3361811174": "Nhận đòn chí mạng thì bất tử 4,5 giây thay vì chết và xoá hiệu ứng xấu (trừ choáng), kèm 200 máu và kháng đạn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 3,
+     "y": 21,
+     "id": "spiritres",
+     "name": "Chống phép",
+     "note": "Địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3028234315,
+      1955841979,
+      2533252781
+     ],
+     "itemNotes": {
+      "1955841979": "Nâng từ Debuff Reducer: lần ăn sát thương phép lớn kế tiếp giảm 65%, đỡ được một cú dồn chiêu.",
+      "2533252781": "Bấm để miễn nhiễm sát thương trong chốc lát, rồi thêm kháng phép, tốc chạy và sức mạnh phép. Nút thoát thứ hai khi ult đang hồi.",
+      "3028234315": "Bị chiêu nặng trúng là một kỹ năng ngẫu nhiên của bạn hồi nhanh thêm 4 giây."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 6,
+     "y": 21,
+     "id": "cleanse",
+     "name": "Chống khống chế",
+     "note": "Bị choáng, trói, làm chậm liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3731635960,
+      1047818222,
+      3357231760,
+      951866250
+     ],
+     "itemNotes": {
+      "951866250": "Lần tới bị choáng, xích, trói hay câm lặng thì tự giải, kèm lá chắn và giảm 20% hồi chiêu. Không cần bấm.",
+      "1047818222": "Mọi hiệu ứng xấu ngắn lại. Rẻ, mua sớm khi bị khống chế nhiều, sau nâng lên Unstoppable hoặc Spellbreaker.",
+      "3357231760": "Nâng từ Debuff Reducer: bấm để miễn choáng, câm lặng, trói, tước vũ khí trong 5,5 giây. Bấm trước khi lao vào, đã bị choáng thì không bấm được.",
+      "3731635960": "Bấm để xoá mọi hiệu ứng xấu trừ chiêu cuối, kèm hồi máu và tăng tốc chạy. Không bấm được khi đang bị choáng."
+     }
+    },
+    {
+     "h": 7,
+     "w": 2,
+     "x": 10,
+     "y": 21,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2603935618
+     ],
+     "itemNotes": {
+      "2603935618": "Bom U Ám, ult và Spirit Snatch là sát thương phép: địch dính bị giảm 35% hồi máu, hạ được đứa đang dính thì bạn hồi nhiều máu."
+     }
+    }
+   ],
+   "ability_order": [
+    1,
+    1,
+    0,
+    2,
+    1,
+    3,
+    1,
+    2,
+    2,
+    0,
+    0,
+    0,
+    3,
+    3,
+    3,
+    2
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-21T19:41:27.936262+00:00"
+  },
+  {
+   "id": "0d8f2a6e-d587-4c19-a267-5d85e62cf339",
+   "hero_id": 16,
+   "title": "Calico Sát Thủ Phép · Melee/AP",
+   "summary": "Calico sát thủ: ẩn trong Ava để tiếp cận, đóng băng đứa đứng lẻ, ném Bom U Ám và Nhảy Chém dồn chết rồi rút bằng Về Với Bóng Tối. Ba khung Đầu, Giữa, Cuối trận, mua từ trái sang phải.",
+   "notes": "Ý đồ: Calico sát thủ không đứng giữa địch. Đi Ava vòng ra sau mà không hiện trên bản đồ nhỏ, chọn đứa đứng lẻ hoặc carry đứng sau. Arctic Blast giữ nó đứng yên, Bom U Ám, Nhảy Chém và đấm để dồn chết, rồi Về Với Bóng Tối (không thể bị chọn, nổ thêm hai lần) để rút. Đồ là đồ dồn sát thương phép và bắt người.\n\nĐi lane: Melee Lifesteal giữ máu. Spirit Strike cho cú đấm. Sprint Boots lên Trophy Collector: mỗi lần hạ gục hay hỗ trợ là thêm tốc chạy, tầm chiêu và linh hồn. Cold Front dọn lính và giữ chân đứa bị bắt.\n\nGiữa trận: Spirit Snatch cướp phép bằng cú đấm. Lifestrike hồi máu khi đấm, đỡ phải về nhà giữa các pha bắt người. Mystic Burst lên Tankbuster cho bom và ult nổ thêm. Extra Spirit lên Improved Spirit. Mystic Vulnerability giảm kháng phép.\n\nCuối trận: Arctic Blast đóng băng mục tiêu. Boundless Spirit, Escalating Exposure và Spirit Burn dồn sát thương. Focus Lens câm lặng để mục tiêu không dùng được chiêu thoát. Superior Cooldown lên Transcendent Cooldown cho bom và ult quay lại nhanh.\n\nGiao tranh: chờ địch dùng hết chiêu khống chế rồi mới vào. Đi Ava tới gần, Arctic Blast, ném Bom U Ám, Nhảy Chém và đấm. Chưa chết thì Focus Lens giữ lại. Xong thì Về Với Bóng Tối rút ra, đừng đứng đánh lâu.\n\nNâng kỹ năng: mở Nhảy Chém, mở Bom U Ám, mở Ava, Ava bậc 1, bậc 2, mở Về Với Bóng Tối và max luôn. Sau đó max Bom U Ám, Ava bậc 3, cuối cùng max Nhảy Chém.\nLối này không cần bán món nào: mua hết ba khung vẫn còn ô cho đồ chống.\nKhông nên mua: món đứng lâu giữa địch (Colossus, Torment Pulse, Scourge), vì sát thủ vào chém rồi rút, không đứng đủ lâu để hưởng.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đầu trận",
+     "note": "Mua từ trái sang phải.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1437614329,
+      465043967,
+      3399065363,
+      3074274290,
+      1976391348
+     ],
+     "itemNotes": {
+      "465043967": "Cú đấm trúng tướng thêm sát thương phép và giảm kháng phép. Sau nâng lên Spirit Snatch.",
+      "1437614329": "Cú cận chiến kế tiếp hồi 100 máu, đấm lính cũng hồi. Sau nâng lên Lifestrike.",
+      "1976391348": "Bấm để tung luồng băng làm chậm 48%, dọn lính và giữ chân đứa bị bắt lẻ. Sau nâng lên Arctic Blast.",
+      "3074274290": "Nâng từ Sprint Boots: mỗi lần hạ gục hay hỗ trợ là thêm tốc chạy, tầm kỹ năng và linh hồn, giữ cả khi chết.",
+      "3399065363": "Chạy nước rút nhanh hơn để đi bắt lẻ. Sau nâng lên Trophy Collector."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 7,
+     "id": "mid",
+     "name": "Giữa trận",
+     "note": "Mua từ trái sang phải. Spirit Snatch và Tankbuster là mốc dồn sát thương đầu tiên.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3190916303,
+      1252627263,
+      1998374645,
+      968099481,
+      7409189,
+      2081037738,
+      2121044373
+     ],
+     "itemNotes": {
+      "7409189": "Nâng từ Extra Spirit: thêm sức mạnh phép cho Bom U Ám và Về Với Bóng Tối. Sau nâng lên Boundless Spirit.",
+      "968099481": "Sức mạnh phép rẻ. Sau nâng lên Improved Spirit.",
+      "1252627263": "Nâng từ Melee Lifesteal: đấm là hồi máu và làm chậm, đứa bị bắt khó chạy, bạn đỡ phải về nhà.",
+      "1998374645": "Bom U Ám và ult gây trên 80 sát thương được nổ thêm 40 sát thương. Sau nâng lên Tankbuster.",
+      "2081037738": "Sát thương phép giảm 8% kháng phép của địch. Sau nâng lên Escalating Exposure.",
+      "2121044373": "Nâng từ Mystic Burst: chiêu gây trên 165 sát thương nổ thêm sát thương theo máu hiện tại, bỏ qua kháng phép.",
+      "3190916303": "Nâng từ Spirit Strike: mỗi cú đấm cướp kháng phép và sức mạnh phép của địch."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 14,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền là mua ngay, trái sang phải.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3812615317,
+      3261353684,
+      2519598785,
+      2142980412,
+      3005970438,
+      915014646,
+      343572757
+     ],
+     "itemNotes": {
+      "343572757": "Bom U Ám cộng ult dư sức kích: nổ thêm và thiêu đốt, kèm giảm hồi máu.",
+      "915014646": "Nâng từ Superior Cooldown: giảm hồi chiêu cả kỹ năng lẫn trang bị, Focus Lens cũng quay lại nhanh.",
+      "2142980412": "Bấm để câm lặng một đứa: nó không dùng được chiêu thoát, hết câm lặng còn ăn thêm một phần sát thương đã nhận.",
+      "2519598785": "Nâng từ Improved Spirit: thêm 15% sức mạnh phép, bom và ult đều đau hơn.",
+      "3005970438": "Nâng từ Mystic Vulnerability: mỗi lần gây sát thương phép là đứa đó ăn chiêu sau đau hơn.",
+      "3261353684": "Mọi kỹ năng hồi nhanh hơn 20%, bắt người được nhiều lần hơn. Sau nâng lên Transcendent Cooldown.",
+      "3812615317": "Nâng từ Cold Front: đóng băng 1 giây rồi làm chậm, đứa bị bắt đứng yên ăn trọn bom và Nhảy Chém."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 21,
+     "id": "bulletres",
+     "name": "Chống súng",
+     "note": "Địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1235347618,
+      1250307611
+     ],
+     "itemNotes": {
+      "1235347618": "Kháng đạn rẻ, còn trên 65% máu thì bắn đau và nhanh hơn. Lane gặp tướng súng thì lên sớm.",
+      "1250307611": "Nâng từ Enduring Speed: đứa nào bắn bạn cũng bị giảm 40% tốc độ bắn, kèm chống làm chậm."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 3,
+     "y": 21,
+     "id": "spiritres",
+     "name": "Chống phép",
+     "note": "Địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1955841979
+     ],
+     "itemNotes": {
+      "1955841979": "Nâng từ Debuff Reducer: lần ăn sát thương phép lớn kế tiếp giảm 65%, đỡ được một cú dồn chiêu."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 6,
+     "y": 21,
+     "id": "cleanse",
+     "name": "Chống khống chế",
+     "note": "Bị choáng, trói, làm chậm liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3731635960,
+      1047818222,
+      951866250
+     ],
+     "itemNotes": {
+      "951866250": "Lần tới bị choáng, xích, trói hay câm lặng thì tự giải, kèm lá chắn và giảm 20% hồi chiêu. Không cần bấm.",
+      "1047818222": "Mọi hiệu ứng xấu ngắn lại. Rẻ, mua sớm khi bị khống chế nhiều, sau nâng lên Unstoppable hoặc Spellbreaker.",
+      "3731635960": "Bấm để xoá mọi hiệu ứng xấu trừ chiêu cuối, kèm hồi máu và tăng tốc chạy. Không bấm được khi đang bị choáng."
+     }
+    }
+   ],
+   "ability_order": [
+    1,
+    0,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    2,
+    1,
+    1,
+    1
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-21T19:39:16.639776+00:00"
+  }
+ ]
+}
