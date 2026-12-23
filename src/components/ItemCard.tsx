@@ -157,6 +157,10 @@ export function ItemCard({
   const hover = useHoverPrefetch();
   const u = item.usage;
   const active = item.tooltip?.activation && item.tooltip.activation !== "Nội Tại";
+  // Đang sửa build chưa lưu (HeroBuilds) thì được quyền giữ lại trang
+  const open = (to: string) => {
+    if (window.dispatchEvent(new Event("app:leave", { cancelable: true }))) router.push(to);
+  };
   return (
     // Tooltip chung của trang bị (cây nâng cấp, nút ghim góc trên phải)
     <ItemHover
@@ -184,12 +188,12 @@ export function ItemCard({
                 // Điện thoại: chạm chỉ mở tooltip; máy tính: bấm mở trang riêng
                 if (window.matchMedia("(hover: none), (pointer: coarse)").matches) return;
                 if (e.ctrlKey || e.metaKey) window.open(href, "_blank");
-                else router.push(href);
+                else open(href);
               }
             : undefined
         }
         // Bàn phím: Enter mở trang riêng như bấm chuột
-        onKeyDown={href ? (e) => e.key === "Enter" && router.push(href) : undefined}
+        onKeyDown={href ? (e) => e.key === "Enter" && open(href) : undefined}
         tabIndex={0}
         role={href ? "link" : "button"}
         aria-label={`${item.name}${item.nameAlt ? ` (${item.nameAlt})` : ""}${active ? `, ${item.tooltip!.activation}` : ""}${

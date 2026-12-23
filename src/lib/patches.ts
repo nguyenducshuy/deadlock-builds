@@ -703,7 +703,7 @@ export const withViSnippets = (list: PatchSummary[]) =>
       if (!p.hasPage || p.kind !== "news") return p;
       const found = await getPatch(p.slug, { aiWaitMs: 0 }).catch(() => null);
       const first = found?.patch.article.find((b): b is Extract<Block, { text: string }> => b.t === "p");
-      return first ? { ...p, snippet: first.text.slice(0, 220) } : p;
+      return first ? { ...p, snippet: clip(first.text, 220) } : p;
     }),
   );
 

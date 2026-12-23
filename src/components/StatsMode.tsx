@@ -99,12 +99,12 @@ export function PageMode({ mode, children }: { mode: StatsMode; children: React.
 /** Đang đổi chế độ trận (chờ tải bản trang mới) */
 export const useModePending = () => useContext(Ctx).pending;
 
-/** Điện thoại: nút chọn chế độ nổi ở góc trên phải nội dung (đè lên ảnh tướng / cạnh tiêu đề trang), không chiếm dòng nào. Trang không có số liệu theo chế độ thì ẩn */
+/** Điện thoại: nút chọn chế độ nổi ở góc trên phải nội dung (đè lên ảnh tướng / cạnh tiêu đề trang), không chiếm dòng nào. Trên thanh tab dính (z-20), dưới thanh đầu trang (z-30). Trang không có số liệu theo chế độ thì ẩn */
 export function StatsModeRow() {
   const path = publicPath(usePathname());
   if (/^\/(patches|admin|login)(\/|$)/.test(path)) return null;
   return (
-    <div className="relative z-20 h-0 sm:hidden">
+    <div className="relative z-[25] h-0 sm:hidden">
       <StatsModeSwitch className="!absolute right-3 top-3 rounded-lg bg-black/55 backdrop-blur-md" />
     </div>
   );
