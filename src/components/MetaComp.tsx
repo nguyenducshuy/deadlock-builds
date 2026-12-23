@@ -14,6 +14,7 @@ import type { CompRow } from "@/lib/compTiers";
 import { compTierOf, teamTierOf, type Tier } from "@/lib/tiers";
 import { TIER_COLOR, TierBadge } from "./TierBadge";
 import type { MetaHero } from "@/lib/meta";
+import { tickPct } from "@/lib/tickPct";
 import { AT, CORNER, Face, niceAxis, tint } from "./MetaDuos";
 
 type Side = "ta" | "dich";
@@ -696,7 +697,7 @@ function CompScatter({ list, by, onPick }: { list: CompPoint[]; by: Map<number, 
     return { ax, ay, X, Y, dots };
   }, [list]);
   const cur = focus && dots.find((p) => p.item === focus);
-  const fx = (v: number) => `${Math.round(v * 100)}%`;
+  const fx = tickPct;
   return (
     <div className="flex gap-2">
       <div className="hidden w-12 shrink-0 pb-9 sm:block">

@@ -223,6 +223,10 @@ function labelOf(props: Raw, key: string) {
 const headerVi = (en: string) =>
   VI_HEADERS_EN[en] ?? HEADER_VI[en] ?? VI_EXTRA.headers[en] ?? (en.startsWith("#") ? "" : en);
 
+/** Ảnh có tên trong dữ liệu game nhưng deadlock-api không có file (404) → coi như không có icon */
+const MISSING_ICON = /\/icon_petrify\.png$/;
+const iconUrl = (v: unknown) => (str(v).startsWith("http") && !MISSING_ICON.test(str(v)) ? str(v) : null);
+
 function stat(props: Raw, key: string, override?: { value: unknown; forceSign?: boolean }): Stat | null {
   const p = obj(props[key]);
   const raw = override ? override.value : p.value;
@@ -235,7 +239,7 @@ function stat(props: Raw, key: string, override?: { value: unknown; forceSign?: 
     key,
     value,
     label,
-    icon: str(p.icon).startsWith("http") ? str(p.icon) : null,
+    icon: iconUrl(p.icon),
     tone: toneOf(p),
     scale: override ? null : scaleOf(p),
     // Tích dần mỗi phát: game đổi theo vũ khí của từng tướng (vd Silencer: Ivy 6,6%, Seven 14,1%, Paige 32,1% mỗi viên)
@@ -267,7 +271,7 @@ function itemStatusStat(props: Raw, key: string, withIcon: unknown[], shownHere:
     key,
     value: valueKey ? (formatProp(obj(props[valueKey])) ?? "") : "",
     label: def?.label ?? STATUS_VI[name] ?? name,
-    icon: str(ic.icon).startsWith("http") ? str(ic.icon) : null,
+    icon: iconUrl(ic.icon),
     tone: "default",
     scale: null,
   };
@@ -284,7 +288,7 @@ function importantStat(props: Raw, p: Raw): Stat | null {
   const key = str(p.important_property);
   const iconOverride = str(p.important_property_icon);
   const normal = stat(props, key);
-  if (normal) return iconOverride.startsWith("http") ? { ...normal, icon: iconOverride } : normal;
+  if (normal) return iconUrl(iconOverride) ? { ...normal, icon: iconUrl(iconOverride) } : normal;
   // Thông số thường có giá trị 0 ở bậc gốc (chỉ có khi nâng cấp) → ẩn như trong game
   if (!key.startsWith("StatusEffect") && !str(p.status_effect_name)) return null;
   const name = str(p.status_effect_name) || key.replace(/^StatusEffect/, "");
@@ -297,7 +301,7 @@ function importantStat(props: Raw, p: Raw): Stat | null {
     key: value ? valueKey : key,
     value: value ?? "",
     label,
-    icon: iconOverride.startsWith("http") ? iconOverride : null,
+    icon: iconUrl(iconOverride),
     tone: "default",
     scale: null,
   };

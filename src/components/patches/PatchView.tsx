@@ -311,7 +311,7 @@ export function PatchView({ patch, newer, older }: { patch: Patch; newer: PatchS
           )}
         </div>
         <div className="flex items-center gap-2">
-          {hasChanges && (
+          {(hasChanges || patch.article.some((b) => b.t !== "img" && b.en)) && (
             <button
               type="button"
               onClick={() => setEn((v) => !v)}
@@ -334,14 +334,14 @@ export function PatchView({ patch, newer, older }: { patch: Patch; newer: PatchS
               <img key={i} src={b.src} alt="" className="w-full rounded-xl" loading="lazy" />
             ) : b.t === "h" ? (
               <h2 key={i} className="pt-2 font-display text-xl text-white">
-                {b.text}
+                {(en && b.en) || b.text}
               </h2>
             ) : b.t === "li" ? (
               <p key={i} className="pl-4 before:-ml-4 before:mr-2 before:text-gold before:content-['•']">
-                {b.text}
+                {(en && b.en) || b.text}
               </p>
             ) : (
-              <p key={i}>{b.text}</p>
+              <p key={i}>{(en && b.en) || b.text}</p>
             ),
           )}
         </article>

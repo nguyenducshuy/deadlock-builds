@@ -46,6 +46,7 @@ Quy tắc:
 - Tên kỹ năng: dùng tên Việt trong bảng KỸ NĂNG.
 - Giữ nguyên tiếng Anh: tên trong GIỮ NGUYÊN (tướng, trang bị), và các từ Haunts, Mid-Boss, Rejuvenator, Walker, Guardian, Patron, Shrine, boon, DPS, NPC, HP, T1, T2, T3, Street Brawl.
 - Nếu n = true: CHỈ bỏ cụm số cũ / mới ("from A to B", "by N") vì đã hiện riêng, GIỮ và dịch đầy đủ phần còn lại (lý do, điều kiện, phần trong ngoặc). Ví dụ: "Initial radius increased from 0.5m to 0.75m to help fix some cases where it misses" → "Bán Kính Ban Đầu tăng để khắc phục một số trường hợp đánh trượt"; "X reduced by 10%" → "X giảm".
+- Có dòng là đoạn văn của bài thông báo: dịch trọn câu cho tự nhiên, giữ nguyên đường link.
 - Không bỏ sót ý nào của câu gốc.
 - Câu ngắn gọn, văn phong game thủ, không thêm giải thích, không thêm dấu chấm cuối câu.`;
 

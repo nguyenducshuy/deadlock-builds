@@ -2,9 +2,11 @@ import type { Metadata } from "next";
 import { after } from "next/server";
 import { PatchList } from "@/components/patches/PatchList";
 import { getHeroes } from "@/lib/deadlock";
-import { getPatch, getPatchList } from "@/lib/patches";
+import { getPatch, getPatchList, withViSnippets } from "@/lib/patches";
 import { og } from "@/lib/seo";
 
+// Lúc build có đọc web đang chạy (câu AI đã dịch) nên phải ép tĩnh
+export const dynamic = "force-static";
 export const revalidate = 3600;
 // Đủ thời gian cho việc dịch AI chạy tiếp ở nền sau khi trả trang
 export const maxDuration = 60;
@@ -23,5 +25,5 @@ export default async function PatchesPage() {
   // Chỉ liệt kê tướng có xuất hiện trong ghi chú
   const used = new Set(patches.flatMap((p) => p.heroKeys));
   const list = heroes.filter((h) => used.has(`h${h.id}`)).map((h) => ({ key: `h${h.id}`, name: h.name }));
-  return <PatchList patches={patches} heroes={list} />;
+  return <PatchList patches={await withViSnippets(patches)} heroes={list} />;
 }

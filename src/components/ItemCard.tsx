@@ -188,8 +188,10 @@ export function ItemCard({
               }
             : undefined
         }
+        // Bàn phím: Enter mở trang riêng như bấm chuột
+        onKeyDown={href ? (e) => e.key === "Enter" && router.push(href) : undefined}
         tabIndex={0}
-        role="button"
+        role={href ? "link" : "button"}
         aria-label={`${item.name}${item.nameAlt ? ` (${item.nameAlt})` : ""}${active ? `, ${item.tooltip!.activation}` : ""}${
           item.cost ? `, ${item.cost} linh hồn` : ""
         }${u ? `, mua ${u.pick}${u.games ? ` (${u.games})` : ""}, thắng ${u.win}` : ""}`}

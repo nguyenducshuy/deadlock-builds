@@ -8,6 +8,7 @@
 const PHRASES: [string, string][] = [
   // Cấu trúc câu
   ["can no longer", "không còn có thể"],
+  ["is no longer", "không còn"],
   ["no longer", "không còn"],
   ["can now also", "giờ còn có thể"],
   ["now also", "giờ còn"],
@@ -306,6 +307,7 @@ const PHRASES: [string, string][] = [
   ["an", ""],
   ["of", "của"],
   ["from", "từ"],
+  ["by", "bởi"],
 ];
 
 /** Mục từ điển mod bị gộp nghĩa (vd. "Teleport Range" → "Tầm Thi Triển") thì bỏ, chỉ giữ bản gốc của từ đó */
@@ -357,6 +359,8 @@ export function makeTranslator(labels: Record<string, string>, names: Map<string
     // Cho phép đơn vị chữ sau số: "from +18 DPS to +22"
     s = s.replace(/(\d[\d.]*\s*(?:%|s|m|x)?(?:\s+(?:DPS|HP|souls?|health|damage|meters?|seconds?|stacks?))?)\s+to\s+(?=[+\-−~]?\d)/gi, "$1 đến ");
     s = s.replace(/\bat\s+(?=[+\-−~]?\d)/gi, "lúc ");
+    // "increases X by 150%" → "tăng X 150%", "Radius is 20m" → "Bán Kính là 20m"
+    s = s.replace(/\bby\s+(?=[+\-−~]?\d)/gi, "").replace(/\bis\s+(?=[+\-−~]?\d)/gi, "là ");
     // 3. Thay cụm từ theo từ điển, cụm dài trước
     s = s.replace(termRe, (m) => dict.get(m.toLowerCase()) ?? m);
     // 4. Dọn khoảng trắng, trả tên riêng
@@ -373,6 +377,9 @@ export function makeTranslator(labels: Record<string, string>, names: Map<string
 
 /** Từ tiếng Việt viết không dấu hay gặp */
 const VI_PLAIN = new Set("cho khi sau con the chi mot hai ba nam van lai nhanh thanh trong ngay theo toi tren boon".split(" "));
+
+/** Từ tiếng Anh 2 chữ cái còn sót: englishRatio không đếm vì ngắn quá */
+export const hasShortEnglish = (s: string) => /(?<![\wÀ-ỹ'-])(by|is|to|in|on|at|if|it|as|be)(?![\wÀ-ỹ'-])/i.test(s);
 
 /** Tỉ lệ từ tiếng Anh còn sót trong câu đã dịch */
 export function englishRatio(s: string) {

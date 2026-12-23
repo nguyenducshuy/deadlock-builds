@@ -105,6 +105,7 @@ export function GlobalSearch() {
   const [error, setError] = useState(false);
   const [sel, setSel] = useState(0);
   const input = useRef<HTMLInputElement>(null);
+  const dialog = useRef<HTMLDivElement>(null);
   const list = useRef<HTMLUListElement>(null);
 
   useEffect(() => {
@@ -133,11 +134,31 @@ export function GlobalSearch() {
     loadIndex()
       .then(setData)
       .catch(() => setError(true));
+    const opener = document.activeElement as HTMLElement | null;
     input.current?.focus();
     const prev = document.body.style.overflow;
     document.body.style.overflow = "hidden";
+    // Esc đóng được dù đang đứng ở đâu; Tab chỉ đi vòng trong ô tìm kiếm, không lọt xuống trang bên dưới
+    const onKey = (e: KeyboardEvent) => {
+      if (e.isComposing) return;
+      if (e.key === "Escape") {
+        setOpen(false);
+        setQ("");
+      }
+      if (e.key !== "Tab" || !dialog.current) return;
+      const stops = [...dialog.current.querySelectorAll<HTMLElement>("input, button:not([tabindex='-1']), a[href], [tabindex='0']")].filter((x) => x.getClientRects().length);
+      const at = stops.indexOf(document.activeElement as HTMLElement);
+      const next = e.shiftKey ? (at <= 0 ? stops.length - 1 : -1) : at < 0 || at === stops.length - 1 ? 0 : -1;
+      if (next < 0) return;
+      e.preventDefault();
+      stops[next]?.focus();
+    };
+    window.addEventListener("keydown", onKey);
     return () => {
+      window.removeEventListener("keydown", onKey);
       document.body.style.overflow = prev;
+      // Trả con trỏ bàn phím về chỗ cũ
+      opener?.focus({ preventScroll: true });
     };
   }, [open]);
 
@@ -203,6 +224,7 @@ export function GlobalSearch() {
         // Ra ngoài header: backdrop-blur của header làm "fixed" bị giới hạn trong thanh menu
         createPortal(
           <div
+            ref={dialog}
             className="fixed inset-0 z-[60] flex items-start justify-center gap-4 px-3 pt-[8vh]"
             role="dialog"
             aria-modal="true"
@@ -210,6 +232,7 @@ export function GlobalSearch() {
           >
             <button
               type="button"
+              tabIndex={-1}
               aria-label="Đóng"
               className="absolute inset-0 bg-black/70 backdrop-blur-sm"
               onClick={close}
@@ -234,8 +257,7 @@ export function GlobalSearch() {
                   onKeyDown={(e) => {
                     // Đang gõ dở bằng bộ gõ (IME): Enter / mũi tên thuộc về bộ gõ
                     if (e.nativeEvent.isComposing) return;
-                    if (e.key === "Escape") close();
-                    else if (e.key === "ArrowDown") {
+                    if (e.key === "ArrowDown") {
                       e.preventDefault();
                       setSel((i) => Math.max(0, Math.min(i + 1, results.length - 1)));
                     } else if (e.key === "ArrowUp") {

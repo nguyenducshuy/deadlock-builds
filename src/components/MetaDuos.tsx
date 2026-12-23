@@ -5,6 +5,7 @@ import { img } from "@/lib/img";
 import { compact } from "@/lib/usage";
 import { DUO_EXTRA, duoMinMatches, DUO_SOULS } from "@/lib/duoConst";
 import type { Duo, DuoKind, MetaHero } from "@/lib/meta";
+import { tickPct } from "@/lib/tickPct";
 import { duoLaneTierOf, duoTierOf } from "@/lib/tiers";
 import { DotLayer, type Dot } from "./DotLayer";
 import { HoverLink } from "./HoverLink";
@@ -691,8 +692,8 @@ export function MetaDuos({ duos, heroes }: { duos: Duo[]; heroes: MetaHero[] }) 
             sel={sel}
             x={(d) => d.laneWin}
             y={(d) => d.win}
-            fx={(v) => `${Math.round(v * 100)}%`}
-            fy={(v) => `${Math.round(v * 100)}%`}
+            fx={tickPct}
+            fy={tickPct}
             xLabel="Tỉ lệ thắng đường (phút 15) →"
             yLabel="Tỉ lệ thắng cả trận"
             midX={0.5}

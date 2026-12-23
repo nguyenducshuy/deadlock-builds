@@ -7,6 +7,7 @@ import { img } from "@/lib/img";
 import { statsModeDesc, type StatsMode } from "@/lib/statsMode";
 import { compact } from "@/lib/usage";
 import type { Duo, MetaHero } from "@/lib/meta";
+import { tickPct } from "@/lib/tickPct";
 import { laneTierOf } from "@/lib/tiers";
 import { HoverLink, useHoverPrefetch } from "./HoverLink";
 import { useKeptState } from "./keptState";
@@ -327,8 +328,8 @@ function PhaseChart({ heroes }: { heroes: MetaHero[] }) {
       heroes={pts}
       x={(h) => laneWin(h.lane)}
       y={(h) => h.win}
-      fx={(v) => pct(v, 0)}
-      fy={(v) => pct(v, 0)}
+      fx={tickPct}
+      fy={tickPct}
       xLabel="Tỉ lệ thắng đường (phút 15) →"
       yLabel="Tỉ lệ thắng cả trận"
       midX={0.5}
@@ -693,7 +694,7 @@ export function MetaView({ heroes, duos, since, mode = "all" }: { heroes: MetaHe
         </p>
       </header>
 
-      <div role="tablist" aria-label="Mục Meta" className="sticky top-14 z-30 -mx-3 flex gap-1 overflow-x-auto border-b border-white/10 bg-ink/85 px-3 backdrop-blur-xl [scrollbar-width:none] sm:top-16 sm:-mx-4 sm:px-4">
+      <div role="tablist" aria-label="Mục Meta" className="sticky top-14 z-20 -mx-3 flex gap-1 overflow-x-auto border-b border-white/10 bg-ink/85 px-3 backdrop-blur-xl [scrollbar-width:none] sm:top-16 sm:-mx-4 sm:px-4">
         {TABS.map((t) => (
           <button
             key={t.id}

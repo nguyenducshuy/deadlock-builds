@@ -53,7 +53,7 @@ function checkStat(where, st) {
   const home = await (await fetch(`${BASE}/`)).text();
   const ids = [...new Set([...home.replace(/\\"/g, '"').matchAll(/"id":(\d{1,3}),"name":"/g)].map((m) => +m[1]))];
   for (const id of ids) {
-    const p = await (await fetch(`${BASE}/api/heroes/${id}`)).json();
+    const p = await (await fetch(`${BASE}/api/heroes/${id}/data/all`)).json();
     const d = p.detail;
     const H = d.hero.name;
     checkText(`Tướng ${H} › vai trò`, d.hero.role);

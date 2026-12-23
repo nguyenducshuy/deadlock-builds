@@ -643,7 +643,7 @@ export function HeroExplorer({
                 key={d.art}
                 src={img(d.art, 640)}
                 alt={hero.name}
-                className="pointer-events-none absolute bottom-0 -left-[25%] h-[88%] w-[150%] object-contain object-bottom sm:left-0 sm:w-auto sm:h-[82%] sm:max-w-[75%] sm:object-contain sm:object-bottom drop-shadow-[0_20px_40px_rgba(0,0,0,0.6)] [mask-image:linear-gradient(to_bottom,black_72%,transparent_98%)] lg:left-[6%] lg:h-[90%]"
+                className="pointer-events-none absolute bottom-0 -left-[25%] h-[88%] w-[150%] max-w-none object-contain object-bottom sm:left-0 sm:w-auto sm:h-[82%] sm:max-w-[75%] sm:object-contain sm:object-bottom drop-shadow-[0_20px_40px_rgba(0,0,0,0.6)] [mask-image:linear-gradient(to_bottom,black_72%,transparent_98%)] lg:left-[6%] lg:h-[90%]"
               />
             )}
 

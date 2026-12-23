@@ -292,9 +292,9 @@ export async function setRecommended(heroId: number, id: string, on: boolean): P
 }
 
 /** Viết hoa chữ cái đầu mỗi từ trong tên build (giữ nguyên chữ đã viết hoa sẵn) */
-// Chỉ viết hoa phần tên, giữ nguyên loại lối sau " · " (vd "Hỗ trợ" để khớp chú giải thuật ngữ)
+// Chỉ viết hoa phần tên, giữ nguyên loại lối sau "· " (vd "Hỗ trợ" để khớp chú giải thuật ngữ)
 const titleCase = (t: string) => {
-  const i = t.lastIndexOf(" · ");
+  const i = t.lastIndexOf("· ");
   const name = i < 0 ? t : t.slice(0, i);
   return name.replace(/(^|[\s("“/\-])(\p{Ll})/gu, (_, p: string, c: string) => p + c.toUpperCase()) + (i < 0 ? "" : t.slice(i));
 };

@@ -40,9 +40,10 @@ const TERMS: Record<string, string> = {
 function splitTitle(t: string) {
   const rec = t.startsWith("★");
   const clean = t.replace(/^★\s*/, "");
-  const i = clean.lastIndexOf(" · ");
-  const kind = i > 0 ? clean.slice(i + 3) : "";
-  return { rec, name: i > 0 ? clean.slice(0, i) : clean, kind };
+  // Có khi gõ thiếu dấu cách trước "·" ("Semi Tank· Gun/AP")
+  const i = clean.lastIndexOf("· ");
+  const kind = i > 0 ? clean.slice(i + 2).trim() : "";
+  return { rec, name: i > 0 ? clean.slice(0, i).trim() : clean, kind };
 }
 function KindChip({ kind }: { kind: string }) {
   const words = kind in TERMS ? [kind] : kind.split(" ");

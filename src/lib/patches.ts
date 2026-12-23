@@ -5,7 +5,7 @@ import viExtra from "@/data/vi-extra.json";
 import { img } from "./img";
 import { memo } from "./memo";
 import { aiTranslate, type AiLine } from "./patchAi";
-import { englishRatio, makeTranslator, type Translator } from "./patchVi";
+import { englishRatio, hasShortEnglish, makeTranslator, type Translator } from "./patchVi";
 import type { Item } from "./types";
 import { heroPath } from "./slug";
 import { requireData } from "./staticBuild";
@@ -96,7 +96,8 @@ export type Patch = PatchSummary & {
   article: Block[];
 };
 
-export type Block = { t: "p" | "h" | "li"; text: string } | { t: "img"; src: string };
+/** en: câu gốc, chỉ có khi text đã là bản dịch */
+export type Block = { t: "p" | "h" | "li"; text: string; en?: string } | { t: "img"; src: string };
 
 type Raw = Record<string, unknown>;
 const str = (v: unknown) => (typeof v === "string" ? v : "");
@@ -140,7 +141,8 @@ function toBlocks(html: string): Block[] {
     if (!line) continue;
     const im = line.match(/^\[\[IMG (https:\/\/[^\]\s]+)\]\]$/);
     if (im) {
-      if (/steamstatic\.com|steamusercontent\.com/.test(im[1])) out.push({ t: "img", src: im[1] });
+      // ".../<mã>/english.png" là bản ảnh theo ngôn ngữ, Steam không còn file (404); ảnh gốc nằm ở ".../<mã>.png"
+      if (/steamstatic\.com|steamusercontent\.com/.test(im[1])) out.push({ t: "img", src: im[1].replace(/\/([0-9a-f]{40})\/[a-z]+\.(\w+)$/, "/$1.$2") });
       continue;
     }
     if (line.startsWith("[[H]]")) {
@@ -155,8 +157,8 @@ function toBlocks(html: string): Block[] {
 // ---------------- Icon chỉ số (bộ icon thuộc tính của game) ----------------
 
 const PROP_ICON = "https://assets-bucket.deadlock-api.com/assets-api-res/icons/icons/properties/";
-/** Từ khoá trong câu gốc → icon; cụ thể trước, chung chung sau */
-const STAT_ICONS: [RegExp, string][] = [
+/** Từ khoá trong câu gốc → icon; cụ thể trước, chung chung sau. null: deadlock-api không có icon hợp nghĩa → hiện dấu tăng / giảm */
+const STAT_ICONS: [RegExp, string | null][] = [
   [/stamina/i, "move_stamina_recharge.svg"],
   [/reload/i, "ammo_reload.svg"],
   [/\b(ammo|magazine|clip size|bullets per (clip|mag))\b/i, "ammo_clip_size.svg"],
@@ -166,16 +168,16 @@ const STAT_ICONS: [RegExp, string][] = [
   [/spirit resist|spirit armor/i, "armor_spirit_color.svg"],
   [/melee resist/i, "armor_melee_color.svg"],
   [/barrier|\bshield/i, "armor_alt.svg"],
-  [/spirit (power|scaling|amp)|\bspirit\b.*\bscaling\b/i, "icon_spirit.svg"],
+  [/spirit (power|scaling|amp)|\bspirit\b.*\bscaling\b/i, "spirit.svg"],
   [/melee|uppercut|parry/i, "melee.svg"],
   [/(bullet|weapon|headshot|head shot|gun) damage|bullet (velocity|speed)|falloff|\bspread\b|\bbullets?\b/i, "damage_bullet_color.svg"],
-  [/\bsouls?\b|bounty|net worth/i, "icon_soul.svg"],
+  [/\bsouls?\b|bounty|net worth/i, null],
   [/health|\bhp\b/i, "health.svg"],
   [/cooldown|charge delay|recast|time between/i, "cooldown.svg"],
   [/\bslow/i, "condition_slow.svg"],
   [/move ?speed|sprint|dash|jump|movement/i, "move_speed.svg"],
   [/radius|range|distance|width|length|angle|\barea\b/i, "range.svg"],
-  [/charges?\b|stacks?\b|cast (time|delay)|channel/i, "property_cast.png"],
+  [/charges?\b|stacks?\b|cast (time|delay)|channel/i, null],
   [/damage|\bdps\b/i, "damage_magic_color.svg"],
   [/duration|lasts|\btime\b/i, "duration.svg"],
 ];
@@ -186,7 +188,7 @@ function statIcon(text: string): string | undefined {
     /\b(increased|reduced|decreased|lowered|raised|changed|now|no longer|from|is|are|added|removed|can|will|has|have|when|while|instead|that|which|for|to|on|in|of)\b/i,
   )[0];
   const hit = STAT_ICONS.find(([re]) => re.test(subject));
-  return hit ? PROP_ICON + hit[1] : undefined;
+  return hit?.[1] ? PROP_ICON + hit[1] : undefined;
 }
 
 // ---------------- Phân loại một dòng thay đổi ----------------
@@ -602,21 +604,35 @@ export async function getPatchList(): Promise<PatchSummary[]> {
  * Câu mà từ điển còn để lẫn nhiều tiếng Anh → nhờ Gemini dịch lại (miễn phí, mỗi bản một lần, có cache).
  * Không có key / lỗi → giữ bản dịch từ điển. Trả về các câu AI đã dịch.
  */
-async function translateWithAi(patch: Patch, abilityVi: Map<string, string>, waitMs?: number) {
+async function translateWithAi(patch: Patch, abilityVi: Map<string, string>, waitMs?: number, withArticle = true) {
   const changes = [...patch.entities.flatMap((e) => e.groups.flatMap((g) => g.changes)), ...patch.generalTopics.flatMap((t) => t.changes)];
   const lines = new Map<string, AiLine>();
   for (const c of changes) {
     if (englishRatio(c.vi) > 0) lines.set(c.en, { text: c.en, dropNumbers: Boolean(c.to) });
     c.notesEn.forEach((n, i) => englishRatio(c.notes[i] ?? n) > 0 && lines.set(n, { text: n, dropNumbers: false }));
   }
-  if (!lines.size) return null;
+  // Gọi riêng, đừng gộp vào `lines`: bản dịch được lưu theo từng phần 40 câu của `lines`, chen thêm câu là mọi phần đã dịch thành không khớp
+  const more = new Map<string, AiLine>();
+  const article = withArticle ? patch.article.filter((b) => b.t !== "img" && /[a-z]{3}/i.test(b.text.replace(/https?:\/\/\S+/g, ""))) : [];
+  for (const b of article) if (b.t !== "img") more.set(b.text, { text: b.text, dropNumbers: false });
+  for (const c of changes) {
+    if (!lines.has(c.en) && hasShortEnglish(c.vi)) more.set(c.en, { text: c.en, dropNumbers: Boolean(c.to) });
+    c.notesEn.forEach((n, i) => !lines.has(n) && hasShortEnglish(c.notes[i] ?? n) && more.set(n, { text: n, dropNumbers: false }));
+  }
+  if (!lines.size && !more.size) return null;
   const look = await getLookup();
-  const ai = await aiTranslate(patch.slug, [...lines.values()], {
+  const ctx = {
     glossary: { ...vi.labelsEn, ...viExtra.labels },
     abilities: Object.fromEntries(abilityVi),
     keep: [...[...look.heroes.values()].map((h) => h.name), ...[...look.items.values()].map((i) => i.name)],
-  }, waitMs);
-  if (!ai) return null;
+  };
+  const parts = await Promise.all([lines, more].map((m) => aiTranslate(patch.slug, [...m.values()], ctx, waitMs)));
+  const ai = new Map(parts.flatMap((m) => [...(m ?? [])]));
+  if (!ai.size) return null;
+  for (const b of article) {
+    const v = b.t !== "img" && ai.get(b.text);
+    if (v) Object.assign(b, { text: v, en: b.text });
+  }
   for (const c of changes) {
     const v = ai.get(c.en);
     // Số trước / sau đã có trong ô "A → B": bỏ cụm "từ A lên B" nếu AI vẫn viết
@@ -627,7 +643,7 @@ async function translateWithAi(patch: Patch, abilityVi: Map<string, string>, wai
 }
 
 /** Một bản cập nhật kèm bản trước / sau (để chuyển trang). Giữ 1 phút trong bộ nhớ: lịch sử của mỗi tướng / trang bị cần tới cả chục bản */
-export const getPatch = memo(async (slug: string, opts: { aiWaitMs?: number } = {}): Promise<{ patch: Patch; newer: PatchSummary | null; older: PatchSummary | null; ai: Record<string, string> } | null> => {
+export const getPatch = memo(async (slug: string, opts: { aiWaitMs?: number; article?: boolean } = {}): Promise<{ patch: Patch; newer: PatchSummary | null; older: PatchSummary | null; ai: Record<string, string> } | null> => {
   const all = await allPatches();
   const i = all.findIndex((p) => p.slug === slug && p.hasPage);
   if (i < 0) return null;
@@ -667,7 +683,7 @@ export const getPatch = memo(async (slug: string, opts: { aiWaitMs?: number } = 
     for (const e of patch.entities) for (const g of e.groups) g.changes.forEach(swap);
     for (const t of patch.generalTopics) t.changes.forEach(swap);
   }
-  const ai = await translateWithAi(patch, abilityVi, opts.aiWaitMs);
+  const ai = await translateWithAi(patch, abilityVi, opts.aiWaitMs, opts.article);
   const items = await getShopItems();
   for (const e of patch.entities) if (e.type === "item") e.item = items.find((x) => `i${x.id}` === e.key);
   const list = await getPatchList();
@@ -679,6 +695,17 @@ export const getPatch = memo(async (slug: string, opts: { aiWaitMs?: number } = 
     ai: Object.fromEntries(ai ?? []),
   };
 }, 60_000);
+
+/** Đoạn mở đầu của bài thông báo bằng tiếng Việt (trang danh sách): chỉ lấy bản đã dịch sẵn, chưa có thì giữ câu gốc */
+export const withViSnippets = (list: PatchSummary[]) =>
+  Promise.all(
+    list.map(async (p) => {
+      if (!p.hasPage || p.kind !== "news") return p;
+      const found = await getPatch(p.slug, { aiWaitMs: 0 }).catch(() => null);
+      const first = found?.patch.article.find((b): b is Extract<Block, { text: string }> => b.t === "p");
+      return first ? { ...p, snippet: first.text.slice(0, 220) } : p;
+    }),
+  );
 
 /** Một bản cập nhật có đổi tướng này: thông tin bản + các thay đổi của tướng */
 export type HeroPatch = Pick<PatchSummary, "slug" | "title" | "date" | "kind"> & { entity: Entity };
@@ -693,7 +720,7 @@ async function getEntityPatches(key: string, limit: number): Promise<HeroPatch[]
   const out = await Promise.all(
     list.map(async (s) => {
       // Nhiều bản cùng lúc: chỉ chờ dịch AI ngắn (bản đã dịch lấy từ cache), phần chưa dịch chạy tiếp ở nền
-      const r = await getPatch(s.slug, { aiWaitMs: 2500 }).catch(() => null);
+      const r = await getPatch(s.slug, { aiWaitMs: 2500, article: false }).catch(() => null);
       const entity = r?.patch.entities.find((e) => e.key === key);
       return entity ? { slug: s.slug, title: s.title, date: s.date, kind: s.kind, entity } : null;
     }),
