@@ -1,6 +1,7 @@
 import { unstable_cache } from "next/cache";
 import { after } from "next/server";
 import { fetchAnalytics } from "./analytics";
+import { BROKER_NAMES, brawlRaw, itemGroup, withBrokerVi } from "./broker";
 import { memo } from "./memo";
 import { building } from "./staticBuild";
 import type { StatsMode } from "./statsMode";
@@ -14,7 +15,7 @@ import type { AbilityRef, Hero, Item, Slot, UsageStat } from "./types";
 
 /** Bản Việt hoá (sinh bởi scripts/build-vi.mjs). Tên tướng giữ tiếng Anh giống trong game. */
 /** Tên trong gói Việt hoá + tên kỹ năng tướng mới gói chưa có (src/data/vi-extra.json) */
-const VI_NAMES = { ...(viExtra.abilities as Record<string, string>), ...(vi.names as Record<string, string>) };
+const VI_NAMES = { ...BROKER_NAMES, ...(viExtra.abilities as Record<string, string>), ...(vi.names as Record<string, string>) };
 const VI_QUIPS = vi.quips as Record<string, string>;
 const VI_ROLES = vi.roles as Record<string, string>;
 const VI_HEROES = vi.heroes as Record<string, { tags?: string[]; playstyle?: string; lore?: string }>;
@@ -142,7 +143,8 @@ function toSlot(v: unknown): Slot | null {
   return null;
 }
 
-function toItem(r: Raw): Item | null {
+function toItem(raw: Raw): Item | null {
+  const r = withBrokerVi(raw);
   const id = num(r.id);
   const name = str(r.name);
   if (id == null || !name) return null;
@@ -156,6 +158,8 @@ function toItem(r: Raw): Item | null {
   // Trang bị giữ tên tiếng Anh để dễ gõ tìm trong shop của game; kỹ năng dùng tên Việt
   const englishFirst = type === "upgrade";
   const abilityTooltip = type === "ability" ? buildAbilityTooltip(r) : undefined;
+  const group = englishFirst ? itemGroup(r) : undefined;
+  const brawl = englishFirst ? brawlRaw(r) : null;
   // Mô tả ngắn: quip tiếng Việt → mô tả tiếng Việt đầy đủ (đã điền số) → tiếng Anh
   const viFull = abilityTooltip?.sections[0]?.html ? stripHtml(abilityTooltip.sections[0].html) : "";
   return {
@@ -166,12 +170,15 @@ function toItem(r: Raw): Item | null {
     type,
     slot: toSlot(r.item_slot_type),
     tier: num(r.item_tier),
-    cost: num(r.cost),
+    // Món Street Brawl và The Broker không mua bằng linh hồn (API ghi giá theo bậc, bậc 5 là 9.999)
+    cost: group && group !== "base" ? null : num(r.cost),
     image: pickImage(r, ["shop_image_webp", "shop_image", "image_webp", "image"]),
     heroId: num(r.hero) ?? (Array.isArray(r.heroes) ? num(r.heroes[0]) : null),
     description: VI_QUIPS[className] ?? (viFull || stripHtml(descText)),
     shopable: r.shopable !== false && r.disabled !== true,
+    group,
     tooltip: type === "upgrade" ? buildItemTooltip(r) : undefined,
+    brawlTooltip: brawl ? buildItemTooltip(brawl) : undefined,
     abilityTooltip,
   };
 }
@@ -207,7 +214,7 @@ const loadShopItems = unstable_cache(
     for (const item of items) if (item.tooltip?.grounded) item.tooltip.disables = movement;
     return items;
   },
-  ["shop-items-v27"],
+  ["shop-items-v28"],
   { revalidate: REVALIDATE_SECONDS },
 );
 
@@ -241,8 +248,11 @@ export const getShopItems = cache(async (): Promise<Item[]> => {
   }
 });
 
+/** Dạng biến đổi của món The Broker (món nạn nhân phải cầm, trứng đã nở): không ai chọn được, tên trùng món gốc */
+const LEFTOVERS = new Set(["upgrade_white_elephant_gift", "upgrade_six_geese_a_laying_hatched"]);
+
 function buildShopItems(raw: unknown): Item[] {
-  const items = toItems(raw).filter((i) => i.type === "upgrade" && i.shopable && i.slot);
+  const items = toItems(raw).filter((i) => i.type === "upgrade" && i.shopable && i.slot && !LEFTOVERS.has(i.className));
 
   // Quan hệ nâng cấp: component_items = trang bị cần có trước
   const byClass = new Map(items.map((i) => [i.className, i]));
@@ -257,6 +267,9 @@ function buildShopItems(raw: unknown): Item[] {
       component.tooltip.upgradesTo.push(ref(item));
     }
   }
+
+  for (const i of items)
+    if (i.brawlTooltip && i.tooltip) i.brawlTooltip = { ...i.brawlTooltip, components: i.tooltip.components, upgradesTo: i.tooltip.upgradesTo };
 
   return items
     .sort(

@@ -51,11 +51,8 @@ export function withUsage(items: Item[], usage: UsageMap, scope: string): Item[]
  * (tooltip đầy đủ tải sau qua /api/items để trang nhẹ hơn).
  */
 export function liteItem(i: Item): Item {
-  const t = i.tooltip;
-  return {
-    ...i,
-    description: "",
-    tooltip: t && {
+  const lite = (t: Item["tooltip"]) =>
+    t && {
       ...t,
       blocks: [],
       extras: [],
@@ -65,6 +62,6 @@ export function liteItem(i: Item): Item {
       filters: [],
       components: t.components.map((c) => ({ name: c.name, image: null })),
       upgradesTo: t.upgradesTo.map((c) => ({ name: c.name, image: null })),
-    },
-  };
+    };
+  return { ...i, description: "", tooltip: lite(i.tooltip), brawlTooltip: lite(i.brawlTooltip) };
 }

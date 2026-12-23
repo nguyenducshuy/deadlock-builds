@@ -327,10 +327,12 @@ export function GlobalSearch() {
                         {st ? (
                           // Trang bị: giá, bậc, loại như trong shop
                           <span className="flex shrink-0 flex-col items-end gap-0.5 leading-none">
-                            <span className="flex items-center gap-1 text-[13px] font-bold text-souls">
-                              <SoulIcon className="h-3 w-3" />
-                              {e.cost?.toLocaleString("vi-VN")}
-                            </span>
+                            {e.cost != null && (
+                              <span className="flex items-center gap-1 text-[13px] font-bold text-souls">
+                                <SoulIcon className="h-3 w-3" />
+                                {e.cost.toLocaleString("vi-VN")}
+                              </span>
+                            )}
                             <span className={`text-[11px] font-bold uppercase tracking-wide ${st.text}`}>
                               {st.label}
                             </span>

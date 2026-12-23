@@ -215,7 +215,8 @@ const KEY_LABEL_VI: Record<string, string> = { HealthThreshold: "Ngưỡng Máu"
 
 function labelOf(props: Raw, key: string) {
   const en = str(obj(props[key]).label).trim();
-  return VI_LABELS[key] ?? VI_LABELS_EN[en] ?? LABEL_VI[en] ?? VI_EXTRA.labels[en] ?? (en || KEY_LABEL_VI[key] || "");
+  // labelVi: nhãn dịch riêng của trang bị The Broker (src/lib/broker.ts)
+  return (str(obj(props[key]).labelVi) || undefined) ?? VI_LABELS[key] ?? VI_LABELS_EN[en] ?? LABEL_VI[en] ?? VI_EXTRA.labels[en] ?? (en || KEY_LABEL_VI[key] || "");
 }
 
 /** Tiêu đề nhóm thông số ("On Wall Hit:") → tiếng Việt */

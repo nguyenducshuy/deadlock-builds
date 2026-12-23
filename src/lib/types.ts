@@ -63,6 +63,8 @@ export type UsageStat = {
   winNo?: number | null;
 };
 
+export type ItemGroupKey = "base" | "brawl" | "broker";
+
 export type Item = {
   id: number;
   /** Tên hiển thị: trang bị dùng tiếng Anh (dễ tìm trong game), kỹ năng dùng tiếng Việt */
@@ -78,8 +80,12 @@ export type Item = {
   heroId: number | null;
   description: string;
   shopable: boolean;
+  /** Nhóm trong trang Trang bị: món mua trong shop · món Huyền Thoại của Street Brawl · món The Broker tặng */
+  group?: ItemGroupKey;
   /** Tooltip đầy đủ như trong game (trang bị) */
   tooltip?: ItemTooltip;
+  /** Tooltip với chỉ số riêng của Street Brawl (chỉ những món game cho số khác) */
+  brawlTooltip?: ItemTooltip;
   /** Tooltip đầy đủ như trong game (kỹ năng) */
   abilityTooltip?: AbilityTooltip;
   /** Kỹ năng dạng thứ hai cùng ô (vd: Silver dạng sói), dùng chung điểm nâng cấp với kỹ năng chính */

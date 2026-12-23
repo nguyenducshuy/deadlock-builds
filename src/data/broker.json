@@ -1,0 +1,991 @@
+{
+ "source": "citadel_christmas_items_english.txt (SteamDatabase/GameTracking-Deadlock), dịch tay 2026-12-23",
+ "items": {
+  "upgrade_hand_warmers": {
+   "name": "Hand Warmers",
+   "vi": "Túi Sưởi Tay",
+   "desc": [
+    "Tay ấm thì không run. Bạn <span class=\"highlight\">miễn nhiễm với hiệu ứng làm chậm {g:citadel_inline_attribute:'FireRate'}</span>.<br><br>{g:citadel_inline_attribute:'FireRate'} của bạn tăng dần khi bạn bắn liên tục."
+   ]
+  },
+  "upgrade_icicle_rounds": {
+   "name": "Icicle Rounds",
+   "vi": "Đạn Băng Nhọn",
+   "desc": [
+    "Viên đạn kế tiếp của bạn là một <span class=\"highlight\">Mũi Băng</span> <span class=\"highlight\">xuyên qua mọi kẻ địch</span> trên đường bay, gây thêm {g:citadel_inline_attribute:'SpiritDamage'} và <span class=\"highlight\">Làm Chậm</span> từng kẻ địch bị xuyên trúng."
+   ]
+  },
+  "upgrade_stocking_stuffer": {
+   "name": "Stocking Stuffer",
+   "vi": "Tất Nhồi Đạn",
+   "desc": [
+    "Mỗi lần hạ gục sẽ <span class=\"highlight\">nhồi thêm đạn</span> vào <span class=\"highlight\">lần nạp đạn kế tiếp</span>. <span class=\"highlight\">Hạ gục hoặc hỗ trợ hạ tướng</span> nhồi được nhiều đạn hơn nữa.<br><br>Đạn nhồi được bắn ra trước, gây thêm {g:citadel_inline_attribute:'WeaponDamage'} và mất đi khi bạn nạp đạn."
+   ]
+  },
+  "upgrade_christmas_cracker": {
+   "name": "Christmas Cracker",
+   "vi": "Pháo Giấy Giáng Sinh",
+   "desc": [
+    "Khi bạn và một <span class=\"highlight\">đồng minh</span> cùng gây {g:citadel_inline_attribute:'BulletDamage'} lên một tướng địch trong khoảng thời gian ngắn, pháo sẽ <span class=\"highlight\">nổ</span>, gây {g:citadel_inline_attribute:'SpiritDamage'} và cho bạn cùng đồng minh đó {g:citadel_inline_attribute:'FireRate'} và <span class=\"highlight\">Đạn Vô Hạn</span>."
+   ]
+  },
+  "upgrade_sleigh_bell": {
+   "name": "Sleigh Bell",
+   "vi": "Chuông Xe Trượt",
+   "desc": [
+    "<span class=\"highlight\">Bắn trúng đầu nhiều lần</span> một tướng địch <span class=\"highlight\">trong thời gian ngắn</span> sẽ rung chuông trên đầu chúng. Khi chuông ngừng rung, mục tiêu bị <span class=\"highlight\">Gắn Chuông</span>: lộ diện xuyên tường với cả đội bạn và chịu {g:citadel_inline_attribute:'SpiritDamage'} theo <span class=\"highlight\">mỗi mét di chuyển</span>."
+   ]
+  },
+  "upgrade_snowblind": {
+   "name": "Snowblind",
+   "vi": "Mù Tuyết",
+   "desc": [
+    "<span class=\"highlight\">Bắn trúng đầu</span> tướng địch gây thêm {g:citadel_inline_attribute:'SpiritDamage'} và ném tuyết đầy mắt chúng, <span class=\"highlight\">làm trắng xoá màn hình</span> và <span class=\"highlight\">làm chậm</span> di chuyển lẫn lướt.<br><span class=\"diminish\">Đòn cận chiến gạt bớt được một phần tuyết.<br>Một tướng không thể bị Mù Tuyết lại trong một thời gian ngắn.</span>"
+   ]
+  },
+  "upgrade_boxing_day": {
+   "name": "Boxing Day",
+   "vi": "Ngày Đấm Quà",
+   "desc": [
+    "Trúng <span class=\"highlight\">Đánh Cận Chiến Mạnh</span> lên tướng địch sẽ làm văng ra một hộp quà và hất chúng ra xa bạn. Đập vỡ hộp quà để rơi ra vật phẩm cho bạn số linh hồn cướp được từ kẻ địch và tăng {g:citadel_inline_attribute:'MeleeDamage'} vĩnh viễn.<br><br><span class=\"diminish\">Nếu Đánh Cận Chiến Mạnh của bạn bị gạt đòn, hộp quà sẽ văng ra từ chính bạn.</span>"
+   ]
+  },
+  "upgrade_yule_log": {
+   "name": "Yule Log",
+   "vi": "Khúc Củi Giáng Sinh",
+   "desc": [
+    "Ném một Khúc Củi Giáng Sinh xuống đất trước mặt. Bạn và tướng đồng minh ở gần được <span class=\"highlight\">Sưởi Ấm</span>, nhận {g:citadel_inline_attribute:'FireRate'}, <span class=\"highlight\">Hút Máu Đạn</span> và {g:citadel_inline_attribute:'SlowResistance'} trong lúc củi cháy."
+   ]
+  },
+  "upgrade_snow_shovel": {
+   "name": "Snow Shovel",
+   "vi": "Xẻng Xúc Tuyết",
+   "desc": [
+    "<span class=\"highlight\">Đánh Cận Chiến Mạnh</span> của bạn còn hất một xẻng tuyết theo hình nón về phía trước. Kẻ địch trúng tuyết chịu một phần <span class=\"highlight\">sát thương Đánh Cận Chiến Mạnh</span> và bị <span class=\"highlight\">Làm Chậm</span> trong thời gian ngắn. Kẻ địch trúng trực tiếp đòn đánh không chịu sát thương từ tuyết, nhưng vẫn bị <span class=\"highlight\">Làm Chậm</span>.<br><br><span class=\"diminish\">Tuyết được tính là một đòn Đánh Cận Chiến Mạnh. Có thể bị gạt đòn, nhưng khi tuyết bị gạt thì bạn không bị choáng.</span>"
+   ]
+  },
+  "upgrade_naughty_list": {
+   "name": "Naughty List",
+   "vi": "Danh Sách Trẻ Hư",
+   "desc": [
+    "Tướng địch hạ gục bạn, hoặc hạ gục đồng minh ở gần bạn, sẽ bị ghi vào <span class=\"highlight\">Danh Sách Trẻ Hư</span>.<br>Bạn gây {g:citadel_inline_attribute:'BonusWeaponDamage'} lên các tướng trong danh sách, có <span class=\"highlight\">Hút Máu Đạn</span> khi bắn chúng và nhìn thấy chúng xuyên tường khi ở gần. Khi một tướng trong danh sách chết, bạn nhận <span class=\"highlight\">Linh Hồn thưởng</span>.<br><br><span class=\"diminish\">Thời gian của danh sách tạm dừng khi bạn đang chết.</span>"
+   ]
+  },
+  "upgrade_new_years_countdown": {
+   "name": "New Year's Countdown",
+   "vi": "Đếm Ngược Giao Thừa",
+   "desc": [
+    "<span class=\"highlight\">Bắn trúng đầu</span> một tướng địch sẽ bắt đầu <span class=\"highlight\">đếm ngược</span> trên đầu chúng. Mỗi phát bắn trúng tướng đó của bạn hoặc đồng minh, trúng đâu cũng được, trừ đi một số. Mỗi lần đếm gây {g:citadel_inline_attribute:'SpiritDamage'} theo một phần máu tối đa của mục tiêu và {g:citadel_inline_attribute:'Slow'} trong chốc lát.<br><br>Khi về không, <span class=\"highlight\">pháo hoa</span> phát nổ, gây {g:citadel_inline_attribute:'Stun'} cho mục tiêu và gây {g:citadel_inline_attribute:'SpiritDamage'} theo một phần máu tối đa lên mọi kẻ địch xung quanh.<br><br><span class=\"diminish\">Đếm ngược sẽ mất nếu mục tiêu không bị bắn trong một lúc.</span>"
+   ]
+  },
+  "upgrade_two_turtle_doves": {
+   "name": "Two Turtle Doves",
+   "vi": "Đôi Chim Gáy",
+   "desc": [
+    "Thay thế <span class=\"highlight\">ngắm phóng to</span> và <span class=\"highlight\">bắn phụ</span> của bạn. Bắn phụ sẽ bắn súng với <span class=\"highlight\">tốc độ chậm hơn</span> nhưng <span class=\"highlight\">sát thương cao hơn</span>, đồng thời thả <span class=\"highlight\">hai chú chim</span> <span class=\"highlight\">tự tìm kẻ địch</span> gần tâm ngắm, ưu tiên kẻ địch khác với mục tiêu bạn vừa bắn.<br><br>Chim mổ kẻ địch đầu tiên chạm phải, gây một phần {g:citadel_inline_attribute:'WeaponDamage'} của bạn và <span class=\"highlight\">Làm Chậm</span> chúng.<br><br><span class=\"diminish\">Mỗi lần dùng tốn thêm đạn.</span>"
+   ]
+  },
+  "upgrade_nutcracker": {
+   "name": "Nutcracker",
+   "vi": "Kẹp Hạt Dẻ",
+   "desc": [
+    "Phù phép lên một kỹ năng. Kỹ năng đó tăng theo {g:citadel_inline_attribute:'WeaponDamage'} thay vì {g:citadel_inline_attribute:'Spirit'}.<br><br><span class=\"highlight\">Mỗi 1% Sát Thương Vũ Khí được tính là {s:TechPowerPerWeaponDamage} Sức Mạnh Phép.</span><br><br>Mỗi kẻ địch trúng kỹ năng còn trúng thêm một phát bắn từ vũ khí của bạn, một lần mỗi lượt dùng. Phát bắn này luôn kích hoạt các hiệu ứng theo đạn của bạn và <span class=\"highlight\">làm đầy ngay các thanh tích tụ</span>."
+   ]
+  },
+  "upgrade_scrooges_ledger": {
+   "name": "Scrooge's Ledger",
+   "vi": "Sổ Nợ Scrooge",
+   "desc": [
+    "Đạn của bạn tích dần <span class=\"highlight\">Nợ</span> rất chậm lên tướng địch. Khi đầy, tên chúng bị ghi vào <span class=\"highlight\">Sổ Nợ</span>, {g:citadel_inline_attribute:'BulletResist'} của chúng bị giảm và bạn được chia một phần mỗi <span class=\"highlight\">Linh Hồn</span> chúng kiếm được.<br><br><span class=\"diminish\">Tên vẫn nằm trong Sổ Nợ kể cả khi bạn hoặc kẻ địch chết.</span>"
+   ]
+  },
+  "upgrade_secret_santa": {
+   "name": "Secret Santa",
+   "vi": "Ông Già Noel Bí Mật",
+   "desc": [
+    "Tướng địch có <span class=\"highlight\">tổng tài sản cao nhất</span> trở thành Ông Già Noel Bí Mật của bạn. Chọn một <span class=\"highlight\">trang bị Bậc 3</span> để chúng phải mua. Chúng <span class=\"highlight\">không được báo là mua cho ai</span>. Cho tới khi mua xong, bạn gây {g:citadel_inline_attribute:'BonusWeaponDamage'} lên chúng và chúng <span class=\"highlight\">không thể mua trang bị nào khác</span>.<br><br>Khi quà tới, món quà thay thế trang bị này và kẻ địch được tặng lại một <span class=\"highlight\">trang bị Bậc 3 ngẫu nhiên</span>, bạn không tốn gì. Trước lúc đó, bạn không thể tự mua món đã chọn hoặc các món nâng cấp từ nó.<br><br><span class=\"diminish\">Mỗi kẻ địch chỉ làm Ông Già Noel Bí Mật cho một người chơi tại một thời điểm.</span>"
+   ]
+  },
+  "upgrade_deep_freeze_rounds": {
+   "name": "Deep Freeze Rounds",
+   "vi": "Đạn Đông Cứng",
+   "desc": [
+    "Đạn của bạn tích dần <span class=\"highlight\">Băng Giá</span> lên tướng địch. Khi đầy, chúng bị <span class=\"highlight\">Đóng Băng</span>, rồi bị <span class=\"highlight\">Làm Chậm</span> trong lúc tan băng.<br>Kẻ địch đang chịu <span class=\"highlight\">hiệu ứng lạnh</span> tích Băng Giá nhanh hơn."
+   ]
+  },
+  "upgrade_popgun": {
+   "name": "Popgun",
+   "vi": "Súng Nút Bần",
+   "desc": [
+    "Bắn ra một <span class=\"highlight\">luồng nút bần</span> theo hình nón. Kẻ địch trúng phải chịu {g:citadel_inline_attribute:'WeaponDamage'} và bị <span class=\"highlight\">đẩy lùi</span>.<br><span class=\"diminish\">Bắn xuống chân để phóng mình lên không. Bắn khi đang trên không để tự đẩy mình về sau.</span>",
+    "Phóng mình lên không hoặc tự đẩy về sau sẽ làm mới giới hạn <span class=\"highlight\">nhảy và lướt trên không</span>, đồng thời tăng <span class=\"highlight\">Điều Khiển Trên Không</span> và <span class=\"highlight\">Gia Tốc Trên Không</span> trong thời gian ngắn."
+   ]
+  },
+  "upgrade_candy_cane_hook": {
+   "name": "Candy Cane Hook",
+   "vi": "Móc Kẹo Gậy",
+   "desc": [
+    "Ném một cây kẹo gậy có móc theo hướng ngắm. Nếu móc trúng <span class=\"highlight\">địa hình</span> hoặc <span class=\"highlight\">tướng địch</span>, bạn được <span class=\"highlight\">kéo tới đó</span> và gây <span class=\"highlight\">Sát Thương Đánh Cận Chiến Mạnh</span> lên mọi kẻ địch trên đường đi. Tướng địch bị móc trúng sẽ <span class=\"highlight\">Bất Động</span> cho tới khi kéo xong.<br><br>Nhấn <span class=\"highlight\">Nhảy</span> trong lúc bị kéo để buông kẹo và <span class=\"highlight\">giữ nguyên tốc độ</span>."
+   ]
+  },
+  "upgrade_to_all_a_good_night": {
+   "name": "To All A Good Night",
+   "vi": "Chúc Mọi Người Ngủ Ngon",
+   "desc": [
+    "Truyền <span class=\"highlight\">Không Khí Lễ Hội</span> cho bản thân và mọi tướng xung quanh, cả bạn lẫn thù: nhận {g:citadel_inline_attribute:'FireRate'} và {g:citadel_inline_attribute:'MoveSpeed'}, đồng thời mỗi kỹ năng được hoàn lại một phần {g:citadel_inline_attribute:'AbilityCooldown'}.",
+    "Khi Không Khí Lễ Hội kết thúc, tất cả <span class=\"highlight\">ngủ say và không thể bị đánh thức</span>. Trong lúc ngủ, họ nhận {g:citadel_inline_attribute:'BulletResist'} và {g:citadel_inline_attribute:'SpiritResist'}."
+   ]
+  },
+  "upgrade_snow_boots": {
+   "name": "Snow Boots",
+   "vi": "Ủng Đi Tuyết",
+   "desc": [
+    "Đôi ủng ấm áp này còn giúp <span class=\"highlight\">kháng đẩy lùi, hất tung và kéo của địch</span>."
+   ]
+  },
+  "upgrade_charity_kettle": {
+   "name": "Charity Kettle",
+   "vi": "Nồi Quyên Góp",
+   "desc": [
+    "<span class=\"highlight\">Một phần linh hồn</span> bạn kiếm được từ lính và Haunts sẽ được bỏ vào nồi. Nồi góp thêm đúng bằng số bạn góp.<br>Khi đủ mức tối đa, số linh hồn này được tặng cho <span class=\"highlight\">đồng đội có tổng tài sản thấp nhất</span>, và bạn nhận <span class=\"highlight\">{g:citadel_inline_attribute:'MaxHealth'} vĩnh viễn</span>.<br><br><span class=\"diminish\">Bạn có thể chọn trong ba đồng đội có tổng tài sản thấp nhất.</span>"
+   ]
+  },
+  "upgrade_no_peeking": {
+   "name": "No Peeking",
+   "vi": "Cấm Nhìn Trộm",
+   "desc": [
+    "Khi trang bị này hồi xong, một <span class=\"highlight\">Chỗ Giấu Quà</span> ngẫu nhiên hiện trên bản đồ nhỏ. Tới đó và <span class=\"highlight\">cúi người</span> để giấu một <span class=\"highlight\">hộp quà</span> chứa <span class=\"highlight\">{s:PresentBuffCopies} phần của mỗi loại chỉ số vĩnh viễn</span>.<br>Nếu không kẻ địch nào đập vỡ trong thời gian tồn tại, bạn tự động nhận hộp quà.<br>Không thể giấu quà trong đường hầm.<br><br><span class=\"highlight\">Rê chuột vào trang bị này trong kho đồ để xem lại Chỗ Giấu Quà.</span>"
+   ]
+  },
+  "upgrade_christmas_morning": {
+   "name": "Christmas Morning",
+   "vi": "Sáng Giáng Sinh",
+   "desc": [
+    "Thùng và tượng bạn đập vỡ có <span class=\"highlight\">tỉ lệ rơi đồ cao hơn</span>. Khi rơi đồ, bạn được {g:citadel_inline_attribute:'Heals'} và nhận {g:citadel_inline_attribute:'MoveSpeed'} trong thời gian ngắn."
+   ]
+  },
+  "upgrade_spiked_eggnog": {
+   "name": "Spiked Eggnog",
+   "vi": "Eggnog Pha Rượu",
+   "desc": [
+    "Uống cạn ly eggnog để nhận {g:citadel_inline_attribute:'BulletResist'}, {g:citadel_inline_attribute:'SpiritResist'}, {g:citadel_inline_attribute:'Regen'} và {g:citadel_inline_attribute:'MoveSpeed'}, nhưng <span class=\"highlight\">độ chính xác vũ khí</span> bị giảm và bạn sẽ <span class=\"highlight\">loạng choạng</span> vào một lúc ngẫu nhiên trước khi hết tác dụng."
+   ]
+  },
+  "upgrade_return_to_sender": {
+   "name": "Return To Sender",
+   "vi": "Trả Về Người Gửi",
+   "desc": [
+    "Đạn của địch bị <span class=\"highlight\">phản lại người bắn</span> khi bạn đang <span class=\"highlight\">Đánh Cận Chiến Mạnh</span> hoặc <span class=\"highlight\">gạt đòn</span>.<br>Bạn có thể <span class=\"highlight\">giữ nút để kéo dài gạt đòn</span>, tới một giới hạn."
+   ]
+  },
+  "upgrade_warm_mittens": {
+   "name": "Warm Mittens",
+   "vi": "Găng Tay Ấm",
+   "desc": [
+    "<span class=\"highlight\">Đánh cận chiến một tướng đồng minh</span> để sưởi ấm, cho họ {g:citadel_inline_attribute:'CombatBarrier'} và tăng {g:citadel_inline_attribute:'FireRate'}. <span class=\"highlight\">Đánh Cận Chiến Mạnh</span> cho <span class=\"highlight\">cả hai nhiều hơn</span> và đẩy họ về phía trước. Sưởi ấm còn giúp đồng minh tan băng, xoá hiệu ứng {g:citadel_inline_attribute:'Immobilize'} và {g:citadel_inline_attribute:'Slow'}."
+   ]
+  },
+  "upgrade_static_sweater": {
+   "name": "Static Sweater",
+   "vi": "Áo Len Tĩnh Điện",
+   "desc": [
+    "Khi chịu nhiều {g:citadel_inline_attribute:'BulletDamage'} từ tướng địch trong thời gian ngắn, áo giật điện kẻ bắn, gây {g:citadel_inline_attribute:'SpiritDamage'} và <span class=\"highlight\">Tước Vũ Khí</span> chúng."
+   ]
+  },
+  "upgrade_christmas_miracle": {
+   "name": "Christmas Miracle",
+   "vi": "Phép Màu Giáng Sinh",
+   "desc": [
+    "Khi sắp chết, một phép màu sẽ giúp bạn <span class=\"highlight\">không thể chết</span> trong chốc lát, hồi <span class=\"highlight\">một phần máu tối đa</span> và <span class=\"highlight\">làm mới</span> một kỹ năng ngẫu nhiên đang hồi chiêu."
+   ]
+  },
+  "upgrade_christmas_truce": {
+   "name": "Christmas Truce",
+   "vi": "Đình Chiến Giáng Sinh",
+   "desc": [
+    "Rung chuông đình chiến. Trong thời gian ngắn, mọi tướng trong trận, cả bạn lẫn thù, <span class=\"highlight\">không thể gây hay chịu sát thương</span> và <span class=\"highlight\">Không Thể Cản Phá</span>.<br><br>Cho tới khi hết đình chiến, súng của tất cả bắn ra <span class=\"highlight\">cầu tuyết</span> vô hại thay vì đạn."
+   ]
+  },
+  "upgrade_ghost_of_christmas_past": {
+   "name": "Ghost of Christmas Past",
+   "vi": "Bóng Ma Giáng Sinh Quá Khứ",
+   "desc": [
+    "Quay về <span class=\"highlight\">vị trí của bạn vài giây trước</span> và khôi phục <span class=\"highlight\">lượng máu và thể lực lúc đó</span>. Hiệu ứng bất lợi bạn dính phải từ lúc đó tới giờ bị xoá."
+   ]
+  },
+  "upgrade_long_winters_nap": {
+   "name": "Long Winter's Nap",
+   "vi": "Giấc Ngủ Đông",
+   "desc": [
+    "<span class=\"highlight\">Ngủ thiếp đi</span>, giảm sát thương nhận vào trong lúc nghỉ. Khi thức dậy, {g:citadel_inline_attribute:'Heal'} một phần máu tối đa và <span class=\"highlight\">hồi đầy Thể Lực</span>. Nếu có tướng địch <span class=\"highlight\">ở gần</span> lúc bạn thức dậy, <span class=\"highlight\">hồi chiêu</span> của mọi thứ khác được giảm.<br><br>Nhấn lại trang bị trong lúc ngủ để <span class=\"highlight\">ngủ nướng</span>: ngủ lâu hơn và hồi nhiều máu hơn khi thức dậy. Mỗi giấc chỉ ngủ nướng được một lần."
+   ]
+  },
+  "upgrade_ugly_sweater": {
+   "name": "Ugly Sweater",
+   "vi": "Áo Len Xấu Xí",
+   "desc": [
+    "Khoe chiếc áo len xấu nhất Cursed Apple. Tướng địch trong tầm <span class=\"highlight\">không thể rời mắt</span> khỏi bạn và <span class=\"highlight\">bị ép phải bắn</span>. Trong thời gian hiệu lực, bạn chỉ có thể <span class=\"highlight\">đi chậm</span>, nhưng nhận {g:citadel_inline_attribute:'BulletResist'} và {g:citadel_inline_attribute:'SpiritResist'}."
+   ]
+  },
+  "upgrade_dash_away_all": {
+   "name": "Dash Away All",
+   "vi": "Tất Cả Cùng Lướt",
+   "desc": [
+    "Hô cả đội cùng lướt! Trong thời gian ngắn, bạn và tướng đồng minh xung quanh <span class=\"highlight\">lướt nhanh hơn</span> và <span class=\"highlight\">không tốn Thể Lực</span> cho mọi lần nhảy và lướt."
+   ]
+  },
+  "upgrade_home_for_christmas": {
+   "name": "Home for Christmas",
+   "vi": "Về Nhà Đón Giáng Sinh",
+   "desc": [
+    "Không đâu bằng nhà mình dịp lễ. Vận chiêu để <span class=\"highlight\">dịch chuyển về căn cứ</span>.<br>Bạn <span class=\"highlight\">không thể di chuyển</span> trong lúc vận chiêu. Sát thương từ tướng địch khiến bạn <span class=\"highlight\">phải vận chiêu lại từ đầu</span>.<br><br><span class=\"diminish\">Huỷ vận chiêu sẽ được hoàn lại hồi chiêu.</span>"
+   ]
+  },
+  "upgrade_snow_angel": {
+   "name": "Snow Angel",
+   "vi": "Thiên Thần Tuyết",
+   "desc": [
+    "Khi chết, bạn để lại một thiên thần tuyết tại chỗ ngã xuống. Tướng đồng minh ở gần nhận {g:citadel_inline_attribute:'Regen'}."
+   ]
+  },
+  "upgrade_santas_suit": {
+   "name": "Santa's Suit",
+   "vi": "Bộ Đồ Ông Già Noel",
+   "desc": [
+    "Trở nên <span class=\"highlight\">Chịu Được Ống Khói</span>: <span class=\"highlight\">miễn nhiễm {g:citadel_inline_attribute:'SpiritDamage'}</span> và <span class=\"highlight\">kháng đẩy lùi, hất tung và kéo của địch</span>, nhưng bộ đồ nặng khiến <span class=\"highlight\">trọng lực của bạn tăng</span>."
+   ],
+   "props": {
+    "AbilityDuration": {
+     "label": "Thời Gian Miễn Nhiễm Phép",
+     "postfix": "s"
+    }
+   }
+  },
+  "upgrade_gingerbread_man": {
+   "name": "Gingerbread Man",
+   "vi": "Bánh Quy Gừng",
+   "desc": [
+    "Chạy đi, chạy nhanh hết sức! Mỗi khi tướng địch gây sát thương lên bạn, bạn nhận {g:citadel_inline_attribute:'MoveSpeed'} và <span class=\"highlight\">Hồi Thể Lực</span> trong thời gian ngắn."
+   ]
+  },
+  "upgrade_jolly_old_elf": {
+   "name": "Jolly Old Elf",
+   "vi": "Lão Tiên Vui Tính",
+   "desc": [
+    "Cứ vài giây, tướng đồng minh bị thương nặng nhất ở gần được {g:citadel_inline_attribute:'Heal'} theo một phần <span class=\"highlight\">máu tối đa của bạn</span>."
+   ]
+  },
+  "upgrade_santas_sleigh": {
+   "name": "Santa's Sleigh",
+   "vi": "Xe Trượt Của Ông Già Noel",
+   "desc": [
+    "Một đàn tuần lộc kéo xe trượt xuất phát từ <span class=\"highlight\">phía sau bạn</span> và chạy trên mặt đất theo hướng ngắm. Bạn và mọi <span class=\"highlight\">tướng đồng minh</span> chạm vào tuần lộc hoặc xe sẽ được <span class=\"highlight\">chở theo</span> cho tới khi xe dừng, đồng thời nhận {g:citadel_inline_attribute:'CombatBarrier'}. Người trên xe có thể <span class=\"highlight\">lướt</span> để xuống sớm."
+   ]
+  },
+  "upgrade_mistletoe": {
+   "name": "Mistletoe",
+   "vi": "Cành Tầm Gửi",
+   "desc": [
+    "Gắn kết bản thân với một tướng đồng minh. Khi hai người ở gần nhau, <span class=\"highlight\">mỗi người được hồi máu mỗi khi người kia hồi máu</span>.<br><br><span class=\"diminish\">Trong lúc gắn kết, mỗi người di chuyển nhanh hơn khi tiến về phía người kia.</span>",
+    "Nếu một trong hai sắp chết khi đang ở gần nhau, cả hai sẽ <span class=\"highlight\">sống sót</span> với lượng máu thấp và <span class=\"highlight\">không thể chịu sát thương</span> trong chốc lát. Sau đó gắn kết kết thúc."
+   ]
+  },
+  "upgrade_eight_maids_a_milking": {
+   "name": "Eight Maids a-Milking",
+   "vi": "Tám Cô Vắt Sữa",
+   "desc": [
+    "Lượng hồi máu vượt quá <span class=\"highlight\">{g:citadel_inline_attribute:'Health'} đầy</span> sẽ chuyển thành {g:citadel_inline_attribute:'CombatBarrier'}, tối đa bằng một phần {g:citadel_inline_attribute:'MaxHealth'} của bạn. Thời gian của lá chắn được làm mới mỗi lần bạn hồi dư máu.<br><br><span class=\"diminish\">Không tính hồi máu tự nhiên.</span>"
+   ]
+  },
+  "upgrade_icicle_drop": {
+   "name": "Icicle Drop",
+   "vi": "Băng Nhọn Rơi",
+   "desc": [
+    "Sau một khoảng trễ ngắn, một cột băng rơi xuống vùng đã chọn, gây {g:citadel_inline_attribute:'SpiritDamage'} và <span class=\"highlight\">Làm Chậm</span> kẻ địch. Kẻ địch ở giữa vùng còn bị <span class=\"highlight\">Bất Động</span>. Để lại một <span class=\"highlight\">mảng băng</span> khiến tướng địch trượt chân."
+   ]
+  },
+  "upgrade_jack_in_the_box": {
+   "name": "Jack-in-the-Box",
+   "vi": "Hộp Quà Bật Nảy",
+   "desc": [
+    "Ném ra một hộp quà gài bẫy, sẵn sàng sau một khoảng trễ ngắn. Khi tướng địch <span class=\"highlight\">tới gần</span>, hộp lên dây cót rồi bật ra, gây {g:citadel_inline_attribute:'SpiritDamage'}, <span class=\"highlight\">hất tung</span> và làm chúng <span class=\"highlight\">Lộ Diện</span>. Trong lúc lộ diện, chúng bị giảm {g:citadel_inline_attribute:'SpiritResist'}."
+   ],
+   "props": {
+    "KnockUpDuration": {
+     "label": "Thời Gian Hất Tung",
+     "postfix": "s"
+    },
+    "TriggerRadius": {
+     "label": "Bán Kính Kích Hoạt"
+    }
+   }
+  },
+  "upgrade_santas_workshop": {
+   "name": "Santa's Workshop",
+   "vi": "Xưởng Đồ Chơi Noel",
+   "desc": [
+    "Dùng một <span class=\"highlight\">trang bị kích hoạt</span> sẽ gọi các chú lùn vào việc, tăng {g:citadel_inline_attribute:'Spirit'} cho bạn trong thời gian ngắn. Lượng tăng cao hơn theo <span class=\"highlight\">bậc</span> của trang bị đã dùng."
+   ]
+  },
+  "upgrade_gift_exchange": {
+   "name": "Gift Exchange",
+   "vi": "Trao Đổi Quà",
+   "desc": [
+    "<span class=\"highlight\">Đổi chỗ</span> với một tướng đồng minh. Mỗi người nhận {g:citadel_inline_attribute:'CombatBarrier'} và được tăng {g:citadel_inline_attribute:'MoveSpeed'} trong chốc lát."
+   ]
+  },
+  "upgrade_gift_of_the_magi": {
+   "name": "Gift of the Magi",
+   "vi": "Quà Của Các Nhà Thông Thái",
+   "desc": [
+    "<span class=\"highlight\">Đánh Cận Chiến Nhẹ một tướng đồng minh</span> để tặng quà: một phần {g:citadel_inline_attribute:'FireRate'}, {g:citadel_inline_attribute:'WeaponDamage'} và <span class=\"highlight\">Đạn Tối Đa</span> chuyển từ bạn sang họ trong một thời gian. Khi hết hạn, họ trả lại bạn <span class=\"highlight\">chỉ số vĩnh viễn</span> theo mỗi tướng địch họ hạ gục trong lúc giữ quà.<br><br><span class=\"diminish\">Tướng địch chết trong vòng {s:KillCreditWindow}s sau khi bị đồng minh giữ quà gây sát thương cũng được tính là hạ gục.<br>Mỗi lúc chỉ tặng được một món quà.</span>"
+   ]
+  },
+  "upgrade_advent_calendar": {
+   "name": "Advent Calendar",
+   "vi": "Lịch Mùa Vọng",
+   "desc": [
+    "Phù phép lên một kỹ năng. Mỗi khi kỹ năng đó gây sát thương lên <span class=\"highlight\">tướng địch</span> sẽ mở một ô trên lịch, cho kỹ năng <span class=\"highlight\">{g:citadel_inline_attribute:'Spirit'} vĩnh viễn</span>. Khi mở đủ <span class=\"highlight\">{s:MaxStacks} ô</span>, kỹ năng được <span class=\"highlight\">Giảm Hồi Chiêu vĩnh viễn</span>.<br><br><span class=\"diminish\">Mỗi lần hồi chiêu mở một ô và tối đa {s:MaxDoorsPerCast} ô mỗi lượt dùng kỹ năng.</span>"
+   ]
+  },
+  "upgrade_christmas_snare": {
+   "name": "Christmas Snare",
+   "vi": "Bẫy Dây Đèn",
+   "desc": [
+    "Ném một cuộn dây đèn Giáng Sinh theo hướng ngắm. Tướng địch đầu tiên trúng phải chịu <span class=\"highlight\">Sát Thương Phép</span>, bị <span class=\"highlight\">quấn dây</span> và <span class=\"highlight\">không thể đi xa</span> khỏi chỗ bị trúng.<br><br>Nếu có tướng địch khác ở gần, cả hai cùng chịu sát thương, bị <span class=\"highlight\">quấn vào nhau</span> và không thể đi xa khỏi nhau.<br><br>Tướng bị quấn dây <span class=\"highlight\">tăng trọng lực</span> và bị <span class=\"highlight\">Câm Lặng</span> <span class=\"highlight\">các trang bị và kỹ năng di chuyển</span>."
+   ]
+  },
+  "upgrade_stroke_of_midnight": {
+   "name": "Stroke of Midnight",
+   "vi": "Chuông Nửa Đêm",
+   "desc": [
+    "Đồng hồ điểm chuông theo <span class=\"highlight\">chu kỳ cố định của đồng hồ trận đấu</span>. Mỗi lần điểm, mọi <span class=\"highlight\">hồi chiêu kỹ năng và trang bị</span> của bạn được làm mới và bạn {g:citadel_inline_attribute:'Heal'} theo một phần máu tối đa.<br><br><span class=\"diminish\">Bạn nghe tiếng tích tắc ngay trước mỗi lần chuông điểm.</span>"
+   ]
+  },
+  "upgrade_ghost_of_christmas_yet_to_come": {
+   "name": "Ghost of Christmas Yet To Come",
+   "vi": "Bóng Ma Giáng Sinh Tương Lai",
+   "desc": [
+    "Cho một tướng địch thấy trước cái chết của chính mình. <span class=\"highlight\">Ba trong bốn góc</span> của bản đồ bị đánh dấu. Nếu chúng đang đứng trong góc bị đánh dấu <span class=\"highlight\">khi hết giờ</span>, <span class=\"highlight\">chúng chết</span>. Trước lúc đó, khi ở trong góc bị đánh dấu, chúng bị giảm {g:citadel_inline_attribute:'BulletResist'} và <span class=\"highlight\">không thể hồi máu</span>.<br><br>Các góc bị đánh dấu nhấp nháy trên bản đồ nhỏ mỗi {s:PulseInterval}s: màu đỏ với chúng, màu xanh lá với bạn."
+   ]
+  },
+  "upgrade_ghost_of_christmas_present": {
+   "name": "Ghost of Christmas Present",
+   "vi": "Bóng Ma Giáng Sinh Hiện Tại",
+   "desc": [
+    "Phù phép lên một kỹ năng (trừ chiêu cuối). Khi bạn dùng kỹ năng đó, một <span class=\"highlight\">bóng ma của bạn</span> xuất hiện bên cạnh. Ngay sau đó, bóng ma dùng lại kỹ năng lên một <span class=\"highlight\">mục tiêu khác</span>, hoặc lên vị trí bên cạnh điểm bạn đang ngắm lúc đó.<br><br><span class=\"diminish\">Lượt dùng của bóng ma có tầm và bán kính lớn hơn {s:GhostRangePercent}%, không tốn hồi chiêu hay lượt dùng của kỹ năng.</span>"
+   ]
+  },
+  "upgrade_second_helpings": {
+   "name": "Second Helpings",
+   "vi": "Thêm Suất Nữa",
+   "desc": [
+    "<span class=\"highlight\">Hạ gục một tướng địch</span>, hoặc gây sát thương lên chúng ngay trước khi chết, sẽ cho bạn <span class=\"highlight\">Vào Bàn Tiệc</span> trong thời gian ngắn.<br><br>Lặp lại lần nữa khi đang Ở Bàn Tiệc để nhận <span class=\"highlight\">suất ăn thứ hai</span>: giảm <span class=\"highlight\">hồi chiêu của chiêu cuối</span>, nhận <span class=\"highlight\">{g:citadel_inline_attribute:'Spirit'} vĩnh viễn</span> và <span class=\"highlight\">hồi một phần máu tối đa</span>. Sau đó bạn rời bàn và Second Helpings bắt đầu hồi chiêu."
+   ]
+  },
+  "upgrade_star_of_wonder": {
+   "name": "Star of Wonder",
+   "vi": "Ngôi Sao Diệu Kỳ",
+   "desc": [
+    "Gọi một <span class=\"highlight\">cột ánh sao</span> xuống một tướng địch. Cột sáng <span class=\"highlight\">bám theo chúng</span>, gây {g:citadel_inline_attribute:'SpiritDamage'} lên kẻ địch bên trong và làm chúng <span class=\"highlight\">Lộ Diện</span>.<br><br>Nếu mục tiêu chết, ngôi sao <span class=\"highlight\">chuyển sang</span> tướng địch gần nhất."
+   ]
+  },
+  "upgrade_letter_to_santa": {
+   "name": "Letter to Santa",
+   "vi": "Thư Gửi Ông Già Noel",
+   "desc": [
+    "Viết thư xin Ông Già Noel một <span class=\"highlight\">trang bị Huyền Thoại</span> bất kỳ. Một thời gian sau khi gửi, bức thư được <span class=\"highlight\">thay bằng món bạn đã ước</span>."
+   ]
+  },
+  "upgrade_rolling_snowball": {
+   "name": "Rolling Snowball",
+   "vi": "Cầu Tuyết Lăn",
+   "desc": [
+    "Lăn một quả cầu tuyết trên mặt đất theo hướng ngắm. Cầu <span class=\"highlight\">càng lăn càng to</span> và to nhanh hơn khi trúng mục tiêu. Mỗi kẻ địch bị lăn qua sẽ bị <span class=\"highlight\">Làm Chậm</span>, chịu {g:citadel_inline_attribute:'SpiritDamage'} và bị <span class=\"highlight\">hất văng</span>."
+   ],
+   "props": {
+    "KnockUpDuration": {
+     "label": "Thời Gian Hất Tung",
+     "postfix": "s"
+    }
+   }
+  },
+  "upgrade_north_wind": {
+   "name": "North Wind",
+   "vi": "Gió Bắc",
+   "desc": [
+    "Thổi một luồng gió buốt liên tục theo hình nón về phía trước. Tất cả, cả bạn lẫn thù, <span class=\"highlight\">Chậm hơn</span> khi đi ngược gió và <span class=\"highlight\">Nhanh hơn</span> khi đi xuôi gió.<br><br><span class=\"highlight\">Đạn</span> của địch bay vào luồng gió có tỉ lệ bị thổi bay."
+   ],
+   "props": {
+    "ConeRange": {
+     "label": "Tầm Gió",
+     "postfix": "m"
+    }
+   }
+  },
+  "upgrade_peppermint": {
+   "name": "Peppermint",
+   "vi": "Kẹo Bạc Hà",
+   "desc": [
+    "Gây sát thương lên tướng địch bằng kỹ năng sẽ <span class=\"highlight\">cướp một lượt Thể Lực</span> của chúng và <span class=\"highlight\">hồi lại</span> cho bạn.<br><br><span class=\"diminish\">Ngon nhất khi dùng kèm ca cao nóng.</span>"
+   ]
+  },
+  "upgrade_wind_up_toy": {
+   "name": "Wind-Up Toy",
+   "vi": "Đồ Chơi Lên Dây Cót",
+   "desc": [
+    "Dây cót của món đồ chơi tự siết chặt dần khi bạn không dùng kỹ năng. Khi đã <span class=\"highlight\">Lên Đủ Dây Cót</span>, <span class=\"highlight\">kỹ năng kế tiếp bạn dùng</span> được tăng {g:citadel_inline_attribute:'Spirit'}, <span class=\"highlight\">Tầm Kỹ Năng</span> và <span class=\"highlight\">Thời Gian Kỹ Năng</span>."
+   ]
+  },
+  "upgrade_sugar_cookie": {
+   "name": "Sugar Cookie",
+   "vi": "Bánh Quy Đường",
+   "desc": [
+    "Ăn bánh để <span class=\"highlight\">Hưng Phấn Đường</span>, nhận {g:citadel_inline_attribute:'Regen'}, {g:citadel_inline_attribute:'Spirit'} và <span class=\"highlight\">Hồi Thể Lực</span>. Khi hết hưng phấn, bạn bị <span class=\"highlight\">Tụt Đường</span> và mất một phần {g:citadel_inline_attribute:'Spirit'} trong thời gian ngắn."
+   ]
+  },
+  "upgrade_snow_day": {
+   "name": "Snow Day",
+   "vi": "Ngày Tuyết Rơi",
+   "desc": [
+    "Mọi <span class=\"highlight\">công trình</span> bị <span class=\"highlight\">đóng băng hoàn toàn</span>: không thể hoạt động và <span class=\"highlight\">kháng</span> của chúng bị thay đổi.<br><br><span class=\"diminish\">Không ảnh hưởng tới Patron.</span>"
+   ],
+   "props": {
+    "BulletArmorReduction": {
+     "label": "Kháng Của Công Trình Địch",
+     "prefix": "{s:sign}",
+     "postfix": "%"
+    },
+    "BulletResist": {
+     "label": "Kháng Của Công Trình Đồng Minh",
+     "prefix": "{s:sign}",
+     "postfix": "%"
+    },
+    "AbilityDuration": {
+     "label": "Thời Gian Đóng Băng"
+    }
+   }
+  },
+  "upgrade_lump_of_coal": {
+   "name": "Lump of Coal",
+   "vi": "Cục Than",
+   "desc": [
+    "Ném một cục than, đánh dấu tướng địch đầu tiên trúng phải là trẻ hư.<br>Tướng đó mất {g:citadel_inline_attribute:'BulletResist'}, chịu {g:citadel_inline_attribute:'WeaponDamage'} cộng một phần DPS dồn sát thương của súng bạn, và <span class=\"highlight\">một kỹ năng cùng một trang bị ngẫu nhiên</span> <span class=\"highlight\">bị cộng thêm {g:citadel_inline_attribute:'AbilityCooldown'}</span>."
+   ]
+  },
+  "upgrade_wish_you_were_here": {
+   "name": "Wish You Were Here",
+   "vi": "Ước Gì Bạn Ở Đây",
+   "desc": [
+    "Nếu kẻ địch ở xa, bạn gây thêm {g:citadel_inline_attribute:'SpiritDamage'} lên chúng.<br><br>Sát thương được tăng còn làm chúng <span class=\"highlight\">Nhiễm Lạnh</span>, làm chậm di chuyển và {g:citadel_inline_attribute:'FireRate'} trong chốc lát."
+   ]
+  },
+  "upgrade_white_elephant": {
+   "name": "White Elephant",
+   "vi": "Đổi Quà Trời Ơi",
+   "desc": [
+    "Đổi quà với một <span class=\"highlight\">tướng địch</span>. Bạn lấy <span class=\"highlight\">trang bị kích hoạt đắt nhất</span> của chúng, dùng được ngay, và giữ ở ô của trang bị này. Chúng phải cầm một món <span class=\"highlight\">White Elephant</span> chỉ cho chút xíu {g:citadel_inline_attribute:'Spirit'}. Cả hai món được trả lại khi hết thời gian đổi, hoặc ngay khi bạn chết.<br><br><span class=\"diminish\">Không thể lấy trang bị Giáng Sinh.</span>"
+   ]
+  },
+  "upgrade_krampusnacht": {
+   "name": "Krampusnacht",
+   "vi": "Đêm Krampus",
+   "desc": [
+    "Lắc xích. Kẻ địch xung quanh bị <span class=\"highlight\">Sợ Hãi</span>, bỏ chạy khỏi bạn, và bị giảm {g:citadel_inline_attribute:'BulletResist'} cùng {g:citadel_inline_attribute:'SpiritResist'} trong một lúc sau đó. Trong lúc chúng bị giảm kháng, bạn <span class=\"highlight\">cướp</span> một phần lượng {g:citadel_inline_attribute:'Healing'} chúng nhận được."
+   ]
+  },
+  "upgrade_shake_the_globe": {
+   "name": "Shake The Globe",
+   "vi": "Lắc Quả Cầu Tuyết",
+   "desc": [
+    "Lắc quả cầu tuyết. <span class=\"highlight\">Mọi tướng trên bản đồ</span>, cả bạn lẫn thù và chính bạn, bị <span class=\"highlight\">hất lên không</span> rồi rơi xuống quanh đó.<br><br>Kẻ địch chịu {g:citadel_inline_attribute:'SpiritDamage'} khi tiếp đất, bị <span class=\"highlight\">Làm Chậm</span> {g:citadel_inline_attribute:'MoveSpeed'} và lướt.",
+    "Đồng minh được <span class=\"highlight\">hồi máu</span> theo một phần {g:citadel_inline_attribute:'MaxHealth'} khi tiếp đất và <span class=\"highlight\">di chuyển, lướt nhanh hơn</span>."
+   ]
+  },
+  "upgrade_not_a_snowman": {
+   "name": "Not A Snowman",
+   "vi": "Không Phải Người Tuyết",
+   "desc": [
+    "Dựng <span class=\"highlight\">ba người tuyết</span> và trốn ngẫu nhiên vào một trong số đó. Người tuyết chỉ bị phá bằng <span class=\"highlight\">Cận Chiến</span>. Làm bất cứ hành động nào cũng khiến bạn chui ra.<br>Nhận {g:citadel_inline_attribute:'Spirit'} và {g:citadel_inline_attribute:'SpiritResist'} theo mỗi giây ở bên trong, và giữ được trong một thời gian ngắn sau khi chui ra."
+   ]
+  },
+  "upgrade_six_geese_a_laying": {
+   "name": "Six Geese A-Laying",
+   "vi": "Sáu Con Ngỗng Đẻ Trứng",
+   "desc": [
+    "Bạn mang một <span class=\"highlight\">Golden Goose Egg</span> cho mỗi tướng trong đội. Mỗi quả trứng đầy dần linh hồn theo thời gian.<br><br>Ấp nở tất cả cùng lúc để cho mỗi đồng đội số <span class=\"highlight\">linh hồn</span> trong trứng của họ và một <span class=\"highlight\">chỉ số vĩnh viễn</span> cho mỗi {s:SoulsPerBuff} linh hồn trong trứng.<br><br><span class=\"highlight\">Trong lúc mang trứng, cứ vài giây bước chân của bạn lại phát ra tiếng ngỗng kêu rất to.</span>"
+   ]
+  }
+ },
+ "props": {
+  "WarmedUpFireRate": {
+   "label": "Tốc Độ Bắn Tối Đa",
+   "prefix": "+",
+   "postfix": "%"
+  },
+  "FireRateWarmUpTime": {
+   "label": "Thời Gian Đạt Tốc Độ Bắn Tối Đa",
+   "postfix": "s"
+  },
+  "StuffedAmmoPerTrooperKill": {
+   "label": "Đạn Mỗi Lính Hoặc Haunt",
+   "prefix": "+"
+  },
+  "StuffedAmmoPerHeroKill": {
+   "label": "Đạn Mỗi Lần Hạ Gục Hoặc Hỗ Trợ",
+   "prefix": "+"
+  },
+  "MaxStuffedAmmoPercent": {
+   "label": "Đạn Nhồi Tối Đa",
+   "prefix": "+",
+   "postfix": "%"
+  },
+  "StuffedRoundWeaponDamage": {
+   "label": "Sát Thương Vũ Khí Của Đạn Nhồi",
+   "prefix": "+",
+   "postfix": "%"
+  },
+  "PullWindow": {
+   "label": "Khoảng Thời Gian Cùng Bắn Trúng",
+   "postfix": "s"
+  },
+  "MoveDamagePerMeter": {
+   "label": "Sát Thương Mỗi Mét Di Chuyển"
+  },
+  "HeadshotsToRing": {
+   "label": "Số Lần Trúng Đầu Để Rung Chuông"
+  },
+  "HeadshotWindow": {
+   "label": "Khoảng Thời Gian Trúng Đầu",
+   "postfix": "s"
+  },
+  "BellRingTime": {
+   "label": "Thời Gian Rung Chuông",
+   "postfix": "s"
+  },
+  "WhiteoutDuration": {
+   "label": "Thời Gian Trắng Màn Hình",
+   "postfix": "s"
+  },
+  "SoulsStolen": {
+   "label": "Linh Hồn Trong Hộp Quà"
+  },
+  "PresentMeleeDamagePercent": {
+   "label": "Sát Thương Cận Chiến Vĩnh Viễn",
+   "prefix": "+",
+   "postfix": "%"
+  },
+  "PresentLifetime": {
+   "label": "Thời Gian Tồn Tại Của Hộp Quà",
+   "postfix": "s"
+  },
+  "GiftFireRate": {
+   "label": "Tốc Độ Bắn Tặng Đi",
+   "postfix": "%"
+  },
+  "GiftWeaponDamage": {
+   "label": "Sát Thương Vũ Khí Tặng Đi",
+   "postfix": "%"
+  },
+  "GiftAmmo": {
+   "label": "Đạn Tối Đa Tặng Đi",
+   "postfix": "%"
+  },
+  "GiftDuration": {
+   "label": "Thời Gian Giữ Quà",
+   "postfix": "s"
+  },
+  "FireRatePerGiftedKill": {
+   "label": "Tốc Độ Bắn Mỗi Lần Hạ Gục Khi Giữ Quà",
+   "prefix": "+",
+   "postfix": "%"
+  },
+  "WeaponDamagePerGiftedKill": {
+   "label": "Sát Thương Vũ Khí Mỗi Lần Hạ Gục Khi Giữ Quà",
+   "prefix": "+",
+   "postfix": "%"
+  },
+  "AmmoPerGiftedKill": {
+   "label": "Đạn Tối Đa Mỗi Lần Hạ Gục Khi Giữ Quà",
+   "prefix": "+",
+   "postfix": "%"
+  },
+  "SnowDamagePercent": {
+   "label": "Sát Thương Đánh Cận Chiến Mạnh",
+   "postfix": "%"
+  },
+  "SnowRange": {
+   "label": "Tầm Hất Tuyết",
+   "postfix": "m"
+  },
+  "NaughtyWeaponDamage": {
+   "label": "Sát Thương Vũ Khí Lên Trẻ Hư",
+   "prefix": "+",
+   "postfix": "%"
+  },
+  "NaughtyBulletLifesteal": {
+   "label": "Hút Máu Đạn Lên Trẻ Hư",
+   "prefix": "+",
+   "postfix": "%"
+  },
+  "BonusSouls": {
+   "label": "Linh Hồn Thưởng",
+   "prefix": "+"
+  },
+  "NaughtyListDuration": {
+   "label": "Thời Gian Trong Danh Sách",
+   "postfix": "s"
+  },
+  "CountdownStart": {
+   "label": "Số Phát Để Nổ Pháo Hoa"
+  },
+  "CountMaxHealthDamage": {
+   "label": "Sát Thương Theo Máu Tối Đa Mỗi Phát",
+   "postfix": "%"
+  },
+  "FireworksMaxHealthDamage": {
+   "label": "Sát Thương Pháo Hoa Theo Máu Tối Đa",
+   "postfix": "%"
+  },
+  "CountdownDuration": {
+   "label": "Thời Gian Đếm Ngược",
+   "postfix": "s"
+  },
+  "DoveDamagePercent": {
+   "label": "Sát Thương Vũ Khí Của Chim",
+   "postfix": "%"
+  },
+  "DoveSeekAngle": {
+   "label": "Góc Tìm Mục Tiêu Của Chim",
+   "postfix": "°"
+  },
+  "AltFireAmmoMultiplier": {
+   "label": "Lượng Đạn Tốn",
+   "postfix": "x"
+  },
+  "AltFireRatePercent": {
+   "label": "Tốc Độ Bắn Phụ",
+   "postfix": "%"
+  },
+  "AltFireShotDamagePercent": {
+   "label": "Sát Thương Bắn Phụ",
+   "prefix": "+",
+   "postfix": "%"
+  },
+  "OnHitBulletDamagePercent": {
+   "label": "Sát Thương Phát Bắn Vũ Khí",
+   "postfix": "%"
+  },
+  "IncomeStealPercent": {
+   "label": "Thu Nhập Cướp Của Địch",
+   "postfix": "%"
+  },
+  "LedgerDuration": {
+   "label": "Thời Gian Trong Sổ Nợ",
+   "postfix": "s"
+  },
+  "SecretSantaWeaponDamage": {
+   "label": "Sát Thương Vũ Khí Lên Ông Già Noel Bí Mật",
+   "prefix": "+",
+   "postfix": "%"
+  },
+  "ColdBuildUpBonusPercent": {
+   "label": "Tích Tụ Lên Kẻ Địch Bị Lạnh",
+   "prefix": "+",
+   "postfix": "%"
+  },
+  "BlastDamagePercent": {
+   "label": "Sát Thương Vũ Khí Của Luồng Bắn",
+   "postfix": "%"
+  },
+  "BlastRange": {
+   "label": "Tầm Luồng Bắn",
+   "postfix": "m"
+  },
+  "AirControlDuration": {
+   "label": "Thời Gian Điều Khiển Trên Không",
+   "postfix": "s"
+  },
+  "CheerCooldownReduction": {
+   "label": "Hồi Chiêu Kỹ Năng",
+   "prefix": "-",
+   "postfix": "%"
+  },
+  "DisplacementResistance": {
+   "label": "Kháng Dời Vị Trí",
+   "postfix": "%"
+  },
+  "IceTractionPercent": {
+   "label": "Độ Bám Trên Băng",
+   "prefix": "+",
+   "postfix": "%"
+  },
+  "DonationPercent": {
+   "label": "Linh Hồn Trích Ra",
+   "postfix": "%"
+  },
+  "DonationMatchPercent": {
+   "label": "Nồi Góp Thêm",
+   "postfix": "%"
+  },
+  "MinimumDonation": {
+   "label": "Linh Hồn Mỗi Lần Tặng"
+  },
+  "HealthPerDonation": {
+   "label": "Máu Tối Đa Mỗi Lần Tặng",
+   "prefix": "+"
+  },
+  "PresentClaimTime": {
+   "label": "Thời Gian Tồn Tại Của Hộp Quà",
+   "postfix": "s"
+  },
+  "HideTime": {
+   "label": "Thời Gian Giấu Quà",
+   "postfix": "s"
+  },
+  "ZoneRadius": {
+   "label": "Bán Kính Chỗ Giấu Quà",
+   "postfix": "m"
+  },
+  "BreakableDropChance": {
+   "label": "Tỉ Lệ Rơi Đồ",
+   "prefix": "+",
+   "postfix": "%"
+  },
+  "AccuracyPenalty": {
+   "label": "Độ Chính Xác Vũ Khí",
+   "postfix": "%"
+  },
+  "StumbleDuration": {
+   "label": "Thời Gian Loạng Choạng",
+   "postfix": "s"
+  },
+  "ReflectDamagePercent": {
+   "label": "Sát Thương Đạn Phản Lại",
+   "postfix": "%"
+  },
+  "ParryHoldTime": {
+   "label": "Thời Gian Giữ Gạt Đòn Tối Đa",
+   "postfix": "s"
+  },
+  "HeavyMeleeBonusPercent": {
+   "label": "Thưởng Khi Đánh Cận Chiến Mạnh",
+   "prefix": "{s:sign}",
+   "postfix": "%"
+  },
+  "AllyCooldown": {
+   "label": "Hồi Chiêu Mỗi Đồng Minh",
+   "postfix": "s"
+  },
+  "MaxHealthRestorePercent": {
+   "label": "Máu Tối Đa Được Hồi",
+   "postfix": "%"
+  },
+  "RewindTime": {
+   "label": "Tua Ngược",
+   "postfix": "s"
+  },
+  "HealReductionResistPercent": {
+   "label": "Kháng Giảm Hồi Máu",
+   "prefix": "{s:sign}",
+   "postfix": "%"
+  },
+  "WakeHealPercent": {
+   "label": "Máu Tối Đa Được Hồi",
+   "postfix": "%"
+  },
+  "EnemyCheckRadius": {
+   "label": "Tầm Phát Hiện Địch",
+   "postfix": "m"
+  },
+  "NapCooldownReduction": {
+   "label": "Hồi Chiêu Được Giảm",
+   "postfix": "s"
+  },
+  "SnoozeDuration": {
+   "label": "Thời Gian Ngủ Nướng",
+   "prefix": "+",
+   "postfix": "s"
+  },
+  "SnoozeBonusHealPercent": {
+   "label": "Máu Tối Đa Hồi Thêm Khi Ngủ Nướng",
+   "prefix": "+",
+   "postfix": "%"
+  },
+  "DashSpeedPercent": {
+   "label": "Tốc Độ Lướt",
+   "prefix": "{s:sign}",
+   "postfix": "%"
+  },
+  "HealPercent": {
+   "label": "Hồi Máu Đồng Minh (Theo Máu Tối Đa Của Bạn)",
+   "postfix": "%"
+  },
+  "LinkRadius": {
+   "label": "Bán Kính Gắn Kết",
+   "postfix": "m"
+  },
+  "HealSharePercent": {
+   "label": "Lượng Hồi Máu Chia Sẻ",
+   "postfix": "%"
+  },
+  "RescueHealthPercent": {
+   "label": "Máu Sau Khi Được Cứu",
+   "postfix": "%"
+  },
+  "RescueImmunityDuration": {
+   "label": "Miễn Nhiễm Sát Thương Sau Khi Được Cứu",
+   "postfix": "s"
+  },
+  "MaxOverhealBarrierPercent": {
+   "label": "Lá Chắn Tối Đa (Theo Máu Tối Đa)",
+   "postfix": "%"
+  },
+  "CenterRadius": {
+   "label": "Bán Kính Vùng Giữa",
+   "postfix": "m"
+  },
+  "IcePatchDuration": {
+   "label": "Thời Gian Mảng Băng",
+   "postfix": "s"
+  },
+  "MinBonusSpirit": {
+   "label": "Sức Mạnh Phép Với Bậc 1",
+   "prefix": "+"
+  },
+  "MaxBonusSpirit": {
+   "label": "Sức Mạnh Phép Với Bậc 4",
+   "prefix": "+"
+  },
+  "SpiritPowerPerLevel": {
+   "label": "Sức Mạnh Phép Mỗi Ô Cho Kỹ Năng Được Phù Phép",
+   "prefix": "+"
+  },
+  "CompletedCooldownReduction": {
+   "label": "Giảm Hồi Chiêu Khi Mở Đủ Ô",
+   "prefix": "+",
+   "postfix": "%"
+  },
+  "TetherRadius": {
+   "label": "Bán Kính Trói Buộc"
+  },
+  "ResetIntervalMinutes": {
+   "label": "Chu Kỳ Điểm Chuông",
+   "postfix": " phút"
+  },
+  "ChimeHealPercent": {
+   "label": "Máu Tối Đa Được Hồi",
+   "postfix": "%"
+  },
+  "DoomDelay": {
+   "label": "Thời Gian Tới Khi Chết",
+   "postfix": "s"
+  },
+  "GhostCastDelay": {
+   "label": "Độ Trễ Của Bóng Ma",
+   "postfix": "s"
+  },
+  "UltimateCooldownCut": {
+   "label": "Hồi Chiêu Của Chiêu Cuối",
+   "prefix": "-",
+   "postfix": "%"
+  },
+  "SpiritPowerPerHelping": {
+   "label": "Sức Mạnh Phép Mỗi Suất Thứ Hai",
+   "prefix": "+"
+  },
+  "HelpingHealPercent": {
+   "label": "Máu Tối Đa Được Hồi",
+   "postfix": "%"
+  },
+  "KillCreditWindow": {
+   "label": "Khoảng Thời Gian Tính Hạ Gục",
+   "postfix": "s"
+  },
+  "AtTheTableDuration": {
+   "label": "Thời Gian Ở Bàn Tiệc",
+   "postfix": "s"
+  },
+  "FollowSpeed": {
+   "label": "Tốc Độ Bám Theo",
+   "postfix": "m/s"
+  },
+  "DeliveryDelay": {
+   "label": "Thời Gian Giao Quà",
+   "postfix": "s"
+  },
+  "MaxWidth": {
+   "label": "Bề Rộng Tối Đa",
+   "postfix": "m"
+  },
+  "FullStrengthDistance": {
+   "label": "Quãng Đường Để Đạt Tối Đa",
+   "postfix": "m"
+  },
+  "HeadwindSlowPercent": {
+   "label": "Tốc Độ Khi Ngược Gió",
+   "prefix": "-",
+   "postfix": "%"
+  },
+  "TailwindSpeedPercent": {
+   "label": "Tốc Độ Khi Xuôi Gió",
+   "prefix": "{s:sign}",
+   "postfix": "%"
+  },
+  "BulletBlowAwayChance": {
+   "label": "Tỉ Lệ Thổi Bay Đạn",
+   "postfix": "%"
+  },
+  "StaminaStolen": {
+   "label": "Thể Lực Cướp Được"
+  },
+  "WindUpDelay": {
+   "label": "Thời Gian Lên Dây Cót",
+   "postfix": "s"
+  },
+  "GunDPSSeconds": {
+   "label": "Số Giây DPS Của Súng",
+   "postfix": "s"
+  },
+  "CooldownIncrease": {
+   "label": "Hồi Chiêu Cộng Thêm",
+   "postfix": "s"
+  },
+  "DistantDamagePercent": {
+   "label": "Sát Thương Phép",
+   "prefix": "+",
+   "postfix": "%"
+  },
+  "SwapDuration": {
+   "label": "Thời Gian Đổi",
+   "postfix": "s"
+  },
+  "HealStealPercent": {
+   "label": "Lượng Hồi Máu Cướp Được",
+   "postfix": "%"
+  },
+  "AirTime": {
+   "label": "Thời Gian Trên Không",
+   "postfix": "s"
+  },
+  "AllyHealPercent": {
+   "label": "Máu Tối Đa Được Hồi",
+   "postfix": "%"
+  },
+  "SpiritPowerPerSecond": {
+   "label": "Sức Mạnh Phép Mỗi Giây Ở Trong",
+   "prefix": "+"
+  },
+  "SpiritResistPerSecond": {
+   "label": "Kháng Phép Mỗi Giây Ở Trong",
+   "prefix": "+",
+   "postfix": "%"
+  },
+  "SnowmanHeavyMeleeHits": {
+   "label": "Số Đòn Cận Chiến Mạnh Để Phá"
+  },
+  "EggSoulsPerMinute": {
+   "label": "Linh Hồn Mỗi Phút Trong Mỗi Trứng"
+  }
+ }
+}
