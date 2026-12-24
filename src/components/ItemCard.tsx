@@ -110,7 +110,15 @@ export function ItemTile({
           active ? "rounded-full shadow-[0_0_0_1px_rgba(0,0,0,0.25)]" : "rounded-t-[2px] border-b-2 border-black/30"
         }`}
       >
-        {item.image && <img src={img(item.image, 256)} alt="" loading="lazy" className="h-full w-full object-cover" />}
+        {item.image && (
+          <img
+            src={img(item.image, 256)}
+            alt=""
+            loading="lazy"
+            // Ảnh Huyền Thoại (items/brawl) vẽ sẵn khung vuông: cắt tròn thì phóng lên cho khung nằm ngoài vòng tròn
+            className={`h-full w-full object-cover ${active && item.image.includes("/items/brawl/") ? "scale-[1.16]" : ""}`}
+          />
+        )}
       </span>
       {item.tooltip?.imbue && (
         // Ruy băng "PHÙ PHÉP" vắt ngang phần dưới ảnh như trong shop của game
